@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-11-28T16:20:55Z",
+ "updated": "2026-11-28T20:20:56Z",
  "items": [
+  {
+   "id": "u:d509fda5ea349d68",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Snaky loses on 9×9. Harary's Snaky hexomino can't be forced by the first player on a 9×9 board, which settles a case that QBF solvers had…",
+   "url": "https://mathstodon.xyz/@gotrevor/117695788626573901",
+   "authors": [
+    "@gotrevor@mathstodon.xyz"
+   ],
+   "published": "2026-11-28T19:46:52Z",
+   "fetched": "2026-11-28T20:20:56Z",
+   "source_text": "Snaky loses on 9×9. Harary's Snaky hexomino can't be forced by the first player on a 9×9 board, which settles a case that QBF solvers had left open. With the 15×15 win from October, only the boards from 10×10 to 14×14 are still unknown. The proof is a 3.65M-node Breaker certificate (pairing…",
+   "summary": "Announces a computer-search result settling Harary's Snaky hexomino on 9×9 boards, with a 3.65M-node Breaker certificate as the proof.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:1ade05498a3430d5",
    "type": "paper",

@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-11-28T16:20:55Z</updated>
+ <updated>2026-11-28T20:20:56Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@gotrevor/117695788626573901</id>
+  <title>Snaky loses on 9×9. Harary's Snaky hexomino can't be forced by the first player on a 9×9 board, which settles a case that QBF solvers had…</title>
+  <link href="https://mathstodon.xyz/@gotrevor/117695788626573901" rel="alternate" />
+  <published>2026-11-28T19:46:52Z</published>
+  <updated>2026-11-28T19:46:52Z</updated>
+  <author>
+   <name>@gotrevor@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Announces a computer-search result settling Harary's Snaky hexomino on 9×9 boards, with a 3.65M-node Breaker certificate as the proof. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zero-Mathlib.20Lean.204.2E36.20Schrijver.20PSD.3A.2012.20.3C.3D.20M_3.2812.29.20.3C.3D.2013/near/644378124</id>
   <title>Zero-Mathlib Lean 4.36 Schrijver PSD: 12 &lt;= M_3(12) &lt;= 13</title>
@@ -644,17 +656,5 @@
   </author>
   <category term="paper" />
   <summary type="text">A Clang plugin that certifies cost bounds for real-time C and C++ functions, using SMT-synthesized ranking potentials and emitting checkable certificates. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.31430</id>
-  <title>CrossCheck I: Cost Bounds of Imperative Programs as Constrained Optimization, with a Sound Cost Logic and a Verified Certificate Checker</title>
-  <link href="https://arxiv.org/abs/2611.31430" rel="alternate" />
-  <published>2026-11-23T19:15:57Z</published>
-  <updated>2026-11-23T19:15:57Z</updated>
-  <author>
-   <name>Luca Dall'Olio</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Maps imperative program cost bounds to constrained optimization and presents a sound cost logic with a verified certificate checker. (arXiv cs.LO)</summary>
  </entry>
 </feed>

@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:d509fda5ea349d68",
+   "social",
+   "#leanprover on Mathstodon",
+   "Snaky loses on 9×9. Harary's Snaky hexomino can't be forced by the first player on a 9×9 board, which settles a case that QBF solvers had…",
+   "https://mathstodon.xyz/@gotrevor/117695788626573901",
+   "2026-11-28T19:46:52Z",
+   "Announces a computer-search result settling Harary's Snaky hexomino on 9×9 boards, with a 3.65M-node Breaker certificate as the proof.",
+   "@gotrevor@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
    "u:1ade05498a3430d5",
    "paper",
    "Lean Zulip announcements",
