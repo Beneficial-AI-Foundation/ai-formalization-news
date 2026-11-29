@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-11-29T01:21:02Z",
+ "updated": "2026-11-29T12:25:14Z",
  "items": [
+  {
+   "id": "u:06ecdf3a4c445a24",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "First sign changes in primitive representation counts for Gr",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/First.20sign.20changes.20in.20primitive.20representation.20counts.20for.20Gr/near/644505288",
+   "authors": [
+    "Sugish"
+   ],
+   "published": "2026-11-29T11:50:43Z",
+   "fetched": "2026-11-29T12:25:14Z",
+   "source_text": "I formalized the first positive and negative differences in primitive representation counts for two families of Gross lattices. At p = 59, the first differences occur at norms 16 and 19. One part I’d particularly like feedback on is how the proof passes from explicit quadratic forms to nonconjugate maximal orders. [Formal statement and guide to the Lean files](https://github.com/sugish/gross-lattice-crossings/blob/main/lean/README.md)",
+   "summary": "A Lean Zulip post reporting a formalization of first sign changes in primitive representation counts for two families of Gross lattices at p=59.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:d509fda5ea349d68",
    "type": "social",

@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-11-29T01:21:02Z</updated>
+ <updated>2026-11-29T12:25:14Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/First.20sign.20changes.20in.20primitive.20representation.20counts.20for.20Gr/near/644505288</id>
+  <title>First sign changes in primitive representation counts for Gr</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/First.20sign.20changes.20in.20primitive.20representation.20counts.20for.20Gr/near/644505288" rel="alternate" />
+  <published>2026-11-29T11:50:43Z</published>
+  <updated>2026-11-29T11:50:43Z</updated>
+  <author>
+   <name>Sugish</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean Zulip post reporting a formalization of first sign changes in primitive representation counts for two families of Gross lattices at p=59. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@gotrevor/117695788626573901</id>
   <title>Snaky loses on 9×9. Harary's Snaky hexomino can't be forced by the first player on a 9×9 board, which settles a case that QBF solvers had…</title>
@@ -644,17 +656,5 @@
   </author>
   <category term="paper" />
   <summary type="text">Uses LLMs to generate candidate formulas for autoformalization and certifies one-sided logical adequacy via entailment graphs. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/commit/918c8e2778aee18b0283dc5a33ed39ab3cd63a96</id>
-  <title>vp-vnp: VP != VNP, paper and Lean proof</title>
-  <link href="https://github.com/anthropics/formal-math/commit/918c8e2778aee18b0283dc5a33ed39ab3cd63a96" rel="alternate" />
-  <published>2026-11-23T20:04:44Z</published>
-  <updated>2026-11-23T20:04:44Z</updated>
-  <author>
-   <name>steinke-ant</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Anthropic repository with a paper and Lean proof of VP != VNP. (Anthropic formal-math (GitHub))</summary>
  </entry>
 </feed>

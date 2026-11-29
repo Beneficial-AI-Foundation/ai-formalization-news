@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:06ecdf3a4c445a24",
+   "lean",
+   "Lean Zulip announcements",
+   "First sign changes in primitive representation counts for Gr",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/First.20sign.20changes.20in.20primitive.20representation.20counts.20for.20Gr/near/644505288",
+   "2026-11-29T11:50:43Z",
+   "A Lean Zulip post reporting a formalization of first sign changes in primitive representation counts for two families of Gross lattices at p=59.",
+   "Sugish",
+   "lean-zulip"
+  ],
+  [
    "u:d509fda5ea349d68",
    "social",
    "#leanprover on Mathstodon",
