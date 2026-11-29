@@ -3,6 +3,23 @@
  "month": "2026-11",
  "items": [
   {
+   "id": "u:5ae52d992c379b60",
+   "type": "news",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lonely runner conjecture up to 18 runners (k <= 17)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/644515482",
+   "authors": [
+    "David H Silver"
+   ],
+   "published": "2026-11-29T13:15:22Z",
+   "fetched": "2026-11-29T13:21:14Z",
+   "source_text": "I have released an unconditional computer-assisted proof of the lonely runner conjecture up to 18 runners ($$1 \\le K \\le 17$$ distinct positive integer speeds), combining Lean 4 base cases ($$K \\le 4$$), full open-cover recertification of $$K = 3 \\dots 15$$ (387 primes), and audited prime-sieve proofs for $$K = 16$$ and $$K = 17$$, accompanied by a 42-file Lean 4 + Mathlib formalization and five families of all-$$n$$ theorems: - **Repository and release (`v1.0.0`):** https://github.com/silverdavi/lonely-runner - **Zenodo archive (manuscript, Lean 4 sources, verifiers, and certificate…",
+   "summary": "Release of an unconditional computer-assisted proof of the lonely runner conjecture for up to 18 runners, with a Lean 4 and Mathlib formalization.",
+   "score": 5,
+   "relevant": true
+  },
+  {
    "id": "u:06ecdf3a4c445a24",
    "type": "lean",
    "source": "Lean Zulip announcements",

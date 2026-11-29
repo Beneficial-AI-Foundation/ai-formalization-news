@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-11-29T12:25:14Z</updated>
+ <updated>2026-11-29T13:21:14Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/644515482</id>
+  <title>Lonely runner conjecture up to 18 runners (k &lt;= 17)</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/644515482" rel="alternate" />
+  <published>2026-11-29T13:15:22Z</published>
+  <updated>2026-11-29T13:15:22Z</updated>
+  <author>
+   <name>David H Silver</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Release of an unconditional computer-assisted proof of the lonely runner conjecture for up to 18 runners, with a Lean 4 and Mathlib formalization. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/First.20sign.20changes.20in.20primitive.20representation.20counts.20for.20Gr/near/644505288</id>
   <title>First sign changes in primitive representation counts for Gr</title>
@@ -641,20 +653,5 @@
   </author>
   <category term="paper" />
   <summary type="text">Survey and a claimed formalization within Peano Arithmetic of its Hilbertian consistency, addressing whether consistency is provable. (arXiv math.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.31571</id>
-  <title>Safe Autoformalization: Sufficiency and Necessity with Entailment Graphs</title>
-  <link href="https://arxiv.org/abs/2611.31571" rel="alternate" />
-  <published>2026-11-23T21:13:39Z</published>
-  <updated>2026-11-23T21:13:39Z</updated>
-  <author>
-   <name>Umut A. Acar</name>
-  </author>
-  <author>
-   <name>Eli Goldweber</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Uses LLMs to generate candidate formulas for autoformalization and certifies one-sided logical adequacy via entailment graphs. (arXiv cs.AI)</summary>
  </entry>
 </feed>

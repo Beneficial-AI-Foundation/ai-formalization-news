@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:5ae52d992c379b60",
+   "news",
+   "Lean Zulip announcements",
+   "Lonely runner conjecture up to 18 runners (k <= 17)",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/644515482",
+   "2026-11-29T13:15:22Z",
+   "Release of an unconditional computer-assisted proof of the lonely runner conjecture for up to 18 runners, with a Lean 4 and Mathlib formalization.",
+   "David H Silver",
+   "lean-zulip"
+  ],
+  [
    "u:06ecdf3a4c445a24",
    "lean",
    "Lean Zulip announcements",
