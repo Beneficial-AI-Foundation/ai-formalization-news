@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T20:20:56Z",
+ "updated": "2026-11-29T01:21:02Z",
  "items": [
   {
    "id": "u:d509fda5ea349d68",
@@ -324,6 +324,21 @@
    "fetched": "2026-11-26T00:40:04Z",
    "source_text": "# Lifted Collatz Trajectories in Lean 4 A formalization of division-free (\"lifted\") Collatz dynamics in Lean 4 and Mathlib, proving trajectory reversibility, Euler totient periodicity, infinite cycle tower reduction, sharpened 2-step growth bounds, and the non-existence of non-trivial odd Collatz cycles of length $n \\le 6$. All theorems and lemmas have blue checkmarks. No linter notes. No sorrys. Everything is done in the naturals, i.e. no $\\mathbb{Q}$ or $\\mathbb{Z}$. Repository URL: https://github.com/jdcal/LiftedCollatz",
    "summary": "A Lean 4 and Mathlib formalization of division-free Collatz dynamics, with proofs of reversibility, periodicity, and non-existence of short odd cycles, all…",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:b5b5c623ab73bdb8",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Brownian Motion",
+   "url": "https://isa-afp.org/entries/Brownian_Motion.html",
+   "authors": [],
+   "published": "2026-11-26T00:00:00Z",
+   "fetched": "2026-11-29T01:21:02Z",
+   "source_text": "Brownian Motion in the AFP",
+   "summary": "An Archive of Formal Proofs entry formalizing Brownian motion, a mechanised proof development in Isabelle.",
    "score": 3,
    "relevant": true
   },

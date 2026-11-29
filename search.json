@@ -222,6 +222,17 @@
    "lean-zulip"
   ],
   [
+   "u:b5b5c623ab73bdb8",
+   "paper",
+   "Archive of Formal Proofs",
+   "Brownian Motion",
+   "https://isa-afp.org/entries/Brownian_Motion.html",
+   "2026-11-26T00:00:00Z",
+   "An Archive of Formal Proofs entry formalizing Brownian motion, a mechanised proof development in Isabelle.",
+   "",
+   "afp"
+  ],
+  [
    "u:f63f4cad14680799",
    "news",
    "Hacker News (200+ points)",

@@ -364,6 +364,21 @@
    "relevant": true
   },
   {
+   "id": "u:b5b5c623ab73bdb8",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Brownian Motion",
+   "url": "https://isa-afp.org/entries/Brownian_Motion.html",
+   "authors": [],
+   "published": "2026-11-26T00:00:00Z",
+   "fetched": "2026-11-29T01:21:02Z",
+   "source_text": "Brownian Motion in the AFP",
+   "summary": "An Archive of Formal Proofs entry formalizing Brownian motion, a mechanised proof development in Isabelle.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:f63f4cad14680799",
    "type": "news",
    "source": "Hacker News (200+ points)",
