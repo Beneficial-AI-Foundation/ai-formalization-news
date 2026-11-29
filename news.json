@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-11-29T13:21:14Z",
+ "updated": "2026-11-29T15:20:47Z",
  "items": [
+  {
+   "id": "u:0ed3c424cdb8e4a2",
+   "type": "social",
+   "source": "#agda on Mathstodon",
+   "source_id": "mathstodon-agda",
+   "title": "@forse Hard disagree. The main reason I use #Agda and #Idris instead of Rocq and Lean is because of their more Haskell-like syntax. If you…",
+   "url": "https://hachyderm.io/@BoydStephenSmithJr/117700375474188899",
+   "authors": [
+    "@BoydStephenSmithJr@hachyderm.io"
+   ],
+   "published": "2026-11-29T15:13:21Z",
+   "fetched": "2026-11-29T15:20:47Z",
+   "source_text": "@forse Hard disagree. The main reason I use #Agda and #Idris instead of Rocq and Lean is because of their more Haskell-like syntax. If you don't like the layout rules, you can always opt-out of them by placing your `{;}` explicitly.",
+   "summary": "A Mastodon post defends Agda and Idris over Rocq and Lean on syntax grounds, noting Agda's layout rules can be replaced with explicit braces and semicolons.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:5ae52d992c379b60",
    "type": "news",

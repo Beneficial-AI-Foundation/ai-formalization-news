@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:0ed3c424cdb8e4a2",
+   "social",
+   "#agda on Mathstodon",
+   "@forse Hard disagree. The main reason I use #Agda and #Idris instead of Rocq and Lean is because of their more Haskell-like syntax. If you…",
+   "https://hachyderm.io/@BoydStephenSmithJr/117700375474188899",
+   "2026-11-29T15:13:21Z",
+   "A Mastodon post defends Agda and Idris over Rocq and Lean on syntax grounds, noting Agda's layout rules can be replaced with explicit braces and semicolons.",
+   "@BoydStephenSmithJr@hachyderm.io",
+   "mathstodon-agda"
+  ],
+  [
    "u:5ae52d992c379b60",
    "news",
    "Lean Zulip announcements",
