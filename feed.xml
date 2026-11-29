@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-11-29T15:20:47Z</updated>
+ <updated>2026-11-29T19:21:02Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/erh-totally-real</id>
+  <title>AxiomMath/erh-totally-real: A Lean 4 proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published theorems</title>
+  <link href="https://github.com/AxiomMath/erh-totally-real" rel="alternate" />
+  <published>2026-11-29T18:43:44Z</published>
+  <updated>2026-11-29T18:43:44Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean 4 repository giving a proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published… (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://discourse.rocq-prover.org/t/jfla2027-appel-a-participation/3242</id>
+  <title>[JFLA2027] : Appel à participation</title>
+  <link href="https://discourse.rocq-prover.org/t/jfla2027-appel-a-participation/3242" rel="alternate" />
+  <published>2026-11-29T17:07:16Z</published>
+  <updated>2026-11-29T17:07:16Z</updated>
+  <author>
+   <name>Yannick</name>
+  </author>
+  <category term="event" />
+  <summary type="text">First call for participation in JFLA 2027, a French conference on applicative languages, formal proof and verification, held in Dinard in January 2027. (Rocq Discourse)</summary>
+ </entry>
  <entry>
   <id>https://hachyderm.io/@BoydStephenSmithJr/117700375474188899</id>
   <title>@forse Hard disagree. The main reason I use #Agda and #Idris instead of Rocq and Lean is because of their more Haskell-like syntax. If you…</title>
@@ -629,29 +653,5 @@
   </author>
   <category term="lean" />
   <summary type="text">Lean Zulip thread reporting an Anthropic Lean proof that VP != VNP, with a link to the paper. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/paper.pdf</id>
-  <title>VP != VNP over Every Field [pdf]</title>
-  <link href="https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/paper.pdf" rel="alternate" />
-  <published>2026-11-23T22:23:04Z</published>
-  <updated>2026-11-23T22:23:04Z</updated>
-  <author>
-   <name>behrlich</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Hacker News link to a PDF titled VP != VNP over every field, with no further detail in the item. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/tree/main/vp-vnp</id>
-  <title>VP ≠ VNP over Every Field</title>
-  <link href="https://github.com/anthropics/formal-math/tree/main/vp-vnp" rel="alternate" />
-  <published>2026-11-23T22:09:10Z</published>
-  <updated>2026-11-23T22:09:10Z</updated>
-  <author>
-   <name>mikeryan52</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Hacker News item linking to a GitHub Anthropic formal-math paper on VP != VNP over every field. (Hacker News)</summary>
  </entry>
 </feed>

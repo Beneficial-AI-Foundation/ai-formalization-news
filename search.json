@@ -13,6 +13,28 @@
  ],
  "rows": [
   [
+   "u:2e439887033e7ae8",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/erh-totally-real: A Lean 4 proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published theorems",
+   "https://github.com/AxiomMath/erh-totally-real",
+   "2026-11-29T18:43:44Z",
+   "A Lean 4 repository giving a proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published…",
+   "AxiomMath",
+   "lab-lean-repos"
+  ],
+  [
+   "u:d3a1837c3c720226",
+   "event",
+   "Rocq Discourse",
+   "[JFLA2027] : Appel à participation",
+   "https://discourse.rocq-prover.org/t/jfla2027-appel-a-participation/3242",
+   "2026-11-29T17:07:16Z",
+   "First call for participation in JFLA 2027, a French conference on applicative languages, formal proof and verification, held in Dinard in January 2027.",
+   "Yannick",
+   "rocq-discourse"
+  ],
+  [
    "u:0ed3c424cdb8e4a2",
    "social",
    "#agda on Mathstodon",
@@ -1980,6 +2002,17 @@
    "Xena post explaining how to interpret claims that a theorem is correct because it was checked in Lean.",
    "xenaproject",
    "xena"
+  ],
+  [
+   "u:ec43670fe5757bca",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/RamanujanPetersson: A Lean 4 proof of the Ramanujan–Petersson conjecture for holomorphic cusp forms of weight k ≥ 2, arbitrary level and character",
+   "https://github.com/AxiomMath/RamanujanPetersson",
+   "2026-11-11T23:37:42Z",
+   "A Lean 4 repository giving a proof of the Ramanujan–Petersson conjecture for holomorphic cusp forms of weight k ≥ 2, arbitrary level and character.",
+   "AxiomMath",
+   "lab-lean-repos"
   ],
   [
    "u:a7899944b31c35a5",

@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-11-29T15:20:47Z",
+ "updated": "2026-11-29T19:21:02Z",
  "items": [
+  {
+   "id": "u:2e439887033e7ae8",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/erh-totally-real: A Lean 4 proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published theorems",
+   "url": "https://github.com/AxiomMath/erh-totally-real",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-11-29T18:43:44Z",
+   "fetched": "2026-11-29T19:21:02Z",
+   "source_text": "A Lean 4 proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published theorems (GitHub repository, created 29 Nov 2026).",
+   "summary": "A Lean 4 repository giving a proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published…",
+   "score": 5,
+   "relevant": true
+  },
+  {
+   "id": "u:d3a1837c3c720226",
+   "type": "event",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "[JFLA2027] : Appel à participation",
+   "url": "https://discourse.rocq-prover.org/t/jfla2027-appel-a-participation/3242",
+   "authors": [
+    "Yannick"
+   ],
+   "published": "2026-11-29T17:07:16Z",
+   "fetched": "2026-11-29T19:21:02Z",
+   "source_text": "This message is intentionally written in French. Merci de faire circuler : premier appel à participation JFLA 2027 — Journées Francophones des Langages Applicatifs Maison Saint-François, Dinard (Ille-et-Vilaine) — du 26 au 29 janvier 2027 https://jfla.eu/jfla2027.html Les inscriptions aux JFLA 2027 sont désormais ouvertes et ferment le 22 décembre 2026 : https://v4.event-vert.org/fr/jfla2027? Ces journées réunissent concepteur·rices, utilisateur·rices et théoricien·nes ; elles ont pour ambition de couvrir les domaines des langages applicatifs, de la preuve formelle, de la vérification de…",
+   "summary": "First call for participation in JFLA 2027, a French conference on applicative languages, formal proof and verification, held in Dinard in January 2027.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:0ed3c424cdb8e4a2",
    "type": "social",
@@ -3156,6 +3190,23 @@
    "source_text": "This post is an attempt to explain in simple terms how to interpret claims of the form “this theorem is correct because it was checked in Lean”. The summary is: there is an important signal that can be extracted from … Continue reading →",
    "summary": "Xena post explaining how to interpret claims that a theorem is correct because it was checked in Lean.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:ec43670fe5757bca",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/RamanujanPetersson: A Lean 4 proof of the Ramanujan–Petersson conjecture for holomorphic cusp forms of weight k ≥ 2, arbitrary level and character",
+   "url": "https://github.com/AxiomMath/RamanujanPetersson",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-11-11T23:37:42Z",
+   "fetched": "2026-11-29T19:21:02Z",
+   "source_text": "A Lean 4 proof of the Ramanujan–Petersson conjecture for holomorphic cusp forms of weight k ≥ 2, arbitrary level and character (GitHub repository, created 11 Nov 2026).",
+   "summary": "A Lean 4 repository giving a proof of the Ramanujan–Petersson conjecture for holomorphic cusp forms of weight k ≥ 2, arbitrary level and character.",
+   "score": 5,
    "relevant": true
   },
   {
