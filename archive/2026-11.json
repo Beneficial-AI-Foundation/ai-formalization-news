@@ -3,6 +3,91 @@
  "month": "2026-11",
  "items": [
   {
+   "id": "u:3368f56fa6f7a433",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The proof too big to read. ~ Kevin Hartnett. https://youtu.be/IRJDwtAreB4 #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705067164361593",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T11:06:31Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "The proof too big to read. ~ Kevin Hartnett. https://youtu.be/IRJDwtAreB4 #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "A shared video link to Kevin Hartnett's piece about a proof too big to read, tagged with Lean and AI for mathematics.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:91a957ba6d70a3ff",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "WTF is Lean? A step-by-step first proof. ~ Mihai Nica. https://youtu.be/05H239jZD8E #LeanProver #LeanLang #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705047848543892",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T11:01:36Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "WTF is Lean? A step-by-step first proof. ~ Mihai Nica. https://youtu.be/05H239jZD8E #LeanProver #LeanLang #ITP #Math",
+   "summary": "A shared video by Mihai Nica walking through a first Lean proof step by step, tagged with Lean and ITP.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:162f8ada9c8b8205",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705028822051397",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T10:56:46Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research. https://github.com/lefttosolve2/open-math-agents #LeanProver #LeanLang #ITP #AI4Math",
+   "summary": "A collaborative registry of open mathematical problems and AI-solved problems for multi-agent research, tagged with Lean and ITP topics.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:633f57daa51dca0a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Qedium: Browser-native Lean 4 IDE. https://criticalthinking.de5.net #LeanProver #LeanLang #ITP",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705012082667557",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T10:52:30Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "Qedium: Browser-native Lean 4 IDE. https://criticalthinking.de5.net #LeanProver #LeanLang #ITP",
+   "summary": "Qedium is a browser-native IDE for Lean 4, announced on Mastodon with a link to the project site.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:828043bf40df6b00",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "\"Deterministic\" informalizer",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/.22Deterministic.22.20informalizer/near/644695316",
+   "authors": [
+    "Stefan Zetzsche"
+   ],
+   "published": "2026-11-30T10:28:16Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "The last few days I've been experimenting with building a \"deterministic\" informalizer for Lean proofs, i.e. one that uses no LLM at translation time. Here's its output on recent Lean proofs of the Riemann Hypothesis, VP ≠ VNP and the matrix multiplication exponent being 9/4. Still a bit rough around the edges, but it gives you an idea of where this could go: https://informalized.stefanzetzsche.com/",
+   "summary": "Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:f5482e9c18f67da1",
    "type": "social",
    "source": "#leanprover on Mathstodon",

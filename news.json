@@ -1,7 +1,92 @@
 {
  "version": 1,
- "updated": "2026-11-30T10:22:55Z",
+ "updated": "2026-11-30T11:22:21Z",
  "items": [
+  {
+   "id": "u:3368f56fa6f7a433",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The proof too big to read. ~ Kevin Hartnett. https://youtu.be/IRJDwtAreB4 #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705067164361593",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T11:06:31Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "The proof too big to read. ~ Kevin Hartnett. https://youtu.be/IRJDwtAreB4 #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "A shared video link to Kevin Hartnett's piece about a proof too big to read, tagged with Lean and AI for mathematics.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:91a957ba6d70a3ff",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "WTF is Lean? A step-by-step first proof. ~ Mihai Nica. https://youtu.be/05H239jZD8E #LeanProver #LeanLang #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705047848543892",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T11:01:36Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "WTF is Lean? A step-by-step first proof. ~ Mihai Nica. https://youtu.be/05H239jZD8E #LeanProver #LeanLang #ITP #Math",
+   "summary": "A shared video by Mihai Nica walking through a first Lean proof step by step, tagged with Lean and ITP.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:162f8ada9c8b8205",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705028822051397",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T10:56:46Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research. https://github.com/lefttosolve2/open-math-agents #LeanProver #LeanLang #ITP #AI4Math",
+   "summary": "A collaborative registry of open mathematical problems and AI-solved problems for multi-agent research, tagged with Lean and ITP topics.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:633f57daa51dca0a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Qedium: Browser-native Lean 4 IDE. https://criticalthinking.de5.net #LeanProver #LeanLang #ITP",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705012082667557",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T10:52:30Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "Qedium: Browser-native Lean 4 IDE. https://criticalthinking.de5.net #LeanProver #LeanLang #ITP",
+   "summary": "Qedium is a browser-native IDE for Lean 4, announced on Mastodon with a link to the project site.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:828043bf40df6b00",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "\"Deterministic\" informalizer",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/.22Deterministic.22.20informalizer/near/644695316",
+   "authors": [
+    "Stefan Zetzsche"
+   ],
+   "published": "2026-11-30T10:28:16Z",
+   "fetched": "2026-11-30T11:22:21Z",
+   "source_text": "The last few days I've been experimenting with building a \"deterministic\" informalizer for Lean proofs, i.e. one that uses no LLM at translation time. Here's its output on recent Lean proofs of the Riemann Hypothesis, VP ≠ VNP and the matrix multiplication exponent being 9/4. Still a bit rough around the edges, but it gives you an idea of where this could go: https://informalized.stefanzetzsche.com/",
+   "summary": "Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs.",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:f5482e9c18f67da1",
    "type": "social",
@@ -5297,92 +5382,6 @@
    "fetched": "2026-11-24T04:23:37Z",
    "source_text": "Both families are proved for every n and checked in Isabelle/HOL; the two smallest pairs are also checked in Lean 4. Note (English and Spanish), with the programs of the search: https://doi.org/10.5281/zenodo.23656979 Blueprint, with every statement and its dependencies, the formal proofs opening…",
    "summary": "Two families of results proved for every n in Isabelle/HOL, with the smallest pairs also checked in Lean 4, plus a blueprint.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.34723",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Connecting Quantum Proof Systems and Hoare Logic",
-   "url": "https://arxiv.org/abs/2610.34723",
-   "authors": [
-    "Liyi Li",
-    "Zoukarneini Difaizi Tagba",
-    "Alex Potanin"
-   ],
-   "published": "2026-10-26T02:20:45Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Verifying quantum programs today requires specialized proof systems built on interactive theorem provers such as Rocq, Lean, Isabelle, or Why3, and even modest quantum algorithms cost substantial human effort to verify. Because quantum programs cannot be effectively checked by runtime testing, formal verification is the only viable path to correctness, making the cost of these bespoke systems the chief barrier to scalable quantum software assurance. We show that verifying a quantum program should be no harder than verifying a classical array program, a paradigm commonly used in parallel…",
-   "summary": "Proposes verifying quantum programs with Hoare-style array program reasoning instead of bespoke proof systems built on Rocq, Lean, Isabelle or Why3.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:c43bf589360c3c1a",
-   "type": "blog",
-   "source": "Lawrence Paulson, Machine Logic",
-   "source_id": "paulson-blog",
-   "title": "A Summer with Claude and relative arbitrage, by Dmitriy Traytel",
-   "url": "https://lawrencecpaulson.github.io//2026/10/26/Relative_arbitrage.html",
-   "authors": [],
-   "published": "2026-10-26T00:00:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "In our Renaissance Philanthropy-funded project Copilots for Isabelle, we develop methods and tools that allow AI agents to conveniently interface with Isabelle. One major outcome of the project so far is Kevin Kappelmann’s PIDE MCP component1, which presents AI agents with a live view of Isabelle much like we human users have it through Isabelle/jEdit. I am trying to keep Claude entertained through ((semi-)auto-)formalization case studies using this tool; this was also the goal for my summer vacation (with a week of FLoC in the middle) where I was looking for a larger project on which Claude…",
-   "summary": "Traytel on using Claude with Isabelle through a PIDE MCP component for (semi-)automatic formalization case studies.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:6c31240bd09b10ee",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "The Irrationality of ζ(5)",
-   "url": "https://isa-afp.org/entries/Zeta_5_Irrational.html",
-   "authors": [],
-   "published": "2026-10-26T00:00:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The Irrationality of ζ(5) in the AFP",
-   "summary": "Archive of Formal Proofs entry on the irrationality of zeta(5).",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.34548",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "Inductive Grounded Arithmetic: Goodstein, the Hydra, and $Γ_0$",
-   "url": "https://arxiv.org/abs/2610.34548",
-   "authors": [
-    "Bryan Ford"
-   ],
-   "published": "2026-10-25T20:17:08Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "What does a recursive definition mean in a grounded logic, where a sentence is true only if a terminating process makes it so? This paper takes Kripke's answer for truth, the least fixed point, as a rule. Reflective Grounded Arithmetic (RGA) writes any recursive definition as one self-referential term; Inductive Grounded Arithmetic (IGA) adds the elimination rule for every positive one, making each an inductive definition. IGA is omega-sound and proof-grounded: sound and complete for a semantics whose certificates are its own proofs. IGA proves Goodstein's theorem, the Kirby-Paris hydra game…",
-   "summary": "Extends Inductive Grounded Arithmetic with inductive definitions, proving Goodstein's theorem and the Kirby-Paris hydra game in a grounded logic.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.34490",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "source_id": "arxiv-api",
-   "title": "Efficient Proof Generation for Lean Statements with Multiple Candidate Answers",
-   "url": "https://arxiv.org/abs/2610.34490",
-   "authors": [
-    "Pengzhen Lin",
-    "Ke Zhang",
-    "Maziar Raissi",
-    "Zhouxing Shi"
-   ],
-   "published": "2026-10-25T18:32:39Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "In formal systems such as Lean 4, efficiently finding answers to mathematical problems and generating verifiable proofs is an important task in automated mathematical reasoning. In the traditional way where an upstream solver provides multiple candidate answers, the common workflow requires searching for proofs for each candidate separately, incurring redundant computational cost. To this end, we propose a joint proof framework that integrates candidate answer selection, answer supplementation, and formal proof generation into a unified reasoning process. At its core is a trained prover that…",
-   "summary": "A joint proof framework that selects candidate answers, supplements answers and generates formal Lean 4 proofs in one reasoning process.",
    "score": 3,
    "relevant": true
   }
