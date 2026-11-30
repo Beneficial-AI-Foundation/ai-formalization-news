@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:d30aa515f1d3a186",
+   "lean",
+   "Lean Zulip announcements",
+   "Zarankiewicz z(m,n;3,3) bounds in pure Lean 4.36.0",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zarankiewicz.20z.28m.2Cn.3B3.2C3.29.20bounds.20in.20pure.20Lean.204.2E36.2E0/near/644833481",
+   "2026-11-30T18:24:41Z",
+   "Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values.",
+   "Carlos David Montilva",
+   "lean-zulip"
+  ],
+  [
    "u:3368f56fa6f7a433",
    "social",
    "#leanprover on Mathstodon",

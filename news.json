@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-11-30T17:21:26Z",
+ "updated": "2026-11-30T18:26:08Z",
  "items": [
+  {
+   "id": "u:d30aa515f1d3a186",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Zarankiewicz z(m,n;3,3) bounds in pure Lean 4.36.0",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zarankiewicz.20z.28m.2Cn.3B3.2C3.29.20bounds.20in.20pure.20Lean.204.2E36.2E0/near/644833481",
+   "authors": [
+    "Carlos David Montilva"
+   ],
+   "published": "2026-11-30T18:24:41Z",
+   "fetched": "2026-11-30T18:26:08Z",
+   "source_text": "Hi everyone, I would like to share a self-contained **pure Lean 4.36.0** formalization (zero Mathlib, zero `sorry`, zero `native_decide`, CI green with `lake build` + `leanchecker` + 52 `#print axioms` checks) of upper and lower bounds for the Zarankiewicz problem $$z(m, n; 3, 3)$$ across the 22-cell frontier $$12 \\le m \\le 16$$, $$17 \\le n \\le 23$$: - **Repository:** https://github.com/carlosmtravis182-sketch/zarankiewicz-extremal-lean4 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.24692101 **Summary of results (as of Nov 30, 2026):** - **14 self-contained kernel-verified upper bounds**…",
+   "summary": "Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:3368f56fa6f7a433",
    "type": "social",
@@ -5364,24 +5381,6 @@
    "fetched": "2026-11-24T06:31:20Z",
    "source_text": "Verifying Signal's security at the machine-code level (GitHub repository, created 26 Oct 2026).",
    "summary": "DeepMind repository verifying Signal's security at the machine-code level.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.35596",
-   "type": "paper",
-   "source": "arXiv stat.CO",
-   "source_id": "arxiv-api",
-   "title": "KAPPA: Checking the Proofs in Statistics Papers with Lean 4 and Language Model Agents",
-   "url": "https://arxiv.org/abs/2610.35596",
-   "authors": [
-    "Zihua She",
-    "Xiao Wang"
-   ],
-   "published": "2026-10-26T15:22:15Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Papers in statistical theory rest on long proofs that few readers check line by line. We present KAPPA (Kit of Agents for Proof-checking Papers with a proof Assistant), open-source software that organizes language model agents, run by Claude Code, to translate the proofs of a LaTeX paper into the proof assistant Lean 4 with its library Mathlib and check them there, result by result. Each numbered result receives one of four verdicts: verified unconditionally; verified conditionally, with every cited or unproved input stated as a named hypothesis; issue recorded, with its place in the paper…",
-   "summary": "KAPPA is open-source software that uses language model agents to translate statistics paper proofs into Lean 4 with Mathlib and check them result by result.",
    "score": 4,
    "relevant": true
   }
