@@ -112,6 +112,50 @@
    "mathstodon-formalverification"
   ],
   [
+   "arxiv:2611.37927",
+   "paper",
+   "arXiv cs.PL",
+   "Formalizing a Syntax-Directed Graph Rewriting Language in Rocq",
+   "https://arxiv.org/abs/2611.37927",
+   "2026-11-27T18:55:52Z",
+   "Formalizes the syntax and semantics of the LMNtal graph rewriting language in the Rocq proof assistant.",
+   "Naoki Yamamoto, Kazunori Ueda",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.37742",
+   "paper",
+   "arXiv cs.LO",
+   "ProofVMM: A Maturity Model for Auditing Lean Proofs",
+   "https://arxiv.org/abs/2611.37742",
+   "2026-11-27T16:52:07Z",
+   "ProofVMM, a five-tier maturity model for auditing whether Lean proofs match their intended source claims.",
+   "Gustas Mickus, Linas Petkevicius",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.37697",
+   "paper",
+   "arXiv cs.LO",
+   "LeanSafeHRC: Verified Executable Runtime Safety Monitoring for Human-Robot Collaboration",
+   "https://arxiv.org/abs/2611.37697",
+   "2026-11-27T16:21:19Z",
+   "LeanSafeHRC, a Lean 4 framework with machine-checked proofs of policy soundness for runtime safety monitoring in human-robot collaboration.",
+   "Adnan Rashid",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.37651",
+   "paper",
+   "arXiv cs.LO",
+   "A Comparative Formal Verification Framework for General-Purpose CPU Scheduling in Rocq",
+   "https://arxiv.org/abs/2611.37651",
+   "2026-11-27T15:53:41Z",
+   "Formalizes six general-purpose CPU scheduler policies in Rocq with machine-checked proofs of correctness.",
+   "Arooj Fatima, Saad Saghir Minhas, Adnan Rashid",
+   "arxiv-api"
+  ],
+  [
    "u:e20b8c05499c1f61",
    "news",
    "Hacker News (200+ points)",
@@ -121,6 +165,28 @@
    "Daniel J. Bernstein's page on false computer-checked proofs, linked from a Hacker News discussion with 202 points and 79 comments.",
    "_tk_",
    "hackernews-top"
+  ],
+  [
+   "arxiv:2611.37492",
+   "paper",
+   "arXiv cs.LO",
+   "Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alpöge Lean Archive for the Riemann Hypothesis",
+   "https://arxiv.org/abs/2611.37492",
+   "2026-11-27T14:06:22Z",
+   "Independent build and dependency audit of the Alpöge Lean 4 archive for the Riemann Hypothesis, examining a trivially true predicate.",
+   "Eryk Schiller",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.37395",
+   "paper",
+   "arXiv cs.SE",
+   "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
+   "https://arxiv.org/abs/2611.37395",
+   "2026-11-27T13:00:28Z",
+   "AutoSpec is a Rust-to-Lean toolchain and 159-case benchmark for coding agents proving specifications of program implementations.",
+   "Guchan Li, Hongning Wang",
+   "arxiv-api"
   ],
   [
    "u:7aa9aa5a892f67f7",
@@ -178,6 +244,28 @@
    "mathstodon-leanprover"
   ],
   [
+   "arxiv:2611.37210",
+   "paper",
+   "arXiv cs.LO",
+   "Composing SAT and Algebraic Certificates in Lean for End-to-End Circuit Verification",
+   "https://arxiv.org/abs/2611.37210",
+   "2026-11-27T10:30:02Z",
+   "Composes SAT (LRAT) and algebraic (PAC) certificates in Lean for end-to-end verification of multiplier circuits.",
+   "Daniela Kaufmann, Pedro Saccomani",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.37167",
+   "paper",
+   "arXiv cs.AI",
+   "\"Not Used Elsewhere\" Is Not \"Unused\" in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index, Based on Eduinformatics",
+   "https://arxiv.org/abs/2611.37167",
+   "2026-11-27T10:04:25Z",
+   "Analyses unused declarations in a Lean 4 formalization of the Riemann Hypothesis using a reverse-lookup index of compiled files.",
+   "Kunihiko Takamatsu, Katsuhiko Murakami, Sayaka Matsumoto, Tomohiro Akiyama, Shimpei Matsumoto",
+   "arxiv-api"
+  ],
+  [
    "u:434b175e0c1fc34e",
    "social",
    "#leanprover on Mathstodon",
@@ -187,6 +275,17 @@
    "Post promoting a talk by Leonardo de Moura on Lean for machine-checked mathematics, software and AI, with a video link.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover"
+  ],
+  [
+   "arxiv:2611.36985",
+   "paper",
+   "arXiv cs.AI",
+   "Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback",
+   "https://arxiv.org/abs/2611.36985",
+   "2026-11-27T06:47:39Z",
+   "Entry to the Lean Refactor Arena that uses a frontier model and compiler-measured cost to shorten Lean 4 proofs while keeping them compiling.",
+   "Supreeth Rao, Anirudh Gupta, Ajay Kumar Nair, Manan Tayal",
+   "arxiv-api"
   ],
   [
    "u:46cd86bf0efb5023",
@@ -200,6 +299,17 @@
    "hackernews-top"
   ],
   [
+   "arxiv:2611.36857",
+   "paper",
+   "arXiv cs.AR",
+   "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+   "https://arxiv.org/abs/2611.36857",
+   "2026-11-27T03:52:26Z",
+   "TheoremV, an agentic framework using Lean 4 to prove end-to-end functional equivalence between large-scale RTL designs and reference models.",
+   "Chenrui Cao, Chongxiao Li, Yutong Wu, Hongqin Lyu, Di Huang",
+   "arxiv-api"
+  ],
+  [
    "u:895ee05f2dddba85",
    "news",
    "Hacker News",
@@ -209,6 +319,17 @@
    "A Show HN post presenting an interactive explorer for a 17-million-line Lean proof of the Riemann Hypothesis.",
    "Maicon",
    "hackernews"
+  ],
+  [
+   "arxiv:2611.36474",
+   "paper",
+   "arXiv cs.FL",
+   "A Verified Implementation of the L*-Algorithm in Lean",
+   "https://arxiv.org/abs/2611.36474",
+   "2026-11-26T17:55:42Z",
+   "Implements Angluin's L* automata learning algorithm in Lean 4 and proves its properties directly about the executable code.",
+   "Dominik Mascherbauer, Bernhard K. Aichernig",
+   "arxiv-api"
   ],
   [
    "u:e25551c98e2b4987",
@@ -231,6 +352,17 @@
    "A README edit removing a review note from the vp-vnp row of a formal-math project table.",
    "juliwind",
    "anthropic-formal-math"
+  ],
+  [
+   "arxiv:2611.35799",
+   "paper",
+   "arXiv cs.AI",
+   "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\\mathbb{R}^3$",
+   "https://arxiv.org/abs/2611.35799",
+   "2026-11-26T09:19:52Z",
+   "Agent-driven search for Kochen-Specker sets in R^3 with certificate checkers proven sound in Lean 4, giving a certified lower bound of 25.",
+   "Zhengyu Li, Vijay Ganesh",
+   "arxiv-api"
   ],
   [
    "u:f63b444c28a023e4",
@@ -297,6 +429,17 @@
    "A shorter Lean verification of the generalized Riemann hypothesis (GRH) attributed to Anthropic, linked to a GitHub repository with a Hacker News discussion.",
    "nb-t",
    "hackernews-top"
+  ],
+  [
+   "arxiv:2611.35233",
+   "paper",
+   "arXiv cs.AI",
+   "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+   "https://arxiv.org/abs/2611.35233",
+   "2026-11-25T21:16:39Z",
+   "Uses agentic LLM methods with behavioral modeling and spurious-loop search to construct helper assertions for unbounded formal verification of RTL proofs.",
+   "Zijian Ding, Yunsheng Bai, Ghaith Bany Hamad, Chenhui Deng, Cunxi Yu",
+   "arxiv-api"
   ],
   [
    "u:c31465abe4a576c3",

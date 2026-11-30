@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T19:21:02Z",
+ "updated": "2026-11-30T06:40:53Z",
  "items": [
   {
    "id": "u:2e439887033e7ae8",
@@ -156,6 +156,78 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.37927",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Formalizing a Syntax-Directed Graph Rewriting Language in Rocq",
+   "url": "https://arxiv.org/abs/2611.37927",
+   "authors": [
+    "Naoki Yamamoto",
+    "Kazunori Ueda"
+   ],
+   "published": "2026-11-27T18:55:52Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Graph rewriting has emerged as a computational paradigm for handling dynamically evolving graph structures, which play an increasingly central role in programming and modeling languages. Whereas most graph rewriting formalisms are based on algebraic graph transformation, LMNtal is a text-based graph rewriting language with syntax-directed semantics, making it accessible to programmers and amenable to standard programming-language techniques; however, a formally certified basis for LMNtal has been missing. In this paper, we formalize the syntax and semantics of LMNtal in the Rocq Proof…",
+   "summary": "Formalizes the syntax and semantics of the LMNtal graph rewriting language in the Rocq proof assistant.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.37742",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "ProofVMM: A Maturity Model for Auditing Lean Proofs",
+   "url": "https://arxiv.org/abs/2611.37742",
+   "authors": [
+    "Gustas Mickus",
+    "Linas Petkevicius"
+   ],
+   "published": "2026-11-27T16:52:07Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Interactive theorem provers such as Lean~4 verify whether a proof term inhabits its formal type, yet they do not check whether that type matches the intended source claim or whether auxiliary proofs advance a target theorem. We introduce \\textbf{ProofVMM} (the Proof Verification Maturity Model), a five-tier framework ($L_0$--$L_4$) with four transition gates that separates automated verification status ($L_{\\mathrm{tech}}$) from audited semantic faithfulness ($L_{\\mathrm{cred}}$), defining the \\emph{Compile--Faithfulness Gap} as $Δ= L_{\\mathrm{tech}} - L_{\\mathrm{cred}}$, and that propagates…",
+   "summary": "ProofVMM, a five-tier maturity model for auditing whether Lean proofs match their intended source claims.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.37697",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "LeanSafeHRC: Verified Executable Runtime Safety Monitoring for Human-Robot Collaboration",
+   "url": "https://arxiv.org/abs/2611.37697",
+   "authors": [
+    "Adnan Rashid"
+   ],
+   "published": "2026-11-27T16:21:19Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Runtime safety monitors make safety-critical decisions during human-robot collaboration, yet their decision logic is typically implemented as conventional software and validated primarily through testing and simulation. We present LeanSafeHRC, a modular Lean 4 framework that formalizes runtime monitoring as an executable pipeline from runtime observations and safety configurations to qualitative risk assessment, verified policy evaluation, canonical action selection, and monitor execution. Machine-checked proofs establish policy soundness, deterministic and risk-responsive behaviour…",
+   "summary": "LeanSafeHRC, a Lean 4 framework with machine-checked proofs of policy soundness for runtime safety monitoring in human-robot collaboration.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.37651",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "A Comparative Formal Verification Framework for General-Purpose CPU Scheduling in Rocq",
+   "url": "https://arxiv.org/abs/2611.37651",
+   "authors": [
+    "Arooj Fatima",
+    "Saad Saghir Minhas",
+    "Adnan Rashid"
+   ],
+   "published": "2026-11-27T15:53:41Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "CPU scheduling determines which runnable process receives the processor and directly affects system responsiveness, fairness, and overall performance. Although many scheduling policies have been extensively studied and implemented, their correctness is typically justified through informal reasoning, examples, or simulations rather than machine-checked proofs. Existing formal verification efforts also focus predominantly on real-time scheduling, leaving general-purpose scheduling policies comparatively underexplored. This paper formalizes six general-purpose scheduler policies in Rocq: FIFO…",
+   "summary": "Formalizes six general-purpose CPU scheduler policies in Rocq with machine-checked proofs of correctness.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:e20b8c05499c1f61",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -170,6 +242,41 @@
    "source_text": "Link: https://cr.yp.to/proofs/falseccp.html. Discussed on Hacker News: 202 points, 79 comments. https://news.ycombinator.com/item?id=50667989",
    "summary": "Daniel J. Bernstein's page on false computer-checked proofs, linked from a Hacker News discussion with 202 points and 79 comments.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.37492",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alpöge Lean Archive for the Riemann Hypothesis",
+   "url": "https://arxiv.org/abs/2611.37492",
+   "authors": [
+    "Eryk Schiller"
+   ],
+   "published": "2026-11-27T14:06:22Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "On 20 November 2026 L. Alpöge released a Lean 4 archive of 175,187 source files whose headline theorem has type RiemannHypothesis. A critique by Nielsen argues that the formalization fails because its geometric witnesses are trivial or degenerate and several associated equalities hold by definition. The geometry predicate on the theorem's dependency route is the constant predicate True. We report an independent source build of the archive with its pinned Lean toolchain and the prebuilt Mathlib cache for the pinned commit. The build completed without error. The statement is Mathlib's Riemann…",
+   "summary": "Independent build and dependency audit of the Alpöge Lean 4 archive for the Riemann Hypothesis, examining a trivially true predicate.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.37395",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
+   "url": "https://arxiv.org/abs/2611.37395",
+   "authors": [
+    "Guchan Li",
+    "Hongning Wang"
+   ],
+   "published": "2026-11-27T13:00:28Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Formal verification offers guarantees beyond software testing, but brings significant technical challenges as trade off. We present AutoSpec, a Rust-to-Lean toolchain and benchmark that enables coding agents to prove mathematical specifications of existing program implementations. Our toolchain extends translation-based verification to numerical algorithms, by connecting program computation with Lean's mathematical abstraction. Our benchmark comprises 159 testcases across nine algorithmic domains and, to our knowledge, is the first to decouple implementation from specification proving and…",
+   "summary": "AutoSpec is a Rust-to-Lean toolchain and 159-case benchmark for coding agents proving specifications of program implementations.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -258,6 +365,55 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.37210",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Composing SAT and Algebraic Certificates in Lean for End-to-End Circuit Verification",
+   "url": "https://arxiv.org/abs/2611.37210",
+   "authors": [
+    "Daniela Kaufmann",
+    "Pedro Saccomani"
+   ],
+   "published": "2026-11-27T10:30:02Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "State-of-the-art tools for the verification of multiplier circuits combine computer algebra with SAT solving. AMulet2 replaces a final- stage adder that algebraic reasoning cannot handle efficiently and uses SAT to justify this replacement. TalisMan2 uses SAT to prove guessed linear relations, which serve as additional algebraic axioms. Proof logging increases the trust in both tools. The algebraic part can be certified by a PAC certificate and the SAT part by LRAT refutations. Checking both certificates separately, however, does not establish that the circuit is correct, because no existing…",
+   "summary": "Composes SAT (LRAT) and algebraic (PAC) certificates in Lean for end-to-end verification of multiplier circuits.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.37167",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "\"Not Used Elsewhere\" Is Not \"Unused\" in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index, Based on Eduinformatics",
+   "url": "https://arxiv.org/abs/2611.37167",
+   "authors": [
+    "Kunihiko Takamatsu",
+    "Katsuhiko Murakami",
+    "Sayaka Matsumoto",
+    "Tomohiro Akiyama",
+    "Shimpei Matsumoto",
+    "Katsuyuki Kunida",
+    "Satoshi Takahashi",
+    "Tokuro Matsuo",
+    "Sachio Hirokawa",
+    "Kazuya Tsuruta",
+    "Ryosuke Kozaki",
+    "Shuto Nishida",
+    "Koma Takamatsu",
+    "Ford Lumban Gaol",
+    "Masao Mori"
+   ],
+   "published": "2026-11-27T10:04:25Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "On 20 November 2026 a Lean 4 proof of the Riemann Hypothesis of about 175,000 files was released, and some 200 volunteers began to consolidate and prune it. Deciding that a declaration is unused, and can be deleted, is a reverse lookup: it is only as reliable as the forward links it is built from. From the compiled files of the consolidated branch (commit e497a66) we built a forward and reverse index of all declarations, covering 47,780 of 47,885 modules. Of the 454,574 declarations that no other file uses, 96.5% are used inside their own file, so \"not used elsewhere\" badly overstates…",
+   "summary": "Analyses unused declarations in a Lean 4 formalization of the Riemann Hypothesis using a reverse-lookup index of compiled files.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:434b175e0c1fc34e",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -271,6 +427,26 @@
    "fetched": "2026-11-27T08:25:10Z",
    "source_text": "Lean: Machine-checked mathematics, software, and AI. ~ Leonardo de Moura. https://youtu.be/hhB8X0quC1g #LeanProver #LeanLang #Math #AI",
    "summary": "Post promoting a talk by Leonardo de Moura on Lean for machine-checked mathematics, software and AI, with a video link.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.36985",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback",
+   "url": "https://arxiv.org/abs/2611.36985",
+   "authors": [
+    "Supreeth Rao",
+    "Anirudh Gupta",
+    "Ajay Kumar Nair",
+    "Manan Tayal"
+   ],
+   "published": "2026-11-27T06:47:39Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "We describe our closed-track entry to the Lean Refactor Arena, where Lean 4 proofs must be rewritten to be shorter (fewer tokens) and cheaper to check (fewer heartbeats) while still compiling on every listed toolchain, for at most \\$3 of API spend per problem. We treat the task as a search against an exact, compiler-defined cost. A frontier model (gpt-6.1-sol) proposes proofs. A Lean metaprogram inserted into the target file measures each candidate as the competition does, at the cost of elaborating one declaration, and the best candidate so far is replaced only by one with a strictly higher…",
+   "summary": "Entry to the Lean Refactor Arena that uses a frontier model and compiler-measured cost to shorten Lean 4 proofs while keeping them compiling.",
    "score": 3,
    "relevant": true
   },
@@ -292,6 +468,36 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.36857",
+   "type": "paper",
+   "source": "arXiv cs.AR",
+   "source_id": "arxiv-api",
+   "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+   "url": "https://arxiv.org/abs/2611.36857",
+   "authors": [
+    "Chenrui Cao",
+    "Chongxiao Li",
+    "Yutong Wu",
+    "Hongqin Lyu",
+    "Di Huang",
+    "Chuanhao Wang",
+    "Lei Zhang",
+    "Chao Wang",
+    "Tian Zhi",
+    "Rui Zhang",
+    "Zidong Du",
+    "Qi Guo",
+    "Xing Hu",
+    "Yunji Chen"
+   ],
+   "published": "2026-11-27T03:52:26Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specs has become a key bottleneck. We present TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models. TheoremV bridges two gaps: the abstraction gap between cycle-accurate RTL and high-level reference models, and the representation gap between RTL and proof languages. For the abstraction gap, TheoremV introduces Speculated IRs…",
+   "summary": "TheoremV, an agentic framework using Lean 4 to prove end-to-end functional equivalence between large-scale RTL designs and reference models.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:895ee05f2dddba85",
    "type": "news",
    "source": "Hacker News",
@@ -306,6 +512,24 @@
    "source_text": "Link: https://maic.me/alpoge/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50659404",
    "summary": "A Show HN post presenting an interactive explorer for a 17-million-line Lean proof of the Riemann Hypothesis.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.36474",
+   "type": "paper",
+   "source": "arXiv cs.FL",
+   "source_id": "arxiv-api",
+   "title": "A Verified Implementation of the L*-Algorithm in Lean",
+   "url": "https://arxiv.org/abs/2611.36474",
+   "authors": [
+    "Dominik Mascherbauer",
+    "Bernhard K. Aichernig"
+   ],
+   "published": "2026-11-26T17:55:42Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Angluin's L*-algorithm learns the minimal deterministic finite automaton (DFA) of an unknown regular language from membership and equivalence queries to a teacher. It underpins active automata learning, yet its correctness guarantees have so far rested on pen-and-paper proofs, separate from the implementations in use. We close this gap for L* using Lean 4, which is both a functional programming language and an interactive theorem prover: we implement L* in the Minimally Adequate Teacher framework and prove its properties directly about the executable code. We establish two results: (1)…",
+   "summary": "Implements Angluin's L* automata learning algorithm in Lean 4 and proves its properties directly about the executable code.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -340,6 +564,24 @@
    "source_text": "README: drop review note from vp-vnp row",
    "summary": "A README edit removing a review note from the vp-vnp row of a formal-math project table.",
    "score": 1,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.35799",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\\mathbb{R}^3$",
+   "url": "https://arxiv.org/abs/2611.35799",
+   "authors": [
+    "Zhengyu Li",
+    "Vijay Ganesh"
+   ],
+   "published": "2026-11-26T09:19:52Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Can an AI agent find new techniques for a search problem that experts already optimised? Can we trust a \"no\" answer that the agent's own code produced? We introduce SkyLadder, a protocol for agent-driven research on exact search problems. The agent climbs the problem one size at a time. It develops techniques motivated by measured bottlenecks and records both improvements and dead ends. Certification requires complete coverage by certificate checkers that Lean 4 proves sound. We apply SkyLadder to the minimum Kochen-Specker (KS) problem in $\\mathbb{R}^3$, a question from the foundations of…",
+   "summary": "Agent-driven search for Kochen-Specker sets in R^3 with certificate checkers proven sound in Lean 4, giving a certified lower bound of 25.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -442,6 +684,29 @@
    "source_text": "Link: https://github.com/lsernau/grh-lean. Discussed on Hacker News: 224 points, 99 comments. https://news.ycombinator.com/item?id=50648050",
    "summary": "A shorter Lean verification of the generalized Riemann hypothesis (GRH) attributed to Anthropic, linked to a GitHub repository with a Hacker News discussion.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.35233",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+   "url": "https://arxiv.org/abs/2611.35233",
+   "authors": [
+    "Zijian Ding",
+    "Yunsheng Bai",
+    "Ghaith Bany Hamad",
+    "Chenhui Deng",
+    "Cunxi Yu",
+    "Jason Cong",
+    "Brucek Khailany"
+   ],
+   "published": "2026-11-25T21:16:39Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with high depth and dense connectivity. We further…",
+   "summary": "Uses agentic LLM methods with behavioral modeling and spurious-loop search to construct helper assertions for unbounded formal verification of RTL proofs.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -5117,44 +5382,6 @@
    "source_text": "While progress in informal mathematics has come largely from scaling the chain-of-thought and agentic reasoning of frontier language models, formal theorem proving has increasingly relied on human-designed workflows around these models, such as planning, decomposition, and orchestrating specialized provers. This raises a bitter-lesson question: can a simple agentic loop that scales test-time compute match these workflows? The answer matters as formal verification must scale to keep up with frontier models producing research mathematics, yet new workflows rarely settle it, as their gains are…",
    "summary": "Tests whether a simple agentic loop scaling test-time compute can match human-designed workflows for automated theorem proving in formal verification.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:76889b5641555263",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "@modul_ds @mergesort @nesevis #Kani, a model checker for #Rust, has an experimental feature for coverage - it reports how much code you've…",
-   "url": "https://floss.social/@janriemer/117501075532923509",
-   "authors": [
-    "@janriemer@floss.social"
-   ],
-   "published": "2026-10-25T10:28:46Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "@modul_ds @mergesort @nesevis #Kani, a model checker for #Rust, has an experimental feature for coverage - it reports how much code you've covered with your spec and if there are any gaps: https://model-checking.github.io/kani/reference/experimental/coverage.html If a spec fails, it can also…",
-   "summary": "Post on Kani, a Rust model checker, and its experimental coverage feature for reporting spec gaps.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.33860",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Numina Fuse: Interactive Autoformalization in Lean 4",
-   "url": "https://arxiv.org/abs/2610.33860",
-   "authors": [
-    "Justin Asher",
-    "Yichuan Cao",
-    "Ruichen Qiu",
-    "Pietro Pellegrino",
-    "Jia Li"
-   ],
-   "published": "2026-10-24T19:05:32Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Numina Fuse is an agent-native application for formalizing mathematics in Lean 4. Since Lean can compile while not representing its intended informal meaning, and agents now write Lean faster than people can read it, we built Fuse around human supervision of agent work. A user works with an AI orchestrator on a Lean project and supervises it through views of the blueprint, the dependency graph, and the Lean code, while the backend keeps the project's derived state and runs agents for hours without the user present. We describe the development of Fuse throughout 2026, as it moved from a…",
-   "summary": "Numina Fuse is an agent-based application for autoformalizing mathematics in Lean 4, with human supervision of agent work through blueprint and dependency…",
-   "score": 4,
    "relevant": true
   }
  ]

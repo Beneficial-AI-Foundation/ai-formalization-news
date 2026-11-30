@@ -1,7 +1,25 @@
 {
  "version": 1,
- "updated": "2026-11-28T09:21:16Z",
+ "updated": "2026-11-30T06:40:53Z",
  "items": [
+  {
+   "id": "arxiv:2611.37762",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Universality of certifiably 1-Lipschitz ReLU networks",
+   "url": "https://arxiv.org/abs/2611.37762",
+   "authors": [
+    "Alexis Goujon"
+   ],
+   "published": "2026-11-27T17:02:48Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Computing the Lipschitz constant of a neural network is NP-hard and intractable at practical network sizes. Certifiably 1-Lipschitz ReLU networks are therefore typically trained under a tractable layer-wise certificate: every weight matrix is constrained to have norm at most one. Experiments and negative representation results suggested that this sufficient condition is overly restrictive, motivating other activations and architectures under the same layer-wise paradigm to improve performance. Yet none of these is known to be universal for vector-valued maps with Euclidean norms. We prove…",
+   "summary": "Universality of certifiably 1-Lipschitz ReLU networks; a machine-learning result with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
   {
    "id": "u:870f3639fc42e78f",
    "type": "social",
@@ -34,6 +52,77 @@
    "fetched": "2026-11-27T13:21:19Z",
    "source_text": "We are hiring! Tenure-track faculty positions The Max Planck Institutes (MPIs) for Informatics, for Security & Privacy, and for Software Systems invite applications for tenure-track faculty in all areas of computer science. We expect to fill several positions. Deadline: December 1st, 2026 Why should you apply? Faculty enjoy full academic freedom, lead a team of doctoral students and post-docs, and have the opportunity to teach university courses; at the same time, they enjoy ongoing institutional funding in addition to third-party funds, a technical infrastructure unrivaled for an academic…",
    "summary": "Tenure-track faculty openings at Max Planck Institutes for Informatics, Security & Privacy, and Software Systems, with a December 1, 2026 deadline; no…",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2611.37245",
+   "type": "paper",
+   "source": "arXiv cs.FL",
+   "source_id": "arxiv-api",
+   "title": "Approximate Counting for Symbolic Automata",
+   "url": "https://arxiv.org/abs/2611.37245",
+   "authors": [
+    "Kuldeep S. Meel",
+    "Umang Mathur",
+    "Alexis de Colnet"
+   ],
+   "published": "2026-11-27T10:55:35Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Given a nondeterministic finite automaton $\\mathcal{A}$ and a length $n$ in unary, the problem #NFA seeks to compute the number of words of length $n$ accepted by $\\mathcal{A}$. A celebrated result of Arenas, Croquevielle, Jayaram, and Riveros established that #NFA admits a fully polynomial-time randomized approximation scheme (FPRAS). Subsequent works have brought the running time down to $O(n^2m^3\\log(nm)ε^{-2}\\log(1/δ))$ for an NFA with $m$ states over a binary alphabet, with relative error at most $ε$ and failure probability at most $δ$. These running-time bounds concern explicitly…",
+   "summary": "Approximate counting of words accepted by symbolic automata; no formal verification or proof assistant content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2611.36690",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
+   "url": "https://arxiv.org/abs/2611.36690",
+   "authors": [
+    "Simon Hegelich",
+    "Habiba Sarhan",
+    "Morteza Shahrezaye",
+    "Kolja Hegelich",
+    "Ralf Schneider"
+   ],
+   "published": "2026-11-26T22:09:52Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Single-pass decision models evaluate typed readout heads (choice, noul, score) in one O(1) forward pass. We prove and show empirically that training unconditioned heads under proper scoring rules over conflicting goals forces the Bayes-optimal predictor to average across latent priority orders (\\hat{p}^* \\approx 0.50), inducing Trade-Off Paralysis and 0% policy steerability. Moreover, closed-simplex decoding (\\sum_{k=1}^K P(u_k) = 1) forces execution of the lesser evil when every option is destructive. We resolve both failures in bartleby-1.2 (Qwen3-0.6B, 30--33 ms latency) by…",
+   "summary": "Single-pass decision models with typed readout heads and multi-goal trade-offs; no formal verification or proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2611.35250",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?",
+   "url": "https://arxiv.org/abs/2611.35250",
+   "authors": [
+    "Kilian Lieret",
+    "Jeffrey Jian Ma",
+    "Rahul Kindi",
+    "Yuxiang Wei",
+    "Jeremy Ma",
+    "Sten Sootla",
+    "Parth Thakkar",
+    "Chao Beyond Zhou",
+    "Pengcheng Yin",
+    "Rui Hou",
+    "Ofir Press",
+    "John Yang"
+   ],
+   "published": "2026-11-25T21:43:50Z",
+   "fetched": "2026-11-30T06:40:53Z",
+   "source_text": "Most existing software engineering benchmarks evaluate coding agents on concrete, well-specified tasks, commonly by providing a codebase together with a user-reported issue to resolve. However, as users delegate increasingly broad outcomes to coding agents, the natural next step is for agents to determine not only how to perform useful work, but also what useful work needs to be done. An agent entrusted with a repository should be able to decide what is broken, which problems matter, and how to solve them before they are reported. We introduce SWE-sweep, a benchmark for this open-ended…",
+   "summary": "A benchmark for whether coding agents can autonomously find and fix bugs in software repositories.",
    "score": 1,
    "relevant": false,
    "hidden": true

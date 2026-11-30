@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-11-29T19:21:02Z</updated>
+ <updated>2026-11-30T06:40:53Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -118,6 +118,66 @@
   <summary type="text">A Mastodon post pointing to an essay arguing for a mainstream verifiable language such as Ada/SPARK to counter LLM-generated software. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.37927</id>
+  <title>Formalizing a Syntax-Directed Graph Rewriting Language in Rocq</title>
+  <link href="https://arxiv.org/abs/2611.37927" rel="alternate" />
+  <published>2026-11-27T18:55:52Z</published>
+  <updated>2026-11-27T18:55:52Z</updated>
+  <author>
+   <name>Naoki Yamamoto</name>
+  </author>
+  <author>
+   <name>Kazunori Ueda</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Formalizes the syntax and semantics of the LMNtal graph rewriting language in the Rocq proof assistant. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.37742</id>
+  <title>ProofVMM: A Maturity Model for Auditing Lean Proofs</title>
+  <link href="https://arxiv.org/abs/2611.37742" rel="alternate" />
+  <published>2026-11-27T16:52:07Z</published>
+  <updated>2026-11-27T16:52:07Z</updated>
+  <author>
+   <name>Gustas Mickus</name>
+  </author>
+  <author>
+   <name>Linas Petkevicius</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">ProofVMM, a five-tier maturity model for auditing whether Lean proofs match their intended source claims. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.37697</id>
+  <title>LeanSafeHRC: Verified Executable Runtime Safety Monitoring for Human-Robot Collaboration</title>
+  <link href="https://arxiv.org/abs/2611.37697" rel="alternate" />
+  <published>2026-11-27T16:21:19Z</published>
+  <updated>2026-11-27T16:21:19Z</updated>
+  <author>
+   <name>Adnan Rashid</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">LeanSafeHRC, a Lean 4 framework with machine-checked proofs of policy soundness for runtime safety monitoring in human-robot collaboration. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.37651</id>
+  <title>A Comparative Formal Verification Framework for General-Purpose CPU Scheduling in Rocq</title>
+  <link href="https://arxiv.org/abs/2611.37651" rel="alternate" />
+  <published>2026-11-27T15:53:41Z</published>
+  <updated>2026-11-27T15:53:41Z</updated>
+  <author>
+   <name>Arooj Fatima</name>
+  </author>
+  <author>
+   <name>Saad Saghir Minhas</name>
+  </author>
+  <author>
+   <name>Adnan Rashid</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Formalizes six general-purpose CPU scheduler policies in Rocq with machine-checked proofs of correctness. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://cr.yp.to/proofs/falseccp.html</id>
   <title>False computer-checked proofs</title>
   <link href="https://cr.yp.to/proofs/falseccp.html" rel="alternate" />
@@ -128,6 +188,33 @@
   </author>
   <category term="news" />
   <summary type="text">Daniel J. Bernstein's page on false computer-checked proofs, linked from a Hacker News discussion with 202 points and 79 comments. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.37492</id>
+  <title>Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alpöge Lean Archive for the Riemann Hypothesis</title>
+  <link href="https://arxiv.org/abs/2611.37492" rel="alternate" />
+  <published>2026-11-27T14:06:22Z</published>
+  <updated>2026-11-27T14:06:22Z</updated>
+  <author>
+   <name>Eryk Schiller</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Independent build and dependency audit of the Alpöge Lean 4 archive for the Riemann Hypothesis, examining a trivially true predicate. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.37395</id>
+  <title>AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving</title>
+  <link href="https://arxiv.org/abs/2611.37395" rel="alternate" />
+  <published>2026-11-27T13:00:28Z</published>
+  <updated>2026-11-27T13:00:28Z</updated>
+  <author>
+   <name>Guchan Li</name>
+  </author>
+  <author>
+   <name>Hongning Wang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">AutoSpec is a Rust-to-Lean toolchain and 159-case benchmark for coding agents proving specifications of program implementations. (arXiv cs.SE)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117688226601697288</id>
@@ -190,6 +277,45 @@
   <summary type="text">Jin-Cheng Guu's paper formalizing the Moonshine conjecture in Lean. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.37210</id>
+  <title>Composing SAT and Algebraic Certificates in Lean for End-to-End Circuit Verification</title>
+  <link href="https://arxiv.org/abs/2611.37210" rel="alternate" />
+  <published>2026-11-27T10:30:02Z</published>
+  <updated>2026-11-27T10:30:02Z</updated>
+  <author>
+   <name>Daniela Kaufmann</name>
+  </author>
+  <author>
+   <name>Pedro Saccomani</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Composes SAT (LRAT) and algebraic (PAC) certificates in Lean for end-to-end verification of multiplier circuits. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.37167</id>
+  <title>"Not Used Elsewhere" Is Not "Unused" in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index, Based on Eduinformatics</title>
+  <link href="https://arxiv.org/abs/2611.37167" rel="alternate" />
+  <published>2026-11-27T10:04:25Z</published>
+  <updated>2026-11-27T10:04:25Z</updated>
+  <author>
+   <name>Kunihiko Takamatsu</name>
+  </author>
+  <author>
+   <name>Katsuhiko Murakami</name>
+  </author>
+  <author>
+   <name>Sayaka Matsumoto</name>
+  </author>
+  <author>
+   <name>Tomohiro Akiyama</name>
+  </author>
+  <author>
+   <name>Shimpei Matsumoto</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Analyses unused declarations in a Lean 4 formalization of the Riemann Hypothesis using a reverse-lookup index of compiled files. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117687389159672737</id>
   <title>Lean: Machine-checked mathematics, software, and AI. ~ Leonardo de Moura. https://youtu.be/hhB8X0quC1g #LeanProver #LeanLang #Math #AI</title>
   <link href="https://mathstodon.xyz/@Jose_A_Alonso/117687389159672737" rel="alternate" />
@@ -200,6 +326,27 @@
   </author>
   <category term="social" />
   <summary type="text">Post promoting a talk by Leonardo de Moura on Lean for machine-checked mathematics, software and AI, with a video link. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.36985</id>
+  <title>Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback</title>
+  <link href="https://arxiv.org/abs/2611.36985" rel="alternate" />
+  <published>2026-11-27T06:47:39Z</published>
+  <updated>2026-11-27T06:47:39Z</updated>
+  <author>
+   <name>Supreeth Rao</name>
+  </author>
+  <author>
+   <name>Anirudh Gupta</name>
+  </author>
+  <author>
+   <name>Ajay Kumar Nair</name>
+  </author>
+  <author>
+   <name>Manan Tayal</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Entry to the Lean Refactor Arena that uses a frontier model and compiler-measured cost to shorten Lean 4 proofs while keeping them compiling. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://blainehansen.me/post/mainstream-verifiable-language</id>
@@ -214,6 +361,30 @@
   <summary type="text">Blog post arguing for a mainstream programming language that is formally verifiable, discussed on Hacker News with 195 comments. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.36857</id>
+  <title>QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification</title>
+  <link href="https://arxiv.org/abs/2611.36857" rel="alternate" />
+  <published>2026-11-27T03:52:26Z</published>
+  <updated>2026-11-27T03:52:26Z</updated>
+  <author>
+   <name>Chenrui Cao</name>
+  </author>
+  <author>
+   <name>Chongxiao Li</name>
+  </author>
+  <author>
+   <name>Yutong Wu</name>
+  </author>
+  <author>
+   <name>Hongqin Lyu</name>
+  </author>
+  <author>
+   <name>Di Huang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">TheoremV, an agentic framework using Lean 4 to prove end-to-end functional equivalence between large-scale RTL designs and reference models. (arXiv cs.AR)</summary>
+ </entry>
+ <entry>
   <id>https://maic.me/alpoge</id>
   <title>Show HN: Explore the 17M-line Lean proof of the Riemann Hypothesis</title>
   <link href="https://maic.me/alpoge" rel="alternate" />
@@ -224,6 +395,21 @@
   </author>
   <category term="news" />
   <summary type="text">A Show HN post presenting an interactive explorer for a 17-million-line Lean proof of the Riemann Hypothesis. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.36474</id>
+  <title>A Verified Implementation of the L*-Algorithm in Lean</title>
+  <link href="https://arxiv.org/abs/2611.36474" rel="alternate" />
+  <published>2026-11-26T17:55:42Z</published>
+  <updated>2026-11-26T17:55:42Z</updated>
+  <author>
+   <name>Dominik Mascherbauer</name>
+  </author>
+  <author>
+   <name>Bernhard K. Aichernig</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Implements Angluin's L* automata learning algorithm in Lean 4 and proves its properties directly about the executable code. (arXiv cs.FL)</summary>
  </entry>
  <entry>
   <id>https://github.com/anthropics/formal-math/commit/6b92873c997b87a3ed423000d77f03f4bfa5b062</id>
@@ -248,6 +434,21 @@
   </author>
   <category term="lean" />
   <summary type="text">A README edit removing a review note from the vp-vnp row of a formal-math project table. (Anthropic formal-math (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.35799</id>
+  <title>Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\mathbb{R}^3$</title>
+  <link href="https://arxiv.org/abs/2611.35799" rel="alternate" />
+  <published>2026-11-26T09:19:52Z</published>
+  <updated>2026-11-26T09:19:52Z</updated>
+  <author>
+   <name>Zhengyu Li</name>
+  </author>
+  <author>
+   <name>Vijay Ganesh</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Agent-driven search for Kochen-Specker sets in R^3 with certificate checkers proven sound in Lean 4, giving a certified lower bound of 25. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@karlesmarin/117681113451491662</id>
@@ -326,6 +527,30 @@
   </author>
   <category term="news" />
   <summary type="text">A shorter Lean verification of the generalized Riemann hypothesis (GRH) attributed to Anthropic, linked to a GitHub repository with a Hacker News discussion. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.35233</id>
+  <title>From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions</title>
+  <link href="https://arxiv.org/abs/2611.35233" rel="alternate" />
+  <published>2026-11-25T21:16:39Z</published>
+  <updated>2026-11-25T21:16:39Z</updated>
+  <author>
+   <name>Zijian Ding</name>
+  </author>
+  <author>
+   <name>Yunsheng Bai</name>
+  </author>
+  <author>
+   <name>Ghaith Bany Hamad</name>
+  </author>
+  <author>
+   <name>Chenhui Deng</name>
+  </author>
+  <author>
+   <name>Cunxi Yu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Uses agentic LLM methods with behavioral modeling and spurious-loop search to construct helper assertions for unbounded formal verification of RTL proofs. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://scottaaronson.blog/?p=10379</id>
@@ -479,179 +704,5 @@
   </author>
   <category term="lean" />
   <summary type="text">Lean Zulip thread discussing how to manage citations as a graph linked to Lean formalizations, including crawling citations and matching them to library… (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f</id>
-  <title>Add November 24 mathematics manuscripts and Lean formalizations</title>
-  <link href="https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f" rel="alternate" />
-  <published>2026-11-25T00:04:41Z</published>
-  <updated>2026-11-25T00:04:41Z</updated>
-  <author>
-   <name>dr-openai</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A GitHub commit adding November 24 mathematics manuscripts together with their Lean formalizations. (OpenAI math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20nonconstructive.20axioms.20in.20Alp.C3.B6ge.27s.20proof/near/643404362</id>
-  <title>RH: nonconstructive axioms in Alpöge's proof</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20nonconstructive.20axioms.20in.20Alp.C3.B6ge.27s.20proof/near/643404362" rel="alternate" />
-  <published>2026-11-24T22:13:24Z</published>
-  <updated>2026-11-24T22:13:24Z</updated>
-  <author>
-   <name>Ian Shillito</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Lean Zulip thread asks which non-constructive principles, such as the axiom of choice, are used in the Lean proof of GRH in Alpöge's work. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://infosec.exchange/@david_chisnall/117671879185759191</id>
-  <title>June Rousseau has written an excellent blog post about her formal verification work on the CHERIoT switcher. The switcher is the core of…</title>
-  <link href="https://infosec.exchange/@david_chisnall/117671879185759191" rel="alternate" />
-  <published>2026-11-24T14:26:23Z</published>
-  <updated>2026-11-24T14:26:23Z</updated>
-  <author>
-   <name>@david_chisnall@infosec.exchange</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Mastodon post pointing to a blog post by June Rousseau on her formal verification work on the CHERIoT switcher, the core of its trusted computing base. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117670863586977826</id>
-  <title>Interactive theorem proving in Lean. ~ Florent Schaffhauser. https://matematiflo.github.io/LeanCompactCourse2026/ #LeanProver #LeanLang…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117670863586977826" rel="alternate" />
-  <published>2026-11-24T10:08:06Z</published>
-  <updated>2026-11-24T10:08:06Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Florent Schaffhauser's compact course on interactive theorem proving in Lean, published as a 2026 online course page. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117670781209510693</id>
-  <title>Does P = NP? (A coordinated AI agent fleet is attacking the most famous open problem in computer science, live). https://pequalnp.com…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117670781209510693" rel="alternate" />
-  <published>2026-11-24T09:47:09Z</published>
-  <updated>2026-11-24T09:47:09Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post announcing a site where a coordinated AI agent fleet attacks whether P = NP, tagged for AI for math and Lean. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.32123</id>
-  <title>Verifying Type Soundness for Nontransitive Information Flow Security</title>
-  <link href="https://arxiv.org/abs/2611.32123" rel="alternate" />
-  <published>2026-11-24T07:40:10Z</published>
-  <updated>2026-11-24T07:40:10Z</updated>
-  <author>
-   <name>Chenyi Zhang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A machine-checked soundness proof in Dafny of a type system for nontransitive noninterference information flow security. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf</id>
-  <title>Anthropic proved VP \neq NVP for every field [pdf]</title>
-  <link href="https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf" rel="alternate" />
-  <published>2026-11-24T05:55:21Z</published>
-  <updated>2026-11-24T05:55:21Z</updated>
-  <author>
-   <name>mhabera</name>
-  </author>
-  <category term="news" />
-  <summary type="text">A linked Anthropic formal-math repository contains a PDF claiming a proof that VP is not equal to VNP over every field, discussed on Hacker News. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.31811</id>
-  <title>How Far Apart Are Two Proofs? Measuring Proof Dissimilarity in a Proof Kernel and in Lean/Mathlib</title>
-  <link href="https://arxiv.org/abs/2611.31811" rel="alternate" />
-  <published>2026-11-24T02:02:33Z</published>
-  <updated>2026-11-24T02:02:33Z</updated>
-  <author>
-   <name>Nikolaos Nikolaou</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Measures distances between proofs in a proof kernel and in Lean/Mathlib, motivated by machine-generated mathematical proofs. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://github.com/openai/math/commit/e07100d36b22bcf8bb759f2f1abc7976ba472e47</id>
-  <title>Add VP != VNP manuscript and Lean.</title>
-  <link href="https://github.com/openai/math/commit/e07100d36b22bcf8bb759f2f1abc7976ba472e47" rel="alternate" />
-  <published>2026-11-24T01:20:59Z</published>
-  <updated>2026-11-24T01:20:59Z</updated>
-  <author>
-   <name>dr-openai</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Commit adding a VP != VNP manuscript and Lean files. (OpenAI math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.31762</id>
-  <title>Verified Proof Refactoring with Codex and Qwen</title>
-  <link href="https://arxiv.org/abs/2611.31762" rel="alternate" />
-  <published>2026-11-24T01:06:35Z</published>
-  <updated>2026-11-24T01:06:35Z</updated>
-  <author>
-   <name>Lazar Milikic</name>
-  </author>
-  <author>
-   <name>Gordan Đurić</name>
-  </author>
-  <author>
-   <name>Viktor Kunčak</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Uses a local Qwen model with Codex CLI to refactor Lean 4 proofs while keeping theorem statements and checking across Lean versions. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.31751</id>
-  <title>Density elimination for weakly commutative pseudo-uninorm logic:a correction and an explicit theory-level completeness proof</title>
-  <link href="https://arxiv.org/abs/2611.31751" rel="alternate" />
-  <published>2026-11-24T01:00:06Z</published>
-  <updated>2026-11-24T01:00:06Z</updated>
-  <author>
-   <name>SanMin Wang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Corrects a density-elimination argument for weakly commutative pseudo-uninorm logic and gives an explicit completeness proof. (arXiv math.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.31692</id>
-  <title>Compositional Symbolic Execution à la Carte (Extended Version)</title>
-  <link href="https://arxiv.org/abs/2611.31692" rel="alternate" />
-  <published>2026-11-23T23:27:53Z</published>
-  <updated>2026-11-23T23:27:53Z</updated>
-  <author>
-   <name>Sacha-Élie Ayoun</name>
-  </author>
-  <author>
-   <name>Andreas Lööw</name>
-  </author>
-  <author>
-   <name>Seung Hoon Park</name>
-  </author>
-  <author>
-   <name>Opale Sjöstedt</name>
-  </author>
-  <author>
-   <name>Petar Maksimović</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents compositional symbolic execution tooling built from combinators, with meta-theory mechanised in the Rocq proof assistant. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/VNP.20.21.3D.20VP.20in.20Lean/near/643069715</id>
-  <title>VNP != VP in Lean</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/VNP.20.21.3D.20VP.20in.20Lean/near/643069715" rel="alternate" />
-  <published>2026-11-23T22:28:11Z</published>
-  <updated>2026-11-23T22:28:11Z</updated>
-  <author>
-   <name>Simon DeDeo</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip thread reporting an Anthropic Lean proof that VP != VNP, with a link to the paper. (Lean Zulip discussions)</summary>
  </entry>
 </feed>
