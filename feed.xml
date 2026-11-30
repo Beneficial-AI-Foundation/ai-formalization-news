@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-11-30T06:40:53Z</updated>
+ <updated>2026-11-30T07:27:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -577,6 +577,30 @@
   <summary type="text">A Lean Zulip post presents Paralever, a project to prove that parallel programs such as CUDA code are equivalent to their sequential runs and race-free. (Lean Zulip announcements)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.36564</id>
+  <title>LEAP: Lean as Policy for Verifiable Robot Control</title>
+  <link href="https://arxiv.org/abs/2611.36564" rel="alternate" />
+  <published>2026-11-25T19:00:00Z</published>
+  <updated>2026-11-25T19:00:00Z</updated>
+  <author>
+   <name>Weichen Fan</name>
+  </author>
+  <author>
+   <name>Kairui Hu</name>
+  </author>
+  <author>
+   <name>Haiwen Diao</name>
+  </author>
+  <author>
+   <name>Siyuan Hu</name>
+  </author>
+  <author>
+   <name>Ziyi Wang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">LEAP uses a language-model agent to write the set of feasible robot actions as a Lean 4 action family over a shared library of physical laws, so actions are… (Hugging Face Daily Papers)</summary>
+ </entry>
+ <entry>
   <id>https://s.conao3.com/blog/2026/e4f733</id>
   <title>I checked Clojure's core with Lean and found unreported bugs</title>
   <link href="https://s.conao3.com/blog/2026/e4f733" rel="alternate" />
@@ -692,17 +716,5 @@
   </author>
   <category term="paper" />
   <summary type="text">Merlin-Bench evaluates LLM agents on producing proofs that formal verification tools or humans can independently check, using interactive proof systems. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20managing.20citations/near/643428879</id>
-  <title>RH: managing citations</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20managing.20citations/near/643428879" rel="alternate" />
-  <published>2026-11-25T00:39:29Z</published>
-  <updated>2026-11-25T00:39:29Z</updated>
-  <author>
-   <name>Rohan Arun</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip thread discussing how to manage citations as a graph linked to Lean formalizations, including crawling citations and matching them to library… (Lean Zulip discussions)</summary>
  </entry>
 </feed>

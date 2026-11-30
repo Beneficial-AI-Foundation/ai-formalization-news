@@ -464,6 +464,17 @@
    "lean-zulip"
   ],
   [
+   "arxiv:2611.36564",
+   "paper",
+   "Hugging Face Daily Papers",
+   "LEAP: Lean as Policy for Verifiable Robot Control",
+   "https://arxiv.org/abs/2611.36564",
+   "2026-11-25T19:00:00Z",
+   "LEAP uses a language-model agent to write the set of feasible robot actions as a Lean 4 action family over a shared library of physical laws, so actions are…",
+   "Weichen Fan, Kairui Hu, Haiwen Diao, Siyuan Hu, Ziyi Wang",
+   "hf-daily-papers"
+  ],
+  [
    "u:f13df2f7366e7faa",
    "blog",
    "Hacker News (200+ points)",

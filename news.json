@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T06:40:53Z",
+ "updated": "2026-11-30T07:27:21Z",
  "items": [
   {
    "id": "u:2e439887033e7ae8",
@@ -741,6 +741,29 @@
    "source_text": "Hi all, I would like to share a project I am working on called Paralever, meaning (true) parallel program lean verification. As parallel programs are becoming more prominent for AI workloads, a need to verify correctness that the parallel programs (for example) written in CUDA, torch etc. are in fact equivalent to the sequential run and No Race conditions can occur. Hence, the goal is to prove sequential and parallel programs are equivalent(output wise) i.e. `ParSeqEq`. This project is done under Professor Siddhartha Gadgil, as part of my Semester Project at Indian Institute of Science…",
    "summary": "A Lean Zulip post presents Paralever, a project to prove that parallel programs such as CUDA code are equivalent to their sequential runs and race-free.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.36564",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+   "url": "https://arxiv.org/abs/2611.36564",
+   "authors": [
+    "Weichen Fan",
+    "Kairui Hu",
+    "Haiwen Diao",
+    "Siyuan Hu",
+    "Ziyi Wang",
+    "Ziqi Huang",
+    "Ziwei Liu"
+   ],
+   "published": "2026-11-25T19:00:00Z",
+   "fetched": "2026-11-30T07:27:21Z",
+   "source_text": "19 upvotes on Hugging Face. A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws…",
+   "summary": "LEAP uses a language-model agent to write the set of feasible robot actions as a Lean 4 action family over a shared library of physical laws, so actions are…",
+   "score": 4,
    "relevant": true
   },
   {
@@ -5360,27 +5383,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "We present Unit, a type checker for dependent type theory with a module system in the tradition of Automath and a uniform treatment of definitions. There is no unification, no instance search, no tactics and no unfolding heuristic, so the work of checking can be observed and compared with the informal proof. With Unit we have checked a model of univalent type theory, synthetic algebraic geometry, and synthetic Stone duality with its cohomology, and results in commutative algebra, like finite free resolutions and Zariski Main Theorem. These developments show that a small, uniform system…",
    "summary": "Unit is a type checker for dependent type theory with a module system, used to check developments including univalent type theory models and results in…",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.35962",
-   "type": "paper",
-   "source": "arXiv cs.LG",
-   "source_id": "arxiv-api",
-   "title": "h1: A Taste of the Bitter Lesson in Automated Theorem Proving",
-   "url": "https://arxiv.org/abs/2610.35962",
-   "authors": [
-    "Skander Moalla",
-    "Ahmad Rammal",
-    "Niket Patel",
-    "Remi Munos",
-    "Julia Kempe"
-   ],
-   "published": "2026-10-25T11:07:24Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "While progress in informal mathematics has come largely from scaling the chain-of-thought and agentic reasoning of frontier language models, formal theorem proving has increasingly relied on human-designed workflows around these models, such as planning, decomposition, and orchestrating specialized provers. This raises a bitter-lesson question: can a simple agentic loop that scales test-time compute match these workflows? The answer matters as formal verification must scale to keep up with frontier models producing research mathematics, yet new workflows rarely settle it, as their gains are…",
-   "summary": "Tests whether a simple agentic loop scaling test-time compute can match human-designed workflows for automated theorem proving in formal verification.",
    "score": 3,
    "relevant": true
   }
