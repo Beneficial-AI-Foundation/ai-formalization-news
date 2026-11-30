@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-11-30T11:22:21Z</updated>
+ <updated>2026-11-30T17:21:26Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -68,6 +68,18 @@
   </author>
   <category term="lean" />
   <summary type="text">Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://ioc.exchange/@elykseer/117704785544666895</id>
+  <title>Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml…</title>
+  <link href="https://ioc.exchange/@elykseer/117704785544666895" rel="alternate" />
+  <published>2026-11-30T09:54:54Z</published>
+  <updated>2026-11-30T09:54:54Z</updated>
+  <author>
+   <name>@elykseer@ioc.exchange</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Mastodon post on a blog entry describing an archive logic proved in Rocq, extracted to OCaml, model-checked in TLA+, and used as reference for C++ and Rust… (#rocq on Mathstodon)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117704785107269119</id>
@@ -683,17 +695,5 @@
   </author>
   <category term="paper" />
   <summary type="text">LEAP uses a language-model agent to write the set of feasible robot actions as a Lean 4 action family over a shared library of physical laws, so actions are… (Hugging Face Daily Papers)</summary>
- </entry>
- <entry>
-  <id>https://s.conao3.com/blog/2026/e4f733</id>
-  <title>I checked Clojure's core with Lean and found unreported bugs</title>
-  <link href="https://s.conao3.com/blog/2026/e4f733" rel="alternate" />
-  <published>2026-11-25T14:56:52Z</published>
-  <updated>2026-11-25T14:56:52Z</updated>
-  <author>
-   <name>encyclopedism</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">A blog post reports checking Clojure's core library with Lean and finding previously unreported bugs; a Hacker News discussion is linked. (Hacker News (200+ points))</summary>
  </entry>
 </feed>

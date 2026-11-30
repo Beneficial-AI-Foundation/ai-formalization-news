@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T11:22:21Z",
+ "updated": "2026-11-30T17:21:26Z",
  "items": [
   {
    "id": "u:3368f56fa6f7a433",
@@ -85,6 +85,23 @@
    "source_text": "The last few days I've been experimenting with building a \"deterministic\" informalizer for Lean proofs, i.e. one that uses no LLM at translation time. Here's its output on recent Lean proofs of the Riemann Hypothesis, VP ≠ VNP and the matrix multiplication exponent being 9/4. Still a bit rough around the edges, but it gives you an idea of where this could go: https://informalized.stefanzetzsche.com/",
    "summary": "Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs.",
    "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:ccaec40f84545e43",
+   "type": "social",
+   "source": "#rocq on Mathstodon",
+   "source_id": "mathstodon-rocq",
+   "title": "Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml…",
+   "url": "https://ioc.exchange/@elykseer/117704785544666895",
+   "authors": [
+    "@elykseer@ioc.exchange"
+   ],
+   "published": "2026-11-30T09:54:54Z",
+   "fetched": "2026-11-30T17:21:26Z",
+   "source_text": "Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml, model-checked in #TLAplus, and used as the reference for our C++ and #Rust implementations. What the proofs guarantee What tests still catch How far the…",
+   "summary": "Mastodon post on a blog entry describing an archive logic proved in Rocq, extracted to OCaml, model-checked in TLA+, and used as reference for C++ and Rust…",
+   "score": 3,
    "relevant": true
   },
   {
@@ -5366,23 +5383,6 @@
    "source_text": "Papers in statistical theory rest on long proofs that few readers check line by line. We present KAPPA (Kit of Agents for Proof-checking Papers with a proof Assistant), open-source software that organizes language model agents, run by Claude Code, to translate the proofs of a LaTeX paper into the proof assistant Lean 4 with its library Mathlib and check them there, result by result. Each numbered result receives one of four verdicts: verified unconditionally; verified conditionally, with every cited or unproved input stated as a named hypothesis; issue recorded, with its place in the paper…",
    "summary": "KAPPA is open-source software that uses language model agents to translate statistics paper proofs into Lean 4 with Mathlib and check them result by result.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:c0045f3b65218ae3",
-   "type": "social",
-   "source": "#isabelle on Mathstodon",
-   "source_id": "mathstodon-isabelle",
-   "title": "Both families are proved for every n and checked in Isabelle/HOL; the two smallest pairs are also checked in Lean 4. Note (English and…",
-   "url": "https://mathstodon.xyz/@karlesmarin/117505596738755135",
-   "authors": [
-    "@karlesmarin@mathstodon.xyz"
-   ],
-   "published": "2026-10-26T05:38:34Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Both families are proved for every n and checked in Isabelle/HOL; the two smallest pairs are also checked in Lean 4. Note (English and Spanish), with the programs of the search: https://doi.org/10.5281/zenodo.23656979 Blueprint, with every statement and its dependencies, the formal proofs opening…",
-   "summary": "Two families of results proved for every n in Isabelle/HOL, with the smallest pairs also checked in Lean 4, plus a blueprint.",
-   "score": 3,
    "relevant": true
   }
  ]

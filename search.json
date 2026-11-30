@@ -68,6 +68,17 @@
    "lean-zulip"
   ],
   [
+   "u:ccaec40f84545e43",
+   "social",
+   "#rocq on Mathstodon",
+   "Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml…",
+   "https://ioc.exchange/@elykseer/117704785544666895",
+   "2026-11-30T09:54:54Z",
+   "Mastodon post on a blog entry describing an archive logic proved in Rocq, extracted to OCaml, model-checked in TLA+, and used as reference for C++ and Rust…",
+   "@elykseer@ioc.exchange",
+   "mathstodon-rocq"
+  ],
+  [
    "u:f5482e9c18f67da1",
    "social",
    "#leanprover on Mathstodon",

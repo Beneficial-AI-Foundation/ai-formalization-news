@@ -88,6 +88,23 @@
    "relevant": true
   },
   {
+   "id": "u:ccaec40f84545e43",
+   "type": "social",
+   "source": "#rocq on Mathstodon",
+   "source_id": "mathstodon-rocq",
+   "title": "Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml…",
+   "url": "https://ioc.exchange/@elykseer/117704785544666895",
+   "authors": [
+    "@elykseer@ioc.exchange"
+   ],
+   "published": "2026-11-30T09:54:54Z",
+   "fetched": "2026-11-30T17:21:26Z",
+   "source_text": "Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml, model-checked in #TLAplus, and used as the reference for our C++ and #Rust implementations. What the proofs guarantee What tests still catch How far the…",
+   "summary": "Mastodon post on a blog entry describing an archive logic proved in Rocq, extracted to OCaml, model-checked in TLA+, and used as reference for C++ and Rust…",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:f5482e9c18f67da1",
    "type": "social",
    "source": "#leanprover on Mathstodon",
