@@ -3,6 +3,23 @@
  "month": "2026-11",
  "items": [
   {
+   "id": "u:5141771c6d92367d",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117704351669041394",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T08:04:33Z",
+   "fetched": "2026-11-30T08:28:53Z",
+   "source_text": "Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math #FormalVerification #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #LLMs #Logic #Math #Nqthm #RetoLean4 #Rocq",
+   "summary": "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:2e439887033e7ae8",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",

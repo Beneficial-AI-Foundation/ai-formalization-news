@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-11-30T07:27:21Z",
+ "updated": "2026-11-30T08:28:53Z",
  "items": [
+  {
+   "id": "u:5141771c6d92367d",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117704351669041394",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-30T08:04:33Z",
+   "fetched": "2026-11-30T08:28:53Z",
+   "source_text": "Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math #FormalVerification #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #LLMs #Logic #Math #Nqthm #RetoLean4 #Rocq",
+   "summary": "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:2e439887033e7ae8",
    "type": "lean",
@@ -5366,23 +5383,6 @@
    "fetched": "2026-11-24T06:31:20Z",
    "source_text": "Hello, I recently put together a small project called *lean-qverify*, which grew out of my interest in applying formal methods to verify quantum circuits. I have implemented some initial examples in Lean 4, including Bell and GHZ circuits. I have also created a short workbook documenting these experiments. Here is the [repo](https://github.com/akkeshavan/lean-qverify) Here is the [book](https://github.com/akkeshavan/lean-qverify/blob/main/book/book.pdf) The basic idea is to write a quantum circuit in Qiskit, export it to OpenQASM 3, and have Lean's proof kernel verify it satisfies a formal…",
    "summary": "lean-qverify bridges Qiskit and Lean 4 by checking exported OpenQASM 3 quantum circuits such as Bell and GHZ with proofs.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.34264",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Unit: a type checker for dependent type theory",
-   "url": "https://arxiv.org/abs/2610.34264",
-   "authors": [
-    "Thierry Coquand"
-   ],
-   "published": "2026-10-25T12:50:42Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present Unit, a type checker for dependent type theory with a module system in the tradition of Automath and a uniform treatment of definitions. There is no unification, no instance search, no tactics and no unfolding heuristic, so the work of checking can be observed and compared with the informal proof. With Unit we have checked a model of univalent type theory, synthetic algebraic geometry, and synthetic Stone duality with its cohomology, and results in commutative algebra, like finite free resolutions and Zariski Main Theorem. These developments show that a small, uniform system…",
-   "summary": "Unit is a type checker for dependent type theory with a module system, used to check developments including univalent type theory models and results in…",
    "score": 3,
    "relevant": true
   }
