@@ -1,15 +1,15 @@
 {
  "version": 1,
- "last_run": "2026-11-30T12:28:08Z",
+ "last_run": "2026-11-30T13:23:18Z",
  "duration_seconds": 19.0,
  "counts": {
   "items_in_news": 300,
   "items_in_hidden": 49,
   "archive_total": 359,
   "new_kept": 0,
-  "new_rejected": 0,
+  "new_rejected": 20,
   "new_hidden": 0,
-  "new_dropped": 3
+  "new_dropped": 1
  },
  "sources": [
   {
@@ -45,14 +45,14 @@
    "name": "Lean community blog",
    "type": "lean",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
-   "fetched": 0,
+   "status": "ok",
+   "http_status": 200,
+   "fetched": 1,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "lean4-releases",
@@ -66,7 +66,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "hackernews",
@@ -80,7 +80,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "hackernews-top",
@@ -89,12 +89,12 @@
    "enabled": true,
    "status": "ok",
    "http_status": 200,
-   "fetched": 37,
-   "new": 3,
+   "fetched": 38,
+   "new": 1,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "lean-zulip",
@@ -108,7 +108,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "lean-zulip-discussions",
@@ -122,35 +122,35 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "afp",
    "name": "Archive of Formal Proofs",
    "type": "paper",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
+   "status": "not_modified",
+   "http_status": 304,
    "fetched": 0,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "xena",
    "name": "Xena (Kevin Buzzard)",
    "type": "blog",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
-   "fetched": 0,
+   "status": "ok",
+   "http_status": 200,
+   "fetched": 3,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "lean-fro-bluesky",
@@ -164,21 +164,21 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "rocq-discourse",
    "name": "Rocq Discourse",
    "type": "news",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
-   "fetched": 0,
+   "status": "ok",
+   "http_status": 200,
+   "fetched": 17,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "rocq-changelog",
@@ -213,70 +213,70 @@
    "name": "Quanta Magazine, mathematics",
    "type": "news",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
+   "status": "not_modified",
+   "http_status": 304,
    "fetched": 0,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "quanta-cs",
    "name": "Quanta Magazine, computer science",
    "type": "news",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
+   "status": "not_modified",
+   "http_status": 304,
    "fetched": 0,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "hf-daily-papers",
    "name": "Hugging Face Daily Papers",
    "type": "paper",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
-   "fetched": 0,
-   "new": 0,
+   "status": "ok",
+   "http_status": 200,
+   "fetched": 20,
+   "new": 20,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "tao-blog",
    "name": "Terence Tao, What's new",
    "type": "blog",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
-   "fetched": 0,
+   "status": "ok",
+   "http_status": 200,
+   "fetched": 10,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "paulson-blog",
    "name": "Lawrence Paulson, Machine Logic",
    "type": "blog",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
+   "status": "not_modified",
+   "http_status": 304,
    "fetched": 0,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "mathstodon-leanprover",
@@ -290,7 +290,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "mathstodon-formalverification",
@@ -304,7 +304,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "mathstodon-itp",
@@ -318,7 +318,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "mathstodon-agda",
@@ -332,7 +332,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "mathstodon-rocq",
@@ -346,7 +346,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "mathstodon-isabelle",
@@ -360,7 +360,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "forsyte",
@@ -402,7 +402,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "openai-math",
@@ -416,35 +416,35 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "deepmind-blog",
    "name": "Google DeepMind blog",
    "type": "blog",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
-   "fetched": 0,
+   "status": "ok",
+   "http_status": 200,
+   "fetched": 12,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "openai-news",
    "name": "OpenAI news",
    "type": "blog",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
-   "fetched": 0,
+   "status": "ok",
+   "http_status": 200,
+   "fetched": 87,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T07:27:21Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   },
   {
    "id": "lab-lean-repos",
@@ -458,7 +458,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-11-30T12:28:08Z"
+   "last_fetch": "2026-11-30T13:23:18Z"
   }
  ],
  "errors": [
@@ -472,19 +472,19 @@
   "model": "anthropic/claude-haiku-5.5",
   "route": "openrouter",
   "fallback": true,
-  "input_tokens": 2201,
-  "output_tokens": 243,
+  "input_tokens": 1801,
+  "output_tokens": 85,
   "requests": 1,
-  "items_sent": 3,
-  "judged": 3,
+  "items_sent": 1,
+  "judged": 1,
   "hidden": 0,
-  "dropped": 3,
+  "dropped": 1,
   "kept_trusted": 0,
   "released": 0,
   "refusals": [],
   "errors": [
    "Anthropic failed (BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'requ); this run used OpenRouter instead"
   ],
-  "seconds": 2.7
+  "seconds": 1.4
  }
 }
