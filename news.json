@@ -1,7 +1,75 @@
 {
  "version": 1,
- "updated": "2026-11-30T18:26:08Z",
+ "updated": "2026-11-30T23:21:18Z",
  "items": [
+  {
+   "id": "u:a9b7ffe2fbe75ac9",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Anthropic Papers on Lattice Attacks",
+   "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+   "authors": [
+    "j2kun"
+   ],
+   "published": "2026-11-30T23:02:12Z",
+   "fetched": "2026-11-30T23:21:18Z",
+   "source_text": "Link: https://github.com/anthropics/formal-math/tree/main/lattices. Discussed on Hacker News: 6 points, 1 comments. https://news.ycombinator.com/item?id=50707914",
+   "summary": "Hacker News link to Anthropic's formal-math repository collection of papers on lattice attacks. The text is too thin to confirm formal content.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:008e79103fab3d63",
+   "type": "paper",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "authors": [
+    "Skrillor"
+   ],
+   "published": "2026-11-30T23:00:42Z",
+   "fetched": "2026-11-30T23:21:18Z",
+   "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf. Discussed on Hacker News: 29 points, 4 comments. https://news.ycombinator.com/item?id=50707904",
+   "summary": "Paper on galactic quasi-polynomial quantum algorithms for integral and module lattices, hosted in a formal-math repository. The text is too thin to confirm…",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:04092bee77c6b97e",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "ACPOG, a Lean 4 proof checker for exact model counting",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ACPOG.2C.20a.20Lean.204.20proof.20checker.20for.20exact.20model.20counting/near/644897125",
+   "authors": [
+    "deyvium"
+   ],
+   "published": "2026-11-30T22:44:05Z",
+   "fetched": "2026-11-30T23:21:18Z",
+   "source_text": "Hi everyone, When a SAT solver says a formula has a solution, checking the answer is easy because the solver can just hand you that solution. Model counting is different. If a counter says a formula has 4,194,304 solutions, or reports a weighted sum, you cannot check that number by hand. A quiet bug in the solver can give the wrong answer with no warning at all. Existing verified model counters solve this by certifying decision-DNNF circuits. That works well for many formulas, but those circuits grow exponentially on structured problems like large parity systems or planar matching grids…",
+   "summary": "Announces ACPOG, a Lean 4 proof checker that certifies exact model counts, addressing silent solver bugs in counting.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:14d23998f9e80a28",
+   "type": "lean",
+   "source": "Anthropic formal-math (GitHub)",
+   "source_id": "anthropic-formal-math",
+   "title": "Add lattices: four papers and their Lean formalization",
+   "url": "https://github.com/anthropics/formal-math/commit/44431b0b294e191241f480adc840c811fda1f44e",
+   "authors": [
+    "zygi-anthropic"
+   ],
+   "published": "2026-11-30T20:54:18Z",
+   "fetched": "2026-11-30T23:21:18Z",
+   "source_text": "Add lattices: four papers and their Lean formalization",
+   "summary": "Commit adding four lattice papers and their Lean formalization to the Anthropic formal-math repository.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:d30aa515f1d3a186",
    "type": "lean",
@@ -5312,76 +5380,6 @@
    "source_text": "Software Verification in Lean (SVIL) comes to Stanford University on Saturday, November 7, co-organized by the Beneficial AI Foundation and the Lean FRO. Program and registration: beneficial-ai-foundation.github.io/SVIL2026_Fall/ https://beneficial-ai-foundation.github.io/SVIL2026_Fall/",
    "summary": "Software Verification in Lean (SVIL) at Stanford on November 7, co-organized by Beneficial AI Foundation and Lean FRO.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.36343",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Reasoning about the Genetic Code in Lean",
-   "url": "https://arxiv.org/abs/2610.36343",
-   "authors": [
-    "Colin T. Jones",
-    "Tyler R. Josephson"
-   ],
-   "published": "2026-10-26T22:09:19Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The genetic code exhibits redundancy, meaning that multiple distinct nucleotide sequences can encode the same amino acid sequence, a property mathematically characterized as non-injectivity. While this phenomenon is well studied in molecular biology, its rigorous verification within a computational framework remains limited. In this work, we present a machine-verified model of the central dogma of molecular biology using the Lean 4 interactive theorem prover. We formalize nucleic acid bases and amino acids as inductive types and define transcription and translation as functions mapping DNA…",
-   "summary": "Presents a machine-verified model of the central dogma in Lean 4, formalizing bases, amino acids, transcription and translation to check genetic code…",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:33a98e206eee67d7",
-   "type": "lean",
-   "source": "OpenAI math (GitHub)",
-   "source_id": "openai-math",
-   "title": "Update math/cs papers, formalizations, and verification data",
-   "url": "https://github.com/openai/math/commit/42907c9e999cc00d6abe7a50bfc1023250edd1b9",
-   "authors": [
-    "dr-openai"
-   ],
-   "published": "2026-10-26T20:52:18Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Update math/cs papers, formalizations, and verification data",
-   "summary": "Commit updating math and cs papers, formalizations and verification data.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.36196",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "count-catcher: Lean Theorems from Model Counting Certificates",
-   "url": "https://arxiv.org/abs/2610.36196",
-   "authors": [
-    "Johannes K. Fichte",
-    "Stefan Szeider"
-   ],
-   "published": "2026-10-26T19:34:36Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present count-catcher, a tool that turns a CPOG certificate of a count by the exact model counter d4 into a Lean theorem that a CNF formula defined in Lean has exactly N models over V variables. With an encoding lemma, this theorem becomes a theorem about the number of combinatorial objects. A CPOG certificate consists of a Boolean circuit equivalent to the formula and a proof of equivalence. count-catcher checks in Lean that the formula implies the circuit (forward check) and the circuit implies the formula (reverse check). For the forward check, lrat-catcher streams a refutation through…",
-   "summary": "count-catcher turns CPOG certificates of d4 model counts into Lean theorems stating a CNF formula has exactly N models, with forward and reverse checks.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:e3c2ce0e21a62097",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/code-verification: Verifying Signal's security at the machine-code level",
-   "url": "https://github.com/google-deepmind/code-verification",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-10-26T16:27:08Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Verifying Signal's security at the machine-code level (GitHub repository, created 26 Oct 2026).",
-   "summary": "DeepMind repository verifying Signal's security at the machine-code level.",
-   "score": 4,
    "relevant": true
   }
  ]
