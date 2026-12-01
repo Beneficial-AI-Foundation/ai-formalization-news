@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:dbb72220c0881e79",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117709946361992902",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-01T07:47:22Z",
+   "fetched": "2026-12-01T08:33:11Z",
+   "source_text": "The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org #LeanProver #LeanLang #ITP",
+   "summary": "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:eef77dda27bae294",
    "type": "lean",
    "source": "Lean Zulip announcements",

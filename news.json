@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-01T06:41:27Z",
+ "updated": "2026-12-01T08:33:11Z",
  "items": [
+  {
+   "id": "u:dbb72220c0881e79",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117709946361992902",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-01T07:47:22Z",
+   "fetched": "2026-12-01T08:33:11Z",
+   "source_text": "The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org #LeanProver #LeanLang #ITP",
+   "summary": "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:eef77dda27bae294",
    "type": "lean",
@@ -5396,21 +5413,6 @@
    "source_text": "Order maintenance asks for a data structure that keeps a sequence of elements under insertions and deletions and tells which of two elements comes first. We give an algorithm, assembled from published components, that performs each operation in worst-case constant time, and verify it in Lean 4. The algorithm is a program for a random-access machine deeply embedded in Lean, whose interpreter counts every instruction. We prove that the program answers every query as a simple reference specification does, that each operation takes at most a fixed number of steps, independent of the number of…",
    "summary": "Presents an order maintenance algorithm with worst-case constant-time operations, verified in Lean 4 on a deeply embedded random-access machine model.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:51293388c5d6f617",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "The Abel-Ruffini theorem and the unsolvability of the quintic",
-   "url": "https://isa-afp.org/entries/Unsolvable_Quintic.html",
-   "authors": [],
-   "published": "2026-10-28T00:00:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The Abel-Ruffini theorem and the unsolvability of the quintic in the AFP",
-   "summary": "Archive of Formal Proofs entry on the Abel-Ruffini theorem and the unsolvability of the quintic.",
-   "score": 2,
    "relevant": true
   }
  ]

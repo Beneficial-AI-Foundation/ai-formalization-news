@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:dbb72220c0881e79",
+   "social",
+   "#leanprover on Mathstodon",
+   "The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117709946361992902",
+   "2026-12-01T07:47:22Z",
+   "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
    "u:eef77dda27bae294",
    "lean",
    "Lean Zulip announcements",
