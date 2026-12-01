@@ -1,0 +1,23 @@
+{
+ "version": 1,
+ "month": "2026-12",
+ "items": [
+  {
+   "id": "u:2d1d4af35d80d385",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell & Whitehead. For the first…",
+   "url": "https://mathstodon.xyz/@MDR/117708813468021714",
+   "authors": [
+    "@MDR@mathstodon.xyz"
+   ],
+   "published": "2026-12-01T02:59:15Z",
+   "fetched": "2026-12-01T03:33:36Z",
+   "source_text": "This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell & Whitehead. For the first milestone: look at this cute baby, he's saying hello world #RocqProver #TheoremProving #formalverification #AI4Math #typetheory #PrincipiaMathematica",
+   "summary": "A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone.",
+   "score": 3,
+   "relevant": true
+  }
+ ]
+}

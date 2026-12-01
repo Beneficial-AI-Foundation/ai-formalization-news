@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T00:57:14Z</updated>
+ <updated>2026-12-01T03:33:36Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@MDR/117708813468021714</id>
+  <title>This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell &amp; Whitehead. For the first…</title>
+  <link href="https://mathstodon.xyz/@MDR/117708813468021714" rel="alternate" />
+  <published>2026-12-01T02:59:15Z</published>
+  <updated>2026-12-01T02:59:15Z</updated>
+  <author>
+   <name>@MDR@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://github.com/anthropics/formal-math/tree/main/lattices</id>
   <title>Anthropic Papers on Lattice Attacks</title>
@@ -659,17 +671,5 @@
   </author>
   <category term="social" />
   <summary type="text">A beginner asks whether a GMKtec G3 Pro mini PC with a Core i3 is sufficient for running the Rocq Prover comfortably. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formalizing.20Lifted.20Collatz.20Orbits.20in.20Lean.204/near/643730780</id>
-  <title>Formalizing Lifted Collatz Orbits in Lean 4</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formalizing.20Lifted.20Collatz.20Orbits.20in.20Lean.204/near/643730780" rel="alternate" />
-  <published>2026-11-26T00:31:04Z</published>
-  <updated>2026-11-26T00:31:04Z</updated>
-  <author>
-   <name>Jeff Caldwell</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A Lean 4 and Mathlib formalization of division-free Collatz dynamics, with proofs of reversibility, periodicity, and non-existence of short odd cycles, all… (Lean Zulip announcements)</summary>
  </entry>
 </feed>

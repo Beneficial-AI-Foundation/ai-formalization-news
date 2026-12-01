@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:2d1d4af35d80d385",
+   "social",
+   "#formalverification on Mathstodon",
+   "This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell & Whitehead. For the first…",
+   "https://mathstodon.xyz/@MDR/117708813468021714",
+   "2026-12-01T02:59:15Z",
+   "A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone.",
+   "@MDR@mathstodon.xyz",
+   "mathstodon-formalverification"
+  ],
+  [
    "u:a9b7ffe2fbe75ac9",
    "news",
    "Hacker News",
