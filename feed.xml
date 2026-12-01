@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T19:24:42Z</updated>
+ <updated>2026-12-01T20:28:16Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/LeanEval-solutions</id>
+  <title>AxiomMath/LeanEval-solutions: Some LeanEval problems proved in Lean 4</title>
+  <link href="https://github.com/AxiomMath/LeanEval-solutions" rel="alternate" />
+  <published>2026-12-01T20:28:16Z</published>
+  <updated>2026-12-01T20:28:16Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A GitHub repository of LeanEval problems proved in Lean 4 by AxiomMath. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Quint.20.3C.3E.20Lean.20integration.20via.20Veil/near/645205986</id>
+  <title>Quint &lt;&gt; Lean integration via Veil</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Quint.20.3C.3E.20Lean.20integration.20via.20Veil/near/645205986" rel="alternate" />
+  <published>2026-12-01T20:22:40Z</published>
+  <updated>2026-12-01T20:22:40Z</updated>
+  <author>
+   <name>Gabriela Moreira</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with</id>
   <title>AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4</title>
@@ -674,29 +698,5 @@
   </author>
   <category term="social" />
   <summary type="text">A Catalan-language blog post by Joaquim Puig describing the anatomy of a Lean project. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117688009211453855</id>
-  <title>Countable infinite version of Dilworth’s theorem. ~ Fabián Fernando Serrano Suárez, Thaynara Arielly de Lima, Mauricio Ayala-Rincón…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117688009211453855" rel="alternate" />
-  <published>2026-11-27T10:48:27Z</published>
-  <updated>2026-11-27T10:48:27Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A countable infinite version of Dilworth's theorem, presented as an Isabelle/HOL Archive of Formal Proofs entry. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117687999900104780</id>
-  <title>Mechanizations of Gödel’s incompleteness theorems. ~ Andrea Vestrucci. https://www.researchgate.net/publication/418153755_Mechanizations_of…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117687999900104780" rel="alternate" />
-  <published>2026-11-27T10:46:05Z</published>
-  <updated>2026-11-27T10:46:05Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Andrea Vestrucci's work on machine-checked mechanizations of Gödel's incompleteness theorems in systems such as Nqthm, HOL Light, Rocq and Isabelle/HOL. (#itp on Mathstodon)</summary>
  </entry>
 </feed>

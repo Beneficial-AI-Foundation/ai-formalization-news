@@ -3,6 +3,40 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:ad3a8b3df3f6a3d1",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/LeanEval-solutions: Some LeanEval problems proved in Lean 4",
+   "url": "https://github.com/AxiomMath/LeanEval-solutions",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-01T20:28:16Z",
+   "fetched": "2026-12-01T20:28:16Z",
+   "source_text": "Some LeanEval problems proved in Lean 4 (GitHub repository, created 25 Nov 2026).",
+   "summary": "A GitHub repository of LeanEval problems proved in Lean 4 by AxiomMath.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:4985f82fb8ffa87e",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Quint <> Lean integration via Veil",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Quint.20.3C.3E.20Lean.20integration.20via.20Veil/near/645205986",
+   "authors": [
+    "Gabriela Moreira"
+   ],
+   "published": "2026-12-01T20:22:40Z",
+   "fetched": "2026-12-01T20:28:16Z",
+   "source_text": "Hi all! I work on the [Quint](https://github.com/quint-co/quint) specification language, which is based on TLA+. We were motivated by the Veil project to finally work in an integration with Lean, which we've released last week! [https://quint.sh/posts/quint-and-lean](https://quint.sh/posts/quint-and-lean) The way I see it, this could help with the problem of developers vibeprooving things in Lean without having a clue about what they are proving. Quint is a much simpler language, and developers can normally follow what the spec is saying quite well - both from reading the programming-style…",
+   "summary": "Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:81b204f10d7b2b76",
    "type": "news",
    "source": "Hacker News",

@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-01T19:24:42Z",
+ "updated": "2026-12-01T20:28:16Z",
  "items": [
+  {
+   "id": "u:ad3a8b3df3f6a3d1",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/LeanEval-solutions: Some LeanEval problems proved in Lean 4",
+   "url": "https://github.com/AxiomMath/LeanEval-solutions",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-01T20:28:16Z",
+   "fetched": "2026-12-01T20:28:16Z",
+   "source_text": "Some LeanEval problems proved in Lean 4 (GitHub repository, created 25 Nov 2026).",
+   "summary": "A GitHub repository of LeanEval problems proved in Lean 4 by AxiomMath.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:4985f82fb8ffa87e",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Quint <> Lean integration via Veil",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Quint.20.3C.3E.20Lean.20integration.20via.20Veil/near/645205986",
+   "authors": [
+    "Gabriela Moreira"
+   ],
+   "published": "2026-12-01T20:22:40Z",
+   "fetched": "2026-12-01T20:28:16Z",
+   "source_text": "Hi all! I work on the [Quint](https://github.com/quint-co/quint) specification language, which is based on TLA+. We were motivated by the Veil project to finally work in an integration with Lean, which we've released last week! [https://quint.sh/posts/quint-and-lean](https://quint.sh/posts/quint-and-lean) The way I see it, this could help with the problem of developers vibeprooving things in Lean without having a clue about what they are proving. Quint is a much simpler language, and developers can normally follow what the spec is saying quite well - both from reading the programming-style…",
+   "summary": "Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project.",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:81b204f10d7b2b76",
    "type": "news",
@@ -5391,46 +5425,6 @@
    "source_text": "Type safety for Isabelle/Solidity in the AFP",
    "summary": "Archive of Formal Proofs entry on type safety for Isabelle/Solidity.",
    "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.38687",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Deogen: Automatic Benchmark Generation for Reasoning over Policies",
-   "url": "https://arxiv.org/abs/2610.38687",
-   "authors": [
-    "Sam Kouteili",
-    "William Liang",
-    "Keeran Murray",
-    "Adriana Zhou",
-    "Ramesh Viswanathan",
-    "Scott Shapiro",
-    "Ruzica Piskac"
-   ],
-   "published": "2026-10-28T18:56:59Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Language models are increasingly being deployed in regulated settings, where a model must apply given rules to the facts of a situation to determine a verdict. Benchmarking this capability, known as deontic reasoning, remains a costly and manual process, with existing datasets largely hand-crafted. In this paper, we present DeoGen, a scalable, automatic, and parametrizable benchmark generator for deontic reasoning. By autoformalizing policy rules to first-order logic, we can construct decision trees that capture possible outcome trajectories. Each path down a tree becomes a benchmark entry…",
-   "summary": "Automatically generates deontic reasoning benchmarks by autoformalizing policy rules into first-order logic.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:40a7bdb3b59075e5",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Lean Finder v2: Top-1 Performance + TauCeti Support",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20Finder.20v2.3A.20Top-1.20Performance.20.2B.20TauCeti.20Support/near/635791874",
-   "authors": [
-    "Wuyang"
-   ],
-   "published": "2026-10-28T18:41:20Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Thanks to Yaroslav Kharkov for the benchmarking at https://www.legendre-leaderboard.com/ Lean Finder v2 is now online, outperforming other Mathlib search engines by a large margin: Web Service: https://leanfinder.github.io/ Paper: [arxiv#2610.30843](https://arxiv.org/abs/2610.30843) Two core features: 1. Lean Finder v2 is highly robust to ambiguous math queries. We can disambiguate queries even when they contain just one or two vague tokens. 2. We are the first search engine to support the great [TauCeti project](https://github.com/TauCetiProject/TauCeti) led by Kim Morrison. Lean Finder…",
-   "summary": "Lean Finder v2 Mathlib search engine released with TauCeti support, with an accompanying arXiv paper.",
-   "score": 4,
    "relevant": true
   }
  ]

@@ -13,6 +13,28 @@
  ],
  "rows": [
   [
+   "u:ad3a8b3df3f6a3d1",
+   "paper",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/LeanEval-solutions: Some LeanEval problems proved in Lean 4",
+   "https://github.com/AxiomMath/LeanEval-solutions",
+   "2026-12-01T20:28:16Z",
+   "A GitHub repository of LeanEval problems proved in Lean 4 by AxiomMath.",
+   "AxiomMath",
+   "lab-lean-repos"
+  ],
+  [
+   "u:4985f82fb8ffa87e",
+   "lean",
+   "Lean Zulip announcements",
+   "Quint <> Lean integration via Veil",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Quint.20.3C.3E.20Lean.20integration.20via.20Veil/near/645205986",
+   "2026-12-01T20:22:40Z",
+   "Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project.",
+   "Gabriela Moreira",
+   "lean-zulip"
+  ],
+  [
    "u:81b204f10d7b2b76",
    "news",
    "Hacker News",
