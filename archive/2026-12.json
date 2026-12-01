@@ -37,6 +37,23 @@
    "relevant": true
   },
   {
+   "id": "u:3ebff099730f12cf",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "con-leche-hol, a HOL proof of con-leche's consistency",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-leche-hol.2C.20a.20HOL.20proof.20of.20con-leche.27s.20consistency/near/645191069",
+   "authors": [
+    "Andrew Sutherland"
+   ],
+   "published": "2026-12-01T19:23:37Z",
+   "fetched": "2026-12-01T23:24:11Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 5 people. Over the holiday weekend (Thanksgiving in the US) I had a team of Claude and GPT agents port the consistency proof of con-leche from Lean4 to HOL4, now available at [con-leche-hol](https://github.com/AndrewVSutherland/con-leche-hol). Feedback welcome (especially from anyone with HOL expertise/experience).",
+   "summary": "A team of AI agents ported the Lean 4 consistency proof of con-leche to HOL4, with the HOL version released on GitHub for feedback.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:81b204f10d7b2b76",
    "type": "news",
    "source": "Hacker News",

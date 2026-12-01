@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T20:28:16Z</updated>
+ <updated>2026-12-01T23:24:11Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -32,6 +32,18 @@
   </author>
   <category term="lean" />
   <summary type="text">Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-leche-hol.2C.20a.20HOL.20proof.20of.20con-leche.27s.20consistency/near/645191069</id>
+  <title>con-leche-hol, a HOL proof of con-leche's consistency</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-leche-hol.2C.20a.20HOL.20proof.20of.20con-leche.27s.20consistency/near/645191069" rel="alternate" />
+  <published>2026-12-01T19:23:37Z</published>
+  <updated>2026-12-01T19:23:37Z</updated>
+  <author>
+   <name>Andrew Sutherland</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A team of AI agents ported the Lean 4 consistency proof of con-leche to HOL4, with the HOL version released on GitHub for feedback. (Lean Zulip discussions)</summary>
  </entry>
  <entry>
   <id>https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with</id>
@@ -686,17 +698,5 @@
   </author>
   <category term="social" />
   <summary type="text">Announces an Isabelle/HOL formalization of lexicographic breadth-first search in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117688185032670172</id>
-  <title>Anatomia d’un projecte en Lean. ~ Joaquim Puig. https://web.mat.upc.edu/joaquim.puig/posts/anatomia_dun_projecte_en_lean/ #LeanProver…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117688185032670172" rel="alternate" />
-  <published>2026-11-27T11:33:10Z</published>
-  <updated>2026-11-27T11:33:10Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Catalan-language blog post by Joaquim Puig describing the anatomy of a Lean project. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

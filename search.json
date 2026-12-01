@@ -35,6 +35,17 @@
    "lean-zulip"
   ],
   [
+   "u:3ebff099730f12cf",
+   "lean",
+   "Lean Zulip discussions",
+   "con-leche-hol, a HOL proof of con-leche's consistency",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-leche-hol.2C.20a.20HOL.20proof.20of.20con-leche.27s.20consistency/near/645191069",
+   "2026-12-01T19:23:37Z",
+   "A team of AI agents ported the Lean 4 consistency proof of con-leche to HOL4, with the HOL version released on GitHub for feedback.",
+   "Andrew Sutherland",
+   "lean-zulip-discussions"
+  ],
+  [
    "u:81b204f10d7b2b76",
    "news",
    "Hacker News",
