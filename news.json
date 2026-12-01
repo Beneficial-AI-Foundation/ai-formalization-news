@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-01T08:33:11Z",
+ "updated": "2026-12-01T16:29:31Z",
  "items": [
+  {
+   "id": "u:81b204f10d7b2b76",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with",
+   "authors": [
+    "testiam"
+   ],
+   "published": "2026-12-01T15:55:17Z",
+   "fetched": "2026-12-01T16:29:31Z",
+   "source_text": "Link: https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/. Discussed on Hacker News: 6 points, 0 comments. https://news.ycombinator.com/item?id=50716524",
+   "summary": "A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:dbb72220c0881e79",
    "type": "social",
@@ -5396,23 +5413,6 @@
    "source_text": "Modular tensor categories in Lean 4 (GitHub repository, created 28 Oct 2026).",
    "summary": "Lean 4 library formalizing modular tensor categories.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.38616",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Order Maintenance in Worst-Case Constant Time, Verified",
-   "url": "https://arxiv.org/abs/2610.38616",
-   "authors": [
-    "Denis Firsov"
-   ],
-   "published": "2026-10-28T10:36:36Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Order maintenance asks for a data structure that keeps a sequence of elements under insertions and deletions and tells which of two elements comes first. We give an algorithm, assembled from published components, that performs each operation in worst-case constant time, and verify it in Lean 4. The algorithm is a program for a random-access machine deeply embedded in Lean, whose interpreter counts every instruction. We prove that the program answers every query as a simple reference specification does, that each operation takes at most a fixed number of steps, independent of the number of…",
-   "summary": "Presents an order maintenance algorithm with worst-case constant-time operations, verified in Lean 4 on a deeply embedded random-access machine model.",
-   "score": 4,
    "relevant": true
   }
  ]

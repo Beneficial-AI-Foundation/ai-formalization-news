@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T08:33:11Z</updated>
+ <updated>2026-12-01T16:29:31Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with</id>
+  <title>AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4</title>
+  <link href="https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with" rel="alternate" />
+  <published>2026-12-01T15:55:17Z</published>
+  <updated>2026-12-01T15:55:17Z</updated>
+  <author>
+   <name>testiam</name>
+  </author>
+  <category term="news" />
+  <summary type="text">A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117709946361992902</id>
   <title>The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org…</title>
@@ -674,20 +686,5 @@
   </author>
   <category term="social" />
   <summary type="text">Jin-Cheng Guu's paper formalizing the Moonshine conjecture in Lean. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.37210</id>
-  <title>Composing SAT and Algebraic Certificates in Lean for End-to-End Circuit Verification</title>
-  <link href="https://arxiv.org/abs/2611.37210" rel="alternate" />
-  <published>2026-11-27T10:30:02Z</published>
-  <updated>2026-11-27T10:30:02Z</updated>
-  <author>
-   <name>Daniela Kaufmann</name>
-  </author>
-  <author>
-   <name>Pedro Saccomani</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Composes SAT (LRAT) and algebraic (PAC) certificates in Lean for end-to-end verification of multiplier circuits. (arXiv cs.LO)</summary>
  </entry>
 </feed>

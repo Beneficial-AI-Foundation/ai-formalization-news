@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:81b204f10d7b2b76",
+   "news",
+   "Hacker News",
+   "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
+   "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with",
+   "2026-12-01T15:55:17Z",
+   "A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points.",
+   "testiam",
+   "hackernews"
+  ],
+  [
    "u:dbb72220c0881e79",
    "social",
    "#leanprover on Mathstodon",
