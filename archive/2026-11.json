@@ -54,6 +54,23 @@
    "relevant": true
   },
   {
+   "id": "u:0e3bf56e0ae9b22b",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1",
+   "authors": [
+    "nwcs"
+   ],
+   "published": "2026-11-30T22:55:32Z",
+   "fetched": "2026-12-01T05:29:21Z",
+   "source_text": "Link: https://cirg.org/statements/1/. Discussed on Hacker News: 447 points, 267 comments. https://news.ycombinator.com/item?id=50707834",
+   "summary": "Initial assessment of Anthropic's findings on lattice cryptography, a statement from cirg.org discussed on Hacker News.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:04092bee77c6b97e",
    "type": "lean",
    "source": "Lean Zulip announcements",

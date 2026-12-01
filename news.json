@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T04:30:59Z",
+ "updated": "2026-12-01T05:29:21Z",
  "items": [
   {
    "id": "u:eef77dda27bae294",
@@ -84,6 +84,23 @@
    "fetched": "2026-12-01T00:57:14Z",
    "source_text": "Link: https://cirg.org/statements/1/?dedupe. Discussed on Hacker News: 241 points, 158 comments. https://news.ycombinator.com/item?id=50707834",
    "summary": "A CIRG statement assessing Anthropic's findings on lattice cryptography, with a Hacker News discussion linked; the text is thin, so formal-methods content is…",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:0e3bf56e0ae9b22b",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1",
+   "authors": [
+    "nwcs"
+   ],
+   "published": "2026-11-30T22:55:32Z",
+   "fetched": "2026-12-01T05:29:21Z",
+   "source_text": "Link: https://cirg.org/statements/1/. Discussed on Hacker News: 447 points, 267 comments. https://news.ycombinator.com/item?id=50707834",
+   "summary": "Initial assessment of Anthropic's findings on lattice cryptography, a statement from cirg.org discussed on Hacker News.",
    "score": 3,
    "relevant": true
   },
@@ -5364,23 +5381,6 @@
    "fetched": "2026-11-24T06:31:20Z",
    "source_text": "Add eth: paper and Lean 4 formalization of \"A 2^o(n) Time Algorithm for 3-SAT\" (#31) Adds eth/, a self-contained Lake project (Lean v4.33.1, Mathlib v4.33.1), with the paper as eth/paper.pdf. MainResults.lean states two propositions on Mathlib's Turing machines: that the Exponential Time Hypothesis is false, and the paper's main theorem, that one deterministic machine counts, for every k, the satisfying assignments of k-CNF formulas within the stated time bound. Solution.lean proves both from the files under proof/, and comparator.json names them for Comparator. The only two sorry are in…",
    "summary": "Anthropic repository adding a paper and Lean 4 formalization of a 2^o(n) time algorithm for 3-SAT, with Comparator config.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.36494",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Counting by the Book: Verifying Alaska's Ranked-Choice Elections",
-   "url": "https://arxiv.org/abs/2610.36494",
-   "authors": [
-    "Lucy Horowitz"
-   ],
-   "published": "2026-10-27T01:52:21Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present Alaska's ranked-choice elections as a case study in Formally Verified Democracy, a program to establish election results through formally checked proofs. We formalize an interpretation of Alaska's tabulation rules in Lean, verify its implementation, and prove election-specific results. Across 115 ranked-choice contests in Alaska since 2022, we identify 75 ballot records across 10 contests that were counted differently from this interpretation by a program reproducing the published results, without changing any winners. We trace these differences to overvotes and duplicate rankings…",
-   "summary": "Formalizes Alaska's ranked-choice tabulation rules in Lean and verifies the implementation, finding 75 ballot records across 10 contests counted differently.",
    "score": 4,
    "relevant": true
   }

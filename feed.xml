@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T04:30:59Z</updated>
+ <updated>2026-12-01T05:29:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -68,6 +68,18 @@
   </author>
   <category term="news" />
   <summary type="text">A CIRG statement assessing Anthropic's findings on lattice cryptography, with a Hacker News discussion linked; the text is thin, so formal-methods content is… (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://cirg.org/statements/1</id>
+  <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
+  <link href="https://cirg.org/statements/1" rel="alternate" />
+  <published>2026-11-30T22:55:32Z</published>
+  <updated>2026-11-30T22:55:32Z</updated>
+  <author>
+   <name>nwcs</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Initial assessment of Anthropic's findings on lattice cryptography, a statement from cirg.org discussed on Hacker News. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ACPOG.2C.20a.20Lean.204.20proof.20checker.20for.20exact.20model.20counting/near/644897125</id>
@@ -653,23 +665,5 @@
   </author>
   <category term="social" />
   <summary type="text">Guide to a reusable layer of 56 machine-checked Lean 4 theorems from formalization papers, with an example importing a Wolstenholme congruence. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.33181</id>
-  <title>SeQLean: Verifying SQL queries using Lean</title>
-  <link href="https://arxiv.org/abs/2611.33181" rel="alternate" />
-  <published>2026-11-26T05:00:00Z</published>
-  <updated>2026-11-26T05:00:00Z</updated>
-  <author>
-   <name>Siddhartha Gadgil</name>
-  </author>
-  <author>
-   <name>Anirudh Gupta</name>
-  </author>
-  <author>
-   <name>Ajay Kumar Nair</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">SeQLean uses Lean formal verification, with SQL modelled via relational algebra, to check natural-language-to-SQL translations using internal consistency… (arXiv cs.PL)</summary>
  </entry>
 </feed>
