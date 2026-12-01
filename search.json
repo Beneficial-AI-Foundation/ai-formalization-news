@@ -321,6 +321,17 @@
    "arxiv-api"
   ],
   [
+   "arxiv:2611.41292",
+   "paper",
+   "Hugging Face Daily Papers",
+   "Eureka: Lean Proofs as a Public Research Service",
+   "https://arxiv.org/abs/2611.41292",
+   "2026-11-29T19:00:00Z",
+   "Eureka, a public Lean proof-completion service running an open-weight model on TACC, proves 1,896 of 2,012 benchmark entries and checks statements are…",
+   "Debargha Ganguly, Vikash Singh, Wei Zhang, Joe Stubbs, Sreehari Sankar",
+   "hf-daily-papers"
+  ],
+  [
    "u:2e439887033e7ae8",
    "lean",
    "New Lean repositories of AI labs (GitHub)",

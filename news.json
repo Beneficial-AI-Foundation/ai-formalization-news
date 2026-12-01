@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T16:29:31Z",
+ "updated": "2026-12-01T19:24:42Z",
  "items": [
   {
    "id": "u:81b204f10d7b2b76",
@@ -499,6 +499,41 @@
    "fetched": "2026-12-01T06:41:27Z",
    "source_text": "AI agents are increasingly capable of generating formal code and proofs under given specifications, but repository construction requires coherence of specifications and proofs across dependencies, beyond isolated theorem completion. Existing evaluations largely focus on declaration-level success and therefore do not directly measure whether an agent can preserve source coverage, specification semantics, and proof correctness together while growing an integrated repository. We study this gap through formal repository translation, where the task is to translate formal source repositories into…",
    "summary": "Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.41292",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "Eureka: Lean Proofs as a Public Research Service",
+   "url": "https://arxiv.org/abs/2611.41292",
+   "authors": [
+    "Debargha Ganguly",
+    "Vikash Singh",
+    "Wei Zhang",
+    "Joe Stubbs",
+    "Sreehari Sankar",
+    "Mohsen Hariri",
+    "Weicong Chen",
+    "Yanyan Zhang",
+    "Shouren Wang",
+    "Wang Yang",
+    "Chaoda Song",
+    "Alexander Nemecek",
+    "Osama Zafar",
+    "Idan Davidovich",
+    "Yuting Shao",
+    "Kai Ye",
+    "Biyao Zhang",
+    "Xinpeng Li",
+    "Vipin Chaudhary"
+   ],
+   "published": "2026-11-29T19:00:00Z",
+   "fetched": "2026-12-01T19:24:42Z",
+   "source_text": "1 upvotes on Hugging Face. Eureka is a public service that completes proofs in Lean. It runs an open-weight model, DeepSeek-V4.1-Flash, with no task-specific training, on research computing at the Texas Advanced Computing Center (TACC). A proof is returned after an independent checker confirms that the user's statements are unchanged and replays the proof in Lean's kernel. Across eight benchmarks in competition mathematics, graduate stochastic processes and program verification, Eureka proves 1,896 of 2,012 entries (94.2%; the 12 Putnam 2025 problems also appear in PutnamBench). On…",
+   "summary": "Eureka, a public Lean proof-completion service running an open-weight model on TACC, proves 1,896 of 2,012 benchmark entries and checks statements are…",
    "score": 4,
    "relevant": true
   },
@@ -5396,23 +5431,6 @@
    "source_text": "Thanks to Yaroslav Kharkov for the benchmarking at https://www.legendre-leaderboard.com/ Lean Finder v2 is now online, outperforming other Mathlib search engines by a large margin: Web Service: https://leanfinder.github.io/ Paper: [arxiv#2610.30843](https://arxiv.org/abs/2610.30843) Two core features: 1. Lean Finder v2 is highly robust to ambiguous math queries. We can disambiguate queries even when they contain just one or two vague tokens. 2. We are the first search engine to support the great [TauCeti project](https://github.com/TauCetiProject/TauCeti) led by Kim Morrison. Lean Finder…",
    "summary": "Lean Finder v2 Mathlib search engine released with TauCeti support, with an accompanying arXiv paper.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:3bc5130d598bc7c1",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "project-numina/mtc: Modular tensor categories in Lean 4",
-   "url": "https://github.com/project-numina/mtc",
-   "authors": [
-    "project-numina"
-   ],
-   "published": "2026-10-28T16:33:29Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Modular tensor categories in Lean 4 (GitHub repository, created 28 Oct 2026).",
-   "summary": "Lean 4 library formalizing modular tensor categories.",
-   "score": 3,
    "relevant": true
   }
  ]

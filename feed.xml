@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T16:29:31Z</updated>
+ <updated>2026-12-01T19:24:42Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -397,6 +397,30 @@
   <summary type="text">Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness. (arXiv cs.LG)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.41292</id>
+  <title>Eureka: Lean Proofs as a Public Research Service</title>
+  <link href="https://arxiv.org/abs/2611.41292" rel="alternate" />
+  <published>2026-11-29T19:00:00Z</published>
+  <updated>2026-11-29T19:00:00Z</updated>
+  <author>
+   <name>Debargha Ganguly</name>
+  </author>
+  <author>
+   <name>Vikash Singh</name>
+  </author>
+  <author>
+   <name>Wei Zhang</name>
+  </author>
+  <author>
+   <name>Joe Stubbs</name>
+  </author>
+  <author>
+   <name>Sreehari Sankar</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Eureka, a public Lean proof-completion service running an open-weight model on TACC, proves 1,896 of 2,012 benchmark entries and checks statements are… (Hugging Face Daily Papers)</summary>
+ </entry>
+ <entry>
   <id>https://github.com/AxiomMath/erh-totally-real</id>
   <title>AxiomMath/erh-totally-real: A Lean 4 proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published theorems</title>
   <link href="https://github.com/AxiomMath/erh-totally-real" rel="alternate" />
@@ -674,17 +698,5 @@
   </author>
   <category term="social" />
   <summary type="text">Andrea Vestrucci's work on machine-checked mechanizations of Gödel's incompleteness theorems in systems such as Nqthm, HOL Light, Rocq and Isabelle/HOL. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117687957657283935</id>
-  <title>Moonshine conjecture formalized. ~ Jin-Cheng Guu. https://arxiv.org/abs/2611.27001 #LeanProver #LeanLang #ITP #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117687957657283935" rel="alternate" />
-  <published>2026-11-27T10:35:21Z</published>
-  <updated>2026-11-27T10:35:21Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Jin-Cheng Guu's paper formalizing the Moonshine conjecture in Lean. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>
