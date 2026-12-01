@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:eef77dda27bae294",
+   "lean",
+   "Lean Zulip announcements",
+   "Deterministic theorem comparison tool to classify results",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823",
+   "2026-12-01T04:29:32Z",
+   "Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one.",
+   "Plamen Dimitrov",
+   "lean-zulip"
+  ],
+  [
    "u:2d1d4af35d80d385",
    "social",
    "#formalverification on Mathstodon",

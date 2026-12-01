@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-01T03:33:36Z",
+ "updated": "2026-12-01T04:30:59Z",
  "items": [
+  {
+   "id": "u:eef77dda27bae294",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Deterministic theorem comparison tool to classify results",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823",
+   "authors": [
+    "Plamen Dimitrov"
+   ],
+   "published": "2026-12-01T04:29:32Z",
+   "fetched": "2026-12-01T04:30:59Z",
+   "source_text": "I recently had to deal with neural searches from autoresearch pipelines that needed to improve upon pre-existing results from an established baseline theory. This prompted me to put down some initial ideas on theorem subsumption and a way to formally verify whether a new result constitutes an improvement over an old one. Of course the motivation was to do this in a deterministic way and better yet via a lean certificate since a lot of the criteria can actually be stated mathematically, e.g. a theorem with weaker assumptions and stronger conclusions subsumes another one with stronger…",
+   "summary": "Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:2d1d4af35d80d385",
    "type": "social",
@@ -5365,21 +5382,6 @@
    "source_text": "We present Alaska's ranked-choice elections as a case study in Formally Verified Democracy, a program to establish election results through formally checked proofs. We formalize an interpretation of Alaska's tabulation rules in Lean, verify its implementation, and prove election-specific results. Across 115 ranked-choice contests in Alaska since 2022, we identify 75 ballot records across 10 contests that were counted differently from this interpretation by a program reproducing the published results, without changing any winners. We trace these differences to overvotes and duplicate rankings…",
    "summary": "Formalizes Alaska's ranked-choice tabulation rules in Lean and verifies the implementation, finding 75 ballot records across 10 contests counted differently.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:39cd992d3362e240",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "Path Lifting and Homology of the Circle and Punctured Plane",
-   "url": "https://isa-afp.org/entries/Circle_Fundamental_Group_Sequel.html",
-   "authors": [],
-   "published": "2026-10-27T00:00:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Path Lifting and Homology of the Circle and Punctured Plane in the AFP",
-   "summary": "Archive of Formal Proofs entry on path lifting and homology of the circle and punctured plane.",
-   "score": 2,
    "relevant": true
   }
  ]

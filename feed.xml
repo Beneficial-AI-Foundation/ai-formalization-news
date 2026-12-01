@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T03:33:36Z</updated>
+ <updated>2026-12-01T04:30:59Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823</id>
+  <title>Deterministic theorem comparison tool to classify results</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823" rel="alternate" />
+  <published>2026-12-01T04:29:32Z</published>
+  <updated>2026-12-01T04:29:32Z</updated>
+  <author>
+   <name>Plamen Dimitrov</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@MDR/117708813468021714</id>
   <title>This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell &amp; Whitehead. For the first…</title>
@@ -659,17 +671,5 @@
   </author>
   <category term="paper" />
   <summary type="text">SeQLean uses Lean formal verification, with SQL modelled via relational algebra, to check natural-language-to-SQL translations using internal consistency… (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/can-the-rocq-prover-run-on-a-small-mini-pc-for-a-beginners-learning-setup/3211</id>
-  <title>Can the Rocq Prover run on a small mini PC for a beginner's learning setup?</title>
-  <link href="https://discourse.rocq-prover.org/t/can-the-rocq-prover-run-on-a-small-mini-pc-for-a-beginners-learning-setup/3211" rel="alternate" />
-  <published>2026-11-26T00:56:06Z</published>
-  <updated>2026-11-26T00:56:06Z</updated>
-  <author>
-   <name>michaelwilson</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A beginner asks whether a GMKtec G3 Pro mini PC with a Core i3 is sufficient for running the Rocq Prover comfortably. (Rocq Discourse)</summary>
  </entry>
 </feed>

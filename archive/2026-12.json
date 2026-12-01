@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:eef77dda27bae294",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Deterministic theorem comparison tool to classify results",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823",
+   "authors": [
+    "Plamen Dimitrov"
+   ],
+   "published": "2026-12-01T04:29:32Z",
+   "fetched": "2026-12-01T04:30:59Z",
+   "source_text": "I recently had to deal with neural searches from autoresearch pipelines that needed to improve upon pre-existing results from an established baseline theory. This prompted me to put down some initial ideas on theorem subsumption and a way to formally verify whether a new result constitutes an improvement over an old one. Of course the motivation was to do this in a deterministic way and better yet via a lean certificate since a lot of the criteria can actually be stated mathematically, e.g. a theorem with weaker assumptions and stronger conclusions subsumes another one with stronger…",
+   "summary": "Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:2d1d4af35d80d385",
    "type": "social",
    "source": "#formalverification on Mathstodon",
