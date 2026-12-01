@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-11-30T23:21:18Z</updated>
+ <updated>2026-12-01T00:57:14Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -32,6 +32,18 @@
   </author>
   <category term="paper" />
   <summary type="text">Paper on galactic quasi-polynomial quantum algorithms for integral and module lattices, hosted in a formal-math repository. The text is too thin to confirm… (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://cirg.org/statements/1?dedupe=</id>
+  <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)</title>
+  <link href="https://cirg.org/statements/1?dedupe=" rel="alternate" />
+  <published>2026-11-30T22:55:32Z</published>
+  <updated>2026-11-30T22:55:32Z</updated>
+  <author>
+   <name>nwcs</name>
+  </author>
+  <category term="news" />
+  <summary type="text">A CIRG statement assessing Anthropic's findings on lattice cryptography, with a Hacker News discussion linked; the text is thin, so formal-methods content is… (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ACPOG.2C.20a.20Lean.204.20proof.20checker.20for.20exact.20model.20counting/near/644897125</id>
@@ -659,17 +671,5 @@
   </author>
   <category term="paper" />
   <summary type="text">A Lean 4 and Mathlib formalization of division-free Collatz dynamics, with proofs of reversibility, periodicity, and non-existence of short odd cycles, all… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://isa-afp.org/entries/Brownian_Motion.html</id>
-  <title>Brownian Motion</title>
-  <link href="https://isa-afp.org/entries/Brownian_Motion.html" rel="alternate" />
-  <published>2026-11-26T00:00:00Z</published>
-  <updated>2026-11-26T00:00:00Z</updated>
-  <author>
-   <name>Archive of Formal Proofs</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">An Archive of Formal Proofs entry formalizing Brownian motion, a mechanised proof development in Isabelle. (Archive of Formal Proofs)</summary>
  </entry>
 </feed>

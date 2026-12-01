@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T23:21:18Z",
+ "updated": "2026-12-01T00:57:14Z",
  "items": [
   {
    "id": "u:a9b7ffe2fbe75ac9",
@@ -34,6 +34,23 @@
    "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf. Discussed on Hacker News: 29 points, 4 comments. https://news.ycombinator.com/item?id=50707904",
    "summary": "Paper on galactic quasi-polynomial quantum algorithms for integral and module lattices, hosted in a formal-math repository. The text is too thin to confirm…",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:56333e76468c808e",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "url": "https://cirg.org/statements/1?dedupe=",
+   "authors": [
+    "nwcs"
+   ],
+   "published": "2026-11-30T22:55:32Z",
+   "fetched": "2026-12-01T00:57:14Z",
+   "source_text": "Link: https://cirg.org/statements/1/?dedupe. Discussed on Hacker News: 241 points, 158 comments. https://news.ycombinator.com/item?id=50707834",
+   "summary": "A CIRG statement assessing Anthropic's findings on lattice cryptography, with a Hacker News discussion linked; the text is thin, so formal-methods content is…",
+   "score": 3,
    "relevant": true
   },
   {
@@ -5362,23 +5379,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Software Verification in Lean comes to Stanford University on November 7, co-organized by the Beneficial AI Foundation and the Lean FRO. Talks will cover Rust verification with the Aeneas framework, low-level software verification, and formally verified OS kernels. Speakers include Max Tegmark…",
    "summary": "Software Verification in Lean event at Stanford on November 7, with talks on Rust verification and verified OS kernels.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:843c731b7747185b",
-   "type": "social",
-   "source": "Lean FRO on Bluesky",
-   "source_id": "lean-fro-bluesky",
-   "title": "Software Verification in Lean (SVIL) comes to Stanford University on Saturday, November 7, co-organized by the Beneficial AI Foundation…",
-   "url": "https://bsky.app/profile/lean-lang.org/post/3mysr7bbod22j",
-   "authors": [
-    "Lean FRO"
-   ],
-   "published": "2026-10-26T22:24:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Software Verification in Lean (SVIL) comes to Stanford University on Saturday, November 7, co-organized by the Beneficial AI Foundation and the Lean FRO. Program and registration: beneficial-ai-foundation.github.io/SVIL2026_Fall/ https://beneficial-ai-foundation.github.io/SVIL2026_Fall/",
-   "summary": "Software Verification in Lean (SVIL) at Stanford on November 7, co-organized by Beneficial AI Foundation and Lean FRO.",
    "score": 3,
    "relevant": true
   }
