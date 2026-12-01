@@ -122,6 +122,23 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.41065",
+   "type": "paper",
+   "source": "arXiv eess.SP",
+   "source_id": "arxiv-api",
+   "title": "A Machine-Checked Theory of Dynamic Time Warping in Lean 4",
+   "url": "https://arxiv.org/abs/2611.41065",
+   "authors": [
+    "Srihari Maruthachalam"
+   ],
+   "published": "2026-11-30T12:39:58Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Dynamic time warping (DTW) is a standard dissimilarity measure for time series. In practice, large-scale DTW search depends on two ingredients whose correctness is usually argued on paper: global path constraints such as the Sakoe-Chiba band, and cheap lower bounds such as LB_Kim and LB_Keogh that prune candidates without false dismissals. We present a formalization of DTW in Lean 4 with mathlib, covering: warping paths and DTW as a minimum over them; correctness of the dynamic-programming recurrence; nonnegativity, symmetry and DTW(x,x)=0, with a machine-checked witness of the known failure…",
+   "summary": "Machine-checked Lean 4 and mathlib formalization of dynamic time warping, including lower bounds and DP recurrence correctness.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:3368f56fa6f7a433",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -190,6 +207,25 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.40888",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures",
+   "url": "https://arxiv.org/abs/2611.40888",
+   "authors": [
+    "Sebastian Ertel",
+    "Mohamed Elsheikh",
+    "Carmine Abate"
+   ],
+   "published": "2026-11-30T10:38:01Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "On serverless cloud platforms, an application consists of many functions that communicate through the network, which makes it hard to debug, monitor and verify. A growing line of work therefore lets developers write a sequential, imperative program and compiles it into a distributed application. The correctness of these compilers, however, rests on informal arguments, and a mechanized guarantee is hard to obtain: the compiled program runs concurrently but must keep the order of the updates to each state, it must not deadlock, and it may be run by many different executors. We implement a…",
+   "summary": "Formally verified compilation from sequential imperative programs to concurrent, distributed dataflow applications on serverless platforms.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:828043bf40df6b00",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -241,6 +277,70 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.40707",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+   "url": "https://arxiv.org/abs/2611.40707",
+   "authors": [
+    "Chengwu Liu",
+    "Zijin Feng",
+    "Ye Yuan",
+    "Yifang Qin",
+    "Botao Li",
+    "Jiaxuan Xie",
+    "Siqi Li",
+    "Pu Suo",
+    "Haoli Bai",
+    "Yichun Yin",
+    "Lifeng Shang",
+    "Ming Zhang"
+   ],
+   "published": "2026-11-30T08:53:20Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Driven by rapid progress in autoformalization and automated theorem proving, formal mathematics is scaling up: mathematicians, often with AI assistance, advance large formalization projects around Lean blueprints, which tightly link a LaTeX proof plan to the Lean codebase. As mathlib and proof automation evolve, finished proofs accumulate optimization opportunities. Yet even in the mature mathlib library, 41% of commits add no new mathematics but improve existing proofs (shortening, deduplication, faster compilation), and 62% of these span multiple files, beyond the reach of theorem-level…",
+   "summary": "OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40661",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels",
+   "url": "https://arxiv.org/abs/2611.40661",
+   "authors": [
+    "Yan Liu",
+    "Alex Potanin"
+   ],
+   "published": "2026-11-30T08:23:56Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Embedded systems are built from components that compute on private state and communicate over bounded buffers in shared memory; since a component must keep running rather than wait on a slower one, a sender drops a message when the buffer is full, and a receiver blocks when it is empty. Process calculi, the established basis for reasoning about communicating systems, model these channels as bounded queues that block a sender when full. The code itself, written in a low-level language such as C, intertwines computation and communication so tightly that the protocol is hard to recover for…",
+   "summary": "CoreFi, a core calculus for embedded systems with bounded shared-memory channels, aimed at reasoning about communicating components.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40652",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Can Self-Play Keep Improving Itself? One Step of Memory Raises Its Error Tolerance",
+   "url": "https://arxiv.org/abs/2611.40652",
+   "authors": [
+    "Yilin Jiang"
+   ],
+   "published": "2026-11-30T08:15:50Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "In self-play theorem proving without external data, a curriculum proposes problems from the prover's pass rates under a fixed verifier, and we ask whether this loop can keep growing when the prover may forget every problem it is not currently trained on. Chen and Li (2026) proved that a random-walk curriculum grows the knowledge exponentially below training error $Φ^2/2$, where $Φ$ is the conductance. We show that on the $3$-regular tree with edges subdivided into paths of length $L$, for each fixed $k$, every memoryless, time-homogeneous curriculum whose proposals lie within distance $k$…",
+   "summary": "Analysis of self-play curricula for theorem proving with a fixed verifier, framed mainly as a learning-theory result on memory and error tolerance.",
+   "score": 2,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:5141771c6d92367d",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -255,6 +355,101 @@
    "source_text": "Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math #FormalVerification #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #LLMs #Logic #Math #Nqthm #RetoLean4 #Rocq",
    "summary": "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40606",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification",
+   "url": "https://arxiv.org/abs/2611.40606",
+   "authors": [
+    "Rui Ueyama",
+    "Takahiro Shinagawa"
+   ],
+   "published": "2026-11-30T07:32:18Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Executable formal specifications support reliable emulation, binary analysis, and formal verification of machine code. However, existing x86-64 specifications remain incomplete, and direct translations of instruction pseudocode introduce data-dependent branches that increase path exploration during symbolic execution. We present sail-x86, to our knowledge the most comprehensive executable formal specification of x86-64, written in Sail. It covers 96% (4,043 of 4,218) of the instructions in Intel's architecture manual and key system features including paging, exception handling, and…",
+   "summary": "sail-x86, an executable formal Sail specification of x86-64 for full-system execution and machine-code verification.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40581",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Normal Forms and Complete Relations for Circuits in Agda",
+   "url": "https://arxiv.org/abs/2611.40581",
+   "authors": [
+    "Xiaoning Bian",
+    "Yuan Feng"
+   ],
+   "published": "2026-11-30T07:03:26Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "A set of equations between circuits is complete if it derives every true equation. Normal-form proofs of completeness must show how to reduce a normal form after adjoining one more gate. Recent proofs have appendices hundreds of pages long, produced and checked by hand. We present an Agda library that mechanizes monoid and group presentations by generators and relations, normal forms, and completeness of finite relation sets for wire-indexed circuits. The library represents presented monoids as inductively generated congruences on free monoids of words and normal forms as standard-library…",
+   "summary": "Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40489",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Proving Termination and Correctness of the Partitioning Engine in the VeRAPAk Neural Network Verifier",
+   "url": "https://arxiv.org/abs/2611.40489",
+   "authors": [
+    "Mason Davis",
+    "Yongxi Sha",
+    "Bennet DenBleyker",
+    "Wen Li",
+    "Zhen Zhang"
+   ],
+   "published": "2026-11-30T05:37:35Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Establishing trust in neural network verifiers is paramount for certifying safety-critical systems. However, these tools are inherently complex software, often relying on dynamic languages and external libraries that make them susceptible to bugs, non-terminating loops, or mathematically invalid guarantees. This paper presents a case study on formally verifying the core partitioning engine of VeRAPAk, a modular, refutation-based neural network verifier. Because VeRAPAk relies on swappable verification and falsification sub-routines, we isolate this central engine to establish mathematical…",
+   "summary": "Case study formally verifying termination and correctness of the partitioning engine in the VeRAPAk neural network verifier.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40479",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Enabling Formal Verification in a Common Model of Cognition",
+   "url": "https://arxiv.org/abs/2611.40479",
+   "authors": [
+    "Parth Ganeriwala",
+    "Miki Matsumuro",
+    "Frank E. Ritter",
+    "Siddhartha Bhattacharyya"
+   ],
+   "published": "2026-11-30T05:32:32Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "The development of accurate and efficient cognitive models remains a central challenge in cognitive science and artificial intelligence. This paper introduces a novel methodology that integrates formal verification techniques into cognitive model development, using the Common Model of Cognition (CMoC) as a unifying framework. By translating cognitive models into state machine representations, we enable automated analysis through formal verification tools such as nuXmv. We demonstrate this approach using three toy models, covering procedural execution, memory retrieval, and problem solving…",
+   "summary": "Integrates formal verification with nuXmv into Common Model of Cognition cognitive models via state machine translation.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40218",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "FormalWeaver: Dependency-Aware Translation of Formal Repositories at Scale",
+   "url": "https://arxiv.org/abs/2611.40218",
+   "authors": [
+    "Hantao Lou",
+    "Alok Singh"
+   ],
+   "published": "2026-11-30T00:54:02Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "AI agents are increasingly capable of generating formal code and proofs under given specifications, but repository construction requires coherence of specifications and proofs across dependencies, beyond isolated theorem completion. Existing evaluations largely focus on declaration-level success and therefore do not directly measure whether an agent can preserve source coverage, specification semantics, and proof correctness together while growing an integrated repository. We study this gap through formal repository translation, where the task is to translate formal source repositories into…",
+   "summary": "Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -326,6 +521,44 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.39625",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Residual Expertise Is Not Decision Value",
+   "url": "https://arxiv.org/abs/2611.39625",
+   "authors": [
+    "Nidhish Shah",
+    "Shaurjya Mandal",
+    "Asfandyar Azhar"
+   ],
+   "published": "2026-11-29T12:38:05Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Audits of human-AI complementarity target the wrong estimand. They ask whether the human knows more than the model; deployment asks whether that knowledge would change the action. Residual predictive expertise is not residual decision value. Deployment rewards actions, and a posterior movement that does not cross a reward-induced action boundary changes nothing; a signal can be informative under log-loss while leaving the model-only action optimal. We formalize the missing quantity as boundary regret: the regret of retaining the model-only action after observing the human signal. In any…",
+   "summary": "Decision-theoretic analysis of human-AI complementarity via boundary regret; no formal verification content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2611.39621",
+   "type": "paper",
+   "source": "arXiv math.OC",
+   "source_id": "arxiv-api",
+   "title": "Smoothness of the Feasible Set Does Not Accelerate Linear-Oracle Methods",
+   "url": "https://arxiv.org/abs/2611.39621",
+   "authors": [
+    "Sebastian Pokutta"
+   ],
+   "published": "2026-11-29T12:36:32Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Frank-Wolfe methods access the feasible region through a linear minimization oracle (LMO) and reach primal gap $O(LD^2/T)$ after $T$ oracle calls on compact convex sets of diameter $D$, the optimal order for such methods in general, and the accelerated rate $O(1/T^2)$ on strongly convex sets. We show that smoothness of the set does not help beyond a trivial reduction. For every $T\\ge0$, $β>0$ and $D>2/β$, and every randomized method making at most $T$ LMO calls, there is a $β$-smooth convex set of diameter at most $D$, on which every nonzero linear function has a unique minimizer, such that…",
+   "summary": "Convex optimization result on linear-oracle (Frank-Wolfe) methods and smoothness of feasible sets; no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:06ecdf3a4c445a24",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -341,6 +574,24 @@
    "summary": "A Lean Zulip post reporting a formalization of first sign changes in primitive representation counts for two families of Gross lattices at p=59.",
    "score": 3,
    "relevant": true
+  },
+  {
+   "id": "arxiv:2611.39150",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Base dependence and lowness for Kolmogorov-Loveland randomness",
+   "url": "https://arxiv.org/abs/2611.39150",
+   "authors": [
+    "Bjørn Kjos-Hanssen"
+   ],
+   "published": "2026-11-28T23:12:58Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "We derive three consequences of the recent separation of Kolmogorov-Loveland (KL) randomness from Martin-Löf (ML) randomness by Liu and Meng. First, KL-randomness of a real number depends on the base in which the real is written: there is a real whose base-$4$ expansion is KL-random while its binary expansion is not. The converse implication, from base $2$ to base $4$, holds. The proof combines the separation with the splitting theorem of Merkle, Miller, Nies, Reimann and Stephan. We run the Liu-Meng construction against the betting strategies that read the two bits of each base-$4$ digit…",
+   "summary": "Base dependence and lowness results for Kolmogorov-Loveland randomness; computability theory without formal proof checking.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:d509fda5ea349d68",
@@ -391,6 +642,37 @@
    "source_text": "We have formalized the classical statement for eight distinct real velocities in Lean 4.36.0. For each chosen runner, the theorem supplies a time when every other runner is at least one eighth of a lap away. The underlying integer theorem formalizes Matthieu Rosenfeld’s eight-runner result with a different geometric cutoff and prime schedule. [Rosenfeld](https://doi.org/10.1090/mcom/4243) The closed endpoint matters here. Rescaling preserves it exactly when the speeds are commensurate. Otherwise the reduction finds opposite, nonzero phase errors, applies the preceding real-speed case, and…",
    "summary": "Announces a Lean 4 formalization of the eight-runner Lonely Runner theorem for real velocities, building on Rosenfeld's integer result.",
    "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.38669",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics",
+   "url": "https://arxiv.org/abs/2611.38669",
+   "authors": [
+    "Kunihiko Takamatsu",
+    "Katsuhiko Murakami",
+    "Sayaka Matsumoto",
+    "Tomohiro Akiyama",
+    "Shimpei Matsumoto",
+    "Katsuyuki Kunida",
+    "Satoshi Takahashi",
+    "Tokuro Matsuo",
+    "Sachio Hirokawa",
+    "Kazuya Tsuruta",
+    "Ryosuke Kozaki",
+    "Shuto Nishida",
+    "Koma Takamatsu",
+    "Ford Lumban Gaol",
+    "Masao Mori"
+   ],
+   "published": "2026-11-28T09:10:03Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "A Lean 4 proof of the Riemann Hypothesis was released on 20 November 2026 with 175,187 files and 17.4 million lines. Within a week it existed in three versions: the original release, a branch consolidated by volunteers (47,885 modules, 14.6 million lines), and a condensed rewriting that became the community's main line (802 files, 0.48 million lines, 2.8% of the original). We ask whether the reduction came from pruning or from rewriting, and how far pruning alone could have gone. Using compiled indexes and declaration-level dependency graphs, we trace declarations across the versions…",
+   "summary": "Traces declarations across three versions of a 17-million-line Lean 4 proof of the Riemann Hypothesis, comparing pruning and rewriting.",
+   "score": 5,
    "relevant": true
   },
   {
@@ -4573,6 +4855,24 @@
    "summary": "Repository with 101 Isabelle/HOL theories, some ported from Lean modules, including Young's cosine inequality and submitted entries.",
    "score": 3,
    "relevant": true
+  },
+  {
+   "id": "arxiv:2611.14573",
+   "type": "paper",
+   "source": "arXiv cs.DS",
+   "source_id": "arxiv-api",
+   "title": "The Exact Approximation Ratio of $k$-means++",
+   "url": "https://arxiv.org/abs/2611.14573",
+   "authors": [
+    "Aravind Reddy"
+   ],
+   "published": "2026-11-09T21:58:39Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "The $k$-means++ algorithm is the standard initialization for $k$-means clustering, one of the most widely used methods in machine learning and data analysis, adopted both for its empirical performance and its worst-case approximation guarantee. Given a finite Euclidean point set, $k$-means seeks $k$ centers minimizing the sum of squared distances from each point to its nearest center. $k$-means++ picks the first center uniformly at random from the points and each subsequent center with probability proportional to its squared distance to the nearest chosen center. Let $R_k$ be the smallest…",
+   "summary": "Exact approximation ratio of the k-means++ initialization for k-means clustering; no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:efad37eb9464c10f",

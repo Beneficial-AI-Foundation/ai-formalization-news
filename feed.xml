@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T05:29:21Z</updated>
+ <updated>2026-12-01T06:41:27Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -118,6 +118,18 @@
   <summary type="text">Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values. (Lean Zulip announcements)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.41065</id>
+  <title>A Machine-Checked Theory of Dynamic Time Warping in Lean 4</title>
+  <link href="https://arxiv.org/abs/2611.41065" rel="alternate" />
+  <published>2026-11-30T12:39:58Z</published>
+  <updated>2026-11-30T12:39:58Z</updated>
+  <author>
+   <name>Srihari Maruthachalam</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Machine-checked Lean 4 and mathlib formalization of dynamic time warping, including lower bounds and DP recurrence correctness. (arXiv eess.SP)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117705067164361593</id>
   <title>The proof too big to read. ~ Kevin Hartnett. https://youtu.be/IRJDwtAreB4 #LeanProver #LeanLang #ITP #AI4Math #AI #Math</title>
   <link href="https://mathstodon.xyz/@Jose_A_Alonso/117705067164361593" rel="alternate" />
@@ -166,6 +178,24 @@
   <summary type="text">Qedium is a browser-native IDE for Lean 4, announced on Mastodon with a link to the project site. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.40888</id>
+  <title>From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures</title>
+  <link href="https://arxiv.org/abs/2611.40888" rel="alternate" />
+  <published>2026-11-30T10:38:01Z</published>
+  <updated>2026-11-30T10:38:01Z</updated>
+  <author>
+   <name>Sebastian Ertel</name>
+  </author>
+  <author>
+   <name>Mohamed Elsheikh</name>
+  </author>
+  <author>
+   <name>Carmine Abate</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Formally verified compilation from sequential imperative programs to concurrent, distributed dataflow applications on serverless platforms. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/.22Deterministic.22.20informalizer/near/644695316</id>
   <title>"Deterministic" informalizer</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/.22Deterministic.22.20informalizer/near/644695316" rel="alternate" />
@@ -202,6 +232,45 @@
   <summary type="text">A weekly reading roundup from a Mastodon post covering AI for math, formal verification, and proof assistants such as Lean and Isabelle. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.40707</id>
+  <title>OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents</title>
+  <link href="https://arxiv.org/abs/2611.40707" rel="alternate" />
+  <published>2026-11-30T08:53:20Z</published>
+  <updated>2026-11-30T08:53:20Z</updated>
+  <author>
+   <name>Chengwu Liu</name>
+  </author>
+  <author>
+   <name>Zijin Feng</name>
+  </author>
+  <author>
+   <name>Ye Yuan</name>
+  </author>
+  <author>
+   <name>Yifang Qin</name>
+  </author>
+  <author>
+   <name>Botao Li</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.40661</id>
+  <title>CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels</title>
+  <link href="https://arxiv.org/abs/2611.40661" rel="alternate" />
+  <published>2026-11-30T08:23:56Z</published>
+  <updated>2026-11-30T08:23:56Z</updated>
+  <author>
+   <name>Yan Liu</name>
+  </author>
+  <author>
+   <name>Alex Potanin</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">CoreFi, a core calculus for embedded systems with bounded shared-memory channels, aimed at reasoning about communicating components. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117704351669041394</id>
   <title>Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math…</title>
   <link href="https://mathstodon.xyz/@Jose_A_Alonso/117704351669041394" rel="alternate" />
@@ -212,6 +281,96 @@
   </author>
   <category term="social" />
   <summary type="text">Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.40606</id>
+  <title>sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification</title>
+  <link href="https://arxiv.org/abs/2611.40606" rel="alternate" />
+  <published>2026-11-30T07:32:18Z</published>
+  <updated>2026-11-30T07:32:18Z</updated>
+  <author>
+   <name>Rui Ueyama</name>
+  </author>
+  <author>
+   <name>Takahiro Shinagawa</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">sail-x86, an executable formal Sail specification of x86-64 for full-system execution and machine-code verification. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.40581</id>
+  <title>Normal Forms and Complete Relations for Circuits in Agda</title>
+  <link href="https://arxiv.org/abs/2611.40581" rel="alternate" />
+  <published>2026-11-30T07:03:26Z</published>
+  <updated>2026-11-30T07:03:26Z</updated>
+  <author>
+   <name>Xiaoning Bian</name>
+  </author>
+  <author>
+   <name>Yuan Feng</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.40489</id>
+  <title>Proving Termination and Correctness of the Partitioning Engine in the VeRAPAk Neural Network Verifier</title>
+  <link href="https://arxiv.org/abs/2611.40489" rel="alternate" />
+  <published>2026-11-30T05:37:35Z</published>
+  <updated>2026-11-30T05:37:35Z</updated>
+  <author>
+   <name>Mason Davis</name>
+  </author>
+  <author>
+   <name>Yongxi Sha</name>
+  </author>
+  <author>
+   <name>Bennet DenBleyker</name>
+  </author>
+  <author>
+   <name>Wen Li</name>
+  </author>
+  <author>
+   <name>Zhen Zhang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Case study formally verifying termination and correctness of the partitioning engine in the VeRAPAk neural network verifier. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.40479</id>
+  <title>Enabling Formal Verification in a Common Model of Cognition</title>
+  <link href="https://arxiv.org/abs/2611.40479" rel="alternate" />
+  <published>2026-11-30T05:32:32Z</published>
+  <updated>2026-11-30T05:32:32Z</updated>
+  <author>
+   <name>Parth Ganeriwala</name>
+  </author>
+  <author>
+   <name>Miki Matsumuro</name>
+  </author>
+  <author>
+   <name>Frank E. Ritter</name>
+  </author>
+  <author>
+   <name>Siddhartha Bhattacharyya</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Integrates formal verification with nuXmv into Common Model of Cognition cognitive models via state machine translation. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.40218</id>
+  <title>FormalWeaver: Dependency-Aware Translation of Formal Repositories at Scale</title>
+  <link href="https://arxiv.org/abs/2611.40218" rel="alternate" />
+  <published>2026-11-30T00:54:02Z</published>
+  <updated>2026-11-30T00:54:02Z</updated>
+  <author>
+   <name>Hantao Lou</name>
+  </author>
+  <author>
+   <name>Alok Singh</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness. (arXiv cs.LG)</summary>
  </entry>
  <entry>
   <id>https://github.com/AxiomMath/erh-totally-real</id>
@@ -308,6 +467,30 @@
   </author>
   <category term="lean" />
   <summary type="text">Announces a Lean 4 formalization of the eight-runner Lonely Runner theorem for real velocities, building on Rosenfeld's integer result. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.38669</id>
+  <title>Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics</title>
+  <link href="https://arxiv.org/abs/2611.38669" rel="alternate" />
+  <published>2026-11-28T09:10:03Z</published>
+  <updated>2026-11-28T09:10:03Z</updated>
+  <author>
+   <name>Kunihiko Takamatsu</name>
+  </author>
+  <author>
+   <name>Katsuhiko Murakami</name>
+  </author>
+  <author>
+   <name>Sayaka Matsumoto</name>
+  </author>
+  <author>
+   <name>Tomohiro Akiyama</name>
+  </author>
+  <author>
+   <name>Shimpei Matsumoto</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Traces declarations across three versions of a 17-million-line Lean 4 proof of the Riemann Hypothesis, comparing pruning and rewriting. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@rmathew/117692263065895956</id>
@@ -518,152 +701,5 @@
   </author>
   <category term="paper" />
   <summary type="text">Analyses unused declarations in a Lean 4 formalization of the Riemann Hypothesis using a reverse-lookup index of compiled files. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117687389159672737</id>
-  <title>Lean: Machine-checked mathematics, software, and AI. ~ Leonardo de Moura. https://youtu.be/hhB8X0quC1g #LeanProver #LeanLang #Math #AI</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117687389159672737" rel="alternate" />
-  <published>2026-11-27T08:10:46Z</published>
-  <updated>2026-11-27T08:10:46Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Post promoting a talk by Leonardo de Moura on Lean for machine-checked mathematics, software and AI, with a video link. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.36985</id>
-  <title>Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback</title>
-  <link href="https://arxiv.org/abs/2611.36985" rel="alternate" />
-  <published>2026-11-27T06:47:39Z</published>
-  <updated>2026-11-27T06:47:39Z</updated>
-  <author>
-   <name>Supreeth Rao</name>
-  </author>
-  <author>
-   <name>Anirudh Gupta</name>
-  </author>
-  <author>
-   <name>Ajay Kumar Nair</name>
-  </author>
-  <author>
-   <name>Manan Tayal</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Entry to the Lean Refactor Arena that uses a frontier model and compiler-measured cost to shorten Lean 4 proofs while keeping them compiling. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://blainehansen.me/post/mainstream-verifiable-language</id>
-  <title>The need for a formally verifiable mainstream programming language</title>
-  <link href="https://blainehansen.me/post/mainstream-verifiable-language" rel="alternate" />
-  <published>2026-11-27T05:22:06Z</published>
-  <updated>2026-11-27T05:22:06Z</updated>
-  <author>
-   <name>todsacerdoti</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">Blog post arguing for a mainstream programming language that is formally verifiable, discussed on Hacker News with 195 comments. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.36857</id>
-  <title>QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification</title>
-  <link href="https://arxiv.org/abs/2611.36857" rel="alternate" />
-  <published>2026-11-27T03:52:26Z</published>
-  <updated>2026-11-27T03:52:26Z</updated>
-  <author>
-   <name>Chenrui Cao</name>
-  </author>
-  <author>
-   <name>Chongxiao Li</name>
-  </author>
-  <author>
-   <name>Yutong Wu</name>
-  </author>
-  <author>
-   <name>Hongqin Lyu</name>
-  </author>
-  <author>
-   <name>Di Huang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">TheoremV, an agentic framework using Lean 4 to prove end-to-end functional equivalence between large-scale RTL designs and reference models. (arXiv cs.AR)</summary>
- </entry>
- <entry>
-  <id>https://maic.me/alpoge</id>
-  <title>Show HN: Explore the 17M-line Lean proof of the Riemann Hypothesis</title>
-  <link href="https://maic.me/alpoge" rel="alternate" />
-  <published>2026-11-26T20:28:30Z</published>
-  <updated>2026-11-26T20:28:30Z</updated>
-  <author>
-   <name>Maicon</name>
-  </author>
-  <category term="news" />
-  <summary type="text">A Show HN post presenting an interactive explorer for a 17-million-line Lean proof of the Riemann Hypothesis. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.36474</id>
-  <title>A Verified Implementation of the L*-Algorithm in Lean</title>
-  <link href="https://arxiv.org/abs/2611.36474" rel="alternate" />
-  <published>2026-11-26T17:55:42Z</published>
-  <updated>2026-11-26T17:55:42Z</updated>
-  <author>
-   <name>Dominik Mascherbauer</name>
-  </author>
-  <author>
-   <name>Bernhard K. Aichernig</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Implements Angluin's L* automata learning algorithm in Lean 4 and proves its properties directly about the executable code. (arXiv cs.FL)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/commit/6b92873c997b87a3ed423000d77f03f4bfa5b062</id>
-  <title>README: add vp-vnp to project table</title>
-  <link href="https://github.com/anthropics/formal-math/commit/6b92873c997b87a3ed423000d77f03f4bfa5b062" rel="alternate" />
-  <published>2026-11-26T16:20:23Z</published>
-  <updated>2026-11-26T16:20:23Z</updated>
-  <author>
-   <name>juliwind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A README update adding the vp-vnp project to a formal-math project table. (Anthropic formal-math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/commit/d817c088ead81eb68dc1632eee84f7b176185ecd</id>
-  <title>README: drop review note from vp-vnp row</title>
-  <link href="https://github.com/anthropics/formal-math/commit/d817c088ead81eb68dc1632eee84f7b176185ecd" rel="alternate" />
-  <published>2026-11-26T16:20:23Z</published>
-  <updated>2026-11-26T16:20:23Z</updated>
-  <author>
-   <name>juliwind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A README edit removing a review note from the vp-vnp row of a formal-math project table. (Anthropic formal-math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.35799</id>
-  <title>Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\mathbb{R}^3$</title>
-  <link href="https://arxiv.org/abs/2611.35799" rel="alternate" />
-  <published>2026-11-26T09:19:52Z</published>
-  <updated>2026-11-26T09:19:52Z</updated>
-  <author>
-   <name>Zhengyu Li</name>
-  </author>
-  <author>
-   <name>Vijay Ganesh</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Agent-driven search for Kochen-Specker sets in R^3 with certificate checkers proven sound in Lean 4, giving a certified lower bound of 25. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@karlesmarin/117681113451491662</id>
-  <title>🧩 A practical guide to the Reusable layer of my formalizations: 56 machine-checked Lean 4 theorems from my papers, ready to import into…</title>
-  <link href="https://mathstodon.xyz/@karlesmarin/117681113451491662" rel="alternate" />
-  <published>2026-11-26T05:34:46Z</published>
-  <updated>2026-11-26T05:34:46Z</updated>
-  <author>
-   <name>@karlesmarin@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Guide to a reusable layer of 56 machine-checked Lean 4 theorems from formalization papers, with an example importing a Wolstenholme congruence. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

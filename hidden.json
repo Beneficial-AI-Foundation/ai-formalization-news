@@ -1,7 +1,81 @@
 {
  "version": 1,
- "updated": "2026-11-30T06:40:53Z",
+ "updated": "2026-12-01T06:41:27Z",
  "items": [
+  {
+   "id": "arxiv:2611.40652",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Can Self-Play Keep Improving Itself? One Step of Memory Raises Its Error Tolerance",
+   "url": "https://arxiv.org/abs/2611.40652",
+   "authors": [
+    "Yilin Jiang"
+   ],
+   "published": "2026-11-30T08:15:50Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "In self-play theorem proving without external data, a curriculum proposes problems from the prover's pass rates under a fixed verifier, and we ask whether this loop can keep growing when the prover may forget every problem it is not currently trained on. Chen and Li (2026) proved that a random-walk curriculum grows the knowledge exponentially below training error $Φ^2/2$, where $Φ$ is the conductance. We show that on the $3$-regular tree with edges subdivided into paths of length $L$, for each fixed $k$, every memoryless, time-homogeneous curriculum whose proposals lie within distance $k$…",
+   "summary": "Analysis of self-play curricula for theorem proving with a fixed verifier, framed mainly as a learning-theory result on memory and error tolerance.",
+   "score": 2,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2611.39625",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Residual Expertise Is Not Decision Value",
+   "url": "https://arxiv.org/abs/2611.39625",
+   "authors": [
+    "Nidhish Shah",
+    "Shaurjya Mandal",
+    "Asfandyar Azhar"
+   ],
+   "published": "2026-11-29T12:38:05Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Audits of human-AI complementarity target the wrong estimand. They ask whether the human knows more than the model; deployment asks whether that knowledge would change the action. Residual predictive expertise is not residual decision value. Deployment rewards actions, and a posterior movement that does not cross a reward-induced action boundary changes nothing; a signal can be informative under log-loss while leaving the model-only action optimal. We formalize the missing quantity as boundary regret: the regret of retaining the model-only action after observing the human signal. In any…",
+   "summary": "Decision-theoretic analysis of human-AI complementarity via boundary regret; no formal verification content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2611.39621",
+   "type": "paper",
+   "source": "arXiv math.OC",
+   "source_id": "arxiv-api",
+   "title": "Smoothness of the Feasible Set Does Not Accelerate Linear-Oracle Methods",
+   "url": "https://arxiv.org/abs/2611.39621",
+   "authors": [
+    "Sebastian Pokutta"
+   ],
+   "published": "2026-11-29T12:36:32Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Frank-Wolfe methods access the feasible region through a linear minimization oracle (LMO) and reach primal gap $O(LD^2/T)$ after $T$ oracle calls on compact convex sets of diameter $D$, the optimal order for such methods in general, and the accelerated rate $O(1/T^2)$ on strongly convex sets. We show that smoothness of the set does not help beyond a trivial reduction. For every $T\\ge0$, $β>0$ and $D>2/β$, and every randomized method making at most $T$ LMO calls, there is a $β$-smooth convex set of diameter at most $D$, on which every nonzero linear function has a unique minimizer, such that…",
+   "summary": "Convex optimization result on linear-oracle (Frank-Wolfe) methods and smoothness of feasible sets; no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2611.39150",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Base dependence and lowness for Kolmogorov-Loveland randomness",
+   "url": "https://arxiv.org/abs/2611.39150",
+   "authors": [
+    "Bjørn Kjos-Hanssen"
+   ],
+   "published": "2026-11-28T23:12:58Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "We derive three consequences of the recent separation of Kolmogorov-Loveland (KL) randomness from Martin-Löf (ML) randomness by Liu and Meng. First, KL-randomness of a real number depends on the base in which the real is written: there is a real whose base-$4$ expansion is KL-random while its binary expansion is not. The converse implication, from base $2$ to base $4$, holds. The proof combines the separation with the splitting theorem of Merkle, Miller, Nies, Reimann and Stephan. We run the Liu-Meng construction against the betting strategies that read the two bits of each base-$4$ digit…",
+   "summary": "Base dependence and lowness results for Kolmogorov-Loveland randomness; computability theory without formal proof checking.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
   {
    "id": "arxiv:2611.37762",
    "type": "paper",
@@ -534,6 +608,24 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Recursive estimators on drifting streams must forget stale data fast enough to track the target, yet slowly enough to average out noise. In prior-anchored ridge regression, this trade-off admits a closed-form spectral decomposition in which each eigen-direction interpolates between the data solution and the prior with pull weight $s_i = ρ/ (μ_i + ρ)$. When the anchor is refreshed every $k$ steps, we show that the moving-frame offset converges to a finite-cadence equilibrium that lags the pure-leaky path by an explicit $Δ_k(s)$ while reducing estimation variance by a factor $Ψ(s, r_k)$…",
    "summary": "Closed-form forgetting window analysis for streaming prior-anchored ridge regression.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2611.14573",
+   "type": "paper",
+   "source": "arXiv cs.DS",
+   "source_id": "arxiv-api",
+   "title": "The Exact Approximation Ratio of $k$-means++",
+   "url": "https://arxiv.org/abs/2611.14573",
+   "authors": [
+    "Aravind Reddy"
+   ],
+   "published": "2026-11-09T21:58:39Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "The $k$-means++ algorithm is the standard initialization for $k$-means clustering, one of the most widely used methods in machine learning and data analysis, adopted both for its empirical performance and its worst-case approximation guarantee. Given a finite Euclidean point set, $k$-means seeks $k$ centers minimizing the sum of squared distances from each point to its nearest center. $k$-means++ picks the first center uniformly at random from the points and each subsequent center with probability proportional to its squared distance to the nearest chosen center. Let $R_k$ be the smallest…",
+   "summary": "Exact approximation ratio of the k-means++ initialization for k-means clustering; no formal methods content.",
    "score": 1,
    "relevant": false,
    "hidden": true

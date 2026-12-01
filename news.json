@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01T05:29:21Z",
+ "updated": "2026-12-01T06:41:27Z",
  "items": [
   {
    "id": "u:eef77dda27bae294",
@@ -156,6 +156,23 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.41065",
+   "type": "paper",
+   "source": "arXiv eess.SP",
+   "source_id": "arxiv-api",
+   "title": "A Machine-Checked Theory of Dynamic Time Warping in Lean 4",
+   "url": "https://arxiv.org/abs/2611.41065",
+   "authors": [
+    "Srihari Maruthachalam"
+   ],
+   "published": "2026-11-30T12:39:58Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Dynamic time warping (DTW) is a standard dissimilarity measure for time series. In practice, large-scale DTW search depends on two ingredients whose correctness is usually argued on paper: global path constraints such as the Sakoe-Chiba band, and cheap lower bounds such as LB_Kim and LB_Keogh that prune candidates without false dismissals. We present a formalization of DTW in Lean 4 with mathlib, covering: warping paths and DTW as a minimum over them; correctness of the dynamic-programming recurrence; nonnegativity, symmetry and DTW(x,x)=0, with a machine-checked witness of the known failure…",
+   "summary": "Machine-checked Lean 4 and mathlib formalization of dynamic time warping, including lower bounds and DP recurrence correctness.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:3368f56fa6f7a433",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -224,6 +241,25 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.40888",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures",
+   "url": "https://arxiv.org/abs/2611.40888",
+   "authors": [
+    "Sebastian Ertel",
+    "Mohamed Elsheikh",
+    "Carmine Abate"
+   ],
+   "published": "2026-11-30T10:38:01Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "On serverless cloud platforms, an application consists of many functions that communicate through the network, which makes it hard to debug, monitor and verify. A growing line of work therefore lets developers write a sequential, imperative program and compiles it into a distributed application. The correctness of these compilers, however, rests on informal arguments, and a mechanized guarantee is hard to obtain: the compiled program runs concurrently but must keep the order of the updates to each state, it must not deadlock, and it may be run by many different executors. We implement a…",
+   "summary": "Formally verified compilation from sequential imperative programs to concurrent, distributed dataflow applications on serverless platforms.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:828043bf40df6b00",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -275,6 +311,52 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.40707",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+   "url": "https://arxiv.org/abs/2611.40707",
+   "authors": [
+    "Chengwu Liu",
+    "Zijin Feng",
+    "Ye Yuan",
+    "Yifang Qin",
+    "Botao Li",
+    "Jiaxuan Xie",
+    "Siqi Li",
+    "Pu Suo",
+    "Haoli Bai",
+    "Yichun Yin",
+    "Lifeng Shang",
+    "Ming Zhang"
+   ],
+   "published": "2026-11-30T08:53:20Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Driven by rapid progress in autoformalization and automated theorem proving, formal mathematics is scaling up: mathematicians, often with AI assistance, advance large formalization projects around Lean blueprints, which tightly link a LaTeX proof plan to the Lean codebase. As mathlib and proof automation evolve, finished proofs accumulate optimization opportunities. Yet even in the mature mathlib library, 41% of commits add no new mathematics but improve existing proofs (shortening, deduplication, faster compilation), and 62% of these span multiple files, beyond the reach of theorem-level…",
+   "summary": "OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40661",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels",
+   "url": "https://arxiv.org/abs/2611.40661",
+   "authors": [
+    "Yan Liu",
+    "Alex Potanin"
+   ],
+   "published": "2026-11-30T08:23:56Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Embedded systems are built from components that compute on private state and communicate over bounded buffers in shared memory; since a component must keep running rather than wait on a slower one, a sender drops a message when the buffer is full, and a receiver blocks when it is empty. Process calculi, the established basis for reasoning about communicating systems, model these channels as bounded queues that block a sender when full. The code itself, written in a low-level language such as C, intertwines computation and communication so tightly that the protocol is hard to recover for…",
+   "summary": "CoreFi, a core calculus for embedded systems with bounded shared-memory channels, aimed at reasoning about communicating components.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:5141771c6d92367d",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -289,6 +371,101 @@
    "source_text": "Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math #FormalVerification #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #LLMs #Logic #Math #Nqthm #RetoLean4 #Rocq",
    "summary": "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40606",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification",
+   "url": "https://arxiv.org/abs/2611.40606",
+   "authors": [
+    "Rui Ueyama",
+    "Takahiro Shinagawa"
+   ],
+   "published": "2026-11-30T07:32:18Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Executable formal specifications support reliable emulation, binary analysis, and formal verification of machine code. However, existing x86-64 specifications remain incomplete, and direct translations of instruction pseudocode introduce data-dependent branches that increase path exploration during symbolic execution. We present sail-x86, to our knowledge the most comprehensive executable formal specification of x86-64, written in Sail. It covers 96% (4,043 of 4,218) of the instructions in Intel's architecture manual and key system features including paging, exception handling, and…",
+   "summary": "sail-x86, an executable formal Sail specification of x86-64 for full-system execution and machine-code verification.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40581",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Normal Forms and Complete Relations for Circuits in Agda",
+   "url": "https://arxiv.org/abs/2611.40581",
+   "authors": [
+    "Xiaoning Bian",
+    "Yuan Feng"
+   ],
+   "published": "2026-11-30T07:03:26Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "A set of equations between circuits is complete if it derives every true equation. Normal-form proofs of completeness must show how to reduce a normal form after adjoining one more gate. Recent proofs have appendices hundreds of pages long, produced and checked by hand. We present an Agda library that mechanizes monoid and group presentations by generators and relations, normal forms, and completeness of finite relation sets for wire-indexed circuits. The library represents presented monoids as inductively generated congruences on free monoids of words and normal forms as standard-library…",
+   "summary": "Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40489",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Proving Termination and Correctness of the Partitioning Engine in the VeRAPAk Neural Network Verifier",
+   "url": "https://arxiv.org/abs/2611.40489",
+   "authors": [
+    "Mason Davis",
+    "Yongxi Sha",
+    "Bennet DenBleyker",
+    "Wen Li",
+    "Zhen Zhang"
+   ],
+   "published": "2026-11-30T05:37:35Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "Establishing trust in neural network verifiers is paramount for certifying safety-critical systems. However, these tools are inherently complex software, often relying on dynamic languages and external libraries that make them susceptible to bugs, non-terminating loops, or mathematically invalid guarantees. This paper presents a case study on formally verifying the core partitioning engine of VeRAPAk, a modular, refutation-based neural network verifier. Because VeRAPAk relies on swappable verification and falsification sub-routines, we isolate this central engine to establish mathematical…",
+   "summary": "Case study formally verifying termination and correctness of the partitioning engine in the VeRAPAk neural network verifier.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40479",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Enabling Formal Verification in a Common Model of Cognition",
+   "url": "https://arxiv.org/abs/2611.40479",
+   "authors": [
+    "Parth Ganeriwala",
+    "Miki Matsumuro",
+    "Frank E. Ritter",
+    "Siddhartha Bhattacharyya"
+   ],
+   "published": "2026-11-30T05:32:32Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "The development of accurate and efficient cognitive models remains a central challenge in cognitive science and artificial intelligence. This paper introduces a novel methodology that integrates formal verification techniques into cognitive model development, using the Common Model of Cognition (CMoC) as a unifying framework. By translating cognitive models into state machine representations, we enable automated analysis through formal verification tools such as nuXmv. We demonstrate this approach using three toy models, covering procedural execution, memory retrieval, and problem solving…",
+   "summary": "Integrates formal verification with nuXmv into Common Model of Cognition cognitive models via state machine translation.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.40218",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "FormalWeaver: Dependency-Aware Translation of Formal Repositories at Scale",
+   "url": "https://arxiv.org/abs/2611.40218",
+   "authors": [
+    "Hantao Lou",
+    "Alok Singh"
+   ],
+   "published": "2026-11-30T00:54:02Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "AI agents are increasingly capable of generating formal code and proofs under given specifications, but repository construction requires coherence of specifications and proofs across dependencies, beyond isolated theorem completion. Existing evaluations largely focus on declaration-level success and therefore do not directly measure whether an agent can preserve source coverage, specification semantics, and proof correctness together while growing an integrated repository. We study this gap through formal repository translation, where the task is to translate formal source repositories into…",
+   "summary": "Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -425,6 +602,37 @@
    "source_text": "We have formalized the classical statement for eight distinct real velocities in Lean 4.36.0. For each chosen runner, the theorem supplies a time when every other runner is at least one eighth of a lap away. The underlying integer theorem formalizes Matthieu Rosenfeld’s eight-runner result with a different geometric cutoff and prime schedule. [Rosenfeld](https://doi.org/10.1090/mcom/4243) The closed endpoint matters here. Rescaling preserves it exactly when the speeds are commensurate. Otherwise the reduction finds opposite, nonzero phase errors, applies the preceding real-speed case, and…",
    "summary": "Announces a Lean 4 formalization of the eight-runner Lonely Runner theorem for real velocities, building on Rosenfeld's integer result.",
    "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.38669",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics",
+   "url": "https://arxiv.org/abs/2611.38669",
+   "authors": [
+    "Kunihiko Takamatsu",
+    "Katsuhiko Murakami",
+    "Sayaka Matsumoto",
+    "Tomohiro Akiyama",
+    "Shimpei Matsumoto",
+    "Katsuyuki Kunida",
+    "Satoshi Takahashi",
+    "Tokuro Matsuo",
+    "Sachio Hirokawa",
+    "Kazuya Tsuruta",
+    "Ryosuke Kozaki",
+    "Shuto Nishida",
+    "Koma Takamatsu",
+    "Ford Lumban Gaol",
+    "Masao Mori"
+   ],
+   "published": "2026-11-28T09:10:03Z",
+   "fetched": "2026-12-01T06:41:27Z",
+   "source_text": "A Lean 4 proof of the Riemann Hypothesis was released on 20 November 2026 with 175,187 files and 17.4 million lines. Within a week it existed in three versions: the original release, a branch consolidated by volunteers (47,885 modules, 14.6 million lines), and a condensed rewriting that became the community's main line (802 files, 0.48 million lines, 2.8% of the original). We ask whether the reduction came from pruning or from rewriting, and how far pruning alone could have gone. Using compiled indexes and declaration-level dependency graphs, we trace declarations across the versions…",
+   "summary": "Traces declarations across three versions of a 17-million-line Lean 4 proof of the Riemann Hypothesis, comparing pruning and rewriting.",
+   "score": 5,
    "relevant": true
   },
   {
@@ -5203,185 +5411,6 @@
    "source_text": "The Abel-Ruffini theorem and the unsolvability of the quintic in the AFP",
    "summary": "Archive of Formal Proofs entry on the Abel-Ruffini theorem and the unsolvability of the quintic.",
    "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "u:1a8dd355632befa1",
-   "type": "lean",
-   "source": "Lean 4 releases",
-   "source_id": "lean4-releases",
-   "title": "Lean 4 v4.36.0-rc2 (pre-release)",
-   "url": "https://github.com/leanprover/lean4/releases/tag/v4.36.0-rc2",
-   "authors": [
-    "github-actions[bot]"
-   ],
-   "published": "2026-10-27T18:38:15Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "This is release candidate 2 for the v4.36.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.36.0/) for more information.",
-   "summary": "Release candidate 2 of Lean 4 v4.36.0, with a link to the release notes.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:2fe0a337539450f5",
-   "type": "social",
-   "source": "Lean FRO on Bluesky",
-   "source_id": "lean-fro-bluesky",
-   "title": "Software Verification in Lean on November 7 has reached in-person capacity! If you're interested in attending live, please join the…",
-   "url": "https://bsky.app/profile/lean-lang.org/post/3myurbly4ps2j",
-   "authors": [
-    "Lean FRO"
-   ],
-   "published": "2026-10-27T17:30:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Software Verification in Lean on November 7 has reached in-person capacity! If you're interested in attending live, please join the waitlist: A livestream link will be shared with all waitlisted registrants a few days before the event. [contains quote post or other embedded content]",
-   "summary": "Software Verification in Lean on November 7 has reached in-person capacity and is taking a waitlist.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.37498",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Global Choice without Excluded Middle in Dependent Type Theory",
-   "url": "https://arxiv.org/abs/2610.37498",
-   "authors": [
-    "Sewon Park"
-   ],
-   "published": "2026-10-27T16:22:03Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Diaconescu's theorem derives excluded middle from the axiom of choice, using propositional extensionality. We show that in dependent type theory without propositional extensionality, global choice alone does not imply excluded middle. We consider extensional Martin-Löf type theory with an impredicative universe of propositions included in the universe of types, extended with a global choice operator. We construct a consistent model of this type theory and show that the model refutes excluded middle and propositional extensionality. The model is built from staged sets, sets whose elements…",
-   "summary": "Shows in dependent type theory that global choice without propositional extensionality does not imply excluded middle, via a consistent model.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:b1cc44b2ee28b986",
-   "type": "event",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "FRIDA @ POPL 2027: Call for Talks",
-   "url": "https://discourse.rocq-prover.org/t/frida-popl-2027-call-for-talks/3162",
-   "authors": [
-    "giuliano"
-   ],
-   "published": "2026-10-27T15:06:31Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "FRIDA @ POPL 2027 - 13th Workshop on Formal Reasoning in Distributed Algorithms Monday 11 January 2027, Mexico City Submission deadline: Friday 6 November 2026 (AoE) popl27.sigplan.org FRIDA 2027 - (Workshop on Formal Reasoning in Distributed Algorithms) - POPL... FRIDA 2027, the 13th Workshop on Formal Reasoning in Distributed Algorithms, is a one-day workshop held on Monday 11 January 2027. The call for talks is open: submit a short abstract and a PDF of at most 2 pages at https://frida2027.hotcrp.com/ by... Dear colleagues, FRIDA brings together researchers in distributed algorithms…",
-   "summary": "Call for talks at FRIDA 2027, the workshop on formal reasoning in distributed algorithms at POPL, January 2027.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.37244",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Preserving Separation Logic Specifications through Compilation",
-   "url": "https://arxiv.org/abs/2610.37244",
-   "authors": [
-    "Carmine Abate",
-    "Kleio Liotati",
-    "František Farka",
-    "Sebastian Ertel"
-   ],
-   "published": "2026-10-27T13:46:09Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Program specifications in separation logic describe ownership of resources and serve as logical interfaces for local reasoning. Compiler correctness, expressed as semantics preservation, does not by itself supply such an interface for compiled code, because it does not explicitly relate source and target resources and assertions. We investigate WP-preserving compilation: when a compiler translates a source program, the weakest preconditions that the program satisfies in a separation logic carry over to the compiled program. Our proof technique consists of a resource-aware simulation over…",
-   "summary": "Studies compilation that preserves separation logic weakest preconditions from source to compiled programs, using a resource-aware simulation proof technique.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:8f9efac550fde9af",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/CFSG: A Lean formalization of the Classification of Finite Simple Groups",
-   "url": "https://github.com/AxiomMath/CFSG",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-10-27T13:19:32Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "A Lean formalization of the Classification of Finite Simple Groups (GitHub repository, created 27 Oct 2026).",
-   "summary": "A Lean formalization of the Classification of Finite Simple Groups.",
-   "score": 5,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.36798",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Polymorphic First-Class Environments",
-   "url": "https://arxiv.org/abs/2610.36798",
-   "authors": [
-    "Jinhao Tan",
-    "Jam Kabeer Ali Khan",
-    "Bruno C. d. S. Oliveira"
-   ],
-   "published": "2026-10-27T07:59:35Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "First-class environments expose runtime environments as ordinary values and support a substitution-free, environment-based operational semantics. They also support applications such as first-class modules, dynamic composition of environment fragments, and sandboxing via local environments. Existing environment-based calculi, however, are mostly studied in a simply typed setting and stop short of System F and polymorphism. We present $F_E$, a polymorphic calculus with first-class environments that conservatively extends System F with a small-step environment semantics. $F_E$ eliminates all…",
-   "summary": "Presents F_E, a polymorphic System F extension with first-class environments and a small-step environment semantics.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:e3f6455a0f2c3881",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "T. Balaban Coercivity Lemma for 3D Yang Mills",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/T.2E.20Balaban.20Coercivity.20Lemma.20for.203D.20Yang.20Mills/near/635289208",
-   "authors": [
-    "Sebastián Rodrigo"
-   ],
-   "published": "2026-10-27T05:44:49Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Hello. In lights of the recent announcement by Open AI, I would like to share the project I had been working the past few months. I have formalized the coercivity lemma of Balaban´s 3D UV renormalization group. It is a crucial building block of any would-be proof of 3D Yang Mills that goes through his work. On his papers, Balaban supplies the proof for flat fields (U=1), while deferring the proof for general U as something that \"Follows from the methods in Sect. B\", this project finishes that proof, providing a functional version of the lemma depicted in p.428 of \"Propagators for lattice…",
-   "summary": "Formalization in Lean of the coercivity lemma from Balaban's 3D UV renormalization group, a step toward 3D Yang-Mills.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.36669",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Proof Repair and (Co)algebra Equivalences",
-   "url": "https://arxiv.org/abs/2610.36669",
-   "authors": [
-    "E. G Plante",
-    "Eric Paul",
-    "Cosmo Viola",
-    "G. A. Kavvos",
-    "Talia Ringer"
-   ],
-   "published": "2026-10-27T05:40:52Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Maintaining formal proofs in response to breaking changes in their dependencies is a major challenge of proof engineering. Proof repair is a kind of proof automation that lessens the burden of this challenge by automatically adapting proofs in response to those changes. While proof repair is well understood through an algorithmic lens, it has, until now, been poorly understood through a theoretical lens. We address this gap by giving the first foundational treatment of proof repair, focusing in particular on type-theoretic proof repair in response to changes in datatypes. Our key insight is…",
-   "summary": "Gives a first foundational treatment of type-theoretic proof repair for changes in datatypes, using (co)algebra equivalences.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:a8f7a54fc3e7e452",
-   "type": "lean",
-   "source": "Anthropic formal-math (GitHub)",
-   "source_id": "anthropic-formal-math",
-   "title": "Add eth: paper and Lean 4 formalization of \"A 2^o(n) Time Algorithm f…",
-   "url": "https://github.com/anthropics/formal-math/commit/16a5ce41304fcdaea4e0be7c132e1c361dc26da5",
-   "authors": [
-    "ecprice-ant"
-   ],
-   "published": "2026-10-27T03:07:21Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Add eth: paper and Lean 4 formalization of \"A 2^o(n) Time Algorithm for 3-SAT\" (#31) Adds eth/, a self-contained Lake project (Lean v4.33.1, Mathlib v4.33.1), with the paper as eth/paper.pdf. MainResults.lean states two propositions on Mathlib's Turing machines: that the Exponential Time Hypothesis is false, and the paper's main theorem, that one deterministic machine counts, for every k, the satisfying assignments of k-CNF formulas within the stated time bound. Solution.lean proves both from the files under proof/, and comparator.json names them for Comparator. The only two sorry are in…",
-   "summary": "Anthropic repository adding a paper and Lean 4 formalization of a 2^o(n) time algorithm for 3-SAT, with Comparator config.",
-   "score": 4,
    "relevant": true
   }
  ]

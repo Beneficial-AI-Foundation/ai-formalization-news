@@ -112,6 +112,17 @@
    "lean-zulip"
   ],
   [
+   "arxiv:2611.41065",
+   "paper",
+   "arXiv eess.SP",
+   "A Machine-Checked Theory of Dynamic Time Warping in Lean 4",
+   "https://arxiv.org/abs/2611.41065",
+   "2026-11-30T12:39:58Z",
+   "Machine-checked Lean 4 and mathlib formalization of dynamic time warping, including lower bounds and DP recurrence correctness.",
+   "Srihari Maruthachalam",
+   "arxiv-api"
+  ],
+  [
    "u:3368f56fa6f7a433",
    "social",
    "#leanprover on Mathstodon",
@@ -156,6 +167,17 @@
    "mathstodon-leanprover"
   ],
   [
+   "arxiv:2611.40888",
+   "paper",
+   "arXiv cs.PL",
+   "From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures",
+   "https://arxiv.org/abs/2611.40888",
+   "2026-11-30T10:38:01Z",
+   "Formally verified compilation from sequential imperative programs to concurrent, distributed dataflow applications on serverless platforms.",
+   "Sebastian Ertel, Mohamed Elsheikh, Carmine Abate",
+   "arxiv-api"
+  ],
+  [
    "u:828043bf40df6b00",
    "lean",
    "Lean Zulip announcements",
@@ -189,6 +211,28 @@
    "mathstodon-leanprover"
   ],
   [
+   "arxiv:2611.40707",
+   "paper",
+   "arXiv cs.AI",
+   "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+   "https://arxiv.org/abs/2611.40707",
+   "2026-11-30T08:53:20Z",
+   "OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale.",
+   "Chengwu Liu, Zijin Feng, Ye Yuan, Yifang Qin, Botao Li",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.40661",
+   "paper",
+   "arXiv cs.PL",
+   "CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels",
+   "https://arxiv.org/abs/2611.40661",
+   "2026-11-30T08:23:56Z",
+   "CoreFi, a core calculus for embedded systems with bounded shared-memory channels, aimed at reasoning about communicating components.",
+   "Yan Liu, Alex Potanin",
+   "arxiv-api"
+  ],
+  [
    "u:5141771c6d92367d",
    "social",
    "#leanprover on Mathstodon",
@@ -198,6 +242,61 @@
    "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover"
+  ],
+  [
+   "arxiv:2611.40606",
+   "paper",
+   "arXiv cs.PL",
+   "sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification",
+   "https://arxiv.org/abs/2611.40606",
+   "2026-11-30T07:32:18Z",
+   "sail-x86, an executable formal Sail specification of x86-64 for full-system execution and machine-code verification.",
+   "Rui Ueyama, Takahiro Shinagawa",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.40581",
+   "paper",
+   "arXiv cs.LO",
+   "Normal Forms and Complete Relations for Circuits in Agda",
+   "https://arxiv.org/abs/2611.40581",
+   "2026-11-30T07:03:26Z",
+   "Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits.",
+   "Xiaoning Bian, Yuan Feng",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.40489",
+   "paper",
+   "arXiv cs.LO",
+   "Proving Termination and Correctness of the Partitioning Engine in the VeRAPAk Neural Network Verifier",
+   "https://arxiv.org/abs/2611.40489",
+   "2026-11-30T05:37:35Z",
+   "Case study formally verifying termination and correctness of the partitioning engine in the VeRAPAk neural network verifier.",
+   "Mason Davis, Yongxi Sha, Bennet DenBleyker, Wen Li, Zhen Zhang",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.40479",
+   "paper",
+   "arXiv cs.LO",
+   "Enabling Formal Verification in a Common Model of Cognition",
+   "https://arxiv.org/abs/2611.40479",
+   "2026-11-30T05:32:32Z",
+   "Integrates formal verification with nuXmv into Common Model of Cognition cognitive models via state machine translation.",
+   "Parth Ganeriwala, Miki Matsumuro, Frank E. Ritter, Siddhartha Bhattacharyya",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2611.40218",
+   "paper",
+   "arXiv cs.LG",
+   "FormalWeaver: Dependency-Aware Translation of Formal Repositories at Scale",
+   "https://arxiv.org/abs/2611.40218",
+   "2026-11-30T00:54:02Z",
+   "Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness.",
+   "Hantao Lou, Alok Singh",
+   "arxiv-api"
   ],
   [
    "u:2e439887033e7ae8",
@@ -286,6 +385,17 @@
    "Announces a Lean 4 formalization of the eight-runner Lonely Runner theorem for real velocities, building on Rosenfeld's integer result.",
    "Leon",
    "lean-zulip"
+  ],
+  [
+   "arxiv:2611.38669",
+   "paper",
+   "arXiv cs.AI",
+   "Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics",
+   "https://arxiv.org/abs/2611.38669",
+   "2026-11-28T09:10:03Z",
+   "Traces declarations across three versions of a 17-million-line Lean 4 proof of the Riemann Hypothesis, comparing pruning and rewriting.",
+   "Kunihiko Takamatsu, Katsuhiko Murakami, Sayaka Matsumoto, Tomohiro Akiyama, Shimpei Matsumoto",
+   "arxiv-api"
   ],
   [
    "u:35bf6a73d3b632e9",
