@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-02T10:27:22Z",
+ "updated": "2026-12-02T15:26:37Z",
  "items": [
+  {
+   "id": "u:ea2b028e88175711",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre…",
+   "url": "https://mastodon.social/@linuxmint_hun/117717245732507609",
+   "authors": [
+    "@linuxmint_hun@mastodon.social"
+   ],
+   "published": "2026-12-02T14:43:41Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre, barrier‑invariánsokra. Unsafe‑mentes \"speed‑of‑light\" kernekek, 45 páros GPU‑sync teszt, és MSVC Windows host/device támogatás. #CUDA #Rust #GPU #Lean4…",
+   "summary": "Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:880aa0ca1622b6c3",
    "type": "social",
@@ -197,6 +214,27 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.01482",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task",
+   "url": "https://arxiv.org/abs/2612.01482",
+   "authors": [
+    "Wenjie Zhang",
+    "Yun Lin",
+    "Zining He",
+    "Meiqi Wu",
+    "Jin Song Dong"
+   ],
+   "published": "2026-12-01T10:26:08Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "LLMs now generate large amounts of usable code, but formal verification can certify it only against a specification, and in practice the intended specification usually exists only as an informal natural-language comment. We study Formal Specification Synthesis: given a natural-language requirement and a fixed formal signature, synthesize a Lean specification of the intended input-output relation. Direct LLM translation makes formalization choices, such as relation shape, guard scope, and collection semantics, implicitly in one step, and often yields plausible but under-constrained…",
+   "summary": "SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:dbb72220c0881e79",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -211,6 +249,23 @@
    "source_text": "The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org #LeanProver #LeanLang #ITP",
    "summary": "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.01141",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+   "url": "https://arxiv.org/abs/2612.01141",
+   "authors": [
+    "Sebastian Senge"
+   ],
+   "published": "2026-12-01T07:02:50Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "We present LAIF (Low hAngIng Fruits), autoresearch for the rest of us: a framework for autoresearch on open computational problems that individuals can run without fleet-scale infrastructure, unpublished frontier models or unlimited token budgets. LAIF does not aim at the great open problems of mathematics and science, such as the Riemann hypothesis, for which a machine-checked proof has recently been released. It aims at the ordinary results that most research consists of: the low-hanging fruits on which more spectacular work can build. Language-model agents select open questions stated in…",
+   "summary": "LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing.",
+   "score": 2,
    "relevant": true
   },
   {
@@ -367,6 +422,26 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.41820",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+   "url": "https://arxiv.org/abs/2611.41820",
+   "authors": [
+    "Ke Zhang",
+    "Pengzhen Lin",
+    "Zhouxing Shi",
+    "Maziar Raissi"
+   ],
+   "published": "2026-11-30T18:27:01Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-tuning, is served with vLLM on four A100 80 GB GPUs and drives one tool-calling agent per problem, while the node's CPUs compile, measure and search around it. The agent edits the reference proof…",
+   "summary": "Describes an open-weight LLM agent for Lean 4 proof refactoring, entered in the Lean Refactor Arena, running on four A100 GPUs.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:d30aa515f1d3a186",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -381,6 +456,23 @@
    "source_text": "Hi everyone, I would like to share a self-contained **pure Lean 4.36.0** formalization (zero Mathlib, zero `sorry`, zero `native_decide`, CI green with `lake build` + `leanchecker` + 52 `#print axioms` checks) of upper and lower bounds for the Zarankiewicz problem $$z(m, n; 3, 3)$$ across the 22-cell frontier $$12 \\le m \\le 16$$, $$17 \\le n \\le 23$$: - **Repository:** https://github.com/carlosmtravis182-sketch/zarankiewicz-extremal-lean4 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.24692101 **Summary of results (as of Nov 30, 2026):** - **14 self-contained kernel-verified upper bounds**…",
    "summary": "Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.41529",
+   "type": "paper",
+   "source": "arXiv quant-ph",
+   "source_id": "arxiv-api",
+   "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2",
+   "url": "https://arxiv.org/abs/2611.41529",
+   "authors": [
+    "Konstantinos Karagiannis"
+   ],
+   "published": "2026-11-30T16:16:55Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "Grover search against symmetric primitives is costed under a depth cap: NIST's MAXDEPTH forces an attacker to parallelise, and parallel Grover pays for depth in work. We give a machine-checked account of that accounting, built on DeepMind's Lean 4 formal-quantum-computation library. We add an ASAP circuit-depth and T-depth semantics, which the library lacks, and prove that disjoint parallel composition preserves both. Taking Zalka's parallel lower bound as the single cited hypothesis, we prove that parallelism never reduces total work, that a depth cap $D$ forces $m \\geq \\lceil (Sτ/D)^2…",
+   "summary": "Machine-checked Lean 4 account of depth-constrained costs for Grover attacks on AES and SHA-2, extending DeepMind's formal quantum library with circuit-depth…",
+   "score": 4,
    "relevant": true
   },
   {
@@ -5336,103 +5428,6 @@
    "source_text": "Agentic systems translate natural-language requests into executable artifacts while managing ambiguity and inference cost. We evaluate seven autoformalization workflows on SQL and first-order logic benchmarks for ambiguous inputs. Across five SQL workflows, the raw model leads with F1 of 53.35% on AMBROSIA and 60.85% on AmbiQT. On AmP, DRIFT gains 15.98 F1 points over the raw model at 2.03 times its token cost, whereas LoC uses 18.65 times the raw model's tokens with lower F1. Within AutoCedar, structured interpretation lowers F1 by 6.44-6.95 points and raises AMBROSIA token use 2.2-fold…",
    "summary": "Evaluates autoformalization workflows translating ambiguous natural language into SQL and first-order logic, comparing F1 and token cost.",
    "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.00287",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "VerusWeave: A Benchmark for Proof Repair in Concurrent Verus Programs",
-   "url": "https://arxiv.org/abs/2611.00287",
-   "authors": [
-    "Pedro Ribeiro",
-    "Martim Afonso",
-    "André Vasconcelos",
-    "João F. Ferreira"
-   ],
-   "published": "2026-10-30T19:14:32Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Concurrent software underpins critical infrastructure, including operating systems and databases, yet thread interactions can have bugs that bypass conventional testing. Verus extends Rust with formal verification capabilities, enabling developers to specify, implement and prove the correctness of concurrent code in the same language. Although coding agents have been explored for automated proof construction, existing Verus benchmarks offer limited coverage of concurrency-specific examples that connect atomic operations to abstract protocols. To address this gap, we introduce VerusWeave, the…",
-   "summary": "VerusWeave is a benchmark for proof repair in concurrent Verus programs, targeting coding agents on atomic operations and abstract protocols.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.00269",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Automated Theorem Generation in First-Order Logic by Construction from Triangular Standard Contradictions",
-   "url": "https://arxiv.org/abs/2611.00269",
-   "authors": [
-    "Yang Xu",
-    "Shuwei Chen",
-    "Hailin Guo",
-    "Jun Liu"
-   ],
-   "published": "2026-10-30T18:54:26Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Automated theorem generation (ATG) seeks to construct new theorems rather than merely prove given conjectures. Existing approaches typically generate candidate statements that require subsequent proof or formal verification. We propose a constructive framework for ATG in first-order logic based on triangular standard contradictions. The method constructs minimally unsatisfiable clause sets from selected first-order literals, then forms theorems by retaining some clauses as premises and taking the negation of one clause, or a conjunction of clauses, as the conclusion. Minimal unsatisfiability…",
-   "summary": "Constructive framework for automated theorem generation in first-order logic from minimally unsatisfiable clause sets.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.00176",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "Coinduction in Grounded Arithmetic",
-   "url": "https://arxiv.org/abs/2611.00176",
-   "authors": [
-    "Bryan Ford"
-   ],
-   "published": "2026-10-30T14:42:08Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "A grounded arithmetic counts a sentence true only when a terminating process establishes it; a sentence no such process settles has no value. Such a logic can state that an event happens, but not that it never happens under unbounded choice. This paper extends such a logic so that it can. The base is Reflective Grounded Arithmetic (RGA) with Inductive Grounded Arithmetic (IGA)'s least-fixed-point reading and ground induction. It adds a separate greatest-fixed-point former $ν$ with Park's coinduction rule, proves that one former cannot carry both ground induction and coinduction, and adds a…",
-   "summary": "Extends Reflective Grounded Arithmetic with a greatest-fixed-point coinduction former and proves a limitation on combining it with ground induction.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.41536",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "DAPS: Dependency-Aware Premise Selection for LLM Theorem Proving",
-   "url": "https://arxiv.org/abs/2610.41536",
-   "authors": [
-    "Zixuan Chen",
-    "Wenyuan Jiang",
-    "Junling Wang",
-    "Mrinmaya Sachan",
-    "Yinya Huang"
-   ],
-   "published": "2026-10-30T10:28:34Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "LLM-based theorem proving in Lean 4 has advanced rapidly, but provers are difficult to leverage newly contributed lemmas, because retrieval skews toward popular foundational lemmas, leaving the right premises buried among hundreds of thousands of candidates. Existing neural selectors rank candidates by semantic similarity, with three intrinsic limitations: frequency-skewed retrieval, isolated pairwise ranking, and degradation on out-of-distribution queries such as competition problems and informal language. Given that mathematics is structured by dependencies rather than similarities, we…",
-   "summary": "DAPS is a dependency-aware premise selection method for LLM theorem proving in Lean 4, addressing retrieval skew toward popular lemmas.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.41202",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Iris on Indirection Theory: Lightweight Higher-order Ghost State",
-   "url": "https://arxiv.org/abs/2610.41202",
-   "authors": [
-    "Darius Foo",
-    "Viet-Anh Nguyen",
-    "Wei-Ngan Chin"
-   ],
-   "published": "2026-10-30T03:25:12Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Today, semantic models of languages with concurrency and higher-order state are constructed using step-indexed predicates over resources and higher-order ghost state. There are two main lines of work for constructing such models. On the one hand, Iris provides these in full generality, at the cost of a large body of mechanised domain theory that is difficult to learn and port to new proof assistants. On the other hand, Indirection Theory is much simpler through the use of ordinary dependent types, but its foundation in separation algebra limits the expressiveness of its resource model…",
-   "summary": "Proposes lightweight higher-order ghost state for semantic models using Indirection Theory with ordinary dependent types, as an alternative to Iris.",
-   "score": 3,
    "relevant": true
   }
  ]

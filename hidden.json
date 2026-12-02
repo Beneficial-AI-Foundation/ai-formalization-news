@@ -1,7 +1,51 @@
 {
  "version": 1,
- "updated": "2026-12-01T06:41:27Z",
+ "updated": "2026-12-02T15:26:37Z",
  "items": [
+  {
+   "id": "arxiv:2612.00659",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Towards Transparent Semantic Communications: The Role of Explainable AI and VLMs in 6G",
+   "url": "https://arxiv.org/abs/2612.00659",
+   "authors": [
+    "Shavbo Salehi",
+    "Pedro Enrique Iturria-Rivera",
+    "Medhat Elsayed",
+    "Majid Bavand",
+    "Yigit Ozcan",
+    "Melike Erol-Kantarci"
+   ],
+   "published": "2026-12-01T01:10:22Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "Semantic communication represents a paradigm shift beyond Shannon's theory on channel capacity by prioritizing the transmission of task-relevant meaning rather than raw bits, thereby facilitating the transition to sixth-generation (6G) networks through improved spectral efficiency and reduced latency. In parallel, artificial intelligence (AI), driven by generative models, large language models (LLMs), and vision-language models (VLMs), is rapidly reshaping wireless system design, enabling significant advances in resource allocation, channel estimation, and the emergence of AI-native air…",
+   "summary": "Survey of explainable AI and vision-language models in 6G semantic communications, with no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.00411",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+   "url": "https://arxiv.org/abs/2612.00411",
+   "authors": [
+    "Hantao Lou",
+    "Xinxiong Wu",
+    "Jiayi Zhou",
+    "Yaodong Yang"
+   ],
+   "published": "2026-11-30T21:45:50Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "Large language model agents are increasingly deployed in domains with real-world consequences, where they operate through complex reasoning processes involving tool use, environment interaction, and multi-agent coordination. This expansion creates a reliability concern beyond existing ad hoc intervention or post hoc moderation: How can agentic communication preserve precise specification without demanding end-to-end formalization? In this paper, we introduce FormalClaw, a verification-grounded communication protocol for agents. FormalClaw replaces unstructured instruction with…",
+   "summary": "Proposes FormalClaw, a verification-grounded communication protocol for LLM agents, without formal proof content shown in the excerpt.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
   {
    "id": "arxiv:2611.40652",
    "type": "paper",

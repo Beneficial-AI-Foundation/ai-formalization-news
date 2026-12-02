@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-02T10:27:22Z</updated>
+ <updated>2026-12-02T15:26:37Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@linuxmint_hun/117717245732507609</id>
+  <title>Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre…</title>
+  <link href="https://mastodon.social/@linuxmint_hun/117717245732507609" rel="alternate" />
+  <published>2026-12-02T14:43:41Z</published>
+  <updated>2026-12-02T14:43:41Z</updated>
+  <author>
+   <name>@linuxmint_hun@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259</id>
   <title>Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf…</title>
@@ -163,6 +175,30 @@
   <summary type="text">A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points. (Hacker News)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.01482</id>
+  <title>SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task</title>
+  <link href="https://arxiv.org/abs/2612.01482" rel="alternate" />
+  <published>2026-12-01T10:26:08Z</published>
+  <updated>2026-12-01T10:26:08Z</updated>
+  <author>
+   <name>Wenjie Zhang</name>
+  </author>
+  <author>
+   <name>Yun Lin</name>
+  </author>
+  <author>
+   <name>Zining He</name>
+  </author>
+  <author>
+   <name>Meiqi Wu</name>
+  </author>
+  <author>
+   <name>Jin Song Dong</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code. (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117709946361992902</id>
   <title>The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org…</title>
   <link href="https://mathstodon.xyz/@Jose_A_Alonso/117709946361992902" rel="alternate" />
@@ -173,6 +209,18 @@
   </author>
   <category term="social" />
   <summary type="text">The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.01141</id>
+  <title>LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026</title>
+  <link href="https://arxiv.org/abs/2612.01141" rel="alternate" />
+  <published>2026-12-01T07:02:50Z</published>
+  <updated>2026-12-01T07:02:50Z</updated>
+  <author>
+   <name>Sebastian Senge</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823</id>
@@ -283,6 +331,27 @@
   <summary type="text">A Lean Zulip project proposes an updated, searchable Counterexamples in Topology database, using an Equational Theories style approach with LLMs resolving… (Lean Zulip discussions)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2611.41820</id>
+  <title>A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model</title>
+  <link href="https://arxiv.org/abs/2611.41820" rel="alternate" />
+  <published>2026-11-30T18:27:01Z</published>
+  <updated>2026-11-30T18:27:01Z</updated>
+  <author>
+   <name>Ke Zhang</name>
+  </author>
+  <author>
+   <name>Pengzhen Lin</name>
+  </author>
+  <author>
+   <name>Zhouxing Shi</name>
+  </author>
+  <author>
+   <name>Maziar Raissi</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes an open-weight LLM agent for Lean 4 proof refactoring, entered in the Lean Refactor Arena, running on four A100 GPUs. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zarankiewicz.20z.28m.2Cn.3B3.2C3.29.20bounds.20in.20pure.20Lean.204.2E36.2E0/near/644833481</id>
   <title>Zarankiewicz z(m,n;3,3) bounds in pure Lean 4.36.0</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zarankiewicz.20z.28m.2Cn.3B3.2C3.29.20bounds.20in.20pure.20Lean.204.2E36.2E0/near/644833481" rel="alternate" />
@@ -293,6 +362,18 @@
   </author>
   <category term="lean" />
   <summary type="text">Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2611.41529</id>
+  <title>Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2</title>
+  <link href="https://arxiv.org/abs/2611.41529" rel="alternate" />
+  <published>2026-11-30T16:16:55Z</published>
+  <updated>2026-11-30T16:16:55Z</updated>
+  <author>
+   <name>Konstantinos Karagiannis</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Machine-checked Lean 4 account of depth-constrained costs for Grover attacks on AES and SHA-2, extending DeepMind's formal quantum library with circuit-depth… (arXiv quant-ph)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2611.41065</id>
@@ -632,77 +713,5 @@
   </author>
   <category term="lean" />
   <summary type="text">A Lean Zulip post reporting a formalization of first sign changes in primitive representation counts for two families of Gross lattices at p=59. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@gotrevor/117695788626573901</id>
-  <title>Snaky loses on 9×9. Harary's Snaky hexomino can't be forced by the first player on a 9×9 board, which settles a case that QBF solvers had…</title>
-  <link href="https://mathstodon.xyz/@gotrevor/117695788626573901" rel="alternate" />
-  <published>2026-11-28T19:46:52Z</published>
-  <updated>2026-11-28T19:46:52Z</updated>
-  <author>
-   <name>@gotrevor@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Announces a computer-search result settling Harary's Snaky hexomino on 9×9 boards, with a 3.65M-node Breaker certificate as the proof. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zero-Mathlib.20Lean.204.2E36.20Schrijver.20PSD.3A.2012.20.3C.3D.20M_3.2812.29.20.3C.3D.2013/near/644378124</id>
-  <title>Zero-Mathlib Lean 4.36 Schrijver PSD: 12 &lt;= M_3(12) &lt;= 13</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zero-Mathlib.20Lean.204.2E36.20Schrijver.20PSD.3A.2012.20.3C.3D.20M_3.2812.29.20.3C.3D.2013/near/644378124" rel="alternate" />
-  <published>2026-11-28T16:10:57Z</published>
-  <updated>2026-11-28T16:10:57Z</updated>
-  <author>
-   <name>Mizo Pl</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A zero-Mathlib Lean 4 proof suite certifying binary deletion-correcting code bounds up to 4,096 vertices, checked in the pure kernel without native_decide or… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Real.20velocities.20in.20the.20eight-runner.20Lonely.20Runner.20theorem/near/644366245</id>
-  <title>Real velocities in the eight-runner Lonely Runner theorem</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Real.20velocities.20in.20the.20eight-runner.20Lonely.20Runner.20theorem/near/644366245" rel="alternate" />
-  <published>2026-11-28T14:09:34Z</published>
-  <updated>2026-11-28T14:09:34Z</updated>
-  <author>
-   <name>Leon</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Announces a Lean 4 formalization of the eight-runner Lonely Runner theorem for real velocities, building on Rosenfeld's integer result. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.38669</id>
-  <title>Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics</title>
-  <link href="https://arxiv.org/abs/2611.38669" rel="alternate" />
-  <published>2026-11-28T09:10:03Z</published>
-  <updated>2026-11-28T09:10:03Z</updated>
-  <author>
-   <name>Kunihiko Takamatsu</name>
-  </author>
-  <author>
-   <name>Katsuhiko Murakami</name>
-  </author>
-  <author>
-   <name>Sayaka Matsumoto</name>
-  </author>
-  <author>
-   <name>Tomohiro Akiyama</name>
-  </author>
-  <author>
-   <name>Shimpei Matsumoto</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Traces declarations across three versions of a 17-million-line Lean 4 proof of the Riemann Hypothesis, comparing pruning and rewriting. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://mastodon.social/@rmathew/117692263065895956</id>
-  <title>Umm…Ada/SPARK? “To Save Software Engineering From LLMs, We Need A Mainstream Verifiable Language”, Blaine Hansen…</title>
-  <link href="https://mastodon.social/@rmathew/117692263065895956" rel="alternate" />
-  <published>2026-11-28T04:50:16Z</published>
-  <updated>2026-11-28T04:50:16Z</updated>
-  <author>
-   <name>@rmathew@mastodon.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post pointing to an essay arguing for a mainstream verifiable language such as Ada/SPARK to counter LLM-generated software. (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>

@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:ea2b028e88175711",
+   "social",
+   "#formalverification on Mathstodon",
+   "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre…",
+   "https://mastodon.social/@linuxmint_hun/117717245732507609",
+   "2026-12-02T14:43:41Z",
+   "Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels.",
+   "@linuxmint_hun@mastodon.social",
+   "mathstodon-formalverification"
+  ],
+  [
    "u:880aa0ca1622b6c3",
    "social",
    "#itp on Mathstodon",
@@ -134,6 +145,17 @@
    "hackernews"
   ],
   [
+   "arxiv:2612.01482",
+   "paper",
+   "arXiv cs.SE",
+   "SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task",
+   "https://arxiv.org/abs/2612.01482",
+   "2026-12-01T10:26:08Z",
+   "SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code.",
+   "Wenjie Zhang, Yun Lin, Zining He, Meiqi Wu, Jin Song Dong",
+   "arxiv-api"
+  ],
+  [
    "u:dbb72220c0881e79",
    "social",
    "#leanprover on Mathstodon",
@@ -143,6 +165,17 @@
    "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover"
+  ],
+  [
+   "arxiv:2612.01141",
+   "paper",
+   "arXiv cs.AI",
+   "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+   "https://arxiv.org/abs/2612.01141",
+   "2026-12-01T07:02:50Z",
+   "LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing.",
+   "Sebastian Senge",
+   "arxiv-api"
   ],
   [
    "u:eef77dda27bae294",
@@ -244,6 +277,17 @@
    "lean-zulip-discussions"
   ],
   [
+   "arxiv:2611.41820",
+   "paper",
+   "arXiv cs.AI",
+   "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+   "https://arxiv.org/abs/2611.41820",
+   "2026-11-30T18:27:01Z",
+   "Describes an open-weight LLM agent for Lean 4 proof refactoring, entered in the Lean Refactor Arena, running on four A100 GPUs.",
+   "Ke Zhang, Pengzhen Lin, Zhouxing Shi, Maziar Raissi",
+   "arxiv-api"
+  ],
+  [
    "u:d30aa515f1d3a186",
    "lean",
    "Lean Zulip announcements",
@@ -253,6 +297,17 @@
    "Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values.",
    "Carlos David Montilva",
    "lean-zulip"
+  ],
+  [
+   "arxiv:2611.41529",
+   "paper",
+   "arXiv quant-ph",
+   "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2",
+   "https://arxiv.org/abs/2611.41529",
+   "2026-11-30T16:16:55Z",
+   "Machine-checked Lean 4 account of depth-constrained costs for Grover attacks on AES and SHA-2, extending DeepMind's formal quantum library with circuit-depth…",
+   "Konstantinos Karagiannis",
+   "arxiv-api"
   ],
   [
    "arxiv:2611.41065",

@@ -88,6 +88,27 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.00411",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+   "url": "https://arxiv.org/abs/2612.00411",
+   "authors": [
+    "Hantao Lou",
+    "Xinxiong Wu",
+    "Jiayi Zhou",
+    "Yaodong Yang"
+   ],
+   "published": "2026-11-30T21:45:50Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "Large language model agents are increasingly deployed in domains with real-world consequences, where they operate through complex reasoning processes involving tool use, environment interaction, and multi-agent coordination. This expansion creates a reliability concern beyond existing ad hoc intervention or post hoc moderation: How can agentic communication preserve precise specification without demanding end-to-end formalization? In this paper, we introduce FormalClaw, a verification-grounded communication protocol for agents. FormalClaw replaces unstructured instruction with…",
+   "summary": "Proposes FormalClaw, a verification-grounded communication protocol for LLM agents, without formal proof content shown in the excerpt.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:14d23998f9e80a28",
    "type": "lean",
    "source": "Anthropic formal-math (GitHub)",
@@ -122,6 +143,26 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2611.41820",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+   "url": "https://arxiv.org/abs/2611.41820",
+   "authors": [
+    "Ke Zhang",
+    "Pengzhen Lin",
+    "Zhouxing Shi",
+    "Maziar Raissi"
+   ],
+   "published": "2026-11-30T18:27:01Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-tuning, is served with vLLM on four A100 80 GB GPUs and drives one tool-calling agent per problem, while the node's CPUs compile, measure and search around it. The agent edits the reference proof…",
+   "summary": "Describes an open-weight LLM agent for Lean 4 proof refactoring, entered in the Lean Refactor Arena, running on four A100 GPUs.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:d30aa515f1d3a186",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -136,6 +177,23 @@
    "source_text": "Hi everyone, I would like to share a self-contained **pure Lean 4.36.0** formalization (zero Mathlib, zero `sorry`, zero `native_decide`, CI green with `lake build` + `leanchecker` + 52 `#print axioms` checks) of upper and lower bounds for the Zarankiewicz problem $$z(m, n; 3, 3)$$ across the 22-cell frontier $$12 \\le m \\le 16$$, $$17 \\le n \\le 23$$: - **Repository:** https://github.com/carlosmtravis182-sketch/zarankiewicz-extremal-lean4 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.24692101 **Summary of results (as of Nov 30, 2026):** - **14 self-contained kernel-verified upper bounds**…",
    "summary": "Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.41529",
+   "type": "paper",
+   "source": "arXiv quant-ph",
+   "source_id": "arxiv-api",
+   "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2",
+   "url": "https://arxiv.org/abs/2611.41529",
+   "authors": [
+    "Konstantinos Karagiannis"
+   ],
+   "published": "2026-11-30T16:16:55Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "Grover search against symmetric primitives is costed under a depth cap: NIST's MAXDEPTH forces an attacker to parallelise, and parallel Grover pays for depth in work. We give a machine-checked account of that accounting, built on DeepMind's Lean 4 formal-quantum-computation library. We add an ASAP circuit-depth and T-depth semantics, which the library lacks, and prove that disjoint parallel composition preserves both. Taking Zalka's parallel lower bound as the single cited hypothesis, we prove that parallelism never reduces total work, that a depth cap $D$ forces $m \\geq \\lceil (Sτ/D)^2…",
+   "summary": "Machine-checked Lean 4 account of depth-constrained costs for Grover attacks on AES and SHA-2, extending DeepMind's formal quantum library with circuit-depth…",
+   "score": 4,
    "relevant": true
   },
   {

@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:ea2b028e88175711",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre…",
+   "url": "https://mastodon.social/@linuxmint_hun/117717245732507609",
+   "authors": [
+    "@linuxmint_hun@mastodon.social"
+   ],
+   "published": "2026-12-02T14:43:41Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre, barrier‑invariánsokra. Unsafe‑mentes \"speed‑of‑light\" kernekek, 45 páros GPU‑sync teszt, és MSVC Windows host/device támogatás. #CUDA #Rust #GPU #Lean4…",
+   "summary": "Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:880aa0ca1622b6c3",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -197,6 +214,27 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.01482",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task",
+   "url": "https://arxiv.org/abs/2612.01482",
+   "authors": [
+    "Wenjie Zhang",
+    "Yun Lin",
+    "Zining He",
+    "Meiqi Wu",
+    "Jin Song Dong"
+   ],
+   "published": "2026-12-01T10:26:08Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "LLMs now generate large amounts of usable code, but formal verification can certify it only against a specification, and in practice the intended specification usually exists only as an informal natural-language comment. We study Formal Specification Synthesis: given a natural-language requirement and a fixed formal signature, synthesize a Lean specification of the intended input-output relation. Direct LLM translation makes formalization choices, such as relation shape, guard scope, and collection semantics, implicitly in one step, and often yields plausible but under-constrained…",
+   "summary": "SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:dbb72220c0881e79",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -211,6 +249,23 @@
    "source_text": "The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org #LeanProver #LeanLang #ITP",
    "summary": "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.01141",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+   "url": "https://arxiv.org/abs/2612.01141",
+   "authors": [
+    "Sebastian Senge"
+   ],
+   "published": "2026-12-01T07:02:50Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "We present LAIF (Low hAngIng Fruits), autoresearch for the rest of us: a framework for autoresearch on open computational problems that individuals can run without fleet-scale infrastructure, unpublished frontier models or unlimited token budgets. LAIF does not aim at the great open problems of mathematics and science, such as the Riemann hypothesis, for which a machine-checked proof has recently been released. It aims at the ordinary results that most research consists of: the low-hanging fruits on which more spectacular work can build. Language-model agents select open questions stated in…",
+   "summary": "LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing.",
+   "score": 2,
    "relevant": true
   },
   {
@@ -246,6 +301,29 @@
    "summary": "A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone.",
    "score": 3,
    "relevant": true
+  },
+  {
+   "id": "arxiv:2612.00659",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Towards Transparent Semantic Communications: The Role of Explainable AI and VLMs in 6G",
+   "url": "https://arxiv.org/abs/2612.00659",
+   "authors": [
+    "Shavbo Salehi",
+    "Pedro Enrique Iturria-Rivera",
+    "Medhat Elsayed",
+    "Majid Bavand",
+    "Yigit Ozcan",
+    "Melike Erol-Kantarci"
+   ],
+   "published": "2026-12-01T01:10:22Z",
+   "fetched": "2026-12-02T15:26:37Z",
+   "source_text": "Semantic communication represents a paradigm shift beyond Shannon's theory on channel capacity by prioritizing the transmission of task-relevant meaning rather than raw bits, thereby facilitating the transition to sixth-generation (6G) networks through improved spectral efficiency and reduced latency. In parallel, artificial intelligence (AI), driven by generative models, large language models (LLMs), and vision-language models (VLMs), is rapidly reshaping wireless system design, enabling significant advances in resource allocation, channel estimation, and the emergence of AI-native air…",
+   "summary": "Survey of explainable AI and vision-language models in 6G semantic communications, with no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   }
  ]
 }
