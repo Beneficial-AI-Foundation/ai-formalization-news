@@ -1,7 +1,116 @@
 {
  "version": 1,
- "updated": "2026-12-01T23:24:11Z",
+ "updated": "2026-12-02T06:41:05Z",
  "items": [
+  {
+   "id": "u:7ffb2389cb57e19b",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lean is now on code.golf",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20is.20now.20on.20code.2Egolf/near/645311046",
+   "authors": [
+    "Bubbler"
+   ],
+   "published": "2026-12-02T05:41:13Z",
+   "fetched": "2026-12-02T06:41:05Z",
+   "source_text": "Now you can solve various programming tasks on [code.golf](https://code.golf) using Lean! The current version is 4.36, and will be regularly updated (likely on each stable version).",
+   "summary": "Announces that Lean can be used for programming tasks on code.golf, with the current version 4.36 to be updated regularly.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.02353",
+   "type": "paper",
+   "source": "arXiv quant-ph",
+   "source_id": "arxiv-rss",
+   "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+   "url": "https://arxiv.org/abs/2612.02353",
+   "authors": [
+    "Weichen Winston Yin",
+    "Jacob M. Taylor",
+    "Dirk R. Englund",
+    "Frank H. L. Koppens"
+   ],
+   "published": "2026-12-02T05:00:00Z",
+   "fetched": "2026-12-02T06:41:05Z",
+   "source_text": "Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics but its consistency with physical principles. Autoformalising a physics library requires more than…",
+   "summary": "Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a…",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.02057",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-rss",
+   "title": "Formal Semantics and Machine-Checked Metatheory for General Fault Trees in Lean 4",
+   "url": "https://arxiv.org/abs/2612.02057",
+   "authors": [
+    "Adnan Rashid"
+   ],
+   "published": "2026-12-02T05:00:00Z",
+   "fetched": "2026-12-02T06:41:05Z",
+   "source_text": "Fault Tree Analysis (FTA) is widely used to model and analyze failure propagation in safety-critical systems. While interactive theorem proving has been applied to formalize fault-tree analyses, comparatively less attention has been devoted to reusable semantic foundations upon which multiple verified analyses can be systematically developed. This paper presents an executable semantic framework for general fault trees in the Lean 4 interactive theorem prover. The framework defines a unified abstract syntax supporting AND, OR, NOT, NAND, and NOR gates, together with Boolean semantics over…",
+   "summary": "An executable semantic framework for general fault trees in Lean 4 with machine-checked metatheory for AND, OR, NOT, NAND and NOR gates.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.01898",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-rss",
+   "title": "Unification for modal logic K is undecidable. A short note",
+   "url": "https://arxiv.org/abs/2612.01898",
+   "authors": [
+    "Pawel Pawlowski"
+   ],
+   "published": "2026-12-02T05:00:00Z",
+   "fetched": "2026-12-02T06:41:05Z",
+   "source_text": "We show that unification in the modal logic K is undecidable. On 9.09.2026 we started working on the problem of decidability of unification. After long hours of back and forth, using a custom harness and browser interactions, we arrived at the proof on 29.11.2026. Here we present a short note with an accompanying Lean formalization. It is not the original proof that the LLMs managed to construct. The original proof was very convoluted and not easy for us to read. Here we present a simplification, which we obtained in a dialogue with the models. Later we plan to develop a full paper, since we…",
+   "summary": "A short note claiming undecidability of unification for modal logic K, with an accompanying Lean formalization of the simplified proof.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.00686",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-rss",
+   "title": "LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations",
+   "url": "https://arxiv.org/abs/2612.00686",
+   "authors": [
+    "Matthew T. Dearing",
+    "Xingfu Wu",
+    "Zhiling Lan",
+    "Valerie Taylor"
+   ],
+   "published": "2026-12-02T05:00:00Z",
+   "fetched": "2026-12-02T06:41:05Z",
+   "source_text": "Large language models transform parallel scientific code faster than humans can review. Existing pipelines accept transformations that compile, run, and satisfy an LLM judge, none of which provides evidence for behavior preservation, while whole-program formal proof remains impractical for kernels lacking formal specifications. We present LASSI-Verify, a work-in-progress adaptive empirical verification framework treating the source's observable behavior as its specification and grounding acceptance in three tiers: invariant assertions, observational equivalence, and metamorphic relations. A…",
+   "summary": "A work-in-progress framework for empirically verifying LLM-generated parallel scientific code transformations, with formal proof noted as impractical for many…",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.00494",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-rss",
+   "title": "LeanExplore Bench: A Benchmark for Lean 4 Declaration Search",
+   "url": "https://arxiv.org/abs/2612.00494",
+   "authors": [
+    "Justin Asher",
+    "Pietro Pellegrino"
+   ],
+   "published": "2026-12-02T05:00:00Z",
+   "fetched": "2026-12-02T06:41:05Z",
+   "source_text": "We present LeanExplore Bench, a benchmark for search engines that index Lean 4 declarations. It consists of 3,200 queries about Mathlib, split evenly across four types of query: names and keywords; natural language; formal statements and proof states; and questions derived from Lean Zulip threads. Every query is paired with one or more Mathlib declarations that answer it. We report scores for four hosted engines, a BM25 baseline, and Lumen, the development version of LeanExplore. Among the hosted engines, Lean Finder leads with an MRR@10 of 83.4, ahead of LeanSearch at 73.6, Octo Search at…",
+   "summary": "A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version.",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:ad3a8b3df3f6a3d1",
    "type": "paper",
@@ -5321,111 +5430,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Finite-Dimensional Algebras and Scalar Towers in the AFP",
    "summary": "Archive of Formal Proofs entry on finite-dimensional algebras and scalar towers.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "u:1b2aa0c97e1dbc92",
-   "type": "lean",
-   "source": "OpenAI math (GitHub)",
-   "source_id": "openai-math",
-   "title": "Align CM Hodge comparator declarations with the Lean solution",
-   "url": "https://github.com/openai/math/commit/204e5f8f8a301d647f4bea76a5834e04fd2399ff",
-   "authors": [
-    "dr-openai"
-   ],
-   "published": "2026-10-29T23:29:22Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Align CM Hodge comparator declarations with the Lean solution",
-   "summary": "Commit aligning CM Hodge comparator declarations with the Lean solution.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.40503",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Algebraic World Model: From Exploration to Proofs",
-   "url": "https://arxiv.org/abs/2610.40503",
-   "authors": [
-    "Guancheng Pan",
-    "Qixin Tan",
-    "Yang Yuan",
-    "Andrew Chi-Chih Yao"
-   ],
-   "published": "2026-10-29T17:20:31Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "AI has made remarkable progress in mathematics, solving challenging problems with machine-checkable proofs in Lean, yet typically relying on predefined mathematical definitions and formal specifications. This raises a natural question: can it reason rigorously about an unknown world? We introduce the Algebraic World Model (AWM), a framework that turns interaction with unfamiliar environments into explicit mathematical models supporting formal reasoning. AWM explores the environment and develops executable Python hypotheses, continually testing and revising them against observations. It then…",
-   "summary": "Algebraic World Model turns interaction with unknown environments into executable Python hypotheses for formal reasoning, mentioning Lean only as background.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.40310",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Hammering with Vampire in Lean",
-   "url": "https://arxiv.org/abs/2610.40310",
-   "authors": [
-    "Jonas Bodingbauer",
-    "Laura Kovács"
-   ],
-   "published": "2026-10-29T15:49:40Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present Vampire-Hammer, a hammer for the Lean interactive theorem prover that discharges goals using the Vampire automated theorem prover and reconstructs proofs checked by the Lean kernel. Vampire-Hammer uses the Lean-auto framework to process goals and premises before dispatching them to Vampire for proof search. Doing so, we rely on standard TPTP problem formats and annotated TSTP proofs that support proof reconstruction. With a 10-second budget on 196,083 eligible Mathlib theorems, Vampire-Hammer solves 21,158 problems not solved by other evaluated tools within the same budget.",
-   "summary": "Vampire-Hammer is a hammer for Lean that sends goals to the Vampire prover and reconstructs proofs checked by the Lean kernel, solving 21,158 extra Mathlib…",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.39536",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Semantic Path Orders are Generalized Weighted Path Orders",
-   "url": "https://arxiv.org/abs/2610.39536",
-   "authors": [
-    "Teppei Saito",
-    "Nao Hirokawa"
-   ],
-   "published": "2026-10-29T07:36:07Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Monotonic semantic path orders (MSPOs) are powerful reduction orders, but their effective use in theorem proving and termination analysis raises three issues: efficient comparison of terms, ground totality, and a reduction-pair formulation. Inspired by weighted path orders (WPOs), we introduce generalized weighted path orders (GWPOs) which encompass both WPOs and MSPOs. GWPOs and MSPOs coincide as classes of reduction orders, thereby yielding efficient and ground-total subclasses of MSPOs. We further formulate the reduction-pair version of the GWPO for the dependency pair method, from which…",
-   "summary": "Introduces generalized weighted path orders that coincide with monotonic semantic path orders, giving efficient ground-total reduction orders for theorem…",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2610.39354",
-   "type": "paper",
-   "source": "arXiv cs.SC",
-   "source_id": "arxiv-api",
-   "title": "Construction and formal verification of a special topology on {\\mathbb{Z}}^{n}: characterization of connected subsets",
-   "url": "https://arxiv.org/abs/2610.39354",
-   "authors": [
-    "Ignacio Vega-Páez"
-   ],
-   "published": "2026-10-29T04:47:50Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We examine whether the integers admit a topology whose connected subsets are precisely the sets of consecutive integers. The main result gives a construction for every integer lattice {\\mathbb{Z}}^{n}, n>0; the answer for Z is then obtained as a corollary. We prove that the neighborhoods determined by the parity of the sum of the coordinates form a basis and that topological connectedness agrees exactly with accessibility by finite paths of unit lattice steps. We also present a deductive audit and the correspondence between this argument and a verification in Lean 4 and Mathlib, including…",
-   "summary": "Constructs a topology on Z^n whose connected subsets are consecutive-integer sets, with the argument audited against a Lean 4 and Mathlib verification.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:c9c88a36243c11f2",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "The Isoperimetric Inequality for Rectifiable Simple Closed Curves",
-   "url": "https://isa-afp.org/entries/Isoperimetric.html",
-   "authors": [],
-   "published": "2026-10-29T00:00:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The Isoperimetric Inequality for Rectifiable Simple Closed Curves in the AFP",
-   "summary": "Archive of Formal Proofs entry on the isoperimetric inequality for rectifiable simple closed curves.",
    "score": 2,
    "relevant": true
   }

@@ -3,12 +3,105 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-01T23:24:11Z</updated>
+ <updated>2026-12-02T06:41:05Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20is.20now.20on.20code.2Egolf/near/645311046</id>
+  <title>Lean is now on code.golf</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20is.20now.20on.20code.2Egolf/near/645311046" rel="alternate" />
+  <published>2026-12-02T05:41:13Z</published>
+  <updated>2026-12-02T05:41:13Z</updated>
+  <author>
+   <name>Bubbler</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces that Lean can be used for programming tasks on code.golf, with the current version 4.36 to be updated regularly. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.02353</id>
+  <title>Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations</title>
+  <link href="https://arxiv.org/abs/2612.02353" rel="alternate" />
+  <published>2026-12-02T05:00:00Z</published>
+  <updated>2026-12-02T05:00:00Z</updated>
+  <author>
+   <name>Weichen Winston Yin</name>
+  </author>
+  <author>
+   <name>Jacob M. Taylor</name>
+  </author>
+  <author>
+   <name>Dirk R. Englund</name>
+  </author>
+  <author>
+   <name>Frank H. L. Koppens</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a… (arXiv quant-ph)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.02057</id>
+  <title>Formal Semantics and Machine-Checked Metatheory for General Fault Trees in Lean 4</title>
+  <link href="https://arxiv.org/abs/2612.02057" rel="alternate" />
+  <published>2026-12-02T05:00:00Z</published>
+  <updated>2026-12-02T05:00:00Z</updated>
+  <author>
+   <name>Adnan Rashid</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">An executable semantic framework for general fault trees in Lean 4 with machine-checked metatheory for AND, OR, NOT, NAND and NOR gates. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.01898</id>
+  <title>Unification for modal logic K is undecidable. A short note</title>
+  <link href="https://arxiv.org/abs/2612.01898" rel="alternate" />
+  <published>2026-12-02T05:00:00Z</published>
+  <updated>2026-12-02T05:00:00Z</updated>
+  <author>
+   <name>Pawel Pawlowski</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A short note claiming undecidability of unification for modal logic K, with an accompanying Lean formalization of the simplified proof. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.00686</id>
+  <title>LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations</title>
+  <link href="https://arxiv.org/abs/2612.00686" rel="alternate" />
+  <published>2026-12-02T05:00:00Z</published>
+  <updated>2026-12-02T05:00:00Z</updated>
+  <author>
+   <name>Matthew T. Dearing</name>
+  </author>
+  <author>
+   <name>Xingfu Wu</name>
+  </author>
+  <author>
+   <name>Zhiling Lan</name>
+  </author>
+  <author>
+   <name>Valerie Taylor</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A work-in-progress framework for empirically verifying LLM-generated parallel scientific code transformations, with formal proof noted as impractical for many… (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.00494</id>
+  <title>LeanExplore Bench: A Benchmark for Lean 4 Declaration Search</title>
+  <link href="https://arxiv.org/abs/2612.00494" rel="alternate" />
+  <published>2026-12-02T05:00:00Z</published>
+  <updated>2026-12-02T05:00:00Z</updated>
+  <author>
+   <name>Justin Asher</name>
+  </author>
+  <author>
+   <name>Pietro Pellegrino</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version. (arXiv cs.LG)</summary>
+ </entry>
  <entry>
   <id>https://github.com/AxiomMath/LeanEval-solutions</id>
   <title>AxiomMath/LeanEval-solutions: Some LeanEval problems proved in Lean 4</title>
@@ -617,86 +710,5 @@
   </author>
   <category term="paper" />
   <summary type="text">ProofVMM, a five-tier maturity model for auditing whether Lean proofs match their intended source claims. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.37697</id>
-  <title>LeanSafeHRC: Verified Executable Runtime Safety Monitoring for Human-Robot Collaboration</title>
-  <link href="https://arxiv.org/abs/2611.37697" rel="alternate" />
-  <published>2026-11-27T16:21:19Z</published>
-  <updated>2026-11-27T16:21:19Z</updated>
-  <author>
-   <name>Adnan Rashid</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">LeanSafeHRC, a Lean 4 framework with machine-checked proofs of policy soundness for runtime safety monitoring in human-robot collaboration. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.37651</id>
-  <title>A Comparative Formal Verification Framework for General-Purpose CPU Scheduling in Rocq</title>
-  <link href="https://arxiv.org/abs/2611.37651" rel="alternate" />
-  <published>2026-11-27T15:53:41Z</published>
-  <updated>2026-11-27T15:53:41Z</updated>
-  <author>
-   <name>Arooj Fatima</name>
-  </author>
-  <author>
-   <name>Saad Saghir Minhas</name>
-  </author>
-  <author>
-   <name>Adnan Rashid</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Formalizes six general-purpose CPU scheduler policies in Rocq with machine-checked proofs of correctness. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://cr.yp.to/proofs/falseccp.html</id>
-  <title>False computer-checked proofs</title>
-  <link href="https://cr.yp.to/proofs/falseccp.html" rel="alternate" />
-  <published>2026-11-27T15:26:09Z</published>
-  <updated>2026-11-27T15:26:09Z</updated>
-  <author>
-   <name>_tk_</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Daniel J. Bernstein's page on false computer-checked proofs, linked from a Hacker News discussion with 202 points and 79 comments. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.37492</id>
-  <title>Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alpöge Lean Archive for the Riemann Hypothesis</title>
-  <link href="https://arxiv.org/abs/2611.37492" rel="alternate" />
-  <published>2026-11-27T14:06:22Z</published>
-  <updated>2026-11-27T14:06:22Z</updated>
-  <author>
-   <name>Eryk Schiller</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Independent build and dependency audit of the Alpöge Lean 4 archive for the Riemann Hypothesis, examining a trivially true predicate. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.37395</id>
-  <title>AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving</title>
-  <link href="https://arxiv.org/abs/2611.37395" rel="alternate" />
-  <published>2026-11-27T13:00:28Z</published>
-  <updated>2026-11-27T13:00:28Z</updated>
-  <author>
-   <name>Guchan Li</name>
-  </author>
-  <author>
-   <name>Hongning Wang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">AutoSpec is a Rust-to-Lean toolchain and 159-case benchmark for coding agents proving specifications of program implementations. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117688226601697288</id>
-  <title>Formalization of lexicographic breadth-first search (in Isabelle/HOL). ~ Thomas Holme Surlykke, Dmitriy Traytel…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117688226601697288" rel="alternate" />
-  <published>2026-11-27T11:43:44Z</published>
-  <updated>2026-11-27T11:43:44Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Announces an Isabelle/HOL formalization of lexicographic breadth-first search in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
  </entry>
 </feed>

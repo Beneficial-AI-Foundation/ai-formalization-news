@@ -13,6 +13,72 @@
  ],
  "rows": [
   [
+   "u:7ffb2389cb57e19b",
+   "lean",
+   "Lean Zulip announcements",
+   "Lean is now on code.golf",
+   "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20is.20now.20on.20code.2Egolf/near/645311046",
+   "2026-12-02T05:41:13Z",
+   "Announces that Lean can be used for programming tasks on code.golf, with the current version 4.36 to be updated regularly.",
+   "Bubbler",
+   "lean-zulip"
+  ],
+  [
+   "arxiv:2612.02353",
+   "paper",
+   "arXiv quant-ph",
+   "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+   "https://arxiv.org/abs/2612.02353",
+   "2026-12-02T05:00:00Z",
+   "Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a…",
+   "Weichen Winston Yin, Jacob M. Taylor, Dirk R. Englund, Frank H. L. Koppens",
+   "arxiv-rss"
+  ],
+  [
+   "arxiv:2612.02057",
+   "paper",
+   "arXiv cs.LO",
+   "Formal Semantics and Machine-Checked Metatheory for General Fault Trees in Lean 4",
+   "https://arxiv.org/abs/2612.02057",
+   "2026-12-02T05:00:00Z",
+   "An executable semantic framework for general fault trees in Lean 4 with machine-checked metatheory for AND, OR, NOT, NAND and NOR gates.",
+   "Adnan Rashid",
+   "arxiv-rss"
+  ],
+  [
+   "arxiv:2612.01898",
+   "paper",
+   "arXiv cs.LO",
+   "Unification for modal logic K is undecidable. A short note",
+   "https://arxiv.org/abs/2612.01898",
+   "2026-12-02T05:00:00Z",
+   "A short note claiming undecidability of unification for modal logic K, with an accompanying Lean formalization of the simplified proof.",
+   "Pawel Pawlowski",
+   "arxiv-rss"
+  ],
+  [
+   "arxiv:2612.00686",
+   "paper",
+   "arXiv cs.AI",
+   "LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations",
+   "https://arxiv.org/abs/2612.00686",
+   "2026-12-02T05:00:00Z",
+   "A work-in-progress framework for empirically verifying LLM-generated parallel scientific code transformations, with formal proof noted as impractical for many…",
+   "Matthew T. Dearing, Xingfu Wu, Zhiling Lan, Valerie Taylor",
+   "arxiv-rss"
+  ],
+  [
+   "arxiv:2612.00494",
+   "paper",
+   "arXiv cs.LG",
+   "LeanExplore Bench: A Benchmark for Lean 4 Declaration Search",
+   "https://arxiv.org/abs/2612.00494",
+   "2026-12-02T05:00:00Z",
+   "A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version.",
+   "Justin Asher, Pietro Pellegrino",
+   "arxiv-rss"
+  ],
+  [
    "u:ad3a8b3df3f6a3d1",
    "paper",
    "New Lean repositories of AI labs (GitHub)",
