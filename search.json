@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:880aa0ca1622b6c3",
+   "social",
+   "#itp on Mathstodon",
+   "Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259",
+   "2026-12-02T10:27:22Z",
+   "A paper presents formal modeling and verification of value-list B+ trees in Coq (Rocq).",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp"
+  ],
+  [
    "u:7ffb2389cb57e19b",
    "lean",
    "Lean Zulip announcements",
@@ -220,6 +231,17 @@
    "Commit adding four lattice papers and their Lean formalization to the Anthropic formal-math repository.",
    "zygi-anthropic",
    "anthropic-formal-math"
+  ],
+  [
+   "u:1892041b9673a0f0",
+   "lean",
+   "Lean Zulip discussions",
+   "A \"Counterexamples in Topology\" style database",
+   "https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/A.20.22Counterexamples.20in.20Topology.22.20style.20database/near/644867558",
+   "2026-11-30T20:40:03Z",
+   "A Lean Zulip project proposes an updated, searchable Counterexamples in Topology database, using an Equational Theories style approach with LLMs resolving…",
+   "David R. MacIver",
+   "lean-zulip-discussions"
   ],
   [
    "u:d30aa515f1d3a186",

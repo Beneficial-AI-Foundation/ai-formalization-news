@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-02T06:41:05Z</updated>
+ <updated>2026-12-02T10:27:22Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259</id>
+  <title>Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259" rel="alternate" />
+  <published>2026-12-02T10:27:22Z</published>
+  <updated>2026-12-02T10:27:22Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A paper presents formal modeling and verification of value-list B+ trees in Coq (Rocq). (#itp on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20is.20now.20on.20code.2Egolf/near/645311046</id>
   <title>Lean is now on code.golf</title>
@@ -257,6 +269,18 @@
   </author>
   <category term="lean" />
   <summary type="text">Commit adding four lattice papers and their Lean formalization to the Anthropic formal-math repository. (Anthropic formal-math (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/A.20.22Counterexamples.20in.20Topology.22.20style.20database/near/644867558</id>
+  <title>A "Counterexamples in Topology" style database</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/A.20.22Counterexamples.20in.20Topology.22.20style.20database/near/644867558" rel="alternate" />
+  <published>2026-11-30T20:40:03Z</published>
+  <updated>2026-11-30T20:40:03Z</updated>
+  <author>
+   <name>David R. MacIver</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean Zulip project proposes an updated, searchable Counterexamples in Topology database, using an Equational Theories style approach with LLMs resolving… (Lean Zulip discussions)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zarankiewicz.20z.28m.2Cn.3B3.2C3.29.20bounds.20in.20pure.20Lean.204.2E36.2E0/near/644833481</id>
@@ -680,35 +704,5 @@
   </author>
   <category term="social" />
   <summary type="text">A Mastodon post pointing to an essay arguing for a mainstream verifiable language such as Ada/SPARK to counter LLM-generated software. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.37927</id>
-  <title>Formalizing a Syntax-Directed Graph Rewriting Language in Rocq</title>
-  <link href="https://arxiv.org/abs/2611.37927" rel="alternate" />
-  <published>2026-11-27T18:55:52Z</published>
-  <updated>2026-11-27T18:55:52Z</updated>
-  <author>
-   <name>Naoki Yamamoto</name>
-  </author>
-  <author>
-   <name>Kazunori Ueda</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Formalizes the syntax and semantics of the LMNtal graph rewriting language in the Rocq proof assistant. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.37742</id>
-  <title>ProofVMM: A Maturity Model for Auditing Lean Proofs</title>
-  <link href="https://arxiv.org/abs/2611.37742" rel="alternate" />
-  <published>2026-11-27T16:52:07Z</published>
-  <updated>2026-11-27T16:52:07Z</updated>
-  <author>
-   <name>Gustas Mickus</name>
-  </author>
-  <author>
-   <name>Linas Petkevicius</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">ProofVMM, a five-tier maturity model for auditing whether Lean proofs match their intended source claims. (arXiv cs.LO)</summary>
  </entry>
 </feed>

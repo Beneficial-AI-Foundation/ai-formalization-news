@@ -1,12 +1,12 @@
 {
  "version": 1,
- "last_run": "2026-12-02T09:29:39Z",
- "duration_seconds": 22.4,
+ "last_run": "2026-12-02T10:27:22Z",
+ "duration_seconds": 26.9,
  "counts": {
   "items_in_news": 300,
   "items_in_hidden": 54,
-  "archive_total": 396,
-  "new_kept": 0,
+  "archive_total": 398,
+  "new_kept": 2,
   "new_rejected": 0,
   "new_hidden": 0,
   "new_dropped": 1
@@ -66,7 +66,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "hackernews",
@@ -80,7 +80,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "hackernews-top",
@@ -89,12 +89,12 @@
    "enabled": true,
    "status": "ok",
    "http_status": 200,
-   "fetched": 57,
+   "fetched": 58,
    "new": 1,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "lean-zulip",
@@ -108,7 +108,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "lean-zulip-discussions",
@@ -117,12 +117,12 @@
    "enabled": true,
    "status": "ok",
    "http_status": 200,
-   "fetched": 1,
-   "new": 0,
-   "kept": 0,
+   "fetched": 2,
+   "new": 1,
+   "kept": 1,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "afp",
@@ -164,7 +164,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "rocq-discourse",
@@ -185,28 +185,28 @@
    "name": "Rocq changelog",
    "type": "news",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
+   "status": "ok",
+   "http_status": 200,
    "fetched": 0,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T04:30:26Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "agda-releases",
    "name": "Agda releases",
    "type": "news",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
-   "fetched": 0,
+   "status": "ok",
+   "http_status": 200,
+   "fetched": 1,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T04:30:26Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "quanta-math",
@@ -290,7 +290,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "mathstodon-formalverification",
@@ -304,7 +304,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "mathstodon-itp",
@@ -314,11 +314,11 @@
    "status": "ok",
    "http_status": 200,
    "fetched": 20,
-   "new": 0,
-   "kept": 0,
+   "new": 1,
+   "kept": 1,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "mathstodon-agda",
@@ -332,7 +332,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "mathstodon-rocq",
@@ -346,7 +346,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "mathstodon-isabelle",
@@ -360,35 +360,35 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "forsyte",
    "name": "Forsyte, TU Wien",
    "type": "news",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
+   "status": "ok",
+   "http_status": 200,
    "fetched": 0,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T04:30:26Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "sigil-logic",
    "name": "Sigil Logic",
    "type": "news",
    "enabled": true,
-   "status": "skipped",
-   "http_status": null,
+   "status": "not_modified",
+   "http_status": 304,
    "fetched": 0,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T04:30:26Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "anthropic-formal-math",
@@ -402,7 +402,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "openai-math",
@@ -416,7 +416,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   },
   {
    "id": "deepmind-blog",
@@ -458,7 +458,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-02T09:29:39Z"
+   "last_fetch": "2026-12-02T10:27:22Z"
   }
  ],
  "errors": [
@@ -472,17 +472,17 @@
   "model": "claude-haiku-5-5",
   "route": "anthropic",
   "fallback": false,
-  "input_tokens": 1831,
-  "output_tokens": 97,
+  "input_tokens": 2306,
+  "output_tokens": 270,
   "requests": 1,
-  "items_sent": 1,
-  "judged": 1,
+  "items_sent": 3,
+  "judged": 3,
   "hidden": 0,
   "dropped": 1,
   "kept_trusted": 0,
   "released": 0,
   "refusals": [],
   "errors": [],
-  "seconds": 1.9
+  "seconds": 2.3
  }
 }

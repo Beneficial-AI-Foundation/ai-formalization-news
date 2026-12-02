@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:880aa0ca1622b6c3",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-02T10:27:22Z",
+   "fetched": "2026-12-02T10:27:22Z",
+   "source_text": "Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf #CoqProver #RocqProver #ITP",
+   "summary": "A paper presents formal modeling and verification of value-list B+ trees in Coq (Rocq).",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:7ffb2389cb57e19b",
    "type": "lean",
    "source": "Lean Zulip announcements",

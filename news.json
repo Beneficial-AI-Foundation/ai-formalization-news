@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-02T06:41:05Z",
+ "updated": "2026-12-02T10:27:22Z",
  "items": [
+  {
+   "id": "u:880aa0ca1622b6c3",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-02T10:27:22Z",
+   "fetched": "2026-12-02T10:27:22Z",
+   "source_text": "Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf #CoqProver #RocqProver #ITP",
+   "summary": "A paper presents formal modeling and verification of value-list B+ trees in Coq (Rocq).",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:7ffb2389cb57e19b",
    "type": "lean",
@@ -329,6 +346,23 @@
    "fetched": "2026-11-30T23:21:18Z",
    "source_text": "Add lattices: four papers and their Lean formalization",
    "summary": "Commit adding four lattice papers and their Lean formalization to the Anthropic formal-math repository.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:1892041b9673a0f0",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "A \"Counterexamples in Topology\" style database",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/A.20.22Counterexamples.20in.20Topology.22.20style.20database/near/644867558",
+   "authors": [
+    "David R. MacIver"
+   ],
+   "published": "2026-11-30T20:40:03Z",
+   "fetched": "2026-12-02T10:27:22Z",
+   "source_text": "Discussed on the Lean Zulip in #AI authored projects: 12 messages from 5 people. It's currently a very rough work in progress, but it occurred to me recently that the current LLM + Lean era was a good time for me to rekindle an old interest I had in an updated and searchable version of \"Counterexamples in Topology\", and that this problem was extremely well suited to an [Equational Theories](https://teorth.github.io/equational_theories/) style project where you could basically enumeate all of the possible theorems and ask an LLM to resolve whether they're true or not. It's still a rough work…",
+   "summary": "A Lean Zulip project proposes an updated, searchable Counterexamples in Topology database, using an Equational Theories style approach with LLMs resolving…",
    "score": 3,
    "relevant": true
   },
@@ -5399,38 +5433,6 @@
    "source_text": "Today, semantic models of languages with concurrency and higher-order state are constructed using step-indexed predicates over resources and higher-order ghost state. There are two main lines of work for constructing such models. On the one hand, Iris provides these in full generality, at the cost of a large body of mechanised domain theory that is difficult to learn and port to new proof assistants. On the other hand, Indirection Theory is much simpler through the use of ordinary dependent types, but its foundation in separation algebra limits the expressiveness of its resource model…",
    "summary": "Proposes lightweight higher-order ghost state for semantic models using Indirection Theory with ordinary dependent types, as an alternative to Iris.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:9907ee82031e32b0",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Freek's list now 100/100 in Lean",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Freek.27s.20list.20now.20100.2F100.20in.20Lean/near/636168484",
-   "authors": [
-    "Kim Morrison"
-   ],
-   "published": "2026-10-30T01:57:10Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Freek Wiedijk has for many years maintained [a list of 100 significant theorems in mathematics](https://www.cs.ru.nl/F.Wiedijk/100/index.html), and kept track of which interactive theorem proving languages have checked proofs of these theorems. He's recently had a chance to update the list, and now records that all 100 theorems have been proved in Lean. ... and I'm very pleased that the 100th theorem completed in Lean was [a formulation of Green's theorem](https://taucetiproject.org/docs/TauCeti/Analysis/Green/IndexOne.html#TauCeti.Green.green_ac_index_one), which landed in [Tau…",
-   "summary": "Freek Wiedijk's list of 100 significant theorems is now fully checked in Lean, with the 100th completed being Green's theorem.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:1f14d58ee86cfc79",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "Finite-Dimensional Algebras and Scalar Towers",
-   "url": "https://isa-afp.org/entries/Algebra_Towers.html",
-   "authors": [],
-   "published": "2026-10-30T00:00:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Finite-Dimensional Algebras and Scalar Towers in the AFP",
-   "summary": "Archive of Formal Proofs entry on finite-dimensional algebras and scalar towers.",
-   "score": 2,
    "relevant": true
   }
  ]
