@@ -13,6 +13,28 @@
  ],
  "rows": [
   [
+   "u:c2d7506785d5ce28",
+   "paper",
+   "Anthropic formal-math (GitHub)",
+   "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial clo…",
+   "https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b",
+   "2026-12-02T18:08:15Z",
+   "A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs.",
+   "claude",
+   "anthropic-formal-math"
+  ],
+  [
+   "u:99d37ccfd6ddcaa6",
+   "lean",
+   "Lean 4 releases",
+   "Lean 4 v4.37.0-rc2 (pre-release)",
+   "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2",
+   "2026-12-02T16:48:34Z",
+   "Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes.",
+   "github-actions[bot]",
+   "lean4-releases"
+  ],
+  [
    "u:ea2b028e88175711",
    "social",
    "#formalverification on Mathstodon",

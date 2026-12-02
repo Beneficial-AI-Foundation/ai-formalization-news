@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-02T15:26:37Z</updated>
+ <updated>2026-12-02T18:33:43Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b</id>
+  <title>isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial clo…</title>
+  <link href="https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b" rel="alternate" />
+  <published>2026-12-02T18:08:15Z</published>
+  <updated>2026-12-02T18:08:15Z</updated>
+  <author>
+   <name>claude</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs. (Anthropic formal-math (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2</id>
+  <title>Lean 4 v4.37.0-rc2 (pre-release)</title>
+  <link href="https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2" rel="alternate" />
+  <published>2026-12-02T16:48:34Z</published>
+  <updated>2026-12-02T16:48:34Z</updated>
+  <author>
+   <name>github-actions[bot]</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes. (Lean 4 releases)</summary>
+ </entry>
  <entry>
   <id>https://mastodon.social/@linuxmint_hun/117717245732507609</id>
   <title>Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre…</title>
@@ -689,29 +713,5 @@
   </author>
   <category term="social" />
   <summary type="text">A Mastodon post defends Agda and Idris over Rocq and Lean on syntax grounds, noting Agda's layout rules can be replaced with explicit braces and semicolons. (#agda on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/644515482</id>
-  <title>Lonely runner conjecture up to 18 runners (k &lt;= 17)</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/644515482" rel="alternate" />
-  <published>2026-11-29T13:15:22Z</published>
-  <updated>2026-11-29T13:15:22Z</updated>
-  <author>
-   <name>David H Silver</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Release of an unconditional computer-assisted proof of the lonely runner conjecture for up to 18 runners, with a Lean 4 and Mathlib formalization. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/First.20sign.20changes.20in.20primitive.20representation.20counts.20for.20Gr/near/644505288</id>
-  <title>First sign changes in primitive representation counts for Gr</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/First.20sign.20changes.20in.20primitive.20representation.20counts.20for.20Gr/near/644505288" rel="alternate" />
-  <published>2026-11-29T11:50:43Z</published>
-  <updated>2026-11-29T11:50:43Z</updated>
-  <author>
-   <name>Sugish</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean Zulip post reporting a formalization of first sign changes in primitive representation counts for two families of Gross lattices at p=59. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

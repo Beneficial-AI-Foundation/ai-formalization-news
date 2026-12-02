@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-02T15:26:37Z",
+ "updated": "2026-12-02T18:33:43Z",
  "items": [
+  {
+   "id": "u:c2d7506785d5ce28",
+   "type": "paper",
+   "source": "Anthropic formal-math (GitHub)",
+   "source_id": "anthropic-formal-math",
+   "title": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial clo…",
+   "url": "https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b",
+   "authors": [
+    "claude"
+   ],
+   "published": "2026-12-02T18:08:15Z",
+   "fetched": "2026-12-02T18:33:43Z",
+   "source_text": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial closed invariant subspace (paper and Lean proof) Adds isp-hilbert-spaces/: the paper \"A counterexample to the invariant subspace problem on l^2\" (Claude, Anthropic) as paper.pdf with its LaTeX source, and its Lean 4 formalization (Lean 4.34.1, Mathlib d13f23b7) in this repository's layout: Statement.lean (Mathlib-only statements OnL2, ISP, HilbertSpaceForm), Challenge.lean (the same with sorry, for Comparator), Solution.lean (proofs from Minimal/), comparator.json, scripts/PrintAxioms.lean, DEVIATIONS.md, LICENSE and NOTICE…",
+   "summary": "A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs.",
+   "score": 5,
+   "relevant": true
+  },
+  {
+   "id": "u:99d37ccfd6ddcaa6",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.37.0-rc2 (pre-release)",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-12-02T16:48:34Z",
+   "fetched": "2026-12-02T18:33:43Z",
+   "source_text": "This is release candidate 2 for the v4.37.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.37.0/) for more information.",
+   "summary": "Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:ea2b028e88175711",
    "type": "social",
@@ -5387,46 +5421,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "A rule written for people fixes its atomic conditions and connectives but leaves open how the connectives are bracketed, and each bracketing is a different logical reading that an autoformalizer must resolve or expose. We study the scope grammar, a deliberately ambiguous context-free grammar whose derivation trees are the readings of a connective skeleton and whose quotient by logical equivalence is what matters downstream. A skeleton with $k$ binary connectives has $C_k$ derivation trees, the $k$-th Catalan number, but far fewer logically distinct readings. For the positive, repetition-free…",
    "summary": "Counts and enumerates logically distinct bracketings of natural-language rules as an autoformalization ambiguity problem.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.01357",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "ProofPatch: Reviewing Lean Statements and Keeping the Reviews Valid as Formalizations Evolve",
-   "url": "https://arxiv.org/abs/2611.01357",
-   "authors": [
-    "Xujun Che",
-    "Depeng Xu",
-    "Jian Xiang",
-    "Taufiqua Khan"
-   ],
-   "published": "2026-10-31T23:55:48Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The kernel of the Lean proof assistant checks that a proof establishes its statement. Whether the statement says what was intended is left to human reviewers. This is the old problem of validating a specification, and it grows more pressing as language models write formal statements in bulk and agents edit formal developments continuously. We present ProofPatch, a tool that helps reviewers judge Lean statements and keeps their judgments valid while the development changes. A reviewer can ask the kernel targeted questions about a statement, such as whether a hypothesis is needed or whether a…",
-   "summary": "ProofPatch helps reviewers judge Lean statements and keeps their judgments valid as formalizations change, using targeted kernel questions.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.00340",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Autoformalization for Ambiguous Inputs: Precision, Coverage, and Cost across SQL and Logical Forms",
-   "url": "https://arxiv.org/abs/2611.00340",
-   "authors": [
-    "Henry Shen",
-    "Xinling Liao",
-    "Adarsh Vatsa",
-    "William Eiers"
-   ],
-   "published": "2026-10-30T20:16:19Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Agentic systems translate natural-language requests into executable artifacts while managing ambiguity and inference cost. We evaluate seven autoformalization workflows on SQL and first-order logic benchmarks for ambiguous inputs. Across five SQL workflows, the raw model leads with F1 of 53.35% on AMBROSIA and 60.85% on AmbiQT. On AmP, DRIFT gains 15.98 F1 points over the raw model at 2.03 times its token cost, whereas LoC uses 18.65 times the raw model's tokens with lower F1. Within AutoCedar, structured interpretation lowers F1 by 6.44-6.95 points and raises AMBROSIA token use 2.2-fold…",
-   "summary": "Evaluates autoformalization workflows translating ambiguous natural language into SQL and first-order logic, comparing F1 and token cost.",
    "score": 2,
    "relevant": true
   }

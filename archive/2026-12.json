@@ -3,6 +3,40 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:c2d7506785d5ce28",
+   "type": "paper",
+   "source": "Anthropic formal-math (GitHub)",
+   "source_id": "anthropic-formal-math",
+   "title": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial clo…",
+   "url": "https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b",
+   "authors": [
+    "claude"
+   ],
+   "published": "2026-12-02T18:08:15Z",
+   "fetched": "2026-12-02T18:33:43Z",
+   "source_text": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial closed invariant subspace (paper and Lean proof) Adds isp-hilbert-spaces/: the paper \"A counterexample to the invariant subspace problem on l^2\" (Claude, Anthropic) as paper.pdf with its LaTeX source, and its Lean 4 formalization (Lean 4.34.1, Mathlib d13f23b7) in this repository's layout: Statement.lean (Mathlib-only statements OnL2, ISP, HilbertSpaceForm), Challenge.lean (the same with sorry, for Comparator), Solution.lean (proofs from Minimal/), comparator.json, scripts/PrintAxioms.lean, DEVIATIONS.md, LICENSE and NOTICE…",
+   "summary": "A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs.",
+   "score": 5,
+   "relevant": true
+  },
+  {
+   "id": "u:99d37ccfd6ddcaa6",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.37.0-rc2 (pre-release)",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-12-02T16:48:34Z",
+   "fetched": "2026-12-02T18:33:43Z",
+   "source_text": "This is release candidate 2 for the v4.37.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.37.0/) for more information.",
+   "summary": "Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:ea2b028e88175711",
    "type": "social",
    "source": "#formalverification on Mathstodon",
