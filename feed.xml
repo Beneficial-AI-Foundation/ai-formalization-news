@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-02T18:33:43Z</updated>
+ <updated>2026-12-02T21:27:04Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf</id>
+  <title>A counterexample to the invariant subspace problem on \ell^2 [pdf]</title>
+  <link href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf" rel="alternate" />
+  <published>2026-12-02T19:47:14Z</published>
+  <updated>2026-12-02T19:47:14Z</updated>
+  <author>
+   <name>MableCookie</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A paper giving a counterexample to the invariant subspace problem on the Hilbert space l^2, hosted in a formal-math repository, with a Hacker News discussion. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf</id>
+  <title>A counterexample to the invariant subspace problem [pdf]</title>
+  <link href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf" rel="alternate" />
+  <published>2026-12-02T19:42:49Z</published>
+  <updated>2026-12-02T19:42:49Z</updated>
+  <author>
+   <name>marvinborner</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A paper giving a counterexample to the invariant subspace problem, hosted in a formal-math repository, with a Hacker News discussion. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b</id>
   <title>isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial clo…</title>
@@ -689,29 +713,5 @@
   </author>
   <category term="lean" />
   <summary type="text">A Lean 4 repository giving a proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published… (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/jfla2027-appel-a-participation/3242</id>
-  <title>[JFLA2027] : Appel à participation</title>
-  <link href="https://discourse.rocq-prover.org/t/jfla2027-appel-a-participation/3242" rel="alternate" />
-  <published>2026-11-29T17:07:16Z</published>
-  <updated>2026-11-29T17:07:16Z</updated>
-  <author>
-   <name>Yannick</name>
-  </author>
-  <category term="event" />
-  <summary type="text">First call for participation in JFLA 2027, a French conference on applicative languages, formal proof and verification, held in Dinard in January 2027. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://hachyderm.io/@BoydStephenSmithJr/117700375474188899</id>
-  <title>@forse Hard disagree. The main reason I use #Agda and #Idris instead of Rocq and Lean is because of their more Haskell-like syntax. If you…</title>
-  <link href="https://hachyderm.io/@BoydStephenSmithJr/117700375474188899" rel="alternate" />
-  <published>2026-11-29T15:13:21Z</published>
-  <updated>2026-11-29T15:13:21Z</updated>
-  <author>
-   <name>@BoydStephenSmithJr@hachyderm.io</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post defends Agda and Idris over Rocq and Lean on syntax grounds, noting Agda's layout rules can be replaced with explicit braces and semicolons. (#agda on Mathstodon)</summary>
  </entry>
 </feed>

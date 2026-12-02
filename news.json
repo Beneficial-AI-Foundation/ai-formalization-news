@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-02T19:25:10Z",
+ "updated": "2026-12-02T21:27:04Z",
  "items": [
+  {
+   "id": "u:4715f4a7e5a73910",
+   "type": "paper",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "A counterexample to the invariant subspace problem on \\ell^2 [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf",
+   "authors": [
+    "MableCookie"
+   ],
+   "published": "2026-12-02T19:47:14Z",
+   "fetched": "2026-12-02T21:27:04Z",
+   "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50734823",
+   "summary": "A paper giving a counterexample to the invariant subspace problem on the Hilbert space l^2, hosted in a formal-math repository, with a Hacker News discussion.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:f5e50966e2678249",
+   "type": "paper",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "A counterexample to the invariant subspace problem [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+   "authors": [
+    "marvinborner"
+   ],
+   "published": "2026-12-02T19:42:49Z",
+   "fetched": "2026-12-02T21:27:04Z",
+   "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf. Discussed on Hacker News: 13 points, 2 comments. https://news.ycombinator.com/item?id=50734752",
+   "summary": "A paper giving a counterexample to the invariant subspace problem, hosted in a formal-math repository, with a Hacker News discussion.",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:c2d7506785d5ce28",
    "type": "paper",
@@ -5376,49 +5410,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Mathematical formalization plays an important role in establishing rigorous and machine-verifiable foundations for mathematical reasoning. With the development of large language models (LLMs) and interactive theorem provers, intelligent agents offer a promising approach to automating the formalization of mathematical theories. This paper presents the Math Foundation Formalization Agent (MFF-Agent), a general-purpose intelligent agent designed to support formalization tasks across multiple mathematical domains. The agent integrates the reasoning capabilities of large language models with the…",
    "summary": "MFF-Agent is a general-purpose agent combining LLMs with interactive theorem provers to formalize mathematical foundations across domains.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:294ae03d095ce72d",
-   "type": "event",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "NWPT 2026: Call for Participation",
-   "url": "https://discourse.rocq-prover.org/t/nwpt-2026-call-for-participation/3170",
-   "authors": [
-    "Chad_Mitchell_Nester"
-   ],
-   "published": "2026-11-02T08:54:10Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "== Call for Participation== Registration is now open for the 36th Nordic Workshop on Programming Theory, to be held November 19-20th, 2026 at the University of Tartu in Tartu, Estonia. Conference web page: https://kodu.ut.ee/~nester/nwpt-2026/main.html Preliminary Program: https://kodu.ut.ee/~nester/nwpt-2026/program.html Registration: https://kodu.ut.ee/~nester/nwpt-2026/registration.html == Important Dates (AOE) == Submission of Abstracts: October 5th, October 10th, 2026, 23:59 AOE Notification: October 30th, 2026 Submission of Final Version of Abstracts: November 6th, 23:59 AOE…",
-   "summary": "Call for participation in the 36th Nordic Workshop on Programming Theory in Tartu, November 2026.",
-   "score": 1,
-   "relevant": false
-  },
-  {
-   "id": "arxiv:2611.02028",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels",
-   "url": "https://arxiv.org/abs/2611.02028",
-   "authors": [
-    "Zixi Zhang",
-    "Jiayi Nie",
-    "Haoran Wu",
-    "Yujie Yan",
-    "Yann Herklotz",
-    "Rika Antonova",
-    "Robert Mullins",
-    "Yiren Zhao",
-    "George A. Constantinides",
-    "Jianyi Cheng"
-   ],
-   "published": "2026-11-01T16:18:56Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Efficient GPU kernels are typically low-level and hardware-specific, and LLM agents can now generate them faster than experts can verify. Existing approaches rely on testing, which provides evidence but not a guarantee of correctness. We introduce LARK, an agentic framework that automatically and formally verifies GPU kernels against their PyTorch reference implementations. LARK proves equivalence in functional and memory behavior under exact arithmetic and establishes a new trust boundary: human effort is only needed to verify operator-level Lean semantics ahead of kernel generation time…",
-   "summary": "LARK uses Lean to formally verify LLM-generated GPU kernels against PyTorch reference implementations under exact arithmetic.",
    "score": 3,
    "relevant": true
   }

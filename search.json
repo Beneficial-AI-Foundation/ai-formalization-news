@@ -13,6 +13,28 @@
  ],
  "rows": [
   [
+   "u:4715f4a7e5a73910",
+   "paper",
+   "Hacker News",
+   "A counterexample to the invariant subspace problem on \\ell^2 [pdf]",
+   "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf",
+   "2026-12-02T19:47:14Z",
+   "A paper giving a counterexample to the invariant subspace problem on the Hilbert space l^2, hosted in a formal-math repository, with a Hacker News discussion.",
+   "MableCookie",
+   "hackernews"
+  ],
+  [
+   "u:f5e50966e2678249",
+   "paper",
+   "Hacker News",
+   "A counterexample to the invariant subspace problem [pdf]",
+   "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+   "2026-12-02T19:42:49Z",
+   "A paper giving a counterexample to the invariant subspace problem, hosted in a formal-math repository, with a Hacker News discussion.",
+   "marvinborner",
+   "hackernews"
+  ],
+  [
    "u:c2d7506785d5ce28",
    "paper",
    "Anthropic formal-math (GitHub)",
