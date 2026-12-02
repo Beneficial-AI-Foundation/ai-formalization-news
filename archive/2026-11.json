@@ -1219,6 +1219,21 @@
    "relevant": true
   },
   {
+   "id": "u:6a600a25eeb83136",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Term Indexing",
+   "url": "https://isa-afp.org/entries/Term_Indexing.html",
+   "authors": [],
+   "published": "2026-11-27T00:00:00Z",
+   "fetched": "2026-12-02T19:25:10Z",
+   "source_text": "Term Indexing in the AFP",
+   "summary": "An Archive of Formal Proofs entry titled Term Indexing, providing a formal development on term indexing in Isabelle.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "arxiv:2611.36690",
    "type": "paper",
    "source": "arXiv cs.AI",

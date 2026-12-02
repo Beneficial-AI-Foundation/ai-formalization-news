@@ -838,6 +838,17 @@
    "arxiv-api"
   ],
   [
+   "u:6a600a25eeb83136",
+   "paper",
+   "Archive of Formal Proofs",
+   "Term Indexing",
+   "https://isa-afp.org/entries/Term_Indexing.html",
+   "2026-11-27T00:00:00Z",
+   "An Archive of Formal Proofs entry titled Term Indexing, providing a formal development on term indexing in Isabelle.",
+   "",
+   "afp"
+  ],
+  [
    "u:895ee05f2dddba85",
    "news",
    "Hacker News",

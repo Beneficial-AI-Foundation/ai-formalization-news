@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02T18:33:43Z",
+ "updated": "2026-12-02T19:25:10Z",
  "items": [
   {
    "id": "u:c2d7506785d5ce28",
@@ -1381,6 +1381,21 @@
    "source_text": "As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specs has become a key bottleneck. We present TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models. TheoremV bridges two gaps: the abstraction gap between cycle-accurate RTL and high-level reference models, and the representation gap between RTL and proof languages. For the abstraction gap, TheoremV introduces Speculated IRs…",
    "summary": "TheoremV, an agentic framework using Lean 4 to prove end-to-end functional equivalence between large-scale RTL designs and reference models.",
    "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:6a600a25eeb83136",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Term Indexing",
+   "url": "https://isa-afp.org/entries/Term_Indexing.html",
+   "authors": [],
+   "published": "2026-11-27T00:00:00Z",
+   "fetched": "2026-12-02T19:25:10Z",
+   "source_text": "Term Indexing in the AFP",
+   "summary": "An Archive of Formal Proofs entry titled Term Indexing, providing a formal development on term indexing in Isabelle.",
+   "score": 2,
    "relevant": true
   },
   {
@@ -5405,23 +5420,6 @@
    "source_text": "Efficient GPU kernels are typically low-level and hardware-specific, and LLM agents can now generate them faster than experts can verify. Existing approaches rely on testing, which provides evidence but not a guarantee of correctness. We introduce LARK, an agentic framework that automatically and formally verifies GPU kernels against their PyTorch reference implementations. LARK proves equivalence in functional and memory behavior under exact arithmetic and establishes a new trust boundary: human effort is only needed to verify operator-level Lean semantics ahead of kernel generation time…",
    "summary": "LARK uses Lean to formally verify LLM-generated GPU kernels against PyTorch reference implementations under exact arithmetic.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.01825",
-   "type": "paper",
-   "source": "arXiv cs.FL",
-   "source_id": "arxiv-api",
-   "title": "The Scope Grammar of Natural-Language Rules: Counting and Enumerating Readings modulo Logical Equivalence",
-   "url": "https://arxiv.org/abs/2611.01825",
-   "authors": [
-    "Sherzod Turaev"
-   ],
-   "published": "2026-11-01T11:45:13Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "A rule written for people fixes its atomic conditions and connectives but leaves open how the connectives are bracketed, and each bracketing is a different logical reading that an autoformalizer must resolve or expose. We study the scope grammar, a deliberately ambiguous context-free grammar whose derivation trees are the readings of a connective skeleton and whose quotient by logical equivalence is what matters downstream. A skeleton with $k$ binary connectives has $C_k$ derivation trees, the $k$-th Catalan number, but far fewer logically distinct readings. For the positive, repetition-free…",
-   "summary": "Counts and enumerates logically distinct bracketings of natural-language rules as an autoformalization ambiguity problem.",
-   "score": 2,
    "relevant": true
   }
  ]
