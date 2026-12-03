@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T18:30:43Z",
+ "updated": "2026-12-03T19:23:45Z",
  "items": [
   {
    "id": "u:23fa3d3aa45a78ac",
@@ -153,6 +153,23 @@
    "source_text": "This is release candidate 2 for the v4.37.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.37.0/) for more information.",
    "summary": "Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:e37900c4bc16b2a2",
+   "type": "news",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Left To Prove - Utils with proofs",
+   "url": "https://discourse.rocq-prover.org/t/left-to-prove-utils-with-proofs/3280",
+   "authors": [
+    "GavinPacini"
+   ],
+   "published": "2026-12-02T15:49:52Z",
+   "fetched": "2026-12-03T19:23:45Z",
+   "source_text": "lefttoprove.com Left to Prove An open directory of Unix utilities to specify, implement in WebAssembly, and formally verify. We’re building Left to Prove, a project to reimplement small Unix utilities in WebAssembly and prove specific properties of the binaries with WasmCert-Rocq. Inspired by Left to Solve, our approach involves orchestrating an agent swarm to create useful formally verified software. We’re starting with Unix-like utilities as a first testing ground. Any person or agent can join. We plugged in rocq-web from @rboudrouss too so anyone browsing the directory of utilities can…",
+   "summary": "Left to Prove is a project to reimplement small Unix utilities in WebAssembly and prove their properties using WasmCert-Rocq.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -5381,24 +5398,6 @@
    "source_text": "A Lean formalization of the Stacks Project (GitHub repository, created 04 Nov 2026).",
    "summary": "A Lean formalization of the Stacks Project.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.05695",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Demystifying Information Flow Downgrading using the Real--Ideal Paradigm",
-   "url": "https://arxiv.org/abs/2611.05695",
-   "authors": [
-    "Suraaj Kanniwadi",
-    "Andrew C. Myers"
-   ],
-   "published": "2026-11-03T22:23:55Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The real--ideal paradigm, an approach to security specification developed in the cryptography community, has the benefit that it can express sophisticated confidentiality and integrity requirements, even for decentralized systems. We show that this paradigm is the basis for a powerful and intuitive new semantic framework for language-based security. Our new framework cleanly and extensionally captures existing security definitions, including not only noninterference but also less understood information flow properties that involve downgrading, such as robust declassification and nonmalleable…",
-   "summary": "Semantic framework for information flow downgrading based on the real-ideal paradigm for language-based security.",
-   "score": 2,
    "relevant": true
   }
  ]

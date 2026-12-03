@@ -156,6 +156,23 @@
    "relevant": true
   },
   {
+   "id": "u:e37900c4bc16b2a2",
+   "type": "news",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Left To Prove - Utils with proofs",
+   "url": "https://discourse.rocq-prover.org/t/left-to-prove-utils-with-proofs/3280",
+   "authors": [
+    "GavinPacini"
+   ],
+   "published": "2026-12-02T15:49:52Z",
+   "fetched": "2026-12-03T19:23:45Z",
+   "source_text": "lefttoprove.com Left to Prove An open directory of Unix utilities to specify, implement in WebAssembly, and formally verify. We’re building Left to Prove, a project to reimplement small Unix utilities in WebAssembly and prove specific properties of the binaries with WasmCert-Rocq. Inspired by Left to Solve, our approach involves orchestrating an agent swarm to create useful formally verified software. We’re starting with Unix-like utilities as a first testing ground. Any person or agent can join. We plugged in rocq-web from @rboudrouss too so anyone browsing the directory of utilities can…",
+   "summary": "Left to Prove is a project to reimplement small Unix utilities in WebAssembly and prove their properties using WasmCert-Rocq.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:ea2b028e88175711",
    "type": "social",
    "source": "#formalverification on Mathstodon",

@@ -112,6 +112,17 @@
    "lean4-releases"
   ],
   [
+   "u:e37900c4bc16b2a2",
+   "news",
+   "Rocq Discourse",
+   "Left To Prove - Utils with proofs",
+   "https://discourse.rocq-prover.org/t/left-to-prove-utils-with-proofs/3280",
+   "2026-12-02T15:49:52Z",
+   "Left to Prove is a project to reimplement small Unix utilities in WebAssembly and prove their properties using WasmCert-Rocq.",
+   "GavinPacini",
+   "rocq-discourse"
+  ],
+  [
    "u:ea2b028e88175711",
    "social",
    "#formalverification on Mathstodon",
