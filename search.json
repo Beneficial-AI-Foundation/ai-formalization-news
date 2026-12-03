@@ -13,6 +13,28 @@
  ],
  "rows": [
   [
+   "u:7627f3bfc50d421b",
+   "social",
+   "#formalverification on Mathstodon",
+   "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550…",
+   "https://mastodon.social/@h4ckernews/117723015961632829",
+   "2026-12-03T15:11:08Z",
+   "A Mastodon post linking to a site titled \"What formal verification is in reality\" and its Hacker News discussion.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification"
+  ],
+  [
+   "u:cf2fba6bbc0ef3cb",
+   "news",
+   "Hacker News",
+   "What formal verification is in reality",
+   "https://formalverification.fail/",
+   "2026-12-03T13:43:58Z",
+   "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
+   "encyclopedism",
+   "hackernews"
+  ],
+  [
    "u:842ef6ef8b28d3c4",
    "social",
    "#leanprover on Mathstodon",

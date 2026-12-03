@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-03T12:36:22Z",
+ "updated": "2026-12-03T15:27:32Z",
  "items": [
+  {
+   "id": "u:7627f3bfc50d421b",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550…",
+   "url": "https://mastodon.social/@h4ckernews/117723015961632829",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-03T15:11:08Z",
+   "fetched": "2026-12-03T15:27:32Z",
+   "source_text": "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550 #HackerNews #FormalVerification #FormalMethods #SoftwareEngineering #ProgramVerification #HackerNews",
+   "summary": "A Mastodon post linking to a site titled \"What formal verification is in reality\" and its Hacker News discussion.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:cf2fba6bbc0ef3cb",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "What formal verification is in reality",
+   "url": "https://formalverification.fail/",
+   "authors": [
+    "encyclopedism"
+   ],
+   "published": "2026-12-03T13:43:58Z",
+   "fetched": "2026-12-03T15:27:32Z",
+   "source_text": "Link: https://formalverification.fail/. Discussed on Hacker News: 21 points, 10 comments. https://news.ycombinator.com/item?id=50745550",
+   "summary": "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:842ef6ef8b28d3c4",
    "type": "social",
@@ -5373,46 +5407,6 @@
    "source_text": "We present Sundance, an SMT solver for program verification written in about 13,600 lines of Rust. Sundance combines the Cadical SAT solver with congruence closure, linear arithmetic, algebraic datatypes, and pattern-based quantifier instantiation. Sundance produces eDRAT proofs for every unsat answer. On 21,531 queries from Verus, Dafny, and F*, Sundance is comparable to existing solvers, with 26--38 times fewer lines of code than Z3 and cvc5. We further show that its components can be swapped for Z3's arithmetic solver, MiniSat, and the Semper e-graph. We have open sourced Sundance.",
    "summary": "Sundance is an open-source SMT solver for program verification in Rust that produces eDRAT proofs and matches Z3 and cvc5 on Verus, Dafny and F* queries.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.05590",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Verified but Vacuous: Three Failure Surfaces of LLM-Driven Verified Code Generation",
-   "url": "https://arxiv.org/abs/2611.05590",
-   "authors": [
-    "Aditya Vempaty",
-    "Himaneesh Sompalle",
-    "Manan Tayal",
-    "Mowafak Allaham",
-    "Prasenjit Dey",
-    "Ashish Jagmohan",
-    "Ravi Kokku"
-   ],
-   "published": "2026-11-03T20:20:57Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "What should ``verified'' mean when evaluating LLM-generated code? Many existing pipelines report a single verification number. We argue this collapses three distinct properties measured in a conditional audit sequence: verifier acceptance (Surface A), \\emph{syntactic specification binding (Surface B: does the proof obligation bind to the spec?), and \\emph{semantic specification fidelity} (Surface C: does the spec capture the informal requirement?). Two empirical demonstrations show the surfaces separate. \\textbf{First ($A \\neq B$), via Li@Opus (a same-model reproduction of…",
-   "summary": "Argues LLM-driven verified code generation conflates verifier acceptance with specification binding and fidelity, illustrated with empirical demonstrations.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.05540",
-   "type": "news",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "ProofStudio: Five Proof Assistants in the Browser",
-   "url": "https://arxiv.org/abs/2611.05540",
-   "authors": [
-    "Yutaka Nagashima"
-   ],
-   "published": "2026-11-03T19:32:16Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Recent advances in AI-assisted proof automation are extending the use of proof assistants in software verification and mathematics. However, greater proof automation does not remove users' responsibility to assess whether formal statements capture their intended requirements, making education in formal specification and reasoning essential. To lower the installation and learning barriers associated with mature proof assistants, we present ProofStudio, a browser-based environment integrating Isabelle/HOL, Lean, Rocq, HOL4, and HOL Light with corresponding worked examples, preconfigured proof…",
-   "summary": "ProofStudio is a browser environment integrating Isabelle/HOL, Lean, Rocq, HOL4 and HOL Light with worked examples for education.",
-   "score": 3,
    "relevant": true
   }
  ]

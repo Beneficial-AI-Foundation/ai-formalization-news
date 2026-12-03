@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-03T12:36:22Z</updated>
+ <updated>2026-12-03T15:27:32Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117723015961632829</id>
+  <title>What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550…</title>
+  <link href="https://mastodon.social/@h4ckernews/117723015961632829" rel="alternate" />
+  <published>2026-12-03T15:11:08Z</published>
+  <updated>2026-12-03T15:11:08Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post linking to a site titled "What formal verification is in reality" and its Hacker News discussion. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://formalverification.fail/</id>
+  <title>What formal verification is in reality</title>
+  <link href="https://formalverification.fail/" rel="alternate" />
+  <published>2026-12-03T13:43:58Z</published>
+  <updated>2026-12-03T13:43:58Z</updated>
+  <author>
+   <name>encyclopedism</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Hacker News thread about the essay "What formal verification is in reality" at formalverification.fail, with 21 points and 10 comments. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214</id>
   <title>The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver</title>
@@ -656,32 +680,5 @@
   </author>
   <category term="paper" />
   <summary type="text">OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.40661</id>
-  <title>CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels</title>
-  <link href="https://arxiv.org/abs/2611.40661" rel="alternate" />
-  <published>2026-11-30T08:23:56Z</published>
-  <updated>2026-11-30T08:23:56Z</updated>
-  <author>
-   <name>Yan Liu</name>
-  </author>
-  <author>
-   <name>Alex Potanin</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">CoreFi, a core calculus for embedded systems with bounded shared-memory channels, aimed at reasoning about communicating components. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117704351669041394</id>
-  <title>Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117704351669041394" rel="alternate" />
-  <published>2026-11-30T08:04:33Z</published>
-  <updated>2026-11-30T08:04:33Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

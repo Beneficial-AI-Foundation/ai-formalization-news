@@ -3,6 +3,40 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:7627f3bfc50d421b",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550…",
+   "url": "https://mastodon.social/@h4ckernews/117723015961632829",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-03T15:11:08Z",
+   "fetched": "2026-12-03T15:27:32Z",
+   "source_text": "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550 #HackerNews #FormalVerification #FormalMethods #SoftwareEngineering #ProgramVerification #HackerNews",
+   "summary": "A Mastodon post linking to a site titled \"What formal verification is in reality\" and its Hacker News discussion.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:cf2fba6bbc0ef3cb",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "What formal verification is in reality",
+   "url": "https://formalverification.fail/",
+   "authors": [
+    "encyclopedism"
+   ],
+   "published": "2026-12-03T13:43:58Z",
+   "fetched": "2026-12-03T15:27:32Z",
+   "source_text": "Link: https://formalverification.fail/. Discussed on Hacker News: 21 points, 10 comments. https://news.ycombinator.com/item?id=50745550",
+   "summary": "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:842ef6ef8b28d3c4",
    "type": "social",
    "source": "#leanprover on Mathstodon",
