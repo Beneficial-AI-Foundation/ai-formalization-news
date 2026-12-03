@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-03T15:27:32Z</updated>
+ <updated>2026-12-03T18:30:43Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122</id>
+  <title>Musings on use of formalization</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122" rel="alternate" />
+  <published>2026-12-03T17:19:58Z</published>
+  <updated>2026-12-03T17:19:58Z</updated>
+  <author>
+   <name>David Ang</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate. (Lean Zulip discussions)</summary>
+ </entry>
  <entry>
   <id>https://mastodon.social/@h4ckernews/117723015961632829</id>
   <title>What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550…</title>
@@ -656,29 +668,5 @@
   </author>
   <category term="social" />
   <summary type="text">A weekly reading roundup from a Mastodon post covering AI for math, formal verification, and proof assistants such as Lean and Isabelle. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.40707</id>
-  <title>OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents</title>
-  <link href="https://arxiv.org/abs/2611.40707" rel="alternate" />
-  <published>2026-11-30T08:53:20Z</published>
-  <updated>2026-11-30T08:53:20Z</updated>
-  <author>
-   <name>Chengwu Liu</name>
-  </author>
-  <author>
-   <name>Zijin Feng</name>
-  </author>
-  <author>
-   <name>Ye Yuan</name>
-  </author>
-  <author>
-   <name>Yifang Qin</name>
-  </author>
-  <author>
-   <name>Botao Li</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale. (arXiv cs.AI)</summary>
  </entry>
 </feed>

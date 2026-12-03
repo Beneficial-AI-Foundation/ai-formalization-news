@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:23fa3d3aa45a78ac",
+   "type": "news",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Musings on use of formalization",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122",
+   "authors": [
+    "David Ang"
+   ],
+   "published": "2026-12-03T17:19:58Z",
+   "fetched": "2026-12-03T18:30:43Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 21 messages from 7 people. I'm happy Tau Ceti turned out the way it is, and I understand the need for it e.g. I use it myself for maths research projects. I'm annoyed at the frequent mentions (around 28:30) that \"humans write the roadmaps\" when *it's simply not true*. My understanding of the common process is that \"humans tell AI to generate the roadmaps\", and then read/curate/justify them if needed. It may be the best/fastest way of writing the roadmaps nowadays, but it's *not the same as humans writing the roadmaps*. It should be an important…",
+   "summary": "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:7627f3bfc50d421b",
    "type": "social",
    "source": "#formalverification on Mathstodon",

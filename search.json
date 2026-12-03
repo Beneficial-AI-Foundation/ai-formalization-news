@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:23fa3d3aa45a78ac",
+   "news",
+   "Lean Zulip discussions",
+   "Musings on use of formalization",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122",
+   "2026-12-03T17:19:58Z",
+   "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
+   "David Ang",
+   "lean-zulip-discussions"
+  ],
+  [
    "u:7627f3bfc50d421b",
    "social",
    "#formalverification on Mathstodon",

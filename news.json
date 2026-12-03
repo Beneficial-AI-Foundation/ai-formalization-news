@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-03T15:27:32Z",
+ "updated": "2026-12-03T18:30:43Z",
  "items": [
+  {
+   "id": "u:23fa3d3aa45a78ac",
+   "type": "news",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Musings on use of formalization",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122",
+   "authors": [
+    "David Ang"
+   ],
+   "published": "2026-12-03T17:19:58Z",
+   "fetched": "2026-12-03T18:30:43Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 21 messages from 7 people. I'm happy Tau Ceti turned out the way it is, and I understand the need for it e.g. I use it myself for maths research projects. I'm annoyed at the frequent mentions (around 28:30) that \"humans write the roadmaps\" when *it's simply not true*. My understanding of the common process is that \"humans tell AI to generate the roadmaps\", and then read/curate/justify them if needed. It may be the best/fastest way of writing the roadmaps nowadays, but it's *not the same as humans writing the roadmaps*. It should be an important…",
+   "summary": "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:7627f3bfc50d421b",
    "type": "social",
@@ -5382,31 +5399,6 @@
    "source_text": "The real--ideal paradigm, an approach to security specification developed in the cryptography community, has the benefit that it can express sophisticated confidentiality and integrity requirements, even for decentralized systems. We show that this paradigm is the basis for a powerful and intuitive new semantic framework for language-based security. Our new framework cleanly and extensionally captures existing security definitions, including not only noninterference but also less understood information flow properties that involve downgrading, such as robust declassification and nonmalleable…",
    "summary": "Semantic framework for information flow downgrading based on the real-ideal paradigm for language-based security.",
    "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.05668",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Sundance: A Simple SMT Solver for Program Verification",
-   "url": "https://arxiv.org/abs/2611.05668",
-   "authors": [
-    "Amar Shah",
-    "Benjamin F. Jones",
-    "Can Cebeci",
-    "Jason Z. S. Hu",
-    "Lee A. Barnett",
-    "Rémi Delmas",
-    "Marijn Heule",
-    "Bryan Parno",
-    "Bruno Dutertre"
-   ],
-   "published": "2026-11-03T21:56:52Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present Sundance, an SMT solver for program verification written in about 13,600 lines of Rust. Sundance combines the Cadical SAT solver with congruence closure, linear arithmetic, algebraic datatypes, and pattern-based quantifier instantiation. Sundance produces eDRAT proofs for every unsat answer. On 21,531 queries from Verus, Dafny, and F*, Sundance is comparable to existing solvers, with 26--38 times fewer lines of code than Z3 and cvc5. We further show that its components can be swapped for Z3's arithmetic solver, MiniSat, and the Semper e-graph. We have open sourced Sundance.",
-   "summary": "Sundance is an open-source SMT solver for program verification in Rust that produces eDRAT proofs and matches Z3 and cvc5 on Verus, Dafny and F* queries.",
-   "score": 4,
    "relevant": true
   }
  ]
