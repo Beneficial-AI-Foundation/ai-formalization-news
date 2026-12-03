@@ -1,7 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-03T06:42:21Z",
+ "updated": "2026-12-03T23:24:43Z",
  "items": [
+  {
+   "id": "u:d6fb2ebed7d78ca7",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Hi Mathstodon! #Introduction I'm Scott Moeller - a systems engineer (formerly OneWeb, Google [X] / Loon, and Meta; now running Northern…",
+   "url": "https://mathstodon.xyz/@scotthmofller/117724736783583673",
+   "authors": [
+    "@scotthmofller@mathstodon.xyz"
+   ],
+   "published": "2026-12-03T22:28:46Z",
+   "fetched": "2026-12-03T23:24:43Z",
+   "source_text": "Hi Mathstodon! #Introduction I'm Scott Moeller - a systems engineer (formerly OneWeb, Google [X] / Loon, and Meta; now running Northern Lights Software) with a PhD in Electrical Engineering from USC's Autonomous Networks Research Group (ANRG), where I worked on stochastic network optimization…",
+   "summary": "A self-introduction post from a systems engineer with a background in network optimization, posted under a formal verification hashtag.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
   {
    "id": "arxiv:2612.00659",
    "type": "paper",
