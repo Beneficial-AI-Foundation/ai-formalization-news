@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-02T21:27:04Z</updated>
+ <updated>2026-12-03T06:42:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -68,6 +68,45 @@
   </author>
   <category term="social" />
   <summary type="text">Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.03923</id>
+  <title>LeanInfoTheory: A Lean 4 Library for Information Theory</title>
+  <link href="https://arxiv.org/abs/2612.03923" rel="alternate" />
+  <published>2026-12-02T14:34:20Z</published>
+  <updated>2026-12-02T14:34:20Z</updated>
+  <author>
+   <name>Serhat Emre Coban</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">LeanInfoTheory, a Lean 4 library above mathlib covering finite discrete information theory, with interfaces for distributions and semantic bridges. (arXiv cs.IT)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.03715</id>
+  <title>Density Elimination for Involutive Uninorm Logic: A Revised Proof and Lean Formalization</title>
+  <link href="https://arxiv.org/abs/2612.03715" rel="alternate" />
+  <published>2026-12-02T12:14:29Z</published>
+  <updated>2026-12-02T12:14:29Z</updated>
+  <author>
+   <name>SanMin Wang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Corrected proof of density elimination for involutive uninorm logic, with a Lean formalization and explicit separation procedure. (arXiv math.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.03645</id>
+  <title>Proceedings 20th International Workshop on the ACL2 Theorem Prover and Its Applications</title>
+  <link href="https://arxiv.org/abs/2612.03645" rel="alternate" />
+  <published>2026-12-02T11:29:04Z</published>
+  <updated>2026-12-02T11:29:04Z</updated>
+  <author>
+   <name>Alessandro Coglio</name>
+  </author>
+  <author>
+   <name>Sudarshan Srinivasan</name>
+  </author>
+  <category term="event" />
+  <summary type="text">Proceedings of the 20th ACL2 Theorem Prover Workshop, the main forum for ACL2 users to present research and applications. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259</id>
@@ -173,6 +212,39 @@
   </author>
   <category term="paper" />
   <summary type="text">A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version. (arXiv cs.LG)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.03145</id>
+  <title>TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels</title>
+  <link href="https://arxiv.org/abs/2612.03145" rel="alternate" />
+  <published>2026-12-02T04:45:55Z</published>
+  <updated>2026-12-02T04:45:55Z</updated>
+  <author>
+   <name>Ganxiang Yang</name>
+  </author>
+  <author>
+   <name>Yi Rong</name>
+  </author>
+  <author>
+   <name>Wei Qiang</name>
+  </author>
+  <author>
+   <name>Ronghui Gu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">TensorRace, an automated framework that verifies data-race freedom of modern GPU kernels including asynchronous operations using a happens-before graph. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.03082</id>
+  <title>A Simplified Proof of Density Elimination for Involutive Uninorm Logic</title>
+  <link href="https://arxiv.org/abs/2612.03082" rel="alternate" />
+  <published>2026-12-02T03:41:34Z</published>
+  <updated>2026-12-02T03:41:34Z</updated>
+  <author>
+   <name>SanMin Wang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic. (arXiv math.LO)</summary>
  </entry>
  <entry>
   <id>https://github.com/AxiomMath/LeanEval-solutions</id>
@@ -617,101 +689,5 @@
   </author>
   <category term="paper" />
   <summary type="text">Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.40489</id>
-  <title>Proving Termination and Correctness of the Partitioning Engine in the VeRAPAk Neural Network Verifier</title>
-  <link href="https://arxiv.org/abs/2611.40489" rel="alternate" />
-  <published>2026-11-30T05:37:35Z</published>
-  <updated>2026-11-30T05:37:35Z</updated>
-  <author>
-   <name>Mason Davis</name>
-  </author>
-  <author>
-   <name>Yongxi Sha</name>
-  </author>
-  <author>
-   <name>Bennet DenBleyker</name>
-  </author>
-  <author>
-   <name>Wen Li</name>
-  </author>
-  <author>
-   <name>Zhen Zhang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Case study formally verifying termination and correctness of the partitioning engine in the VeRAPAk neural network verifier. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.40479</id>
-  <title>Enabling Formal Verification in a Common Model of Cognition</title>
-  <link href="https://arxiv.org/abs/2611.40479" rel="alternate" />
-  <published>2026-11-30T05:32:32Z</published>
-  <updated>2026-11-30T05:32:32Z</updated>
-  <author>
-   <name>Parth Ganeriwala</name>
-  </author>
-  <author>
-   <name>Miki Matsumuro</name>
-  </author>
-  <author>
-   <name>Frank E. Ritter</name>
-  </author>
-  <author>
-   <name>Siddhartha Bhattacharyya</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Integrates formal verification with nuXmv into Common Model of Cognition cognitive models via state machine translation. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.40218</id>
-  <title>FormalWeaver: Dependency-Aware Translation of Formal Repositories at Scale</title>
-  <link href="https://arxiv.org/abs/2611.40218" rel="alternate" />
-  <published>2026-11-30T00:54:02Z</published>
-  <updated>2026-11-30T00:54:02Z</updated>
-  <author>
-   <name>Hantao Lou</name>
-  </author>
-  <author>
-   <name>Alok Singh</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness. (arXiv cs.LG)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.41292</id>
-  <title>Eureka: Lean Proofs as a Public Research Service</title>
-  <link href="https://arxiv.org/abs/2611.41292" rel="alternate" />
-  <published>2026-11-29T19:00:00Z</published>
-  <updated>2026-11-29T19:00:00Z</updated>
-  <author>
-   <name>Debargha Ganguly</name>
-  </author>
-  <author>
-   <name>Vikash Singh</name>
-  </author>
-  <author>
-   <name>Wei Zhang</name>
-  </author>
-  <author>
-   <name>Joe Stubbs</name>
-  </author>
-  <author>
-   <name>Sreehari Sankar</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Eureka, a public Lean proof-completion service running an open-weight model on TACC, proves 1,896 of 2,012 benchmark entries and checks statements are… (Hugging Face Daily Papers)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/erh-totally-real</id>
-  <title>AxiomMath/erh-totally-real: A Lean 4 proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published theorems</title>
-  <link href="https://github.com/AxiomMath/erh-totally-real" rel="alternate" />
-  <published>2026-11-29T18:43:44Z</published>
-  <updated>2026-11-29T18:43:44Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean 4 repository giving a proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published… (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

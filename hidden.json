@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02T15:26:37Z",
+ "updated": "2026-12-03T06:42:21Z",
  "items": [
   {
    "id": "arxiv:2612.00659",
@@ -616,6 +616,24 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "We prove that the multiplicative complexity of the three-bit low-half multiplier is six, giving a structural, enumeration-free lower-bound proof valid against unrestricted nonlinear reuse in Boolean XOR-AND circuits. The value was first established by SAT searches of the first author and independently confirmed by the second author. An explicit six-AND circuit supplies the upper bound. The lower bound combines derivatives, quadratic products, complementary minors, and extraction modulo a Boolean ideal. Independent finite checks accompany the arguments. $\\mathrm{MC}(M_3)=6$ is fully…",
    "summary": "Proves the multiplicative complexity of the three-bit low-half multiplier is six, a Boolean circuit lower bound.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.02471",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+   "url": "https://arxiv.org/abs/2612.02471",
+   "authors": [
+    "Yugesh Sarikonda"
+   ],
+   "published": "2026-11-10T23:31:56Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False statements were rejected in 37/42 responses without…",
+   "summary": "Study of how language models respond to false Lean 4 interface reports about elementary proof statements, measuring keep, revise and reject decisions.",
    "score": 1,
    "relevant": false,
    "hidden": true

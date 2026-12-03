@@ -88,6 +88,58 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.03923",
+   "type": "paper",
+   "source": "arXiv cs.IT",
+   "source_id": "arxiv-api",
+   "title": "LeanInfoTheory: A Lean 4 Library for Information Theory",
+   "url": "https://arxiv.org/abs/2612.03923",
+   "authors": [
+    "Serhat Emre Coban"
+   ],
+   "published": "2026-12-02T14:34:20Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "We present LeanInfoTheory, a Lean 4 library providing a reusable information-theoretic layer above mathlib, with current coverage of finite discrete information theory. Checking a formal proof does not by itself establish that its statement and definitions express the intended mathematics. Once the mathematical meaning of shared definitions and theorem statements has been reviewed, subsequent papers can reuse that review. This can reduce repeated checking of shared foundations. We explain the library's interfaces for joint distributions and random variables, semantic bridges between…",
+   "summary": "LeanInfoTheory, a Lean 4 library above mathlib covering finite discrete information theory, with interfaces for distributions and semantic bridges.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03715",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Density Elimination for Involutive Uninorm Logic: A Revised Proof and Lean Formalization",
+   "url": "https://arxiv.org/abs/2612.03715",
+   "authors": [
+    "SanMin Wang"
+   ],
+   "published": "2026-12-02T12:14:29Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "We revisit the density-elimination argument for involutive uninorm logic and give a corrected construction for its multiple-conclusion hypersequent calculus. The proof retains the derivation-grafting method and the two-stage, five-step separation procedure of the author's 2019 paper. We make component occurrences, closed labelled copies, complete current inputs, and their ancestry explicit. The revised extraction construction handles all permitted open inputs, while finite elimination of predecessor families preserves protected occurrences and excludes previously eliminated sources. An…",
+   "summary": "Corrected proof of density elimination for involutive uninorm logic, with a Lean formalization and explicit separation procedure.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03645",
+   "type": "event",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Proceedings 20th International Workshop on the ACL2 Theorem Prover and Its Applications",
+   "url": "https://arxiv.org/abs/2612.03645",
+   "authors": [
+    "Alessandro Coglio",
+    "Sudarshan Srinivasan"
+   ],
+   "published": "2026-12-02T11:29:04Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "The ACL2 Workshop series is the major technical forum for users of the ACL2 theorem proving system to present research related to the ACL2 theorem prover and its applications. ACL2 is an industrial-strength automated reasoning system, the latest in the Boyer-Moore family of theorem provers. The 2005 ACM Software System Award was awarded to Boyer, Kaufmann, and Moore for their work on ACL2 and the other theorem provers in the Boyer-Moore family.",
+   "summary": "Proceedings of the 20th ACL2 Theorem Prover Workshop, the main forum for ACL2 users to present research and applications.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:880aa0ca1622b6c3",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -211,6 +263,43 @@
    "source_text": "We present LeanExplore Bench, a benchmark for search engines that index Lean 4 declarations. It consists of 3,200 queries about Mathlib, split evenly across four types of query: names and keywords; natural language; formal statements and proof states; and questions derived from Lean Zulip threads. Every query is paired with one or more Mathlib declarations that answer it. We report scores for four hosted engines, a BM25 baseline, and Lumen, the development version of LeanExplore. Among the hosted engines, Lean Finder leads with an MRR@10 of 83.4, ahead of LeanSearch at 73.6, Octo Search at…",
    "summary": "A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version.",
    "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03145",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels",
+   "url": "https://arxiv.org/abs/2612.03145",
+   "authors": [
+    "Ganxiang Yang",
+    "Yi Rong",
+    "Wei Qiang",
+    "Ronghui Gu"
+   ],
+   "published": "2026-12-02T04:45:55Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "GPU kernels are the computational core of modern AI, yet a single data race can silently violate the integrity of training and inference. Formal verification promises data-race freedom, but no existing automated verifier handles asynchronous operations across general kernel inputs. We present TensorRace, the first automated framework to verify data-race freedom of modern GPU kernels. TensorRace builds a happens-before graph of the kernel to capture both synchronous and asynchronous operations as nodes and their orderings as edges. To build the graph soundly and efficiently, TensorRace…",
+   "summary": "TensorRace, an automated framework that verifies data-race freedom of modern GPU kernels including asynchronous operations using a happens-before graph.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03082",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "A Simplified Proof of Density Elimination for Involutive Uninorm Logic",
+   "url": "https://arxiv.org/abs/2612.03082",
+   "authors": [
+    "SanMin Wang"
+   ],
+   "published": "2026-12-02T03:41:34Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "We give a new proof of strong density admissibility for the multiple-conclusion hypersequent calculus of involutive uninorm logic. The central step is a separation theorem for contraction residues. The induction uses the sum of the depths of the selected sources and the number of their active occurrences in the complete inputs. Replacing selected sources by a common lower source decreases the first coordinate even when only one selected source is replaced. Once all active lower-source occurrences have been eliminated, the surviving selected-source occurrences in each bad closed unit trace…",
+   "summary": "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
+   "score": 3,
    "relevant": true
   },
   {

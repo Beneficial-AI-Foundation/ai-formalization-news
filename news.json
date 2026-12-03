@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02T21:27:04Z",
+ "updated": "2026-12-03T06:42:21Z",
  "items": [
   {
    "id": "u:4715f4a7e5a73910",
@@ -84,6 +84,58 @@
    "fetched": "2026-12-02T15:26:37Z",
    "source_text": "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre, barrier‑invariánsokra. Unsafe‑mentes \"speed‑of‑light\" kernekek, 45 páros GPU‑sync teszt, és MSVC Windows host/device támogatás. #CUDA #Rust #GPU #Lean4…",
    "summary": "Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03923",
+   "type": "paper",
+   "source": "arXiv cs.IT",
+   "source_id": "arxiv-api",
+   "title": "LeanInfoTheory: A Lean 4 Library for Information Theory",
+   "url": "https://arxiv.org/abs/2612.03923",
+   "authors": [
+    "Serhat Emre Coban"
+   ],
+   "published": "2026-12-02T14:34:20Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "We present LeanInfoTheory, a Lean 4 library providing a reusable information-theoretic layer above mathlib, with current coverage of finite discrete information theory. Checking a formal proof does not by itself establish that its statement and definitions express the intended mathematics. Once the mathematical meaning of shared definitions and theorem statements has been reviewed, subsequent papers can reuse that review. This can reduce repeated checking of shared foundations. We explain the library's interfaces for joint distributions and random variables, semantic bridges between…",
+   "summary": "LeanInfoTheory, a Lean 4 library above mathlib covering finite discrete information theory, with interfaces for distributions and semantic bridges.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03715",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Density Elimination for Involutive Uninorm Logic: A Revised Proof and Lean Formalization",
+   "url": "https://arxiv.org/abs/2612.03715",
+   "authors": [
+    "SanMin Wang"
+   ],
+   "published": "2026-12-02T12:14:29Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "We revisit the density-elimination argument for involutive uninorm logic and give a corrected construction for its multiple-conclusion hypersequent calculus. The proof retains the derivation-grafting method and the two-stage, five-step separation procedure of the author's 2019 paper. We make component occurrences, closed labelled copies, complete current inputs, and their ancestry explicit. The revised extraction construction handles all permitted open inputs, while finite elimination of predecessor families preserves protected occurrences and excludes previously eliminated sources. An…",
+   "summary": "Corrected proof of density elimination for involutive uninorm logic, with a Lean formalization and explicit separation procedure.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03645",
+   "type": "event",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Proceedings 20th International Workshop on the ACL2 Theorem Prover and Its Applications",
+   "url": "https://arxiv.org/abs/2612.03645",
+   "authors": [
+    "Alessandro Coglio",
+    "Sudarshan Srinivasan"
+   ],
+   "published": "2026-12-02T11:29:04Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "The ACL2 Workshop series is the major technical forum for users of the ACL2 theorem proving system to present research related to the ACL2 theorem prover and its applications. ACL2 is an industrial-strength automated reasoning system, the latest in the Boyer-Moore family of theorem provers. The 2005 ACM Software System Award was awarded to Boyer, Kaufmann, and Moore for their work on ACL2 and the other theorem provers in the Boyer-Moore family.",
+   "summary": "Proceedings of the 20th ACL2 Theorem Prover Workshop, the main forum for ACL2 users to present research and applications.",
    "score": 3,
    "relevant": true
   },
@@ -211,6 +263,43 @@
    "source_text": "We present LeanExplore Bench, a benchmark for search engines that index Lean 4 declarations. It consists of 3,200 queries about Mathlib, split evenly across four types of query: names and keywords; natural language; formal statements and proof states; and questions derived from Lean Zulip threads. Every query is paired with one or more Mathlib declarations that answer it. We report scores for four hosted engines, a BM25 baseline, and Lumen, the development version of LeanExplore. Among the hosted engines, Lean Finder leads with an MRR@10 of 83.4, ahead of LeanSearch at 73.6, Octo Search at…",
    "summary": "A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version.",
    "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03145",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels",
+   "url": "https://arxiv.org/abs/2612.03145",
+   "authors": [
+    "Ganxiang Yang",
+    "Yi Rong",
+    "Wei Qiang",
+    "Ronghui Gu"
+   ],
+   "published": "2026-12-02T04:45:55Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "GPU kernels are the computational core of modern AI, yet a single data race can silently violate the integrity of training and inference. Formal verification promises data-race freedom, but no existing automated verifier handles asynchronous operations across general kernel inputs. We present TensorRace, the first automated framework to verify data-race freedom of modern GPU kernels. TensorRace builds a happens-before graph of the kernel to capture both synchronous and asynchronous operations as nodes and their orderings as edges. To build the graph soundly and efficiently, TensorRace…",
+   "summary": "TensorRace, an automated framework that verifies data-race freedom of modern GPU kernels including asynchronous operations using a happens-before graph.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.03082",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "A Simplified Proof of Density Elimination for Involutive Uninorm Logic",
+   "url": "https://arxiv.org/abs/2612.03082",
+   "authors": [
+    "SanMin Wang"
+   ],
+   "published": "2026-12-02T03:41:34Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "We give a new proof of strong density admissibility for the multiple-conclusion hypersequent calculus of involutive uninorm logic. The central step is a separation theorem for contraction residues. The induction uses the sum of the depths of the selected sources and the number of their active occurrences in the complete inputs. Replacing selected sources by a common lower source decreases the first coordinate even when only one selected source is replaced. Once all active lower-source occurrences have been eliminated, the surviving selected-source occurrences in each bad closed unit trace…",
+   "summary": "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
+   "score": 3,
    "relevant": true
   },
   {
@@ -3520,6 +3609,29 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.02476",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs",
+   "url": "https://arxiv.org/abs/2612.02476",
+   "authors": [
+    "Ishara Mawelle Kankanamge",
+    "Joshua Jeppson",
+    "Bingqing Hu",
+    "Landon Taylor",
+    "Zhen Zhang",
+    "Yihao Sun",
+    "Steve Petruzza"
+   ],
+   "published": "2026-11-18T20:56:45Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying…",
+   "summary": "Interactive visual analytics framework for probabilistic model checking results of Population CTMCs, linking tool outputs to formal verification.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "arxiv:2611.24788",
    "type": "paper",
    "source": "arXiv cs.LO",
@@ -5302,114 +5414,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Separate compilation is central to modular software: components are compiled independently and linked into an executable. Separate compilation is correct when a linked program behaves like the program formed by merging its sources. This property is less routine to prove than type soundness because it requires a formal account of linking. We present $λ_{\\mathsf{SCE}}$, a simply typed calculus in which linking, modules, and environments are all first-class. Programmers control module linking through a link operator, which a type-directed elaboration translates into ordinary terms of a core…",
    "summary": "Presents a calculus with first-class environments and linking, proving correctness of separate compilation.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:61a64f0581fa1f01",
-   "type": "news",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "First release of rocq-segmap",
-   "url": "https://discourse.rocq-prover.org/t/first-release-of-rocq-segmap/3172",
-   "authors": [
-    "fpottier"
-   ],
-   "published": "2026-11-03T12:08:17Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "I have released `rocq-segmap`, a verified implementation of segment maps, a (supposedly) fast data structure that represents thinnings, or increasing functions of the natural numbers to the natural numbers. The data structure is described in this submitted paper. 1 post - 1 participant Read full topic",
-   "summary": "First release of rocq-segmap, a verified Rocq implementation of segment maps representing thinnings.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:b2544c2f78226752",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "I tried formal verification beside a small Java inventory class. With one item and two callers, an atomic decrement still lets the broken…",
-   "url": "https://mastodon.online/@myfear/117551275237130682",
-   "authors": [
-    "@myfear@mastodon.online"
-   ],
-   "published": "2026-11-03T07:15:12Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "I tried formal verification beside a small Java inventory class. With one item and two callers, an atomic decrement still lets the broken version oversell. TLC finds the failing sequence in the model. Lean checks a separate arithmetic rule. The Java tests stay, of course: neither formal check…",
-   "summary": "Account of combining TLC model checking and a Lean arithmetic check with a small Java inventory class.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.04172",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "Friedman--Stanley cofinality without Borel completeness",
-   "url": "https://arxiv.org/abs/2611.04172",
-   "authors": [
-    "Ruijun Wang"
-   ],
-   "published": "2026-11-03T02:01:53Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Friedman and Stanley asked whether an invariant Borel class of countable structures must be Borel complete whenever every countable level of their hierarchy reduces to it. We construct a counterexample in one fixed countable language. The structural counterexample and its principal supporting results have been formalized in Lean~4 and it is available on github.",
-   "summary": "Constructs a counterexample to a Friedman-Stanley question on Borel completeness, with the structural result formalized in Lean 4.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.03918",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Handling JAX",
-   "url": "https://arxiv.org/abs/2611.03918",
-   "authors": [
-    "Oghenevwogaga Ebresafe",
-    "Daniel Zheng",
-    "Gordon Plotkin",
-    "Ningning Xie"
-   ],
-   "published": "2026-11-02T20:23:13Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Languages that target hardware accelerators typically expose a restricted, first-order core without recursion or first-class functions, leaving programmers without a principled way to express computational effects. This paper presents a technique for compiling effect handlers to such a constrained target. We introduce a novel translation that statically eliminates effect handlers, and prove that it preserves both typing and semantics. Moreover, we address the challenges of integrating effect handlers with structured control flow, where continuations cannot be constructed statically. The…",
-   "summary": "Compiles effect handlers to a first-order accelerator target with a proof that the translation preserves typing and semantics.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "u:2d77963a62774c6d",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/CFSGCorollary: Lean 4 proof that every finite simple group is generated by two elements",
-   "url": "https://github.com/AxiomMath/CFSGCorollary",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-02T20:00:57Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Lean 4 proof that every finite simple group is generated by two elements (GitHub repository, created 02 Nov 2026).",
-   "summary": "Lean 4 proof that every finite simple group is generated by two elements.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.02843",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Math Foundation Formalization Agent: A General-Purpose Approach to Formalizing Mathematical Foundations",
-   "url": "https://arxiv.org/abs/2611.02843",
-   "authors": [
-    "Jiaxin Xie",
-    "Guowei Dou",
-    "Xiang Ji",
-    "Wensheng Yu"
-   ],
-   "published": "2026-11-02T09:45:31Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Mathematical formalization plays an important role in establishing rigorous and machine-verifiable foundations for mathematical reasoning. With the development of large language models (LLMs) and interactive theorem provers, intelligent agents offer a promising approach to automating the formalization of mathematical theories. This paper presents the Math Foundation Formalization Agent (MFF-Agent), a general-purpose intelligent agent designed to support formalization tasks across multiple mathematical domains. The agent integrates the reasoning capabilities of large language models with the…",
-   "summary": "MFF-Agent is a general-purpose agent combining LLMs with interactive theorem provers to formalize mathematical foundations across domains.",
    "score": 3,
    "relevant": true
   }

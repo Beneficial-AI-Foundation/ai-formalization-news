@@ -3615,6 +3615,29 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.02476",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs",
+   "url": "https://arxiv.org/abs/2612.02476",
+   "authors": [
+    "Ishara Mawelle Kankanamge",
+    "Joshua Jeppson",
+    "Bingqing Hu",
+    "Landon Taylor",
+    "Zhen Zhang",
+    "Yihao Sun",
+    "Steve Petruzza"
+   ],
+   "published": "2026-11-18T20:56:45Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying…",
+   "summary": "Interactive visual analytics framework for probabilistic model checking results of Population CTMCs, linking tool outputs to formal verification.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "arxiv:2611.24788",
    "type": "paper",
    "source": "arXiv cs.LO",
@@ -4784,6 +4807,24 @@
    "summary": "Post reporting DeepMind researchers used an AI tool to formally verify that the Signal protocol works as intended.",
    "score": 4,
    "relevant": true
+  },
+  {
+   "id": "arxiv:2612.02471",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+   "url": "https://arxiv.org/abs/2612.02471",
+   "authors": [
+    "Yugesh Sarikonda"
+   ],
+   "published": "2026-11-10T23:31:56Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False statements were rejected in 37/42 responses without…",
+   "summary": "Study of how language models respond to false Lean 4 interface reports about elementary proof statements, measuring keep, revise and reject decisions.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:24979e228fa3949b",
