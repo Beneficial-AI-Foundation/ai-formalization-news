@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-03T06:42:21Z</updated>
+ <updated>2026-12-03T12:36:22Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214</id>
+  <title>The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214" rel="alternate" />
+  <published>2026-12-03T11:30:57Z</published>
+  <updated>2026-12-03T11:30:57Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A video of Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117722140333851886</id>
+  <title>The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117722140333851886" rel="alternate" />
+  <published>2026-12-03T11:28:27Z</published>
+  <updated>2026-12-03T11:28:27Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf</id>
   <title>A counterexample to the invariant subspace problem on \ell^2 [pdf]</title>
@@ -659,35 +683,5 @@
   </author>
   <category term="social" />
   <summary type="text">Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.40606</id>
-  <title>sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification</title>
-  <link href="https://arxiv.org/abs/2611.40606" rel="alternate" />
-  <published>2026-11-30T07:32:18Z</published>
-  <updated>2026-11-30T07:32:18Z</updated>
-  <author>
-   <name>Rui Ueyama</name>
-  </author>
-  <author>
-   <name>Takahiro Shinagawa</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">sail-x86, an executable formal Sail specification of x86-64 for full-system execution and machine-code verification. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.40581</id>
-  <title>Normal Forms and Complete Relations for Circuits in Agda</title>
-  <link href="https://arxiv.org/abs/2611.40581" rel="alternate" />
-  <published>2026-11-30T07:03:26Z</published>
-  <updated>2026-11-30T07:03:26Z</updated>
-  <author>
-   <name>Xiaoning Bian</name>
-  </author>
-  <author>
-   <name>Yuan Feng</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits. (arXiv cs.LO)</summary>
  </entry>
 </feed>

@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-03T06:42:21Z",
+ "updated": "2026-12-03T12:36:22Z",
  "items": [
+  {
+   "id": "u:842ef6ef8b28d3c4",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-03T11:30:57Z",
+   "fetched": "2026-12-03T12:36:22Z",
+   "source_text": "The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver",
+   "summary": "A video of Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:aafef5c22dcd6a46",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117722140333851886",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-03T11:28:27Z",
+   "fetched": "2026-12-03T12:36:22Z",
+   "source_text": "The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver",
+   "summary": "Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:4715f4a7e5a73910",
    "type": "paper",
@@ -5378,42 +5412,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Recent advances in AI-assisted proof automation are extending the use of proof assistants in software verification and mathematics. However, greater proof automation does not remove users' responsibility to assess whether formal statements capture their intended requirements, making education in formal specification and reasoning essential. To lower the installation and learning barriers associated with mature proof assistants, we present ProofStudio, a browser-based environment integrating Isabelle/HOL, Lean, Rocq, HOL4, and HOL Light with corresponding worked examples, preconfigured proof…",
    "summary": "ProofStudio is a browser environment integrating Isabelle/HOL, Lean, Rocq, HOL4 and HOL Light with worked examples for education.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:74760229d5961b4a",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/ClusterAlgebras",
-   "url": "https://github.com/AxiomMath/ClusterAlgebras",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-03T17:42:54Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "This is a Lean formalization of Chapters 1–7 of Fomin, Williams and Zelevinsky's *Introduction to Cluster Algebras*. (GitHub repository, created 03 Nov 2026).",
-   "summary": "Lean formalization of Chapters 1–7 of Fomin, Williams and Zelevinsky's Introduction to Cluster Algebras.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.04993",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Linking as Evaluation: Correct Separate Compilation via First-Class Environments",
-   "url": "https://arxiv.org/abs/2611.04993",
-   "authors": [
-    "Jam Kabeer Ali Khan",
-    "Jinhao Tan",
-    "Bruno C. d. S. Oliveira"
-   ],
-   "published": "2026-11-03T14:44:47Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Separate compilation is central to modular software: components are compiled independently and linked into an executable. Separate compilation is correct when a linked program behaves like the program formed by merging its sources. This property is less routine to prove than type soundness because it requires a formal account of linking. We present $λ_{\\mathsf{SCE}}$, a simply typed calculus in which linking, modules, and environments are all first-class. Programmers control module linking through a link operator, which a type-directed elaboration translates into ordinary terms of a core…",
-   "summary": "Presents a calculus with first-class environments and linking, proving correctness of separate compilation.",
    "score": 3,
    "relevant": true
   }

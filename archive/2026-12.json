@@ -3,6 +3,40 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:842ef6ef8b28d3c4",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-03T11:30:57Z",
+   "fetched": "2026-12-03T12:36:22Z",
+   "source_text": "The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver",
+   "summary": "A video of Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:aafef5c22dcd6a46",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117722140333851886",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-03T11:28:27Z",
+   "fetched": "2026-12-03T12:36:22Z",
+   "source_text": "The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver",
+   "summary": "Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:4715f4a7e5a73910",
    "type": "paper",
    "source": "Hacker News",

@@ -13,6 +13,28 @@
  ],
  "rows": [
   [
+   "u:842ef6ef8b28d3c4",
+   "social",
+   "#leanprover on Mathstodon",
+   "The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214",
+   "2026-12-03T11:30:57Z",
+   "A video of Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
+   "u:aafef5c22dcd6a46",
+   "social",
+   "#leanprover on Mathstodon",
+   "The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117722140333851886",
+   "2026-12-03T11:28:27Z",
+   "Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
    "u:4715f4a7e5a73910",
    "paper",
    "Hacker News",
