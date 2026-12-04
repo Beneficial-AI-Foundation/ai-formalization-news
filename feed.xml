@@ -3,12 +3,48 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-04T08:24:49Z</updated>
+ <updated>2026-12-04T11:21:09Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153</id>
+  <title>Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153" rel="alternate" />
+  <published>2026-12-04T11:07:15Z</published>
+  <updated>2026-12-04T11:07:15Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727601144489175</id>
+  <title>Both Doors: a course in Lean 4 for developers and for mathematicians. https://youtube.com/playlist?list=PLOe5AYv8oePg #LeanProver…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727601144489175" rel="alternate" />
+  <published>2026-12-04T10:37:12Z</published>
+  <updated>2026-12-04T10:37:12Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A video playlist course teaching Lean 4 to developers and mathematicians. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720</id>
+  <title>Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720" rel="alternate" />
+  <published>2026-12-04T10:29:11Z</published>
+  <updated>2026-12-04T10:29:11Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Joachim Breitner's blog post titled "Riemann con leche", tagged with Lean, ITP and AI for math topics. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844</id>
   <title>Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2…</title>
@@ -653,62 +689,5 @@
   </author>
   <category term="paper" />
   <summary type="text">A short note claiming undecidability of unification for modal logic K, with an accompanying Lean formalization of the simplified proof. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.00686</id>
-  <title>LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations</title>
-  <link href="https://arxiv.org/abs/2612.00686" rel="alternate" />
-  <published>2026-12-02T05:00:00Z</published>
-  <updated>2026-12-02T05:00:00Z</updated>
-  <author>
-   <name>Matthew T. Dearing</name>
-  </author>
-  <author>
-   <name>Xingfu Wu</name>
-  </author>
-  <author>
-   <name>Zhiling Lan</name>
-  </author>
-  <author>
-   <name>Valerie Taylor</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A work-in-progress framework for empirically verifying LLM-generated parallel scientific code transformations, with formal proof noted as impractical for many… (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.00494</id>
-  <title>LeanExplore Bench: A Benchmark for Lean 4 Declaration Search</title>
-  <link href="https://arxiv.org/abs/2612.00494" rel="alternate" />
-  <published>2026-12-02T05:00:00Z</published>
-  <updated>2026-12-02T05:00:00Z</updated>
-  <author>
-   <name>Justin Asher</name>
-  </author>
-  <author>
-   <name>Pietro Pellegrino</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version. (arXiv cs.LG)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.03145</id>
-  <title>TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels</title>
-  <link href="https://arxiv.org/abs/2612.03145" rel="alternate" />
-  <published>2026-12-02T04:45:55Z</published>
-  <updated>2026-12-02T04:45:55Z</updated>
-  <author>
-   <name>Ganxiang Yang</name>
-  </author>
-  <author>
-   <name>Yi Rong</name>
-  </author>
-  <author>
-   <name>Wei Qiang</name>
-  </author>
-  <author>
-   <name>Ronghui Gu</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">TensorRace, an automated framework that verifies data-race freedom of modern GPU kernels including asynchronous operations using a happens-before graph. (arXiv cs.PL)</summary>
  </entry>
 </feed>

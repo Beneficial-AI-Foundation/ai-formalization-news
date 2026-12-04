@@ -13,6 +13,39 @@
  ],
  "rows": [
   [
+   "u:25f57eee5f102a34",
+   "social",
+   "#leanprover on Mathstodon",
+   "Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153",
+   "2026-12-04T11:07:15Z",
+   "Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
+   "u:7f466de1efca1152",
+   "social",
+   "#leanprover on Mathstodon",
+   "Both Doors: a course in Lean 4 for developers and for mathematicians. https://youtube.com/playlist?list=PLOe5AYv8oePg #LeanProver…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117727601144489175",
+   "2026-12-04T10:37:12Z",
+   "A video playlist course teaching Lean 4 to developers and mathematicians.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
+   "u:9079b75439c80691",
+   "social",
+   "#leanprover on Mathstodon",
+   "Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720",
+   "2026-12-04T10:29:11Z",
+   "Joachim Breitner's blog post titled \"Riemann con leche\", tagged with Lean, ITP and AI for math topics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
    "u:591848d5993c53b7",
    "social",
    "#itp on Mathstodon",

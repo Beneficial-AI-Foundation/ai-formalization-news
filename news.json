@@ -1,7 +1,58 @@
 {
  "version": 1,
- "updated": "2026-12-04T08:24:49Z",
+ "updated": "2026-12-04T11:21:09Z",
  "items": [
+  {
+   "id": "u:25f57eee5f102a34",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T11:07:15Z",
+   "fetched": "2026-12-04T11:21:09Z",
+   "source_text": "Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune its 17 million lines of code). ~ Zack Savitsky. https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof #LeanProver…",
+   "summary": "Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code.",
+   "score": 5,
+   "relevant": true
+  },
+  {
+   "id": "u:7f466de1efca1152",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Both Doors: a course in Lean 4 for developers and for mathematicians. https://youtube.com/playlist?list=PLOe5AYv8oePg #LeanProver…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727601144489175",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T10:37:12Z",
+   "fetched": "2026-12-04T11:21:09Z",
+   "source_text": "Both Doors: a course in Lean 4 for developers and for mathematicians. https://youtube.com/playlist?list=PLOe5AYv8oePg #LeanProver #LeanLang #ITP #Math",
+   "summary": "A video playlist course teaching Lean 4 to developers and mathematicians.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:9079b75439c80691",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T10:29:11Z",
+   "fetched": "2026-12-04T11:21:09Z",
+   "source_text": "Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "Joachim Breitner's blog post titled \"Riemann con leche\", tagged with Lean, ITP and AI for math topics.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:591848d5993c53b7",
    "type": "social",
@@ -5328,58 +5379,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "CFGKAT is an extension of guarded Kleene Algebra with Tests (GKAT) that adds non-local control flow (e.g., break, goto) while maintaining an efficient decision procedure. An axiomatization of equivalence for CFGKAT presents unique barriers created by the presence of non-local control flow and contextual semantics of goto which compromises compositional reasoning. In this paper, we overcome these barriers and present a sound and complete axiomatization of program equivalence in CFGKAT. We verify the loop case of the Erosa-Hendren goto elimination algorithm, a difficult syntactic metatheorem…",
    "summary": "CFGKAT extends guarded Kleene Algebra with Tests with non-local control flow and gives a sound and complete axiomatization for program equivalence.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.14106",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "ProofCoder: Continuous Reasoning for Automated Software Verification",
-   "url": "https://arxiv.org/abs/2611.14106",
-   "authors": [
-    "Martim Afonso",
-    "Inês Lynce",
-    "Maurizio Morisio",
-    "João F. Ferreira"
-   ],
-   "published": "2026-11-10T13:59:49Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Formal verification using proof assistants provides strong correctness guarantees for software, but constructing proofs remains labor-intensive and requires significant expertise. Recent approaches based on large language models (LLMs) have shown promise in automating proof synthesis. However, these approaches typically constrain the model to a rigid tactic-generation loop, in which the surrounding system controls premise retrieval, proof-state management, and backtracking. We introduce ProofCoder, an agentic proof-synthesis system for Rocq that approaches theorem proving from a coding-agent…",
-   "summary": "ProofCoder is an agentic proof synthesis system for Rocq that approaches theorem proving from a coding-agent perspective.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:f8c1a7370c130fe5",
-   "type": "news",
-   "source": "Google DeepMind blog",
-   "source_id": "deepmind-blog",
-   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "url": "https://deepmind.google/blog/introducing-alphaproof-code",
-   "authors": [],
-   "published": "2026-11-10T12:02:28Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-   "summary": "DeepMind announces AlphaProof Code, with agents writing three million lines of Lean proofs to verify Signal's core encryption.",
-   "score": 5,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.13697",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "Gödel's Incompleteness Theorems in Grounded Arithmetic",
-   "url": "https://arxiv.org/abs/2611.13697",
-   "authors": [
-    "Bryan Ford"
-   ],
-   "published": "2026-11-10T07:43:34Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Reflective Grounded Arithmetic (RGA) is a paracomplete arithmetic in which every term is a program and truth is grounded evaluation. RGA discharges a hypothesis only when it proves the hypothesis decided. This paper shows, in a machine-checked Isabelle/HOL development, how Gödel's incompleteness theorems hold for RGA and for systems built on it. RGA's implication is material and RGA has the disjunction property, so the implications the textbook proof of the second theorem uses fail while its entailments and rules hold: Gödel's proof survives as entailments. RGA does not prove its consistency…",
-   "summary": "Shows Gödel's incompleteness theorems hold in Reflective Grounded Arithmetic, in a machine-checked Isabelle/HOL development.",
    "score": 3,
    "relevant": true
   }
