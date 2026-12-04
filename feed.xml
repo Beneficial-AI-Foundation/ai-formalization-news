@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-04T02:27:35Z</updated>
+ <updated>2026-12-04T06:31:01Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -22,6 +22,39 @@
   <summary type="text">A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than… (Lean Zulip announcements)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.06157</id>
+  <title>MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs</title>
+  <link href="https://arxiv.org/abs/2612.06157" rel="alternate" />
+  <published>2026-12-03T17:44:48Z</published>
+  <updated>2026-12-03T17:44:48Z</updated>
+  <author>
+   <name>Zhihao Tang</name>
+  </author>
+  <author>
+   <name>Chao Li</name>
+  </author>
+  <author>
+   <name>Jun Zhao</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.06123</id>
+  <title>Uniform Subexponential $\mathsf{TC}^0$-Frege Refutations of CNFs</title>
+  <link href="https://arxiv.org/abs/2612.06123" rel="alternate" />
+  <published>2026-12-03T17:30:51Z</published>
+  <updated>2026-12-03T17:30:51Z</updated>
+  <author>
+   <name>Yuya Uezato</name>
+  </author>
+  <author>
+   <name>Sho Sonoda</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122</id>
   <title>Musings on use of formalization</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122" rel="alternate" />
@@ -32,6 +65,18 @@
   </author>
   <category term="news" />
   <summary type="text">Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate. (Lean Zulip discussions)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.06013</id>
+  <title>Who Checks the Model Checkers: Hardened Testing of TLA+ Tools</title>
+  <link href="https://arxiv.org/abs/2612.06013" rel="alternate" />
+  <published>2026-12-03T16:25:17Z</published>
+  <updated>2026-12-03T16:25:17Z</updated>
+  <author>
+   <name>Igor Konnov</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers. (arXiv cs.SE)</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@h4ckernews/117723015961632829</id>
@@ -46,6 +91,195 @@
   <summary type="text">A Mastodon post linking to a site titled "What formal verification is in reality" and its Hacker News discussion. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.05824</id>
+  <title>The Settle proof assistant: we can formalise every lecture</title>
+  <link href="https://arxiv.org/abs/2612.05824" rel="alternate" />
+  <published>2026-12-03T14:39:35Z</published>
+  <updated>2026-12-03T14:39:35Z</updated>
+  <author>
+   <name>Alexei Vernitski</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies. (arXiv math.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05755</id>
+  <title>Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics</title>
+  <link href="https://arxiv.org/abs/2612.05755" rel="alternate" />
+  <published>2026-12-03T14:06:27Z</published>
+  <updated>2026-12-03T14:06:27Z</updated>
+  <author>
+   <name>Eric McCarthy</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05754</id>
+  <title>Inductive Definitions via Inference Rules in ACL2</title>
+  <link href="https://arxiv.org/abs/2612.05754" rel="alternate" />
+  <published>2026-12-03T14:06:07Z</published>
+  <updated>2026-12-03T14:06:07Z</updated>
+  <author>
+   <name>Alessandro Coglio</name>
+  </author>
+  <author>
+   <name>Grant Jurgensen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05753</id>
+  <title>Mechanized Verification of q-Pulse Rectifier Voltage Equations in ACL2(r): Certified Results and a Refined Roadmap</title>
+  <link href="https://arxiv.org/abs/2612.05753" rel="alternate" />
+  <published>2026-12-03T14:05:46Z</published>
+  <updated>2026-12-03T14:05:46Z</updated>
+  <author>
+   <name>Pablo Oscar Cayuela</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05752</id>
+  <title>Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model</title>
+  <link href="https://arxiv.org/abs/2612.05752" rel="alternate" />
+  <published>2026-12-03T14:05:26Z</published>
+  <updated>2026-12-03T14:05:26Z</updated>
+  <author>
+   <name>Pablo Oscar Cayuela</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05751</id>
+  <title>Erlang in ACL2: A Continuation-Passing Style Evaluator</title>
+  <link href="https://arxiv.org/abs/2612.05751" rel="alternate" />
+  <published>2026-12-03T14:05:05Z</published>
+  <updated>2026-12-03T14:05:05Z</updated>
+  <author>
+   <name>Kuter Bora</name>
+  </author>
+  <author>
+   <name>Mark R. Greenstreet</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05749</id>
+  <title>Smtlink 3: Rewrite-driven Compilation to SMT-LIB</title>
+  <link href="https://arxiv.org/abs/2612.05749" rel="alternate" />
+  <published>2026-12-03T14:04:25Z</published>
+  <updated>2026-12-03T14:04:25Z</updated>
+  <author>
+   <name>Christopher K. Chen</name>
+  </author>
+  <author>
+   <name>Mark R. Greenstreet</name>
+  </author>
+  <author>
+   <name>Margo I. Seltzer</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05748</id>
+  <title>Formalizing the Chandy-Lamport Distributed Snapshot Reordering Theorem in ACL2</title>
+  <link href="https://arxiv.org/abs/2612.05748" rel="alternate" />
+  <published>2026-12-03T14:04:04Z</published>
+  <updated>2026-12-03T14:04:04Z</updated>
+  <author>
+   <name>Mohammad Bin Monjil</name>
+  </author>
+  <author>
+   <name>Sandip Ray</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05746</id>
+  <title>Arrayset Revisited</title>
+  <link href="https://arxiv.org/abs/2612.05746" rel="alternate" />
+  <published>2026-12-03T14:03:44Z</published>
+  <updated>2026-12-03T14:03:44Z</updated>
+  <author>
+   <name>David Hardin</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05743</id>
+  <title>Treesets: Efficient Finite Sets with Unique Representations</title>
+  <link href="https://arxiv.org/abs/2612.05743" rel="alternate" />
+  <published>2026-12-03T14:03:25Z</published>
+  <updated>2026-12-03T14:03:25Z</updated>
+  <author>
+   <name>Grant Jurgensen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05735</id>
+  <title>An Integration of Axiomatic Set Theory with ACL2</title>
+  <link href="https://arxiv.org/abs/2612.05735" rel="alternate" />
+  <published>2026-12-03T14:02:24Z</published>
+  <updated>2026-12-03T14:02:24Z</updated>
+  <author>
+   <name>Matt Kaufmann</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05734</id>
+  <title>An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem</title>
+  <link href="https://arxiv.org/abs/2612.05734" rel="alternate" />
+  <published>2026-12-03T14:02:04Z</published>
+  <updated>2026-12-03T14:02:04Z</updated>
+  <author>
+   <name>Ruben Gamboa</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r). (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05731</id>
+  <title>A Mechanical Proof of Stirling's Approximation in ACL2(r)</title>
+  <link href="https://arxiv.org/abs/2612.05731" rel="alternate" />
+  <published>2026-12-03T14:01:43Z</published>
+  <updated>2026-12-03T14:01:43Z</updated>
+  <author>
+   <name>Ruben Gamboa</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r). (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05729</id>
+  <title>Formalizing the Connectivity Theorem for the Matrix Multiplication Flip Graph in ACL2</title>
+  <link href="https://arxiv.org/abs/2612.05729" rel="alternate" />
+  <published>2026-12-03T14:01:03Z</published>
+  <updated>2026-12-03T14:01:03Z</updated>
+  <author>
+   <name>Quan Luu</name>
+  </author>
+  <author>
+   <name>Zeke Medley</name>
+  </author>
+  <author>
+   <name>Panagiotis Manolios</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">ACL2 formalization of a proof that the matrix multiplication flip graph over F_2 is connected. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://formalverification.fail/</id>
   <title>What formal verification is in reality</title>
   <link href="https://formalverification.fail/" rel="alternate" />
@@ -56,6 +290,27 @@
   </author>
   <category term="news" />
   <summary type="text">Hacker News thread about the essay "What formal verification is in reality" at formalverification.fail, with 21 points and 10 comments. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05654</id>
+  <title>TensorLean: Formal Verification of Production GPU Kernels</title>
+  <link href="https://arxiv.org/abs/2612.05654" rel="alternate" />
+  <published>2026-12-03T13:13:12Z</published>
+  <updated>2026-12-03T13:13:12Z</updated>
+  <author>
+   <name>Wei Qiang</name>
+  </author>
+  <author>
+   <name>Ganxiang Yang</name>
+  </author>
+  <author>
+   <name>Yi Rong</name>
+  </author>
+  <author>
+   <name>Ronghui Gu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">TensorLean formally verifies production GPU kernels by checking compiled PTX against tensor-level specifications. (arXiv cs.PL)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214</id>
@@ -80,6 +335,96 @@
   </author>
   <category term="social" />
   <summary type="text">Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05016</id>
+  <title>Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems</title>
+  <link href="https://arxiv.org/abs/2612.05016" rel="alternate" />
+  <published>2026-12-03T05:23:11Z</published>
+  <updated>2026-12-03T05:23:11Z</updated>
+  <author>
+   <name>Hiroki Fukui</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Audits four open-source dive planners against gradient factor settings, using Lean 4 proved endpoint theorems for ascent ceiling checks. (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.04978</id>
+  <title>Agent Memory Scaling Laws for Verified Trainium Kernel Generation</title>
+  <link href="https://arxiv.org/abs/2612.04978" rel="alternate" />
+  <published>2026-12-03T04:48:21Z</published>
+  <updated>2026-12-03T04:48:21Z</updated>
+  <author>
+   <name>Simran Kaur</name>
+  </author>
+  <author>
+   <name>Evan Becker</name>
+  </author>
+  <author>
+   <name>Benjamin Bowman</name>
+  </author>
+  <author>
+   <name>Aditya Golatkar</name>
+  </author>
+  <author>
+   <name>Alessandro Achille</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.04726</id>
+  <title>Rely-Guarantee Verification of Queue Locks with Proof Support in Isabelle/HOL</title>
+  <link href="https://arxiv.org/abs/2612.04726" rel="alternate" />
+  <published>2026-12-02T23:01:11Z</published>
+  <updated>2026-12-02T23:01:11Z</updated>
+  <author>
+   <name>Roger C. Su</name>
+  </author>
+  <author>
+   <name>Peter Höfner</name>
+  </author>
+  <author>
+   <name>Robert J. Colvin</name>
+  </author>
+  <author>
+   <name>Scott Heiner</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Extends Isabelle/HOL's rely-guarantee library and verifies a hierarchy of queue locks, from abstract queue lock to MCS lock. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.04709</id>
+  <title>Grade Soundness from Flexibly Graded Effect Trees</title>
+  <link href="https://arxiv.org/abs/2612.04709" rel="alternate" />
+  <published>2026-12-02T22:48:36Z</published>
+  <updated>2026-12-02T22:48:36Z</updated>
+  <author>
+   <name>Zachery Casey</name>
+  </author>
+  <author>
+   <name>Shin-ya Katsumata</name>
+  </author>
+  <author>
+   <name>Marco Gaboardi</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Operational approach to proving grade soundness for graded monads in type theories, using flexibly graded effect trees. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.04693</id>
+  <title>A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes</title>
+  <link href="https://arxiv.org/abs/2612.04693" rel="alternate" />
+  <published>2026-12-02T22:21:01Z</published>
+  <updated>2026-12-02T22:21:01Z</updated>
+  <author>
+   <name>Kegan McIlwaine</name>
+  </author>
+  <author>
+   <name>James Caldwell</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">STILL, a tactic-based theorem prover for dependent session types that extracts correct-by-construction pi-calculus processes from proofs. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf</id>
@@ -365,308 +710,5 @@
   </author>
   <category term="lean" />
   <summary type="text">A team of AI agents ported the Lean 4 consistency proof of con-leche to HOL4, with the HOL version released on GitHub for feedback. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with</id>
-  <title>AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4</title>
-  <link href="https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with" rel="alternate" />
-  <published>2026-12-01T15:55:17Z</published>
-  <updated>2026-12-01T15:55:17Z</updated>
-  <author>
-   <name>testiam</name>
-  </author>
-  <category term="news" />
-  <summary type="text">A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.01482</id>
-  <title>SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task</title>
-  <link href="https://arxiv.org/abs/2612.01482" rel="alternate" />
-  <published>2026-12-01T10:26:08Z</published>
-  <updated>2026-12-01T10:26:08Z</updated>
-  <author>
-   <name>Wenjie Zhang</name>
-  </author>
-  <author>
-   <name>Yun Lin</name>
-  </author>
-  <author>
-   <name>Zining He</name>
-  </author>
-  <author>
-   <name>Meiqi Wu</name>
-  </author>
-  <author>
-   <name>Jin Song Dong</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117709946361992902</id>
-  <title>The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117709946361992902" rel="alternate" />
-  <published>2026-12-01T07:47:22Z</published>
-  <updated>2026-12-01T07:47:22Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.01141</id>
-  <title>LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026</title>
-  <link href="https://arxiv.org/abs/2612.01141" rel="alternate" />
-  <published>2026-12-01T07:02:50Z</published>
-  <updated>2026-12-01T07:02:50Z</updated>
-  <author>
-   <name>Sebastian Senge</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823</id>
-  <title>Deterministic theorem comparison tool to classify results</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823" rel="alternate" />
-  <published>2026-12-01T04:29:32Z</published>
-  <updated>2026-12-01T04:29:32Z</updated>
-  <author>
-   <name>Plamen Dimitrov</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@MDR/117708813468021714</id>
-  <title>This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell &amp; Whitehead. For the first…</title>
-  <link href="https://mathstodon.xyz/@MDR/117708813468021714" rel="alternate" />
-  <published>2026-12-01T02:59:15Z</published>
-  <updated>2026-12-01T02:59:15Z</updated>
-  <author>
-   <name>@MDR@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/tree/main/lattices</id>
-  <title>Anthropic Papers on Lattice Attacks</title>
-  <link href="https://github.com/anthropics/formal-math/tree/main/lattices" rel="alternate" />
-  <published>2026-11-30T23:02:12Z</published>
-  <updated>2026-11-30T23:02:12Z</updated>
-  <author>
-   <name>j2kun</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Hacker News link to Anthropic's formal-math repository collection of papers on lattice attacks. The text is too thin to confirm formal content. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</id>
-  <title>Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</title>
-  <link href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" rel="alternate" />
-  <published>2026-11-30T23:00:42Z</published>
-  <updated>2026-11-30T23:00:42Z</updated>
-  <author>
-   <name>Skrillor</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Paper on galactic quasi-polynomial quantum algorithms for integral and module lattices, hosted in a formal-math repository. The text is too thin to confirm… (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://cirg.org/statements/1?dedupe=</id>
-  <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)</title>
-  <link href="https://cirg.org/statements/1?dedupe=" rel="alternate" />
-  <published>2026-11-30T22:55:32Z</published>
-  <updated>2026-11-30T22:55:32Z</updated>
-  <author>
-   <name>nwcs</name>
-  </author>
-  <category term="news" />
-  <summary type="text">A CIRG statement assessing Anthropic's findings on lattice cryptography, with a Hacker News discussion linked; the text is thin, so formal-methods content is… (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://cirg.org/statements/1</id>
-  <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
-  <link href="https://cirg.org/statements/1" rel="alternate" />
-  <published>2026-11-30T22:55:32Z</published>
-  <updated>2026-11-30T22:55:32Z</updated>
-  <author>
-   <name>nwcs</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Initial assessment of Anthropic's findings on lattice cryptography, a statement from cirg.org discussed on Hacker News. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ACPOG.2C.20a.20Lean.204.20proof.20checker.20for.20exact.20model.20counting/near/644897125</id>
-  <title>ACPOG, a Lean 4 proof checker for exact model counting</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ACPOG.2C.20a.20Lean.204.20proof.20checker.20for.20exact.20model.20counting/near/644897125" rel="alternate" />
-  <published>2026-11-30T22:44:05Z</published>
-  <updated>2026-11-30T22:44:05Z</updated>
-  <author>
-   <name>deyvium</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Announces ACPOG, a Lean 4 proof checker that certifies exact model counts, addressing silent solver bugs in counting. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/commit/44431b0b294e191241f480adc840c811fda1f44e</id>
-  <title>Add lattices: four papers and their Lean formalization</title>
-  <link href="https://github.com/anthropics/formal-math/commit/44431b0b294e191241f480adc840c811fda1f44e" rel="alternate" />
-  <published>2026-11-30T20:54:18Z</published>
-  <updated>2026-11-30T20:54:18Z</updated>
-  <author>
-   <name>zygi-anthropic</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Commit adding four lattice papers and their Lean formalization to the Anthropic formal-math repository. (Anthropic formal-math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/A.20.22Counterexamples.20in.20Topology.22.20style.20database/near/644867558</id>
-  <title>A "Counterexamples in Topology" style database</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/A.20.22Counterexamples.20in.20Topology.22.20style.20database/near/644867558" rel="alternate" />
-  <published>2026-11-30T20:40:03Z</published>
-  <updated>2026-11-30T20:40:03Z</updated>
-  <author>
-   <name>David R. MacIver</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean Zulip project proposes an updated, searchable Counterexamples in Topology database, using an Equational Theories style approach with LLMs resolving… (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.41820</id>
-  <title>A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model</title>
-  <link href="https://arxiv.org/abs/2611.41820" rel="alternate" />
-  <published>2026-11-30T18:27:01Z</published>
-  <updated>2026-11-30T18:27:01Z</updated>
-  <author>
-   <name>Ke Zhang</name>
-  </author>
-  <author>
-   <name>Pengzhen Lin</name>
-  </author>
-  <author>
-   <name>Zhouxing Shi</name>
-  </author>
-  <author>
-   <name>Maziar Raissi</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Describes an open-weight LLM agent for Lean 4 proof refactoring, entered in the Lean Refactor Arena, running on four A100 GPUs. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zarankiewicz.20z.28m.2Cn.3B3.2C3.29.20bounds.20in.20pure.20Lean.204.2E36.2E0/near/644833481</id>
-  <title>Zarankiewicz z(m,n;3,3) bounds in pure Lean 4.36.0</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zarankiewicz.20z.28m.2Cn.3B3.2C3.29.20bounds.20in.20pure.20Lean.204.2E36.2E0/near/644833481" rel="alternate" />
-  <published>2026-11-30T18:24:41Z</published>
-  <updated>2026-11-30T18:24:41Z</updated>
-  <author>
-   <name>Carlos David Montilva</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.41529</id>
-  <title>Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2</title>
-  <link href="https://arxiv.org/abs/2611.41529" rel="alternate" />
-  <published>2026-11-30T16:16:55Z</published>
-  <updated>2026-11-30T16:16:55Z</updated>
-  <author>
-   <name>Konstantinos Karagiannis</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Machine-checked Lean 4 account of depth-constrained costs for Grover attacks on AES and SHA-2, extending DeepMind's formal quantum library with circuit-depth… (arXiv quant-ph)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.41065</id>
-  <title>A Machine-Checked Theory of Dynamic Time Warping in Lean 4</title>
-  <link href="https://arxiv.org/abs/2611.41065" rel="alternate" />
-  <published>2026-11-30T12:39:58Z</published>
-  <updated>2026-11-30T12:39:58Z</updated>
-  <author>
-   <name>Srihari Maruthachalam</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Machine-checked Lean 4 and mathlib formalization of dynamic time warping, including lower bounds and DP recurrence correctness. (arXiv eess.SP)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117705067164361593</id>
-  <title>The proof too big to read. ~ Kevin Hartnett. https://youtu.be/IRJDwtAreB4 #LeanProver #LeanLang #ITP #AI4Math #AI #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117705067164361593" rel="alternate" />
-  <published>2026-11-30T11:06:31Z</published>
-  <updated>2026-11-30T11:06:31Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A shared video link to Kevin Hartnett's piece about a proof too big to read, tagged with Lean and AI for mathematics. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117705047848543892</id>
-  <title>WTF is Lean? A step-by-step first proof. ~ Mihai Nica. https://youtu.be/05H239jZD8E #LeanProver #LeanLang #ITP #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117705047848543892" rel="alternate" />
-  <published>2026-11-30T11:01:36Z</published>
-  <updated>2026-11-30T11:01:36Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A shared video by Mihai Nica walking through a first Lean proof step by step, tagged with Lean and ITP. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117705028822051397</id>
-  <title>Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117705028822051397" rel="alternate" />
-  <published>2026-11-30T10:56:46Z</published>
-  <updated>2026-11-30T10:56:46Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A collaborative registry of open mathematical problems and AI-solved problems for multi-agent research, tagged with Lean and ITP topics. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117705012082667557</id>
-  <title>Qedium: Browser-native Lean 4 IDE. https://criticalthinking.de5.net #LeanProver #LeanLang #ITP</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117705012082667557" rel="alternate" />
-  <published>2026-11-30T10:52:30Z</published>
-  <updated>2026-11-30T10:52:30Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Qedium is a browser-native IDE for Lean 4, announced on Mastodon with a link to the project site. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2611.40888</id>
-  <title>From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures</title>
-  <link href="https://arxiv.org/abs/2611.40888" rel="alternate" />
-  <published>2026-11-30T10:38:01Z</published>
-  <updated>2026-11-30T10:38:01Z</updated>
-  <author>
-   <name>Sebastian Ertel</name>
-  </author>
-  <author>
-   <name>Mohamed Elsheikh</name>
-  </author>
-  <author>
-   <name>Carmine Abate</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Formally verified compilation from sequential imperative programs to concurrent, distributed dataflow applications on serverless platforms. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/.22Deterministic.22.20informalizer/near/644695316</id>
-  <title>"Deterministic" informalizer</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/.22Deterministic.22.20informalizer/near/644695316" rel="alternate" />
-  <published>2026-11-30T10:28:16Z</published>
-  <updated>2026-11-30T10:28:16Z</updated>
-  <author>
-   <name>Stefan Zetzsche</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

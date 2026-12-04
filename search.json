@@ -24,6 +24,28 @@
    "lean-zulip"
   ],
   [
+   "arxiv:2612.06157",
+   "paper",
+   "arXiv cs.AI",
+   "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+   "https://arxiv.org/abs/2612.06157",
+   "2026-12-03T17:44:48Z",
+   "MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model.",
+   "Zhihao Tang, Chao Li, Jun Zhao",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.06123",
+   "paper",
+   "arXiv cs.LO",
+   "Uniform Subexponential $\\mathsf{TC}^0$-Frege Refutations of CNFs",
+   "https://arxiv.org/abs/2612.06123",
+   "2026-12-03T17:30:51Z",
+   "Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result.",
+   "Yuya Uezato, Sho Sonoda",
+   "arxiv-api"
+  ],
+  [
    "u:23fa3d3aa45a78ac",
    "news",
    "Lean Zulip discussions",
@@ -33,6 +55,17 @@
    "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
    "David Ang",
    "lean-zulip-discussions"
+  ],
+  [
+   "arxiv:2612.06013",
+   "paper",
+   "arXiv cs.SE",
+   "Who Checks the Model Checkers: Hardened Testing of TLA+ Tools",
+   "https://arxiv.org/abs/2612.06013",
+   "2026-12-03T16:25:17Z",
+   "Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers.",
+   "Igor Konnov",
+   "arxiv-api"
   ],
   [
    "u:7627f3bfc50d421b",
@@ -46,6 +79,160 @@
    "mathstodon-formalverification"
   ],
   [
+   "arxiv:2612.05824",
+   "paper",
+   "arXiv math.LO",
+   "The Settle proof assistant: we can formalise every lecture",
+   "https://arxiv.org/abs/2612.05824",
+   "2026-12-03T14:39:35Z",
+   "Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies.",
+   "Alexei Vernitski",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05755",
+   "paper",
+   "arXiv cs.LO",
+   "Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics",
+   "https://arxiv.org/abs/2612.05755",
+   "2026-12-03T14:06:27Z",
+   "Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification.",
+   "Eric McCarthy",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05754",
+   "paper",
+   "arXiv cs.LO",
+   "Inductive Definitions via Inference Rules in ACL2",
+   "https://arxiv.org/abs/2612.05754",
+   "2026-12-03T14:06:07Z",
+   "A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics.",
+   "Alessandro Coglio, Grant Jurgensen",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05753",
+   "paper",
+   "arXiv cs.LO",
+   "Mechanized Verification of q-Pulse Rectifier Voltage Equations in ACL2(r): Certified Results and a Refined Roadmap",
+   "https://arxiv.org/abs/2612.05753",
+   "2026-12-03T14:05:46Z",
+   "Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table.",
+   "Pablo Oscar Cayuela",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05752",
+   "paper",
+   "arXiv cs.LO",
+   "Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model",
+   "https://arxiv.org/abs/2612.05752",
+   "2026-12-03T14:05:26Z",
+   "Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine.",
+   "Pablo Oscar Cayuela",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05751",
+   "paper",
+   "arXiv cs.PL",
+   "Erlang in ACL2: A Continuation-Passing Style Evaluator",
+   "https://arxiv.org/abs/2612.05751",
+   "2026-12-03T14:05:05Z",
+   "Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler.",
+   "Kuter Bora, Mark R. Greenstreet",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05749",
+   "paper",
+   "arXiv cs.LO",
+   "Smtlink 3: Rewrite-driven Compilation to SMT-LIB",
+   "https://arxiv.org/abs/2612.05749",
+   "2026-12-03T14:04:25Z",
+   "Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs.",
+   "Christopher K. Chen, Mark R. Greenstreet, Margo I. Seltzer",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05748",
+   "paper",
+   "arXiv cs.LO",
+   "Formalizing the Chandy-Lamport Distributed Snapshot Reordering Theorem in ACL2",
+   "https://arxiv.org/abs/2612.05748",
+   "2026-12-03T14:04:04Z",
+   "ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm.",
+   "Mohammad Bin Monjil, Sandip Ray",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05746",
+   "paper",
+   "arXiv cs.LO",
+   "Arrayset Revisited",
+   "https://arxiv.org/abs/2612.05746",
+   "2026-12-03T14:03:44Z",
+   "Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting.",
+   "David Hardin",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05743",
+   "paper",
+   "arXiv cs.LO",
+   "Treesets: Efficient Finite Sets with Unique Representations",
+   "https://arxiv.org/abs/2612.05743",
+   "2026-12-03T14:03:25Z",
+   "Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps.",
+   "Grant Jurgensen",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05735",
+   "paper",
+   "arXiv cs.LO",
+   "An Integration of Axiomatic Set Theory with ACL2",
+   "https://arxiv.org/abs/2612.05735",
+   "2026-12-03T14:02:24Z",
+   "Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover.",
+   "Matt Kaufmann",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05734",
+   "paper",
+   "arXiv cs.LO",
+   "An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem",
+   "https://arxiv.org/abs/2612.05734",
+   "2026-12-03T14:02:04Z",
+   "Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r).",
+   "Ruben Gamboa",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05731",
+   "paper",
+   "arXiv cs.LO",
+   "A Mechanical Proof of Stirling's Approximation in ACL2(r)",
+   "https://arxiv.org/abs/2612.05731",
+   "2026-12-03T14:01:43Z",
+   "Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r).",
+   "Ruben Gamboa",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.05729",
+   "paper",
+   "arXiv cs.LO",
+   "Formalizing the Connectivity Theorem for the Matrix Multiplication Flip Graph in ACL2",
+   "https://arxiv.org/abs/2612.05729",
+   "2026-12-03T14:01:03Z",
+   "ACL2 formalization of a proof that the matrix multiplication flip graph over F_2 is connected.",
+   "Quan Luu, Zeke Medley, Panagiotis Manolios",
+   "arxiv-api"
+  ],
+  [
    "u:cf2fba6bbc0ef3cb",
    "news",
    "Hacker News",
@@ -55,6 +242,17 @@
    "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
    "encyclopedism",
    "hackernews"
+  ],
+  [
+   "arxiv:2612.05654",
+   "paper",
+   "arXiv cs.PL",
+   "TensorLean: Formal Verification of Production GPU Kernels",
+   "https://arxiv.org/abs/2612.05654",
+   "2026-12-03T13:13:12Z",
+   "TensorLean formally verifies production GPU kernels by checking compiled PTX against tensor-level specifications.",
+   "Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu",
+   "arxiv-api"
   ],
   [
    "u:842ef6ef8b28d3c4",
@@ -77,6 +275,61 @@
    "Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover"
+  ],
+  [
+   "arxiv:2612.05016",
+   "paper",
+   "arXiv cs.SE",
+   "Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems",
+   "https://arxiv.org/abs/2612.05016",
+   "2026-12-03T05:23:11Z",
+   "Audits four open-source dive planners against gradient factor settings, using Lean 4 proved endpoint theorems for ascent ceiling checks.",
+   "Hiroki Fukui",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.04978",
+   "paper",
+   "arXiv cs.AI",
+   "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+   "https://arxiv.org/abs/2612.04978",
+   "2026-12-03T04:48:21Z",
+   "Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels.",
+   "Simran Kaur, Evan Becker, Benjamin Bowman, Aditya Golatkar, Alessandro Achille",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.04726",
+   "paper",
+   "arXiv cs.LO",
+   "Rely-Guarantee Verification of Queue Locks with Proof Support in Isabelle/HOL",
+   "https://arxiv.org/abs/2612.04726",
+   "2026-12-02T23:01:11Z",
+   "Extends Isabelle/HOL's rely-guarantee library and verifies a hierarchy of queue locks, from abstract queue lock to MCS lock.",
+   "Roger C. Su, Peter Höfner, Robert J. Colvin, Scott Heiner",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.04709",
+   "paper",
+   "arXiv cs.PL",
+   "Grade Soundness from Flexibly Graded Effect Trees",
+   "https://arxiv.org/abs/2612.04709",
+   "2026-12-02T22:48:36Z",
+   "Operational approach to proving grade soundness for graded monads in type theories, using flexibly graded effect trees.",
+   "Zachery Casey, Shin-ya Katsumata, Marco Gaboardi",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.04693",
+   "paper",
+   "arXiv cs.LO",
+   "A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes",
+   "https://arxiv.org/abs/2612.04693",
+   "2026-12-02T22:21:01Z",
+   "STILL, a tactic-based theorem prover for dependent session types that extracts correct-by-construction pi-calculus processes from proofs.",
+   "Kegan McIlwaine, James Caldwell",
+   "arxiv-api"
   ],
   [
    "u:4715f4a7e5a73910",
@@ -1529,6 +1782,17 @@
    "Call for papers for ITP 2027, the eighteenth Interactive Theorem Proving conference, held August 3–6, 2027 in Glasgow.",
    "traytel",
    "rocq-discourse"
+  ],
+  [
+   "arxiv:2612.04372",
+   "paper",
+   "arXiv cs.AI",
+   "Knowledge compression and reuse in AI and human contributions to mathematics",
+   "https://arxiv.org/abs/2612.04372",
+   "2026-11-23T15:44:56Z",
+   "Measures knowledge compression and reuse in AI and human mathematics using dependency structure recorded in shared formal libraries of theorems.",
+   "Yunkun He, Hankun Jiang, Junliu Jiang, Xiaoyang Zhang, Alec Kirkley",
+   "arxiv-api"
   ],
   [
    "u:f7558c896f7eaef5",

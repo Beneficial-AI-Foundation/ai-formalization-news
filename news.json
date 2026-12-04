@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T02:27:35Z",
+ "updated": "2026-12-04T06:31:01Z",
  "items": [
   {
    "id": "u:5011191f2f5c4482",
@@ -20,6 +20,43 @@
    "relevant": false
   },
   {
+   "id": "arxiv:2612.06157",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+   "url": "https://arxiv.org/abs/2612.06157",
+   "authors": [
+    "Zhihao Tang",
+    "Chao Li",
+    "Jun Zhao"
+   ],
+   "published": "2026-12-03T17:44:48Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their interactive safety world model. Focusing on oncology, we introduce MedLean, a two-stage Lean 4…",
+   "summary": "MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.06123",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Uniform Subexponential $\\mathsf{TC}^0$-Frege Refutations of CNFs",
+   "url": "https://arxiv.org/abs/2612.06123",
+   "authors": [
+    "Yuya Uezato",
+    "Sho Sonoda"
+   ],
+   "published": "2026-12-03T17:30:51Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "We give a deterministic algorithm that writes a bounded-depth threshold Frege ($\\mathsf{TC}^0$-Frege) refutation of every unsatisfiable CNF in subexponential time. Up to polynomial factors in the input length, both the running time and the proof size are $2^{o(n)}$ for fixed-width CNFs on $n$ variables and $2^{O(m/\\log\\log m)}$ for arbitrary CNFs with $m$ literal occurrences. The refutations use only the input variables. We use a determinant to express the satisfaction test as a signed sum. We sum the squared values of the current expression over one block of bits at a time and prove each…",
+   "summary": "Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:23fa3d3aa45a78ac",
    "type": "news",
    "source": "Lean Zulip discussions",
@@ -34,6 +71,23 @@
    "source_text": "Discussed on the Lean Zulip in #general: 21 messages from 7 people. I'm happy Tau Ceti turned out the way it is, and I understand the need for it e.g. I use it myself for maths research projects. I'm annoyed at the frequent mentions (around 28:30) that \"humans write the roadmaps\" when *it's simply not true*. My understanding of the common process is that \"humans tell AI to generate the roadmaps\", and then read/curate/justify them if needed. It may be the best/fastest way of writing the roadmaps nowadays, but it's *not the same as humans writing the roadmaps*. It should be an important…",
    "summary": "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.06013",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Who Checks the Model Checkers: Hardened Testing of TLA+ Tools",
+   "url": "https://arxiv.org/abs/2612.06013",
+   "authors": [
+    "Igor Konnov"
+   ],
+   "published": "2026-12-03T16:25:17Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "In 2026, frontier AI tools have adopted the TLA+ trifecta (TLC, Apalache, and TLAPS) for protocol verification, alongside Lean 4. As LLMs rely on the verdicts of model checkers and proof assistants to guide specification and verification, these formal verification tools must themselves be as free of bugs as possible. Until recently, soundness and completeness issues in these tools were mostly found by human experts. A bug in a verification tool has two consequences: (1) a false negative may misguide AI-driven proof search, and, more importantly, (2) a false positive may give designers false…",
+   "summary": "Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -54,6 +108,251 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.05824",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "The Settle proof assistant: we can formalise every lecture",
+   "url": "https://arxiv.org/abs/2612.05824",
+   "authors": [
+    "Alexei Vernitski"
+   ],
+   "published": "2026-12-03T14:39:35Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We present case studies including sample lectures on vector spaces and a term's worth of lectures proving both versions of Menger's theorem from…",
+   "summary": "Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05755",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics",
+   "url": "https://arxiv.org/abs/2612.05755",
+   "authors": [
+    "Eric McCarthy"
+   ],
+   "published": "2026-12-03T14:06:27Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Aeneas translates safe Rust programs into pure functional code by symbolically resolving borrows, with existing backends for F*, Rocq, HOL4, and Lean. We present an ACL2 backend for Aeneas, together with supporting changes to Aeneas and to its Rust front end Charon, and use it to verify a real-world cryptographic implementation: the RustCrypto project's 32-bit fixsliced AES-128, extracted essentially verbatim from the upstream crate. We prove that the extracted encryption and decryption functions, key schedule included, equal the existing ACL2 AES-128 specification for all keys and blocks…",
+   "summary": "Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05754",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Inductive Definitions via Inference Rules in ACL2",
+   "url": "https://arxiv.org/abs/2612.05754",
+   "authors": [
+    "Alessandro Coglio",
+    "Grant Jurgensen"
+   ],
+   "published": "2026-12-03T14:06:07Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Certain predicates are best defined inductively as the smallest ones that satisfy some inference rules. Prime examples are typing judgments and evaluation reductions in programming language semantics, and logical assertions in formal deductive systems. While inference rules are readily expressible as logical implications, the 'smallest' requirement needs some machinery to be expressed in ACL2. This paper describes a tool to automate that machinery: given signatures for one or more predicates, and inference rules involving the predicates, the tool generates definitions of the predicates…",
+   "summary": "A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05753",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Mechanized Verification of q-Pulse Rectifier Voltage Equations in ACL2(r): Certified Results and a Refined Roadmap",
+   "url": "https://arxiv.org/abs/2612.05753",
+   "authors": [
+    "Pablo Oscar Cayuela"
+   ],
+   "published": "2026-12-03T14:05:46Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Closed-form expressions for the average and RMS output voltage of q-pulse rectifiers are usually quoted topology by topology. We mechanize in ACL2(r) the unified model of a companion paper, built on the sampling function Sa(x)=sin(x)/x: thirteen certified theorems give exact values of Sa, confirm a frequently misquoted three-phase bridge coefficient, expose an inconsistency in a published table row, and prove three semi-converter cross-checks. Most are instances of facts in the trigonometric library, and the circuits are ideal; we also locate the differentiability fact that the…",
+   "summary": "Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05752",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model",
+   "url": "https://arxiv.org/abs/2612.05752",
+   "authors": [
+    "Pablo Oscar Cayuela"
+   ],
+   "published": "2026-12-03T14:05:26Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "We use ACL2 and ACL2(r) as an independent proof checker for a chain of hand-derived algebraic steps in a vectorial reformulation of the classical complex-domain model of the symmetric three-phase AC machine (Leonhard, Control of Electrical Drives). Complex numbers and planar vectors are represented as pairs of ACL2 numbers; the few transcendental facts needed (Euler's formula, angle-difference identities) are isolated in an encapsulate. We mechanically prove the complex/dot/cross-product correspondences, the three-phase collapse lemma, the algebraic core of the space-vector angle, and a…",
+   "summary": "Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05751",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Erlang in ACL2: A Continuation-Passing Style Evaluator",
+   "url": "https://arxiv.org/abs/2612.05751",
+   "authors": [
+    "Kuter Bora",
+    "Mark R. Greenstreet"
+   ],
+   "published": "2026-12-03T14:05:05Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "We present an evaluator in ACL2 for Erlang, a functional language for concurrent programming. The evaluator is written in two parts: an AST evaluator and a scheduler. The AST evaluator uses continuation-passing style. At each point in an execution, each process has a current continuation that holds all state needed for further execution of the process. Thus, the global state of an Erlang program is a mapping from Erlang process identifiers to their continuations. The scheduler provides a non-deterministic interleaving of processes between globally visible actions such as process spawns and…",
+   "summary": "Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05749",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Smtlink 3: Rewrite-driven Compilation to SMT-LIB",
+   "url": "https://arxiv.org/abs/2612.05749",
+   "authors": [
+    "Christopher K. Chen",
+    "Mark R. Greenstreet",
+    "Margo I. Seltzer"
+   ],
+   "published": "2026-12-03T14:04:25Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "There is a long history of integration between the ACL2 theorem prover and satisfiability modulo theories (SMT) solvers. While both systems operate over first-order logic, translating between their languages requires careful consideration of their differing semantics and typing disciplines. Many projects have taken an ad hoc approach to translation, validating the results through proof reconstruction. Another approach is to write a compiler and verify it, but this poses a substantial proof burden. In this paper, we present Smtlink 3, which uses the ACL2 rewriter to infer types and translate…",
+   "summary": "Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05748",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Formalizing the Chandy-Lamport Distributed Snapshot Reordering Theorem in ACL2",
+   "url": "https://arxiv.org/abs/2612.05748",
+   "authors": [
+    "Mohammad Bin Monjil",
+    "Sandip Ray"
+   ],
+   "published": "2026-12-03T14:04:04Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "The correctness of the Chandy Lamport snapshot algorithm relies on a reordering argument that relates the recorded snapshot to a reachable global state. The original proof observes that, whenever a postrecording event immediately precedes a prerecording event, the two events can be exchanged without changing the relevant execution state. Repeated application of this transformation yields an equivalent execution in which all prerecording events occur before all postrecording events. We present an ACL2 formalization of this argument. Our model captures process steps, FIFO communication…",
+   "summary": "ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05746",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Arrayset Revisited",
+   "url": "https://arxiv.org/abs/2612.05746",
+   "authors": [
+    "David Hardin"
+   ],
+   "published": "2026-12-03T14:03:44Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Rust has gained significant popularity as a modern, type-safe, memory-safe, and formally analyzable programming language. We also see potential for Rust as a High-Level Synthesis (HLS) language, providing hardware/software co-assurance for critical systems, and have crafted a Rust subset for this purpose inspired by Russinoff's Restricted Algorithmic C (RAC), a language we have imaginatively named Restricted Algorithmic Rust (RAR). In this paper, we revisit an array-backed set (technically, a multiset) data structure, suitable for hardware implementation and previously implemented using a…",
+   "summary": "Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05743",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Treesets: Efficient Finite Sets with Unique Representations",
+   "url": "https://arxiv.org/abs/2612.05743",
+   "authors": [
+    "Grant Jurgensen"
+   ],
+   "published": "2026-12-03T14:03:25Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Unique representations allow ACL2 users to reason about data structures with ordinary equality rather than weaker equivalence relations. The osets library uses totally ordered lists to uniquely model finite sets, but this representation results in linear time for core primitives like membership, insertion, and deletion. We present the new treeset library, an alternative representation of ordered finite sets based on hash-ordered treaps. Like osets, the data structure is purely functional with a unique representation, while achieving expected logarithmic time for the basic search and update…",
+   "summary": "Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05735",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "An Integration of Axiomatic Set Theory with ACL2",
+   "url": "https://arxiv.org/abs/2612.05735",
+   "authors": [
+    "Matt Kaufmann"
+   ],
+   "published": "2026-12-03T14:02:24Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "We discuss ACL2(zfc), which integrates first-order set theory with ACL2.",
+   "summary": "Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05734",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem",
+   "url": "https://arxiv.org/abs/2612.05734",
+   "authors": [
+    "Ruben Gamboa"
+   ],
+   "published": "2026-12-03T14:02:04Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Leonhard Euler showed in 1735 that the sum of the squares of the reciprocals of the positive integers is exactly pi^2/6. The problem was originally posed in 1650, but it eluded even the greatest mathematical minds of the time, including the Bernoullis, Leibniz, Stirling, and de Moivre. When a young Euler solved this problem, his reputation as a top mathematician was ensured. In this paper, we present a proof in ACL2(r) of this remarkable result. Rather than formalizing Euler's original proof, we use a more modern argument that is more suitable to the logic of ACL2(r). This proof is an…",
+   "summary": "Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r).",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05731",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "A Mechanical Proof of Stirling's Approximation in ACL2(r)",
+   "url": "https://arxiv.org/abs/2612.05731",
+   "authors": [
+    "Ruben Gamboa"
+   ],
+   "published": "2026-12-03T14:01:43Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Stirling's approximation to the factorial function is used extensively in science, appearing, for example, in thermal physics, where it is used to calculate entropy. It is also relevant to computer science, where it can be used to estimate the log of the factorial function, resulting in the familiar O(n log n) bound for sorting. This paper describes a formalization in ACL2(r) of Stirling's approximation to the factorial function and its logarithm. Following the original mathematical derivation, the proofs proceed by first showing that Stirling's formula is correct up to a constant factor…",
+   "summary": "Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r).",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05729",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Formalizing the Connectivity Theorem for the Matrix Multiplication Flip Graph in ACL2",
+   "url": "https://arxiv.org/abs/2612.05729",
+   "authors": [
+    "Quan Luu",
+    "Zeke Medley",
+    "Panagiotis Manolios"
+   ],
+   "published": "2026-12-03T14:01:03Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "The vertices of the matrix multiplication flip graph are ways to compute the product of matrices; some ways require fewer scalar multiplications than others. Several recent records for computing the matrix product with as few multiplications as possible have been found by searching the flip graph. One important property for search is that the graph is connected: all unknown schemes are reachable from known ones. We give a complete ACL2 formalization of a proof of flip graph connectivity over F_2, and prove that the vertices of the graph are exactly the bilinear matrix multiplication…",
+   "summary": "ACL2 formalization of a proof that the matrix multiplication flip graph over F_2 is connected.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:cf2fba6bbc0ef3cb",
    "type": "news",
    "source": "Hacker News",
@@ -68,6 +367,26 @@
    "source_text": "Link: https://formalverification.fail/. Discussed on Hacker News: 21 points, 10 comments. https://news.ycombinator.com/item?id=50745550",
    "summary": "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05654",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "TensorLean: Formal Verification of Production GPU Kernels",
+   "url": "https://arxiv.org/abs/2612.05654",
+   "authors": [
+    "Wei Qiang",
+    "Ganxiang Yang",
+    "Yi Rong",
+    "Ronghui Gu"
+   ],
+   "published": "2026-12-03T13:13:12Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels. To reduce manual effort, TensorLean verifies the kernel's compiled PTX against tensor-level specifications that can be shared across kernels and their thousands of instances. Given the…",
+   "summary": "TensorLean formally verifies production GPU kernels by checking compiled PTX against tensor-level specifications.",
+   "score": 5,
    "relevant": true
   },
   {
@@ -102,6 +421,103 @@
    "source_text": "The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver",
    "summary": "Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.05016",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems",
+   "url": "https://arxiv.org/abs/2612.05016",
+   "authors": [
+    "Hiroki Fukui"
+   ],
+   "published": "2026-12-03T05:23:11Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Planners implementing the Bühlmann ZHL-16C model with gradient factors (GF) are rarely tested against their own settings. We asked whether four open-source planners (dive-deco, OSTC4, hwOS, Subsurface) keep the GF line reconstructed from their settings and reported anchor depths, and which code is responsible when they do not. We proved in Lean 4 when endpoint ceiling checks certify a whole constant-rate ascent and built an interval-arithmetic scorer on these theorems. Each planner, built at a pinned commit on a host computer, planned 720 air profiles; observation builds logged internal…",
+   "summary": "Audits four open-source dive planners against gradient factor settings, using Lean 4 proved endpoint theorems for ascent ceiling checks.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.04978",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+   "url": "https://arxiv.org/abs/2612.04978",
+   "authors": [
+    "Simran Kaur",
+    "Evan Becker",
+    "Benjamin Bowman",
+    "Aditya Golatkar",
+    "Alessandro Achille",
+    "Wei Xia",
+    "Stefano Soatto"
+   ],
+   "published": "2026-12-03T04:48:21Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes the quality of agents in the verified setting. We study how this search cost, measured in output…",
+   "summary": "Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.04726",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Rely-Guarantee Verification of Queue Locks with Proof Support in Isabelle/HOL",
+   "url": "https://arxiv.org/abs/2612.04726",
+   "authors": [
+    "Roger C. Su",
+    "Peter Höfner",
+    "Robert J. Colvin",
+    "Scott Heiner"
+   ],
+   "published": "2026-12-02T23:01:11Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "We present an extension to Isabelle/HOL's built-in rely-guarantee library, used here to verify a hierarchy of queue locks. The extension incorporates recent Isabelle features to enable flexible syntax, assertion annotations, and tactics for both automated and structured proofs. Together, these afford an elegant top-down specification style, which we demonstrate on a hierarchy of locks ranging from an Abstract Queue Lock down to the more concrete Ticket Lock, Circular Buffer Lock, and MCS Lock.",
+   "summary": "Extends Isabelle/HOL's rely-guarantee library and verifies a hierarchy of queue locks, from abstract queue lock to MCS lock.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.04709",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Grade Soundness from Flexibly Graded Effect Trees",
+   "url": "https://arxiv.org/abs/2612.04709",
+   "authors": [
+    "Zachery Casey",
+    "Shin-ya Katsumata",
+    "Marco Gaboardi"
+   ],
+   "published": "2026-12-02T22:48:36Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Graded monads attach a grade index to the monadic type of a computation to describe its computational effects. Grade soundness states that the grade of a computation bounds the computational effects it performs. We develop an operational approach to proving grade soundness in type theories with a graded monad. Our monadic small-step semantics runs a term to a tree of its executed operations. We grade the tree flexibly so that each leaf carries the grade of what remains to be run. The grade of the tree then bounds every trace through it followed by the grade of what remains at its end. We…",
+   "summary": "Operational approach to proving grade soundness for graded monads in type theories, using flexibly graded effect trees.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.04693",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes",
+   "url": "https://arxiv.org/abs/2612.04693",
+   "authors": [
+    "Kegan McIlwaine",
+    "James Caldwell"
+   ],
+   "published": "2026-12-02T22:21:01Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "STILL is an interactive, tactic-based theorem prover for dependent session types with polymorphism and coinduction. Under the Curry-Howard correspondence between session types and intuitionistic linear logic, propositions are session types and proofs are processes, so STILL extracts correct-by-construction $π$-calculus processes from proofs. STILL provides tactic engines and kernels for two dependent type systems: a session type layer for specifying protocols and a functional layer, the Extended Calculus of Constructions, for the data and computations within processes. A central challenge…",
+   "summary": "STILL, a tactic-based theorem prover for dependent session types that extracts correct-by-construction pi-calculus processes from proofs.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -2488,6 +2904,27 @@
    "source_text": "itp-conference-2027.github.io ITP 2027 The eighteenth conference on Interactive Theorem Proving to be held in 2027 at the University of Strathclyde The International Conference on Interactive Theorem Proving (ITP 2027) will take place on August 3–6, 2027 in Glasgow, Scotland. ITP 2027 is part of the ITP conference series whose history goes back to 1988. The ITP conference series is concerned with all aspects of interactive theorem proving, ranging from theoretical foundations to implementation aspects and applications in program verification, security, and the formalization of mathematics…",
    "summary": "Call for papers for ITP 2027, the eighteenth Interactive Theorem Proving conference, held August 3–6, 2027 in Glasgow.",
    "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.04372",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+   "url": "https://arxiv.org/abs/2612.04372",
+   "authors": [
+    "Yunkun He",
+    "Hankun Jiang",
+    "Junliu Jiang",
+    "Xiaoyang Zhang",
+    "Alec Kirkley"
+   ],
+   "published": "2026-11-23T15:44:56Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later work. Shared libraries of formal mathematics now allow us to measure the compression and reuse of mathematical results, since every theorem is built from a common set of primitives through named definitions and lemmas, and dependency among the theorems is recorded precisely through their calls to one another. Here we define three dimensions of knowledge compression (conceptual, technical, and…",
+   "summary": "Measures knowledge compression and reuse in AI and human mathematics using dependency structure recorded in shared formal libraries of theorems.",
+   "score": 3,
    "relevant": true
   },
   {
@@ -4947,457 +5384,6 @@
    "source_text": "@Theoremoftheday The same repository also has Isabelle/HOL: 101 theories at the same tag. Some are ports of the Lean modules (the polylogarithm floor, the Zieliński–Zych bound, integer friezes), some are Isabelle only, like Young's cosine inequality, and several are entries submitted to the…",
    "summary": "Repository with 101 Isabelle/HOL theories, some ported from Lean modules, including Young's cosine inequality and submitted entries.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:efad37eb9464c10f",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/LogNarayana: Lean formalizations for the paper \"Log-Concavity in Narayana Transforms and Stack-Sorting Fibers\"",
-   "url": "https://github.com/AxiomMath/LogNarayana",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-09T21:33:54Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Lean formalizations for the paper \"Log-Concavity in Narayana Transforms and Stack-Sorting Fibers\" (GitHub repository, created 09 Nov 2026).",
-   "summary": "Lean formalizations for the paper Log-Concavity in Narayana Transforms and Stack-Sorting Fibers.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:8cbfac78780bbb34",
-   "type": "event",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "Nov 16, 2026: Proof Assistant Seminar at ENS de Lyon",
-   "url": "https://discourse.rocq-prover.org/t/nov-16-2026-proof-assistant-seminar-at-ens-de-lyon/3181",
-   "authors": [
-    "CohenCyril"
-   ],
-   "published": "2026-11-09T14:41:36Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Dear all, It is our pleasure to announce the first session of the second year of our working group dedicated to proof assistants and their use at ENS de Lyon, one week from now. The working group will be hybrid, see the locations at the bottom of the mail. The detailed schedule for Nov 16, 2026 with talks from Cyril Cohen, Reynald Affeldt et Alexandre Moine 10:30-12:00 Rocq Tutorial #1 (reloaded) Cyril Cohen: an introduction to the Rocq prover. 13:30-14:45 First talk Title: Formal verification of tilt estimation using the Rocq prover Presenter: Reynald Affeldt (joint work with Lynda…",
-   "summary": "ENS de Lyon proof assistant seminar session on Nov 16, 2026, with Rocq tutorial and formal verification talks.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.13042",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Trust, but verify, audit and attribute: a human-in-the-loop framework for checking AI-produced research results",
-   "url": "https://arxiv.org/abs/2611.13042",
-   "authors": [
-    "György Eigner",
-    "Patrik P. Süli",
-    "Roland Hollós"
-   ],
-   "published": "2026-11-09T11:58:29Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Artificial intelligence (AI) systems now produce research results in bulk: in October 2026 a single laboratory released more than 700 AI-generated mathematics manuscripts, only part of them with machine-checked proofs. Such volumes will be checked mostly by AI agents that call specialised software. A passing check certifies only the artefact that was checked. For proofs translated into the proof assistant Lean, it has been shown that this artefact may state something other than the author's text, and that deciding whether a translation is faithful is undecidable in general. The human…",
-   "summary": "Human-in-the-loop framework for checking AI-produced research results, noting Lean translations may differ from the author's text and checks certify only…",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:0a5a7aa670ac5b79",
-   "type": "event",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "2027 Dutch Winter School on Logic and Verification",
-   "url": "https://discourse.rocq-prover.org/t/2027-dutch-winter-school-on-logic-and-verification/3180",
-   "authors": [
-    "robbertkrebbers"
-   ],
-   "published": "2026-11-09T10:36:43Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "While this event takes place in the Netherlands, people from all over the world who are most welcome! ================================================= Call for Participation 2027 Dutch Winter School on Logic and Verification 18-22 January 2027 Leiden University, The Netherlands https://www.cyclic-structures.nl/winter-school/2027.html ================================================= The 2027 Dutch Winter School on Logic and Verification is a 4.5 day event aimed at PhD/graduate students in theoretical computer science with an interest in software verification, logic, and type theory. Strong…",
-   "summary": "Call for participation in the 2027 Dutch Winter School on Logic and Verification, January 2027 at Leiden University.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:5be32edb2f7b7a04",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/BandMatrixQUE: Lean 4 formalization of quantum unique ergodicity and the critical crossover for 1-d Gaussian band matrices",
-   "url": "https://github.com/AxiomMath/BandMatrixQUE",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-09T01:10:50Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Lean 4 formalization of quantum unique ergodicity and the critical crossover for 1-d Gaussian band matrices (GitHub repository, created 09 Nov 2026).",
-   "summary": "Lean 4 formalization of quantum unique ergodicity and the critical crossover for 1-d Gaussian band matrices.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.11641",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Spectral Stability, Fatou Basin Contraction, and Machine-Checked Multipliers in Holomorphic Extensions of Generalized Syracuse Dynamics",
-   "url": "https://arxiv.org/abs/2611.11641",
-   "authors": [
-    "Volkan Dağlı",
-    "Zerrin Dağlı",
-    "Dağhan Dağlı",
-    "Emrah Yurtseven",
-    "Murat Emre Özkaya"
-   ],
-   "published": "2026-11-08T21:54:58Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We embed the Syracuse operator $T(n) = n/2$ (even $n$), $T(n) = (3n+1)/2$ (odd $n$) and the Collatz map $C(n)$ into $\\mathbb{C}$ via entire functions of exponential type $π$: $f(z) = \\frac{1}{4}(1 + 4z - (1 + 2z)\\cos(πz))$ and $F(z) = \\frac{1}{4}(2 + 7z - (2 + 5z)\\cos(πz))$. We prove five results: (1) every integer periodic cycle $C \\subset \\mathbb{N}^+$ of $T$ is a strictly attracting Fatou cycle of $f$ with multiplier $μ_f(C) = 3^{N_{\\mathrm{odd}}}/2^N = \\prod_{n \\in C\\text{ odd}} \\frac{3n}{3n+1} \\in (0,1)$, and $μ_f(O_{1,2}) = μ_F(O_{1,4,2}) = 3/4 1$) isolates $B(O_{1,2})$; (4) on…",
-   "summary": "Embeds Syracuse and Collatz maps into entire functions and includes machine-checked multipliers, a dynamics paper with some formal-checking content.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.11506",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "source_id": "arxiv-api",
-   "title": "On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents",
-   "url": "https://arxiv.org/abs/2611.11506",
-   "authors": [
-    "Brijesh Dongol"
-   ],
-   "published": "2026-11-08T17:20:48Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "An LLM agent that reads untrusted content, such as an email or a web page, may follow instructions hidden in it. Noninterference is too strong for such agents, since a useful agent lets untrusted content influence what it does and may disclose the user's data by design, and declassification needs a release policy written for each task. We instead state security relative to a reference agent, which runs the same plan under the same runtime monitor with a model that never obeys untrusted content. An agent is relatively secure if every leak it has is a leak the reference already has. Our…",
-   "summary": "Mechanised definitions of relative security for prompt injection in LLM agents, relative to a reference agent.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.12985",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Parametric Proof-Carrying Compilation for Quantum Error-Correction",
-   "url": "https://arxiv.org/abs/2611.12985",
-   "authors": [
-    "John Zhuoyang Ye",
-    "Jens Palsberg"
-   ],
-   "published": "2026-11-08T09:06:38Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present PC-QEC, a proof-carrying compilation framework for quantum error correction parameterized by both code distance and syndrome-extraction scheme. It covers all four schemes---Standard, Flag, Shor and Knill---with circuit-level distance guarantees for every legal code distance in each proved family under the declared error and readout contracts. The circuit-level model permits single-wire Pauli errors at every operation's qubit operands, capturing data errors, readout errors and ancilla errors that propagate into multi-qubit hook errors. For each family and scheme, supplied…",
-   "summary": "PC-QEC is a proof-carrying compilation framework for quantum error correction with circuit-level distance guarantees across four syndrome-extraction schemes.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.11110",
-   "type": "paper",
-   "source": "arXiv stat.CO",
-   "source_id": "arxiv-api",
-   "title": "Statopia: A Prover--Library Ecosystem for Automated Formalization and Proof Discovery in Statistics",
-   "url": "https://arxiv.org/abs/2611.11110",
-   "authors": [
-    "Ziyuan Chen",
-    "Tong Gan",
-    "Wei Zhang",
-    "Ruofei Fang",
-    "Boyue Tang",
-    "Zhenhua Lin",
-    "Fang Yao"
-   ],
-   "published": "2026-11-08T03:41:45Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Theoretical results in statistics and machine learning rest on long, technically delicate proofs, and fluent arguments generated by large language models are not necessarily correct. Automated formalization makes such arguments mechanically checkable, and automated proving goes further by discovering machine-checked proofs for statements whose proofs are incomplete or missing altogether. Both require reconstructing assumptions from source materials, accessing specialized mathematical infrastructure and managing long proof developments. We present Statopia, an ecosystem that jointly develops…",
-   "summary": "Statopia is an ecosystem for automated formalization and proof discovery in statistics, combining provers with specialized mathematical libraries.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:76e60fabfb8037b4",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/HigherDyson3: Lean formalizations for the paper \"Beyond Mock Modularity: Elliptic Corrections for Higher Dyson Ranks\"",
-   "url": "https://github.com/AxiomMath/HigherDyson3",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-07T06:21:05Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Lean formalizations for the paper \"Beyond Mock Modularity: Elliptic Corrections for Higher Dyson Ranks\" (GitHub repository, created 07 Nov 2026).",
-   "summary": "Lean formalizations accompanying the paper Beyond Mock Modularity: Elliptic Corrections for Higher Dyson Ranks.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:4bdb196c6ef1a465",
-   "type": "news",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "SLOT: A model checker for actor-based languages with I/O",
-   "url": "https://discourse.rocq-prover.org/t/slot-a-model-checker-for-actor-based-languages-with-i-o/3176",
-   "authors": [
-    "k32"
-   ],
-   "published": "2026-11-06T22:23:58Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "In my spare time I has been developing SLOT, a library that can be thought as a formally-verified model checker for functional actor-based languages, performing I/O with nondeterministic side effects (read: Erlang). This project is still at a relatively early stage of development, but recently I’ve achieved the first milestone: completion of the core theory. A little bit about the design choices: I/O is emulated by composable effect handlers. Users can supply their own. This differentiates it from Verdi, which comes with predefined effects related to network and disk (at least when I last…",
-   "summary": "SLOT, an early-stage formally verified model checker for actor-based languages with I/O, announced on Rocq Discourse.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.10233",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "ProofDiff: Auditable Argument-Level Comparison of AI-Generated Mathematical Proofs",
-   "url": "https://arxiv.org/abs/2611.10233",
-   "authors": [
-    "Matan Tsafrir",
-    "Esdras Medeiros",
-    "Jorge Poco",
-    "Kevin Gomez",
-    "Eduardo V. Teixeira",
-    "Claudio Silva"
-   ],
-   "published": "2026-11-06T21:18:38Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Mathematical understanding depends on the route from hypotheses to conclusion: how the parts of a proof function and which dependencies carry the argument forward. This structure can persist when wording or notation changes, while a small alteration to a hypothesis or inference can produce a different argument beneath similar prose. Formal verification can establish that a rewrite proves the same theorem, but not whether it follows the same mathematical route. Comparing informal proofs, especially those produced or revised by generative models, therefore requires reconstructing which claims…",
-   "summary": "Compares AI-generated informal mathematical proofs at the argument level, noting formal verification cannot establish route equivalence.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.09134",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "Formalization of Filter-Method Construction for Real Numbers in Coq",
-   "url": "https://arxiv.org/abs/2611.09134",
-   "authors": [
-    "Guowei Dou",
-    "Wensheng Yu"
-   ],
-   "published": "2026-11-06T08:08:59Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "This paper presents a formalization for a theory of constructing real numbers using concepts related to filters. The formalization is implemented using the Coq proof assistant and is grounded in axiomatic set theory. The theory encompasses various notions such as filters, ultrafilters, principal ultrafilters, and arithmetical ultrafilters. A special filter, namely the non-principal arithmetical ultrafilter, whose existence requires the Continuum Hypothesis to be proven, is employed to establish several non-standard number sets: *N, *Z and *Q. The set of real numbers, R, is subsequently…",
-   "summary": "Coq formalization of constructing real numbers via filters and ultrafilters, grounded in axiomatic set theory and using non-standard number sets.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.09048",
-   "type": "paper",
-   "source": "arXiv cs.LG",
-   "source_id": "arxiv-api",
-   "title": "LeanDojo-v2: A Comprehensive Library for AI-Assisted Theorem Proving in Lean",
-   "url": "https://arxiv.org/abs/2611.09048",
-   "authors": [
-    "Ryan Hsiang",
-    "William Adkisson",
-    "Robert Joseph George",
-    "Anima Anandkumar"
-   ],
-   "published": "2026-11-06T06:21:06Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Building on recent progress in machine learning for formal theorem proving in Lean, we introduce LeanDojo-v2: an end-to-end framework that unifies repository data extraction, LLM fine-tuning, proof search, AI autocompletion, and LLM-assisted theorem proving in a single software library. In addition, we provide Lean4Code, a lightweight IDE that integrates the various features of LeanDojo-v2 through a simple, mathematician-friendly UI. These tools will enable mathematicians and researchers to easily fine-tune language models on domain-specific Lean codebases and experiment with LLM-assisted…",
-   "summary": "LeanDojo-v2 is a library unifying data extraction, fine-tuning, proof search and autocompletion for Lean, with the Lean4Code IDE.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:4afa2593196bfd17",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/Weil: A Lean 4 formalization of the proof of the Weil conjectures",
-   "url": "https://github.com/AxiomMath/Weil",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-06T00:55:28Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "A Lean 4 formalization of the proof of the Weil conjectures (GitHub repository, created 06 Nov 2026).",
-   "summary": "Lean 4 formalization of the proof of the Weil conjectures.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:0f469cc918e5c79e",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "Chvátal's Theorem on the Ramsey Number of a Triangle versus a Tree",
-   "url": "https://isa-afp.org/entries/Chvatal_Tree_Ramsey.html",
-   "authors": [],
-   "published": "2026-11-06T00:00:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Chvátal's Theorem on the Ramsey Number of a Triangle versus a Tree in the AFP",
-   "summary": "Archive of Formal Proofs entry formalizing Chvátal's theorem on the Ramsey number of a triangle versus a tree.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.08277",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "LeanContext: Disentangling Mathematical Resources from Local Formal Context in Lean Whole-Proof Generation",
-   "url": "https://arxiv.org/abs/2611.08277",
-   "authors": [
-    "Hang Zhang",
-    "Qihao Ye",
-    "Litong Liu",
-    "Yunbei Zhang",
-    "Yugyung Lee",
-    "Yue Zhou",
-    "Bowen Liu",
-    "Emily First",
-    "Cheng Han",
-    "Qiao Zhuang"
-   ],
-   "published": "2026-11-05T16:44:59Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Neural theorem proving increasingly uses retrieved premises and project context to support proof generation. Evaluating these resources requires measuring the advantage of target-selected declarations over comparable alternatives and how this advantage depends on training. We introduce LeanContext, a benchmark of 129,826 Lean whole-proof generation problems, to investigate these questions. We group selected complete preceding mathematical declarations as Mathematical Context (MC) and the remaining selected local source commands as Environment Context (EC). Four aligned input views support…",
-   "summary": "LeanContext is a benchmark of 129,826 Lean whole-proof generation problems that separates mathematical context from environment context.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.07962",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research",
-   "url": "https://arxiv.org/abs/2611.07962",
-   "authors": [
-    "Yifan Luo",
-    "Zhengying Liu",
-    "Yang Yuan",
-    "Zhilin Yang",
-    "Andrew Chi-Chih Yao"
-   ],
-   "published": "2026-11-05T12:58:43Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Can large language models (LLMs) advance theoretical computer science and resolve its long-standing open conjectures? To study progress toward this goal, we introduce TCSExam, a unified framework and benchmark covering the full range of TCS research. It evaluates theorem proving, solver engineering, and constructions alongside direct attempts to resolve open conjectures, capturing both concrete research accomplishments and progress toward long-standing research goals. TCSExam-Full contains 100 expert-reviewed tasks, with submissions checked by the Lean kernel or an executable task checker…",
-   "summary": "TCSExam benchmark for LLMs on TCS research tasks, with submissions checked by the Lean kernel or an executable checker.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.07432",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Typed Knowledge over Constructive Institutions",
-   "url": "https://arxiv.org/abs/2611.07432",
-   "authors": [
-    "Hans-Martin Will"
-   ],
-   "published": "2026-11-05T04:28:30Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Type theories designed for mathematics or program verification need only that a proposition holds; proof irrelevance in conversion erases, at the kernel level, how a claim was established. A persistent knowledge store, by contrast, must retain that record: who established a claim, by which derivation or external tool, and under which assumptions. This volume presents the theory of Eigenius---a store of typed knowledge over constructive institutions---and develops its metatheory from that requirement. The kernel theory is a dependent type theory with cumulative universes, an impredicative…",
-   "summary": "Develops the theory of Eigenius, a proof-relevant dependent type theory for a persistent store of typed knowledge over constructive institutions.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.07395",
-   "type": "paper",
-   "source": "arXiv math.AP",
-   "source_id": "arxiv-api",
-   "title": "Rigorously Certified Neural-Network Computation of Nonlinear Water Waves at Near-Machine Precision",
-   "url": "https://arxiv.org/abs/2611.07395",
-   "authors": [
-    "Michal Shavit",
-    "Yongji Wang",
-    "Tristan Buckmaster"
-   ],
-   "published": "2026-11-05T03:44:55Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present a computational framework that combines machine-learning-based discovery with rigorous computer-assisted numerical certification and formal verification for strongly nonlinear partial differential equations. We demonstrate the approach for periodic gravity-capillary traveling water waves. Physics-informed neural networks are used as a search mechanism, with the wave profile, wave speed and, in continuation experiments, surface tension learned directly from the governing equations without training data. Through a staged training and refinement procedure, the neural networks achieve…",
-   "summary": "Combines physics-informed neural networks with computer-assisted certification and formal verification for nonlinear water waves.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.07194",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "SeVerus: Context-Aware, Gamified Benchmarking for Rust Verification",
-   "url": "https://arxiv.org/abs/2611.07194",
-   "authors": [
-    "Álvaro F. Silva",
-    "Martim Afonso",
-    "Nuno Saavedra",
-    "Emily First",
-    "Alexandra Mendes",
-    "João F. Ferreira"
-   ],
-   "published": "2026-11-04T22:34:57Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Coding agents achieve high success rates on existing benchmarks for Verus, a verifier for Rust programs. These benchmarks typically provide the auxiliary lemmas needed to complete a proof. In practice, however, such lemmas must be discovered and proved. To capture this challenge, we present SEVERUS, a context-aware technique to generate Verus benchmarks that organizes verification tasks into quests, each divided into levelsin a gamified manner. Using the original proof dependencies in verified projects, SEVERUS constructs one quest per verification target and progressively removes proof…",
-   "summary": "SeVerus generates gamified Verus benchmarks from verified projects by removing proof dependencies progressively to test coding agents.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.07073",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "When Verification Is Not Agreement: Cross-Agent LLM-to-Dafny Formalization",
-   "url": "https://arxiv.org/abs/2611.07073",
-   "authors": [
-    "Priyanath Maji"
-   ],
-   "published": "2026-11-04T19:31:51Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "A verified Dafny postcondition certifies that a formula holds, but it does not guarantee that the result was reached through genuine independent reasoning. We introduce a cross-agent formalization protocol where a Specifier model translates clinical trial criteria into a Dafny predicate, and an Implementer model writes an operational method checked against it. A same-model control establishes that even with no capability gap, independent re-extraction from identical text agrees only 59.3% of the time. Evaluating four model configurations on 96 clinical trial documents, we find that agreement…",
-   "summary": "Cross-agent protocol where one model writes a Dafny predicate from clinical trial criteria and another writes an implementation checked against it.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:e5d6d97ea224a6e1",
-   "type": "news",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "Formalising Federer’s Geometric Measure Theory in Rocq — project announcement",
-   "url": "https://discourse.rocq-prover.org/t/formalising-federer-s-geometric-measure-theory-in-rocq-project-announcement/3174",
-   "authors": [
-    "sk197876"
-   ],
-   "published": "2026-11-04T09:57:29Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Hello, I’m working on formalising the 1969 book of Federer “Geometric measure theory” in Rocq using Mathematical Components, ssreflect and Hierarchy Builder. The code is now public: Repository sk197876/math GitHub - sk197876/math: Formalisations of mathematical results Formalisations of mathematical results Actually, the whole formalisation process is done by codex using (mostly) GPT-6.1-Sol model. I’m only supervising the process. I know that Lean has a lot bigger math library but I was learning a bit of Coq during my master’s program (20 years ago) and know a little bit of it while I do…",
-   "summary": "Project announcement formalising Federer's Geometric Measure Theory in Rocq, largely written with Codex under supervision.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.06962",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Formalizing inverse problems in the age of AI: possibilities, pitfalls, and an invitation",
-   "url": "https://arxiv.org/abs/2611.06962",
-   "authors": [
-    "Christian Clason",
-    "Tapio Helin",
-    "Medet Nursultanov",
-    "Lauri Oksanen"
-   ],
-   "published": "2026-11-04T08:30:31Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Proof assistants such as Lean check mathematical proofs down to the axioms, and AI agents have recently made writing such proofs cheap. We describe AutoIP, a Lean library in which classical linear regularization theory, together with the functional analysis it rests on, has been autoformalized by AI agents. A machine-checked proof certifies only the formal statement it proves, so the remaining human task is to confirm that each formal statement says what was intended. We organize the library around this task: a reviewer compares the formal statements with their natural-language counterparts…",
-   "summary": "AutoIP is a Lean library in which linear regularization theory for inverse problems was autoformalized by AI agents, with a review process for formal…",
-   "score": 4,
    "relevant": true
   }
  ]

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T23:24:43Z",
+ "updated": "2026-12-04T06:31:01Z",
  "items": [
   {
    "id": "u:d6fb2ebed7d78ca7",
@@ -16,6 +16,45 @@
    "fetched": "2026-12-03T23:24:43Z",
    "source_text": "Hi Mathstodon! #Introduction I'm Scott Moeller - a systems engineer (formerly OneWeb, Google [X] / Loon, and Meta; now running Northern Lights Software) with a PhD in Electrical Engineering from USC's Autonomous Networks Research Group (ANRG), where I worked on stochastic network optimization…",
    "summary": "A self-introduction post from a systems engineer with a background in network optimization, posted under a formal verification hashtag.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.05561",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Insertable Tensor Representations for Trees in PyTorch",
+   "url": "https://arxiv.org/abs/2612.05561",
+   "authors": [
+    "Dhyan Aranha",
+    "Jérémie Marques",
+    "Carlos Simpson"
+   ],
+   "published": "2026-12-03T12:14:19Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "We propose InserTable Tensor Representations (ITTR) for Trees, which are a representation of first-order formulas in terms of PyTorch tensors. We take advantage of PyTorch to develop our own API for ITTR objects which avoids the use of pythonic loops. We sketch an application of ITTR to saturation based theorem proving.",
+   "summary": "Represents first-order formulas as PyTorch tensors for saturation-based theorem proving, with no clear formal proof-checking content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.05468",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "Generation of Cryptography Algorithms Using AI Agents",
+   "url": "https://arxiv.org/abs/2612.05468",
+   "authors": [
+    "Ashish Kundu",
+    "Ramana Kompella"
+   ],
+   "published": "2026-12-03T10:55:20Z",
+   "fetched": "2026-12-04T06:31:01Z",
+   "source_text": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography…",
+   "summary": "Proposes generative cryptography, using AI agents to generate candidate cryptographic algorithms from stated security goals, without formal verification…",
    "score": 1,
    "relevant": false,
    "hidden": true
