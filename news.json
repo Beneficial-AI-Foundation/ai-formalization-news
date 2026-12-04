@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-03T19:23:45Z",
+ "updated": "2026-12-04T02:27:35Z",
  "items": [
+  {
+   "id": "u:5011191f2f5c4482",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Finite-time blow-up in compressible Navier–Stokes (Lean)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863",
+   "authors": [
+    "Andrey Borovikov"
+   ],
+   "published": "2026-12-04T01:59:50Z",
+   "fetched": "2026-12-04T02:27:35Z",
+   "source_text": "This Lean project formalizes two theorems from my preprint on finite-time blow-up in the three-dimensional compressible Navier–Stokes equations with constant viscosity. Both solutions share an exactly self-similar core in which viscosity contributes to the balance up to blow-up. One solution has smooth exterior forcing and finite relative energy. The other is unforced and has infinite total energy, with finite energy on every bounded ball. The project builds without `sorry`. Both theorems depend only on Lean’s standard axioms (`propext`, `Classical.choice`, and `Quot.sound`) and the axioms…",
+   "summary": "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
+   "score": 1,
+   "relevant": false
+  },
   {
    "id": "u:23fa3d3aa45a78ac",
    "type": "news",
@@ -5380,23 +5397,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Proof assistants such as Lean check mathematical proofs down to the axioms, and AI agents have recently made writing such proofs cheap. We describe AutoIP, a Lean library in which classical linear regularization theory, together with the functional analysis it rests on, has been autoformalized by AI agents. A machine-checked proof certifies only the formal statement it proves, so the remaining human task is to confirm that each formal statement says what was intended. We organize the library around this task: a reviewer compares the formal statements with their natural-language counterparts…",
    "summary": "AutoIP is a Lean library in which linear regularization theory for inverse problems was autoformalized by AI agents, with a review process for formal…",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:b6ecc217b5017a2f",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/Stacks: A Lean formalization of the Stacks Project",
-   "url": "https://github.com/AxiomMath/Stacks",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-04T05:03:55Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "A Lean formalization of the Stacks Project (GitHub repository, created 04 Nov 2026).",
-   "summary": "A Lean formalization of the Stacks Project.",
    "score": 4,
    "relevant": true
   }

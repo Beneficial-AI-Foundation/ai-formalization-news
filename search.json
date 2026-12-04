@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:5011191f2f5c4482",
+   "lean",
+   "Lean Zulip announcements",
+   "Finite-time blow-up in compressible Navier–Stokes (Lean)",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863",
+   "2026-12-04T01:59:50Z",
+   "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
+   "Andrey Borovikov",
+   "lean-zulip"
+  ],
+  [
    "u:23fa3d3aa45a78ac",
    "news",
    "Lean Zulip discussions",

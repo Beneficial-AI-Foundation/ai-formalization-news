@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:5011191f2f5c4482",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Finite-time blow-up in compressible Navier–Stokes (Lean)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863",
+   "authors": [
+    "Andrey Borovikov"
+   ],
+   "published": "2026-12-04T01:59:50Z",
+   "fetched": "2026-12-04T02:27:35Z",
+   "source_text": "This Lean project formalizes two theorems from my preprint on finite-time blow-up in the three-dimensional compressible Navier–Stokes equations with constant viscosity. Both solutions share an exactly self-similar core in which viscosity contributes to the balance up to blow-up. One solution has smooth exterior forcing and finite relative energy. The other is unforced and has infinite total energy, with finite energy on every bounded ball. The project builds without `sorry`. Both theorems depend only on Lean’s standard axioms (`propext`, `Classical.choice`, and `Quot.sound`) and the axioms…",
+   "summary": "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
+   "score": 1,
+   "relevant": false
+  },
+  {
    "id": "u:d6fb2ebed7d78ca7",
    "type": "social",
    "source": "#formalverification on Mathstodon",

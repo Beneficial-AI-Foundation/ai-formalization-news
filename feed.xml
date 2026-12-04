@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-03T19:23:45Z</updated>
+ <updated>2026-12-04T02:27:35Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863</id>
+  <title>Finite-time blow-up in compressible Navier–Stokes (Lean)</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863" rel="alternate" />
+  <published>2026-12-04T01:59:50Z</published>
+  <updated>2026-12-04T01:59:50Z</updated>
+  <author>
+   <name>Andrey Borovikov</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than… (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122</id>
   <title>Musings on use of formalization</title>
@@ -656,17 +668,5 @@
   </author>
   <category term="lean" />
   <summary type="text">Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://ioc.exchange/@elykseer/117704785544666895</id>
-  <title>Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml…</title>
-  <link href="https://ioc.exchange/@elykseer/117704785544666895" rel="alternate" />
-  <published>2026-11-30T09:54:54Z</published>
-  <updated>2026-11-30T09:54:54Z</updated>
-  <author>
-   <name>@elykseer@ioc.exchange</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Mastodon post on a blog entry describing an archive logic proved in Rocq, extracted to OCaml, model-checked in TLA+, and used as reference for C++ and Rust… (#rocq on Mathstodon)</summary>
  </entry>
 </feed>
