@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-04T11:21:09Z</updated>
+ <updated>2026-12-04T18:24:14Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510</id>
+  <title>Feedback request: writing up AI-discovered results</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510" rel="alternate" />
+  <published>2026-12-04T14:42:08Z</published>
+  <updated>2026-12-04T14:42:08Z</updated>
+  <author>
+   <name>Michael Righi</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts. (Lean Zulip discussions)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153</id>
   <title>Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune…</title>
@@ -104,6 +116,18 @@
   </author>
   <category term="lean" />
   <summary type="text">A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than… (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Sketching.20a.20future.20for.20mathematics/near/645934735</id>
+  <title>Sketching a future for mathematics</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Sketching.20a.20future.20for.20mathematics/near/645934735" rel="alternate" />
+  <published>2026-12-03T21:33:57Z</published>
+  <updated>2026-12-03T21:33:57Z</updated>
+  <author>
+   <name>David Forsman</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare. (Lean Zulip discussions)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.06157</id>
@@ -665,29 +689,5 @@
   </author>
   <category term="paper" />
   <summary type="text">Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a… (arXiv quant-ph)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.02057</id>
-  <title>Formal Semantics and Machine-Checked Metatheory for General Fault Trees in Lean 4</title>
-  <link href="https://arxiv.org/abs/2612.02057" rel="alternate" />
-  <published>2026-12-02T05:00:00Z</published>
-  <updated>2026-12-02T05:00:00Z</updated>
-  <author>
-   <name>Adnan Rashid</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">An executable semantic framework for general fault trees in Lean 4 with machine-checked metatheory for AND, OR, NOT, NAND and NOR gates. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.01898</id>
-  <title>Unification for modal logic K is undecidable. A short note</title>
-  <link href="https://arxiv.org/abs/2612.01898" rel="alternate" />
-  <published>2026-12-02T05:00:00Z</published>
-  <updated>2026-12-02T05:00:00Z</updated>
-  <author>
-   <name>Pawel Pawlowski</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A short note claiming undecidability of unification for modal logic K, with an accompanying Lean formalization of the simplified proof. (arXiv cs.LO)</summary>
  </entry>
 </feed>

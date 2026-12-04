@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-04T11:21:09Z",
+ "updated": "2026-12-04T18:24:14Z",
  "items": [
+  {
+   "id": "u:aa1921768805b08f",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Feedback request: writing up AI-discovered results",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510",
+   "authors": [
+    "Michael Righi"
+   ],
+   "published": "2026-12-04T14:42:08Z",
+   "fetched": "2026-12-04T18:24:14Z",
+   "source_text": "Discussed on the Lean Zulip in #AI authored projects: 15 messages from 5 people. Since the name of this channel is “AI authored projects” I hope this is an appropriate place to discuss… With the use of AI I believe I have solved 5 open math problems (all minor compared to RH) and I’m in the process of writing up the papers now. For each discovery my planned process is: 1) Push the lean and manuscript to a private GitHub repo. 2) Create a draft with manuscript and documents on Zenodo 3) Reach out to relevant mathematicians as a courtesy and for feedback if they wish 4) After a few days…",
+   "summary": "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:25f57eee5f102a34",
    "type": "social",
@@ -137,6 +154,23 @@
    "summary": "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
    "score": 1,
    "relevant": false
+  },
+  {
+   "id": "u:66faf40651da1593",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Sketching a future for mathematics",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Sketching.20a.20future.20for.20mathematics/near/645934735",
+   "authors": [
+    "David Forsman"
+   ],
+   "published": "2026-12-03T21:33:57Z",
+   "fetched": "2026-12-04T18:24:14Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 12 messages from 5 people. Hey all, What may lie ahead in mathematics, and how should one prepare? I want to offer a few cents on the topic. I think the following might have a meaningful impact on how mathematics is created and curated in the future: 1. **Pressure to formalize**: As paper output increases and formalization becomes easier, the pressure on individuals to formalize their work grows. At first the pressure can be social, later institutional. So, I expect formalization to become a bigger part of academic mathematics. As people want to…",
+   "summary": "Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare.",
+   "score": 3,
+   "relevant": true
   },
   {
    "id": "arxiv:2612.06157",
@@ -5343,43 +5377,6 @@
    "source_text": "A New #AI Tool From #Google #DeepMind Proved the #Signal Protocol Is Secure DeepMind researchers were able to formally verify that the widely used #encryption protocol works as intended. Their stretch goal? Do the same for “all the #software of the world.” More broadly, AI-aided…",
    "summary": "Post reporting DeepMind researchers used an AI tool to formally verify that the Signal protocol works as intended.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:24979e228fa3949b",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/SupersingularCongruences: Lean formalization of Ken Ono's Modular forms for chromatic homotopy: supersingular congruences",
-   "url": "https://github.com/AxiomMath/SupersingularCongruences",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-10T22:50:34Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Lean formalization of Ken Ono's Modular forms for chromatic homotopy: supersingular congruences (GitHub repository, created 10 Nov 2026).",
-   "summary": "Lean 4 formalization of Ken Ono's supersingular congruences from modular forms for chromatic homotopy.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.14201",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "CFGKAT: A Complete Calculus for Non-Local Control Flow",
-   "url": "https://arxiv.org/abs/2611.14201",
-   "authors": [
-    "Spencer Van Koevering",
-    "Alexandra Silva",
-    "Cheng Zhang",
-    "Tobias Kappé"
-   ],
-   "published": "2026-11-10T15:22:03Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "CFGKAT is an extension of guarded Kleene Algebra with Tests (GKAT) that adds non-local control flow (e.g., break, goto) while maintaining an efficient decision procedure. An axiomatization of equivalence for CFGKAT presents unique barriers created by the presence of non-local control flow and contextual semantics of goto which compromises compositional reasoning. In this paper, we overcome these barriers and present a sound and complete axiomatization of program equivalence in CFGKAT. We verify the loop case of the Erosa-Hendren goto elimination algorithm, a difficult syntactic metatheorem…",
-   "summary": "CFGKAT extends guarded Kleene Algebra with Tests with non-local control flow and gives a sound and complete axiomatization for program equivalence.",
-   "score": 3,
    "relevant": true
   }
  ]

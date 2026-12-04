@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:aa1921768805b08f",
+   "lean",
+   "Lean Zulip discussions",
+   "Feedback request: writing up AI-discovered results",
+   "https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510",
+   "2026-12-04T14:42:08Z",
+   "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
+   "Michael Righi",
+   "lean-zulip-discussions"
+  ],
+  [
    "u:25f57eee5f102a34",
    "social",
    "#leanprover on Mathstodon",
@@ -99,6 +110,17 @@
    "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
    "Andrey Borovikov",
    "lean-zulip"
+  ],
+  [
+   "u:66faf40651da1593",
+   "lean",
+   "Lean Zulip discussions",
+   "Sketching a future for mathematics",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Sketching.20a.20future.20for.20mathematics/near/645934735",
+   "2026-12-03T21:33:57Z",
+   "Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare.",
+   "David Forsman",
+   "lean-zulip-discussions"
   ],
   [
    "arxiv:2612.06157",
