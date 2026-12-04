@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-04T07:23:28Z",
+ "updated": "2026-12-04T08:24:49Z",
  "items": [
+  {
+   "id": "u:591848d5993c53b7",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T08:20:00Z",
+   "fetched": "2026-12-04T08:24:49Z",
+   "source_text": "Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2 #ITP",
+   "summary": "Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:8fb8fa3d2bdd5f81",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T08:15:56Z",
+   "fetched": "2026-12-04T08:24:49Z",
+   "source_text": "A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474 #LeanProver #LeanLang #ITP",
+   "summary": "Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean.",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:725c3385cd367f6a",
    "type": "social",
@@ -17,6 +51,23 @@
    "source_text": "What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman. https://www.nature.com/articles/d41586-026-03876-5 #LeanProver #LeanLang #ITP #Math",
    "summary": "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:ae29117fc1dd82da",
+   "type": "social",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Can I prove TV streaming app behavior in Rocq without a real device?",
+   "url": "https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294",
+   "authors": [
+    "michaelwilson"
+   ],
+   "published": "2026-12-04T02:46:15Z",
+   "fetched": "2026-12-04T08:24:49Z",
+   "source_text": "I’m looking at getting a 50-inch 4K LED smart TV and I want to model how the streaming apps hand off between inputs before I commit, since I’ve read that some sets are slow to switch back from an app to an HDMI source. I own a small home setup with just a console and a media stick on HDMI, and I mostly care about the state machine of “app open, input selected, app closed.” I’d like to encode those transitions in Rocq and prove that switching to HDMI always leaves the app in a consistent quit state, but I don’t know how to represent the asynchronous callbacks the remote triggers without…",
+   "summary": "A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property.",
+   "score": 2,
    "relevant": true
   },
   {
@@ -5329,60 +5380,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Reflective Grounded Arithmetic (RGA) is a paracomplete arithmetic in which every term is a program and truth is grounded evaluation. RGA discharges a hypothesis only when it proves the hypothesis decided. This paper shows, in a machine-checked Isabelle/HOL development, how Gödel's incompleteness theorems hold for RGA and for systems built on it. RGA's implication is material and RGA has the disjunction property, so the implications the textbook proof of the second theorem uses fail while its entailments and rules hold: Gödel's proof survives as entailments. RGA does not prove its consistency…",
    "summary": "Shows Gödel's incompleteness theorems hold in Reflective Grounded Arithmetic, in a machine-checked Isabelle/HOL development.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.13627",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Curriculum proof repair with learned counterexamples",
-   "url": "https://arxiv.org/abs/2611.13627",
-   "authors": [
-    "Yuechun Sun",
-    "Jun Yang",
-    "Kexin Pei"
-   ],
-   "published": "2026-11-10T06:14:20Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Language models (LMs) have substantially lowered the barrier to applying formal verification for building reliable and secure software. Existing approaches commonly follow the verifier-in-the-loop paradigm, but the verifier often provides only coarse, binary pass/fail feedback, which offers little actionable signal on how the proof should be repaired. Recent work shows that counterexamples provide more actionable feedback by grounding proof failures in concrete program states, but generating useful ones at inference time requires costly iterative refinement. We present TopoVerus, an LM-based…",
-   "summary": "TopoVerus is an LM-based proof repair approach using learned counterexamples to give actionable feedback in verifier-in-the-loop formal verification.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.13613",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Megrez: A Knowledge-Guided Agent for Formal Mathematics over MK Set Theory",
-   "url": "https://arxiv.org/abs/2611.13613",
-   "authors": [
-    "Tiancheng Xu",
-    "Wensheng Yu"
-   ],
-   "published": "2026-11-10T05:42:16Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "General-purpose coding agents equipped with proof-assistant tools have shown strong performance on standalone competition problems, yet cumulative textbook formalization inside a low-resource mathematical library still faces three obstacles: aligning textbook concepts with library declarations, keeping long-horizon search synchronized with live proof states, and integrating locally verified proofs reliably into a growing codebase. We present Megrez, a knowledge-guided formalization agent for Rocq libraries built on Morse--Kelley (MK) set theory. Megrez coordinates a general coding agent…",
-   "summary": "Megrez is a knowledge-guided agent that formalizes textbook mathematics in a Rocq library built on Morse-Kelley set theory.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:c1023cc8f4691c1f",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Literature Links",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Literature.20Links/near/639012282",
-   "authors": [
-    "Jack McCarthy"
-   ],
-   "published": "2026-11-10T03:29:44Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "# [Literature Links](https://github.com/mathlib-initiative/literature-links) Announcement (tl;dr It's a JSON format for linking papers to your Lean code) ## Motivation In their recent blog post [How to Formalize All of Mathematics](https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/), Kevin Buzzard and company put forth ten common values for autoformalization, including: ```quote 9. **Link to the existing literature**. A mathematician should be able to trust and verify that the concepts described in the library have the expected meaning. ``` We aim to bridge the…",
-   "summary": "Literature Links proposal: a JSON format for linking papers to Lean code, motivated by autoformalization trust.",
    "score": 3,
    "relevant": true
   }

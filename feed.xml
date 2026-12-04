@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-04T07:23:28Z</updated>
+ <updated>2026-12-04T08:24:49Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844</id>
+  <title>Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844" rel="alternate" />
+  <published>2026-12-04T08:20:00Z</published>
+  <updated>2026-12-04T08:20:00Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464</id>
+  <title>A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464" rel="alternate" />
+  <published>2026-12-04T08:15:56Z</published>
+  <updated>2026-12-04T08:15:56Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117726812757283215</id>
   <title>What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman…</title>
@@ -20,6 +44,18 @@
   </author>
   <category term="social" />
   <summary type="text">A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294</id>
+  <title>Can I prove TV streaming app behavior in Rocq without a real device?</title>
+  <link href="https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294" rel="alternate" />
+  <published>2026-12-04T02:46:15Z</published>
+  <updated>2026-12-04T02:46:15Z</updated>
+  <author>
+   <name>michaelwilson</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property. (Rocq Discourse)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863</id>
@@ -674,41 +710,5 @@
   </author>
   <category term="paper" />
   <summary type="text">TensorRace, an automated framework that verifies data-race freedom of modern GPU kernels including asynchronous operations using a happens-before graph. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.03082</id>
-  <title>A Simplified Proof of Density Elimination for Involutive Uninorm Logic</title>
-  <link href="https://arxiv.org/abs/2612.03082" rel="alternate" />
-  <published>2026-12-02T03:41:34Z</published>
-  <updated>2026-12-02T03:41:34Z</updated>
-  <author>
-   <name>SanMin Wang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic. (arXiv math.LO)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/LeanEval-solutions</id>
-  <title>AxiomMath/LeanEval-solutions: Some LeanEval problems proved in Lean 4</title>
-  <link href="https://github.com/AxiomMath/LeanEval-solutions" rel="alternate" />
-  <published>2026-12-01T20:28:16Z</published>
-  <updated>2026-12-01T20:28:16Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A GitHub repository of LeanEval problems proved in Lean 4 by AxiomMath. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Quint.20.3C.3E.20Lean.20integration.20via.20Veil/near/645205986</id>
-  <title>Quint &lt;&gt; Lean integration via Veil</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Quint.20.3C.3E.20Lean.20integration.20via.20Veil/near/645205986" rel="alternate" />
-  <published>2026-12-01T20:22:40Z</published>
-  <updated>2026-12-01T20:22:40Z</updated>
-  <author>
-   <name>Gabriela Moreira</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

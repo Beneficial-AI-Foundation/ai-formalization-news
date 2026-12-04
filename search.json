@@ -13,6 +13,28 @@
  ],
  "rows": [
   [
+   "u:591848d5993c53b7",
+   "social",
+   "#itp on Mathstodon",
+   "Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844",
+   "2026-12-04T08:20:00Z",
+   "Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp"
+  ],
+  [
+   "u:8fb8fa3d2bdd5f81",
+   "social",
+   "#leanprover on Mathstodon",
+   "A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464",
+   "2026-12-04T08:15:56Z",
+   "Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
    "u:725c3385cd367f6a",
    "social",
    "#leanprover on Mathstodon",
@@ -22,6 +44,17 @@
    "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover"
+  ],
+  [
+   "u:ae29117fc1dd82da",
+   "social",
+   "Rocq Discourse",
+   "Can I prove TV streaming app behavior in Rocq without a real device?",
+   "https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294",
+   "2026-12-04T02:46:15Z",
+   "A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property.",
+   "michaelwilson",
+   "rocq-discourse"
   ],
   [
    "u:5011191f2f5c4482",

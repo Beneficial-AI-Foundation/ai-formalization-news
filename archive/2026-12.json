@@ -3,6 +3,40 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:591848d5993c53b7",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T08:20:00Z",
+   "fetched": "2026-12-04T08:24:49Z",
+   "source_text": "Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2 #ITP",
+   "summary": "Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:8fb8fa3d2bdd5f81",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T08:15:56Z",
+   "fetched": "2026-12-04T08:24:49Z",
+   "source_text": "A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474 #LeanProver #LeanLang #ITP",
+   "summary": "Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:725c3385cd367f6a",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -17,6 +51,23 @@
    "source_text": "What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman. https://www.nature.com/articles/d41586-026-03876-5 #LeanProver #LeanLang #ITP #Math",
    "summary": "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:ae29117fc1dd82da",
+   "type": "social",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Can I prove TV streaming app behavior in Rocq without a real device?",
+   "url": "https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294",
+   "authors": [
+    "michaelwilson"
+   ],
+   "published": "2026-12-04T02:46:15Z",
+   "fetched": "2026-12-04T08:24:49Z",
+   "source_text": "I’m looking at getting a 50-inch 4K LED smart TV and I want to model how the streaming apps hand off between inputs before I commit, since I’ve read that some sets are slow to switch back from an app to an HDMI source. I own a small home setup with just a console and a media stick on HDMI, and I mostly care about the state machine of “app open, input selected, app closed.” I’d like to encode those transitions in Rocq and prove that switching to HDMI always leaves the app in a consistent quit state, but I don’t know how to represent the asynchronous callbacks the remote triggers without…",
+   "summary": "A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property.",
+   "score": 2,
    "relevant": true
   },
   {
