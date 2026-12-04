@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-04T06:31:01Z",
+ "updated": "2026-12-04T07:23:28Z",
  "items": [
+  {
+   "id": "u:725c3385cd367f6a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117726812757283215",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T07:16:42Z",
+   "fetched": "2026-12-04T07:23:28Z",
+   "source_text": "What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman. https://www.nature.com/articles/d41586-026-03876-5 #LeanProver #LeanLang #ITP #Math",
+   "summary": "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:5011191f2f5c4482",
    "type": "lean",
@@ -5366,23 +5383,6 @@
    "fetched": "2026-11-24T06:31:20Z",
    "source_text": "# [Literature Links](https://github.com/mathlib-initiative/literature-links) Announcement (tl;dr It's a JSON format for linking papers to your Lean code) ## Motivation In their recent blog post [How to Formalize All of Mathematics](https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/), Kevin Buzzard and company put forth ten common values for autoformalization, including: ```quote 9. **Link to the existing literature**. A mathematician should be able to trust and verify that the concepts described in the library have the expected meaning. ``` We aim to bridge the…",
    "summary": "Literature Links proposal: a JSON format for linking papers to Lean code, motivated by autoformalization trust.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:62c9b7a5de10c1ac",
-   "type": "social",
-   "source": "#isabelle on Mathstodon",
-   "source_id": "mathstodon-isabelle",
-   "title": "@Theoremoftheday The same repository also has Isabelle/HOL: 101 theories at the same tag. Some are ports of the Lean modules (the…",
-   "url": "https://mathstodon.xyz/@karlesmarin/117588789236301641",
-   "authors": [
-    "@karlesmarin@mathstodon.xyz"
-   ],
-   "published": "2026-11-09T22:15:31Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "@Theoremoftheday The same repository also has Isabelle/HOL: 101 theories at the same tag. Some are ports of the Lean modules (the polylogarithm floor, the Zieliński–Zych bound, integer friezes), some are Isabelle only, like Young's cosine inequality, and several are entries submitted to the…",
-   "summary": "Repository with 101 Isabelle/HOL theories, some ported from Lean modules, including Young's cosine inequality and submitted entries.",
    "score": 3,
    "relevant": true
   }

@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:725c3385cd367f6a",
+   "social",
+   "#leanprover on Mathstodon",
+   "What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117726812757283215",
+   "2026-12-04T07:16:42Z",
+   "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
    "u:5011191f2f5c4482",
    "lean",
    "Lean Zulip announcements",

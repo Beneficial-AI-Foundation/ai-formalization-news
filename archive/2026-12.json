@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:725c3385cd367f6a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117726812757283215",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-04T07:16:42Z",
+   "fetched": "2026-12-04T07:23:28Z",
+   "source_text": "What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman. https://www.nature.com/articles/d41586-026-03876-5 #LeanProver #LeanLang #ITP #Math",
+   "summary": "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:5011191f2f5c4482",
    "type": "lean",
    "source": "Lean Zulip announcements",
