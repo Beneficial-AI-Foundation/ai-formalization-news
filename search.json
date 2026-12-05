@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:29691fea3880e2e6",
+   "social",
+   "#formalverification on Mathstodon",
+   "The Machine Crossed the Critical Line The imitation defense failed on November 20. Levent Alpöge released a proof of the Riemann…",
+   "https://bolesblogs.com/2026/12/05/the-machine-crossed-the-critical-line",
+   "2026-12-05T16:05:19Z",
+   "A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code.",
+   "",
+   "mathstodon-formalverification"
+  ],
+  [
    "u:c4ac0c200dd219e8",
    "social",
    "#formalverification on Mathstodon",

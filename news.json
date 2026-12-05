@@ -1,7 +1,22 @@
 {
  "version": 1,
- "updated": "2026-12-05T11:20:56Z",
+ "updated": "2026-12-05T16:21:01Z",
  "items": [
+  {
+   "id": "u:29691fea3880e2e6",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "The Machine Crossed the Critical Line The imitation defense failed on November 20. Levent Alpöge released a proof of the Riemann…",
+   "url": "https://bolesblogs.com/2026/12/05/the-machine-crossed-the-critical-line",
+   "authors": [],
+   "published": "2026-12-05T16:05:19Z",
+   "fetched": "2026-12-05T16:21:01Z",
+   "source_text": "The Machine Crossed the Critical Line The imitation defense failed on November 20. Levent Alpöge released a proof of the Riemann Hypothesis that he had developed with Claude, then formalized in the Lean proof assistant. The release contained about 17 million lines of code instead of a conventional…",
+   "summary": "A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:c4ac0c200dd219e8",
    "type": "social",
@@ -5323,28 +5338,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "This work investigates the joint learning of neural controllers and control Lyapunov functions (CLFs) for nonlinear discrete-time systems. We exploit the structural properties of Input Convex Neural Networks and Polyak-Łojasiewicz Networks to guarantee positive definiteness of CLF candidates by construction, reducing the conditions requiring formal verification. We develop a mixed-integer programming framework to formally verify the remaining stability conditions and introduce an iterative region of attraction (ROA) expansion procedure to enlarge the certified ROA without retraining…",
    "summary": "Learns neural controllers and control Lyapunov functions with structural guarantees, using mixed-integer programming to formally verify stability conditions.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.20781",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Verification-Guided Safety-Repair of Learned Controllers",
-   "url": "https://arxiv.org/abs/2611.20781",
-   "authors": [
-    "Fabian Kresse",
-    "Sobhan Gharanfoli",
-    "Nikolaus Vertovec",
-    "Alessandro Abate",
-    "Thomas A. Henzinger",
-    "Christoph H. Lampert"
-   ],
-   "published": "2026-11-16T09:31:42Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Formal verification can certify that a learned controller is safe. But what should be done when verification fails? Simply suppressing actions that lead to unsafe next states is insufficient because the dangerous action that ultimately caused the safety violation might have occurred many steps earlier. Retraining modifies the policy globally, thereby potentially introducing new failures. Instead, we introduce ReachECO, a verification-guided repair procedure that exploits the information of failed multi-step reachability analysis for synthesizing explicit constraints on controller behavior…",
-   "summary": "ReachECO uses failed multi-step reachability analysis to synthesize constraints that repair learned controllers for safety.",
    "score": 3,
    "relevant": true
   }

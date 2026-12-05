@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-05T11:20:56Z</updated>
+ <updated>2026-12-05T16:21:01Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://bolesblogs.com/2026/12/05/the-machine-crossed-the-critical-line</id>
+  <title>The Machine Crossed the Critical Line The imitation defense failed on November 20. Levent Alpöge released a proof of the Riemann…</title>
+  <link href="https://bolesblogs.com/2026/12/05/the-machine-crossed-the-critical-line" rel="alternate" />
+  <published>2026-12-05T16:05:19Z</published>
+  <updated>2026-12-05T16:05:19Z</updated>
+  <author>
+   <name>#formalverification on Mathstodon</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Masaki_Jodoi/117733248346936545</id>
   <title>A short working note: a single notation for the "sample → verify (Lean/compiler) → accept" pipeline for LLMs. If the verifier is sound…</title>
@@ -605,17 +617,5 @@
   </author>
   <category term="paper" />
   <summary type="text">Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122</id>
-  <title>Musings on use of formalization</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122" rel="alternate" />
-  <published>2026-12-03T17:19:58Z</published>
-  <updated>2026-12-03T17:19:58Z</updated>
-  <author>
-   <name>David Ang</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate. (Lean Zulip discussions)</summary>
  </entry>
 </feed>
