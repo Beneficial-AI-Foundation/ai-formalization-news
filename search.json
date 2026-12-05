@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:c4ac0c200dd219e8",
+   "social",
+   "#formalverification on Mathstodon",
+   "A short working note: a single notation for the \"sample → verify (Lean/compiler) → accept\" pipeline for LLMs. If the verifier is sound…",
+   "https://mathstodon.xyz/@Masaki_Jodoi/117733248346936545",
+   "2026-12-05T10:33:22Z",
+   "A short working note proposes a notation for an LLM pipeline where outputs are sampled, verified by Lean or a compiler, and accepted, with expected samples…",
+   "@Masaki_Jodoi@mathstodon.xyz",
+   "mathstodon-formalverification"
+  ],
+  [
    "u:1137eeeb09e53da6",
    "lean",
    "New Lean repositories of AI labs (GitHub)",

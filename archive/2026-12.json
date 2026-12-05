@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:c4ac0c200dd219e8",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "A short working note: a single notation for the \"sample → verify (Lean/compiler) → accept\" pipeline for LLMs. If the verifier is sound…",
+   "url": "https://mathstodon.xyz/@Masaki_Jodoi/117733248346936545",
+   "authors": [
+    "@Masaki_Jodoi@mathstodon.xyz"
+   ],
+   "published": "2026-12-05T10:33:22Z",
+   "fetched": "2026-12-05T11:20:56Z",
+   "source_text": "A short working note: a single notation for the \"sample → verify (Lean/compiler) → accept\" pipeline for LLMs. If the verifier is sound, the spec faithful and p_acc > 0, accepted outputs satisfy the spec; expected samples = 1/p_acc. Notation only, no new theorem. Open question: do retries…",
+   "summary": "A short working note proposes a notation for an LLM pipeline where outputs are sampled, verified by Lean or a compiler, and accepted, with expected samples…",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:1137eeeb09e53da6",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
