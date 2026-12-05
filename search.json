@@ -3302,6 +3302,17 @@
    "lab-lean-repos"
   ],
   [
+   "u:726819dae40cc1b4",
+   "news",
+   "New Lean repositories of AI labs (GitHub)",
+   "microsoft/SafeJIT: A JavaScript JIT engine verified down to the machine code",
+   "https://github.com/microsoft/SafeJIT",
+   "2026-11-11T00:20:46Z",
+   "A GitHub repository for SafeJIT, a JavaScript JIT engine said to be verified down to the machine code, created in November 2026.",
+   "microsoft",
+   "lab-lean-repos"
+  ],
+  [
    "u:60e3525eb46bf736",
    "social",
    "#formalverification on Mathstodon",

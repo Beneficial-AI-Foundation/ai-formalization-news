@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T18:24:14Z",
+ "updated": "2026-12-05T00:39:39Z",
  "items": [
   {
    "id": "u:aa1921768805b08f",
@@ -5363,19 +5363,19 @@
    "relevant": true
   },
   {
-   "id": "u:60e3525eb46bf736",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "A New #AI Tool From #Google #DeepMind Proved the #Signal Protocol Is Secure DeepMind researchers were able to formally verify that the…",
-   "url": "https://hachyderm.io/@BenjaminHCCarr/117594878326541813",
+   "id": "u:726819dae40cc1b4",
+   "type": "news",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "microsoft/SafeJIT: A JavaScript JIT engine verified down to the machine code",
+   "url": "https://github.com/microsoft/SafeJIT",
    "authors": [
-    "@BenjaminHCCarr@hachyderm.io"
+    "microsoft"
    ],
-   "published": "2026-11-11T00:04:03Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "A New #AI Tool From #Google #DeepMind Proved the #Signal Protocol Is Secure DeepMind researchers were able to formally verify that the widely used #encryption protocol works as intended. Their stretch goal? Do the same for “all the #software of the world.” More broadly, AI-aided…",
-   "summary": "Post reporting DeepMind researchers used an AI tool to formally verify that the Signal protocol works as intended.",
+   "published": "2026-11-11T00:20:46Z",
+   "fetched": "2026-12-05T00:39:39Z",
+   "source_text": "A JavaScript JIT engine verified down to the machine code (GitHub repository, created 11 Nov 2026).",
+   "summary": "A GitHub repository for SafeJIT, a JavaScript JIT engine said to be verified down to the machine code, created in November 2026.",
    "score": 4,
    "relevant": true
   }
