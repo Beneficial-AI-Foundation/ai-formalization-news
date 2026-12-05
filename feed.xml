@@ -3,12 +3,432 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-04T18:24:14Z</updated>
+ <updated>2026-12-05T02:25:05Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2026</id>
+  <title>google-deepmind/formal-papers-2026</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2026" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2026, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2014</id>
+  <title>google-deepmind/formal-papers-2014</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2014" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2014, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2013</id>
+  <title>google-deepmind/formal-papers-2013</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2013" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2013, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1500s</id>
+  <title>google-deepmind/formal-papers-1500s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1500s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1500s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-pre1500</id>
+  <title>google-deepmind/formal-papers-pre1500</title>
+  <link href="https://github.com/google-deepmind/formal-papers-pre1500" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-pre1500, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2008</id>
+  <title>google-deepmind/formal-papers-2008</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2008" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2008, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1970s</id>
+  <title>google-deepmind/formal-papers-1970s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1970s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1970s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2017</id>
+  <title>google-deepmind/formal-papers-2017</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2017" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2017, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2009</id>
+  <title>google-deepmind/formal-papers-2009</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2009" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from 2009, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2010</id>
+  <title>google-deepmind/formal-papers-2010</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2010" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2010, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2023</id>
+  <title>google-deepmind/formal-papers-2023</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2023" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2023, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2015</id>
+  <title>google-deepmind/formal-papers-2015</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2015" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from 2015, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1920s</id>
+  <title>google-deepmind/formal-papers-1920s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1920s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1920s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2025</id>
+  <title>google-deepmind/formal-papers-2025</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2025" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2025, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2007</id>
+  <title>google-deepmind/formal-papers-2007</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2007" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2007, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1910s</id>
+  <title>google-deepmind/formal-papers-1910s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1910s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1910s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1930s</id>
+  <title>google-deepmind/formal-papers-1930s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1930s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1930s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2018</id>
+  <title>google-deepmind/formal-papers-2018</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2018" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2018, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2004</id>
+  <title>google-deepmind/formal-papers-2004</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2004" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2004, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2011</id>
+  <title>google-deepmind/formal-papers-2011</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2011" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2011, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2016</id>
+  <title>google-deepmind/formal-papers-2016</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2016" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from 2016, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1700s</id>
+  <title>google-deepmind/formal-papers-1700s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1700s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1700s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1600s</id>
+  <title>google-deepmind/formal-papers-1600s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1600s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1600s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2012</id>
+  <title>google-deepmind/formal-papers-2012</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2012" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2012, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2022</id>
+  <title>google-deepmind/formal-papers-2022</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2022" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from 2022, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1800s</id>
+  <title>google-deepmind/formal-papers-1800s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1800s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2005</id>
+  <title>google-deepmind/formal-papers-2005</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2005" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2021</id>
+  <title>google-deepmind/formal-papers-2021</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2021" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2021, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2019</id>
+  <title>google-deepmind/formal-papers-2019</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2019" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2019, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1900s</id>
+  <title>google-deepmind/formal-papers-1900s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1900s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from the 1900s, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1950s</id>
+  <title>google-deepmind/formal-papers-1950s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1950s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1950s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2020</id>
+  <title>google-deepmind/formal-papers-2020</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2020" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2020, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2006</id>
+  <title>google-deepmind/formal-papers-2006</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2006" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2006, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33</id>
+  <title>Add six manuscripts on exotic four-spheres and the accompanying Lean …</title>
+  <link href="https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33" rel="alternate" />
+  <published>2026-12-05T00:56:16Z</published>
+  <updated>2026-12-05T00:56:16Z</updated>
+  <author>
+   <name>dr-openai</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization. (OpenAI math (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers</id>
+  <title>google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4</title>
+  <link href="https://github.com/google-deepmind/formal-papers" rel="alternate" />
+  <published>2026-12-04T17:14:54Z</published>
+  <updated>2026-12-04T17:14:54Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510</id>
   <title>Feedback request: writing up AI-discovered results</title>
@@ -197,497 +617,5 @@
   </author>
   <category term="social" />
   <summary type="text">A Mastodon post linking to a site titled "What formal verification is in reality" and its Hacker News discussion. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05824</id>
-  <title>The Settle proof assistant: we can formalise every lecture</title>
-  <link href="https://arxiv.org/abs/2612.05824" rel="alternate" />
-  <published>2026-12-03T14:39:35Z</published>
-  <updated>2026-12-03T14:39:35Z</updated>
-  <author>
-   <name>Alexei Vernitski</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies. (arXiv math.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05755</id>
-  <title>Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics</title>
-  <link href="https://arxiv.org/abs/2612.05755" rel="alternate" />
-  <published>2026-12-03T14:06:27Z</published>
-  <updated>2026-12-03T14:06:27Z</updated>
-  <author>
-   <name>Eric McCarthy</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05754</id>
-  <title>Inductive Definitions via Inference Rules in ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05754" rel="alternate" />
-  <published>2026-12-03T14:06:07Z</published>
-  <updated>2026-12-03T14:06:07Z</updated>
-  <author>
-   <name>Alessandro Coglio</name>
-  </author>
-  <author>
-   <name>Grant Jurgensen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05753</id>
-  <title>Mechanized Verification of q-Pulse Rectifier Voltage Equations in ACL2(r): Certified Results and a Refined Roadmap</title>
-  <link href="https://arxiv.org/abs/2612.05753" rel="alternate" />
-  <published>2026-12-03T14:05:46Z</published>
-  <updated>2026-12-03T14:05:46Z</updated>
-  <author>
-   <name>Pablo Oscar Cayuela</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05752</id>
-  <title>Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model</title>
-  <link href="https://arxiv.org/abs/2612.05752" rel="alternate" />
-  <published>2026-12-03T14:05:26Z</published>
-  <updated>2026-12-03T14:05:26Z</updated>
-  <author>
-   <name>Pablo Oscar Cayuela</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05751</id>
-  <title>Erlang in ACL2: A Continuation-Passing Style Evaluator</title>
-  <link href="https://arxiv.org/abs/2612.05751" rel="alternate" />
-  <published>2026-12-03T14:05:05Z</published>
-  <updated>2026-12-03T14:05:05Z</updated>
-  <author>
-   <name>Kuter Bora</name>
-  </author>
-  <author>
-   <name>Mark R. Greenstreet</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05749</id>
-  <title>Smtlink 3: Rewrite-driven Compilation to SMT-LIB</title>
-  <link href="https://arxiv.org/abs/2612.05749" rel="alternate" />
-  <published>2026-12-03T14:04:25Z</published>
-  <updated>2026-12-03T14:04:25Z</updated>
-  <author>
-   <name>Christopher K. Chen</name>
-  </author>
-  <author>
-   <name>Mark R. Greenstreet</name>
-  </author>
-  <author>
-   <name>Margo I. Seltzer</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05748</id>
-  <title>Formalizing the Chandy-Lamport Distributed Snapshot Reordering Theorem in ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05748" rel="alternate" />
-  <published>2026-12-03T14:04:04Z</published>
-  <updated>2026-12-03T14:04:04Z</updated>
-  <author>
-   <name>Mohammad Bin Monjil</name>
-  </author>
-  <author>
-   <name>Sandip Ray</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05746</id>
-  <title>Arrayset Revisited</title>
-  <link href="https://arxiv.org/abs/2612.05746" rel="alternate" />
-  <published>2026-12-03T14:03:44Z</published>
-  <updated>2026-12-03T14:03:44Z</updated>
-  <author>
-   <name>David Hardin</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05743</id>
-  <title>Treesets: Efficient Finite Sets with Unique Representations</title>
-  <link href="https://arxiv.org/abs/2612.05743" rel="alternate" />
-  <published>2026-12-03T14:03:25Z</published>
-  <updated>2026-12-03T14:03:25Z</updated>
-  <author>
-   <name>Grant Jurgensen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05735</id>
-  <title>An Integration of Axiomatic Set Theory with ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05735" rel="alternate" />
-  <published>2026-12-03T14:02:24Z</published>
-  <updated>2026-12-03T14:02:24Z</updated>
-  <author>
-   <name>Matt Kaufmann</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05734</id>
-  <title>An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem</title>
-  <link href="https://arxiv.org/abs/2612.05734" rel="alternate" />
-  <published>2026-12-03T14:02:04Z</published>
-  <updated>2026-12-03T14:02:04Z</updated>
-  <author>
-   <name>Ruben Gamboa</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r). (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05731</id>
-  <title>A Mechanical Proof of Stirling's Approximation in ACL2(r)</title>
-  <link href="https://arxiv.org/abs/2612.05731" rel="alternate" />
-  <published>2026-12-03T14:01:43Z</published>
-  <updated>2026-12-03T14:01:43Z</updated>
-  <author>
-   <name>Ruben Gamboa</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r). (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05729</id>
-  <title>Formalizing the Connectivity Theorem for the Matrix Multiplication Flip Graph in ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05729" rel="alternate" />
-  <published>2026-12-03T14:01:03Z</published>
-  <updated>2026-12-03T14:01:03Z</updated>
-  <author>
-   <name>Quan Luu</name>
-  </author>
-  <author>
-   <name>Zeke Medley</name>
-  </author>
-  <author>
-   <name>Panagiotis Manolios</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">ACL2 formalization of a proof that the matrix multiplication flip graph over F_2 is connected. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://formalverification.fail/</id>
-  <title>What formal verification is in reality</title>
-  <link href="https://formalverification.fail/" rel="alternate" />
-  <published>2026-12-03T13:43:58Z</published>
-  <updated>2026-12-03T13:43:58Z</updated>
-  <author>
-   <name>encyclopedism</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Hacker News thread about the essay "What formal verification is in reality" at formalverification.fail, with 21 points and 10 comments. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05654</id>
-  <title>TensorLean: Formal Verification of Production GPU Kernels</title>
-  <link href="https://arxiv.org/abs/2612.05654" rel="alternate" />
-  <published>2026-12-03T13:13:12Z</published>
-  <updated>2026-12-03T13:13:12Z</updated>
-  <author>
-   <name>Wei Qiang</name>
-  </author>
-  <author>
-   <name>Ganxiang Yang</name>
-  </author>
-  <author>
-   <name>Yi Rong</name>
-  </author>
-  <author>
-   <name>Ronghui Gu</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">TensorLean formally verifies production GPU kernels by checking compiled PTX against tensor-level specifications. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214</id>
-  <title>The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117722150194856214" rel="alternate" />
-  <published>2026-12-03T11:30:57Z</published>
-  <updated>2026-12-03T11:30:57Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A video of Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117722140333851886</id>
-  <title>The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117722140333851886" rel="alternate" />
-  <published>2026-12-03T11:28:27Z</published>
-  <updated>2026-12-03T11:28:27Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05016</id>
-  <title>Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems</title>
-  <link href="https://arxiv.org/abs/2612.05016" rel="alternate" />
-  <published>2026-12-03T05:23:11Z</published>
-  <updated>2026-12-03T05:23:11Z</updated>
-  <author>
-   <name>Hiroki Fukui</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Audits four open-source dive planners against gradient factor settings, using Lean 4 proved endpoint theorems for ascent ceiling checks. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.04978</id>
-  <title>Agent Memory Scaling Laws for Verified Trainium Kernel Generation</title>
-  <link href="https://arxiv.org/abs/2612.04978" rel="alternate" />
-  <published>2026-12-03T04:48:21Z</published>
-  <updated>2026-12-03T04:48:21Z</updated>
-  <author>
-   <name>Simran Kaur</name>
-  </author>
-  <author>
-   <name>Evan Becker</name>
-  </author>
-  <author>
-   <name>Benjamin Bowman</name>
-  </author>
-  <author>
-   <name>Aditya Golatkar</name>
-  </author>
-  <author>
-   <name>Alessandro Achille</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.04726</id>
-  <title>Rely-Guarantee Verification of Queue Locks with Proof Support in Isabelle/HOL</title>
-  <link href="https://arxiv.org/abs/2612.04726" rel="alternate" />
-  <published>2026-12-02T23:01:11Z</published>
-  <updated>2026-12-02T23:01:11Z</updated>
-  <author>
-   <name>Roger C. Su</name>
-  </author>
-  <author>
-   <name>Peter Höfner</name>
-  </author>
-  <author>
-   <name>Robert J. Colvin</name>
-  </author>
-  <author>
-   <name>Scott Heiner</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Extends Isabelle/HOL's rely-guarantee library and verifies a hierarchy of queue locks, from abstract queue lock to MCS lock. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.04709</id>
-  <title>Grade Soundness from Flexibly Graded Effect Trees</title>
-  <link href="https://arxiv.org/abs/2612.04709" rel="alternate" />
-  <published>2026-12-02T22:48:36Z</published>
-  <updated>2026-12-02T22:48:36Z</updated>
-  <author>
-   <name>Zachery Casey</name>
-  </author>
-  <author>
-   <name>Shin-ya Katsumata</name>
-  </author>
-  <author>
-   <name>Marco Gaboardi</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Operational approach to proving grade soundness for graded monads in type theories, using flexibly graded effect trees. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.04693</id>
-  <title>A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes</title>
-  <link href="https://arxiv.org/abs/2612.04693" rel="alternate" />
-  <published>2026-12-02T22:21:01Z</published>
-  <updated>2026-12-02T22:21:01Z</updated>
-  <author>
-   <name>Kegan McIlwaine</name>
-  </author>
-  <author>
-   <name>James Caldwell</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">STILL, a tactic-based theorem prover for dependent session types that extracts correct-by-construction pi-calculus processes from proofs. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf</id>
-  <title>A counterexample to the invariant subspace problem on \ell^2 [pdf]</title>
-  <link href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf" rel="alternate" />
-  <published>2026-12-02T19:47:14Z</published>
-  <updated>2026-12-02T19:47:14Z</updated>
-  <author>
-   <name>MableCookie</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A paper giving a counterexample to the invariant subspace problem on the Hilbert space l^2, hosted in a formal-math repository, with a Hacker News discussion. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf</id>
-  <title>A counterexample to the invariant subspace problem [pdf]</title>
-  <link href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf" rel="alternate" />
-  <published>2026-12-02T19:42:49Z</published>
-  <updated>2026-12-02T19:42:49Z</updated>
-  <author>
-   <name>marvinborner</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A paper giving a counterexample to the invariant subspace problem, hosted in a formal-math repository, with a Hacker News discussion. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b</id>
-  <title>isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial clo…</title>
-  <link href="https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b" rel="alternate" />
-  <published>2026-12-02T18:08:15Z</published>
-  <updated>2026-12-02T18:08:15Z</updated>
-  <author>
-   <name>claude</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs. (Anthropic formal-math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2</id>
-  <title>Lean 4 v4.37.0-rc2 (pre-release)</title>
-  <link href="https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2" rel="alternate" />
-  <published>2026-12-02T16:48:34Z</published>
-  <updated>2026-12-02T16:48:34Z</updated>
-  <author>
-   <name>github-actions[bot]</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes. (Lean 4 releases)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/left-to-prove-utils-with-proofs/3280</id>
-  <title>Left To Prove - Utils with proofs</title>
-  <link href="https://discourse.rocq-prover.org/t/left-to-prove-utils-with-proofs/3280" rel="alternate" />
-  <published>2026-12-02T15:49:52Z</published>
-  <updated>2026-12-02T15:49:52Z</updated>
-  <author>
-   <name>GavinPacini</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Left to Prove is a project to reimplement small Unix utilities in WebAssembly and prove their properties using WasmCert-Rocq. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://mastodon.social/@linuxmint_hun/117717245732507609</id>
-  <title>Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre…</title>
-  <link href="https://mastodon.social/@linuxmint_hun/117717245732507609" rel="alternate" />
-  <published>2026-12-02T14:43:41Z</published>
-  <updated>2026-12-02T14:43:41Z</updated>
-  <author>
-   <name>@linuxmint_hun@mastodon.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.03923</id>
-  <title>LeanInfoTheory: A Lean 4 Library for Information Theory</title>
-  <link href="https://arxiv.org/abs/2612.03923" rel="alternate" />
-  <published>2026-12-02T14:34:20Z</published>
-  <updated>2026-12-02T14:34:20Z</updated>
-  <author>
-   <name>Serhat Emre Coban</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">LeanInfoTheory, a Lean 4 library above mathlib covering finite discrete information theory, with interfaces for distributions and semantic bridges. (arXiv cs.IT)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.03715</id>
-  <title>Density Elimination for Involutive Uninorm Logic: A Revised Proof and Lean Formalization</title>
-  <link href="https://arxiv.org/abs/2612.03715" rel="alternate" />
-  <published>2026-12-02T12:14:29Z</published>
-  <updated>2026-12-02T12:14:29Z</updated>
-  <author>
-   <name>SanMin Wang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Corrected proof of density elimination for involutive uninorm logic, with a Lean formalization and explicit separation procedure. (arXiv math.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.03645</id>
-  <title>Proceedings 20th International Workshop on the ACL2 Theorem Prover and Its Applications</title>
-  <link href="https://arxiv.org/abs/2612.03645" rel="alternate" />
-  <published>2026-12-02T11:29:04Z</published>
-  <updated>2026-12-02T11:29:04Z</updated>
-  <author>
-   <name>Alessandro Coglio</name>
-  </author>
-  <author>
-   <name>Sudarshan Srinivasan</name>
-  </author>
-  <category term="event" />
-  <summary type="text">Proceedings of the 20th ACL2 Theorem Prover Workshop, the main forum for ACL2 users to present research and applications. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259</id>
-  <title>Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117716237840549259" rel="alternate" />
-  <published>2026-12-02T10:27:22Z</published>
-  <updated>2026-12-02T10:27:22Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A paper presents formal modeling and verification of value-list B+ trees in Coq (Rocq). (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20is.20now.20on.20code.2Egolf/near/645311046</id>
-  <title>Lean is now on code.golf</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20is.20now.20on.20code.2Egolf/near/645311046" rel="alternate" />
-  <published>2026-12-02T05:41:13Z</published>
-  <updated>2026-12-02T05:41:13Z</updated>
-  <author>
-   <name>Bubbler</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Announces that Lean can be used for programming tasks on code.golf, with the current version 4.36 to be updated regularly. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.02353</id>
-  <title>Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations</title>
-  <link href="https://arxiv.org/abs/2612.02353" rel="alternate" />
-  <published>2026-12-02T05:00:00Z</published>
-  <updated>2026-12-02T05:00:00Z</updated>
-  <author>
-   <name>Weichen Winston Yin</name>
-  </author>
-  <author>
-   <name>Jacob M. Taylor</name>
-  </author>
-  <author>
-   <name>Dirk R. Englund</name>
-  </author>
-  <author>
-   <name>Frank H. L. Koppens</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a… (arXiv quant-ph)</summary>
  </entry>
 </feed>

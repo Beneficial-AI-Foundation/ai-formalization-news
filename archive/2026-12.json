@@ -3,6 +3,601 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:fe08c2ad3c66aa70",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2026",
+   "url": "https://github.com/google-deepmind/formal-papers-2026",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2026, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:fc7fbc2ef1bedc91",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2014",
+   "url": "https://github.com/google-deepmind/formal-papers-2014",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2014, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:e980708edeb4b818",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2013",
+   "url": "https://github.com/google-deepmind/formal-papers-2013",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2013, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:e879ee46e15c8be1",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1500s",
+   "url": "https://github.com/google-deepmind/formal-papers-1500s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1500s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:e5192aa5919a2a42",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-pre1500",
+   "url": "https://github.com/google-deepmind/formal-papers-pre1500",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-pre1500, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:d0cde1ae3ace6558",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2008",
+   "url": "https://github.com/google-deepmind/formal-papers-2008",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2008, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:c211eb2a485d3f22",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1970s",
+   "url": "https://github.com/google-deepmind/formal-papers-1970s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1970s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:bf2ae805ecdcfc91",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2017",
+   "url": "https://github.com/google-deepmind/formal-papers-2017",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2017, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:b45aace88d2c0ee1",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2009",
+   "url": "https://github.com/google-deepmind/formal-papers-2009",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2009, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
+   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2009, built on the shared PaperLib library.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:ad45721da93a9741",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2010",
+   "url": "https://github.com/google-deepmind/formal-papers-2010",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2010, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:93e1277c73870740",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2023",
+   "url": "https://github.com/google-deepmind/formal-papers-2023",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2023, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:916a9b8ba0a4fdfa",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2015",
+   "url": "https://github.com/google-deepmind/formal-papers-2015",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2015, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
+   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2015, built on the shared PaperLib library.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:86476d46fb5de9f2",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1920s",
+   "url": "https://github.com/google-deepmind/formal-papers-1920s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1920s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:808046984819a7dd",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2025",
+   "url": "https://github.com/google-deepmind/formal-papers-2025",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2025, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:7de4cc80382d4dc6",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2007",
+   "url": "https://github.com/google-deepmind/formal-papers-2007",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2007, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:6cbebfdcb0979f48",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1910s",
+   "url": "https://github.com/google-deepmind/formal-papers-1910s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1910s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:64dc7c6d09b39462",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1930s",
+   "url": "https://github.com/google-deepmind/formal-papers-1930s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1930s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:64d4bb8950af56b4",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2018",
+   "url": "https://github.com/google-deepmind/formal-papers-2018",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2018, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:5f1acbaa845cb4e5",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2004",
+   "url": "https://github.com/google-deepmind/formal-papers-2004",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2004, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:5bfc747a611eef32",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2011",
+   "url": "https://github.com/google-deepmind/formal-papers-2011",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2011, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:59a0103c3aa00e7f",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2016",
+   "url": "https://github.com/google-deepmind/formal-papers-2016",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2016, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
+   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2016, built on the shared PaperLib library.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:596a1aec07364b96",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1700s",
+   "url": "https://github.com/google-deepmind/formal-papers-1700s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1700s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:5754b1234fca9ff6",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1600s",
+   "url": "https://github.com/google-deepmind/formal-papers-1600s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1600s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:4b5e93cd158b3178",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2012",
+   "url": "https://github.com/google-deepmind/formal-papers-2012",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2012, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:4247f2bc0d4c7171",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2022",
+   "url": "https://github.com/google-deepmind/formal-papers-2022",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2022, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
+   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2022, built on the shared PaperLib library.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:315a383a40292cc3",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1800s",
+   "url": "https://github.com/google-deepmind/formal-papers-1800s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:30d74531e4668fb2",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2005",
+   "url": "https://github.com/google-deepmind/formal-papers-2005",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:208d7bd214198965",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2021",
+   "url": "https://github.com/google-deepmind/formal-papers-2021",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2021, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:2050ccc2ca719354",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2019",
+   "url": "https://github.com/google-deepmind/formal-papers-2019",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2019, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:16ae451174176618",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1900s",
+   "url": "https://github.com/google-deepmind/formal-papers-1900s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 1900s, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
+   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from the 1900s, built on the shared PaperLib library.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:11b10535026c9983",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1950s",
+   "url": "https://github.com/google-deepmind/formal-papers-1950s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1950s, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:0322532b44872830",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2020",
+   "url": "https://github.com/google-deepmind/formal-papers-2020",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2020, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:003bdfe2414f9bfd",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2006",
+   "url": "https://github.com/google-deepmind/formal-papers-2006",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T02:25:05Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2006, with no description provided.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:5fce9c40e814463b",
+   "type": "paper",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add six manuscripts on exotic four-spheres and the accompanying Lean …",
+   "url": "https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-05T00:56:16Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+   "summary": "Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:492dfff77440ce86",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-04T17:14:54Z",
+   "fetched": "2026-12-05T02:25:05Z",
+   "source_text": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4 (GitHub repository, created 04 Dec 2026).",
+   "summary": "Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:aa1921768805b08f",
    "type": "lean",
    "source": "Lean Zulip discussions",
