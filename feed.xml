@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-05T16:21:01Z</updated>
+ <updated>2026-12-05T23:20:52Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073</id>
+  <title>Formal Papers</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073" rel="alternate" />
+  <published>2026-12-05T22:59:01Z</published>
+  <updated>2026-12-05T22:59:01Z</updated>
+  <author>
+   <name>Edward Lockhart</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Initial release of Formal Papers, Lean 4 formalizations of over 20k permissively licensed papers, and PaperLib, a shared Lean library built on Mathlib… (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers</id>
+  <title>DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers</title>
+  <link href="https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers" rel="alternate" />
+  <published>2026-12-05T22:28:08Z</published>
+  <updated>2026-12-05T22:28:08Z</updated>
+  <author>
+   <name>317070</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://bolesblogs.com/2026/12/05/the-machine-crossed-the-critical-line</id>
   <title>The Machine Crossed the Critical Line The imitation defense failed on November 20. Levent Alpöge released a proof of the Riemann…</title>
@@ -584,38 +608,5 @@
   </author>
   <category term="lean" />
   <summary type="text">Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.06157</id>
-  <title>MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs</title>
-  <link href="https://arxiv.org/abs/2612.06157" rel="alternate" />
-  <published>2026-12-03T17:44:48Z</published>
-  <updated>2026-12-03T17:44:48Z</updated>
-  <author>
-   <name>Zhihao Tang</name>
-  </author>
-  <author>
-   <name>Chao Li</name>
-  </author>
-  <author>
-   <name>Jun Zhao</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.06123</id>
-  <title>Uniform Subexponential $\mathsf{TC}^0$-Frege Refutations of CNFs</title>
-  <link href="https://arxiv.org/abs/2612.06123" rel="alternate" />
-  <published>2026-12-03T17:30:51Z</published>
-  <updated>2026-12-03T17:30:51Z</updated>
-  <author>
-   <name>Yuya Uezato</name>
-  </author>
-  <author>
-   <name>Sho Sonoda</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result. (arXiv cs.LO)</summary>
  </entry>
 </feed>

@@ -3,6 +3,40 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:02d6fe1619a13427",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Formal Papers",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073",
+   "authors": [
+    "Edward Lockhart"
+   ],
+   "published": "2026-12-05T22:59:01Z",
+   "fetched": "2026-12-05T23:20:52Z",
+   "source_text": "We are pleased to announce the initial release of **Formal Papers** and **PaperLib** on GitHub: - **Formal Papers**: standalone Lean 4 formalizations of permissively licensed papers. The initial release is >20k papers, with more to come. - **PaperLib**: a shared Lean 4 library of reusable definitions and theorems that Formal Papers relies on, built on top of Mathlib, TauCeti, cslib and cslib-frontier. Everything is AI-generated. Expect there to be mistakes, and check carefully before relying on anything. Contributions are more than welcome: from formalizing your favourite paper, to improving…",
+   "summary": "Initial release of Formal Papers, Lean 4 formalizations of over 20k permissively licensed papers, and PaperLib, a shared Lean library built on Mathlib…",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:6c178d1d4272c9a2",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+   "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers",
+   "authors": [
+    "317070"
+   ],
+   "published": "2026-12-05T22:28:08Z",
+   "fetched": "2026-12-05T23:20:52Z",
+   "source_text": "Link: https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50778579",
+   "summary": "Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:29691fea3880e2e6",
    "type": "social",
    "source": "#formalverification on Mathstodon",
