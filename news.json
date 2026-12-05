@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-05T02:25:05Z",
+ "updated": "2026-12-05T09:20:59Z",
  "items": [
+  {
+   "id": "u:1137eeeb09e53da6",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2024",
+   "url": "https://github.com/google-deepmind/formal-papers-2024",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T09:20:59Z",
+   "fetched": "2026-12-05T09:20:59Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub repository named formal-papers-2024 from Google DeepMind, created in December 2026, is listed as a Lean project.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:fe08c2ad3c66aa70",
    "type": "lean",
@@ -5329,28 +5346,6 @@
    "source_text": "We've had extremely light weight versions of this for ages in #rocq. Some tactics (e.g. auto) are basically trying to auto-generate proofs. Actually having some sort of AI generated and simplified proof would probably be more informative than `Proof. auto. Qed.` Letting a computer check that the…",
    "summary": "Discussion of AI-generated simplified proofs compared with Rocq tactics like auto that generate proofs automatically.",
    "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.20671",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "source_id": "arxiv-api",
-   "title": "MASTA: A Feedback-Scheduled Multi-Agent System for End-to-End Tamarin Modeling and Analysis",
-   "url": "https://arxiv.org/abs/2611.20671",
-   "authors": [
-    "Yongkang Xiao",
-    "Qiyi Deng",
-    "Jing Chen",
-    "Min Shi",
-    "Ju Ma",
-    "Ruiying Du"
-   ],
-   "published": "2026-11-16T07:33:22Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Tamarin-based formal verification of security protocols requires expert-authored multiset rewriting rules and temporal-logic lemmas. Translating a natural-language protocol description into a complete formal model with an LLM is hard because syntactic, reachability, and property-level errors compound across the multi-step modeling process, and a single agent that both authors and self-evaluates cannot reliably localize them. We present MASTA, a multi-agent system that addresses these difficulties through three innovations. First, an operational--evaluative role decomposition assigns rule…",
-   "summary": "MASTA is a multi-agent system that turns natural-language protocol descriptions into complete Tamarin models for security protocol verification.",
-   "score": 3,
    "relevant": true
   }
  ]

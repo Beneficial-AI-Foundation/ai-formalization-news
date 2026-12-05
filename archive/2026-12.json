@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:1137eeeb09e53da6",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2024",
+   "url": "https://github.com/google-deepmind/formal-papers-2024",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-05T09:20:59Z",
+   "fetched": "2026-12-05T09:20:59Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "A new GitHub repository named formal-papers-2024 from Google DeepMind, created in December 2026, is listed as a Lean project.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:fe08c2ad3c66aa70",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
