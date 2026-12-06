@@ -1,7 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-04T06:31:01Z",
+ "updated": "2026-12-06T08:23:02Z",
  "items": [
+  {
+   "id": "u:dc560b621f045e7c",
+   "type": "blog",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "AI mathematics does not rely on brute force",
+   "url": "https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force",
+   "authors": [
+    "eigenBasis"
+   ],
+   "published": "2026-12-06T05:42:57Z",
+   "fetched": "2026-12-06T08:23:02Z",
+   "source_text": "Link: https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50781318",
+   "summary": "Linked essay argues that AI mathematics does not rely on brute force; the text gives no detail on formal proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
   {
    "id": "u:d6fb2ebed7d78ca7",
    "type": "social",

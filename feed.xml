@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-06T04:22:07Z</updated>
+ <updated>2026-12-06T08:23:02Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386</id>
+  <title>Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386" rel="alternate" />
+  <published>2026-12-06T08:06:08Z</published>
+  <updated>2026-12-06T08:06:08Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Google DeepMind's open collection of machine-checked formalizations of mathematics and computer science papers in Lean 4, built on PaperLib. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073</id>
   <title>Formal Papers</title>
@@ -596,17 +608,5 @@
   </author>
   <category term="social" />
   <summary type="text">A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863</id>
-  <title>Finite-time blow-up in compressible Navier–Stokes (Lean)</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863" rel="alternate" />
-  <published>2026-12-04T01:59:50Z</published>
-  <updated>2026-12-04T01:59:50Z</updated>
-  <author>
-   <name>Andrey Borovikov</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than… (Lean Zulip announcements)</summary>
  </entry>
 </feed>

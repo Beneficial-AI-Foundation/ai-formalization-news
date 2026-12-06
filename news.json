@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-06T04:22:07Z",
+ "updated": "2026-12-06T08:23:02Z",
  "items": [
+  {
+   "id": "u:6fa38b3d8bdc0d10",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-06T08:06:08Z",
+   "fetched": "2026-12-06T08:23:02Z",
+   "source_text": "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib. https://github.com/google-deepmind/formal-papers #LeanProver #LeanLang #AI4Math #AI #Math",
+   "summary": "Google DeepMind's open collection of machine-checked formalizations of mathematics and computer science papers in Lean 4, built on PaperLib.",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:02d6fe1619a13427",
    "type": "lean",
@@ -5318,23 +5335,6 @@
    "source_text": "Large language models (LLMs) are rapidly advancing mathematical discovery, moving beyond benchmark-level problem solving to tackle frontier research problems. This progress is ushering mathematics into an era of proof abundance, raising a fundamental challenge: how can we ensure the correctness of the ever-growing volume of AI-generated proofs and transform them into trustworthy, machine-verified mathematical knowledge? We introduce Turing Agent, an agent harness designed to orchestrate end-to-end formal verification of research-level mathematics. Its wo-scale architecture integrates theorem…",
    "summary": "Turing Agent orchestrates end-to-end formal verification of research-level mathematics, integrating theorem proving to check AI-generated proofs.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:385a630bf442ac11",
-   "type": "social",
-   "source": "#isabelle on Mathstodon",
-   "source_id": "mathstodon-isabelle",
-   "title": "Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250503 Blueprint, each statement with its status, the Isabelle/HOL pieces…",
-   "url": "https://mathstodon.xyz/@karlesmarin/117626936724114885",
-   "authors": [
-    "@karlesmarin@mathstodon.xyz"
-   ],
-   "published": "2026-11-16T15:56:55Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250503 Blueprint, each statement with its status, the Isabelle/HOL pieces and labs in the browser: https://karlesmarin.github.io/blueprints/robust-offset/ Companion paper, yesterday's puzzle: https://doi.org/10.5281/zenodo.24250501…",
-   "summary": "Blueprint and paper with Isabelle/HOL formal pieces for a robust offset result, with statement status tracking.",
-   "score": 3,
    "relevant": true
   }
  ]

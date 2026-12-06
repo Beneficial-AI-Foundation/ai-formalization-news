@@ -3,6 +3,41 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:6fa38b3d8bdc0d10",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-06T08:06:08Z",
+   "fetched": "2026-12-06T08:23:02Z",
+   "source_text": "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib. https://github.com/google-deepmind/formal-papers #LeanProver #LeanLang #AI4Math #AI #Math",
+   "summary": "Google DeepMind's open collection of machine-checked formalizations of mathematics and computer science papers in Lean 4, built on PaperLib.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:dc560b621f045e7c",
+   "type": "blog",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "AI mathematics does not rely on brute force",
+   "url": "https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force",
+   "authors": [
+    "eigenBasis"
+   ],
+   "published": "2026-12-06T05:42:57Z",
+   "fetched": "2026-12-06T08:23:02Z",
+   "source_text": "Link: https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50781318",
+   "summary": "Linked essay argues that AI mathematics does not rely on brute force; the text gives no detail on formal proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:02d6fe1619a13427",
    "type": "lean",
    "source": "Lean Zulip announcements",

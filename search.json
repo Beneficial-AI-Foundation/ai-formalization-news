@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:6fa38b3d8bdc0d10",
+   "social",
+   "#leanprover on Mathstodon",
+   "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386",
+   "2026-12-06T08:06:08Z",
+   "Google DeepMind's open collection of machine-checked formalizations of mathematics and computer science papers in Lean 4, built on PaperLib.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover"
+  ],
+  [
    "u:02d6fe1619a13427",
    "lean",
    "Lean Zulip announcements",
