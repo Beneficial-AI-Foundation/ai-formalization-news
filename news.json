@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06T19:20:45Z",
+ "updated": "2026-12-06T20:20:32Z",
  "items": [
   {
    "id": "u:eec62e863ace3632",
@@ -272,6 +272,23 @@
    "source_text": "Discussed on the Lean Zulip in #general: 15 messages from 9 people. Google just uploaded this: https://github.com/google-deepmind/formal-papers > PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it. Kim Morrison this could be quite the harvest for TauCeti.",
    "summary": "Google released PaperLib, a broad collection of about 24,000 math and CS papers formalized in Lean, building on Mathlib and related libraries.",
    "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:cc3d98aa244ae340",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/NewmanParity",
+   "url": "https://github.com/AxiomMath/NewmanParity",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-05T19:32:31Z",
+   "fetched": "2026-12-06T20:20:32Z",
+   "source_text": "A new Lean repository on GitHub, created 05 Dec 2026.",
+   "summary": "A new Lean repository named AxiomMath/NewmanParity was created on GitHub on 05 Dec 2026.",
+   "score": 2,
    "relevant": true
   },
   {
@@ -5289,25 +5306,6 @@
    "source_text": "Isabelle Pool Server (IPS), a verification service with a pool of warm headless Isabelle sessions behind an HTTP API, with session leasing and reclamation, memory-aware admission control, and a time budget on every call. Its verification interface spans single-step execution, block-level proof checking and whole-theory builds, with checkpoints for cheap branching and backtracking, and a build from scratch as the final arbiter. The service runs as a single container with monitoring and is accessible via a Python client, two MCP servers and a raw HTTP API. In our measurements IPS is level with…",
    "summary": "Describes Isabelle Pool Server, a pooled HTTP verification service for warm Isabelle sessions supporting proof checking, branching and multi-agent proving.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.24649",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "A Principled Approach to Concurrency, Nondeterminism, and Asynchrony in Choreographies",
-   "url": "https://arxiv.org/abs/2611.24649",
-   "authors": [
-    "Xueying Qin",
-    "Marco Peressotti",
-    "Fabrizio Montesi"
-   ],
-   "published": "2026-11-18T15:52:18Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Choreographic programming (CP) describes a distributed system as a global program and compiles it into communicating network programs via endpoint projection (EPP). Asynchrony captures the independent progress of communicating processes, while nondeterminism captures the range of behaviours that can arise from their interactions. However, the integration of both features into a theory of CP is absent. We present Nyarlathotep, the first asynchronous nondeterministic CP framework. We define its operational semantics of choreographies and networks using labelled transition systems. Besides…",
-   "summary": "Presents Nyarlathotep, an asynchronous nondeterministic choreographic programming framework with labelled transition system semantics for distributed systems.",
-   "score": 3,
    "relevant": true
   }
  ]

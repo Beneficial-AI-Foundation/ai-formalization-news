@@ -293,6 +293,23 @@
    "relevant": true
   },
   {
+   "id": "u:cc3d98aa244ae340",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/NewmanParity",
+   "url": "https://github.com/AxiomMath/NewmanParity",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-05T19:32:31Z",
+   "fetched": "2026-12-06T20:20:32Z",
+   "source_text": "A new Lean repository on GitHub, created 05 Dec 2026.",
+   "summary": "A new Lean repository named AxiomMath/NewmanParity was created on GitHub on 05 Dec 2026.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:29691fea3880e2e6",
    "type": "social",
    "source": "#formalverification on Mathstodon",

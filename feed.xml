@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-06T19:20:45Z</updated>
+ <updated>2026-12-06T20:20:32Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -200,6 +200,18 @@
   </author>
   <category term="news" />
   <summary type="text">Google released PaperLib, a broad collection of about 24,000 math and CS papers formalized in Lean, building on Mathlib and related libraries. (Lean Zulip discussions)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/AxiomMath/NewmanParity</id>
+  <title>AxiomMath/NewmanParity</title>
+  <link href="https://github.com/AxiomMath/NewmanParity" rel="alternate" />
+  <published>2026-12-05T19:32:31Z</published>
+  <updated>2026-12-05T19:32:31Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new Lean repository named AxiomMath/NewmanParity was created on GitHub on 05 Dec 2026. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
  <entry>
   <id>https://bolesblogs.com/2026/12/05/the-machine-crossed-the-critical-line</id>
@@ -596,17 +608,5 @@
   </author>
   <category term="lean" />
   <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2019, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-1900s</id>
-  <title>google-deepmind/formal-papers-1900s</title>
-  <link href="https://github.com/google-deepmind/formal-papers-1900s" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from the 1900s, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>
