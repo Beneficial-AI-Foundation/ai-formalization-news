@@ -68,6 +68,17 @@
    "lean-zulip-discussions"
   ],
   [
+   "u:2c98554e52d418e1",
+   "news",
+   "Lean Zulip discussions",
+   "PaperLib: 24000 math/CS papers formalized by Google",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.2024000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949",
+   "2026-12-05T19:44:01Z",
+   "Google released PaperLib, a broad collection of about 24,000 math and CS papers formalized in Lean, building on Mathlib and related libraries.",
+   "Roelof van Dijk",
+   "lean-zulip-discussions"
+  ],
+  [
    "u:29691fea3880e2e6",
    "social",
    "#formalverification on Mathstodon",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06T09:20:40Z",
+ "updated": "2026-12-06T10:21:29Z",
  "items": [
   {
    "id": "u:0c29e86aadf525c5",
@@ -84,6 +84,23 @@
    "fetched": "2026-12-06T04:22:07Z",
    "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. Google just uploaded this: https://github.com/google-deepmind/formal-papers > PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it. Kim Morrison this could be quite the harvest for TauCeti.",
    "summary": "Google DeepMind released PaperLib, a Lean library of about 8000 formalized math and CS papers built on Mathlib, TauCeti, cslib and cslib-frontier.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:2c98554e52d418e1",
+   "type": "news",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "PaperLib: 24000 math/CS papers formalized by Google",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.2024000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949",
+   "authors": [
+    "Roelof van Dijk"
+   ],
+   "published": "2026-12-05T19:44:01Z",
+   "fetched": "2026-12-06T10:21:29Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 15 messages from 9 people. Google just uploaded this: https://github.com/google-deepmind/formal-papers > PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it. Kim Morrison this could be quite the harvest for TauCeti.",
+   "summary": "Google released PaperLib, a broad collection of about 24,000 math and CS papers formalized in Lean, building on Mathlib and related libraries.",
    "score": 4,
    "relevant": true
   },
@@ -5297,29 +5314,6 @@
    "source_text": "The minimal model program in dimension at most four, in Lean (GitHub repository, created 16 Nov 2026).",
    "summary": "Lean formalization of the minimal model program in dimension at most four.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.21421",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "AuXSpec: Learning to Autoformalize Program Specifications via Executable Postconditions",
-   "url": "https://arxiv.org/abs/2611.21421",
-   "authors": [
-    "Haocheng Wang",
-    "Weixuan Yuan",
-    "Florian Hübler",
-    "Yinya Huang",
-    "Zhijiang Guo",
-    "Sorrachai Yingchareonthawornchai",
-    "Rasmus Kyng"
-   ],
-   "published": "2026-11-16T17:11:59Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Formal specifications define intended program behavior and underpin verification, but writing them in theorem provers such as Lean is slow and expertise-intensive, making specification a major bottleneck to scaling formally correct code. Autoformalization from natural-language problems is promising, yet training specification models requires scalable feedback on whether generated specifications capture intended behavior. Prior approaches obtain this feedback through explicit proofs or separately implemented code with formal correspondence proofs, both expensive. We introduce AuXSpec, a Lean…",
-   "summary": "AuXSpec autoformalizes program specifications in Lean using executable postconditions as scalable feedback for training specification models.",
-   "score": 3,
    "relevant": true
   }
  ]
