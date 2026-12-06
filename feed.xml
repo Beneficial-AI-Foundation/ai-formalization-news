@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-06T20:20:32Z</updated>
+ <updated>2026-12-06T23:20:33Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Resolution.20of.20Singularities/near/647558040</id>
+  <title>Resolution of Singularities</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Resolution.20of.20Singularities/near/647558040" rel="alternate" />
+  <published>2026-12-06T22:38:15Z</published>
+  <updated>2026-12-06T22:38:15Z</updated>
+  <author>
+   <name>Peter Scholze</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Announcement that a Lean proof of resolution of singularities in positive and mixed characteristic exists, with a linked project page. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://github.com/google-deepmind/formal-papers-2000</id>
   <title>google-deepmind/formal-papers-2000</title>
@@ -596,17 +608,5 @@
   </author>
   <category term="lean" />
   <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2021, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-2019</id>
-  <title>google-deepmind/formal-papers-2019</title>
-  <link href="https://github.com/google-deepmind/formal-papers-2019" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2019, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:d2daa1e8bed6df3b",
+   "news",
+   "Lean Zulip announcements",
+   "Resolution of Singularities",
+   "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Resolution.20of.20Singularities/near/647558040",
+   "2026-12-06T22:38:15Z",
+   "Announcement that a Lean proof of resolution of singularities in positive and mixed characteristic exists, with a linked project page.",
+   "Peter Scholze",
+   "lean-zulip"
+  ],
+  [
    "u:eec62e863ace3632",
    "paper",
    "New Lean repositories of AI labs (GitHub)",

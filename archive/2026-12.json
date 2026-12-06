@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:d2daa1e8bed6df3b",
+   "type": "news",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Resolution of Singularities",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Resolution.20of.20Singularities/near/647558040",
+   "authors": [
+    "Peter Scholze"
+   ],
+   "published": "2026-12-06T22:38:15Z",
+   "fetched": "2026-12-06T23:20:33Z",
+   "source_text": "There is a Lean Proof of Resolution of Singularities (in positive and mixed characteristic), see https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "summary": "Announcement that a Lean proof of resolution of singularities in positive and mixed characteristic exists, with a linked project page.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:eec62e863ace3632",
    "type": "paper",
    "source": "New Lean repositories of AI labs (GitHub)",

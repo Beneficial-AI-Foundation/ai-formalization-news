@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-06T20:20:32Z",
+ "updated": "2026-12-06T23:20:33Z",
  "items": [
+  {
+   "id": "u:d2daa1e8bed6df3b",
+   "type": "news",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Resolution of Singularities",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Resolution.20of.20Singularities/near/647558040",
+   "authors": [
+    "Peter Scholze"
+   ],
+   "published": "2026-12-06T22:38:15Z",
+   "fetched": "2026-12-06T23:20:33Z",
+   "source_text": "There is a Lean Proof of Resolution of Singularities (in positive and mixed characteristic), see https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "summary": "Announcement that a Lean proof of resolution of singularities in positive and mixed characteristic exists, with a linked project page.",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:eec62e863ace3632",
    "type": "paper",
@@ -5288,24 +5305,6 @@
    "source_text": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying…",
    "summary": "Interactive visual analytics framework for probabilistic model checking results of Population CTMCs, linking tool outputs to formal verification.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.24788",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Isabelle Pool Server: a pooled verification service for prover training and multi-agent proving",
-   "url": "https://arxiv.org/abs/2611.24788",
-   "authors": [
-    "Xuanwei Ren",
-    "Wenda Li"
-   ],
-   "published": "2026-11-18T17:35:47Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Isabelle Pool Server (IPS), a verification service with a pool of warm headless Isabelle sessions behind an HTTP API, with session leasing and reclamation, memory-aware admission control, and a time budget on every call. Its verification interface spans single-step execution, block-level proof checking and whole-theory builds, with checkpoints for cheap branching and backtracking, and a build from scratch as the final arbiter. The service runs as a single container with monitoring and is accessible via a Python client, two MCP servers and a raw HTTP API. In our measurements IPS is level with…",
-   "summary": "Describes Isabelle Pool Server, a pooled HTTP verification service for warm Isabelle sessions supporting proof checking, branching and multi-agent proving.",
-   "score": 4,
    "relevant": true
   }
  ]
