@@ -155,6 +155,23 @@
    "relevant": true
   },
   {
+   "id": "u:5eae38ca5c1ab182",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Why fake Lean4 proof if you can RCE instead?",
+   "url": "https://brightsec.com/resources/research/findings",
+   "authors": [
+    "bararchy"
+   ],
+   "published": "2026-12-05T11:46:34Z",
+   "fetched": "2026-12-06T16:20:44Z",
+   "source_text": "Link: https://brightsec.com/resources/research/findings/. Discussed on Hacker News: 5 points, 3 comments. https://news.ycombinator.com/item?id=50772544",
+   "summary": "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:c4ac0c200dd219e8",
    "type": "social",
    "source": "#formalverification on Mathstodon",

@@ -101,6 +101,17 @@
    "mathstodon-formalverification"
   ],
   [
+   "u:5eae38ca5c1ab182",
+   "news",
+   "Hacker News",
+   "Why fake Lean4 proof if you can RCE instead?",
+   "https://brightsec.com/resources/research/findings",
+   "2026-12-05T11:46:34Z",
+   "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
+   "bararchy",
+   "hackernews"
+  ],
+  [
    "u:c4ac0c200dd219e8",
    "social",
    "#formalverification on Mathstodon",

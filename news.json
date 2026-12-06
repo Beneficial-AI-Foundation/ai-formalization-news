@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06T11:20:43Z",
+ "updated": "2026-12-06T16:20:44Z",
  "items": [
   {
    "id": "u:1dad8aa48a95284c",
@@ -134,6 +134,23 @@
    "source_text": "The Machine Crossed the Critical Line The imitation defense failed on November 20. Levent Alpöge released a proof of the Riemann Hypothesis that he had developed with Claude, then formalized in the Lean proof assistant. The release contained about 17 million lines of code instead of a conventional…",
    "summary": "A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:5eae38ca5c1ab182",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Why fake Lean4 proof if you can RCE instead?",
+   "url": "https://brightsec.com/resources/research/findings",
+   "authors": [
+    "bararchy"
+   ],
+   "published": "2026-12-05T11:46:34Z",
+   "fetched": "2026-12-06T16:20:44Z",
+   "source_text": "Link: https://brightsec.com/resources/research/findings/. Discussed on Hacker News: 5 points, 3 comments. https://news.ycombinator.com/item?id=50772544",
+   "summary": "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
+   "score": 2,
    "relevant": true
   },
   {
@@ -5295,25 +5312,6 @@
    "source_text": "The classical definition of discrete-time Markov chains maps pairs of states to transition probabilities. An alternative, proposed in the context of path abstraction in probabilistic counterexample refinement, is to view them as a transition kernel on the free monoid on the state space, mapping paths directly to path probabilities. In this paper, we first extend the free monoid view and path abstraction algorithm to cumulative rewards on Markov reward models. We then use Isabelle/HOL to formalise Markov chains and reward models in this view, exploiting the discrete finite-prefix semantics to…",
    "summary": "Formalises Markov chains and reward models in Isabelle/HOL using a free monoid view for path abstraction and cumulative rewards.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.21826",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Logical Relations on Display",
-   "url": "https://arxiv.org/abs/2611.21826",
-   "authors": [
-    "Steven Schaefer",
-    "Johnson He",
-    "Max S. New"
-   ],
-   "published": "2026-11-16T19:42:30Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The metatheory of programming languages suffers from a lack of reuse. Researchers develop individual calculi and prove standard properties, but very few results are truly reused across papers. The problem is worse in proof assistants, where developments routinely duplicate code from prior work or rebuild it from scratch. Category theory provides the most promising path toward reusable programming language semantics. Universal properties capture the type connectives---products, functions, sums---together with their $β$/$η$ laws. Free categorical structures identify syntactic calculi…",
-   "summary": "Argues category theory offers reusable programming language semantics and logical relations for proof assistants, a position on metatheory reuse.",
-   "score": 2,
    "relevant": true
   }
  ]
