@@ -3,12 +3,108 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-06T17:20:34Z</updated>
+ <updated>2026-12-06T19:20:45Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2000</id>
+  <title>google-deepmind/formal-papers-2000</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2000" rel="alternate" />
+  <published>2026-12-06T19:20:45Z</published>
+  <updated>2026-12-06T19:20:45Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">New Lean repository google-deepmind/formal-papers-2000 on GitHub, created 02 Dec 2026, with no description beyond its name. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2003</id>
+  <title>google-deepmind/formal-papers-2003</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2003" rel="alternate" />
+  <published>2026-12-06T19:20:45Z</published>
+  <updated>2026-12-06T19:20:45Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">New Lean repository google-deepmind/formal-papers-2003 on GitHub, created 02 Dec 2026, with no description beyond its name. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2001</id>
+  <title>google-deepmind/formal-papers-2001</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2001" rel="alternate" />
+  <published>2026-12-06T19:20:45Z</published>
+  <updated>2026-12-06T19:20:45Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">New Lean repository google-deepmind/formal-papers-2001 on GitHub, created 02 Dec 2026, with no description beyond its name. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1960s</id>
+  <title>google-deepmind/formal-papers-1960s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1960s" rel="alternate" />
+  <published>2026-12-06T19:20:45Z</published>
+  <updated>2026-12-06T19:20:45Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">New Lean repository google-deepmind/formal-papers-1960s on GitHub, created 02 Dec 2026, with no description beyond its name. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1990s</id>
+  <title>google-deepmind/formal-papers-1990s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1990s" rel="alternate" />
+  <published>2026-12-06T19:20:45Z</published>
+  <updated>2026-12-06T19:20:45Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">New Lean repository google-deepmind/formal-papers-1990s on GitHub, created 02 Dec 2026, with no description beyond its name. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1980s</id>
+  <title>google-deepmind/formal-papers-1980s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1980s" rel="alternate" />
+  <published>2026-12-06T19:20:45Z</published>
+  <updated>2026-12-06T19:20:45Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">New Lean repository google-deepmind/formal-papers-1980s on GitHub, created 02 Dec 2026, with no description beyond its name. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2002</id>
+  <title>google-deepmind/formal-papers-2002</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2002" rel="alternate" />
+  <published>2026-12-06T19:20:45Z</published>
+  <updated>2026-12-06T19:20:45Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">New Lean repository google-deepmind/formal-papers-2002 on GitHub, created 02 Dec 2026, with no description beyond its name. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1940s</id>
+  <title>google-deepmind/formal-papers-1940s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1940s" rel="alternate" />
+  <published>2026-12-06T19:20:45Z</published>
+  <updated>2026-12-06T19:20:45Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">New Lean repository google-deepmind/formal-papers-1940s on GitHub, created 02 Dec 2026, with no description beyond its name. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://hy.tencent.ai/research/hymath?langVersion=en</id>
   <title>Tencent solves 65 unsolved math problems with open-weight models and traces</title>
@@ -512,101 +608,5 @@
   </author>
   <category term="lean" />
   <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from the 1900s, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-1950s</id>
-  <title>google-deepmind/formal-papers-1950s</title>
-  <link href="https://github.com/google-deepmind/formal-papers-1950s" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1950s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-2020</id>
-  <title>google-deepmind/formal-papers-2020</title>
-  <link href="https://github.com/google-deepmind/formal-papers-2020" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2020, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-2006</id>
-  <title>google-deepmind/formal-papers-2006</title>
-  <link href="https://github.com/google-deepmind/formal-papers-2006" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2006, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33</id>
-  <title>Add six manuscripts on exotic four-spheres and the accompanying Lean …</title>
-  <link href="https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33" rel="alternate" />
-  <published>2026-12-05T00:56:16Z</published>
-  <updated>2026-12-05T00:56:16Z</updated>
-  <author>
-   <name>dr-openai</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization. (OpenAI math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers</id>
-  <title>google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4</title>
-  <link href="https://github.com/google-deepmind/formal-papers" rel="alternate" />
-  <published>2026-12-04T17:14:54Z</published>
-  <updated>2026-12-04T17:14:54Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510</id>
-  <title>Feedback request: writing up AI-discovered results</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510" rel="alternate" />
-  <published>2026-12-04T14:42:08Z</published>
-  <updated>2026-12-04T14:42:08Z</updated>
-  <author>
-   <name>Michael Righi</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153</id>
-  <title>Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153" rel="alternate" />
-  <published>2026-12-04T11:07:15Z</published>
-  <updated>2026-12-04T11:07:15Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727601144489175</id>
-  <title>Both Doors: a course in Lean 4 for developers and for mathematicians. https://youtube.com/playlist?list=PLOe5AYv8oePg #LeanProver…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727601144489175" rel="alternate" />
-  <published>2026-12-04T10:37:12Z</published>
-  <updated>2026-12-04T10:37:12Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A video playlist course teaching Lean 4 to developers and mathematicians. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

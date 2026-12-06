@@ -1,7 +1,143 @@
 {
  "version": 1,
- "updated": "2026-12-06T17:20:34Z",
+ "updated": "2026-12-06T19:20:45Z",
  "items": [
+  {
+   "id": "u:eec62e863ace3632",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2000",
+   "url": "https://github.com/google-deepmind/formal-papers-2000",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-06T19:20:45Z",
+   "fetched": "2026-12-06T19:20:45Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "New Lean repository google-deepmind/formal-papers-2000 on GitHub, created 02 Dec 2026, with no description beyond its name.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:d707e63610a4162d",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2003",
+   "url": "https://github.com/google-deepmind/formal-papers-2003",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-06T19:20:45Z",
+   "fetched": "2026-12-06T19:20:45Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "New Lean repository google-deepmind/formal-papers-2003 on GitHub, created 02 Dec 2026, with no description beyond its name.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:c530817b6e5adc06",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2001",
+   "url": "https://github.com/google-deepmind/formal-papers-2001",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-06T19:20:45Z",
+   "fetched": "2026-12-06T19:20:45Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "New Lean repository google-deepmind/formal-papers-2001 on GitHub, created 02 Dec 2026, with no description beyond its name.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:b6164fa98363c994",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1960s",
+   "url": "https://github.com/google-deepmind/formal-papers-1960s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-06T19:20:45Z",
+   "fetched": "2026-12-06T19:20:45Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "New Lean repository google-deepmind/formal-papers-1960s on GitHub, created 02 Dec 2026, with no description beyond its name.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:aed5d2c5cd790e61",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1990s",
+   "url": "https://github.com/google-deepmind/formal-papers-1990s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-06T19:20:45Z",
+   "fetched": "2026-12-06T19:20:45Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "New Lean repository google-deepmind/formal-papers-1990s on GitHub, created 02 Dec 2026, with no description beyond its name.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:882c031a92c30720",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1980s",
+   "url": "https://github.com/google-deepmind/formal-papers-1980s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-06T19:20:45Z",
+   "fetched": "2026-12-06T19:20:45Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "New Lean repository google-deepmind/formal-papers-1980s on GitHub, created 02 Dec 2026, with no description beyond its name.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:4ea6430c9551710a",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-2002",
+   "url": "https://github.com/google-deepmind/formal-papers-2002",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-06T19:20:45Z",
+   "fetched": "2026-12-06T19:20:45Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "New Lean repository google-deepmind/formal-papers-2002 on GitHub, created 02 Dec 2026, with no description beyond its name.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:1eb182edd9e90a68",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-papers-1940s",
+   "url": "https://github.com/google-deepmind/formal-papers-1940s",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-12-06T19:20:45Z",
+   "fetched": "2026-12-06T19:20:45Z",
+   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
+   "summary": "New Lean repository google-deepmind/formal-papers-1940s on GitHub, created 02 Dec 2026, with no description beyond its name.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:f2d94beae2b6d679",
    "type": "news",
@@ -5172,145 +5308,6 @@
    "source_text": "Choreographic programming (CP) describes a distributed system as a global program and compiles it into communicating network programs via endpoint projection (EPP). Asynchrony captures the independent progress of communicating processes, while nondeterminism captures the range of behaviours that can arise from their interactions. However, the integration of both features into a theory of CP is absent. We present Nyarlathotep, the first asynchronous nondeterministic CP framework. We define its operational semantics of choreographies and networks using labelled transition systems. Besides…",
    "summary": "Presents Nyarlathotep, an asynchronous nondeterministic choreographic programming framework with labelled transition system semantics for distributed systems.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:bc0aec336467039e",
-   "type": "lean",
-   "source": "Lean 4 releases",
-   "source_id": "lean4-releases",
-   "title": "Lean 4 v4.37.0-rc1 (pre-release)",
-   "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc1",
-   "authors": [
-    "github-actions[bot]"
-   ],
-   "published": "2026-11-18T13:48:41Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "This is release candidate 1 for the v4.37.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.37.0/) for more information.",
-   "summary": "Release candidate 1 of Lean 4 v4.37.0, with a link to the release notes.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.24083",
-   "type": "paper",
-   "source": "arXiv cs.LG",
-   "source_id": "arxiv-api",
-   "title": "VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2611.24083",
-   "authors": [
-    "Paul König",
-    "Sascha Marton",
-    "Stefan Lüdtke",
-    "Christian Bartelt"
-   ],
-   "published": "2026-11-18T09:11:18Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Safe reinforcement learning (RL) aims to prevent agents from taking actions that are dangerous or destructive to their environment. This is especially important for safety-critical domains, such as robotics or autonomous driving. Formal verification can be used to prove agent safety through safety constraints. However, in practice, many policies do violate safety constraints, and thus are verified to be unsafe. Since the goal is to obtain a safe policy, we would need to retrain a new policy from scratch and then verify it again until a candidate happens to pass. Both training and…",
-   "summary": "Proposes verifiable symbolic policy adaptation for safe reinforcement learning, using formal verification to check policy safety constraints.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:6b47f3e610f3622c",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "Formalization of Lexicographic Breadth-First Search",
-   "url": "https://isa-afp.org/entries/Lexicographic_BFS.html",
-   "authors": [],
-   "published": "2026-11-18T00:00:00Z",
-   "fetched": "2026-11-26T19:20:49Z",
-   "source_text": "Formalization of Lexicographic Breadth-First Search in the AFP",
-   "summary": "Formalization of lexicographic breadth-first search entered in the Archive of Formal Proofs.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:2226859d230100de",
-   "type": "social",
-   "source": "Lean FRO on Bluesky",
-   "source_id": "lean-fro-bluesky",
-   "title": "Lean 4.36.0 is out, with 222 changes in a release focused mostly on consolidation. Much of the work went into performance, and Mathlib now…",
-   "url": "https://bsky.app/profile/lean-lang.org/post/3n2jmnojats2f",
-   "authors": [
-    "Lean FRO"
-   ],
-   "published": "2026-11-17T17:59:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Lean 4.36.0 is out, with 222 changes in a release focused mostly on consolidation. Much of the work went into performance, and Mathlib now builds roughly 12% faster than before. 🔗 Release notes: https://lean-lang.org/doc/reference/latest/releases/v4.36.0/",
-   "summary": "Lean 4.36.0 release with 222 changes focused on consolidation and performance, including a 12% faster Mathlib build.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:d0f99c471d88ac28",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Lean 4.36.0 has been released. This is mostly a consolidation release, with 222 changes, including 30 performance improvements. From the…",
-   "url": "https://functional.cafe/@leanprover/117633077616639915",
-   "authors": [
-    "@leanprover@functional.cafe"
-   ],
-   "published": "2026-11-17T17:58:38Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Lean 4.36.0 has been released. This is mostly a consolidation release, with 222 changes, including 30 performance improvements. From the highlights: • Much of the work went into performance, including keeping the type class cache between commands and removing several slowdowns that grew…",
-   "summary": "Announcement of Lean 4.36.0 with 222 changes, including 30 performance improvements.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:586bb6a14034af20",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Do you use TLA+? Whether for work, research, or just tinkering, we'd love to hear from you! The TLA+ 2026 Community Survey is open. Help…",
-   "url": "https://chaos.social/@lmstr/117633069880981216",
-   "authors": [
-    "@lmstr@chaos.social"
-   ],
-   "published": "2026-11-17T17:56:40Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Do you use TLA+? Whether for work, research, or just tinkering, we'd love to hear from you! The TLA+ 2026 Community Survey is open. Help us understand how folks use TLA+, what's working, and what could be better. #TLAPlus #FormalMethods #ModelChecking #FormalVerification #DistributedSystems…",
-   "summary": "Announcement of the TLA+ 2026 Community Survey asking about TLA+ use.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.22613",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Python Code Generation for Isabelle/HOL",
-   "url": "https://arxiv.org/abs/2611.22613",
-   "authors": [
-    "Nikolaus Huber",
-    "Roly Perera",
-    "Dominic Orchard"
-   ],
-   "published": "2026-11-17T11:29:58Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The Isabelle theorem prover provides an environment for formalising mathematics and reasoning about programs. To make verified implementations practically usable, its code generator translates functions expressed in the executable fragment of its logic into conventional programming languages. Its targets have traditionally been functional languages (Standard ML, OCaml, Haskell, and Scala), recently joined by Go. Python, which is becoming the dominant language of scientific computing, data science, and education, has remained out of reach. In this work, we close this gap with a Python backend…",
-   "summary": "Adds a Python backend to the Isabelle/HOL code generator, extending verified implementations to Python for scientific computing and education.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:e9b2b2f349e2a752",
-   "type": "news",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "Rocq-web: Rocq 9.2 and coq-lsp in the browser, with 57 packages",
-   "url": "https://discourse.rocq-prover.org/t/rocq-web-rocq-9-2-and-coq-lsp-in-the-browser-with-57-packages/3193",
-   "authors": [
-    "rboudrouss"
-   ],
-   "published": "2026-11-17T10:41:38Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "rocq.rboud.com rocq-web rocq-web is Rocq 9.2 and coq-lsp compiled to WebAssembly, running in a Web Worker fully client side. It comes with 57 packages downloaded only when a file requires them. Among them are the standard library, Mathematical Components and analysis, Iris and stdpp, Equations, MetaRocq, Hierarchy-Builder and rocq-elpi, Flocq, Coquelicot, Interval and CoRN. Their OCaml plugins work too. The editor works like RocqIDE. You can check step by step or as you type, see the goals and what each tactic changed, and use hover, completion, go to definition (into the libraries’ sources…",
-   "summary": "Rocq 9.2 and coq-lsp compiled to WebAssembly, running in the browser with 57 downloadable packages.",
-   "score": 4,
    "relevant": true
   }
  ]
