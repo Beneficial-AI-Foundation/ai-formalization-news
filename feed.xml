@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-06T16:20:44Z</updated>
+ <updated>2026-12-06T17:20:34Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://hy.tencent.ai/research/hymath?langVersion=en</id>
+  <title>Tencent solves 65 unsolved math problems with open-weight models and traces</title>
+  <link href="https://hy.tencent.ai/research/hymath?langVersion=en" rel="alternate" />
+  <published>2026-12-06T16:04:41Z</published>
+  <updated>2026-12-06T16:04:41Z</updated>
+  <author>
+   <name>iamjs</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking. (Hacker News (200+ points))</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723</id>
   <title>Formal Papers</title>
@@ -596,17 +608,5 @@
   </author>
   <category term="social" />
   <summary type="text">A video playlist course teaching Lean 4 to developers and mathematicians. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720</id>
-  <title>Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720" rel="alternate" />
-  <published>2026-12-04T10:29:11Z</published>
-  <updated>2026-12-04T10:29:11Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Joachim Breitner's blog post titled "Riemann con leche", tagged with Lean, ITP and AI for math topics. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

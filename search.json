@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:f2d94beae2b6d679",
+   "news",
+   "Hacker News (200+ points)",
+   "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "2026-12-06T16:04:41Z",
+   "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
+   "iamjs",
+   "hackernews-top"
+  ],
+  [
    "u:1dad8aa48a95284c",
    "lean",
    "Lean Zulip announcements",

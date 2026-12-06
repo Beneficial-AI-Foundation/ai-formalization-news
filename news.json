@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-06T16:20:44Z",
+ "updated": "2026-12-06T17:20:34Z",
  "items": [
+  {
+   "id": "u:f2d94beae2b6d679",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "authors": [
+    "iamjs"
+   ],
+   "published": "2026-12-06T16:04:41Z",
+   "fetched": "2026-12-06T17:20:34Z",
+   "source_text": "Link: https://hy.tencent.ai/research/hymath?langVersion=en. Discussed on Hacker News: 268 points, 45 comments. https://news.ycombinator.com/item?id=50784883",
+   "summary": "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:1dad8aa48a95284c",
    "type": "lean",
@@ -5294,24 +5311,6 @@
    "source_text": "rocq.rboud.com rocq-web rocq-web is Rocq 9.2 and coq-lsp compiled to WebAssembly, running in a Web Worker fully client side. It comes with 57 packages downloaded only when a file requires them. Among them are the standard library, Mathematical Components and analysis, Iris and stdpp, Equations, MetaRocq, Hierarchy-Builder and rocq-elpi, Flocq, Coquelicot, Interval and CoRN. Their OCaml plugins work too. The editor works like RocqIDE. You can check step by step or as you type, see the goals and what each tactic changed, and use hover, completion, go to definition (into the libraries’ sources…",
    "summary": "Rocq 9.2 and coq-lsp compiled to WebAssembly, running in the browser with 57 downloadable packages.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.22523",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Path Abstraction for Markov Reward Models: An Isabelle Formalisation in a Free Monoid View",
-   "url": "https://arxiv.org/abs/2611.22523",
-   "authors": [
-    "Arnd Hartmanns",
-    "Robert Modderman"
-   ],
-   "published": "2026-11-17T10:16:55Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The classical definition of discrete-time Markov chains maps pairs of states to transition probabilities. An alternative, proposed in the context of path abstraction in probabilistic counterexample refinement, is to view them as a transition kernel on the free monoid on the state space, mapping paths directly to path probabilities. In this paper, we first extend the free monoid view and path abstraction algorithm to cumulative rewards on Markov reward models. We then use Isabelle/HOL to formalise Markov chains and reward models in this view, exploiting the discrete finite-prefix semantics to…",
-   "summary": "Formalises Markov chains and reward models in Isabelle/HOL using a free monoid view for path abstraction and cumulative rewards.",
-   "score": 3,
    "relevant": true
   }
  ]

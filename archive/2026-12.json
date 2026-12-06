@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:f2d94beae2b6d679",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "authors": [
+    "iamjs"
+   ],
+   "published": "2026-12-06T16:04:41Z",
+   "fetched": "2026-12-06T17:20:34Z",
+   "source_text": "Link: https://hy.tencent.ai/research/hymath?langVersion=en. Discussed on Hacker News: 268 points, 45 comments. https://news.ycombinator.com/item?id=50784883",
+   "summary": "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:1dad8aa48a95284c",
    "type": "lean",
    "source": "Lean Zulip announcements",
