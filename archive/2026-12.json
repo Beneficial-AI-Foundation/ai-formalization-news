@@ -37,6 +37,23 @@
    "relevant": true
   },
   {
+   "id": "u:e3a840663350f665",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "PaperLib: 8000 math/CS papers formalized by Google",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.208000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949",
+   "authors": [
+    "Roelof van Dijk"
+   ],
+   "published": "2026-12-05T19:44:01Z",
+   "fetched": "2026-12-06T04:22:07Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. Google just uploaded this: https://github.com/google-deepmind/formal-papers > PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it. Kim Morrison this could be quite the harvest for TauCeti.",
+   "summary": "Google DeepMind released PaperLib, a Lean library of about 8000 formalized math and CS papers built on Mathlib, TauCeti, cslib and cslib-frontier.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:29691fea3880e2e6",
    "type": "social",
    "source": "#formalverification on Mathstodon",
