@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-06T08:23:02Z",
+ "updated": "2026-12-06T09:20:40Z",
  "items": [
+  {
+   "id": "u:0c29e86aadf525c5",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-06T08:30:43Z",
+   "fetched": "2026-12-06T09:20:40Z",
+   "source_text": "Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de Queiroz. https://isa-afp.org/entries/Theorema_Egregium.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:6fa38b3d8bdc0d10",
    "type": "social",
@@ -5303,38 +5320,6 @@
    "source_text": "Formal specifications define intended program behavior and underpin verification, but writing them in theorem provers such as Lean is slow and expertise-intensive, making specification a major bottleneck to scaling formally correct code. Autoformalization from natural-language problems is promising, yet training specification models requires scalable feedback on whether generated specifications capture intended behavior. Prior approaches obtain this feedback through explicit proofs or separately implemented code with formal correspondence proofs, both expensive. We introduce AuXSpec, a Lean…",
    "summary": "AuXSpec autoformalizes program specifications in Lean using executable postconditions as scalable feedback for training specification models.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.21299",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Turing Agent: Agentic Formal Verification for Mathematical Research",
-   "url": "https://arxiv.org/abs/2611.21299",
-   "authors": [
-    "Yang Chen",
-    "Qianyi Wang",
-    "Ronghui Yang",
-    "Zhanhao Li",
-    "Yu Cong",
-    "Chen Zhang",
-    "Hangfan Zhang",
-    "Shao Zhang",
-    "Shuai Li",
-    "Toru Takisaka",
-    "Chao Xu",
-    "Yi Zhou",
-    "Zhihao Tang",
-    "Xiao Wang",
-    "Bo Zhang",
-    "Shuyue Hu"
-   ],
-   "published": "2026-11-16T16:02:37Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Large language models (LLMs) are rapidly advancing mathematical discovery, moving beyond benchmark-level problem solving to tackle frontier research problems. This progress is ushering mathematics into an era of proof abundance, raising a fundamental challenge: how can we ensure the correctness of the ever-growing volume of AI-generated proofs and transform them into trustworthy, machine-verified mathematical knowledge? We introduce Turing Agent, an agent harness designed to orchestrate end-to-end formal verification of research-level mathematics. Its wo-scale architecture integrates theorem…",
-   "summary": "Turing Agent orchestrates end-to-end formal verification of research-level mathematics, integrating theorem proving to check AI-generated proofs.",
-   "score": 4,
    "relevant": true
   }
  ]

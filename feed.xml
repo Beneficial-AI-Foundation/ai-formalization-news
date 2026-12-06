@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-06T08:23:02Z</updated>
+ <updated>2026-12-06T09:20:40Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919</id>
+  <title>Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919" rel="alternate" />
+  <published>2026-12-06T08:30:43Z</published>
+  <updated>2026-12-06T08:30:43Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386</id>
   <title>Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib…</title>
@@ -596,17 +608,5 @@
   </author>
   <category term="social" />
   <summary type="text">A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294</id>
-  <title>Can I prove TV streaming app behavior in Rocq without a real device?</title>
-  <link href="https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294" rel="alternate" />
-  <published>2026-12-04T02:46:15Z</published>
-  <updated>2026-12-04T02:46:15Z</updated>
-  <author>
-   <name>michaelwilson</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property. (Rocq Discourse)</summary>
  </entry>
 </feed>

@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:0c29e86aadf525c5",
+   "social",
+   "#itp on Mathstodon",
+   "Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919",
+   "2026-12-06T08:30:43Z",
+   "An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp"
+  ],
+  [
    "u:6fa38b3d8bdc0d10",
    "social",
    "#leanprover on Mathstodon",
