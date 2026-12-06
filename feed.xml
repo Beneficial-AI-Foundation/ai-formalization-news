@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-06T10:21:29Z</updated>
+ <updated>2026-12-06T11:20:43Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723</id>
+  <title>Formal Papers</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723" rel="alternate" />
+  <published>2026-12-06T10:31:01Z</published>
+  <updated>2026-12-06T10:31:01Z</updated>
+  <author>
+   <name>Notification Bot</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip notice that a topic was moved to another forum category; no formalization content. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919</id>
   <title>Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…</title>
@@ -596,17 +608,5 @@
   </author>
   <category term="social" />
   <summary type="text">Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464</id>
-  <title>A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464" rel="alternate" />
-  <published>2026-12-04T08:15:56Z</published>
-  <updated>2026-12-04T08:15:56Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

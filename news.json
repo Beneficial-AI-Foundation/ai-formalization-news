@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-06T10:21:29Z",
+ "updated": "2026-12-06T11:20:43Z",
  "items": [
+  {
+   "id": "u:1dad8aa48a95284c",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Formal Papers",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723",
+   "authors": [
+    "Notification Bot"
+   ],
+   "published": "2026-12-06T10:31:01Z",
+   "fetched": "2026-12-06T11:20:43Z",
+   "source_text": "This topic was moved to #**AI authored projects>Formal Papers** by Michael Rothgang.",
+   "summary": "Lean Zulip notice that a topic was moved to another forum category; no formalization content.",
+   "score": 1,
+   "relevant": false
+  },
   {
    "id": "u:0c29e86aadf525c5",
    "type": "social",
@@ -5297,23 +5314,6 @@
    "source_text": "The metatheory of programming languages suffers from a lack of reuse. Researchers develop individual calculi and prove standard properties, but very few results are truly reused across papers. The problem is worse in proof assistants, where developments routinely duplicate code from prior work or rebuild it from scratch. Category theory provides the most promising path toward reusable programming language semantics. Universal properties capture the type connectives---products, functions, sums---together with their $β$/$η$ laws. Free categorical structures identify syntactic calculi…",
    "summary": "Argues category theory offers reusable programming language semantics and logical relations for proof assistants, a position on metatheory reuse.",
    "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "u:57a3597d55b9adc6",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/MMP: The minimal model program in dimension at most four, in Lean",
-   "url": "https://github.com/AxiomMath/MMP",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-16T18:42:15Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "The minimal model program in dimension at most four, in Lean (GitHub repository, created 16 Nov 2026).",
-   "summary": "Lean formalization of the minimal model program in dimension at most four.",
-   "score": 4,
    "relevant": true
   }
  ]

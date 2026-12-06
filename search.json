@@ -13,6 +13,17 @@
  ],
  "rows": [
   [
+   "u:1dad8aa48a95284c",
+   "lean",
+   "Lean Zulip announcements",
+   "Formal Papers",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723",
+   "2026-12-06T10:31:01Z",
+   "Lean Zulip notice that a topic was moved to another forum category; no formalization content.",
+   "Notification Bot",
+   "lean-zulip"
+  ],
+  [
    "u:0c29e86aadf525c5",
    "social",
    "#itp on Mathstodon",
