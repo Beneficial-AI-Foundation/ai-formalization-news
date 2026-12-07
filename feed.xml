@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-07T21:21:17Z</updated>
+ <updated>2026-12-07T23:20:15Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanPDE.3A.20PDEAtlas.2C.20SymLean.20and.20BlowupZoo/near/647931584</id>
+  <title>LeanPDE: PDEAtlas, SymLean and BlowupZoo</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanPDE.3A.20PDEAtlas.2C.20SymLean.20and.20BlowupZoo/near/647931584" rel="alternate" />
+  <published>2026-12-07T22:53:47Z</published>
+  <updated>2026-12-07T22:53:47Z</updated>
+  <author>
+   <name>Robert Joseph</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces three Lean libraries for PDEs: PDEAtlas for functional analysis following Evans, plus SymLean and BlowupZoo. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@wewaymethod/117747415115440353</id>
+  <title>Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked…</title>
+  <link href="https://mathstodon.xyz/@wewaymethod/117747415115440353" rel="alternate" />
+  <published>2026-12-07T22:36:09Z</published>
+  <updated>2026-12-07T22:36:09Z</updated>
+  <author>
+   <name>@wewaymethod@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://www.int08h.com/post/p-256-obituary</id>
   <title>P-256, Workhorse Elliptic Curve, Dies at 29</title>
@@ -687,33 +711,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://formalverification.fail/</id>
-  <title>What formal verification is in reality</title>
-  <link href="https://formalverification.fail/" rel="alternate" />
-  <published>2026-12-03T13:43:58Z</published>
-  <updated>2026-12-03T15:27:32Z</updated>
-  <author>
-   <name>encyclopedism</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Hacker News thread about the essay "What formal verification is in reality" at formalverification.fail, with 21 points and 10 comments. (Hacker News, and 1 related item)</summary>
-  <content type="text">Hacker News thread about the essay "What formal verification is in reality" at formalverification.fail, with 21 points and 10 comments. (Hacker News)
-
-Related items:
-- What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117723015961632829</content>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05824</id>
-  <title>The Settle proof assistant: we can formalise every lecture</title>
-  <link href="https://arxiv.org/abs/2612.05824" rel="alternate" />
-  <published>2026-12-03T14:39:35Z</published>
-  <updated>2026-12-03T14:39:35Z</updated>
-  <author>
-   <name>Alexei Vernitski</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies. (arXiv math.LO)</summary>
  </entry>
 </feed>

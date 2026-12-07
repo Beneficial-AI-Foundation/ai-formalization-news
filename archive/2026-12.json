@@ -3,6 +3,40 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/647931584",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "LeanPDE: PDEAtlas, SymLean and BlowupZoo",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanPDE.3A.20PDEAtlas.2C.20SymLean.20and.20BlowupZoo/near/647931584",
+   "authors": [
+    "Robert Joseph"
+   ],
+   "published": "2026-12-07T22:53:47Z",
+   "fetched": "2026-12-07T23:20:15Z",
+   "source_text": "Hi everyone! Almost two and a half years ago, I started a [thread here](https://leanprover-community.github.io/archive/stream/113488-general/topic/Formalization.20of.20PDEs.20in.20Lean.3F.html) asking about formalizing PDEs in Lean. A lot has changed since then! I'm really happy to finally share three libraries we've been working on: * [PDEAtlas](https://github.com/lean-dojo/PDEAtlas)**:** A foundational library for PDEs and functional analysis, following Lawrence Evans's textbook (with his support!) and extending beyond it, with accompanying expositions for research and teaching. *…",
+   "summary": "Announces three Lean libraries for PDEs: PDEAtlas for functional analysis following Evans, plus SymLean and BlowupZoo.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:d230deaf9d75d7c6",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked…",
+   "url": "https://mathstodon.xyz/@wewaymethod/117747415115440353",
+   "authors": [
+    "@wewaymethod@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T22:36:09Z",
+   "fetched": "2026-12-07T23:20:15Z",
+   "source_text": "Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked in Lean 4 (187 in the core model). Not peer reviewed. https://doi.org/10.5281/zenodo.24953344 #Lean4 #GameTheory #FormalVerification",
+   "summary": "Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:b1a40cbb30124a41",
    "type": "blog",
    "source": "Hacker News (200+ points)",

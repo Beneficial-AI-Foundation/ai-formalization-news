@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/647931584",
+   "lean",
+   "Lean Zulip announcements",
+   "LeanPDE: PDEAtlas, SymLean and BlowupZoo",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanPDE.3A.20PDEAtlas.2C.20SymLean.20and.20BlowupZoo/near/647931584",
+   "2026-12-07T22:53:47Z",
+   "Announces three Lean libraries for PDEs: PDEAtlas for functional analysis following Evans, plus SymLean and BlowupZoo.",
+   "Robert Joseph",
+   "lean-zulip",
+   ""
+  ],
+  [
+   "u:d230deaf9d75d7c6",
+   "social",
+   "#formalverification on Mathstodon",
+   "Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked…",
+   "https://mathstodon.xyz/@wewaymethod/117747415115440353",
+   "2026-12-07T22:36:09Z",
+   "Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed.",
+   "@wewaymethod@mathstodon.xyz",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:b1a40cbb30124a41",
    "blog",
    "Hacker News (200+ points)",

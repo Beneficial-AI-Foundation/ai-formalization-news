@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-07T21:21:17Z",
+ "updated": "2026-12-07T23:20:15Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/647931584",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "LeanPDE: PDEAtlas, SymLean and BlowupZoo",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanPDE.3A.20PDEAtlas.2C.20SymLean.20and.20BlowupZoo/near/647931584",
+   "authors": [
+    "Robert Joseph"
+   ],
+   "published": "2026-12-07T22:53:47Z",
+   "fetched": "2026-12-07T23:20:15Z",
+   "source_text": "Hi everyone! Almost two and a half years ago, I started a [thread here](https://leanprover-community.github.io/archive/stream/113488-general/topic/Formalization.20of.20PDEs.20in.20Lean.3F.html) asking about formalizing PDEs in Lean. A lot has changed since then! I'm really happy to finally share three libraries we've been working on: * [PDEAtlas](https://github.com/lean-dojo/PDEAtlas)**:** A foundational library for PDEs and functional analysis, following Lawrence Evans's textbook (with his support!) and extending beyond it, with accompanying expositions for research and teaching. *…",
+   "summary": "Announces three Lean libraries for PDEs: PDEAtlas for functional analysis following Evans, plus SymLean and BlowupZoo.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:d230deaf9d75d7c6",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked…",
+   "url": "https://mathstodon.xyz/@wewaymethod/117747415115440353",
+   "authors": [
+    "@wewaymethod@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T22:36:09Z",
+   "fetched": "2026-12-07T23:20:15Z",
+   "source_text": "Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked in Lean 4 (187 in the core model). Not peer reviewed. https://doi.org/10.5281/zenodo.24953344 #Lean4 #GameTheory #FormalVerification",
+   "summary": "Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "u:b1a40cbb30124a41",
    "type": "blog",
@@ -6289,40 +6323,6 @@
    "source_text": "Cooperation among AI agents will undermine alignment protocols when it takes the form of collusion. Under these protocols, agents often have some information about one another, and how much they have may determine whether they collude. Open-source game theory studies the extreme case, in which each program reads its opponent's source code and acts based on what it can prove about it. We develop formal foundations for this theory: we specify a concrete proof system, resolve an open problem concerning DupocBot and CupodBot through a transposition argument, and mechanize the framework in Lean…",
    "summary": "Formal foundations for open-source game theory, with a concrete proof system, a resolved open problem, and the framework mechanized in Lean.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:fd66bb890c55936e",
-   "type": "social",
-   "source": "#isabelle on Mathstodon",
-   "source_id": "mathstodon-isabelle",
-   "title": "For a recent phonon-memory processor (ETH Zurich) the bound gives 1.00–1.14 % average infidelity per write, against 1.71 % measured…",
-   "url": "https://mathstodon.xyz/@karlesmarin/117621833923812937",
-   "authors": [
-    "@karlesmarin@mathstodon.xyz"
-   ],
-   "published": "2026-11-15T18:19:12Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "For a recent phonon-memory processor (ETH Zurich) the bound gives 1.00–1.14 % average infidelity per write, against 1.71 % measured: within the model, shaping the pulse can recover only the part above the limit. Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250501 Blueprint, each…",
-   "summary": "Post on an infidelity bound for phonon-memory processors with a paper and blueprint, which may include Isabelle formal content.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.19940",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "Strong Standard Completeness of a Hypersequent Calculus for Cyclic Involutive Residuated Lattices",
-   "url": "https://arxiv.org/abs/2611.19940",
-   "authors": [
-    "SanMin Wang"
-   ],
-   "published": "2026-11-15T11:14:32Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present a hypersequent calculus $H_R$ for cyclic involutive residuated lattices and prove strong standard completeness for arbitrary theories in a fixed countable propositional language. Standard models are chains on $[0,1]$; neither commutativity nor equality of the monoid unit and the dualizing constant is assumed. The chain semantics is the class $K_R$ defined by unit cyclicity and all ordered finite-history conditions. Every countable member of $K_R$ embeds into a standard chain preserving the entire signature. The construction combines central-support reconstruction, gap insertion…",
-   "summary": "Hypersequent calculus for cyclic involutive residuated lattices with a strong standard completeness proof for many-valued logic.",
-   "score": 2,
    "relevant": true
   }
  ]
