@@ -224,23 +224,6 @@
    "relevant": true
   },
   {
-   "id": "u:1dad8aa48a95284c",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Formal Papers",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723",
-   "authors": [
-    "Notification Bot"
-   ],
-   "published": "2026-12-06T10:31:01Z",
-   "fetched": "2026-12-06T11:20:43Z",
-   "source_text": "This topic was moved to #**AI authored projects>Formal Papers** by Michael Rothgang.",
-   "summary": "Lean Zulip notice that a topic was moved to another forum category; no formalization content.",
-   "score": 1,
-   "relevant": false
-  },
-  {
    "id": "u:0c29e86aadf525c5",
    "type": "social",
    "source": "#itp on Mathstodon",
