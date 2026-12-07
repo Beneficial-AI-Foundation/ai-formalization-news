@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:b1a40cbb30124a41",
+   "blog",
+   "Hacker News (200+ points)",
+   "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "https://www.int08h.com/post/p-256-obituary",
+   "2026-12-07T13:02:00Z",
+   "An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked.",
+   "int08h",
+   "hackernews-top",
+   ""
+  ],
+  [
    "u:064c515d55ce89b9",
    "social",
    "#itp on Mathstodon",

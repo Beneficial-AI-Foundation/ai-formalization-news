@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-07T20:20:47Z",
+ "updated": "2026-12-07T21:21:17Z",
  "items": [
+  {
+   "id": "u:b1a40cbb30124a41",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "url": "https://www.int08h.com/post/p-256-obituary",
+   "authors": [
+    "int08h"
+   ],
+   "published": "2026-12-07T13:02:00Z",
+   "fetched": "2026-12-07T21:21:17Z",
+   "source_text": "Link: https://www.int08h.com/post/p-256-obituary/. Discussed on Hacker News: 228 points, 82 comments. https://news.ycombinator.com/item?id=50794739",
+   "summary": "An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:064c515d55ce89b9",
    "type": "social",
@@ -6306,24 +6323,6 @@
    "source_text": "We present a hypersequent calculus $H_R$ for cyclic involutive residuated lattices and prove strong standard completeness for arbitrary theories in a fixed countable propositional language. Standard models are chains on $[0,1]$; neither commutativity nor equality of the monoid unit and the dualizing constant is assumed. The chain semantics is the class $K_R$ defined by unit cyclicity and all ordered finite-history conditions. Every countable member of $K_R$ embeds into a standard chain preserving the entire signature. The construction combines central-support reconstruction, gap insertion…",
    "summary": "Hypersequent calculus for cyclic involutive residuated lattices with a strong standard completeness proof for many-valued logic.",
    "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.23319",
-   "type": "paper",
-   "source": "arXiv physics.plasm-ph",
-   "source_id": "arxiv-api",
-   "title": "Reusing formal Vlasov-Maxwell proofs to certify plasma solver outputs",
-   "url": "https://arxiv.org/abs/2611.23319",
-   "authors": [
-    "Bowen Zhu",
-    "Jian Wu"
-   ],
-   "published": "2026-11-15T08:09:09Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "AI now produces machine-checked mathematics faster than researchers can read it. Can such theorems do practical computational work? We reuse one from \\mbox{OpenAI's} Lean~4 relativistic Vlasov--Maxwell library: initial fields determine the field at an outside point until plasma signals reach it, and the energy leaving a surrounding box before they reach its faces. New Lean proofs and numerical bounds give particle-free references for particle-in-cell simulations across three tasks. Domain size follows analytically from observation time, exposing boundary and initialization errors in WarpX…",
-   "summary": "Reuses a formal Lean 4 relativistic Vlasov-Maxwell library to produce proofs and numerical bounds certifying particle-in-cell plasma simulation references.",
-   "score": 4,
    "relevant": true
   }
  ]

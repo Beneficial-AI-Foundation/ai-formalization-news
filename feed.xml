@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-07T18:24:41Z</updated>
+ <updated>2026-12-07T21:21:17Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://www.int08h.com/post/p-256-obituary</id>
+  <title>P-256, Workhorse Elliptic Curve, Dies at 29</title>
+  <link href="https://www.int08h.com/post/p-256-obituary" rel="alternate" />
+  <published>2026-12-07T13:02:00Z</published>
+  <updated>2026-12-07T13:02:00Z</updated>
+  <author>
+   <name>int08h</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked. (Hacker News (200+ points))</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.05743</id>
   <title>Treesets: Efficient Finite Sets with Unique Representations</title>
@@ -703,17 +715,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies. (arXiv math.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05755</id>
-  <title>Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics</title>
-  <link href="https://arxiv.org/abs/2612.05755" rel="alternate" />
-  <published>2026-12-03T14:06:27Z</published>
-  <updated>2026-12-03T14:06:27Z</updated>
-  <author>
-   <name>Eric McCarthy</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification. (arXiv cs.LO)</summary>
  </entry>
 </feed>

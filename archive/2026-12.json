@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:b1a40cbb30124a41",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "url": "https://www.int08h.com/post/p-256-obituary",
+   "authors": [
+    "int08h"
+   ],
+   "published": "2026-12-07T13:02:00Z",
+   "fetched": "2026-12-07T21:21:17Z",
+   "source_text": "Link: https://www.int08h.com/post/p-256-obituary/. Discussed on Hacker News: 228 points, 82 comments. https://news.ycombinator.com/item?id=50794739",
+   "summary": "An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:064c515d55ce89b9",
    "type": "social",
    "source": "#itp on Mathstodon",
