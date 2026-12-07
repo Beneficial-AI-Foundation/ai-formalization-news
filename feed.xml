@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-07T10:21:50Z</updated>
+ <updated>2026-12-07T11:21:25Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117744536959723814</id>
+  <title>Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with…</title>
+  <link href="https://mastodon.social/@h4ckernews/117744536959723814" rel="alternate" />
+  <published>2026-12-07T10:24:12Z</published>
+  <updated>2026-12-07T10:24:12Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353</id>
   <title>Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver…</title>
@@ -702,17 +714,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05735</id>
-  <title>An Integration of Axiomatic Set Theory with ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05735" rel="alternate" />
-  <published>2026-12-03T14:02:24Z</published>
-  <updated>2026-12-03T14:02:24Z</updated>
-  <author>
-   <name>Matt Kaufmann</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover. (arXiv cs.LO)</summary>
  </entry>
 </feed>

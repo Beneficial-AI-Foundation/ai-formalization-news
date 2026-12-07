@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:0927ee0d02af5b4b",
+   "social",
+   "#formalverification on Mathstodon",
+   "Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with…",
+   "https://mastodon.social/@h4ckernews/117744536959723814",
+   "2026-12-07T10:24:12Z",
+   "Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:aa7efde343f9cad0",
    "social",
    "#leanprover on Mathstodon",

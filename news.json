@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-07T10:21:50Z",
+ "updated": "2026-12-07T11:21:25Z",
  "items": [
+  {
+   "id": "u:0927ee0d02af5b4b",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with…",
+   "url": "https://mastodon.social/@h4ckernews/117744536959723814",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-07T10:24:12Z",
+   "fetched": "2026-12-07T11:21:25Z",
+   "source_text": "Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean Comments: https://news.ycombinator.com/item?id=50761432 #HackerNews #lean #formalverification #elixir #erlang #theoremproving",
+   "summary": "Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs.",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:aa7efde343f9cad0",
    "type": "social",
@@ -6234,24 +6251,6 @@
    "fetched": "2026-11-24T06:31:20Z",
    "source_text": "Published theorems from outside the classification of finite simple groups, formalized in Lean 4 on the CFSG corpus (GitHub repository, created 13 Nov 2026).",
    "summary": "Lean 4 formalization of published theorems from outside the classification of finite simple groups, built on the CFSG corpus.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.18369",
-   "type": "paper",
-   "source": "arXiv cs.DS",
-   "source_id": "arxiv-api",
-   "title": "How rigid is maximum cardinality search? Stability and locality of MCS orderings under edge updates, verified in Lean",
-   "url": "https://arxiv.org/abs/2611.18369",
-   "authors": [
-    "Md Thoriqul Islam Thonmay",
-    "Gregory Morse"
-   ],
-   "published": "2026-11-13T16:15:18Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "For which sets F of edge modifications do a graph G and the modified graph share a maximum cardinality search (MCS) ordering? We prove that they do whenever, along every proper common MCS prefix, each unchosen vertex's neighbour count in the second graph exceeds its count in the first by zero or one. In particular, inserting or deleting any matching, or flipping a single edge, preserves a common ordering, and under the same hypothesis every common MCS prefix extends to a full common ordering without backtracking. Neither part of the hypothesis can simply be dropped: inserting a triangle, a…",
-   "summary": "Proves maximum cardinality search orderings are preserved under certain edge updates, with the results verified in Lean.",
    "score": 3,
    "relevant": true
   }

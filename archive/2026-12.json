@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:0927ee0d02af5b4b",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with…",
+   "url": "https://mastodon.social/@h4ckernews/117744536959723814",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-07T10:24:12Z",
+   "fetched": "2026-12-07T11:21:25Z",
+   "source_text": "Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean Comments: https://news.ycombinator.com/item?id=50761432 #HackerNews #lean #formalverification #elixir #erlang #theoremproving",
+   "summary": "Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:aa7efde343f9cad0",
    "type": "social",
    "source": "#leanprover on Mathstodon",
