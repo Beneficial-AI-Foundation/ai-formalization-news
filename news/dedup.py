@@ -60,12 +60,37 @@ def normalize_url(url: str) -> str:
     return urlunsplit((scheme, host, path, query, fragment))
 
 
+_ZULIP_NEAR = re.compile(r"^narrow/.*/near/(?P<id>\d+)$")
+
+
+def zulip_message(url: str) -> str | None:
+    """`host/message id` of a Zulip link that points at a message ("#narrow/.../near/<id>").
+
+    The link also holds the topic's name and channel, which change when a topic is renamed
+    or moved; the message id does not."""
+    p = urlsplit(url.strip())
+    host = p.netloc.lower()
+    m = _ZULIP_NEAR.match(p.fragment) if _keep_fragment(host, p.fragment) else None
+    return f"{host}/{m.group('id')}" if m else None
+
+
+def link_id(url: str) -> str:
+    """`u:` and a hash of the normalised link: the id of most items, and of Zulip messages
+    before they were keyed by message id."""
+    return "u:" + hashlib.sha1(normalize_url(url).encode("utf-8")).hexdigest()[:16]
+
+
 def make_id(url: str) -> str:
+    """`arxiv:<id>` for arXiv papers, `zulip:<host>/<message id>` for Zulip messages, so a
+    renamed or moved topic keeps its id, otherwise `link_id(url)`."""
     norm = normalize_url(url)
     aid = arxiv_id_from_url(norm)
     if aid:
         return f"arxiv:{aid}"
-    return "u:" + hashlib.sha1(norm.encode("utf-8")).hexdigest()[:16]
+    message = zulip_message(norm)
+    if message:
+        return f"zulip:{message}"
+    return link_id(norm)
 
 
 def normalize_title(title: str) -> str:
@@ -133,6 +158,37 @@ class SeenStore:
         key = title_key(title)
         if key:
             self.titles[key] = now.strftime("%Y-%m-%d")
+
+    def has_item(self, item: dict, now: datetime) -> bool:
+        """Whether a fetched item was handled before: under its id, or under its link id,
+        which was the id of Zulip messages before they were keyed by message id. In that case
+        it is marked seen under its id too. This covers the Zulip messages that were marked
+        seen without being stored (such as a copy of a story another source had kept), which
+        add_current_ids cannot reach."""
+        if item["id"] in self.ids:
+            return True
+        old = link_id(item["url"])
+        if old != item["id"] and old in self.ids:
+            self.add(item["id"], now)
+            return True
+        return False
+
+    def add_current_ids(self, stored: list[dict], now: datetime) -> int:
+        """Mark seen the id that make_id gives each stored item today, where it differs from
+        the id the item was stored under, and return how many were added.
+
+        Stored items keep their ids when make_id's rule changes (as when Zulip messages
+        stopped being keyed by a link that holds the topic's name), so without this the next
+        fetch would add them again under their new ids, even after a rename. Only items
+        fetched in the last SEEN_ID_DAYS days count: no source returns older ones."""
+        cut = (now - timedelta(days=SEEN_ID_DAYS)).strftime("%Y-%m-%d")
+        added = 0
+        for item in stored:
+            current = make_id(item["url"])
+            if current != item["id"] and item["fetched"][:10] >= cut and current not in self.ids:
+                self.add(current, now)
+                added += 1
+        return added
 
     def hold_alt(self, rep_id: str, item: dict) -> None:
         held = self.alts.setdefault(rep_id, [])

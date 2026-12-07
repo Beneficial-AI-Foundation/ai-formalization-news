@@ -18,7 +18,7 @@
       "required": ["id", "type", "source", "source_id", "title", "url", "authors", "published", "fetched", "source_text", "summary", "score", "relevant"],
       "additionalProperties": false,
       "properties": {
-        "id": {"type": "string", "pattern": "^(arxiv|u):[A-Za-z0-9./\\-]+$"},
+        "id": {"type": "string", "pattern": "^(arxiv|zulip|u):[A-Za-z0-9./\\-]+$"},
         "type": {"enum": ["paper", "lean", "news", "event", "blog", "social"]},
         "source": {"type": "string", "minLength": 1},
         "source_id": {"type": "string", "minLength": 1},

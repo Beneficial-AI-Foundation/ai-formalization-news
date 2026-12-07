@@ -67,6 +67,9 @@ def run(
     # 2. Dedup and keyword filter. Links were normalised and ids set in the fetch stage.
     seen = SeenStore.load(data_dir / "seen.json")
     archive = Archive(data_dir)
+    renamed = seen.add_current_ids(archive.all_items(), now)
+    if renamed:
+        log(f"[dedup] {renamed} stored items have a new id; marked seen under it too")
     keywords = compile_keywords(cfg.keywords)
     retry_days = cfg.claude.retry_days
 
@@ -103,7 +106,7 @@ def run(
     for rep in reports:
         src = cfg.source(rep.id)
         for item in rep.items:
-            if seen.has_id(item["id"]) or item["id"] in batch_ids or archive.get(item["id"]):
+            if item["id"] in batch_ids or seen.has_item(item, now) or archive.get(item["id"]):
                 continue
             tkey = title_key(item["title"])
             if seen.has_title(item["title"], now):
