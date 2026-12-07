@@ -3,6 +3,125 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:064c515d55ce89b9",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Treesets: Efficient finite sets with unique representations. ~ Grant Jurgensen. https://arxiv.org/abs/2612.05743 #ACL2 #ITP",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744914342140366",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T12:00:11Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "Treesets: Efficient finite sets with unique representations. ~ Grant Jurgensen. https://arxiv.org/abs/2612.05743 #ACL2 #ITP",
+   "summary": "Arxiv paper on treesets, efficient finite sets with unique representations, tagged for the ACL2 and ITP communities.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:cb5e94286c2cb0d7",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "A formal theory of algebraic field extensions. ~ David M. Russinoff. https://arxiv.org/abs/2612.05741 #ACL2 #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744908206383287",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:58:37Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "A formal theory of algebraic field extensions. ~ David M. Russinoff. https://arxiv.org/abs/2612.05741 #ACL2 #ITP #Math",
+   "summary": "Arxiv paper by David M. Russinoff presenting a formal theory of algebraic field extensions, tagged for ACL2.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:a91bef4657838622",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "An alternative proof in ACL2(r) of Euler's solution to the Basel problem. ~ Ruben Gamboa. https://arxiv.org/abs/2612.05734 #ACL2 #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744898534147368",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:56:09Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "An alternative proof in ACL2(r) of Euler's solution to the Basel problem. ~ Ruben Gamboa. https://arxiv.org/abs/2612.05734 #ACL2 #ITP #Math",
+   "summary": "Arxiv paper by Ruben Gamboa giving an alternative ACL2(r) proof of Euler's solution to the Basel problem.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:25c42d547cc2326a",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744881212320253",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:51:45Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math",
+   "summary": "Arxiv paper by Ruben Gamboa giving a mechanical proof of Stirling's approximation in ACL2(r).",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:c5d24f0beaa215ed",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4. ~…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744856861931945",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:45:34Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4. ~ Miltiadis Karazoupis. https://www.preprints.org/frontend/manuscript/3e3466574dfc7c56d78722d1ae371dff/download_pub #LeanProver #LeanLang #ITP #Math",
+   "summary": "Preprint by Miltiadis Karazoupis on the limits of machine-certified mathematics with AI, as a constructive adversarial experiment in Lean 4.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:c6fbfaed8c303fba",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744832104916504",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:39:16Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math",
+   "summary": "Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:1c6ce5f083ab7dc7",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "An integration of axiomatic set theory with ACL2. ~ Matt Kaufmann. https://arxiv.org/abs/2612.05735 #ACL2 #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744797225440230",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:30:24Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "An integration of axiomatic set theory with ACL2. ~ Matt Kaufmann. https://arxiv.org/abs/2612.05735 #ACL2 #ITP #Math",
+   "summary": "Arxiv paper by Matt Kaufmann integrating axiomatic set theory with the ACL2 theorem prover.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:0927ee0d02af5b4b",
    "type": "social",
    "source": "#formalverification on Mathstodon",

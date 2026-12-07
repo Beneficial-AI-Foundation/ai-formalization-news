@@ -14,6 +14,90 @@
  ],
  "rows": [
   [
+   "u:064c515d55ce89b9",
+   "social",
+   "#itp on Mathstodon",
+   "Treesets: Efficient finite sets with unique representations. ~ Grant Jurgensen. https://arxiv.org/abs/2612.05743 #ACL2 #ITP",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744914342140366",
+   "2026-12-07T12:00:11Z",
+   "Arxiv paper on treesets, efficient finite sets with unique representations, tagged for the ACL2 and ITP communities.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "arxiv:2612.05743"
+  ],
+  [
+   "u:cb5e94286c2cb0d7",
+   "social",
+   "#itp on Mathstodon",
+   "A formal theory of algebraic field extensions. ~ David M. Russinoff. https://arxiv.org/abs/2612.05741 #ACL2 #ITP #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744908206383287",
+   "2026-12-07T11:58:37Z",
+   "Arxiv paper by David M. Russinoff presenting a formal theory of algebraic field extensions, tagged for ACL2.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:a91bef4657838622",
+   "social",
+   "#itp on Mathstodon",
+   "An alternative proof in ACL2(r) of Euler's solution to the Basel problem. ~ Ruben Gamboa. https://arxiv.org/abs/2612.05734 #ACL2 #ITP #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744898534147368",
+   "2026-12-07T11:56:09Z",
+   "Arxiv paper by Ruben Gamboa giving an alternative ACL2(r) proof of Euler's solution to the Basel problem.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "arxiv:2612.05734"
+  ],
+  [
+   "u:25c42d547cc2326a",
+   "social",
+   "#itp on Mathstodon",
+   "A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744881212320253",
+   "2026-12-07T11:51:45Z",
+   "Arxiv paper by Ruben Gamboa giving a mechanical proof of Stirling's approximation in ACL2(r).",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "arxiv:2612.05731"
+  ],
+  [
+   "u:c5d24f0beaa215ed",
+   "social",
+   "#leanprover on Mathstodon",
+   "The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4. ~…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744856861931945",
+   "2026-12-07T11:45:34Z",
+   "Preprint by Miltiadis Karazoupis on the limits of machine-certified mathematics with AI, as a constructive adversarial experiment in Lean 4.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:c6fbfaed8c303fba",
+   "social",
+   "#leanprover on Mathstodon",
+   "Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744832104916504",
+   "2026-12-07T11:39:16Z",
+   "Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:1c6ce5f083ab7dc7",
+   "social",
+   "#itp on Mathstodon",
+   "An integration of axiomatic set theory with ACL2. ~ Matt Kaufmann. https://arxiv.org/abs/2612.05735 #ACL2 #ITP #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744797225440230",
+   "2026-12-07T11:30:24Z",
+   "Arxiv paper by Matt Kaufmann integrating axiomatic set theory with the ACL2 theorem prover.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "arxiv:2612.05735"
+  ],
+  [
    "u:0927ee0d02af5b4b",
    "social",
    "#formalverification on Mathstodon",
@@ -1151,7 +1235,7 @@
    "Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps.",
    "Grant Jurgensen",
    "arxiv-api",
-   ""
+   "arxiv:2612.05743"
   ],
   [
    "arxiv:2612.05735",
@@ -1163,7 +1247,7 @@
    "Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover.",
    "Matt Kaufmann",
    "arxiv-api",
-   ""
+   "arxiv:2612.05735"
   ],
   [
    "arxiv:2612.05734",
@@ -1175,7 +1259,7 @@
    "Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r).",
    "Ruben Gamboa",
    "arxiv-api",
-   ""
+   "arxiv:2612.05734"
   ],
   [
    "arxiv:2612.05731",
@@ -1187,7 +1271,7 @@
    "Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r).",
    "Ruben Gamboa",
    "arxiv-api",
-   ""
+   "arxiv:2612.05731"
   ],
   [
    "arxiv:2612.05729",

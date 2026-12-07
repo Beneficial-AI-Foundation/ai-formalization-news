@@ -1,7 +1,130 @@
 {
  "version": 1,
- "updated": "2026-12-07T11:21:25Z",
+ "updated": "2026-12-07T12:28:03Z",
  "items": [
+  {
+   "id": "u:064c515d55ce89b9",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Treesets: Efficient finite sets with unique representations. ~ Grant Jurgensen. https://arxiv.org/abs/2612.05743 #ACL2 #ITP",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744914342140366",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T12:00:11Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "Treesets: Efficient finite sets with unique representations. ~ Grant Jurgensen. https://arxiv.org/abs/2612.05743 #ACL2 #ITP",
+   "summary": "Arxiv paper on treesets, efficient finite sets with unique representations, tagged for the ACL2 and ITP communities.",
+   "score": 3,
+   "relevant": true,
+   "group": "arxiv:2612.05743"
+  },
+  {
+   "id": "u:cb5e94286c2cb0d7",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "A formal theory of algebraic field extensions. ~ David M. Russinoff. https://arxiv.org/abs/2612.05741 #ACL2 #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744908206383287",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:58:37Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "A formal theory of algebraic field extensions. ~ David M. Russinoff. https://arxiv.org/abs/2612.05741 #ACL2 #ITP #Math",
+   "summary": "Arxiv paper by David M. Russinoff presenting a formal theory of algebraic field extensions, tagged for ACL2.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:a91bef4657838622",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "An alternative proof in ACL2(r) of Euler's solution to the Basel problem. ~ Ruben Gamboa. https://arxiv.org/abs/2612.05734 #ACL2 #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744898534147368",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:56:09Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "An alternative proof in ACL2(r) of Euler's solution to the Basel problem. ~ Ruben Gamboa. https://arxiv.org/abs/2612.05734 #ACL2 #ITP #Math",
+   "summary": "Arxiv paper by Ruben Gamboa giving an alternative ACL2(r) proof of Euler's solution to the Basel problem.",
+   "score": 3,
+   "relevant": true,
+   "group": "arxiv:2612.05734"
+  },
+  {
+   "id": "u:25c42d547cc2326a",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744881212320253",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:51:45Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math",
+   "summary": "Arxiv paper by Ruben Gamboa giving a mechanical proof of Stirling's approximation in ACL2(r).",
+   "score": 4,
+   "relevant": true,
+   "group": "arxiv:2612.05731"
+  },
+  {
+   "id": "u:c5d24f0beaa215ed",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4. ~…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744856861931945",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:45:34Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4. ~ Miltiadis Karazoupis. https://www.preprints.org/frontend/manuscript/3e3466574dfc7c56d78722d1ae371dff/download_pub #LeanProver #LeanLang #ITP #Math",
+   "summary": "Preprint by Miltiadis Karazoupis on the limits of machine-certified mathematics with AI, as a constructive adversarial experiment in Lean 4.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:c6fbfaed8c303fba",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744832104916504",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:39:16Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math",
+   "summary": "Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:1c6ce5f083ab7dc7",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "An integration of axiomatic set theory with ACL2. ~ Matt Kaufmann. https://arxiv.org/abs/2612.05735 #ACL2 #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744797225440230",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T11:30:24Z",
+   "fetched": "2026-12-07T12:28:03Z",
+   "source_text": "An integration of axiomatic set theory with ACL2. ~ Matt Kaufmann. https://arxiv.org/abs/2612.05735 #ACL2 #ITP #Math",
+   "summary": "Arxiv paper by Matt Kaufmann integrating axiomatic set theory with the ACL2 theorem prover.",
+   "score": 4,
+   "relevant": true,
+   "group": "arxiv:2612.05735"
+  },
   {
    "id": "u:0927ee0d02af5b4b",
    "type": "social",
@@ -1676,7 +1799,8 @@
    "source_text": "Unique representations allow ACL2 users to reason about data structures with ordinary equality rather than weaker equivalence relations. The osets library uses totally ordered lists to uniquely model finite sets, but this representation results in linear time for core primitives like membership, insertion, and deletion. We present the new treeset library, an alternative representation of ordered finite sets based on hash-ordered treaps. Like osets, the data structure is purely functional with a unique representation, while achieving expected logarithmic time for the basic search and update…",
    "summary": "Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "arxiv:2612.05743"
   },
   {
    "id": "arxiv:2612.05735",
@@ -1693,7 +1817,8 @@
    "source_text": "We discuss ACL2(zfc), which integrates first-order set theory with ACL2.",
    "summary": "Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "arxiv:2612.05735"
   },
   {
    "id": "arxiv:2612.05734",
@@ -1710,7 +1835,8 @@
    "source_text": "Leonhard Euler showed in 1735 that the sum of the squares of the reciprocals of the positive integers is exactly pi^2/6. The problem was originally posed in 1650, but it eluded even the greatest mathematical minds of the time, including the Bernoullis, Leibniz, Stirling, and de Moivre. When a young Euler solved this problem, his reputation as a top mathematician was ensured. In this paper, we present a proof in ACL2(r) of this remarkable result. Rather than formalizing Euler's original proof, we use a more modern argument that is more suitable to the logic of ACL2(r). This proof is an…",
    "summary": "Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r).",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "arxiv:2612.05734"
   },
   {
    "id": "arxiv:2612.05731",
@@ -1727,7 +1853,8 @@
    "source_text": "Stirling's approximation to the factorial function is used extensively in science, appearing, for example, in thermal physics, where it is used to calculate entropy. It is also relevant to computer science, where it can be used to estimate the log of the factorial function, resulting in the familiar O(n log n) bound for sorting. This paper describes a formalization in ACL2(r) of Stirling's approximation to the factorial function and its logarithm. Following the original mathematical derivation, the proofs proceed by first showing that Stirling's formula is correct up to a constant factor…",
    "summary": "Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r).",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "arxiv:2612.05731"
   },
   {
    "id": "arxiv:2612.05729",
@@ -6199,58 +6326,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Large language models (LLMs) have proven promising for synthesising loop invariants, a long-standing obstacle to automated program verification. Yet, frontier LLMs are typically accessible only through third-party APIs, hampering reproducibility and local deployment. Small language models (SLMs) sidestep these obstacles but require task-specific fine-tuning, for which high-quality training data is needed. We present a failure-driven data curation method for fine-tuning language models to synthesise loop invariants. Inspired by mutation testing, our approach applies semantic mutation…",
    "summary": "Fine-tunes small language models to synthesise loop invariants for program verification using failure-driven data from semantic mutations.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.19505",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Formalizing $\\mathsf{einsum}$ with Named Tensor Notation",
-   "url": "https://arxiv.org/abs/2611.19505",
-   "authors": [
-    "Yafei Yang",
-    "Chung-chieh Shan"
-   ],
-   "published": "2026-11-14T16:56:19Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Einstein notation ($\\mathsf{einsum}$) is a widely adopted tensor operation that has proven useful in areas such as machine learning and quantum computing. But it had no formal semantics until recently, and its properties had no mechanized verification. We formalize the denotational semantics of a language of tensors (multi-dimensional arrays) that supports $\\mathsf{einsum}$ and repeated tensors ($\\mathsf{expand}$). With this semantics, we verify equational rewriting rules about $\\mathsf{einsum}$ and $\\mathsf{expand}$ that improve the performance of tensor computation. Whereas typical…",
-   "summary": "Formalizes the denotational semantics of einsum-style tensor operations and mechanically verifies rewriting rules that improve tensor performance.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:0f2fd79426988985",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-quantum-computation: A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables.",
-   "url": "https://github.com/google-deepmind/formal-quantum-computation",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-11-14T00:01:30Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables. (GitHub repository, created 14 Nov 2026).",
-   "summary": "DeepMind GitHub library in Lean 4 for specifying and verifying quantum programs using quantum Hoare logic.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "u:e4c2ea4b611338c3",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/CFSG-applications: Published theorems from outside the classification of finite simple groups, formalized in Lean 4 on the CFSG corpus",
-   "url": "https://github.com/AxiomMath/CFSG-applications",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-13T18:23:14Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Published theorems from outside the classification of finite simple groups, formalized in Lean 4 on the CFSG corpus (GitHub repository, created 13 Nov 2026).",
-   "summary": "Lean 4 formalization of published theorems from outside the classification of finite simple groups, built on the CFSG corpus.",
    "score": 3,
    "relevant": true
   }

@@ -3,12 +3,112 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-07T11:21:25Z</updated>
+ <updated>2026-12-07T12:28:03Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05743</id>
+  <title>Treesets: Efficient Finite Sets with Unique Representations</title>
+  <link href="https://arxiv.org/abs/2612.05743" rel="alternate" />
+  <published>2026-12-03T14:03:25Z</published>
+  <updated>2026-12-07T12:28:03Z</updated>
+  <author>
+   <name>Grant Jurgensen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps. (arXiv cs.LO, and 1 related item)</summary>
+  <content type="text">Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps. (arXiv cs.LO)
+
+Related items:
+- Treesets: Efficient finite sets with unique representations. ~ Grant Jurgensen. https://arxiv.org/abs/2612.05743 #ACL2 #ITP (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744914342140366</content>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117744908206383287</id>
+  <title>A formal theory of algebraic field extensions. ~ David M. Russinoff. https://arxiv.org/abs/2612.05741 #ACL2 #ITP #Math</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744908206383287" rel="alternate" />
+  <published>2026-12-07T11:58:37Z</published>
+  <updated>2026-12-07T11:58:37Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Arxiv paper by David M. Russinoff presenting a formal theory of algebraic field extensions, tagged for ACL2. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05734</id>
+  <title>An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem</title>
+  <link href="https://arxiv.org/abs/2612.05734" rel="alternate" />
+  <published>2026-12-03T14:02:04Z</published>
+  <updated>2026-12-07T12:28:03Z</updated>
+  <author>
+   <name>Ruben Gamboa</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r). (arXiv cs.LO, and 1 related item)</summary>
+  <content type="text">Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r). (arXiv cs.LO)
+
+Related items:
+- An alternative proof in ACL2(r) of Euler's solution to the Basel problem. ~ Ruben Gamboa. https://arxiv.org/abs/2612.05734 #ACL2 #ITP #Math (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744898534147368</content>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05731</id>
+  <title>A Mechanical Proof of Stirling's Approximation in ACL2(r)</title>
+  <link href="https://arxiv.org/abs/2612.05731" rel="alternate" />
+  <published>2026-12-03T14:01:43Z</published>
+  <updated>2026-12-07T12:28:03Z</updated>
+  <author>
+   <name>Ruben Gamboa</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r). (arXiv cs.LO, and 1 related item)</summary>
+  <content type="text">Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r). (arXiv cs.LO)
+
+Related items:
+- A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744881212320253</content>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117744856861931945</id>
+  <title>The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4. ~…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744856861931945" rel="alternate" />
+  <published>2026-12-07T11:45:34Z</published>
+  <updated>2026-12-07T11:45:34Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Preprint by Miltiadis Karazoupis on the limits of machine-certified mathematics with AI, as a constructive adversarial experiment in Lean 4. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117744832104916504</id>
+  <title>Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744832104916504" rel="alternate" />
+  <published>2026-12-07T11:39:16Z</published>
+  <updated>2026-12-07T11:39:16Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.05735</id>
+  <title>An Integration of Axiomatic Set Theory with ACL2</title>
+  <link href="https://arxiv.org/abs/2612.05735" rel="alternate" />
+  <published>2026-12-03T14:02:24Z</published>
+  <updated>2026-12-07T12:28:03Z</updated>
+  <author>
+   <name>Matt Kaufmann</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover. (arXiv cs.LO, and 1 related item)</summary>
+  <content type="text">Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover. (arXiv cs.LO)
+
+Related items:
+- An integration of axiomatic set theory with ACL2. ~ Matt Kaufmann. https://arxiv.org/abs/2612.05735 #ACL2 #ITP #Math (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744797225440230</content>
+ </entry>
  <entry>
   <id>https://mastodon.social/@h4ckernews/117744536959723814</id>
   <title>Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with…</title>
@@ -618,101 +718,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05753</id>
-  <title>Mechanized Verification of q-Pulse Rectifier Voltage Equations in ACL2(r): Certified Results and a Refined Roadmap</title>
-  <link href="https://arxiv.org/abs/2612.05753" rel="alternate" />
-  <published>2026-12-03T14:05:46Z</published>
-  <updated>2026-12-03T14:05:46Z</updated>
-  <author>
-   <name>Pablo Oscar Cayuela</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05752</id>
-  <title>Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model</title>
-  <link href="https://arxiv.org/abs/2612.05752" rel="alternate" />
-  <published>2026-12-03T14:05:26Z</published>
-  <updated>2026-12-03T14:05:26Z</updated>
-  <author>
-   <name>Pablo Oscar Cayuela</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05751</id>
-  <title>Erlang in ACL2: A Continuation-Passing Style Evaluator</title>
-  <link href="https://arxiv.org/abs/2612.05751" rel="alternate" />
-  <published>2026-12-03T14:05:05Z</published>
-  <updated>2026-12-03T14:05:05Z</updated>
-  <author>
-   <name>Kuter Bora</name>
-  </author>
-  <author>
-   <name>Mark R. Greenstreet</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05749</id>
-  <title>Smtlink 3: Rewrite-driven Compilation to SMT-LIB</title>
-  <link href="https://arxiv.org/abs/2612.05749" rel="alternate" />
-  <published>2026-12-03T14:04:25Z</published>
-  <updated>2026-12-03T14:04:25Z</updated>
-  <author>
-   <name>Christopher K. Chen</name>
-  </author>
-  <author>
-   <name>Mark R. Greenstreet</name>
-  </author>
-  <author>
-   <name>Margo I. Seltzer</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05748</id>
-  <title>Formalizing the Chandy-Lamport Distributed Snapshot Reordering Theorem in ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05748" rel="alternate" />
-  <published>2026-12-03T14:04:04Z</published>
-  <updated>2026-12-03T14:04:04Z</updated>
-  <author>
-   <name>Mohammad Bin Monjil</name>
-  </author>
-  <author>
-   <name>Sandip Ray</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05746</id>
-  <title>Arrayset Revisited</title>
-  <link href="https://arxiv.org/abs/2612.05746" rel="alternate" />
-  <published>2026-12-03T14:03:44Z</published>
-  <updated>2026-12-03T14:03:44Z</updated>
-  <author>
-   <name>David Hardin</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05743</id>
-  <title>Treesets: Efficient Finite Sets with Unique Representations</title>
-  <link href="https://arxiv.org/abs/2612.05743" rel="alternate" />
-  <published>2026-12-03T14:03:25Z</published>
-  <updated>2026-12-03T14:03:25Z</updated>
-  <author>
-   <name>Grant Jurgensen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps. (arXiv cs.LO)</summary>
  </entry>
 </feed>
