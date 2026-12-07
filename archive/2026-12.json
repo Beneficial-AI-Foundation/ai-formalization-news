@@ -2397,6 +2397,21 @@
    "relevant": true
   },
   {
+   "id": "u:5f60d312cd535357",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Nano Refine: Lightweight Top-Down Refinement",
+   "url": "https://isa-afp.org/entries/Nano_Refine.html",
+   "authors": [],
+   "published": "2026-12-02T00:00:00Z",
+   "fetched": "2026-12-07T20:20:47Z",
+   "source_text": "Nano Refine: Lightweight Top-Down Refinement in the AFP",
+   "summary": "Archive of Formal Proofs entry for Nano Refine, a lightweight top-down refinement development in Isabelle's AFP.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:276e5717eafe2f10",
    "type": "news",
    "source": "Anthropic News",

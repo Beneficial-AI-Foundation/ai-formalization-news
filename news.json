@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T18:24:41Z",
+ "updated": "2026-12-07T20:20:47Z",
  "items": [
   {
    "id": "u:064c515d55ce89b9",
@@ -2375,6 +2375,21 @@
    "fetched": "2026-12-03T06:42:21Z",
    "source_text": "We give a new proof of strong density admissibility for the multiple-conclusion hypersequent calculus of involutive uninorm logic. The central step is a separation theorem for contraction residues. The induction uses the sum of the depths of the selected sources and the number of their active occurrences in the complete inputs. Replacing selected sources by a common lower source decreases the first coordinate even when only one selected source is replaced. Once all active lower-source occurrences have been eliminated, the surviving selected-source occurrences in each bad closed unit trace…",
    "summary": "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:5f60d312cd535357",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Nano Refine: Lightweight Top-Down Refinement",
+   "url": "https://isa-afp.org/entries/Nano_Refine.html",
+   "authors": [],
+   "published": "2026-12-02T00:00:00Z",
+   "fetched": "2026-12-07T20:20:47Z",
+   "source_text": "Nano Refine: Lightweight Top-Down Refinement in the AFP",
+   "summary": "Archive of Formal Proofs entry for Nano Refine, a lightweight top-down refinement development in Isabelle's AFP.",
    "score": 3,
    "relevant": true
   },
@@ -6309,23 +6324,6 @@
    "source_text": "AI now produces machine-checked mathematics faster than researchers can read it. Can such theorems do practical computational work? We reuse one from \\mbox{OpenAI's} Lean~4 relativistic Vlasov--Maxwell library: initial fields determine the field at an outside point until plasma signals reach it, and the energy leaving a surrounding box before they reach its faces. New Lean proofs and numerical bounds give particle-free references for particle-in-cell simulations across three tasks. Domain size follows analytically from observation time, exposing boundary and initialization errors in WarpX…",
    "summary": "Reuses a formal Lean 4 relativistic Vlasov-Maxwell library to produce proofs and numerical bounds certifying particle-in-cell plasma simulation references.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.19618",
-   "type": "paper",
-   "source": "arXiv quant-ph",
-   "source_id": "arxiv-api",
-   "title": "Latency-Preserving Rewrites and Translation Validation for Dynamic Quantum Circuits",
-   "url": "https://arxiv.org/abs/2611.19618",
-   "authors": [
-    "Rylan Malarchick"
-   ],
-   "published": "2026-11-14T20:59:56Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "A dynamic quantum circuit measures qubits during a run and chooses later operations from the outcomes. These branches make the qubits wait: the outcome must reach the classical controller, and the controller must decide. We present qlin, a compiler that reduces this waiting time. qlin moves operations out of branches without delaying the program, a property proved in Lean 4. For error-correction decoders, which branch on syndromes that are almost always zero, qlin compiles the likely syndromes into one multiway branch and keeps the original program for the rest. A cost model decides when a…",
-   "summary": "qlin is a compiler for dynamic quantum circuits that reduces latency via rewrites, with the latency-preserving property proved in Lean 4.",
-   "score": 3,
    "relevant": true
   }
  ]
