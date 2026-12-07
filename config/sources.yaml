@@ -245,7 +245,7 @@ sources:
   - id: rocq-changelog
     name: Rocq changelog
     kind: feed
-    type: news
+    type: lean
     url: https://rocq-prover.org/changelog.xml
     enabled: true
     filter: none
@@ -256,7 +256,7 @@ sources:
   - id: agda-releases
     name: Agda releases
     kind: github_releases
-    type: news
+    type: lean
     repo: agda/agda
     label: Agda
     enabled: true

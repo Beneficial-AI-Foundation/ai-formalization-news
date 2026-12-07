@@ -94,3 +94,21 @@ def test_prompt_and_schemas_know_the_new_types():
             "url": "https://example.org/", "authors": [], "published": "2026-11-23T00:00:00Z",
             "fetched": "2026-11-23T00:00:00Z", "source_text": "", "summary": None, "relevant": None, "score": None}
     Validator().check({"version": 1, "items": [item]}, "news.json")  # "event" is a valid page type
+
+
+def test_proof_assistant_type_is_stored_as_lean():
+    """Claude sees the type as "proof_assistant", defined for every proof assistant; it is
+    stored as "lean", its original name, so earlier items and #lean links keep working."""
+    from news.feed_xml import build_atom
+
+    p = claude.SYSTEM_PROMPT
+    assert '"proof_assistant": news from or about the community of a proof assistant' in p
+    assert "(Lean and Mathlib, Isabelle, Rocq, Agda, HOL or any other)" in p and '"lean"' not in p
+    assert "libraries, packages, tools and projects built for or with it" in p
+    enum = claude.JUDGEMENTS_SCHEMA["properties"]["items"]["items"]["properties"]["type"]["enum"]
+    assert "proof_assistant" in enum and "lean" not in enum
+    raw = claude.Judgement(id="x", relevant=True, type="proof_assistant", score=3, summary="s")
+    assert claude._clean(raw).type == "lean"
+    cfg = load_config()
+    assert cfg.source("rocq-changelog").type == "lean" and cfg.source("agda-releases").type == "lean"
+    assert "proof assistant updates (Lean, Isabelle, Rocq and more)" in build_atom([], cfg.site)

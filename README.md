@@ -1,6 +1,6 @@
 # AI and formalization news
 
-A static news page kept by the Beneficial AI Foundation. Every hour a GitHub Actions job collects new papers, Lean and Mathlib updates, blog posts and social posts about AI and formal verification, removes duplicates, optionally asks Claude to check relevance and write a one-sentence summary, and redeploys the page on GitHub Pages. There is no server and no database.
+A static news page kept by the Beneficial AI Foundation. Every hour a GitHub Actions job collects new papers, proof assistant updates (Lean, Isabelle, Rocq and more), blog posts and social posts about AI and formal verification, removes duplicates, optionally asks Claude to check relevance and write a one-sentence summary, and redeploys the page on GitHub Pages. There is no server and no database.
 
 - Page: <https://beneficial-ai-foundation.github.io/ai-formalization-news/>
 - Atom feed: `feed.xml` on the same site
@@ -50,6 +50,8 @@ Step by step:
 5. If an `ANTHROPIC_API_KEY` or `OPENROUTER_API_KEY` secret is set (see Claude summaries), one Claude request tags each new item as relevant or not, picks its type, scores it from 1 to 5 and writes a summary of at most 160 characters. Items judged off topic are hidden, not deleted: the page, search and the feed leave them out, and a switch below the list shows them. Items from sources marked `trusted` are never hidden. Without the key, the page shows each source's own text.
 
    Two types get special handling. Calls for papers and announcements of conferences, workshops, schools, courses and competitions are typed `event` and have their own Events button (posts from Bluesky and Mastodon stay under Social). Job and position posts, scholarships, fellowships, and grant or funding calls are typed `opportunity` and hidden from every source, trusted or not; from a `needs_claude` source they are dropped. The Lean 4 exercise series on Mathstodon ("Lean 4 challenge N", "Reto N de Lean 4") is skipped at the source by `exclude_titles`.
+
+   The Proof assistants button shows news from the community of any proof assistant (Lean and Mathlib, Isabelle, Rocq, Agda, HOL and others): releases, libraries and tools built for one, formalization projects and milestones, and community announcements. In the data and in links the type keeps its original name, `lean` (for example `#lean`); Claude answers `proof_assistant`, which the job stores as `lean`.
 6. The job writes `news.json` (newest 300 items), `hidden.json` (newest 300 hidden items), `archive/YYYY-MM.json` (every kept item, never trimmed), `search.json` (compact rows for search), `meta.json` (run time, counts, errors) and `feed.xml`, checks them against `schema/news.schema.json`, commits them to the `data` branch only if items changed, and deploys the page (trying twice more, 2 and 5 minutes later, if GitHub's deploy fails).
 
 A failing source never stops the run; its error shows in `meta.json` and on the page.
