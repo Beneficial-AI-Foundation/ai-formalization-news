@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
- <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
+ <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
  <updated>2026-12-07T02:26:41Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
@@ -164,18 +164,6 @@
   </author>
   <category term="news" />
   <summary type="text">Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723</id>
-  <title>Formal Papers</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723" rel="alternate" />
-  <published>2026-12-06T10:31:01Z</published>
-  <updated>2026-12-06T10:31:01Z</updated>
-  <author>
-   <name>Notification Bot</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip notice that a topic was moved to another forum category; no formalization content. (Lean Zulip announcements)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919</id>
@@ -608,5 +596,17 @@
   </author>
   <category term="lean" />
   <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from 2022, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-1800s</id>
+  <title>google-deepmind/formal-papers-1800s</title>
+  <link href="https://github.com/google-deepmind/formal-papers-1800s" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

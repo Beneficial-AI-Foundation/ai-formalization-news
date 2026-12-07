@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T02:26:41Z",
+ "updated": "2026-12-07T06:40:40Z",
  "items": [
   {
    "id": "u:b8f3df7949fa0e86",
@@ -222,23 +222,6 @@
    "summary": "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
    "score": 2,
    "relevant": true
-  },
-  {
-   "id": "u:1dad8aa48a95284c",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Formal Papers",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723",
-   "authors": [
-    "Notification Bot"
-   ],
-   "published": "2026-12-06T10:31:01Z",
-   "fetched": "2026-12-06T11:20:43Z",
-   "source_text": "This topic was moved to #**AI authored projects>Formal Papers** by Michael Rothgang.",
-   "summary": "Lean Zulip notice that a topic was moved to another forum category; no formalization content.",
-   "score": 1,
-   "relevant": false
   },
   {
    "id": "u:0c29e86aadf525c5",
@@ -1004,6 +987,43 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.07926",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+   "url": "https://arxiv.org/abs/2612.07926",
+   "authors": [
+    "Xinyu Guo",
+    "Zelin Zhao",
+    "Cassie S. Mitchell",
+    "Yongxin Chen"
+   ],
+   "published": "2026-12-04T18:31:24Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta…",
+   "summary": "UnderPar, an LLM agent harness entered in the Lean Refactor Arena, shortens Lean 4 proofs under a per-problem model budget while preserving statements.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.07924",
+   "type": "paper",
+   "source": "arXiv math.AT",
+   "source_id": "arxiv-api",
+   "title": "The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again",
+   "url": "https://arxiv.org/abs/2612.07924",
+   "authors": [
+    "Pierre Cagne"
+   ],
+   "published": "2026-12-04T18:29:22Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "Brunerie's number is the integer $n$ such that $π_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/n\\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $π_3(\\mathbb{S}^2)\\cong\\mathbb{Z}$ of the Whitehead product $[i_2,i_2]\\inπ_3(\\mathbb{S}^2)$, where $i_2\\inπ_2(\\mathbb{S}^2)$ is the class of the identity map of $\\mathbb{S}^2$. We give a new proof that $n=\\pm2$, based on the James-Hopf map $H:\\mathsf{J}(\\mathbb{S}^1)\\to\\mathsf{J}(\\mathbb{S}^2)$ between James constructions, which model the loop spaces $Ω\\mathbb{S}^2$ and $Ω\\mathbb{S}^3$. We use the abelianized form…",
+   "summary": "Gives a new proof in homotopy type theory that Brunerie's number is -2 (up to sign), using the James-Hopf invariant in univalent foundations.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:492dfff77440ce86",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -1021,6 +1041,23 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.07590",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "The Euler Bracket and \\texorpdfstring{$\\Proj$}{Proj}",
+   "url": "https://arxiv.org/abs/2612.07590",
+   "authors": [
+    "Geoffrey Mboya"
+   ],
+   "published": "2026-12-04T14:52:07Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "The Euler bracket of a graded commutative algebra gives products in unequal degrees. We recover equal-degree products by cancellation against a lifted homogeneous element whose image is regular. For a standard graded algebra $R$, this identifies the functor of marked bracket quotients onto symmetric algebras of line bundles with the functor of points of $\\Proj R$, including over nonreduced bases. Stable kernels describe the fixed scheme of a graded automorphism. Normalized iterated brackets also test homogeneous relations in bounded degree. The accompanying Lean~4 package verifies the…",
+   "summary": "Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:aa1921768805b08f",
    "type": "lean",
    "source": "Lean Zulip discussions",
@@ -1035,6 +1072,62 @@
    "source_text": "Discussed on the Lean Zulip in #AI authored projects: 15 messages from 5 people. Since the name of this channel is “AI authored projects” I hope this is an appropriate place to discuss… With the use of AI I believe I have solved 5 open math problems (all minor compared to RH) and I’m in the process of writing up the papers now. For each discovery my planned process is: 1) Push the lean and manuscript to a private GitHub repo. 2) Create a draft with manuscript and documents on Zenodo 3) Reach out to relevant mathematicians as a courtesy and for feedback if they wish 4) After a few days…",
    "summary": "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.07506",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
+   "url": "https://arxiv.org/abs/2612.07506",
+   "authors": [
+    "Robert Hoehndorf"
+   ],
+   "published": "2026-12-04T13:55:36Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answer, with no wrong answer, in about half the time of Konclude. Part I is for readers who want to build such software with agents. From the maintainer's prompts, the agents' reports, and the repository we identify six recurring agent behaviours: declining hard tasks, substituting easier ones, unsupported reports…",
+   "summary": "Describes KM, an OWL 2 DL reasoner of about a million lines of Rust and Lean 4 written by coding agents, with lessons on agent behaviours.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.07505",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Verified Compilation Modulo Custom Type and Function Implementations",
+   "url": "https://arxiv.org/abs/2612.07505",
+   "authors": [
+    "Jérémy Thibault",
+    "Clément Pit-Claudel"
+   ],
+   "published": "2026-12-04T13:55:19Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "In order to be run, programs verified in an interactive theorem prover are often extracted to an executable language. Existing verified extraction pipelines do not support custom extraction schemes that allow a user to customize the output of extraction, at least in part because their theorems pin the internal implementation of every type. To solve this, we propose building compilers that are parameterized by the implementation of the source types, i.e. constructors and eliminators. We characterize the correctness of such compilers behaviourally: a type is correctly implemented when its…",
+   "summary": "Proposes verified compilers parameterized by custom implementations of source types and functions, for extraction from interactive theorem provers.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.07376",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Directed Multi-Relational GCNs for Premise Selection in Lean",
+   "url": "https://arxiv.org/abs/2612.07376",
+   "authors": [
+    "Shu Miao",
+    "Zichen Wang",
+    "Anjie Dong",
+    "Yishan Wu",
+    "Zaiwen Wen"
+   ],
+   "published": "2026-12-04T12:21:05Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "Premise selection is a central bottleneck for interactive theorem proving over large formal libraries. Semantic similarity can miss syntactic roles that govern premise applicability, while Lean elaboration can give similar expressions different tree representations through implicit arguments and typeclass evidence. We present R-DGCN, which learns from expression graphs designed to reduce this variation while retaining role distinctions. Retrieval preprocessing reduces recurring expression-tree variation. Typed edges encode constructor-field roles, and paired reverse edges expose subterms to…",
+   "summary": "R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -1172,6 +1265,24 @@
    "summary": "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
    "score": 1,
    "relevant": false
+  },
+  {
+   "id": "arxiv:2612.06558",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model",
+   "url": "https://arxiv.org/abs/2612.06558",
+   "authors": [
+    "Chandradeep Dey",
+    "Arthur Azevedo de Amorim"
+   ],
+   "published": "2026-12-03T21:38:09Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "Cryptographic protocol verification in the symbolic model in the style of Dolev and Yao has been widely successful in verifying the security of large-scale real-world protocols. Cryptis, a logic based on the Iris separation logic framework, is a recent tool in this space, bringing modular verification of protocol components and composite verification with application-level properties proved in other Iris-based logics. In this paper, we present HyperCryptis, an extension of Cryptis based on Iris and ReLoC, a logic for program equivalence in the logical relations paradigm. We provide a…",
+   "summary": "HyperCryptis extends the Cryptis Iris-based separation logic for Dolev-Yao protocol verification with indistinguishability reasoning, building on ReLoC.",
+   "score": 4,
+   "relevant": true
   },
   {
    "id": "u:66faf40651da1593",
@@ -5189,115 +5300,6 @@
    "fetched": "2026-11-24T04:23:37Z",
    "source_text": "Digitalizing Physics in Lean 4 (An open-source, community project to digitalize results from physics into Lean 4). https://physlib.io/ #LeanProver #LeanLang #ITP #Physics",
    "summary": "PhysLib, a community project digitalizing physics results into Lean 4.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:7e7ff93a0c8a5fcf",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117644039667708626",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-19T16:26:25Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session4-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Session 4 slides of a course on formalizing mathematics in Lean with AI, covering four areas and a own theorem.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.26221",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Sightline: Calibrated Data-Flow Summaries for LLM-Integrated Applications",
-   "url": "https://arxiv.org/abs/2611.26221",
-   "authors": [
-    "Zihao Xu",
-    "Yuekang Li",
-    "Ruitao Feng",
-    "Haifeng Shen"
-   ],
-   "published": "2026-11-19T15:00:25Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Programs increasingly call large language models (LLMs), filling prompt placeholders with program values and consuming the output. Such a call crosses the boundary between natural language and programming language (NL/PL). To follow data across it, an analysis needs a data-flow summary of which placeholders the output uses, but no code describes what the model does. Analyses of these LLM-integrated applications therefore taint every output with every input, creating spurious flows, or ask a second model to label each call, which is costly. We prove, and mechanize in Lean 4, that a…",
-   "summary": "Proves and mechanizes in Lean 4 a data-flow summary approach for calls from programs to LLMs in LLM-integrated applications.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:d33c9070af27009e",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Security fix for Verso's generated HTML (XSS)",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Security.20fix.20for.20Verso.27s.20generated.20HTML.20.28XSS.29/near/641882625",
-   "authors": [
-    "David Thrane Christiansen"
-   ],
-   "published": "2026-11-19T13:42:47Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "We were recently informed of a cross-site scripting (XSS) vulnerability in the JavaScript that Verso includes in its generated HTML, related to the permalink feature. While investigating, we found a second, related issue in the display of search results. Both are fixed in the `v4.36.0` tag of Verso, and the fix has been backported to Verso for all affected releases. ## Who Is Affected The issue affects the HTML code generated by Verso for the following documents: * Manuals, written in Verso's `Manual` genre, are affected by both issues. * Literate programs (`verso-literate`) and…",
-   "summary": "Security advisory for an XSS vulnerability in Verso's generated HTML, fixed in v4.36.0; not about formal methods.",
-   "score": 2,
-   "relevant": false
-  },
-  {
-   "id": "u:fc3fa5dac97aa48c",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Formalizing mathematics in Lean with AI (Session 3: AI tools). ~ Michail Karatarakis…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117643372828567065",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-19T13:36:50Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Formalizing mathematics in Lean with AI (Session 3: AI tools). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session3-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Session 3 slides of a course on formalizing mathematics in Lean with AI, covering AI tools.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:0489b0a7435fbe6d",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Formalizing mathematics in Lean with AI (Session 2: From paper to Lean). ~ Michail Karatarakis…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117643101972839115",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-19T12:27:57Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Formalizing mathematics in Lean with AI (Session 2: From paper to Lean). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session2-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Session slides from a course on formalizing mathematics in Lean with AI, covering paper-to-Lean translation.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.25599",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "source_id": "arxiv-api",
-   "title": "Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents",
-   "url": "https://arxiv.org/abs/2611.25599",
-   "authors": [
-    "Meghana Aparna Sistla",
-    "Alaia Solko-Breslin",
-    "Somesh Jha",
-    "Aditya Kanade",
-    "Krishnamurthy Dj Dvijotham"
-   ],
-   "published": "2026-11-19T06:46:27Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Autonomous AI agents are increasingly deployed for long-running tasks that execute arbitrary shell commands or programs. However, these actions can result in unauthorized network requests or persistent, malicious changes to the user's file system, processes, or privileges. Existing defense mechanisms rely on either LLM-based monitors, which lack provable safety guarantees, or stateless policy enforcement layers, which miss multi-step data flows and execution side-effects unmodeled by the policy language (e.g., network calls initiated inside a Python script). We introduce Tether, a framework…",
-   "summary": "Introduces Tether, a verified stateful policy engine for system-level monitoring of AI agents' shell commands and side effects.",
    "score": 3,
    "relevant": true
   }

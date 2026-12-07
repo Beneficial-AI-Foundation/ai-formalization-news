@@ -156,17 +156,6 @@
    "hackernews-top"
   ],
   [
-   "u:1dad8aa48a95284c",
-   "lean",
-   "Lean Zulip announcements",
-   "Formal Papers",
-   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647483723",
-   "2026-12-06T10:31:01Z",
-   "Lean Zulip notice that a topic was moved to another forum category; no formalization content.",
-   "Notification Bot",
-   "lean-zulip"
-  ],
-  [
    "u:0c29e86aadf525c5",
    "social",
    "#itp on Mathstodon",
@@ -662,6 +651,28 @@
    "openai-math"
   ],
   [
+   "arxiv:2612.07926",
+   "paper",
+   "arXiv cs.AI",
+   "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+   "https://arxiv.org/abs/2612.07926",
+   "2026-12-04T18:31:24Z",
+   "UnderPar, an LLM agent harness entered in the Lean Refactor Arena, shortens Lean 4 proofs under a per-problem model budget while preserving statements.",
+   "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.07924",
+   "paper",
+   "arXiv math.AT",
+   "The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again",
+   "https://arxiv.org/abs/2612.07924",
+   "2026-12-04T18:29:22Z",
+   "Gives a new proof in homotopy type theory that Brunerie's number is -2 (up to sign), using the James-Hopf invariant in univalent foundations.",
+   "Pierre Cagne",
+   "arxiv-api"
+  ],
+  [
    "u:492dfff77440ce86",
    "lean",
    "New Lean repositories of AI labs (GitHub)",
@@ -673,6 +684,17 @@
    "lab-lean-repos"
   ],
   [
+   "arxiv:2612.07590",
+   "paper",
+   "arXiv math.LO",
+   "The Euler Bracket and \\texorpdfstring{$\\Proj$}{Proj}",
+   "https://arxiv.org/abs/2612.07590",
+   "2026-12-04T14:52:07Z",
+   "Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results.",
+   "Geoffrey Mboya",
+   "arxiv-api"
+  ],
+  [
    "u:aa1921768805b08f",
    "lean",
    "Lean Zulip discussions",
@@ -682,6 +704,39 @@
    "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
    "Michael Righi",
    "lean-zulip-discussions"
+  ],
+  [
+   "arxiv:2612.07506",
+   "paper",
+   "arXiv cs.LO",
+   "Building an OWL 2 DL reasoner with coding agents: development method and system description",
+   "https://arxiv.org/abs/2612.07506",
+   "2026-12-04T13:55:36Z",
+   "Describes KM, an OWL 2 DL reasoner of about a million lines of Rust and Lean 4 written by coding agents, with lessons on agent behaviours.",
+   "Robert Hoehndorf",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.07505",
+   "paper",
+   "arXiv cs.PL",
+   "Verified Compilation Modulo Custom Type and Function Implementations",
+   "https://arxiv.org/abs/2612.07505",
+   "2026-12-04T13:55:19Z",
+   "Proposes verified compilers parameterized by custom implementations of source types and functions, for extraction from interactive theorem provers.",
+   "Jérémy Thibault, Clément Pit-Claudel",
+   "arxiv-api"
+  ],
+  [
+   "arxiv:2612.07376",
+   "paper",
+   "arXiv cs.LO",
+   "Directed Multi-Relational GCNs for Premise Selection in Lean",
+   "https://arxiv.org/abs/2612.07376",
+   "2026-12-04T12:21:05Z",
+   "R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving.",
+   "Shu Miao, Zichen Wang, Anjie Dong, Yishan Wu, Zaiwen Wen",
+   "arxiv-api"
   ],
   [
    "u:25f57eee5f102a34",
@@ -770,6 +825,17 @@
    "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
    "Andrey Borovikov",
    "lean-zulip"
+  ],
+  [
+   "arxiv:2612.06558",
+   "paper",
+   "arXiv cs.CR",
+   "HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model",
+   "https://arxiv.org/abs/2612.06558",
+   "2026-12-03T21:38:09Z",
+   "HyperCryptis extends the Cryptis Iris-based separation logic for Dolev-Yao protocol verification with indistinguishability reasoning, building on ReLoC.",
+   "Chandradeep Dey, Arthur Azevedo de Amorim",
+   "arxiv-api"
   ],
   [
    "u:66faf40651da1593",

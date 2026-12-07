@@ -1005,6 +1005,43 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.07926",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+   "url": "https://arxiv.org/abs/2612.07926",
+   "authors": [
+    "Xinyu Guo",
+    "Zelin Zhao",
+    "Cassie S. Mitchell",
+    "Yongxin Chen"
+   ],
+   "published": "2026-12-04T18:31:24Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta…",
+   "summary": "UnderPar, an LLM agent harness entered in the Lean Refactor Arena, shortens Lean 4 proofs under a per-problem model budget while preserving statements.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.07924",
+   "type": "paper",
+   "source": "arXiv math.AT",
+   "source_id": "arxiv-api",
+   "title": "The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again",
+   "url": "https://arxiv.org/abs/2612.07924",
+   "authors": [
+    "Pierre Cagne"
+   ],
+   "published": "2026-12-04T18:29:22Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "Brunerie's number is the integer $n$ such that $π_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/n\\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $π_3(\\mathbb{S}^2)\\cong\\mathbb{Z}$ of the Whitehead product $[i_2,i_2]\\inπ_3(\\mathbb{S}^2)$, where $i_2\\inπ_2(\\mathbb{S}^2)$ is the class of the identity map of $\\mathbb{S}^2$. We give a new proof that $n=\\pm2$, based on the James-Hopf map $H:\\mathsf{J}(\\mathbb{S}^1)\\to\\mathsf{J}(\\mathbb{S}^2)$ between James constructions, which model the loop spaces $Ω\\mathbb{S}^2$ and $Ω\\mathbb{S}^3$. We use the abelianized form…",
+   "summary": "Gives a new proof in homotopy type theory that Brunerie's number is -2 (up to sign), using the James-Hopf invariant in univalent foundations.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:492dfff77440ce86",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -1022,6 +1059,23 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.07590",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "The Euler Bracket and \\texorpdfstring{$\\Proj$}{Proj}",
+   "url": "https://arxiv.org/abs/2612.07590",
+   "authors": [
+    "Geoffrey Mboya"
+   ],
+   "published": "2026-12-04T14:52:07Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "The Euler bracket of a graded commutative algebra gives products in unequal degrees. We recover equal-degree products by cancellation against a lifted homogeneous element whose image is regular. For a standard graded algebra $R$, this identifies the functor of marked bracket quotients onto symmetric algebras of line bundles with the functor of points of $\\Proj R$, including over nonreduced bases. Stable kernels describe the fixed scheme of a graded automorphism. Normalized iterated brackets also test homogeneous relations in bounded degree. The accompanying Lean~4 package verifies the…",
+   "summary": "Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:aa1921768805b08f",
    "type": "lean",
    "source": "Lean Zulip discussions",
@@ -1036,6 +1090,62 @@
    "source_text": "Discussed on the Lean Zulip in #AI authored projects: 15 messages from 5 people. Since the name of this channel is “AI authored projects” I hope this is an appropriate place to discuss… With the use of AI I believe I have solved 5 open math problems (all minor compared to RH) and I’m in the process of writing up the papers now. For each discovery my planned process is: 1) Push the lean and manuscript to a private GitHub repo. 2) Create a draft with manuscript and documents on Zenodo 3) Reach out to relevant mathematicians as a courtesy and for feedback if they wish 4) After a few days…",
    "summary": "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.07506",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
+   "url": "https://arxiv.org/abs/2612.07506",
+   "authors": [
+    "Robert Hoehndorf"
+   ],
+   "published": "2026-12-04T13:55:36Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answer, with no wrong answer, in about half the time of Konclude. Part I is for readers who want to build such software with agents. From the maintainer's prompts, the agents' reports, and the repository we identify six recurring agent behaviours: declining hard tasks, substituting easier ones, unsupported reports…",
+   "summary": "Describes KM, an OWL 2 DL reasoner of about a million lines of Rust and Lean 4 written by coding agents, with lessons on agent behaviours.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.07505",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Verified Compilation Modulo Custom Type and Function Implementations",
+   "url": "https://arxiv.org/abs/2612.07505",
+   "authors": [
+    "Jérémy Thibault",
+    "Clément Pit-Claudel"
+   ],
+   "published": "2026-12-04T13:55:19Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "In order to be run, programs verified in an interactive theorem prover are often extracted to an executable language. Existing verified extraction pipelines do not support custom extraction schemes that allow a user to customize the output of extraction, at least in part because their theorems pin the internal implementation of every type. To solve this, we propose building compilers that are parameterized by the implementation of the source types, i.e. constructors and eliminators. We characterize the correctness of such compilers behaviourally: a type is correctly implemented when its…",
+   "summary": "Proposes verified compilers parameterized by custom implementations of source types and functions, for extraction from interactive theorem provers.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.07376",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Directed Multi-Relational GCNs for Premise Selection in Lean",
+   "url": "https://arxiv.org/abs/2612.07376",
+   "authors": [
+    "Shu Miao",
+    "Zichen Wang",
+    "Anjie Dong",
+    "Yishan Wu",
+    "Zaiwen Wen"
+   ],
+   "published": "2026-12-04T12:21:05Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "Premise selection is a central bottleneck for interactive theorem proving over large formal libraries. Semantic similarity can miss syntactic roles that govern premise applicability, while Lean elaboration can give similar expressions different tree representations through implicit arguments and typeclass evidence. We present R-DGCN, which learns from expression graphs designed to reduce this variation while retaining role distinctions. Retrieval preprocessing reduces recurring expression-tree variation. Typed edges encode constructor-field roles, and paired reverse edges expose subterms to…",
+   "summary": "R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -1191,6 +1301,24 @@
    "score": 1,
    "relevant": false,
    "hidden": true
+  },
+  {
+   "id": "arxiv:2612.06558",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model",
+   "url": "https://arxiv.org/abs/2612.06558",
+   "authors": [
+    "Chandradeep Dey",
+    "Arthur Azevedo de Amorim"
+   ],
+   "published": "2026-12-03T21:38:09Z",
+   "fetched": "2026-12-07T06:40:40Z",
+   "source_text": "Cryptographic protocol verification in the symbolic model in the style of Dolev and Yao has been widely successful in verifying the security of large-scale real-world protocols. Cryptis, a logic based on the Iris separation logic framework, is a recent tool in this space, bringing modular verification of protocol components and composite verification with application-level properties proved in other Iris-based logics. In this paper, we present HyperCryptis, an extension of Cryptis based on Iris and ReLoC, a logic for program equivalence in the logical relations paradigm. We provide a…",
+   "summary": "HyperCryptis extends the Cryptis Iris-based separation logic for Dolev-Yao protocol verification with indistinguishability reasoning, building on ReLoC.",
+   "score": 4,
+   "relevant": true
   },
   {
    "id": "u:66faf40651da1593",
