@@ -51,6 +51,18 @@
     "content": "Reply 1.",
     "timestamp": 1795231620,
     "type": "stream"
+   },
+   {
+    "id": 605001,
+    "sender_id": 8202,
+    "sender_full_name": "Notification Bot",
+    "sender_email": "notification-bot@zulip.com",
+    "stream_id": 113486,
+    "display_recipient": "General announcements",
+    "subject": "Moved project",
+    "content": "This topic was moved to #**AI authored projects>Moved project** by @_**Person 6|9006**.",
+    "timestamp": 1795393020,
+    "type": "stream"
    }
   ]
  },
