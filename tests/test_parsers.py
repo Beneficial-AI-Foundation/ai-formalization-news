@@ -308,6 +308,47 @@ def test_zulip_fetch_fails_only_if_every_channel_fails(monkeypatch):
         zulip.fetch(src, FetchContext(http=http, now=NOW, keywords=KEYWORDS))
 
 
+def test_zulip_system_notices_are_not_topics(monkeypatch):
+    """When a topic moves to another channel, Notification Bot leaves "This topic was moved to
+    ..." as the only message in the old topic; it showed on the page as an announcement."""
+    from news.sources import zulip
+
+    src = CFG.source("lean-zulip")
+    content = fixture_path("lean-zulip").read_bytes()
+    assert "Moved project" not in [i["title"] for i in parse_fixture(src, content, NOW, KEYWORDS)]
+    monkeypatch.setattr(zulip, "is_system_notice", lambda m: False)  # the fixture does hold one
+    assert "Moved project" in [i["title"] for i in parse_fixture(src, content, NOW, KEYWORDS)]
+
+
+def test_zulip_system_notices_do_not_count_toward_busy_topics():
+    from news.sources import zulip
+
+    ts = int(NOW.timestamp())
+
+    def m(i, sender, name="P"):
+        return {"id": i, "subject": "Nine messages", "timestamp": ts - 3600 + i, "sender_id": sender,
+                "sender_full_name": name, "stream_id": 1, "display_recipient": "general", "content": f"m{i}"}
+
+    msgs = [m(k, k % 5) for k in range(9)] + [m(9, 8202, "Notification Bot")]
+    src = CFG.source("lean-zulip-discussions")  # 10 messages from 5 people
+    assert zulip.select(src, {"general": {"messages": msgs}}, NOW) == []
+    assert len(zulip.select(src, {"general": {"messages": msgs[:9] + [m(9, 4)]}}, NOW)) == 1
+
+
+def test_zulip_topic_started_by_the_bot_keeps_its_first_message_from_a_person():
+    from news.sources import zulip
+
+    ts = int(NOW.timestamp())
+    human = {"id": 11, "subject": "T", "timestamp": ts - 3000, "sender_id": 1, "sender_full_name": "P1",
+             "stream_id": 1, "display_recipient": "General announcements", "content": "The real announcement."}
+    bot = dict(human, id=10, timestamp=ts - 3600, sender_id=8202, sender_full_name="Notification Bot",
+               content="This topic was moved here from #**general>T** by P1.")
+    items = zulip.select(CFG.source("lean-zulip"), {"General announcements": {"messages": [bot, human]}}, NOW,
+                         first_message=lambda channel, topic: bot)
+    assert [i["source_text"] for i in items] == ["The real announcement."]
+    assert items[0]["url"].endswith("/near/11")
+
+
 def test_feed_pages_dated_year_1_never_count_as_new():
     """Forsyte's feed lists its static pages with the date 1 Jan 0001; the age window drops them."""
     from datetime import datetime, timezone

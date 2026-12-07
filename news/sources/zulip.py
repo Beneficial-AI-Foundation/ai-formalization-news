@@ -82,6 +82,19 @@ def _text(message: dict[str, Any]) -> str:
     return re.sub(r"@_?\*\*([^*|]+)(?:\|\d+)?\*\*", r"\1", strip_html(message.get("content")))
 
 
+# Zulip's own system bots. When a topic moves to another channel, Notification Bot leaves
+# "This topic was moved to #**...** by ..." as the only message in the old topic, which
+# would otherwise look like a new topic; it also posts notices such as "marked this topic
+# as resolved". Welcome Bot greets new members.
+SYSTEM_BOTS = ("Notification Bot", "Welcome Bot")
+SYSTEM_BOT_EMAILS = ("notification-bot@", "welcome-bot@")
+
+
+def is_system_notice(message: dict[str, Any]) -> bool:
+    email = str(message.get("sender_email") or "").lower()
+    return message.get("sender_full_name") in SYSTEM_BOTS or email.startswith(SYSTEM_BOT_EMAILS)
+
+
 def select(source: Source, replies: dict[str, dict[str, Any]], now: datetime,
            first_message: FirstMessage | None = None) -> list[dict[str, Any]]:
     """One item per topic that started within `lookback_hours` and has at least
@@ -101,6 +114,8 @@ def select(source: Source, replies: dict[str, dict[str, Any]], now: datetime,
     for channel, data in replies.items():
         topics: dict[str, list[dict[str, Any]]] = {}
         for m in sorted(data.get("messages") or [], key=lambda m: m.get("id", 0)):
+            if is_system_notice(m):
+                continue  # neither a topic of its own nor a message that counts
             topics.setdefault(m.get("subject") or "", []).append(m)
         for topic, msgs in topics.items():
             first = msgs[0]
@@ -111,6 +126,8 @@ def select(source: Source, replies: dict[str, dict[str, Any]], now: datetime,
                 continue
             if first_message is not None:
                 real = first_message(channel, topic)
+                if real is not None and is_system_notice(real) and real.get("timestamp", 0) >= (since or 0):
+                    real = first  # a topic the bot started: its first message from a person counts
                 if real is None or real.get("id") != first.get("id"):
                     if real is None or (since is not None and (real.get("timestamp") or 0) < since):
                         continue  # an older topic with new replies, not a new one
