@@ -46,6 +46,8 @@ class SourceReport:
     error: str | None = None
     warning: str | None = None
     last_fetch: str | None = None
+    last_post: str | None = None  # publication time of the newest post the source has shown
+    stale: bool = False  # last_post is older than the source's stale_after_days
     items: list[dict[str, Any]] = field(default_factory=list, repr=False)
 
     def to_json(self) -> dict[str, Any]:
@@ -62,7 +64,49 @@ class SourceReport:
             "error": self.error,
             "warning": self.warning,
             "last_fetch": self.last_fetch,
+            "last_post": self.last_post,
+            "stale": self.stale,
         }
+
+
+def note_last_post(src: Source, st: dict[str, Any], rep: SourceReport, items: list[dict[str, Any]],
+                   now: datetime) -> None:
+    """Keep the newest publication time the source has shown in its state (it survives runs
+    that answer "not modified"), and mark the report stale when that is older than the
+    source's `stale_after_days`, or when no dated post has been seen in that long since the
+    source was first watched (a feed that comes back empty).
+
+    Only posts with a readable link and a date of their own count: make_item gives an
+    undated or future-dated post its fetch time, which would make a dead feed look alive."""
+    dates = []
+    for i in items:
+        published = i.get("published")
+        if not published or published == i.get("fetched") or published > iso(now):
+            continue
+        try:
+            normalize_url(i["url"])
+        except (ValueError, KeyError, TypeError):
+            continue
+        dates.append(published)
+    newest = max(dates, default=None)
+    if newest and newest > st.get("last_post", ""):
+        st["last_post"] = newest
+    rep.last_post = st.get("last_post")
+    days = src.param("stale_after_days")
+    if not days:
+        return
+    st.setdefault("watched_since", iso(now))
+    cut = iso(now - timedelta(days=int(days)))
+    if rep.last_post:
+        if rep.last_post >= cut:
+            return
+        note = f"no new post since {rep.last_post[:10]} (more than {int(days)} days)"
+    elif st["watched_since"] < cut:
+        note = f"no dated post seen since {st['watched_since'][:10]} (more than {int(days)} days)"
+    else:
+        return
+    rep.stale = True
+    rep.warning = f"{rep.warning[:300 - len(note) - 2]}; {note}" if rep.warning else note
 
 
 def is_due(source: Source, last_fetch: str | None, now: datetime) -> bool:
@@ -137,12 +181,18 @@ def fetch_sources(
         reports.append(rep)
         if not ignore_schedule and not is_due(src, st.get("last_fetch"), now):
             log(f"[skip] {src.id}: not due (every {src.every}, last {st.get('last_fetch')})")
+            note_last_post(src, st, rep, [], now)
             continue
         if deadline is not None and time.monotonic() >= deadline:
             rep.warning = "time budget used up; fetched on the next run"
             log(f"[skip] {src.id}: {rep.warning}")
+            note_last_post(src, st, rep, [], now)
             continue
-        ctx = FetchContext(http=http, now=now, keywords=keywords, state=st, conditional=conditional, deadline=deadline)
+        # A source whose items Claude must judge before they are stored is always fetched in
+        # full: after a "not modified" reply, posts left unjudged (no Claude, an API error, or
+        # over the per-run limit) would never be offered to Claude again.
+        ctx = FetchContext(http=http, now=now, keywords=keywords, state=st,
+                           conditional=conditional and not src.param("needs_claude"), deadline=deadline)
         try:
             result = fetcher(src.kind)(src, ctx)
             items, problems = prepare_items(within_age(src, result.items, now, max_age_days), validator)
@@ -154,6 +204,7 @@ def fetch_sources(
             if problems:
                 notes.append(f"{len(problems)} malformed item(s) skipped, first: {problems[0]}")
             rep.warning = "; ".join(notes)[:300] or None
+            note_last_post(src, st, rep, result.items, now)
             http.commit()
             st["last_fetch"] = iso(now)
             rep.last_fetch = st["last_fetch"]
@@ -163,11 +214,13 @@ def fetch_sources(
             http.discard()
             rep.status, rep.error, rep.http_status = "error", str(e)[:300], e.http_status
             log(f"[error] {src.id}: {rep.error}")
+            note_last_post(src, st, rep, [], now)
         except Exception as e:  # a parser bug in one source must not stop the others
             http.discard()
             rep.status, rep.error = "error", f"{type(e).__name__}: {e}"[:300]
             log(f"[error] {src.id}: {rep.error}")
             traceback.print_exc(file=sys.stderr)
+            note_last_post(src, st, rep, [], now)
     return reports
 
 

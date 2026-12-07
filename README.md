@@ -27,7 +27,7 @@ flowchart TD
 
 Items on the page go into `news.json` (newest 300 entries), `search.json` and `feed.xml` (newest 50 entries). Related items show as one entry that opens to list the others (`news/groups.py`): repositories from the same GitHub owner whose names differ only by a year, decade or version (`formal-papers`, `formal-papers-2026`), and a social post or Lean Zulip topic whose text links to exactly one other item. A group spans at most 7 days, from its first item to its last. The job commits to the `data` branch only if something changed, then deploys the page. Items Claude could not judge are retried on later runs for up to 3 days; an item Claude refuses to judge is not sent again. Hacker News stories also need 5 points.
 
-One source takes a shorter path: every Hacker News story with 200 points or more (`hackernews-top`, marked `needs_claude`) goes straight to Claude, whatever its words. Claude's verdict comes before anything is stored: on topic, the story is kept like any item; off topic, it is dropped, not hidden, so the hidden list is not filled with general news. Without Claude these stories wait.
+Broad sources take a shorter path: every Hacker News story with 200 points or more (`hackernews-top`) and every post on the AI labs' blogs (Google DeepMind, OpenAI, Anthropic news, research and engineering, Mistral) go straight to Claude, whatever their words; these sources are marked `needs_claude`. Claude's verdict comes before anything is stored: on topic, the post is kept like any item; off topic, it is dropped, not hidden, so the hidden list is not filled with general news. Without Claude these posts wait; these sources are always fetched in full, so a post left unjudged comes back on the next run. Anthropic has no feed of its own, so its three come from a third-party project (Olshansk/rss-feeds) that scrapes its pages; Meta is left out because that project's Meta feed stopped in July 2026.
 
 Where each rule is set:
 
@@ -37,7 +37,8 @@ Where each rule is set:
 | How far back a source looks | `max_age_days` for the source (default 30) |
 | The keyword list, and which sources use it | `keywords`, and `filter: keywords` for the source |
 | Which sources are never hidden | `trusted: true` for the source |
-| Which broad sources only Claude decides on | `needs_claude: true` for the source (`hackernews-top`, with `min_points`) |
+| Which broad sources only Claude decides on | `needs_claude: true` for the source (`hackernews-top`, with `min_points`, and the AI lab blogs) |
+| When a source counts as stopped | `stale_after_days` for the source (the AI lab blogs) |
 | The model, and how many items it judges per run | `claude.model` (or the repository variable `CLAUDE_MODEL`) and `claude.max_items_per_run` |
 | What counts as relevant | the instructions to Claude (`SYSTEM_PROMPT`) in `news/claude.py` |
 
@@ -128,6 +129,7 @@ Edit `config/sources.yaml`. Copy an existing entry, give it a new `id`, and set:
 - `trusted`: optional. Set `true` for a source that is on topic by design (a Lean or proof-assistant blog, for example). With Claude on, its items still get a summary but are never hidden as not relevant.
 - `stable_only`: optional, for `github_releases` sources. Set `true` to skip release candidates and nightly builds.
 - `exclude_titles`: optional, for `feed` sources. A regular expression; entries whose title matches it anywhere, ignoring case, are skipped. The GitHub commit feeds use `'^(Merge pull request|Merge branch|Bump )'`.
+- `stale_after_days`: optional. When the source's newest post is older than this many days, `meta.json` and the sources column say "no recent posts", so a feed that has stopped (such as a third-party scraper feed) is noticed. Set it from how often the source posts: the lab blogs use 21 to 180 days. A feed that shows no dated post at all is flagged once this many days have passed since it was first watched.
 - `channels`, `min_messages`, `min_people` and `lookback_hours`: for `zulip` sources (see Lean Zulip).
 - `orgs`, `language` and `watch_start`: for `github_repos` sources, which list new repositories of some GitHub organizations. `lab-lean-repos` watches the Lean repositories of AI labs and AI-for-mathematics companies; to watch another organization, add it to `orgs`. GitHub does not say when a repository became public, so after `watch_start` a repository found more than 2 days after its creation (it was private until then) is dated by the run that finds it.
 
@@ -155,7 +157,7 @@ The same model (Claude Haiku 5.5, same prompt and schema) can also be reached th
 - With both keys set, OpenRouter is the backup: if a request through Anthropic fails (no credit left, a revoked key, an outage), the job sends it again through OpenRouter, and the rest of that run stays on OpenRouter. The next run tries Anthropic first again. `meta.json` then shows `claude.fallback: true`, and its `errors` list keeps the Anthropic error, so the cause stays visible.
 - `CLAUDE_MODEL` and `claude.model` keep Anthropic's names (`claude-haiku-5-5`); the job translates them to OpenRouter's (`anthropic/claude-haiku-5.5`). The server-side fallback for Sonnet and Opus is Anthropic-only.
 
-Without a working route, the page still updates: new items show the source's own text, nothing is hidden, and each run retries them for 3 days. Stories from sources marked `needs_claude` wait instead.
+Without a working route, the page still updates: new items show the source's own text, nothing is hidden, and each run retries them for 3 days. Posts from sources marked `needs_claude` wait instead.
 
 To move to Anthropic: add `ANTHROPIC_API_KEY` (the next run uses it, with OpenRouter as the backup). To drop the backup, delete `OPENROUTER_API_KEY` and ask the OpenRouter admin to revoke the site key. Stored summaries stay as they are; nothing is judged again.
 

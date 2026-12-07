@@ -671,6 +671,19 @@
         sr.textContent = ' (last fetch failed)';
         name.appendChild(err);
         name.appendChild(sr);
+      } else if (s.stale === true) {
+        // The source's newest post is older than its stale_after_days: the feed may have stopped.
+        var since = parseDate(s.last_post);
+        var quiet = document.createElement('span');
+        quiet.className = 'source-error source-stale';
+        quiet.textContent = 'no recent posts';
+        quiet.title = (since ? 'No new post since ' + dateFormat.format(since) : 'No recent posts') +
+          '. The feed may have stopped.';
+        var srq = document.createElement('span');
+        srq.className = 'visually-hidden';
+        srq.textContent = since ? ' (no new post since ' + dateFormat.format(since) + ')' : ' (no recent posts)';
+        name.appendChild(quiet);
+        name.appendChild(srq);
       }
       var type = document.createElement('span');
       var n = state.newsStatus === 'ready' ? (counts[s.id] || 0) : null;

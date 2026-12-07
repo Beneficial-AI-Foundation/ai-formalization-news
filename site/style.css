@@ -238,6 +238,7 @@ aside li > span:last-child { color: var(--muted); font-variant-numeric: tabular-
 .meta .source-link:hover { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
 aside li.placeholder span { color: var(--muted); }
 .source-error { margin-left: 8px; font-size: 12px; color: var(--fg); border: 1px solid var(--fg); padding: 0 6px; white-space: nowrap; }
+.source-stale { color: var(--muted); border-color: var(--rule-footer); }
 aside p { margin: 0; font-size: 15px; color: var(--link); }
 aside p + p { margin-top: 12px; }
 aside p a { color: var(--link); text-underline-offset: 3px; }

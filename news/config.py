@@ -110,6 +110,9 @@ def _parse_source(raw: dict[str, Any]) -> Source:
             re.compile(str(src.param("exclude_titles")))
         except re.error as e:
             raise ConfigError(f"source {src.id}: exclude_titles is not a valid regular expression: {e}") from e
+    stale = src.param("stale_after_days")
+    if stale is not None and (isinstance(stale, bool) or not isinstance(stale, int) or stale < 1):
+        raise ConfigError(f"source {src.id}: stale_after_days must be a whole number of days, 1 or more")
     return src
 
 
