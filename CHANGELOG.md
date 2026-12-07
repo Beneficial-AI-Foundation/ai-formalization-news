@@ -1,0 +1,39 @@
+# Changelog
+
+All notable changes to the AI and formalization news site are recorded here: what the page shows, where its items come from, and how the hourly job runs. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Each pull request adds a line under Unreleased, and each release moves those lines under its own version (see "Contributing and releases" in the README).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-07
+
+The first tagged release: the site as it has run since 23 November 2026.
+
+### Added
+
+- An hourly GitHub Actions job that collects new items, removes duplicates and redeploys the page on GitHub Pages, with no server or database ([#2]). The data lives on the `data` branch, where an item can also be fixed by hand ([#10]). A failed deploy is tried twice more before the run fails ([#7]).
+- Sources: arXiv (a search, and the cs.LO and cs.PL listings), Hugging Face Daily Papers, Lean 4 releases, the Lean community blog, the Archive of Formal Proofs, Quanta Magazine, the blogs of Terence Tao, Kevin Buzzard and Lawrence Paulson, Hacker News, Rocq Discourse, the Lean FRO on Bluesky, and the #leanprover and #formalverification hashtags on Mathstodon ([#2]); the Rocq changelog, Agda releases, and the #itp, #agda, #rocq and #isabelle hashtags ([#8]); Forsyte and Sigil Logic ([#9]).
+- AI lab sources: commits to Anthropic's and OpenAI's formal math repositories, the Google DeepMind and OpenAI blogs filtered by keyword ([#11]), and new Lean repositories of twelve AI labs ([#13]). Hacker News stories with 200 or more points, kept only when Claude judges them relevant ([#14]).
+- The Lean Zulip: every new topic in the announcement channels, and busy discussion topics in #general and three channels on AI and formalization ([#12]). Zulip's bot notices, such as "This topic was moved", are skipped ([#25]).
+- Claude checks each item's relevance and writes a one-sentence summary, through Anthropic, or through OpenRouter when no Anthropic key is set ([#2], [#3]). When Anthropic fails, OpenRouter takes over for the rest of the run ([#15]). Items that Claude judges off topic are hidden, not deleted, and a button below the list shows them; items from trusted sources such as the Lean blog stay visible ([#5]).
+- The page: search over every item since launch, which also matches near spellings; a source list that shows one source's items; an Atom feed; and a warning when the data is more than three hours old ([#2]). Buttons for Papers, Proof assistants, News, Events, Blogs and Social ([#2], [#16], [#24]).
+- Job posts and funding calls are left out, whatever their source, and the Lean 4 exercise series on the #leanprover feed is skipped ([#16]).
+- This changelog, and a footer line with the site's version and links to its release notes and source code ([#23]).
+
+[Unreleased]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/releases/tag/v0.1.0
+[#2]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/2
+[#3]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/3
+[#5]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/5
+[#7]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/7
+[#8]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/8
+[#9]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/9
+[#10]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/10
+[#11]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/11
+[#12]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/12
+[#13]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/13
+[#14]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/14
+[#15]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/15
+[#16]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/16
+[#23]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/issues/23
+[#24]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/24
+[#25]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/25

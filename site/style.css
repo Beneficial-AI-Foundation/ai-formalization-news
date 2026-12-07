@@ -250,6 +250,10 @@ footer .logo { justify-self: start; }
 footer .tagline { font-size: 14px; max-width: 30ch; margin: 0; }
 footer hr { border: 0; border-top: 1px solid var(--rule-footer); margin: 0; }
 footer .small { font-size: 13px; margin: 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+/* The version line sits close under the copyright row, not a full grid gap below. */
+footer .version { margin-top: -14px; color: var(--link); }
+footer .version a { text-underline-offset: 3px; }
+footer .version a:hover { color: var(--fg); }
 
 @media (max-width: 860px) {
   .intro .wrap, .main .wrap { grid-template-columns: minmax(0, 1fr); }
