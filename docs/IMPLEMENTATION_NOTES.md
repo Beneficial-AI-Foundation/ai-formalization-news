@@ -68,10 +68,11 @@ The Pages artifact is `site/`, plus `news.json`, `hidden.json`, `meta.json` and 
 - `summary` (at most 160 characters), `score` (1 to 5) and `relevant` (true or false) are null until Claude has judged the item.
 - Additions to the plan's schema: `source_id` (the key in `config/sources.yaml`, so an item can be traced to its source entry) and `relevant` (Phase 3 says every item gets it).
 - `hidden: true` (optional) marks an item Claude judged off topic from a source that is not trusted (D33).
+- `group` (optional, in news.json only) is the id of the lead of the item's group of related items; items with the same `group` show as one entry (D47). It is worked out on every run, never stored in the archive.
 
 ### news.json
 
-`{"version": 1, "updated": "<ISO time>", "items": [Item, ...]}`, newest `published` first, at most 300 items, hidden items left out.
+`{"version": 1, "updated": "<ISO time>", "items": [Item, ...]}`, newest `published` first, hidden items left out. It holds the newest 300 entries: a group of related items counts as one entry, placed by its newest item, and brings all its items (D47).
 
 ### hidden.json
 
@@ -86,13 +87,13 @@ The same shape as news.json, holding the newest 300 hidden items (D33).
 ```json
 {
   "version": 1,
-  "fields": ["id", "type", "source", "title", "url", "published", "text", "authors", "source_id"],
-  "rows": [["arxiv:2611.01234", "paper", "arXiv", "...", "https://...", "2026-11-22T01:00:00Z", "first 300 characters of summary or source_text", "Author One, Author Two", "arxiv-api"]],
+  "fields": ["id", "type", "source", "title", "url", "published", "text", "authors", "source_id", "group"],
+  "rows": [["arxiv:2611.01234", "paper", "arXiv", "...", "https://...", "2026-11-22T01:00:00Z", "first 300 characters of summary or source_text", "Author One, Author Two", "arxiv-api", ""]],
   "synonyms": [["atp", "automated theorem proving"], ["coq", "rocq"]]
 }
 ```
 
-Rows are arrays to keep the file small. Hidden items are left out. `authors` is added to the plan's list because the plan boosts authors in search; `source_id` is added for the source filter (D29).
+Rows are arrays to keep the file small. Hidden items are left out. `authors` is added to the plan's list because the plan boosts authors in search; `source_id` is added for the source filter (D29). `group` is the lead's id for an item in a group of related items, otherwise empty (D47).
 
 ### meta.json
 
@@ -112,6 +113,8 @@ Rows are arrays to keep the file small. Hidden items are left out. `authors` is 
 }
 ```
 
+`counts.items_in_news` counts items, not entries: since D47 it can pass 300, because news.json holds 300 entries and a group of related items brings all its items.
+
 ## Pipeline behaviour
 
 1. Load `config/sources.yaml`. A source runs when it is enabled and due (`every: 1h | 6h | daily`; `daily` means once per US Eastern calendar day). Due times and the HTTP validators live in `data/http_cache.json`.
@@ -120,7 +123,7 @@ Rows are arrays to keep the file small. Hidden items are left out. `authors` is 
 4. Keyword filter for sources with `filter: keywords`: case-insensitive whole-phrase match on title and text, spaces or hyphens between words optional ("Lean 4" matches "Lean4"), plural endings allowed, "isation" treated as "ization".
 5. Claude step when `USE_CLAUDE` is on and a key exists (decision D6 for ordering). Items judged off topic are hidden, unless their source is trusted (D28, D33). Items that could not be judged (API error, more than 100 waiting) are kept with null fields and retried on later runs while they are less than 3 days old.
 6. Every item that reaches a final decision (kept, or rejected by keyword or Claude) is added to `seen.json`. Hacker News stories under 5 points are not marked seen, so they can qualify later (the fetcher looks back 48 hours each run).
-7. Write news.json, hidden.json, archive files, search.json, meta.json and `feed.xml` (Atom, newest 50) into the data directory after schema validation. A failing source records an error and the others still save.
+7. Group related items (D47), then write news.json, hidden.json, archive files, search.json, meta.json and `feed.xml` (Atom, newest 50 entries; a group of related items is one entry) into the data directory after schema validation. A failing source records an error and the others still save.
 
 ## Stop conditions
 
@@ -259,6 +262,15 @@ The repository was empty apart from a README, so there is no in-project analog f
 - **D46. A Zulip topic is known by its first message** (Jin's decision, 7 Dec 2026). The Lean Zulip discussion "PaperLib: 8000 math/CS papers formalized by Google" was renamed "PaperLib: 24000 …" and appeared twice on the page (5 and 6 Dec 2026): an item's id was a hash of its link, and a Zulip link holds the topic's name and channel. A Zulip message's id survives a rename or a move, so a Zulip item's id is now `zulip:<host>/<id of its first message>`, as arXiv links already map to `arxiv:<id>`. A renamed topic is skipped, so the page keeps the name it had when it was collected; a topic moved between two channels the job reads is skipped too.
   - Items already handled keep their old ids, and two checks stop them coming back under the new ones. Each run marks seen the new id of every stored item fetched in the last 90 days whose id has changed (no source returns older items), which also covers a stored topic renamed later. And a fetched item counts as seen if its old link id is in `seen.json`, which covers Zulip messages marked seen without being stored, such as a Zulip copy of a story another source had kept: without it, the Zulip announcement of the "Agentic Proof Engineering" course, a copy of the Rocq Discourse post, came back once the 7-day same-title window had passed. Both checks do nothing once the old ids have expired from `seen.json` (90 days).
   - Run without Claude on the live data before merging: the first check marked 47 stored Zulip items, and the run added one Zulip item, a topic first posted after the last hourly run. The existing duplicate was removed from the archive by hand.
+- **D47. Related items show as one entry** (issue #20, step 1; Jin's decisions, 7 Dec 2026). On 5 and 6 Dec 2026, 42 repositories named `google-deepmind/formal-papers-*` (one per year or decade) took 14% of the 300 items on the page, and a Mathstodon post and a Lean Zulip thread about the same release came on top. Issue #20 asks for repeats to show as one entry that opens to list each source; Jin's plan there is fixed rules first, then embeddings and Claude only for the fuzzy cases. This is the fixed-rule part (`news/groups.py`), worked out on every run from the visible items, so the archive does not change and the rules can change freely:
+  - Repository series: links to GitHub repositories (`github.com/<owner>/<name>`, nothing after) from the same owner whose names match once a trailing year, decade or version is removed (`formal-papers`, `formal-papers-2026`, `formal-papers-1990s`, `tool-v2`, `tool_1.0`). A bare number is not a version, so `sha-1` and `sha-256`, or `task-1` and `task-2`, stay apart.
+  - Links: a social post (Mastodon, Bluesky) or a Lean Zulip topic whose text links to exactly one other item on the page joins it. Only those sources count, because their stored text keeps every link as plain text, while elsewhere a link can hide behind HTML text; a text that was cut short (300 characters for posts, 600 otherwise) is skipped, since a second link may be missing. An item seen to link to two or more (a round-up) takes no part on either side; a link to itself (every Hacker News item's text starts with its own link) does not count.
+  - A whole group fits within 7 days, from its first item to its last (Jin's choice of window), so a post that links to an old item, or a repository added to a series weeks later, shows as news of its own.
+  - The lead, which the entry shows, is an item that joined by no link (the original the others point to), preferring a repository name without a suffix, then the earliest published. The entry sits where its newest item would, and a closed list under it ("44 related items", Jin's choice of label) gives each other item's title, link and date, with its source when that differs from the lead's.
+  - A group counts as one entry toward the 300 in `news.json`, the 50 the page shows at a time, and the 50 in `feed.xml` (Jin's choice: one feed entry per group). A group's feed entry has the lead's link and title, "and N related items" in its summary, and a plain-text list of every related item's title, source and link in its content; its update time is the newest fetch time among its items, so it changes whenever an item joins, even an older one. Single items keep their entries as before. The type and source buttons apply to items before they are grouped, so the Social button still shows the Mathstodon post on its own. In search, a hit on any item shows its whole group, once; the count is of entries.
+  - Review: Kimi approved with edits (documentation). Codex rejected the first version with counterexamples: a link a URL parser rejects (a full-width colon) stopped the whole run; the suffix pattern could backtrack exponentially on long dotted names; bare numbers counted as versions; groups could chain past 7 days; a round-up could connect stories through incoming links; feed entries dropped the related items' links; and a single link can be a citation rather than the same story, while cut or HTML text can hide a second link. All but the last are fixed as described above. For the last, Jin chose to keep the link rule, limited to social posts and Lean Zulip topics with complete text, over moving it to step 2: on the live archive 13 of the 14 items linking to exactly one other item still qualify. A post that cites an item while being about something else can still fold under it.
+  - Codex's second round confirmed those fixes and found what stored text still cannot show: a link behind HTML text in a federated post, a Lean Zulip link written as `<https://…>` (which the Zulip source erased; it now keeps it), and a target whose own text was cut, which may hide that it is a round-up. So two posts that each link to a hidden round-up can be grouped under it, the same kind of risk as a citation. Proving the links complete would need each item's outbound links stored when it is fetched. Jin chose to ship with this risk (7 Dec 2026) and to bring complete link evidence into step 2, where each item's links are stored when it is fetched and Claude Haiku confirms each pair. Search's Newest order now places a group by its newest item.
+  - On the live archive of 7 Dec 2026 (466 visible items), the rules made 7 groups of 57 items, all about one story each: the DeepMind release (42 repositories, the Mathstodon post and the PaperLib thread), the anonymous Lean proof of resolution of singularities (a Hacker News story, a Mathstodon post and a Lean Zulip announcement), and five pairs of a post or paper and a social post sharing it. `news.json` went from 300 to 349 items, and the page now reaches back to 13 Nov instead of 19 Nov. Searching "formal papers" gives 28 entries instead of 71 items. Left for steps 2 and 3: the Lean Zulip announcement "Formal Papers" (no link in its stored text) and the Hacker News story on the same release from another site (a different title and link).
 
 ## Follow-ups
 

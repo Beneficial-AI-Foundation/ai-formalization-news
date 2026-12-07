@@ -13,6 +13,7 @@ importScripts('vendor/minisearch.js', 'search-core.js');
 
 var index = null;
 var synonyms = [];
+var groups = null;
 var loading = false;
 
 function load(url) {
@@ -31,6 +32,7 @@ function load(url) {
       built.addAll(docs);
       index = built;
       synonyms = SearchCore.prepareSynonyms(data.synonyms || []);
+      groups = SearchCore.groupMembers(docs);
       self.postMessage({
         type: 'ready',
         count: docs.length,
@@ -55,6 +57,7 @@ function search(msg) {
     sources: msg.sources || null,
     sort: msg.sort,
     synonyms: synonyms,
+    groups: groups,
     limit: msg.limit || 500
   });
   self.postMessage({

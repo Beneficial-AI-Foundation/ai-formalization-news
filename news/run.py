@@ -20,6 +20,7 @@ from news.config import ROOT, Config, load_config, load_synonyms
 from news.dedup import SeenStore, title_key
 from news.feed_xml import build_atom
 from news.fetch import DEFAULT_MAX_AGE_DAYS, fetch_sources
+from news.groups import group_ids
 from news.keywords import compile_keywords, item_matches
 from news.net import HttpClient
 from news.store import (
@@ -27,6 +28,7 @@ from news.store import (
     Validator,
     dump_json,
     hidden_document,
+    is_hidden,
     load_json,
     news_document,
     search_document,
@@ -213,14 +215,15 @@ def run(
     # 4. Build every output, check the schema, then write.
     validator = Validator()
     all_items = archive.all_items()
-    news_doc = news_document(all_items)
+    groups = group_ids([i for i in all_items if not is_hidden(i)])
+    news_doc = news_document(all_items, groups)
     validator.check(news_doc, "news.json")
     hidden_doc = hidden_document(all_items)
     validator.check(hidden_doc, "hidden.json")
     archive_docs = archive.documents()
     for month in archive.dirty:
         validator.check(archive_docs[month], f"archive/{month}.json")
-    search_doc = search_document(all_items, synonyms)
+    search_doc = search_document(all_items, synonyms, groups)
     seen.prune(now, waiting_ids={i['id'] for i in waiting()} if use_claude else set())
 
     errors = [{"source": r.id, "error": r.error} for r in reports if r.status == "error"]
