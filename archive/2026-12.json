@@ -3,6 +3,40 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:aa7efde343f9cad0",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T08:34:27Z",
+   "fetched": "2026-12-07T09:25:46Z",
+   "source_text": "Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
+   "summary": "A weekly reading roundup from Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:f5e860f3afe79973",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744101621972039",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T08:33:30Z",
+   "fetched": "2026-12-07T09:25:46Z",
+   "source_text": "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
+   "summary": "A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:b8f3df7949fa0e86",
    "type": "social",
    "source": "#formalverification on Mathstodon",

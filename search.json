@@ -9,9 +9,34 @@
   "published",
   "text",
   "authors",
-  "source_id"
+  "source_id",
+  "group"
  ],
  "rows": [
+  [
+   "u:aa7efde343f9cad0",
+   "social",
+   "#leanprover on Mathstodon",
+   "Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353",
+   "2026-12-07T08:34:27Z",
+   "A weekly reading roundup from Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:f5e860f3afe79973",
+   "social",
+   "#leanprover on Mathstodon",
+   "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117744101621972039",
+   "2026-12-07T08:33:30Z",
+   "A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
   [
    "u:b8f3df7949fa0e86",
    "social",
@@ -21,7 +46,8 @@
    "2026-12-07T02:24:19Z",
    "Mastodon post linking to an anonymous Lean proof of resolution of singularities, with a Hacker News discussion link.",
    "@h4ckernews@mastodon.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   "u:6eb8e07389651902"
   ],
   [
    "u:6eb8e07389651902",
@@ -32,7 +58,8 @@
    "2026-12-07T01:58:58Z",
    "Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News.",
    "fireflysentinel",
-   "hackernews"
+   "hackernews",
+   "u:6eb8e07389651902"
   ],
   [
    "u:68358e82c3f2a0cd",
@@ -43,7 +70,8 @@
    "2026-12-07T01:15:41Z",
    "Preprint reporting a Lean 4 formalization of an 18-vertex tournament with pairwise disjoint Copeland, Slater and Banks sets, using a kernel-checked dynamic…",
    "0xAttrition",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:d2daa1e8bed6df3b",
@@ -54,7 +82,8 @@
    "2026-12-06T22:38:15Z",
    "Announcement that a Lean proof of resolution of singularities in positive and mixed characteristic exists, with a linked project page.",
    "Peter Scholze",
-   "lean-zulip"
+   "lean-zulip",
+   "u:6eb8e07389651902"
   ],
   [
    "u:eec62e863ace3632",
@@ -65,7 +94,8 @@
    "2026-12-06T19:20:45Z",
    "New Lean repository google-deepmind/formal-papers-2000 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:d707e63610a4162d",
@@ -76,7 +106,8 @@
    "2026-12-06T19:20:45Z",
    "New Lean repository google-deepmind/formal-papers-2003 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:c530817b6e5adc06",
@@ -87,7 +118,8 @@
    "2026-12-06T19:20:45Z",
    "New Lean repository google-deepmind/formal-papers-2001 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:b6164fa98363c994",
@@ -98,7 +130,8 @@
    "2026-12-06T19:20:45Z",
    "New Lean repository google-deepmind/formal-papers-1960s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:aed5d2c5cd790e61",
@@ -109,7 +142,8 @@
    "2026-12-06T19:20:45Z",
    "New Lean repository google-deepmind/formal-papers-1990s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:882c031a92c30720",
@@ -120,7 +154,8 @@
    "2026-12-06T19:20:45Z",
    "New Lean repository google-deepmind/formal-papers-1980s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:4ea6430c9551710a",
@@ -131,7 +166,8 @@
    "2026-12-06T19:20:45Z",
    "New Lean repository google-deepmind/formal-papers-2002 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:1eb182edd9e90a68",
@@ -142,7 +178,8 @@
    "2026-12-06T19:20:45Z",
    "New Lean repository google-deepmind/formal-papers-1940s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:f2d94beae2b6d679",
@@ -153,7 +190,8 @@
    "2026-12-06T16:04:41Z",
    "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
    "iamjs",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "zulip:leanprover.zulipchat.com/647498587",
@@ -164,7 +202,8 @@
    "2026-12-06T13:04:31Z",
    "Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory.",
    "Joachim Breitner",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:0c29e86aadf525c5",
@@ -175,7 +214,8 @@
    "2026-12-06T08:30:43Z",
    "An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:6fa38b3d8bdc0d10",
@@ -186,7 +226,8 @@
    "2026-12-06T08:06:08Z",
    "Google DeepMind's open collection of machine-checked formalizations of mathematics and computer science papers in Lean 4, built on PaperLib.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   "u:492dfff77440ce86"
   ],
   [
    "u:02d6fe1619a13427",
@@ -197,7 +238,8 @@
    "2026-12-05T22:59:01Z",
    "Initial release of Formal Papers, Lean 4 formalizations of over 20k permissively licensed papers, and PaperLib, a shared Lean library built on Mathlib…",
    "Edward Lockhart",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:6c178d1d4272c9a2",
@@ -208,7 +250,8 @@
    "2026-12-05T22:28:08Z",
    "Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News.",
    "317070",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:2c98554e52d418e1",
@@ -219,7 +262,8 @@
    "2026-12-05T19:44:01Z",
    "Google released PaperLib, a broad collection of about 24,000 math and CS papers formalized in Lean, building on Mathlib and related libraries.",
    "Roelof van Dijk",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   "u:492dfff77440ce86"
   ],
   [
    "u:cc3d98aa244ae340",
@@ -230,7 +274,8 @@
    "2026-12-05T19:32:31Z",
    "A new Lean repository named AxiomMath/NewmanParity was created on GitHub on 05 Dec 2026.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:29691fea3880e2e6",
@@ -241,7 +286,8 @@
    "2026-12-05T16:05:19Z",
    "A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code.",
    "",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:5eae38ca5c1ab182",
@@ -252,7 +298,8 @@
    "2026-12-05T11:46:34Z",
    "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
    "bararchy",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:c4ac0c200dd219e8",
@@ -263,7 +310,8 @@
    "2026-12-05T10:33:22Z",
    "A short working note proposes a notation for an LLM pipeline where outputs are sampled, verified by Lean or a compiler, and accepted, with expected samples…",
    "@Masaki_Jodoi@mathstodon.xyz",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:1137eeeb09e53da6",
@@ -274,7 +322,8 @@
    "2026-12-05T09:20:59Z",
    "A new GitHub repository named formal-papers-2024 from Google DeepMind, created in December 2026, is listed as a Lean project.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:fe08c2ad3c66aa70",
@@ -285,7 +334,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2026, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:fc7fbc2ef1bedc91",
@@ -296,7 +346,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2014, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:e980708edeb4b818",
@@ -307,7 +358,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2013, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:e879ee46e15c8be1",
@@ -318,7 +370,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1500s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:e5192aa5919a2a42",
@@ -329,7 +382,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-pre1500, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:d0cde1ae3ace6558",
@@ -340,7 +394,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2008, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:c211eb2a485d3f22",
@@ -351,7 +406,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1970s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:bf2ae805ecdcfc91",
@@ -362,7 +418,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2017, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:b45aace88d2c0ee1",
@@ -373,7 +430,8 @@
    "2026-12-05T02:25:05Z",
    "Standalone Lean 4 formalizations of mathematical and computer science works from 2009, built on the shared PaperLib library.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:ad45721da93a9741",
@@ -384,7 +442,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2010, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:93e1277c73870740",
@@ -395,7 +454,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2023, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:916a9b8ba0a4fdfa",
@@ -406,7 +466,8 @@
    "2026-12-05T02:25:05Z",
    "Standalone Lean 4 formalizations of mathematical and computer science works from 2015, built on the shared PaperLib library.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:86476d46fb5de9f2",
@@ -417,7 +478,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1920s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:808046984819a7dd",
@@ -428,7 +490,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2025, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:7de4cc80382d4dc6",
@@ -439,7 +502,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2007, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:6cbebfdcb0979f48",
@@ -450,7 +514,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1910s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:64dc7c6d09b39462",
@@ -461,7 +526,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1930s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:64d4bb8950af56b4",
@@ -472,7 +538,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2018, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:5f1acbaa845cb4e5",
@@ -483,7 +550,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2004, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:5bfc747a611eef32",
@@ -494,7 +562,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2011, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:59a0103c3aa00e7f",
@@ -505,7 +574,8 @@
    "2026-12-05T02:25:05Z",
    "Standalone Lean 4 formalizations of mathematical and computer science works from 2016, built on the shared PaperLib library.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:596a1aec07364b96",
@@ -516,7 +586,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1700s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:5754b1234fca9ff6",
@@ -527,7 +598,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1600s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:4b5e93cd158b3178",
@@ -538,7 +610,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2012, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:4247f2bc0d4c7171",
@@ -549,7 +622,8 @@
    "2026-12-05T02:25:05Z",
    "Standalone Lean 4 formalizations of mathematical and computer science works from 2022, built on the shared PaperLib library.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:315a383a40292cc3",
@@ -560,7 +634,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:30d74531e4668fb2",
@@ -571,7 +646,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:208d7bd214198965",
@@ -582,7 +658,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2021, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:2050ccc2ca719354",
@@ -593,7 +670,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2019, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:16ae451174176618",
@@ -604,7 +682,8 @@
    "2026-12-05T02:25:05Z",
    "Standalone Lean 4 formalizations of mathematical and computer science works from the 1900s, built on the shared PaperLib library.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:11b10535026c9983",
@@ -615,7 +694,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-1950s, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:0322532b44872830",
@@ -626,7 +706,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2020, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:003bdfe2414f9bfd",
@@ -637,7 +718,8 @@
    "2026-12-05T02:25:05Z",
    "A new GitHub Lean repository from google-deepmind named formal-papers-2006, with no description provided.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "u:5fce9c40e814463b",
@@ -648,7 +730,8 @@
    "2026-12-05T00:56:16Z",
    "Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization.",
    "dr-openai",
-   "openai-math"
+   "openai-math",
+   ""
   ],
   [
    "arxiv:2612.07926",
@@ -659,7 +742,8 @@
    "2026-12-04T18:31:24Z",
    "UnderPar, an LLM agent harness entered in the Lean Refactor Arena, shortens Lean 4 proofs under a per-problem model budget while preserving statements.",
    "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.07924",
@@ -670,7 +754,8 @@
    "2026-12-04T18:29:22Z",
    "Gives a new proof in homotopy type theory that Brunerie's number is -2 (up to sign), using the James-Hopf invariant in univalent foundations.",
    "Pierre Cagne",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:492dfff77440ce86",
@@ -681,7 +766,8 @@
    "2026-12-04T17:14:54Z",
    "Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   "u:492dfff77440ce86"
   ],
   [
    "arxiv:2612.07590",
@@ -692,7 +778,8 @@
    "2026-12-04T14:52:07Z",
    "Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results.",
    "Geoffrey Mboya",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:aa1921768805b08f",
@@ -703,7 +790,8 @@
    "2026-12-04T14:42:08Z",
    "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
    "Michael Righi",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "arxiv:2612.07506",
@@ -714,7 +802,8 @@
    "2026-12-04T13:55:36Z",
    "Describes KM, an OWL 2 DL reasoner of about a million lines of Rust and Lean 4 written by coding agents, with lessons on agent behaviours.",
    "Robert Hoehndorf",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.07505",
@@ -725,7 +814,8 @@
    "2026-12-04T13:55:19Z",
    "Proposes verified compilers parameterized by custom implementations of source types and functions, for extraction from interactive theorem provers.",
    "Jérémy Thibault, Clément Pit-Claudel",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.07376",
@@ -736,7 +826,8 @@
    "2026-12-04T12:21:05Z",
    "R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving.",
    "Shu Miao, Zichen Wang, Anjie Dong, Yishan Wu, Zaiwen Wen",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:25f57eee5f102a34",
@@ -747,7 +838,8 @@
    "2026-12-04T11:07:15Z",
    "Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:7f466de1efca1152",
@@ -758,7 +850,8 @@
    "2026-12-04T10:37:12Z",
    "A video playlist course teaching Lean 4 to developers and mathematicians.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:9079b75439c80691",
@@ -769,7 +862,8 @@
    "2026-12-04T10:29:11Z",
    "Joachim Breitner's blog post titled \"Riemann con leche\", tagged with Lean, ITP and AI for math topics.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:591848d5993c53b7",
@@ -780,7 +874,8 @@
    "2026-12-04T08:20:00Z",
    "Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:8fb8fa3d2bdd5f81",
@@ -791,7 +886,8 @@
    "2026-12-04T08:15:56Z",
    "Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:725c3385cd367f6a",
@@ -802,7 +898,8 @@
    "2026-12-04T07:16:42Z",
    "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:ae29117fc1dd82da",
@@ -813,7 +910,8 @@
    "2026-12-04T02:46:15Z",
    "A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property.",
    "michaelwilson",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:5011191f2f5c4482",
@@ -824,7 +922,8 @@
    "2026-12-04T01:59:50Z",
    "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
    "Andrey Borovikov",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2612.06558",
@@ -835,7 +934,8 @@
    "2026-12-03T21:38:09Z",
    "HyperCryptis extends the Cryptis Iris-based separation logic for Dolev-Yao protocol verification with indistinguishability reasoning, building on ReLoC.",
    "Chandradeep Dey, Arthur Azevedo de Amorim",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:66faf40651da1593",
@@ -846,7 +946,8 @@
    "2026-12-03T21:33:57Z",
    "Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare.",
    "David Forsman",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "arxiv:2612.06157",
@@ -857,7 +958,8 @@
    "2026-12-03T17:44:48Z",
    "MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model.",
    "Zhihao Tang, Chao Li, Jun Zhao",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.06123",
@@ -868,7 +970,8 @@
    "2026-12-03T17:30:51Z",
    "Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result.",
    "Yuya Uezato, Sho Sonoda",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:23fa3d3aa45a78ac",
@@ -879,7 +982,8 @@
    "2026-12-03T17:19:58Z",
    "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
    "David Ang",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "arxiv:2612.06013",
@@ -890,7 +994,8 @@
    "2026-12-03T16:25:17Z",
    "Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers.",
    "Igor Konnov",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:7627f3bfc50d421b",
@@ -901,7 +1006,8 @@
    "2026-12-03T15:11:08Z",
    "A Mastodon post linking to a site titled \"What formal verification is in reality\" and its Hacker News discussion.",
    "@h4ckernews@mastodon.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   "u:cf2fba6bbc0ef3cb"
   ],
   [
    "arxiv:2612.05824",
@@ -912,7 +1018,8 @@
    "2026-12-03T14:39:35Z",
    "Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies.",
    "Alexei Vernitski",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05755",
@@ -923,7 +1030,8 @@
    "2026-12-03T14:06:27Z",
    "Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification.",
    "Eric McCarthy",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05754",
@@ -934,7 +1042,8 @@
    "2026-12-03T14:06:07Z",
    "A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics.",
    "Alessandro Coglio, Grant Jurgensen",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05753",
@@ -945,7 +1054,8 @@
    "2026-12-03T14:05:46Z",
    "Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table.",
    "Pablo Oscar Cayuela",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05752",
@@ -956,7 +1066,8 @@
    "2026-12-03T14:05:26Z",
    "Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine.",
    "Pablo Oscar Cayuela",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05751",
@@ -967,7 +1078,8 @@
    "2026-12-03T14:05:05Z",
    "Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler.",
    "Kuter Bora, Mark R. Greenstreet",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05749",
@@ -978,7 +1090,8 @@
    "2026-12-03T14:04:25Z",
    "Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs.",
    "Christopher K. Chen, Mark R. Greenstreet, Margo I. Seltzer",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05748",
@@ -989,7 +1102,8 @@
    "2026-12-03T14:04:04Z",
    "ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm.",
    "Mohammad Bin Monjil, Sandip Ray",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05746",
@@ -1000,7 +1114,8 @@
    "2026-12-03T14:03:44Z",
    "Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting.",
    "David Hardin",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05743",
@@ -1011,7 +1126,8 @@
    "2026-12-03T14:03:25Z",
    "Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps.",
    "Grant Jurgensen",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05735",
@@ -1022,7 +1138,8 @@
    "2026-12-03T14:02:24Z",
    "Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover.",
    "Matt Kaufmann",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05734",
@@ -1033,7 +1150,8 @@
    "2026-12-03T14:02:04Z",
    "Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r).",
    "Ruben Gamboa",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05731",
@@ -1044,7 +1162,8 @@
    "2026-12-03T14:01:43Z",
    "Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r).",
    "Ruben Gamboa",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.05729",
@@ -1055,7 +1174,8 @@
    "2026-12-03T14:01:03Z",
    "ACL2 formalization of a proof that the matrix multiplication flip graph over F_2 is connected.",
    "Quan Luu, Zeke Medley, Panagiotis Manolios",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:cf2fba6bbc0ef3cb",
@@ -1066,7 +1186,8 @@
    "2026-12-03T13:43:58Z",
    "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
    "encyclopedism",
-   "hackernews"
+   "hackernews",
+   "u:cf2fba6bbc0ef3cb"
   ],
   [
    "arxiv:2612.05654",
@@ -1077,7 +1198,8 @@
    "2026-12-03T13:13:12Z",
    "TensorLean formally verifies production GPU kernels by checking compiled PTX against tensor-level specifications.",
    "Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:842ef6ef8b28d3c4",
@@ -1088,7 +1210,8 @@
    "2026-12-03T11:30:57Z",
    "A video of Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:aafef5c22dcd6a46",
@@ -1099,7 +1222,8 @@
    "2026-12-03T11:28:27Z",
    "Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2612.05016",
@@ -1110,7 +1234,8 @@
    "2026-12-03T05:23:11Z",
    "Audits four open-source dive planners against gradient factor settings, using Lean 4 proved endpoint theorems for ascent ceiling checks.",
    "Hiroki Fukui",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.04978",
@@ -1121,7 +1246,8 @@
    "2026-12-03T04:48:21Z",
    "Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels.",
    "Simran Kaur, Evan Becker, Benjamin Bowman, Aditya Golatkar, Alessandro Achille",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.04726",
@@ -1132,7 +1258,8 @@
    "2026-12-02T23:01:11Z",
    "Extends Isabelle/HOL's rely-guarantee library and verifies a hierarchy of queue locks, from abstract queue lock to MCS lock.",
    "Roger C. Su, Peter Höfner, Robert J. Colvin, Scott Heiner",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.04709",
@@ -1143,7 +1270,8 @@
    "2026-12-02T22:48:36Z",
    "Operational approach to proving grade soundness for graded monads in type theories, using flexibly graded effect trees.",
    "Zachery Casey, Shin-ya Katsumata, Marco Gaboardi",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.04693",
@@ -1154,7 +1282,8 @@
    "2026-12-02T22:21:01Z",
    "STILL, a tactic-based theorem prover for dependent session types that extracts correct-by-construction pi-calculus processes from proofs.",
    "Kegan McIlwaine, James Caldwell",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:4715f4a7e5a73910",
@@ -1165,7 +1294,8 @@
    "2026-12-02T19:47:14Z",
    "A paper giving a counterexample to the invariant subspace problem on the Hilbert space l^2, hosted in a formal-math repository, with a Hacker News discussion.",
    "MableCookie",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:f5e50966e2678249",
@@ -1176,7 +1306,8 @@
    "2026-12-02T19:42:49Z",
    "A paper giving a counterexample to the invariant subspace problem, hosted in a formal-math repository, with a Hacker News discussion.",
    "marvinborner",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:c2d7506785d5ce28",
@@ -1187,7 +1318,8 @@
    "2026-12-02T18:08:15Z",
    "A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs.",
    "claude",
-   "anthropic-formal-math"
+   "anthropic-formal-math",
+   ""
   ],
   [
    "u:99d37ccfd6ddcaa6",
@@ -1198,7 +1330,8 @@
    "2026-12-02T16:48:34Z",
    "Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes.",
    "github-actions[bot]",
-   "lean4-releases"
+   "lean4-releases",
+   ""
   ],
   [
    "u:e37900c4bc16b2a2",
@@ -1209,7 +1342,8 @@
    "2026-12-02T15:49:52Z",
    "Left to Prove is a project to reimplement small Unix utilities in WebAssembly and prove their properties using WasmCert-Rocq.",
    "GavinPacini",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:ea2b028e88175711",
@@ -1220,7 +1354,8 @@
    "2026-12-02T14:43:41Z",
    "Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels.",
    "@linuxmint_hun@mastodon.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2612.03923",
@@ -1231,7 +1366,8 @@
    "2026-12-02T14:34:20Z",
    "LeanInfoTheory, a Lean 4 library above mathlib covering finite discrete information theory, with interfaces for distributions and semantic bridges.",
    "Serhat Emre Coban",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.03715",
@@ -1242,7 +1378,8 @@
    "2026-12-02T12:14:29Z",
    "Corrected proof of density elimination for involutive uninorm logic, with a Lean formalization and explicit separation procedure.",
    "SanMin Wang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.03645",
@@ -1253,7 +1390,8 @@
    "2026-12-02T11:29:04Z",
    "Proceedings of the 20th ACL2 Theorem Prover Workshop, the main forum for ACL2 users to present research and applications.",
    "Alessandro Coglio, Sudarshan Srinivasan",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:880aa0ca1622b6c3",
@@ -1264,7 +1402,8 @@
    "2026-12-02T10:27:22Z",
    "A paper presents formal modeling and verification of value-list B+ trees in Coq (Rocq).",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:7ffb2389cb57e19b",
@@ -1275,7 +1414,8 @@
    "2026-12-02T05:41:13Z",
    "Announces that Lean can be used for programming tasks on code.golf, with the current version 4.36 to be updated regularly.",
    "Bubbler",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2612.02353",
@@ -1286,7 +1426,8 @@
    "2026-12-02T05:00:00Z",
    "Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a…",
    "Weichen Winston Yin, Jacob M. Taylor, Dirk R. Englund, Frank H. L. Koppens",
-   "arxiv-rss"
+   "arxiv-rss",
+   ""
   ],
   [
    "arxiv:2612.02057",
@@ -1297,7 +1438,8 @@
    "2026-12-02T05:00:00Z",
    "An executable semantic framework for general fault trees in Lean 4 with machine-checked metatheory for AND, OR, NOT, NAND and NOR gates.",
    "Adnan Rashid",
-   "arxiv-rss"
+   "arxiv-rss",
+   ""
   ],
   [
    "arxiv:2612.01898",
@@ -1308,7 +1450,8 @@
    "2026-12-02T05:00:00Z",
    "A short note claiming undecidability of unification for modal logic K, with an accompanying Lean formalization of the simplified proof.",
    "Pawel Pawlowski",
-   "arxiv-rss"
+   "arxiv-rss",
+   ""
   ],
   [
    "arxiv:2612.00686",
@@ -1319,7 +1462,8 @@
    "2026-12-02T05:00:00Z",
    "A work-in-progress framework for empirically verifying LLM-generated parallel scientific code transformations, with formal proof noted as impractical for many…",
    "Matthew T. Dearing, Xingfu Wu, Zhiling Lan, Valerie Taylor",
-   "arxiv-rss"
+   "arxiv-rss",
+   ""
   ],
   [
    "arxiv:2612.00494",
@@ -1330,7 +1474,8 @@
    "2026-12-02T05:00:00Z",
    "A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version.",
    "Justin Asher, Pietro Pellegrino",
-   "arxiv-rss"
+   "arxiv-rss",
+   ""
   ],
   [
    "arxiv:2612.03145",
@@ -1341,7 +1486,8 @@
    "2026-12-02T04:45:55Z",
    "TensorRace, an automated framework that verifies data-race freedom of modern GPU kernels including asynchronous operations using a happens-before graph.",
    "Ganxiang Yang, Yi Rong, Wei Qiang, Ronghui Gu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.03082",
@@ -1352,7 +1498,8 @@
    "2026-12-02T03:41:34Z",
    "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
    "SanMin Wang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:ad3a8b3df3f6a3d1",
@@ -1363,7 +1510,8 @@
    "2026-12-01T20:28:16Z",
    "A GitHub repository of LeanEval problems proved in Lean 4 by AxiomMath.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:4985f82fb8ffa87e",
@@ -1374,7 +1522,8 @@
    "2026-12-01T20:22:40Z",
    "Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project.",
    "Gabriela Moreira",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:3ebff099730f12cf",
@@ -1385,7 +1534,8 @@
    "2026-12-01T19:23:37Z",
    "A team of AI agents ported the Lean 4 consistency proof of con-leche to HOL4, with the HOL version released on GitHub for feedback.",
    "Andrew Sutherland",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:81b204f10d7b2b76",
@@ -1396,7 +1546,8 @@
    "2026-12-01T15:55:17Z",
    "A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points.",
    "testiam",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "arxiv:2612.01482",
@@ -1407,7 +1558,8 @@
    "2026-12-01T10:26:08Z",
    "SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code.",
    "Wenjie Zhang, Yun Lin, Zining He, Meiqi Wu, Jin Song Dong",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:dbb72220c0881e79",
@@ -1418,7 +1570,8 @@
    "2026-12-01T07:47:22Z",
    "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2612.01141",
@@ -1429,7 +1582,8 @@
    "2026-12-01T07:02:50Z",
    "LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing.",
    "Sebastian Senge",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:eef77dda27bae294",
@@ -1440,7 +1594,8 @@
    "2026-12-01T04:29:32Z",
    "Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one.",
    "Plamen Dimitrov",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:2d1d4af35d80d385",
@@ -1451,7 +1606,8 @@
    "2026-12-01T02:59:15Z",
    "A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone.",
    "@MDR@mathstodon.xyz",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:a9b7ffe2fbe75ac9",
@@ -1462,7 +1618,8 @@
    "2026-11-30T23:02:12Z",
    "Hacker News link to Anthropic's formal-math repository collection of papers on lattice attacks. The text is too thin to confirm formal content.",
    "j2kun",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:008e79103fab3d63",
@@ -1473,7 +1630,8 @@
    "2026-11-30T23:00:42Z",
    "Paper on galactic quasi-polynomial quantum algorithms for integral and module lattices, hosted in a formal-math repository. The text is too thin to confirm…",
    "Skrillor",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:56333e76468c808e",
@@ -1484,7 +1642,8 @@
    "2026-11-30T22:55:32Z",
    "A CIRG statement assessing Anthropic's findings on lattice cryptography, with a Hacker News discussion linked; the text is thin, so formal-methods content is…",
    "nwcs",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "u:0e3bf56e0ae9b22b",
@@ -1495,7 +1654,8 @@
    "2026-11-30T22:55:32Z",
    "Initial assessment of Anthropic's findings on lattice cryptography, a statement from cirg.org discussed on Hacker News.",
    "nwcs",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "u:04092bee77c6b97e",
@@ -1506,7 +1666,8 @@
    "2026-11-30T22:44:05Z",
    "Announces ACPOG, a Lean 4 proof checker that certifies exact model counts, addressing silent solver bugs in counting.",
    "deyvium",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:14d23998f9e80a28",
@@ -1517,7 +1678,8 @@
    "2026-11-30T20:54:18Z",
    "Commit adding four lattice papers and their Lean formalization to the Anthropic formal-math repository.",
    "zygi-anthropic",
-   "anthropic-formal-math"
+   "anthropic-formal-math",
+   ""
   ],
   [
    "u:1892041b9673a0f0",
@@ -1528,7 +1690,8 @@
    "2026-11-30T20:40:03Z",
    "A Lean Zulip project proposes an updated, searchable Counterexamples in Topology database, using an Equational Theories style approach with LLMs resolving…",
    "David R. MacIver",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "arxiv:2611.41820",
@@ -1539,7 +1702,8 @@
    "2026-11-30T18:27:01Z",
    "Describes an open-weight LLM agent for Lean 4 proof refactoring, entered in the Lean Refactor Arena, running on four A100 GPUs.",
    "Ke Zhang, Pengzhen Lin, Zhouxing Shi, Maziar Raissi",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:d30aa515f1d3a186",
@@ -1550,7 +1714,8 @@
    "2026-11-30T18:24:41Z",
    "Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values.",
    "Carlos David Montilva",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2611.41529",
@@ -1561,7 +1726,8 @@
    "2026-11-30T16:16:55Z",
    "Machine-checked Lean 4 account of depth-constrained costs for Grover attacks on AES and SHA-2, extending DeepMind's formal quantum library with circuit-depth…",
    "Konstantinos Karagiannis",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.41065",
@@ -1572,7 +1738,8 @@
    "2026-11-30T12:39:58Z",
    "Machine-checked Lean 4 and mathlib formalization of dynamic time warping, including lower bounds and DP recurrence correctness.",
    "Srihari Maruthachalam",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:3368f56fa6f7a433",
@@ -1583,7 +1750,8 @@
    "2026-11-30T11:06:31Z",
    "A shared video link to Kevin Hartnett's piece about a proof too big to read, tagged with Lean and AI for mathematics.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:91a957ba6d70a3ff",
@@ -1594,7 +1762,8 @@
    "2026-11-30T11:01:36Z",
    "A shared video by Mihai Nica walking through a first Lean proof step by step, tagged with Lean and ITP.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:162f8ada9c8b8205",
@@ -1605,7 +1774,8 @@
    "2026-11-30T10:56:46Z",
    "A collaborative registry of open mathematical problems and AI-solved problems for multi-agent research, tagged with Lean and ITP topics.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:633f57daa51dca0a",
@@ -1616,7 +1786,8 @@
    "2026-11-30T10:52:30Z",
    "Qedium is a browser-native IDE for Lean 4, announced on Mastodon with a link to the project site.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2611.40888",
@@ -1627,7 +1798,8 @@
    "2026-11-30T10:38:01Z",
    "Formally verified compilation from sequential imperative programs to concurrent, distributed dataflow applications on serverless platforms.",
    "Sebastian Ertel, Mohamed Elsheikh, Carmine Abate",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:828043bf40df6b00",
@@ -1638,7 +1810,8 @@
    "2026-11-30T10:28:16Z",
    "Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs.",
    "Stefan Zetzsche",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:ccaec40f84545e43",
@@ -1649,7 +1822,8 @@
    "2026-11-30T09:54:54Z",
    "Mastodon post on a blog entry describing an archive logic proved in Rocq, extracted to OCaml, model-checked in TLA+, and used as reference for C++ and Rust…",
    "@elykseer@ioc.exchange",
-   "mathstodon-rocq"
+   "mathstodon-rocq",
+   ""
   ],
   [
    "u:f5482e9c18f67da1",
@@ -1660,7 +1834,8 @@
    "2026-11-30T09:54:47Z",
    "A weekly reading roundup from a Mastodon post covering AI for math, formal verification, and proof assistants such as Lean and Isabelle.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2611.40707",
@@ -1671,7 +1846,8 @@
    "2026-11-30T08:53:20Z",
    "OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale.",
    "Chengwu Liu, Zijin Feng, Ye Yuan, Yifang Qin, Botao Li",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.40661",
@@ -1682,7 +1858,8 @@
    "2026-11-30T08:23:56Z",
    "CoreFi, a core calculus for embedded systems with bounded shared-memory channels, aimed at reasoning about communicating components.",
    "Yan Liu, Alex Potanin",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:5141771c6d92367d",
@@ -1693,7 +1870,8 @@
    "2026-11-30T08:04:33Z",
    "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2611.40606",
@@ -1704,7 +1882,8 @@
    "2026-11-30T07:32:18Z",
    "sail-x86, an executable formal Sail specification of x86-64 for full-system execution and machine-code verification.",
    "Rui Ueyama, Takahiro Shinagawa",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.40581",
@@ -1715,7 +1894,8 @@
    "2026-11-30T07:03:26Z",
    "Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits.",
    "Xiaoning Bian, Yuan Feng",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.40489",
@@ -1726,7 +1906,8 @@
    "2026-11-30T05:37:35Z",
    "Case study formally verifying termination and correctness of the partitioning engine in the VeRAPAk neural network verifier.",
    "Mason Davis, Yongxi Sha, Bennet DenBleyker, Wen Li, Zhen Zhang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.40479",
@@ -1737,7 +1918,8 @@
    "2026-11-30T05:32:32Z",
    "Integrates formal verification with nuXmv into Common Model of Cognition cognitive models via state machine translation.",
    "Parth Ganeriwala, Miki Matsumuro, Frank E. Ritter, Siddhartha Bhattacharyya",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.40218",
@@ -1748,7 +1930,8 @@
    "2026-11-30T00:54:02Z",
    "Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness.",
    "Hantao Lou, Alok Singh",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.41292",
@@ -1759,7 +1942,8 @@
    "2026-11-29T19:00:00Z",
    "Eureka, a public Lean proof-completion service running an open-weight model on TACC, proves 1,896 of 2,012 benchmark entries and checks statements are…",
    "Debargha Ganguly, Vikash Singh, Wei Zhang, Joe Stubbs, Sreehari Sankar",
-   "hf-daily-papers"
+   "hf-daily-papers",
+   ""
   ],
   [
    "u:2e439887033e7ae8",
@@ -1770,7 +1954,8 @@
    "2026-11-29T18:43:44Z",
    "A Lean 4 repository giving a proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published…",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:d3a1837c3c720226",
@@ -1781,7 +1966,8 @@
    "2026-11-29T17:07:16Z",
    "First call for participation in JFLA 2027, a French conference on applicative languages, formal proof and verification, held in Dinard in January 2027.",
    "Yannick",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:0ed3c424cdb8e4a2",
@@ -1792,7 +1978,8 @@
    "2026-11-29T15:13:21Z",
    "A Mastodon post defends Agda and Idris over Rocq and Lean on syntax grounds, noting Agda's layout rules can be replaced with explicit braces and semicolons.",
    "@BoydStephenSmithJr@hachyderm.io",
-   "mathstodon-agda"
+   "mathstodon-agda",
+   ""
   ],
   [
    "u:5ae52d992c379b60",
@@ -1803,7 +1990,8 @@
    "2026-11-29T13:15:22Z",
    "Release of an unconditional computer-assisted proof of the lonely runner conjecture for up to 18 runners, with a Lean 4 and Mathlib formalization.",
    "David H Silver",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:06ecdf3a4c445a24",
@@ -1814,7 +2002,8 @@
    "2026-11-29T11:50:43Z",
    "A Lean Zulip post reporting a formalization of first sign changes in primitive representation counts for two families of Gross lattices at p=59.",
    "Sugish",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:d509fda5ea349d68",
@@ -1825,7 +2014,8 @@
    "2026-11-28T19:46:52Z",
    "Announces a computer-search result settling Harary's Snaky hexomino on 9×9 boards, with a 3.65M-node Breaker certificate as the proof.",
    "@gotrevor@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:1ade05498a3430d5",
@@ -1836,7 +2026,8 @@
    "2026-11-28T16:10:57Z",
    "A zero-Mathlib Lean 4 proof suite certifying binary deletion-correcting code bounds up to 4,096 vertices, checked in the pure kernel without native_decide or…",
    "Mizo Pl",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:81a7e9efd637659f",
@@ -1847,7 +2038,8 @@
    "2026-11-28T14:09:34Z",
    "Announces a Lean 4 formalization of the eight-runner Lonely Runner theorem for real velocities, building on Rosenfeld's integer result.",
    "Leon",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2611.38669",
@@ -1858,7 +2050,8 @@
    "2026-11-28T09:10:03Z",
    "Traces declarations across three versions of a 17-million-line Lean 4 proof of the Riemann Hypothesis, comparing pruning and rewriting.",
    "Kunihiko Takamatsu, Katsuhiko Murakami, Sayaka Matsumoto, Tomohiro Akiyama, Shimpei Matsumoto",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:35bf6a73d3b632e9",
@@ -1869,7 +2062,8 @@
    "2026-11-28T04:50:16Z",
    "A Mastodon post pointing to an essay arguing for a mainstream verifiable language such as Ada/SPARK to counter LLM-generated software.",
    "@rmathew@mastodon.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2611.37927",
@@ -1880,7 +2074,8 @@
    "2026-11-27T18:55:52Z",
    "Formalizes the syntax and semantics of the LMNtal graph rewriting language in the Rocq proof assistant.",
    "Naoki Yamamoto, Kazunori Ueda",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.37742",
@@ -1891,7 +2086,8 @@
    "2026-11-27T16:52:07Z",
    "ProofVMM, a five-tier maturity model for auditing whether Lean proofs match their intended source claims.",
    "Gustas Mickus, Linas Petkevicius",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.37697",
@@ -1902,7 +2098,8 @@
    "2026-11-27T16:21:19Z",
    "LeanSafeHRC, a Lean 4 framework with machine-checked proofs of policy soundness for runtime safety monitoring in human-robot collaboration.",
    "Adnan Rashid",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.37651",
@@ -1913,7 +2110,8 @@
    "2026-11-27T15:53:41Z",
    "Formalizes six general-purpose CPU scheduler policies in Rocq with machine-checked proofs of correctness.",
    "Arooj Fatima, Saad Saghir Minhas, Adnan Rashid",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:e20b8c05499c1f61",
@@ -1924,7 +2122,8 @@
    "2026-11-27T15:26:09Z",
    "Daniel J. Bernstein's page on false computer-checked proofs, linked from a Hacker News discussion with 202 points and 79 comments.",
    "_tk_",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "arxiv:2611.37492",
@@ -1935,7 +2134,8 @@
    "2026-11-27T14:06:22Z",
    "Independent build and dependency audit of the Alpöge Lean 4 archive for the Riemann Hypothesis, examining a trivially true predicate.",
    "Eryk Schiller",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.37395",
@@ -1946,7 +2146,8 @@
    "2026-11-27T13:00:28Z",
    "AutoSpec is a Rust-to-Lean toolchain and 159-case benchmark for coding agents proving specifications of program implementations.",
    "Guchan Li, Hongning Wang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:7aa9aa5a892f67f7",
@@ -1957,7 +2158,8 @@
    "2026-11-27T11:43:44Z",
    "Announces an Isabelle/HOL formalization of lexicographic breadth-first search in the Archive of Formal Proofs.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:e35dbdbf6c3b7f68",
@@ -1968,7 +2170,8 @@
    "2026-11-27T11:33:10Z",
    "A Catalan-language blog post by Joaquim Puig describing the anatomy of a Lean project.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:f8ff7915aa72f1b8",
@@ -1979,7 +2182,8 @@
    "2026-11-27T10:48:27Z",
    "A countable infinite version of Dilworth's theorem, presented as an Isabelle/HOL Archive of Formal Proofs entry.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:820feee778b0b131",
@@ -1990,7 +2194,8 @@
    "2026-11-27T10:46:05Z",
    "Andrea Vestrucci's work on machine-checked mechanizations of Gödel's incompleteness theorems in systems such as Nqthm, HOL Light, Rocq and Isabelle/HOL.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:98c3c19a86436942",
@@ -2001,7 +2206,8 @@
    "2026-11-27T10:35:21Z",
    "Jin-Cheng Guu's paper formalizing the Moonshine conjecture in Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2611.37210",
@@ -2012,7 +2218,8 @@
    "2026-11-27T10:30:02Z",
    "Composes SAT (LRAT) and algebraic (PAC) certificates in Lean for end-to-end verification of multiplier circuits.",
    "Daniela Kaufmann, Pedro Saccomani",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.37167",
@@ -2023,7 +2230,8 @@
    "2026-11-27T10:04:25Z",
    "Analyses unused declarations in a Lean 4 formalization of the Riemann Hypothesis using a reverse-lookup index of compiled files.",
    "Kunihiko Takamatsu, Katsuhiko Murakami, Sayaka Matsumoto, Tomohiro Akiyama, Shimpei Matsumoto",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:434b175e0c1fc34e",
@@ -2034,7 +2242,8 @@
    "2026-11-27T08:10:46Z",
    "Post promoting a talk by Leonardo de Moura on Lean for machine-checked mathematics, software and AI, with a video link.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2611.36985",
@@ -2045,7 +2254,8 @@
    "2026-11-27T06:47:39Z",
    "Entry to the Lean Refactor Arena that uses a frontier model and compiler-measured cost to shorten Lean 4 proofs while keeping them compiling.",
    "Supreeth Rao, Anirudh Gupta, Ajay Kumar Nair, Manan Tayal",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:46cd86bf0efb5023",
@@ -2056,7 +2266,8 @@
    "2026-11-27T05:22:06Z",
    "Blog post arguing for a mainstream programming language that is formally verifiable, discussed on Hacker News with 195 comments.",
    "todsacerdoti",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "arxiv:2611.36857",
@@ -2067,7 +2278,8 @@
    "2026-11-27T03:52:26Z",
    "TheoremV, an agentic framework using Lean 4 to prove end-to-end functional equivalence between large-scale RTL designs and reference models.",
    "Chenrui Cao, Chongxiao Li, Yutong Wu, Hongqin Lyu, Di Huang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:6a600a25eeb83136",
@@ -2078,7 +2290,8 @@
    "2026-11-27T00:00:00Z",
    "An Archive of Formal Proofs entry titled Term Indexing, providing a formal development on term indexing in Isabelle.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "u:895ee05f2dddba85",
@@ -2089,7 +2302,8 @@
    "2026-11-26T20:28:30Z",
    "A Show HN post presenting an interactive explorer for a 17-million-line Lean proof of the Riemann Hypothesis.",
    "Maicon",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "arxiv:2611.36474",
@@ -2100,7 +2314,8 @@
    "2026-11-26T17:55:42Z",
    "Implements Angluin's L* automata learning algorithm in Lean 4 and proves its properties directly about the executable code.",
    "Dominik Mascherbauer, Bernhard K. Aichernig",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:e25551c98e2b4987",
@@ -2111,7 +2326,8 @@
    "2026-11-26T16:20:23Z",
    "A README update adding the vp-vnp project to a formal-math project table.",
    "juliwind",
-   "anthropic-formal-math"
+   "anthropic-formal-math",
+   ""
   ],
   [
    "u:2b486b30a6ceff4e",
@@ -2122,7 +2338,8 @@
    "2026-11-26T16:20:23Z",
    "A README edit removing a review note from the vp-vnp row of a formal-math project table.",
    "juliwind",
-   "anthropic-formal-math"
+   "anthropic-formal-math",
+   ""
   ],
   [
    "arxiv:2611.35799",
@@ -2133,7 +2350,8 @@
    "2026-11-26T09:19:52Z",
    "Agent-driven search for Kochen-Specker sets in R^3 with certificate checkers proven sound in Lean 4, giving a certified lower bound of 25.",
    "Zhengyu Li, Vijay Ganesh",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:f63b444c28a023e4",
@@ -2144,7 +2362,8 @@
    "2026-11-26T05:34:46Z",
    "Guide to a reusable layer of 56 machine-checked Lean 4 theorems from formalization papers, with an example importing a Wolstenholme congruence.",
    "@karlesmarin@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2611.33181",
@@ -2155,7 +2374,8 @@
    "2026-11-26T05:00:00Z",
    "SeQLean uses Lean formal verification, with SQL modelled via relational algebra, to check natural-language-to-SQL translations using internal consistency…",
    "Siddhartha Gadgil, Anirudh Gupta, Ajay Kumar Nair",
-   "arxiv-rss"
+   "arxiv-rss",
+   ""
   ],
   [
    "u:e78d2ef884e8ada4",
@@ -2166,7 +2386,8 @@
    "2026-11-26T00:56:06Z",
    "A beginner asks whether a GMKtec G3 Pro mini PC with a Core i3 is sufficient for running the Rocq Prover comfortably.",
    "michaelwilson",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:cfeb72fa187c686b",
@@ -2177,7 +2398,8 @@
    "2026-11-26T00:31:04Z",
    "A Lean 4 and Mathlib formalization of division-free Collatz dynamics, with proofs of reversibility, periodicity, and non-existence of short odd cycles, all…",
    "Jeff Caldwell",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:b5b5c623ab73bdb8",
@@ -2188,7 +2410,8 @@
    "2026-11-26T00:00:00Z",
    "An Archive of Formal Proofs entry formalizing Brownian motion, a mechanised proof development in Isabelle.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "u:f63f4cad14680799",
@@ -2199,7 +2422,8 @@
    "2026-11-25T21:48:10Z",
    "A shorter Lean verification of the generalized Riemann hypothesis (GRH) attributed to Anthropic, linked to a GitHub repository with a Hacker News discussion.",
    "nb-t",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "arxiv:2611.35233",
@@ -2210,7 +2434,8 @@
    "2026-11-25T21:16:39Z",
    "Uses agentic LLM methods with behavioral modeling and spurious-loop search to construct helper assertions for unbounded formal verification of RTL proofs.",
    "Zijian Ding, Yunsheng Bai, Ghaith Bany Hamad, Chenhui Deng, Cunxi Yu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:c31465abe4a576c3",
@@ -2221,7 +2446,8 @@
    "2026-11-25T19:11:27Z",
    "Scott Aaronson's blog post on algorithmic complexity lower bounds, shared on Hacker News; the text is too thin to confirm any formal-methods content.",
    "Kotlopou",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "u:db1eefc7606d9ab4",
@@ -2232,7 +2458,8 @@
    "2026-11-25T19:09:27Z",
    "A Lean Zulip post presents Paralever, a project to prove that parallel programs such as CUDA code are equivalent to their sequential runs and race-free.",
    "Anirudh Gupta",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2611.36564",
@@ -2243,7 +2470,8 @@
    "2026-11-25T19:00:00Z",
    "LEAP uses a language-model agent to write the set of feasible robot actions as a Lean 4 action family over a shared library of physical laws, so actions are…",
    "Weichen Fan, Kairui Hu, Haiwen Diao, Siyuan Hu, Ziyi Wang",
-   "hf-daily-papers"
+   "hf-daily-papers",
+   ""
   ],
   [
    "u:f13df2f7366e7faa",
@@ -2254,7 +2482,8 @@
    "2026-11-25T14:56:52Z",
    "A blog post reports checking Clojure's core library with Lean and finding previously unreported bugs; a Hacker News discussion is linked.",
    "encyclopedism",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "u:abef7dcffe0c6e9b",
@@ -2265,7 +2494,8 @@
    "2026-11-25T13:33:07Z",
    "Google research repository releasing Cogentic papers on integer factorization and discrete logarithms; the text is only a link and a discussion count, so the…",
    "rgwohlbold",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "u:06c11231112b85cd",
@@ -2276,7 +2506,8 @@
    "2026-11-25T13:03:26Z",
    "Call for workshop and tutorial proposals for ITP 2027, the 18th Interactive Theorem Proving conference, held 2-7 August 2027 at Strathclyde, Glasgow.",
    "gallais",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:8eebf1ba75f66ad0",
@@ -2287,7 +2518,8 @@
    "2026-11-25T12:05:00Z",
    "Trailmark v0.9.0 is a code-graph tool that adds support for formal verification languages including Lean 4, Dafny, F*, Rocq, WhyML and TLA+.",
    "@trailofbits@infosec.exchange",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:8b94c66e8a517a89",
@@ -2298,7 +2530,8 @@
    "2026-11-25T11:14:44Z",
    "Release of garry-ultimate-oss v4.0.0, a Rust checker and Lean 4/Mathlib library for verifying 3D Navier-Stokes results, with 463 declarations audited for…",
    "Nhat Nam Nguyen",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2611.33817",
@@ -2309,7 +2542,8 @@
    "2026-11-25T05:47:19Z",
    "SentryWard applies formal verification to warp-specialized GPU kernels to check synchronization ordering that testing alone cannot guarantee.",
    "Mengdi Wu, Sreeram Vennam, Stephen Mell, Ziwei Zhou, Advay Kadam",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.33741",
@@ -2320,7 +2554,8 @@
    "2026-11-25T04:01:37Z",
    "FlashProve-Next produces zero-knowledge proofs that individual LLM API responses were generated by the advertised model, without modifying native serving.",
    "Liang Song",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.33676",
@@ -2331,7 +2566,8 @@
    "2026-11-25T02:42:59Z",
    "Merlin-Bench evaluates LLM agents on producing proofs that formal verification tools or humans can independently check, using interactive proof systems.",
    "Yankai Shu, Xingyu Zhao, Chuan Mao, Congchi Yin",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:eeae32f6d664109e",
@@ -2342,7 +2578,8 @@
    "2026-11-25T00:39:29Z",
    "Lean Zulip thread discussing how to manage citations as a graph linked to Lean formalizations, including crawling citations and matching them to library…",
    "Rohan Arun",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:88f828918873667e",
@@ -2353,7 +2590,8 @@
    "2026-11-25T00:04:41Z",
    "A GitHub commit adding November 24 mathematics manuscripts together with their Lean formalizations.",
    "dr-openai",
-   "openai-math"
+   "openai-math",
+   ""
   ],
   [
    "u:d7b4da5585693ea1",
@@ -2364,7 +2602,8 @@
    "2026-11-24T22:13:24Z",
    "Lean Zulip thread asks which non-constructive principles, such as the axiom of choice, are used in the Lean proof of GRH in Alpöge's work.",
    "Ian Shillito",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:b1de6c65dd1db693",
@@ -2375,7 +2614,8 @@
    "2026-11-24T14:26:23Z",
    "Mastodon post pointing to a blog post by June Rousseau on her formal verification work on the CHERIoT switcher, the core of its trusted computing base.",
    "@david_chisnall@infosec.exchange",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:f96dd7c4d2354d51",
@@ -2386,7 +2626,8 @@
    "2026-11-24T10:08:06Z",
    "Florent Schaffhauser's compact course on interactive theorem proving in Lean, published as a 2026 online course page.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:895750397c9318dd",
@@ -2397,7 +2638,8 @@
    "2026-11-24T09:47:09Z",
    "A Mastodon post announcing a site where a coordinated AI agent fleet attacks whether P = NP, tagged for AI for math and Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2611.32123",
@@ -2408,7 +2650,8 @@
    "2026-11-24T07:40:10Z",
    "A machine-checked soundness proof in Dafny of a type system for nontransitive noninterference information flow security.",
    "Chenyi Zhang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:e4163c7a33d62c86",
@@ -2419,7 +2662,8 @@
    "2026-11-24T05:55:21Z",
    "A linked Anthropic formal-math repository contains a PDF claiming a proof that VP is not equal to VNP over every field, discussed on Hacker News.",
    "mhabera",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "arxiv:2611.31811",
@@ -2430,7 +2674,8 @@
    "2026-11-24T02:02:33Z",
    "Measures distances between proofs in a proof kernel and in Lean/Mathlib, motivated by machine-generated mathematical proofs.",
    "Nikolaos Nikolaou",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:d13658d18a086f0b",
@@ -2441,7 +2686,8 @@
    "2026-11-24T01:20:59Z",
    "Commit adding a VP != VNP manuscript and Lean files.",
    "dr-openai",
-   "openai-math"
+   "openai-math",
+   ""
   ],
   [
    "arxiv:2611.31762",
@@ -2452,7 +2698,8 @@
    "2026-11-24T01:06:35Z",
    "Uses a local Qwen model with Codex CLI to refactor Lean 4 proofs while keeping theorem statements and checking across Lean versions.",
    "Lazar Milikic, Gordan Đurić, Viktor Kunčak",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.31751",
@@ -2463,7 +2710,8 @@
    "2026-11-24T01:00:06Z",
    "Corrects a density-elimination argument for weakly commutative pseudo-uninorm logic and gives an explicit completeness proof.",
    "SanMin Wang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.31692",
@@ -2474,7 +2722,8 @@
    "2026-11-23T23:27:53Z",
    "Presents compositional symbolic execution tooling built from combinators, with meta-theory mechanised in the Rocq proof assistant.",
    "Sacha-Élie Ayoun, Andreas Lööw, Seung Hoon Park, Opale Sjöstedt, Petar Maksimović",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:b84001c676297b44",
@@ -2485,7 +2734,8 @@
    "2026-11-23T22:28:11Z",
    "Lean Zulip thread reporting an Anthropic Lean proof that VP != VNP, with a link to the paper.",
    "Simon DeDeo",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:117b43a505c0195e",
@@ -2496,7 +2746,8 @@
    "2026-11-23T22:23:04Z",
    "Hacker News link to a PDF titled VP != VNP over every field, with no further detail in the item.",
    "behrlich",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:7e689a2455fd0b6d",
@@ -2507,7 +2758,8 @@
    "2026-11-23T22:09:10Z",
    "Hacker News item linking to a GitHub Anthropic formal-math paper on VP != VNP over every field.",
    "mikeryan52",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "arxiv:2611.31591",
@@ -2518,7 +2770,8 @@
    "2026-11-23T21:37:27Z",
    "Survey and a claimed formalization within Peano Arithmetic of its Hilbertian consistency, addressing whether consistency is provable.",
    "Sergei Artemov",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.31571",
@@ -2529,7 +2782,8 @@
    "2026-11-23T21:13:39Z",
    "Uses LLMs to generate candidate formulas for autoformalization and certifies one-sided logical adequacy via entailment graphs.",
    "Umut A. Acar, Eli Goldweber",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:3bb089a1d8c6c38f",
@@ -2540,7 +2794,8 @@
    "2026-11-23T20:04:44Z",
    "Anthropic repository with a paper and Lean proof of VP != VNP.",
    "steinke-ant",
-   "anthropic-formal-math"
+   "anthropic-formal-math",
+   ""
   ],
   [
    "arxiv:2611.31449",
@@ -2551,7 +2806,8 @@
    "2026-11-23T19:25:05Z",
    "A Clang plugin that certifies cost bounds for real-time C and C++ functions, using SMT-synthesized ranking potentials and emitting checkable certificates.",
    "Luca Dall'Olio",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.31430",
@@ -2562,7 +2818,8 @@
    "2026-11-23T19:15:57Z",
    "Maps imperative program cost bounds to constrained optimization and presents a sound cost logic with a verified certificate checker.",
    "Luca Dall'Olio",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.31127",
@@ -2573,7 +2830,8 @@
    "2026-11-23T18:00:06Z",
    "ConfID, a framework for identifying uncertainty sets from measured traces that give reachset, trace and simulation conformance guarantees for formal…",
    "Laura Lützow, Mykel J. Kochenderfer, Matthias Althoff",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:9016d6da961860c1",
@@ -2584,7 +2842,8 @@
    "2026-11-23T17:28:47Z",
    "Student asks how autoformalized Navier-Stokes code can stay faithful to the original informal statement, citing arXiv 2610.08144.",
    "Nx",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:61dcf1169479ac82",
@@ -2595,7 +2854,8 @@
    "2026-11-23T16:59:40Z",
    "DeepMind blog on using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
    "",
-   "deepmind-blog"
+   "deepmind-blog",
+   ""
   ],
   [
    "u:9f25ad42f11c6720",
@@ -2606,7 +2866,8 @@
    "2026-11-23T16:33:45Z",
    "Call for papers for ITP 2027, the eighteenth Interactive Theorem Proving conference, held August 3–6, 2027 in Glasgow.",
    "traytel",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "arxiv:2612.04372",
@@ -2617,7 +2878,8 @@
    "2026-11-23T15:44:56Z",
    "Measures knowledge compression and reuse in AI and human mathematics using dependency structure recorded in shared formal libraries of theorems.",
    "Yunkun He, Hankun Jiang, Junliu Jiang, Xiaoyang Zhang, Alec Kirkley",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:f7558c896f7eaef5",
@@ -2628,7 +2890,8 @@
    "2026-11-23T15:10:56Z",
    "Call for problems for VerifyThis 2027, the verification competition held at ETAPS on 10–11 April 2027, with submissions due 18 December 2026.",
    "neea",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:8860a2ec668aefee",
@@ -2639,7 +2902,8 @@
    "2026-11-23T15:06:47Z",
    "An experimental Rocq plugin that extracts Rocq definitions to TypeScript ES modules, generating strict-mode-checked code.",
    "smorimoto",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "arxiv:2611.30750",
@@ -2650,7 +2914,8 @@
    "2026-11-23T14:24:36Z",
    "Non-amplification rule for AI agent tool schema updates, with a Coq proof of composition and regression tests.",
    "Yulliwas Ameur, Samia Bouzefrane, Soumya Banerjee",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:41cf18d0c932cd46",
@@ -2661,7 +2926,8 @@
    "2026-11-23T13:20:41Z",
    "Lean0 is a work-in-progress axiomatization of Lean 4's type theory in Metamath Zero, with proof extraction from nanoda and validation of Init and Std.",
    "Graham Leach-Krouse",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:379edcc2ec0682c5",
@@ -2672,7 +2938,8 @@
    "2026-11-23T12:18:31Z",
    "Lean Zulip discussion thread for the new extensible auto-formatter announcement.",
    "Marc Huisinga",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:8653215793e071f4",
@@ -2683,7 +2950,8 @@
    "2026-11-23T12:16:53Z",
    "Announcement that an extensible auto-formatter for Lean has been merged, to be released in v4.38.0-rc1.",
    "Marc Huisinga",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:d3573e18bce86ec3",
@@ -2694,7 +2962,8 @@
    "2026-11-23T11:50:53Z",
    "Post linking to the Lean reference documentation page on validating Lean proofs.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:fc55ee4efb9bd311",
@@ -2705,7 +2974,8 @@
    "2026-11-23T11:46:54Z",
    "Post linking to Peter Selinger's course page on using Lean for mathematics.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:75aa9643fd43477d",
@@ -2716,7 +2986,8 @@
    "2026-11-23T11:20:28Z",
    "A post by Dhruv Gupta says he formalized the fundamental theorem of statistical learning in Lean in three weeks, linking an OpenReview paper.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:e96a58f2056fe94b",
@@ -2727,7 +2998,8 @@
    "2026-11-23T10:39:45Z",
    "Paper on interval-based verification of neural networks, presented as formally verified in Isabelle/HOL.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:a0961ac118cfb251",
@@ -2738,7 +3010,8 @@
    "2026-11-23T08:24:16Z",
    "English version of the weekly reading list covering AI for math, autoformalization, and interactive theorem provers including Lean, Coq and Isabelle.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:61a6efb4d54ffc9b",
@@ -2749,7 +3022,8 @@
    "2026-11-23T08:23:19Z",
    "Weekly reading list from José A. Alonso covering AI for math, autoformalization, and proof assistants such as Lean, Coq, Isabelle and HOL Light.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:cd311e7d91784d10",
@@ -2760,7 +3034,8 @@
    "2026-11-23T08:00:36Z",
    "A Lean Zulip discussion on whether a formally verified Lean proof with a misleading definition establishes a claimed result, framed around an AI-generated…",
    "Bulhwi Cha",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:610f4df395ff3d12",
@@ -2771,7 +3046,8 @@
    "2026-11-23T07:59:15Z",
    "Richard MacManus argues that formal verification is an emerging way to fight low-quality AI-generated content, linking to a Latent Space essay.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:76af61a66b4b6ea1",
@@ -2782,7 +3058,8 @@
    "2026-11-23T07:16:20Z",
    "Lean Zulip discussion on why to clean up the multimillion-line Riemann hypothesis proof and what it would achieve.",
    "Kevin Buzzard",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:ca09765b33ea4531",
@@ -2793,7 +3070,8 @@
    "2026-11-23T05:00:49Z",
    "Blog post discussing the scale of a 17-million-line Lean codebase.",
    "seizethecheese",
-   "hackernews-top"
+   "hackernews-top",
+   ""
   ],
   [
    "arxiv:2611.26906",
@@ -2804,7 +3082,8 @@
    "2026-11-23T05:00:00Z",
    "Presents BudgetPV, a budget-aware predict-and-verify system allocating heterogeneous LLM solvers across subgoals in theorem proving.",
    "Wei Jiang, Ziran Liu, Wei Wang",
-   "arxiv-rss"
+   "arxiv-rss",
+   ""
   ],
   [
    "u:ea6aea79862d0c1c",
@@ -2815,7 +3094,8 @@
    "2026-11-23T04:34:57Z",
    "Lean Zulip discussion on whether Lean 4 is equiconsistent with ZFC, noting a gap in an earlier thesis and the lack of an agreed definition of Lean 4.",
    "Timothy Chow",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:b0da3d1e88e0981a",
@@ -2826,7 +3106,8 @@
    "2026-11-23T01:50:23Z",
    "Hacker News item linking to a treemap visualization of the Riemann Hypothesis Lean proof.",
    "pengowray",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:be95130e07f461d2",
@@ -2837,7 +3118,8 @@
    "2026-11-22T23:20:56Z",
    "Post on the limitations of formal verification, applied to the recent Lean proof of the Riemann Hypothesis.",
    "@orderwithchaos@mastodon.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:494cdeeb76e81318",
@@ -2848,7 +3130,8 @@
    "2026-11-22T23:16:14Z",
    "Lean Zulip post from the Lean FRO and Mathlib Initiative about community statements, with a dissenting comment.",
    "Antoine Chambert-Loir",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:ae6e6a35191d1707",
@@ -2859,7 +3142,8 @@
    "2026-11-22T23:12:10Z",
    "Hacker News item linking to a progress map for a Lean formalization of Alessandro Masullo's manuscript.",
    "Qision",
-   "hackernews"
+   "hackernews",
+   ""
   ],
   [
    "u:9d290273e9d2442b",
@@ -2870,7 +3154,8 @@
    "2026-11-22T20:57:56Z",
    "Claims a Lean-verified result that the maximum nonlinearity of a balanced 9-variable Boolean function is 240.",
    "Daniel Shittu",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "arxiv:2611.29738",
@@ -2881,7 +3166,8 @@
    "2026-11-22T20:05:53Z",
    "TPTL-dist temporal logic and sequent calculus for verifying real-time distributed systems, formalised in Agda with proof search.",
    "Javier Enríquez Mendoza, Sam Speight, Vincent Rahli",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:26b8afe8d4a5e32b",
@@ -2892,7 +3178,8 @@
    "2026-11-22T19:28:24Z",
    "684-page natural-language exposition of Alpöge's Lean proof of the Riemann Hypothesis, with a mapping to Lean declarations.",
    "@arhamzahid235711@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:4333f1d3c2e0802a",
@@ -2903,7 +3190,8 @@
    "2026-11-22T19:18:04Z",
    "Lean Zulip discussion on the role of AI and human-tool relationships after a formally verified Riemann hypothesis proof in Lean.",
    "Shirin Shafaie",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "u:cdc30122f86829d6",
@@ -2914,7 +3202,8 @@
    "2026-11-22T19:10:59Z",
    "Lean Zulip thread on hosting a repo that freezes the original Riemann Hypothesis proof attempt so it can be compiled and publicly verified.",
    "Hang Lu Su",
-   "lean-zulip-discussions"
+   "lean-zulip-discussions",
+   ""
   ],
   [
    "arxiv:2611.29603",
@@ -2925,7 +3214,8 @@
    "2026-11-22T16:52:44Z",
    "Hashing-based equivalence search that finds duplicate theorems across about 200k Mathlib theorems, beyond the syntactic duplicate linter.",
    "Samuel Leßmann, Simon Henniger, Gabriel Poesia, Nada Amin",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:d528d8cd29196429",
@@ -2936,7 +3226,8 @@
    "2026-11-22T12:30:21Z",
    "Link to an interactive dependency tree for exploring the Lean proof of the Riemann Hypothesis.",
    "@EvoMRI@mastodon.social",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:4d92dcb72ea011ac",
@@ -2947,7 +3238,8 @@
    "2026-11-22T10:56:21Z",
    "Lean course through examples, from basics to AI-assisted formalization, by David Muñoz-Lahoz.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:e97da3b0e0d370d2",
@@ -2958,7 +3250,8 @@
    "2026-11-22T10:50:42Z",
    "Site offering tools to autoformalize mathematics in Lean by David Muñoz-Lahoz.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:73966443581772ee",
@@ -2969,7 +3262,8 @@
    "2026-11-22T08:25:50Z",
    "Beginner's guide to autoformalizing mathematics in Lean by Liehr, Muñoz-Lahoz and Taylor.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:d70b47a7896f1646",
@@ -2980,7 +3274,8 @@
    "2026-11-22T08:23:33Z",
    "Mitchell Taylor's post Lean for the working mathematician, shared on Mathstodon.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   "u:08638e800f91cf17"
   ],
   [
    "u:befaa0b537b99747",
@@ -2991,7 +3286,8 @@
    "2026-11-22T03:46:15Z",
    "Lean and Mathlib communities confirm Alpöge's 17-million-line Riemann Hypothesis proof passed independent checks including the kernel.",
    "@nemo@manganiello.tech",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:8c2ea09b22312bd6",
@@ -3002,7 +3298,8 @@
    "2026-11-21T18:04:47Z",
    "Lean game by Emily Riehl introducing informal dependent type theory at an introduction-to-proofs level.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:08638e800f91cf17",
@@ -3013,7 +3310,8 @@
    "2026-11-21T17:16:37Z",
    "Guest post by Mitchell Taylor on using Lean for working mathematicians, adapted from a talk at Imperial's PDE seminar.",
    "xenaproject",
-   "xena"
+   "xena",
+   "u:08638e800f91cf17"
   ],
   [
    "arxiv:2611.28916",
@@ -3024,7 +3322,8 @@
    "2026-11-21T16:44:48Z",
    "End-to-end theory of compositional symbolic execution formalized in Rocq, connecting expressive specifications to verified SMT-LIB solver use.",
    "Shivanandan Tamil Kumaran, Andreas Lööw, Philippa Gardner",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:7285cad39d74b239",
@@ -3035,7 +3334,8 @@
    "2026-11-21T16:34:00Z",
    "Lean and Mathlib communities certify Levent Alpöge's Lean proof of the Riemann Hypothesis as correct.",
    "Lean FRO",
-   "lean-fro-bluesky"
+   "lean-fro-bluesky",
+   "u:18d9f9bc59b30c8a"
   ],
   [
    "u:1e3f9e33b1752f77",
@@ -3046,7 +3346,8 @@
    "2026-11-21T15:53:42Z",
    "Verbose Lean edition of Reintroduction to Proofs, a Lean-based course by Bentkamp and Eugster.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:9c836c18b69ca883",
@@ -3057,7 +3358,8 @@
    "2026-11-21T15:15:47Z",
    "Joint Lean and Mathlib statement endorsed by Lean FRO and Mathlib Initiative on the Lean verification of the Riemann Hypothesis.",
    "@leanprover@functional.cafe",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2611.28819",
@@ -3068,7 +3370,8 @@
    "2026-11-21T14:08:58Z",
    "Collects 4,076 audited examples of changes between paper text and Lean formalizations from 832 projects to study autoformalization fidelity.",
    "Ayush Khaitan, Liam Fowl, Tomàs Ortega, Alex Kontorovich, Sanjeev Arora",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:18d9f9bc59b30c8a",
@@ -3079,7 +3382,8 @@
    "2026-11-21T13:55:00Z",
    "Lean and Mathlib communities endorse Levent Alpöge's 17-million-line Lean proof of the Riemann Hypothesis after verifying it.",
    "Lean and Mathlib communities",
-   "lean-blog"
+   "lean-blog",
+   "u:18d9f9bc59b30c8a"
   ],
   [
    "u:b0b14f1bf3f84607",
@@ -3090,7 +3394,8 @@
    "2026-11-21T13:11:55Z",
    "Paper on using Lean to move system identification proofs from pen-and-paper to machine-checked form.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:ba4bc0e3f651c8d8",
@@ -3101,7 +3406,8 @@
    "2026-11-21T13:06:46Z",
    "Paper on refining LLM math proofs from sorry placeholders to complete proofs via angelic execution, with Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:898fcec95b056c4f",
@@ -3112,7 +3418,8 @@
    "2026-11-21T13:02:49Z",
    "Turing agent paper on agentic formal verification for mathematical research, by Yang Chen et al.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   "arxiv:2611.21299"
   ],
   [
    "u:14594582fd53b35d",
@@ -3123,7 +3430,8 @@
    "2026-11-21T12:54:01Z",
    "Shares a CMU report on domain theory formalized in Lean 4 by Ericson, Scott, D'Silva and Milnes.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:ad70c7b93318521d",
@@ -3134,7 +3442,8 @@
    "2026-11-21T12:49:22Z",
    "Formally verified convergence theorem for the tug-of-war scheme of the normalized p-Laplacian, by Manfredi and Moosavi.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "arxiv:2611.28704",
@@ -3145,7 +3454,8 @@
    "2026-11-21T09:58:05Z",
    "Proposes verified checkers that do not trust SAT, SMT or answer-set solvers, so solver unsat answers can be checked in formal verification.",
    "Tobias Philipp",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.28436",
@@ -3156,7 +3466,8 @@
    "2026-11-21T00:17:56Z",
    "SafeJIT, a JavaScript engine with a speculating JIT, has a machine-checked Lean 4 proof that its RISC-V and x86-64 binaries never crash.",
    "Gabriel Ebner",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.28430",
@@ -3167,7 +3478,8 @@
    "2026-11-21T00:02:25Z",
    "Statistical comparison of two human-written and four AI-generated Lean libraries against Mathlib, with released analysis package.",
    "Justin Asher, Pietro Pellegrino",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.28388",
@@ -3178,7 +3490,8 @@
    "2026-11-20T22:47:55Z",
    "Verified Hamiltonian simulation compiler in the Rocq proof assistant, proving an end-to-end approximation error bound for generated circuits.",
    "Bhuwan Joshi, Zoukarneini Difaizi Tagba, Zhi Xiang Chong, Liyi Li",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:a0929aaff4953010",
@@ -3189,7 +3502,8 @@
    "2026-11-20T21:46:43Z",
    "Live feed monitoring an independent Lean check of the GRH proof.",
    "@rzeta0@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:1b9cafd171f4a5b1",
@@ -3200,7 +3514,8 @@
    "2026-11-20T21:41:05Z",
    "Social post encouraging newcomers to start learning Lean without needing a PhD.",
    "@rzeta0@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:1b599e79317e20ab",
@@ -3211,7 +3526,8 @@
    "2026-11-20T17:43:59Z",
    "Scientific American report on an Anthropic mathematician's claimed proof of the Riemann Hypothesis.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-leanprover"
+   "mathstodon-leanprover",
+   ""
   ],
   [
    "u:7eb958ff228ce115",
@@ -3222,7 +3538,8 @@
    "2026-11-20T17:27:38Z",
    "Archive of Formal Proofs entry formalizing path lifting and homology of the circle and punctured plane in Isabelle/HOL.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:fd71a9d69b0ab322",
@@ -3233,7 +3550,8 @@
    "2026-11-20T16:21:05Z",
    "Shared HN thread on Levent Alpöge's claimed proof of the Riemann Hypothesis, developed with Claude.",
    "@best30@welley.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2611.27553",
@@ -3244,7 +3562,8 @@
    "2026-11-20T12:49:46Z",
    "Presents iBuchi, a compositional temporal specification language for reasoning about Interaction Trees in effectful programs.",
    "Linyu Yang, Jianwei Yin, Mingshuai Chen",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.27487",
@@ -3255,7 +3574,8 @@
    "2026-11-20T11:32:52Z",
    "Presents a Lean 4 formalisation of neural tangent kernel convergence theory for two-layer networks with an end-to-end machine-checked theorem.",
    "Hao Zhu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:8676f7f6becc11a9",
@@ -3266,7 +3586,8 @@
    "2026-11-19T20:10:00Z",
    "Lean v4.37.0-rc1 cuts Mathlib build instructions by 23.6%, the largest drop since the December 2025 peak.",
    "Lean FRO",
-   "lean-fro-bluesky"
+   "lean-fro-bluesky",
+   ""
   ],
   [
    "u:456db17d91515c25",
@@ -3277,7 +3598,8 @@
    "2026-11-19T20:02:05Z",
    "Podcast episode discussing what mathematical proof can tell us about software and AI's role in formal code verification.",
    "@TWiT@mastodon.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2611.26754",
@@ -3288,7 +3610,8 @@
    "2026-11-19T19:49:06Z",
    "Argues that LLM-driven science needs human re-checking and contrasts it with proof assistants like Lean 4 and Coq in mathematics.",
    "Michael G. Medvedev, Nikolai V. Krivoshchapov, Stepan N. Ostarkov",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.26507",
@@ -3299,7 +3622,8 @@
    "2026-11-19T17:55:44Z",
    "New proof that hereditary permutations of simply typed lambda-calculus isomorphisms are definable, staying within normal typed terms.",
    "Thorsten Altenkirch",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:c6031e195e7bf55c",
@@ -3310,7 +3634,8 @@
    "2026-11-19T16:43:23Z",
    "PhysLib, a community project digitalizing physics results into Lean 4.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:7e7ff93a0c8a5fcf",
@@ -3321,7 +3646,8 @@
    "2026-11-19T16:26:25Z",
    "Session 4 slides of a course on formalizing mathematics in Lean with AI, covering four areas and a own theorem.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "arxiv:2611.26221",
@@ -3332,7 +3658,8 @@
    "2026-11-19T15:00:25Z",
    "Proves and mechanizes in Lean 4 a data-flow summary approach for calls from programs to LLMs in LLM-integrated applications.",
    "Zihao Xu, Yuekang Li, Ruitao Feng, Haifeng Shen",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:d33c9070af27009e",
@@ -3343,7 +3670,8 @@
    "2026-11-19T13:42:47Z",
    "Security advisory for an XSS vulnerability in Verso's generated HTML, fixed in v4.36.0; not about formal methods.",
    "David Thrane Christiansen",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:fc3fa5dac97aa48c",
@@ -3354,7 +3682,8 @@
    "2026-11-19T13:36:50Z",
    "Session 3 slides of a course on formalizing mathematics in Lean with AI, covering AI tools.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "u:0489b0a7435fbe6d",
@@ -3365,7 +3694,8 @@
    "2026-11-19T12:27:57Z",
    "Session slides from a course on formalizing mathematics in Lean with AI, covering paper-to-Lean translation.",
    "@Jose_A_Alonso@mathstodon.xyz",
-   "mathstodon-itp"
+   "mathstodon-itp",
+   ""
   ],
   [
    "arxiv:2611.25599",
@@ -3376,7 +3706,8 @@
    "2026-11-19T06:46:27Z",
    "Introduces Tether, a verified stateful policy engine for system-level monitoring of AI agents' shell commands and side effects.",
    "Meghana Aparna Sistla, Alaia Solko-Breslin, Somesh Jha, Aditya Kanade, Krishnamurthy Dj Dvijotham",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:4108899a165581dd",
@@ -3387,7 +3718,8 @@
    "2026-11-18T22:08:59Z",
    "Johan Commelin and Adam Topaz receive the inaugural AMS Milestone Prize for formalizing the Liquid Tensor Experiment in Lean.",
    "Alex Kontorovich",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2611.25174",
@@ -3398,7 +3730,8 @@
    "2026-11-18T21:00:33Z",
    "Presents a Rust semidefinite programming solver whose full correctness verification in Verus was generated by Claude.",
    "Perry Hart",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2612.02476",
@@ -3409,7 +3742,8 @@
    "2026-11-18T20:56:45Z",
    "Interactive visual analytics framework for probabilistic model checking results of Population CTMCs, linking tool outputs to formal verification.",
    "Ishara Mawelle Kankanamge, Joshua Jeppson, Bingqing Hu, Landon Taylor, Zhen Zhang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.24788",
@@ -3420,7 +3754,8 @@
    "2026-11-18T17:35:47Z",
    "Describes Isabelle Pool Server, a pooled HTTP verification service for warm Isabelle sessions supporting proof checking, branching and multi-agent proving.",
    "Xuanwei Ren, Wenda Li",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.24649",
@@ -3431,7 +3766,8 @@
    "2026-11-18T15:52:18Z",
    "Presents Nyarlathotep, an asynchronous nondeterministic choreographic programming framework with labelled transition system semantics for distributed systems.",
    "Xueying Qin, Marco Peressotti, Fabrizio Montesi",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:bc0aec336467039e",
@@ -3442,7 +3778,8 @@
    "2026-11-18T13:48:41Z",
    "Release candidate 1 of Lean 4 v4.37.0, with a link to the release notes.",
    "github-actions[bot]",
-   "lean4-releases"
+   "lean4-releases",
+   ""
   ],
   [
    "arxiv:2611.24083",
@@ -3453,7 +3790,8 @@
    "2026-11-18T09:11:18Z",
    "Proposes verifiable symbolic policy adaptation for safe reinforcement learning, using formal verification to check policy safety constraints.",
    "Paul König, Sascha Marton, Stefan Lüdtke, Christian Bartelt",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:6b47f3e610f3622c",
@@ -3464,7 +3802,8 @@
    "2026-11-18T00:00:00Z",
    "Formalization of lexicographic breadth-first search entered in the Archive of Formal Proofs.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "u:2226859d230100de",
@@ -3475,7 +3814,8 @@
    "2026-11-17T17:59:00Z",
    "Lean 4.36.0 release with 222 changes focused on consolidation and performance, including a 12% faster Mathlib build.",
    "Lean FRO",
-   "lean-fro-bluesky"
+   "lean-fro-bluesky",
+   ""
   ],
   [
    "u:d0f99c471d88ac28",
@@ -3486,7 +3826,8 @@
    "2026-11-17T17:58:38Z",
    "Announcement of Lean 4.36.0 with 222 changes, including 30 performance improvements.",
    "@leanprover@functional.cafe",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:586bb6a14034af20",
@@ -3497,7 +3838,8 @@
    "2026-11-17T17:56:40Z",
    "Announcement of the TLA+ 2026 Community Survey asking about TLA+ use.",
    "@lmstr@chaos.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2611.22613",
@@ -3508,7 +3850,8 @@
    "2026-11-17T11:29:58Z",
    "Adds a Python backend to the Isabelle/HOL code generator, extending verified implementations to Python for scientific computing and education.",
    "Nikolaus Huber, Roly Perera, Dominic Orchard",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:e9b2b2f349e2a752",
@@ -3519,7 +3862,8 @@
    "2026-11-17T10:41:38Z",
    "Rocq 9.2 and coq-lsp compiled to WebAssembly, running in the browser with 57 downloadable packages.",
    "rboudrouss",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "arxiv:2611.22523",
@@ -3530,7 +3874,8 @@
    "2026-11-17T10:16:55Z",
    "Formalises Markov chains and reward models in Isabelle/HOL using a free monoid view for path abstraction and cumulative rewards.",
    "Arnd Hartmanns, Robert Modderman",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.21826",
@@ -3541,7 +3886,8 @@
    "2026-11-16T19:42:30Z",
    "Argues category theory offers reusable programming language semantics and logical relations for proof assistants, a position on metatheory reuse.",
    "Steven Schaefer, Johnson He, Max S. New",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:57a3597d55b9adc6",
@@ -3552,7 +3898,8 @@
    "2026-11-16T18:42:15Z",
    "Lean formalization of the minimal model program in dimension at most four.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2611.21421",
@@ -3563,7 +3910,8 @@
    "2026-11-16T17:11:59Z",
    "AuXSpec autoformalizes program specifications in Lean using executable postconditions as scalable feedback for training specification models.",
    "Haocheng Wang, Weixuan Yuan, Florian Hübler, Yinya Huang, Zhijiang Guo",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.21299",
@@ -3574,7 +3922,8 @@
    "2026-11-16T16:02:37Z",
    "Turing Agent orchestrates end-to-end formal verification of research-level mathematics, integrating theorem proving to check AI-generated proofs.",
    "Yang Chen, Qianyi Wang, Ronghui Yang, Zhanhao Li, Yu Cong",
-   "arxiv-api"
+   "arxiv-api",
+   "arxiv:2611.21299"
   ],
   [
    "u:385a630bf442ac11",
@@ -3585,7 +3934,8 @@
    "2026-11-16T15:56:55Z",
    "Blueprint and paper with Isabelle/HOL formal pieces for a robust offset result, with statement status tracking.",
    "@karlesmarin@mathstodon.xyz",
-   "mathstodon-isabelle"
+   "mathstodon-isabelle",
+   ""
   ],
   [
    "u:6657ef7daff028e4",
@@ -3596,7 +3946,8 @@
    "2026-11-16T15:45:27Z",
    "Release of Lean 4 v4.36.0 with a link to the release notes.",
    "github-actions[bot]",
-   "lean4-releases"
+   "lean4-releases",
+   ""
   ],
   [
    "arxiv:2611.21084",
@@ -3607,7 +3958,8 @@
    "2026-11-16T13:32:37Z",
    "CompCert4Lean ports CompCert's verified compiler core from Rocq to Lean in six weeks using parallel LLM agents, discharging all 4,908 proof obligations.",
    "Cong Wang, Zhiyang Chen, Fan Long, Martin Rinard",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.21009",
@@ -3618,7 +3970,8 @@
    "2026-11-16T12:33:24Z",
    "Learns neural controllers and control Lyapunov functions with structural guarantees, using mixed-integer programming to formally verify stability conditions.",
    "Jose Luis Ledesma Martin, Patricia Pauli",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.20781",
@@ -3629,7 +3982,8 @@
    "2026-11-16T09:31:42Z",
    "ReachECO uses failed multi-step reachability analysis to synthesize constraints that repair learned controllers for safety.",
    "Fabian Kresse, Sobhan Gharanfoli, Nikolaus Vertovec, Alessandro Abate, Thomas A. Henzinger",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:468a3240a3c2be4d",
@@ -3640,7 +3994,8 @@
    "2026-11-16T08:39:04Z",
    "Discussion of AI-generated simplified proofs compared with Rocq tactics like auto that generate proofs automatically.",
    "@raichoo@chaos.social",
-   "mathstodon-rocq"
+   "mathstodon-rocq",
+   ""
   ],
   [
    "arxiv:2611.20671",
@@ -3651,7 +4006,8 @@
    "2026-11-16T07:33:22Z",
    "MASTA is a multi-agent system that turns natural-language protocol descriptions into complete Tamarin models for security protocol verification.",
    "Yongkang Xiao, Qiyi Deng, Jing Chen, Min Shi, Ju Ma",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.20576",
@@ -3662,7 +4018,8 @@
    "2026-11-16T06:00:59Z",
    "Introduces view types for Rust to allow partial borrows, so methods can borrow only the fields they use, reducing borrow conflicts.",
    "Sasha Pak, Richard Willie, Umang Mathur, Fabian Muehlboeck, Alex Potanin",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:3bb52d5ae84c9b58",
@@ -3673,7 +4030,8 @@
    "2026-11-15T22:55:03Z",
    "Brief post noting that the Coq proof assistant has been renamed to Rocq.",
    "@raichoo@chaos.social",
-   "mathstodon-rocq"
+   "mathstodon-rocq",
+   ""
   ],
   [
    "u:5ad97a007096098b",
@@ -3684,7 +4042,8 @@
    "2026-11-15T22:53:14Z",
    "Programmer learning Agda syntax and tactics, comparing them with Idris.",
    "@raichoo@chaos.social",
-   "mathstodon-agda"
+   "mathstodon-agda",
+   ""
   ],
   [
    "arxiv:2611.33193",
@@ -3695,7 +4054,8 @@
    "2026-11-15T21:55:37Z",
    "Formal foundations for open-source game theory, with a concrete proof system, a resolved open problem, and the framework mechanized in Lean.",
    "Colomban Duclaux, Riccardo Formenti, Pepijn Cobben, Terry Jingchen Zhang, Bernhard Schölkopf",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:fd66bb890c55936e",
@@ -3706,7 +4066,8 @@
    "2026-11-15T18:19:12Z",
    "Post on an infidelity bound for phonon-memory processors with a paper and blueprint, which may include Isabelle formal content.",
    "@karlesmarin@mathstodon.xyz",
-   "mathstodon-isabelle"
+   "mathstodon-isabelle",
+   ""
   ],
   [
    "arxiv:2611.19940",
@@ -3717,7 +4078,8 @@
    "2026-11-15T11:14:32Z",
    "Hypersequent calculus for cyclic involutive residuated lattices with a strong standard completeness proof for many-valued logic.",
    "SanMin Wang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.23319",
@@ -3728,7 +4090,8 @@
    "2026-11-15T08:09:09Z",
    "Reuses a formal Lean 4 relativistic Vlasov-Maxwell library to produce proofs and numerical bounds certifying particle-in-cell plasma simulation references.",
    "Bowen Zhu, Jian Wu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.19618",
@@ -3739,7 +4102,8 @@
    "2026-11-14T20:59:56Z",
    "qlin is a compiler for dynamic quantum circuits that reduces latency via rewrites, with the latency-preserving property proved in Lean 4.",
    "Rylan Malarchick",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.19569",
@@ -3750,7 +4114,8 @@
    "2026-11-14T19:00:01Z",
    "Fine-tunes small language models to synthesise loop invariants for program verification using failure-driven data from semantic mutations.",
    "Daragh King, Vasileios Koutavas",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.19505",
@@ -3761,7 +4126,8 @@
    "2026-11-14T16:56:19Z",
    "Formalizes the denotational semantics of einsum-style tensor operations and mechanically verifies rewriting rules that improve tensor performance.",
    "Yafei Yang, Chung-chieh Shan",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:0f2fd79426988985",
@@ -3772,7 +4138,8 @@
    "2026-11-14T00:01:30Z",
    "DeepMind GitHub library in Lean 4 for specifying and verifying quantum programs using quantum Hoare logic.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:e4c2ea4b611338c3",
@@ -3783,7 +4150,8 @@
    "2026-11-13T18:23:14Z",
    "Lean 4 formalization of published theorems from outside the classification of finite simple groups, built on the CFSG corpus.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2611.18369",
@@ -3794,7 +4162,8 @@
    "2026-11-13T16:15:18Z",
    "Proves maximum cardinality search orderings are preserved under certain edge updates, with the results verified in Lean.",
    "Md Thoriqul Islam Thonmay, Gregory Morse",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.18220",
@@ -3805,7 +4174,8 @@
    "2026-11-13T14:24:26Z",
    "Introduces the Lean 4 proof assistant to a system identification and control audience, showing how Lean proofs are read and checked by the kernel.",
    "Manas Mejari, Dario Piga, Marco Forgione",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:0458af2870998c0e",
@@ -3816,7 +4186,8 @@
    "2026-11-13T12:36:55Z",
    "Announcement of Agda 2.9.0, a release of the dependently typed proof assistant with release notes linked.",
    "",
-   "mathstodon-agda"
+   "mathstodon-agda",
+   ""
   ],
   [
    "arxiv:2611.18055",
@@ -3827,7 +4198,8 @@
    "2026-11-13T11:28:29Z",
    "DeCompCert is a Rocq-verified decompiler for CompCert-generated AArch64 assembly, combining verified transformations with translation validation.",
    "Swarn Priya, Basavesh Ammanaghatta Shivakumar, Thomas Gilray, Kristopher Micinski",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.18036",
@@ -3838,7 +4210,8 @@
    "2026-11-13T11:05:17Z",
    "R2C2 validates C-to-Rust translation by proving in Rocq that the Rust program refines the C program at the LLVM IR level.",
    "Eunsu Kim, Sukyoung Ryu, Jaemin Hong",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:a59c66f716370b1a",
@@ -3849,7 +4222,8 @@
    "2026-11-13T10:32:53Z",
    "Release notes for Agda 2.9.0, covering parallel type checking, WASM support, local rewrite rules and a termination checker update.",
    "github-actions[bot]",
-   "agda-releases"
+   "agda-releases",
+   ""
   ],
   [
    "u:030bafd6394647a8",
@@ -3860,7 +4234,8 @@
    "2026-11-13T08:55:56Z",
    "Lean will drop binary releases for Intel-based macOS starting with version 4.43.0, with aarch64 macOS still supported.",
    "Julia Markus Himmel",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2611.17884",
@@ -3871,7 +4246,8 @@
    "2026-11-13T08:22:47Z",
    "Mechanizes soundness, completeness and consistency of Church's simple type theory in Isabelle/HOL, with and without an axiom of infinity.",
    "Christoph Benzmüller, Daniel Kirchner",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:9a5d4cfa33de8a17",
@@ -3882,7 +4258,8 @@
    "2026-11-13T00:00:00Z",
    "Archive of Formal Proofs entry on tokenization, indentation-sensitive grammars and executable recognizers.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "u:762f03f8984448f6",
@@ -3893,7 +4270,8 @@
    "2026-11-12T16:19:40Z",
    "Course announcement for a graduate seminar on Agentic Proof Engineering at UPenn, starting January 2027, with a live webinar.",
    "bcpierce00",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:3e1fe3e86fff1ca8",
@@ -3904,7 +4282,8 @@
    "2026-11-12T14:55:55Z",
    "Formal Lean proof that the Riemann hypothesis holds up to height 100,000,300, covering the first 248,008,818 zeros.",
    "Salvatore Mercuri",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2611.16886",
@@ -3915,7 +4294,8 @@
    "2026-11-12T14:48:38Z",
    "Presents a ten-step workflow for LLM-assisted development of machine-checked verifications in Dafny, covering specifications, invariants and solver tuning.",
    "Wieger Wesselink, Kees Huizing, Huub van de Wetering",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:6320a20aac8c6e41",
@@ -3926,7 +4306,8 @@
    "2026-11-12T13:22:54Z",
    "Post on Ars Technica coverage of Signal's encryption passing an AI-powered formal verification check.",
    "@GeorgWeissenbacher@fediscience.org",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:f237589ca492ef3e",
@@ -3937,7 +4318,8 @@
    "2026-11-12T09:11:42Z",
    "DeepMind announces AlphaProof Code for verifying complex software at depth.",
    "@frankel@mastodon.top",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   "u:f8c1a7370c130fe5"
   ],
   [
    "u:493748425ffbe989",
@@ -3948,7 +4330,8 @@
    "2026-11-12T00:50:07Z",
    "Xena post explaining how to interpret claims that a theorem is correct because it was checked in Lean.",
    "xenaproject",
-   "xena"
+   "xena",
+   ""
   ],
   [
    "u:ec43670fe5757bca",
@@ -3959,7 +4342,8 @@
    "2026-11-11T23:37:42Z",
    "A Lean 4 repository giving a proof of the Ramanujan–Petersson conjecture for holomorphic cusp forms of weight k ≥ 2, arbitrary level and character.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:a7899944b31c35a5",
@@ -3970,7 +4354,8 @@
    "2026-11-11T15:15:20Z",
    "Post on DeepMind agents formally verifying Signal's code down to machine instructions in Lean, finding two old bugs.",
    "@mohith808@mastodon.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2611.15548",
@@ -3981,7 +4366,8 @@
    "2026-11-11T14:33:54Z",
    "DafnyCert produces checkable certificates showing whether a Dafny specification is weak or strong, using alternative implementations and witness inputs.",
    "Álvaro Silva, Isabel Amaral, Ruben Martins, Alexandra Mendes",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.15207",
@@ -3992,7 +4378,8 @@
    "2026-11-11T09:03:05Z",
    "Pre-QED argues agentic formal verification needs deep environment specifications rather than shallow fuzz harnesses reused as specs.",
    "Tristan Lim, Haoxin Tu, Mehtab Zafar, Zhengxiong Luo, Abhik Roychoudhury",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.15108",
@@ -4003,7 +4390,8 @@
    "2026-11-11T06:35:29Z",
    "Proposes a proof-relevant type theory for verified science that keeps distinct derivations of a claim, contrasting with proof irrelevance in Coq, Agda and Lean.",
    "Hans-Martin Will",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:cffadc382921a71f",
@@ -4014,7 +4402,8 @@
    "2026-11-11T05:23:28Z",
    "Guest post by several authors on a modern reorganization of mathematics around the Weil conjectures, with no formalization angle.",
    "xenaproject",
-   "xena"
+   "xena",
+   ""
   ],
   [
    "u:2c66c6060e21901d",
@@ -4025,7 +4414,8 @@
    "2026-11-11T02:42:47Z",
    "Lean 4 formalization of Faltings' theorem (Mordell conjecture) via Bombieri–Vojta, built on the Stacks Project in Lean.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:726819dae40cc1b4",
@@ -4036,7 +4426,8 @@
    "2026-11-11T00:20:46Z",
    "A GitHub repository for SafeJIT, a JavaScript JIT engine said to be verified down to the machine code, created in November 2026.",
    "microsoft",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:60e3525eb46bf736",
@@ -4047,7 +4438,8 @@
    "2026-11-11T00:04:03Z",
    "Post reporting DeepMind researchers used an AI tool to formally verify that the Signal protocol works as intended.",
    "@BenjaminHCCarr@hachyderm.io",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:24979e228fa3949b",
@@ -4058,7 +4450,8 @@
    "2026-11-10T22:50:34Z",
    "Lean 4 formalization of Ken Ono's supersingular congruences from modular forms for chromatic homotopy.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2611.14201",
@@ -4069,7 +4462,8 @@
    "2026-11-10T15:22:03Z",
    "CFGKAT extends guarded Kleene Algebra with Tests with non-local control flow and gives a sound and complete axiomatization for program equivalence.",
    "Spencer Van Koevering, Alexandra Silva, Cheng Zhang, Tobias Kappé",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.14106",
@@ -4080,7 +4474,8 @@
    "2026-11-10T13:59:49Z",
    "ProofCoder is an agentic proof synthesis system for Rocq that approaches theorem proving from a coding-agent perspective.",
    "Martim Afonso, Inês Lynce, Maurizio Morisio, João F. Ferreira",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:f8c1a7370c130fe5",
@@ -4091,7 +4486,8 @@
    "2026-11-10T12:02:28Z",
    "DeepMind announces AlphaProof Code, with agents writing three million lines of Lean proofs to verify Signal's core encryption.",
    "",
-   "deepmind-blog"
+   "deepmind-blog",
+   "u:f8c1a7370c130fe5"
   ],
   [
    "arxiv:2611.13697",
@@ -4102,7 +4498,8 @@
    "2026-11-10T07:43:34Z",
    "Shows Gödel's incompleteness theorems hold in Reflective Grounded Arithmetic, in a machine-checked Isabelle/HOL development.",
    "Bryan Ford",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.13627",
@@ -4113,7 +4510,8 @@
    "2026-11-10T06:14:20Z",
    "TopoVerus is an LM-based proof repair approach using learned counterexamples to give actionable feedback in verifier-in-the-loop formal verification.",
    "Yuechun Sun, Jun Yang, Kexin Pei",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.13613",
@@ -4124,7 +4522,8 @@
    "2026-11-10T05:42:16Z",
    "Megrez is a knowledge-guided agent that formalizes textbook mathematics in a Rocq library built on Morse-Kelley set theory.",
    "Tiancheng Xu, Wensheng Yu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:c1023cc8f4691c1f",
@@ -4135,7 +4534,8 @@
    "2026-11-10T03:29:44Z",
    "Literature Links proposal: a JSON format for linking papers to Lean code, motivated by autoformalization trust.",
    "Jack McCarthy",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:62c9b7a5de10c1ac",
@@ -4146,7 +4546,8 @@
    "2026-11-09T22:15:31Z",
    "Repository with 101 Isabelle/HOL theories, some ported from Lean modules, including Young's cosine inequality and submitted entries.",
    "@karlesmarin@mathstodon.xyz",
-   "mathstodon-isabelle"
+   "mathstodon-isabelle",
+   ""
   ],
   [
    "u:efad37eb9464c10f",
@@ -4157,7 +4558,8 @@
    "2026-11-09T21:33:54Z",
    "Lean formalizations for the paper Log-Concavity in Narayana Transforms and Stack-Sorting Fibers.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:8cbfac78780bbb34",
@@ -4168,7 +4570,8 @@
    "2026-11-09T14:41:36Z",
    "ENS de Lyon proof assistant seminar session on Nov 16, 2026, with Rocq tutorial and formal verification talks.",
    "CohenCyril",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "arxiv:2611.13042",
@@ -4179,7 +4582,8 @@
    "2026-11-09T11:58:29Z",
    "Human-in-the-loop framework for checking AI-produced research results, noting Lean translations may differ from the author's text and checks certify only…",
    "György Eigner, Patrik P. Süli, Roland Hollós",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:0a5a7aa670ac5b79",
@@ -4190,7 +4594,8 @@
    "2026-11-09T10:36:43Z",
    "Call for participation in the 2027 Dutch Winter School on Logic and Verification, January 2027 at Leiden University.",
    "robbertkrebbers",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:5be32edb2f7b7a04",
@@ -4201,7 +4606,8 @@
    "2026-11-09T01:10:50Z",
    "Lean 4 formalization of quantum unique ergodicity and the critical crossover for 1-d Gaussian band matrices.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2611.11641",
@@ -4212,7 +4618,8 @@
    "2026-11-08T21:54:58Z",
    "Embeds Syracuse and Collatz maps into entire functions and includes machine-checked multipliers, a dynamics paper with some formal-checking content.",
    "Volkan Dağlı, Zerrin Dağlı, Dağhan Dağlı, Emrah Yurtseven, Murat Emre Özkaya",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.11506",
@@ -4223,7 +4630,8 @@
    "2026-11-08T17:20:48Z",
    "Mechanised definitions of relative security for prompt injection in LLM agents, relative to a reference agent.",
    "Brijesh Dongol",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.12985",
@@ -4234,7 +4642,8 @@
    "2026-11-08T09:06:38Z",
    "PC-QEC is a proof-carrying compilation framework for quantum error correction with circuit-level distance guarantees across four syndrome-extraction schemes.",
    "John Zhuoyang Ye, Jens Palsberg",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.11110",
@@ -4245,7 +4654,8 @@
    "2026-11-08T03:41:45Z",
    "Statopia is an ecosystem for automated formalization and proof discovery in statistics, combining provers with specialized mathematical libraries.",
    "Ziyuan Chen, Tong Gan, Wei Zhang, Ruofei Fang, Boyue Tang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:76e60fabfb8037b4",
@@ -4256,7 +4666,8 @@
    "2026-11-07T06:21:05Z",
    "Lean formalizations accompanying the paper Beyond Mock Modularity: Elliptic Corrections for Higher Dyson Ranks.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:4bdb196c6ef1a465",
@@ -4267,7 +4678,8 @@
    "2026-11-06T22:23:58Z",
    "SLOT, an early-stage formally verified model checker for actor-based languages with I/O, announced on Rocq Discourse.",
    "k32",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "arxiv:2611.10233",
@@ -4278,7 +4690,8 @@
    "2026-11-06T21:18:38Z",
    "Compares AI-generated informal mathematical proofs at the argument level, noting formal verification cannot establish route equivalence.",
    "Matan Tsafrir, Esdras Medeiros, Jorge Poco, Kevin Gomez, Eduardo V. Teixeira",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.09134",
@@ -4289,7 +4702,8 @@
    "2026-11-06T08:08:59Z",
    "Coq formalization of constructing real numbers via filters and ultrafilters, grounded in axiomatic set theory and using non-standard number sets.",
    "Guowei Dou, Wensheng Yu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.09048",
@@ -4300,7 +4714,8 @@
    "2026-11-06T06:21:06Z",
    "LeanDojo-v2 is a library unifying data extraction, fine-tuning, proof search and autocompletion for Lean, with the Lean4Code IDE.",
    "Ryan Hsiang, William Adkisson, Robert Joseph George, Anima Anandkumar",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:4afa2593196bfd17",
@@ -4311,7 +4726,8 @@
    "2026-11-06T00:55:28Z",
    "Lean 4 formalization of the proof of the Weil conjectures.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "u:0f469cc918e5c79e",
@@ -4322,7 +4738,8 @@
    "2026-11-06T00:00:00Z",
    "Archive of Formal Proofs entry formalizing Chvátal's theorem on the Ramsey number of a triangle versus a tree.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "arxiv:2611.08277",
@@ -4333,7 +4750,8 @@
    "2026-11-05T16:44:59Z",
    "LeanContext is a benchmark of 129,826 Lean whole-proof generation problems that separates mathematical context from environment context.",
    "Hang Zhang, Qihao Ye, Litong Liu, Yunbei Zhang, Yugyung Lee",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.07962",
@@ -4344,7 +4762,8 @@
    "2026-11-05T12:58:43Z",
    "TCSExam benchmark for LLMs on TCS research tasks, with submissions checked by the Lean kernel or an executable checker.",
    "Yifan Luo, Zhengying Liu, Yang Yuan, Zhilin Yang, Andrew Chi-Chih Yao",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.07432",
@@ -4355,7 +4774,8 @@
    "2026-11-05T04:28:30Z",
    "Develops the theory of Eigenius, a proof-relevant dependent type theory for a persistent store of typed knowledge over constructive institutions.",
    "Hans-Martin Will",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.07395",
@@ -4366,7 +4786,8 @@
    "2026-11-05T03:44:55Z",
    "Combines physics-informed neural networks with computer-assisted certification and formal verification for nonlinear water waves.",
    "Michal Shavit, Yongji Wang, Tristan Buckmaster",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.07194",
@@ -4377,7 +4798,8 @@
    "2026-11-04T22:34:57Z",
    "SeVerus generates gamified Verus benchmarks from verified projects by removing proof dependencies progressively to test coding agents.",
    "Álvaro F. Silva, Martim Afonso, Nuno Saavedra, Emily First, Alexandra Mendes",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.07073",
@@ -4388,7 +4810,8 @@
    "2026-11-04T19:31:51Z",
    "Cross-agent protocol where one model writes a Dafny predicate from clinical trial criteria and another writes an implementation checked against it.",
    "Priyanath Maji",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:e5d6d97ea224a6e1",
@@ -4399,7 +4822,8 @@
    "2026-11-04T09:57:29Z",
    "Project announcement formalising Federer's Geometric Measure Theory in Rocq, largely written with Codex under supervision.",
    "sk197876",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "arxiv:2611.06962",
@@ -4410,7 +4834,8 @@
    "2026-11-04T08:30:31Z",
    "AutoIP is a Lean library in which linear regularization theory for inverse problems was autoformalized by AI agents, with a review process for formal…",
    "Christian Clason, Tapio Helin, Medet Nursultanov, Lauri Oksanen",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:b6ecc217b5017a2f",
@@ -4421,7 +4846,8 @@
    "2026-11-04T05:03:55Z",
    "A Lean formalization of the Stacks Project.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2611.05695",
@@ -4432,7 +4858,8 @@
    "2026-11-03T22:23:55Z",
    "Semantic framework for information flow downgrading based on the real-ideal paradigm for language-based security.",
    "Suraaj Kanniwadi, Andrew C. Myers",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.05668",
@@ -4443,7 +4870,8 @@
    "2026-11-03T21:56:52Z",
    "Sundance is an open-source SMT solver for program verification in Rust that produces eDRAT proofs and matches Z3 and cvc5 on Verus, Dafny and F* queries.",
    "Amar Shah, Benjamin F. Jones, Can Cebeci, Jason Z. S. Hu, Lee A. Barnett",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.05590",
@@ -4454,7 +4882,8 @@
    "2026-11-03T20:20:57Z",
    "Argues LLM-driven verified code generation conflates verifier acceptance with specification binding and fidelity, illustrated with empirical demonstrations.",
    "Aditya Vempaty, Himaneesh Sompalle, Manan Tayal, Mowafak Allaham, Prasenjit Dey",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.05540",
@@ -4465,7 +4894,8 @@
    "2026-11-03T19:32:16Z",
    "ProofStudio is a browser environment integrating Isabelle/HOL, Lean, Rocq, HOL4 and HOL Light with worked examples for education.",
    "Yutaka Nagashima",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:74760229d5961b4a",
@@ -4476,7 +4906,8 @@
    "2026-11-03T17:42:54Z",
    "Lean formalization of Chapters 1–7 of Fomin, Williams and Zelevinsky's Introduction to Cluster Algebras.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2611.04993",
@@ -4487,7 +4918,8 @@
    "2026-11-03T14:44:47Z",
    "Presents a calculus with first-class environments and linking, proving correctness of separate compilation.",
    "Jam Kabeer Ali Khan, Jinhao Tan, Bruno C. d. S. Oliveira",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:61a64f0581fa1f01",
@@ -4498,7 +4930,8 @@
    "2026-11-03T12:08:17Z",
    "First release of rocq-segmap, a verified Rocq implementation of segment maps representing thinnings.",
    "fpottier",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "u:b2544c2f78226752",
@@ -4509,7 +4942,8 @@
    "2026-11-03T07:15:12Z",
    "Account of combining TLC model checking and a Lean arithmetic check with a small Java inventory class.",
    "@myfear@mastodon.online",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2611.04172",
@@ -4520,7 +4954,8 @@
    "2026-11-03T02:01:53Z",
    "Constructs a counterexample to a Friedman-Stanley question on Borel completeness, with the structural result formalized in Lean 4.",
    "Ruijun Wang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.03918",
@@ -4531,7 +4966,8 @@
    "2026-11-02T20:23:13Z",
    "Compiles effect handlers to a first-order accelerator target with a proof that the translation preserves typing and semantics.",
    "Oghenevwogaga Ebresafe, Daniel Zheng, Gordon Plotkin, Ningning Xie",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:2d77963a62774c6d",
@@ -4542,7 +4978,8 @@
    "2026-11-02T20:00:57Z",
    "Lean 4 proof that every finite simple group is generated by two elements.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2611.02843",
@@ -4553,7 +4990,8 @@
    "2026-11-02T09:45:31Z",
    "MFF-Agent is a general-purpose agent combining LLMs with interactive theorem provers to formalize mathematical foundations across domains.",
    "Jiaxin Xie, Guowei Dou, Xiang Ji, Wensheng Yu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:294ae03d095ce72d",
@@ -4564,7 +5002,8 @@
    "2026-11-02T08:54:10Z",
    "Call for participation in the 36th Nordic Workshop on Programming Theory in Tartu, November 2026.",
    "Chad_Mitchell_Nester",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "arxiv:2611.02028",
@@ -4575,7 +5014,8 @@
    "2026-11-01T16:18:56Z",
    "LARK uses Lean to formally verify LLM-generated GPU kernels against PyTorch reference implementations under exact arithmetic.",
    "Zixi Zhang, Jiayi Nie, Haoran Wu, Yujie Yan, Yann Herklotz",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.01825",
@@ -4586,7 +5026,8 @@
    "2026-11-01T11:45:13Z",
    "Counts and enumerates logically distinct bracketings of natural-language rules as an autoformalization ambiguity problem.",
    "Sherzod Turaev",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.01357",
@@ -4597,7 +5038,8 @@
    "2026-10-31T23:55:48Z",
    "ProofPatch helps reviewers judge Lean statements and keeps their judgments valid as formalizations change, using targeted kernel questions.",
    "Xujun Che, Depeng Xu, Jian Xiang, Taufiqua Khan",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.00340",
@@ -4608,7 +5050,8 @@
    "2026-10-30T20:16:19Z",
    "Evaluates autoformalization workflows translating ambiguous natural language into SQL and first-order logic, comparing F1 and token cost.",
    "Henry Shen, Xinling Liao, Adarsh Vatsa, William Eiers",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.00287",
@@ -4619,7 +5062,8 @@
    "2026-10-30T19:14:32Z",
    "VerusWeave is a benchmark for proof repair in concurrent Verus programs, targeting coding agents on atomic operations and abstract protocols.",
    "Pedro Ribeiro, Martim Afonso, André Vasconcelos, João F. Ferreira",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.00269",
@@ -4630,7 +5074,8 @@
    "2026-10-30T18:54:26Z",
    "Constructive framework for automated theorem generation in first-order logic from minimally unsatisfiable clause sets.",
    "Yang Xu, Shuwei Chen, Hailin Guo, Jun Liu",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2611.00176",
@@ -4641,7 +5086,8 @@
    "2026-10-30T14:42:08Z",
    "Extends Reflective Grounded Arithmetic with a greatest-fixed-point coinduction former and proves a limitation on combining it with ground induction.",
    "Bryan Ford",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2610.41536",
@@ -4652,7 +5098,8 @@
    "2026-10-30T10:28:34Z",
    "DAPS is a dependency-aware premise selection method for LLM theorem proving in Lean 4, addressing retrieval skew toward popular lemmas.",
    "Zixuan Chen, Wenyuan Jiang, Junling Wang, Mrinmaya Sachan, Yinya Huang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2610.41202",
@@ -4663,7 +5110,8 @@
    "2026-10-30T03:25:12Z",
    "Proposes lightweight higher-order ghost state for semantic models using Indirection Theory with ordinary dependent types, as an alternative to Iris.",
    "Darius Foo, Viet-Anh Nguyen, Wei-Ngan Chin",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:9907ee82031e32b0",
@@ -4674,7 +5122,8 @@
    "2026-10-30T01:57:10Z",
    "Freek Wiedijk's list of 100 significant theorems is now fully checked in Lean, with the 100th completed being Green's theorem.",
    "Kim Morrison",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:1f14d58ee86cfc79",
@@ -4685,7 +5134,8 @@
    "2026-10-30T00:00:00Z",
    "Archive of Formal Proofs entry on finite-dimensional algebras and scalar towers.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "u:1b2aa0c97e1dbc92",
@@ -4696,7 +5146,8 @@
    "2026-10-29T23:29:22Z",
    "Commit aligning CM Hodge comparator declarations with the Lean solution.",
    "dr-openai",
-   "openai-math"
+   "openai-math",
+   ""
   ],
   [
    "arxiv:2610.40503",
@@ -4707,7 +5158,8 @@
    "2026-10-29T17:20:31Z",
    "Algebraic World Model turns interaction with unknown environments into executable Python hypotheses for formal reasoning, mentioning Lean only as background.",
    "Guancheng Pan, Qixin Tan, Yang Yuan, Andrew Chi-Chih Yao",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2610.40310",
@@ -4718,7 +5170,8 @@
    "2026-10-29T15:49:40Z",
    "Vampire-Hammer is a hammer for Lean that sends goals to the Vampire prover and reconstructs proofs checked by the Lean kernel, solving 21,158 extra Mathlib…",
    "Jonas Bodingbauer, Laura Kovács",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2610.39536",
@@ -4729,7 +5182,8 @@
    "2026-10-29T07:36:07Z",
    "Introduces generalized weighted path orders that coincide with monotonic semantic path orders, giving efficient ground-total reduction orders for theorem…",
    "Teppei Saito, Nao Hirokawa",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2610.39354",
@@ -4740,7 +5194,8 @@
    "2026-10-29T04:47:50Z",
    "Constructs a topology on Z^n whose connected subsets are consecutive-integer sets, with the argument audited against a Lean 4 and Mathlib verification.",
    "Ignacio Vega-Páez",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:c9c88a36243c11f2",
@@ -4751,7 +5206,8 @@
    "2026-10-29T00:00:00Z",
    "Archive of Formal Proofs entry on the isoperimetric inequality for rectifiable simple closed curves.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "u:a61c6a480c5fc6ba",
@@ -4762,7 +5218,8 @@
    "2026-10-29T00:00:00Z",
    "Archive of Formal Proofs entry on type safety for Isabelle/Solidity.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "arxiv:2610.38687",
@@ -4773,7 +5230,8 @@
    "2026-10-28T18:56:59Z",
    "Automatically generates deontic reasoning benchmarks by autoformalizing policy rules into first-order logic.",
    "Sam Kouteili, William Liang, Keeran Murray, Adriana Zhou, Ramesh Viswanathan",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:40a7bdb3b59075e5",
@@ -4784,7 +5242,8 @@
    "2026-10-28T18:41:20Z",
    "Lean Finder v2 Mathlib search engine released with TauCeti support, with an accompanying arXiv paper.",
    "Wuyang",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "u:3bc5130d598bc7c1",
@@ -4795,7 +5254,8 @@
    "2026-10-28T16:33:29Z",
    "Lean 4 library formalizing modular tensor categories.",
    "project-numina",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2610.38616",
@@ -4806,7 +5266,8 @@
    "2026-10-28T10:36:36Z",
    "Presents an order maintenance algorithm with worst-case constant-time operations, verified in Lean 4 on a deeply embedded random-access machine model.",
    "Denis Firsov",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:51293388c5d6f617",
@@ -4817,7 +5278,8 @@
    "2026-10-28T00:00:00Z",
    "Archive of Formal Proofs entry on the Abel-Ruffini theorem and the unsolvability of the quintic.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "u:1a8dd355632befa1",
@@ -4828,7 +5290,8 @@
    "2026-10-27T18:38:15Z",
    "Release candidate 2 of Lean 4 v4.36.0, with a link to the release notes.",
    "github-actions[bot]",
-   "lean4-releases"
+   "lean4-releases",
+   ""
   ],
   [
    "u:2fe0a337539450f5",
@@ -4839,7 +5302,8 @@
    "2026-10-27T17:30:00Z",
    "Software Verification in Lean on November 7 has reached in-person capacity and is taking a waitlist.",
    "Lean FRO",
-   "lean-fro-bluesky"
+   "lean-fro-bluesky",
+   ""
   ],
   [
    "arxiv:2610.37498",
@@ -4850,7 +5314,8 @@
    "2026-10-27T16:22:03Z",
    "Shows in dependent type theory that global choice without propositional extensionality does not imply excluded middle, via a consistent model.",
    "Sewon Park",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:b1cc44b2ee28b986",
@@ -4861,7 +5326,8 @@
    "2026-10-27T15:06:31Z",
    "Call for talks at FRIDA 2027, the workshop on formal reasoning in distributed algorithms at POPL, January 2027.",
    "giuliano",
-   "rocq-discourse"
+   "rocq-discourse",
+   ""
   ],
   [
    "arxiv:2610.37244",
@@ -4872,7 +5338,8 @@
    "2026-10-27T13:46:09Z",
    "Studies compilation that preserves separation logic weakest preconditions from source to compiled programs, using a resource-aware simulation proof technique.",
    "Carmine Abate, Kleio Liotati, František Farka, Sebastian Ertel",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:8f9efac550fde9af",
@@ -4883,7 +5350,8 @@
    "2026-10-27T13:19:32Z",
    "A Lean formalization of the Classification of Finite Simple Groups.",
    "AxiomMath",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2610.36798",
@@ -4894,7 +5362,8 @@
    "2026-10-27T07:59:35Z",
    "Presents F_E, a polymorphic System F extension with first-class environments and a small-step environment semantics.",
    "Jinhao Tan, Jam Kabeer Ali Khan, Bruno C. d. S. Oliveira",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:e3f6455a0f2c3881",
@@ -4905,7 +5374,8 @@
    "2026-10-27T05:44:49Z",
    "Formalization in Lean of the coercivity lemma from Balaban's 3D UV renormalization group, a step toward 3D Yang-Mills.",
    "Sebastián Rodrigo",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2610.36669",
@@ -4916,7 +5386,8 @@
    "2026-10-27T05:40:52Z",
    "Gives a first foundational treatment of type-theoretic proof repair for changes in datatypes, using (co)algebra equivalences.",
    "E. G Plante, Eric Paul, Cosmo Viola, G. A. Kavvos, Talia Ringer",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:a8f7a54fc3e7e452",
@@ -4927,7 +5398,8 @@
    "2026-10-27T03:07:21Z",
    "Anthropic repository adding a paper and Lean 4 formalization of a 2^o(n) time algorithm for 3-SAT, with Comparator config.",
    "ecprice-ant",
-   "anthropic-formal-math"
+   "anthropic-formal-math",
+   ""
   ],
   [
    "arxiv:2610.36494",
@@ -4938,7 +5410,8 @@
    "2026-10-27T01:52:21Z",
    "Formalizes Alaska's ranked-choice tabulation rules in Lean and verifies the implementation, finding 75 ballot records across 10 contests counted differently.",
    "Lucy Horowitz",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:39cd992d3362e240",
@@ -4949,7 +5422,8 @@
    "2026-10-27T00:00:00Z",
    "Archive of Formal Proofs entry on path lifting and homology of the circle and punctured plane.",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "u:1d8ce2c9ec3e5bcd",
@@ -4960,7 +5434,8 @@
    "2026-10-26T22:24:21Z",
    "Software Verification in Lean event at Stanford on November 7, with talks on Rust verification and verified OS kernels.",
    "@leanprover@functional.cafe",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "u:843c731b7747185b",
@@ -4971,7 +5446,8 @@
    "2026-10-26T22:24:00Z",
    "Software Verification in Lean (SVIL) at Stanford on November 7, co-organized by Beneficial AI Foundation and Lean FRO.",
    "Lean FRO",
-   "lean-fro-bluesky"
+   "lean-fro-bluesky",
+   ""
   ],
   [
    "arxiv:2610.36343",
@@ -4982,7 +5458,8 @@
    "2026-10-26T22:09:19Z",
    "Presents a machine-verified model of the central dogma in Lean 4, formalizing bases, amino acids, transcription and translation to check genetic code…",
    "Colin T. Jones, Tyler R. Josephson",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:33a98e206eee67d7",
@@ -4993,7 +5470,8 @@
    "2026-10-26T20:52:18Z",
    "Commit updating math and cs papers, formalizations and verification data.",
    "dr-openai",
-   "openai-math"
+   "openai-math",
+   ""
   ],
   [
    "arxiv:2610.36196",
@@ -5004,7 +5482,8 @@
    "2026-10-26T19:34:36Z",
    "count-catcher turns CPOG certificates of d4 model counts into Lean theorems stating a CNF formula has exactly N models, with forward and reverse checks.",
    "Johannes K. Fichte, Stefan Szeider",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:e3c2ce0e21a62097",
@@ -5015,7 +5494,8 @@
    "2026-10-26T16:27:08Z",
    "DeepMind repository verifying Signal's security at the machine-code level.",
    "google-deepmind",
-   "lab-lean-repos"
+   "lab-lean-repos",
+   ""
   ],
   [
    "arxiv:2610.35596",
@@ -5026,7 +5506,8 @@
    "2026-10-26T15:22:15Z",
    "KAPPA is open-source software that uses language model agents to translate statistics paper proofs into Lean 4 with Mathlib and check them result by result.",
    "Zihua She, Xiao Wang",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:c0045f3b65218ae3",
@@ -5037,7 +5518,8 @@
    "2026-10-26T05:38:34Z",
    "Two families of results proved for every n in Isabelle/HOL, with the smallest pairs also checked in Lean 4, plus a blueprint.",
    "@karlesmarin@mathstodon.xyz",
-   "mathstodon-isabelle"
+   "mathstodon-isabelle",
+   ""
   ],
   [
    "arxiv:2610.34723",
@@ -5048,7 +5530,8 @@
    "2026-10-26T02:20:45Z",
    "Proposes verifying quantum programs with Hoare-style array program reasoning instead of bespoke proof systems built on Rocq, Lean, Isabelle or Why3.",
    "Liyi Li, Zoukarneini Difaizi Tagba, Alex Potanin",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:c43bf589360c3c1a",
@@ -5059,7 +5542,8 @@
    "2026-10-26T00:00:00Z",
    "Traytel on using Claude with Isabelle through a PIDE MCP component for (semi-)automatic formalization case studies.",
    "",
-   "paulson-blog"
+   "paulson-blog",
+   ""
   ],
   [
    "u:6c31240bd09b10ee",
@@ -5070,7 +5554,8 @@
    "2026-10-26T00:00:00Z",
    "Archive of Formal Proofs entry on the irrationality of zeta(5).",
    "",
-   "afp"
+   "afp",
+   ""
   ],
   [
    "arxiv:2610.34548",
@@ -5081,7 +5566,8 @@
    "2026-10-25T20:17:08Z",
    "Extends Inductive Grounded Arithmetic with inductive definitions, proving Goodstein's theorem and the Kirby-Paris hydra game in a grounded logic.",
    "Bryan Ford",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2610.34490",
@@ -5092,7 +5578,8 @@
    "2026-10-25T18:32:39Z",
    "A joint proof framework that selects candidate answers, supplements answers and generates formal Lean 4 proofs in one reasoning process.",
    "Pengzhen Lin, Ke Zhang, Maziar Raissi, Zhouxing Shi",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:ffcb3fc1a985ade9",
@@ -5103,7 +5590,8 @@
    "2026-10-25T15:07:57Z",
    "lean-qverify bridges Qiskit and Lean 4 by checking exported OpenQASM 3 quantum circuits such as Bell and GHZ with proofs.",
    "Anand Kumar Keshavan",
-   "lean-zulip"
+   "lean-zulip",
+   ""
   ],
   [
    "arxiv:2610.34264",
@@ -5114,7 +5602,8 @@
    "2026-10-25T12:50:42Z",
    "Unit is a type checker for dependent type theory with a module system, used to check developments including univalent type theory models and results in…",
    "Thierry Coquand",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "arxiv:2610.35962",
@@ -5125,7 +5614,8 @@
    "2026-10-25T11:07:24Z",
    "Tests whether a simple agentic loop scaling test-time compute can match human-designed workflows for automated theorem proving in formal verification.",
    "Skander Moalla, Ahmad Rammal, Niket Patel, Remi Munos, Julia Kempe",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ],
   [
    "u:76889b5641555263",
@@ -5136,7 +5626,8 @@
    "2026-10-25T10:28:46Z",
    "Post on Kani, a Rust model checker, and its experimental coverage feature for reporting spec gaps.",
    "@janriemer@floss.social",
-   "mathstodon-formalverification"
+   "mathstodon-formalverification",
+   ""
   ],
   [
    "arxiv:2610.33860",
@@ -5147,7 +5638,8 @@
    "2026-10-24T19:05:32Z",
    "Numina Fuse is an agent-based application for autoformalizing mathematics in Lean 4, with human supervision of agent work through blueprint and dependency…",
    "Justin Asher, Yichuan Cao, Ruichen Qiu, Pietro Pellegrino, Jia Li",
-   "arxiv-api"
+   "arxiv-api",
+   ""
   ]
  ],
  "synonyms": [

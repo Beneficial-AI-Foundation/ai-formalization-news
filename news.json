@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-07T08:27:50Z",
+ "updated": "2026-12-07T09:25:46Z",
  "items": [
+  {
+   "id": "u:aa7efde343f9cad0",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T08:34:27Z",
+   "fetched": "2026-12-07T09:25:46Z",
+   "source_text": "Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
+   "summary": "A weekly reading roundup from Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:f5e860f3afe79973",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744101621972039",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-07T08:33:30Z",
+   "fetched": "2026-12-07T09:25:46Z",
+   "source_text": "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
+   "summary": "A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
+   "score": 2,
+   "relevant": true
+  },
   {
    "id": "u:b8f3df7949fa0e86",
    "type": "social",
@@ -17,7 +51,8 @@
    "source_text": "Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments: https://news.ycombinator.com/item?id=50790089 #HackerNews #lean #resolutionofsingularities #algebraicgeometry #formalverification #theoremproving",
    "summary": "Mastodon post linking to an anonymous Lean proof of resolution of singularities, with a Hacker News discussion link.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "u:6eb8e07389651902"
   },
   {
    "id": "u:6eb8e07389651902",
@@ -34,7 +69,8 @@
    "source_text": "Link: https://www.math.ias.edu/~bhatt/resolutions/index.html. Discussed on Hacker News: 7 points, 0 comments. https://news.ycombinator.com/item?id=50790089",
    "summary": "Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "group": "u:6eb8e07389651902"
   },
   {
    "id": "u:68358e82c3f2a0cd",
@@ -68,7 +104,8 @@
    "source_text": "There is a Lean Proof of Resolution of Singularities (in positive and mixed characteristic), see https://www.math.ias.edu/~bhatt/resolutions/index.html",
    "summary": "Announcement that a Lean proof of resolution of singularities in positive and mixed characteristic exists, with a linked project page.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "group": "u:6eb8e07389651902"
   },
   {
    "id": "u:eec62e863ace3632",
@@ -85,7 +122,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-2000 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:d707e63610a4162d",
@@ -102,7 +140,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-2003 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:c530817b6e5adc06",
@@ -119,7 +158,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-2001 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:b6164fa98363c994",
@@ -136,7 +176,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-1960s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:aed5d2c5cd790e61",
@@ -153,7 +194,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-1990s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:882c031a92c30720",
@@ -170,7 +212,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-1980s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:4ea6430c9551710a",
@@ -187,7 +230,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-2002 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:1eb182edd9e90a68",
@@ -204,7 +248,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-1940s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:f2d94beae2b6d679",
@@ -272,7 +317,8 @@
    "source_text": "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib. https://github.com/google-deepmind/formal-papers #LeanProver #LeanLang #AI4Math #AI #Math",
    "summary": "Google DeepMind's open collection of machine-checked formalizations of mathematics and computer science papers in Lean 4, built on PaperLib.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:02d6fe1619a13427",
@@ -323,7 +369,8 @@
    "source_text": "Discussed on the Lean Zulip in #general: 15 messages from 9 people. Google just uploaded this: https://github.com/google-deepmind/formal-papers > PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it. Kim Morrison this could be quite the harvest for TauCeti.",
    "summary": "Google released PaperLib, a broad collection of about 24,000 math and CS papers formalized in Lean, building on Mathlib and related libraries.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:cc3d98aa244ae340",
@@ -406,7 +453,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub repository named formal-papers-2024 from Google DeepMind, created in December 2026, is listed as a Lean project.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:fe08c2ad3c66aa70",
@@ -423,7 +471,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2026, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:fc7fbc2ef1bedc91",
@@ -440,7 +489,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2014, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:e980708edeb4b818",
@@ -457,7 +507,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2013, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:e879ee46e15c8be1",
@@ -474,7 +525,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1500s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:e5192aa5919a2a42",
@@ -508,7 +560,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2008, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:c211eb2a485d3f22",
@@ -525,7 +578,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1970s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:bf2ae805ecdcfc91",
@@ -542,7 +596,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2017, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:b45aace88d2c0ee1",
@@ -559,7 +614,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2009, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2009, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:ad45721da93a9741",
@@ -576,7 +632,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2010, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:93e1277c73870740",
@@ -593,7 +650,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2023, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:916a9b8ba0a4fdfa",
@@ -610,7 +668,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2015, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2015, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:86476d46fb5de9f2",
@@ -627,7 +686,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1920s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:808046984819a7dd",
@@ -644,7 +704,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2025, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:7de4cc80382d4dc6",
@@ -661,7 +722,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2007, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:6cbebfdcb0979f48",
@@ -678,7 +740,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1910s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:64dc7c6d09b39462",
@@ -695,7 +758,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1930s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:64d4bb8950af56b4",
@@ -712,7 +776,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2018, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:5f1acbaa845cb4e5",
@@ -729,7 +794,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2004, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:5bfc747a611eef32",
@@ -746,7 +812,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2011, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:59a0103c3aa00e7f",
@@ -763,7 +830,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2016, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2016, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:596a1aec07364b96",
@@ -780,7 +848,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1700s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:5754b1234fca9ff6",
@@ -797,7 +866,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1600s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:4b5e93cd158b3178",
@@ -814,7 +884,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2012, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:4247f2bc0d4c7171",
@@ -831,7 +902,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2022, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2022, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:315a383a40292cc3",
@@ -848,7 +920,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:30d74531e4668fb2",
@@ -865,7 +938,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:208d7bd214198965",
@@ -882,7 +956,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2021, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:2050ccc2ca719354",
@@ -899,7 +974,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2019, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:16ae451174176618",
@@ -916,7 +992,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 1900s, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from the 1900s, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:11b10535026c9983",
@@ -933,7 +1010,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1950s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:0322532b44872830",
@@ -950,7 +1028,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2020, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:003bdfe2414f9bfd",
@@ -967,7 +1046,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2006, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "u:5fce9c40e814463b",
@@ -1038,7 +1118,8 @@
    "source_text": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4 (GitHub repository, created 04 Dec 2026).",
    "summary": "Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "group": "u:492dfff77440ce86"
   },
   {
    "id": "arxiv:2612.07590",
@@ -1387,7 +1468,8 @@
    "source_text": "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550 #HackerNews #FormalVerification #FormalMethods #SoftwareEngineering #ProgramVerification #HackerNews",
    "summary": "A Mastodon post linking to a site titled \"What formal verification is in reality\" and its Hacker News discussion.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:cf2fba6bbc0ef3cb"
   },
   {
    "id": "arxiv:2612.05824",
@@ -1649,7 +1731,8 @@
    "source_text": "Link: https://formalverification.fail/. Discussed on Hacker News: 21 points, 10 comments. https://news.ycombinator.com/item?id=50745550",
    "summary": "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "group": "u:cf2fba6bbc0ef3cb"
   },
   {
    "id": "arxiv:2612.05654",
@@ -4777,7 +4860,8 @@
    "source_text": "Lean for the working mathematician. ~ Mitchell Taylor. https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/ #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
    "summary": "Mitchell Taylor's post Lean for the working mathematician, shared on Mathstodon.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "u:08638e800f91cf17"
   },
   {
    "id": "u:befaa0b537b99747",
@@ -4828,7 +4912,8 @@
    "source_text": "[(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on the topic below. If you had shown me this blog post in 2024 and … Continue reading →",
    "summary": "Guest post by Mitchell Taylor on using Lean for working mathematicians, adapted from a talk at Imperial's PDE seminar.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "group": "u:08638e800f91cf17"
   },
   {
    "id": "arxiv:2611.28916",
@@ -4864,7 +4949,8 @@
    "source_text": "The Lean and Mathlib communities have released a joint statement certifying Levent Alpöge’s Lean proof of the Riemann Hypothesis as correct. Congratulations to Levent on this achievement. Full statement: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
    "summary": "Lean and Mathlib communities certify Levent Alpöge's Lean proof of the Riemann Hypothesis as correct.",
    "score": 5,
-   "relevant": true
+   "relevant": true,
+   "group": "u:18d9f9bc59b30c8a"
   },
   {
    "id": "u:1e3f9e33b1752f77",
@@ -4936,7 +5022,8 @@
    "source_text": "Lean verification of the Riemann Hypothesis Joint statement by the Lean and Mathlib communities, endorsed by the Lean FRO and the Mathlib Initiative. On November 20, 2026, Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library comprising 17 million lines of code. We have full confidence that Alpöge's proof of the Riemann Hypothesis is correct, and we congratulate him on this achievement. Our rationale is outlined below. The codebase depends directly only on Mathlib. Over the past day, the Lean and Mathlib communities have rallied to verify the proof's correctness. We…",
    "summary": "Lean and Mathlib communities endorse Levent Alpöge's 17-million-line Lean proof of the Riemann Hypothesis after verifying it.",
    "score": 5,
-   "relevant": true
+   "relevant": true,
+   "group": "u:18d9f9bc59b30c8a"
   },
   {
    "id": "u:b0b14f1bf3f84607",
@@ -4987,7 +5074,8 @@
    "source_text": "Turing agent: Agentic formal verification for mathematical research. ~ Yang Chen et al. https://arxiv.org/abs/2611.21299 #AI4Math #LeanProver #LeanLang #ITP",
    "summary": "Turing agent paper on agentic formal verification for mathematical research, by Yang Chen et al.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "group": "arxiv:2611.21299"
   },
   {
    "id": "u:14594582fd53b35d",
@@ -5301,6 +5389,879 @@
    "source_text": "Digitalizing Physics in Lean 4 (An open-source, community project to digitalize results from physics into Lean 4). https://physlib.io/ #LeanProver #LeanLang #ITP #Physics",
    "summary": "PhysLib, a community project digitalizing physics results into Lean 4.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:7e7ff93a0c8a5fcf",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117644039667708626",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-19T16:26:25Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session4-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "Session 4 slides of a course on formalizing mathematics in Lean with AI, covering four areas and a own theorem.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.26221",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Sightline: Calibrated Data-Flow Summaries for LLM-Integrated Applications",
+   "url": "https://arxiv.org/abs/2611.26221",
+   "authors": [
+    "Zihao Xu",
+    "Yuekang Li",
+    "Ruitao Feng",
+    "Haifeng Shen"
+   ],
+   "published": "2026-11-19T15:00:25Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Programs increasingly call large language models (LLMs), filling prompt placeholders with program values and consuming the output. Such a call crosses the boundary between natural language and programming language (NL/PL). To follow data across it, an analysis needs a data-flow summary of which placeholders the output uses, but no code describes what the model does. Analyses of these LLM-integrated applications therefore taint every output with every input, creating spurious flows, or ask a second model to label each call, which is costly. We prove, and mechanize in Lean 4, that a…",
+   "summary": "Proves and mechanizes in Lean 4 a data-flow summary approach for calls from programs to LLMs in LLM-integrated applications.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:d33c9070af27009e",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Security fix for Verso's generated HTML (XSS)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Security.20fix.20for.20Verso.27s.20generated.20HTML.20.28XSS.29/near/641882625",
+   "authors": [
+    "David Thrane Christiansen"
+   ],
+   "published": "2026-11-19T13:42:47Z",
+   "fetched": "2026-11-24T06:31:20Z",
+   "source_text": "We were recently informed of a cross-site scripting (XSS) vulnerability in the JavaScript that Verso includes in its generated HTML, related to the permalink feature. While investigating, we found a second, related issue in the display of search results. Both are fixed in the `v4.36.0` tag of Verso, and the fix has been backported to Verso for all affected releases. ## Who Is Affected The issue affects the HTML code generated by Verso for the following documents: * Manuals, written in Verso's `Manual` genre, are affected by both issues. * Literate programs (`verso-literate`) and…",
+   "summary": "Security advisory for an XSS vulnerability in Verso's generated HTML, fixed in v4.36.0; not about formal methods.",
+   "score": 2,
+   "relevant": false
+  },
+  {
+   "id": "u:fc3fa5dac97aa48c",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Formalizing mathematics in Lean with AI (Session 3: AI tools). ~ Michail Karatarakis…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117643372828567065",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-19T13:36:50Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "Formalizing mathematics in Lean with AI (Session 3: AI tools). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session3-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "Session 3 slides of a course on formalizing mathematics in Lean with AI, covering AI tools.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:0489b0a7435fbe6d",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Formalizing mathematics in Lean with AI (Session 2: From paper to Lean). ~ Michail Karatarakis…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117643101972839115",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-19T12:27:57Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "Formalizing mathematics in Lean with AI (Session 2: From paper to Lean). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session2-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "Session slides from a course on formalizing mathematics in Lean with AI, covering paper-to-Lean translation.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.25599",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents",
+   "url": "https://arxiv.org/abs/2611.25599",
+   "authors": [
+    "Meghana Aparna Sistla",
+    "Alaia Solko-Breslin",
+    "Somesh Jha",
+    "Aditya Kanade",
+    "Krishnamurthy Dj Dvijotham"
+   ],
+   "published": "2026-11-19T06:46:27Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Autonomous AI agents are increasingly deployed for long-running tasks that execute arbitrary shell commands or programs. However, these actions can result in unauthorized network requests or persistent, malicious changes to the user's file system, processes, or privileges. Existing defense mechanisms rely on either LLM-based monitors, which lack provable safety guarantees, or stateless policy enforcement layers, which miss multi-step data flows and execution side-effects unmodeled by the policy language (e.g., network calls initiated inside a Python script). We introduce Tether, a framework…",
+   "summary": "Introduces Tether, a verified stateful policy engine for system-level monitoring of AI agents' shell commands and side effects.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:4108899a165581dd",
+   "type": "news",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Commelin and Topaz Awarded Inaugural AMS \"Milestone Prize\"",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Commelin.20and.20Topaz.20Awarded.20Inaugural.20AMS.20.22Milestone.20Prize.22/near/641706117",
+   "authors": [
+    "Alex Kontorovich"
+   ],
+   "published": "2026-11-18T22:08:59Z",
+   "fetched": "2026-11-24T06:31:20Z",
+   "source_text": "Huge congrats to Johan Commelin and Adam Topaz!! https://www.ams.org/news?news_id=7711 According to the award citation, \"This project transforms the Liquid Tensor Experiment into a landmark demonstration and methodology for formalizing frontier-level mathematics in Lean while also demonstrating that state of the art mathematics can be formalized sufficiently quickly to contribute to the real-time verification and digestion of contemporaneous research advance.\"",
+   "summary": "Johan Commelin and Adam Topaz receive the inaugural AMS Milestone Prize for formalizing the Liquid Tensor Experiment in Lean.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.25174",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Formally Verified Semidefinite Programming",
+   "url": "https://arxiv.org/abs/2611.25174",
+   "authors": [
+    "Perry Hart"
+   ],
+   "published": "2026-11-18T21:00:33Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "We present a formally verified Rust implementation of a first-order semidefinite programming solver, a nontrivial piece of numerical software. We wrote the solver by hand and then directed Claude to generate the entire verification in Verus, an automated theorem prover for Rust programs. We discuss the algorithm underlying the solver, its implementation in Rust, and our pragmatic approach to proving it correct in Verus.",
+   "summary": "Presents a Rust semidefinite programming solver whose full correctness verification in Verus was generated by Claude.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.02476",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs",
+   "url": "https://arxiv.org/abs/2612.02476",
+   "authors": [
+    "Ishara Mawelle Kankanamge",
+    "Joshua Jeppson",
+    "Bingqing Hu",
+    "Landon Taylor",
+    "Zhen Zhang",
+    "Yihao Sun",
+    "Steve Petruzza"
+   ],
+   "published": "2026-11-18T20:56:45Z",
+   "fetched": "2026-12-03T06:42:21Z",
+   "source_text": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying…",
+   "summary": "Interactive visual analytics framework for probabilistic model checking results of Population CTMCs, linking tool outputs to formal verification.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.24788",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Isabelle Pool Server: a pooled verification service for prover training and multi-agent proving",
+   "url": "https://arxiv.org/abs/2611.24788",
+   "authors": [
+    "Xuanwei Ren",
+    "Wenda Li"
+   ],
+   "published": "2026-11-18T17:35:47Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Isabelle Pool Server (IPS), a verification service with a pool of warm headless Isabelle sessions behind an HTTP API, with session leasing and reclamation, memory-aware admission control, and a time budget on every call. Its verification interface spans single-step execution, block-level proof checking and whole-theory builds, with checkpoints for cheap branching and backtracking, and a build from scratch as the final arbiter. The service runs as a single container with monitoring and is accessible via a Python client, two MCP servers and a raw HTTP API. In our measurements IPS is level with…",
+   "summary": "Describes Isabelle Pool Server, a pooled HTTP verification service for warm Isabelle sessions supporting proof checking, branching and multi-agent proving.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.24649",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "A Principled Approach to Concurrency, Nondeterminism, and Asynchrony in Choreographies",
+   "url": "https://arxiv.org/abs/2611.24649",
+   "authors": [
+    "Xueying Qin",
+    "Marco Peressotti",
+    "Fabrizio Montesi"
+   ],
+   "published": "2026-11-18T15:52:18Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Choreographic programming (CP) describes a distributed system as a global program and compiles it into communicating network programs via endpoint projection (EPP). Asynchrony captures the independent progress of communicating processes, while nondeterminism captures the range of behaviours that can arise from their interactions. However, the integration of both features into a theory of CP is absent. We present Nyarlathotep, the first asynchronous nondeterministic CP framework. We define its operational semantics of choreographies and networks using labelled transition systems. Besides…",
+   "summary": "Presents Nyarlathotep, an asynchronous nondeterministic choreographic programming framework with labelled transition system semantics for distributed systems.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:bc0aec336467039e",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.37.0-rc1 (pre-release)",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc1",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-11-18T13:48:41Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "This is release candidate 1 for the v4.37.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.37.0/) for more information.",
+   "summary": "Release candidate 1 of Lean 4 v4.37.0, with a link to the release notes.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.24083",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2611.24083",
+   "authors": [
+    "Paul König",
+    "Sascha Marton",
+    "Stefan Lüdtke",
+    "Christian Bartelt"
+   ],
+   "published": "2026-11-18T09:11:18Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Safe reinforcement learning (RL) aims to prevent agents from taking actions that are dangerous or destructive to their environment. This is especially important for safety-critical domains, such as robotics or autonomous driving. Formal verification can be used to prove agent safety through safety constraints. However, in practice, many policies do violate safety constraints, and thus are verified to be unsafe. Since the goal is to obtain a safe policy, we would need to retrain a new policy from scratch and then verify it again until a candidate happens to pass. Both training and…",
+   "summary": "Proposes verifiable symbolic policy adaptation for safe reinforcement learning, using formal verification to check policy safety constraints.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:6b47f3e610f3622c",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Formalization of Lexicographic Breadth-First Search",
+   "url": "https://isa-afp.org/entries/Lexicographic_BFS.html",
+   "authors": [],
+   "published": "2026-11-18T00:00:00Z",
+   "fetched": "2026-11-26T19:20:49Z",
+   "source_text": "Formalization of Lexicographic Breadth-First Search in the AFP",
+   "summary": "Formalization of lexicographic breadth-first search entered in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:2226859d230100de",
+   "type": "social",
+   "source": "Lean FRO on Bluesky",
+   "source_id": "lean-fro-bluesky",
+   "title": "Lean 4.36.0 is out, with 222 changes in a release focused mostly on consolidation. Much of the work went into performance, and Mathlib now…",
+   "url": "https://bsky.app/profile/lean-lang.org/post/3n2jmnojats2f",
+   "authors": [
+    "Lean FRO"
+   ],
+   "published": "2026-11-17T17:59:00Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Lean 4.36.0 is out, with 222 changes in a release focused mostly on consolidation. Much of the work went into performance, and Mathlib now builds roughly 12% faster than before. 🔗 Release notes: https://lean-lang.org/doc/reference/latest/releases/v4.36.0/",
+   "summary": "Lean 4.36.0 release with 222 changes focused on consolidation and performance, including a 12% faster Mathlib build.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:d0f99c471d88ac28",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Lean 4.36.0 has been released. This is mostly a consolidation release, with 222 changes, including 30 performance improvements. From the…",
+   "url": "https://functional.cafe/@leanprover/117633077616639915",
+   "authors": [
+    "@leanprover@functional.cafe"
+   ],
+   "published": "2026-11-17T17:58:38Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Lean 4.36.0 has been released. This is mostly a consolidation release, with 222 changes, including 30 performance improvements. From the highlights: • Much of the work went into performance, including keeping the type class cache between commands and removing several slowdowns that grew…",
+   "summary": "Announcement of Lean 4.36.0 with 222 changes, including 30 performance improvements.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:586bb6a14034af20",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Do you use TLA+? Whether for work, research, or just tinkering, we'd love to hear from you! The TLA+ 2026 Community Survey is open. Help…",
+   "url": "https://chaos.social/@lmstr/117633069880981216",
+   "authors": [
+    "@lmstr@chaos.social"
+   ],
+   "published": "2026-11-17T17:56:40Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Do you use TLA+? Whether for work, research, or just tinkering, we'd love to hear from you! The TLA+ 2026 Community Survey is open. Help us understand how folks use TLA+, what's working, and what could be better. #TLAPlus #FormalMethods #ModelChecking #FormalVerification #DistributedSystems…",
+   "summary": "Announcement of the TLA+ 2026 Community Survey asking about TLA+ use.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.22613",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Python Code Generation for Isabelle/HOL",
+   "url": "https://arxiv.org/abs/2611.22613",
+   "authors": [
+    "Nikolaus Huber",
+    "Roly Perera",
+    "Dominic Orchard"
+   ],
+   "published": "2026-11-17T11:29:58Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "The Isabelle theorem prover provides an environment for formalising mathematics and reasoning about programs. To make verified implementations practically usable, its code generator translates functions expressed in the executable fragment of its logic into conventional programming languages. Its targets have traditionally been functional languages (Standard ML, OCaml, Haskell, and Scala), recently joined by Go. Python, which is becoming the dominant language of scientific computing, data science, and education, has remained out of reach. In this work, we close this gap with a Python backend…",
+   "summary": "Adds a Python backend to the Isabelle/HOL code generator, extending verified implementations to Python for scientific computing and education.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:e9b2b2f349e2a752",
+   "type": "news",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Rocq-web: Rocq 9.2 and coq-lsp in the browser, with 57 packages",
+   "url": "https://discourse.rocq-prover.org/t/rocq-web-rocq-9-2-and-coq-lsp-in-the-browser-with-57-packages/3193",
+   "authors": [
+    "rboudrouss"
+   ],
+   "published": "2026-11-17T10:41:38Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "rocq.rboud.com rocq-web rocq-web is Rocq 9.2 and coq-lsp compiled to WebAssembly, running in a Web Worker fully client side. It comes with 57 packages downloaded only when a file requires them. Among them are the standard library, Mathematical Components and analysis, Iris and stdpp, Equations, MetaRocq, Hierarchy-Builder and rocq-elpi, Flocq, Coquelicot, Interval and CoRN. Their OCaml plugins work too. The editor works like RocqIDE. You can check step by step or as you type, see the goals and what each tactic changed, and use hover, completion, go to definition (into the libraries’ sources…",
+   "summary": "Rocq 9.2 and coq-lsp compiled to WebAssembly, running in the browser with 57 downloadable packages.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.22523",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Path Abstraction for Markov Reward Models: An Isabelle Formalisation in a Free Monoid View",
+   "url": "https://arxiv.org/abs/2611.22523",
+   "authors": [
+    "Arnd Hartmanns",
+    "Robert Modderman"
+   ],
+   "published": "2026-11-17T10:16:55Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "The classical definition of discrete-time Markov chains maps pairs of states to transition probabilities. An alternative, proposed in the context of path abstraction in probabilistic counterexample refinement, is to view them as a transition kernel on the free monoid on the state space, mapping paths directly to path probabilities. In this paper, we first extend the free monoid view and path abstraction algorithm to cumulative rewards on Markov reward models. We then use Isabelle/HOL to formalise Markov chains and reward models in this view, exploiting the discrete finite-prefix semantics to…",
+   "summary": "Formalises Markov chains and reward models in Isabelle/HOL using a free monoid view for path abstraction and cumulative rewards.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.21826",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Logical Relations on Display",
+   "url": "https://arxiv.org/abs/2611.21826",
+   "authors": [
+    "Steven Schaefer",
+    "Johnson He",
+    "Max S. New"
+   ],
+   "published": "2026-11-16T19:42:30Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "The metatheory of programming languages suffers from a lack of reuse. Researchers develop individual calculi and prove standard properties, but very few results are truly reused across papers. The problem is worse in proof assistants, where developments routinely duplicate code from prior work or rebuild it from scratch. Category theory provides the most promising path toward reusable programming language semantics. Universal properties capture the type connectives---products, functions, sums---together with their $β$/$η$ laws. Free categorical structures identify syntactic calculi…",
+   "summary": "Argues category theory offers reusable programming language semantics and logical relations for proof assistants, a position on metatheory reuse.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:57a3597d55b9adc6",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/MMP: The minimal model program in dimension at most four, in Lean",
+   "url": "https://github.com/AxiomMath/MMP",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-11-16T18:42:15Z",
+   "fetched": "2026-11-24T06:31:20Z",
+   "source_text": "The minimal model program in dimension at most four, in Lean (GitHub repository, created 16 Nov 2026).",
+   "summary": "Lean formalization of the minimal model program in dimension at most four.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.21421",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "AuXSpec: Learning to Autoformalize Program Specifications via Executable Postconditions",
+   "url": "https://arxiv.org/abs/2611.21421",
+   "authors": [
+    "Haocheng Wang",
+    "Weixuan Yuan",
+    "Florian Hübler",
+    "Yinya Huang",
+    "Zhijiang Guo",
+    "Sorrachai Yingchareonthawornchai",
+    "Rasmus Kyng"
+   ],
+   "published": "2026-11-16T17:11:59Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Formal specifications define intended program behavior and underpin verification, but writing them in theorem provers such as Lean is slow and expertise-intensive, making specification a major bottleneck to scaling formally correct code. Autoformalization from natural-language problems is promising, yet training specification models requires scalable feedback on whether generated specifications capture intended behavior. Prior approaches obtain this feedback through explicit proofs or separately implemented code with formal correspondence proofs, both expensive. We introduce AuXSpec, a Lean…",
+   "summary": "AuXSpec autoformalizes program specifications in Lean using executable postconditions as scalable feedback for training specification models.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.21299",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Turing Agent: Agentic Formal Verification for Mathematical Research",
+   "url": "https://arxiv.org/abs/2611.21299",
+   "authors": [
+    "Yang Chen",
+    "Qianyi Wang",
+    "Ronghui Yang",
+    "Zhanhao Li",
+    "Yu Cong",
+    "Chen Zhang",
+    "Hangfan Zhang",
+    "Shao Zhang",
+    "Shuai Li",
+    "Toru Takisaka",
+    "Chao Xu",
+    "Yi Zhou",
+    "Zhihao Tang",
+    "Xiao Wang",
+    "Bo Zhang",
+    "Shuyue Hu"
+   ],
+   "published": "2026-11-16T16:02:37Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Large language models (LLMs) are rapidly advancing mathematical discovery, moving beyond benchmark-level problem solving to tackle frontier research problems. This progress is ushering mathematics into an era of proof abundance, raising a fundamental challenge: how can we ensure the correctness of the ever-growing volume of AI-generated proofs and transform them into trustworthy, machine-verified mathematical knowledge? We introduce Turing Agent, an agent harness designed to orchestrate end-to-end formal verification of research-level mathematics. Its wo-scale architecture integrates theorem…",
+   "summary": "Turing Agent orchestrates end-to-end formal verification of research-level mathematics, integrating theorem proving to check AI-generated proofs.",
+   "score": 4,
+   "relevant": true,
+   "group": "arxiv:2611.21299"
+  },
+  {
+   "id": "u:385a630bf442ac11",
+   "type": "social",
+   "source": "#isabelle on Mathstodon",
+   "source_id": "mathstodon-isabelle",
+   "title": "Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250503 Blueprint, each statement with its status, the Isabelle/HOL pieces…",
+   "url": "https://mathstodon.xyz/@karlesmarin/117626936724114885",
+   "authors": [
+    "@karlesmarin@mathstodon.xyz"
+   ],
+   "published": "2026-11-16T15:56:55Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250503 Blueprint, each statement with its status, the Isabelle/HOL pieces and labs in the browser: https://karlesmarin.github.io/blueprints/robust-offset/ Companion paper, yesterday's puzzle: https://doi.org/10.5281/zenodo.24250501…",
+   "summary": "Blueprint and paper with Isabelle/HOL formal pieces for a robust offset result, with statement status tracking.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:6657ef7daff028e4",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.36.0",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.36.0",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-11-16T15:45:27Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "This is the v4.36.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.36.0/) for more information.",
+   "summary": "Release of Lean 4 v4.36.0 with a link to the release notes.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.21084",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "CompCert4Lean: Porting a Verified C Compiler to Lean in Six Weeks with Parallel Coding Agents",
+   "url": "https://arxiv.org/abs/2611.21084",
+   "authors": [
+    "Cong Wang",
+    "Zhiyang Chen",
+    "Fan Long",
+    "Martin Rinard"
+   ],
+   "published": "2026-11-16T13:32:37Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "We present CompCert4Lean, a large-scale port of CompCert 3.17's verified compiler core from Rocq to Lean, completed in approximately six weeks by one expert directing parallel LLM agents. Our migration workflow partitions the development along its dependencies, audits translated definitions and theorem statements before large-scale proof reconstruction, and then reconstructs proofs in parallel against stable interfaces. The resulting compiler covers typed CompCert C through x86-64 assembly, discharges all 4,908 recorded proof obligations without project-specific axioms, and produces…",
+   "summary": "CompCert4Lean ports CompCert's verified compiler core from Rocq to Lean in six weeks using parallel LLM agents, discharging all 4,908 proof obligations.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.21009",
+   "type": "paper",
+   "source": "arXiv eess.SY",
+   "source_id": "arxiv-api",
+   "title": "Learning and Verifying Stabilizing Controllers with Structured Neural Control Lyapunov Functions",
+   "url": "https://arxiv.org/abs/2611.21009",
+   "authors": [
+    "Jose Luis Ledesma Martin",
+    "Patricia Pauli"
+   ],
+   "published": "2026-11-16T12:33:24Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "This work investigates the joint learning of neural controllers and control Lyapunov functions (CLFs) for nonlinear discrete-time systems. We exploit the structural properties of Input Convex Neural Networks and Polyak-Łojasiewicz Networks to guarantee positive definiteness of CLF candidates by construction, reducing the conditions requiring formal verification. We develop a mixed-integer programming framework to formally verify the remaining stability conditions and introduce an iterative region of attraction (ROA) expansion procedure to enlarge the certified ROA without retraining…",
+   "summary": "Learns neural controllers and control Lyapunov functions with structural guarantees, using mixed-integer programming to formally verify stability conditions.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.20781",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Verification-Guided Safety-Repair of Learned Controllers",
+   "url": "https://arxiv.org/abs/2611.20781",
+   "authors": [
+    "Fabian Kresse",
+    "Sobhan Gharanfoli",
+    "Nikolaus Vertovec",
+    "Alessandro Abate",
+    "Thomas A. Henzinger",
+    "Christoph H. Lampert"
+   ],
+   "published": "2026-11-16T09:31:42Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Formal verification can certify that a learned controller is safe. But what should be done when verification fails? Simply suppressing actions that lead to unsafe next states is insufficient because the dangerous action that ultimately caused the safety violation might have occurred many steps earlier. Retraining modifies the policy globally, thereby potentially introducing new failures. Instead, we introduce ReachECO, a verification-guided repair procedure that exploits the information of failed multi-step reachability analysis for synthesizing explicit constraints on controller behavior…",
+   "summary": "ReachECO uses failed multi-step reachability analysis to synthesize constraints that repair learned controllers for safety.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:468a3240a3c2be4d",
+   "type": "social",
+   "source": "#rocq on Mathstodon",
+   "source_id": "mathstodon-rocq",
+   "title": "We've had extremely light weight versions of this for ages in #rocq. Some tactics (e.g. auto) are basically trying to auto-generate…",
+   "url": "https://chaos.social/@raichoo/117625215008934995",
+   "authors": [
+    "@raichoo@chaos.social"
+   ],
+   "published": "2026-11-16T08:39:04Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "We've had extremely light weight versions of this for ages in #rocq. Some tactics (e.g. auto) are basically trying to auto-generate proofs. Actually having some sort of AI generated and simplified proof would probably be more informative than `Proof. auto. Qed.` Letting a computer check that the…",
+   "summary": "Discussion of AI-generated simplified proofs compared with Rocq tactics like auto that generate proofs automatically.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.20671",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "MASTA: A Feedback-Scheduled Multi-Agent System for End-to-End Tamarin Modeling and Analysis",
+   "url": "https://arxiv.org/abs/2611.20671",
+   "authors": [
+    "Yongkang Xiao",
+    "Qiyi Deng",
+    "Jing Chen",
+    "Min Shi",
+    "Ju Ma",
+    "Ruiying Du"
+   ],
+   "published": "2026-11-16T07:33:22Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Tamarin-based formal verification of security protocols requires expert-authored multiset rewriting rules and temporal-logic lemmas. Translating a natural-language protocol description into a complete formal model with an LLM is hard because syntactic, reachability, and property-level errors compound across the multi-step modeling process, and a single agent that both authors and self-evaluates cannot reliably localize them. We present MASTA, a multi-agent system that addresses these difficulties through three innovations. First, an operational--evaluative role decomposition assigns rule…",
+   "summary": "MASTA is a multi-agent system that turns natural-language protocol descriptions into complete Tamarin models for security protocol verification.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.20576",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Partial Borrows in Rust",
+   "url": "https://arxiv.org/abs/2611.20576",
+   "authors": [
+    "Sasha Pak",
+    "Richard Willie",
+    "Umang Mathur",
+    "Fabian Muehlboeck",
+    "Alex Potanin"
+   ],
+   "published": "2026-11-16T06:00:59Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Rust ensures memory safety by requiring exclusive access to mutably borrowed data. However, a borrow can prevent access to more data than necessary. For example, a method with an &mut self parameter borrows the entire struct, even when the method uses only some of its fields. Calling the method can therefore conflict with an existing borrow of a field the method never uses, causing Rust to reject the program. Resolving such conflicts can require programmers to compromise useful abstractions, make non-local changes to their programs, or worse, resort to unsafe code. We introduce view types, a…",
+   "summary": "Introduces view types for Rust to allow partial borrows, so methods can borrow only the fields they use, reducing borrow conflicts.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:3bb52d5ae84c9b58",
+   "type": "social",
+   "source": "#rocq on Mathstodon",
+   "source_id": "mathstodon-rocq",
+   "title": "TIL: #Coq has been renamed to #Rocq. I wonder why 🤔 What's next? Renaming Uranus? (inb4 Urectum)",
+   "url": "https://chaos.social/@raichoo/117622918546222228",
+   "authors": [
+    "@raichoo@chaos.social"
+   ],
+   "published": "2026-11-15T22:55:03Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "TIL: #Coq has been renamed to #Rocq. I wonder why 🤔 What's next? Renaming Uranus? (inb4 Urectum)",
+   "summary": "Brief post noting that the Coq proof assistant has been renamed to Rocq.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:5ad97a007096098b",
+   "type": "social",
+   "source": "#agda on Mathstodon",
+   "source_id": "mathstodon-agda",
+   "title": "I'm merely just trying to get familiar with the syntax. It's been quite a ride. The main issue is trying to figure out how I can do the…",
+   "url": "https://chaos.social/@raichoo/117622911460179225",
+   "authors": [
+    "@raichoo@chaos.social"
+   ],
+   "published": "2026-11-15T22:53:14Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "I'm merely just trying to get familiar with the syntax. It's been quite a ride. The main issue is trying to figure out how I can do the things I'm used to from using #Idris and #Agda. Tactics still feel a little heavy handed to me, but I'm getting there.",
+   "summary": "Programmer learning Agda syntax and tactics, comparing them with Idris.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.33193",
+   "type": "paper",
+   "source": "arXiv cs.GT",
+   "source_id": "arxiv-api",
+   "title": "Formalization, Transparency, and Collusion in Open-Source Game Theory",
+   "url": "https://arxiv.org/abs/2611.33193",
+   "authors": [
+    "Colomban Duclaux",
+    "Riccardo Formenti",
+    "Pepijn Cobben",
+    "Terry Jingchen Zhang",
+    "Bernhard Schölkopf",
+    "Zhijing Jin"
+   ],
+   "published": "2026-11-15T21:55:37Z",
+   "fetched": "2026-11-26T06:31:27Z",
+   "source_text": "Cooperation among AI agents will undermine alignment protocols when it takes the form of collusion. Under these protocols, agents often have some information about one another, and how much they have may determine whether they collude. Open-source game theory studies the extreme case, in which each program reads its opponent's source code and acts based on what it can prove about it. We develop formal foundations for this theory: we specify a concrete proof system, resolve an open problem concerning DupocBot and CupodBot through a transposition argument, and mechanize the framework in Lean…",
+   "summary": "Formal foundations for open-source game theory, with a concrete proof system, a resolved open problem, and the framework mechanized in Lean.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:fd66bb890c55936e",
+   "type": "social",
+   "source": "#isabelle on Mathstodon",
+   "source_id": "mathstodon-isabelle",
+   "title": "For a recent phonon-memory processor (ETH Zurich) the bound gives 1.00–1.14 % average infidelity per write, against 1.71 % measured…",
+   "url": "https://mathstodon.xyz/@karlesmarin/117621833923812937",
+   "authors": [
+    "@karlesmarin@mathstodon.xyz"
+   ],
+   "published": "2026-11-15T18:19:12Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "For a recent phonon-memory processor (ETH Zurich) the bound gives 1.00–1.14 % average infidelity per write, against 1.71 % measured: within the model, shaping the pulse can recover only the part above the limit. Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250501 Blueprint, each…",
+   "summary": "Post on an infidelity bound for phonon-memory processors with a paper and blueprint, which may include Isabelle formal content.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.19940",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Strong Standard Completeness of a Hypersequent Calculus for Cyclic Involutive Residuated Lattices",
+   "url": "https://arxiv.org/abs/2611.19940",
+   "authors": [
+    "SanMin Wang"
+   ],
+   "published": "2026-11-15T11:14:32Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "We present a hypersequent calculus $H_R$ for cyclic involutive residuated lattices and prove strong standard completeness for arbitrary theories in a fixed countable propositional language. Standard models are chains on $[0,1]$; neither commutativity nor equality of the monoid unit and the dualizing constant is assumed. The chain semantics is the class $K_R$ defined by unit cyclicity and all ordered finite-history conditions. Every countable member of $K_R$ embeds into a standard chain preserving the entire signature. The construction combines central-support reconstruction, gap insertion…",
+   "summary": "Hypersequent calculus for cyclic involutive residuated lattices with a strong standard completeness proof for many-valued logic.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.23319",
+   "type": "paper",
+   "source": "arXiv physics.plasm-ph",
+   "source_id": "arxiv-api",
+   "title": "Reusing formal Vlasov-Maxwell proofs to certify plasma solver outputs",
+   "url": "https://arxiv.org/abs/2611.23319",
+   "authors": [
+    "Bowen Zhu",
+    "Jian Wu"
+   ],
+   "published": "2026-11-15T08:09:09Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "AI now produces machine-checked mathematics faster than researchers can read it. Can such theorems do practical computational work? We reuse one from \\mbox{OpenAI's} Lean~4 relativistic Vlasov--Maxwell library: initial fields determine the field at an outside point until plasma signals reach it, and the energy leaving a surrounding box before they reach its faces. New Lean proofs and numerical bounds give particle-free references for particle-in-cell simulations across three tasks. Domain size follows analytically from observation time, exposing boundary and initialization errors in WarpX…",
+   "summary": "Reuses a formal Lean 4 relativistic Vlasov-Maxwell library to produce proofs and numerical bounds certifying particle-in-cell plasma simulation references.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.19618",
+   "type": "paper",
+   "source": "arXiv quant-ph",
+   "source_id": "arxiv-api",
+   "title": "Latency-Preserving Rewrites and Translation Validation for Dynamic Quantum Circuits",
+   "url": "https://arxiv.org/abs/2611.19618",
+   "authors": [
+    "Rylan Malarchick"
+   ],
+   "published": "2026-11-14T20:59:56Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "A dynamic quantum circuit measures qubits during a run and chooses later operations from the outcomes. These branches make the qubits wait: the outcome must reach the classical controller, and the controller must decide. We present qlin, a compiler that reduces this waiting time. qlin moves operations out of branches without delaying the program, a property proved in Lean 4. For error-correction decoders, which branch on syndromes that are almost always zero, qlin compiles the likely syndromes into one multiway branch and keeps the original program for the rest. A cost model decides when a…",
+   "summary": "qlin is a compiler for dynamic quantum circuits that reduces latency via rewrites, with the latency-preserving property proved in Lean 4.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.19569",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Learning from Mutants: Teaching Small Language Models to Synthesise Loop Invariants",
+   "url": "https://arxiv.org/abs/2611.19569",
+   "authors": [
+    "Daragh King",
+    "Vasileios Koutavas"
+   ],
+   "published": "2026-11-14T19:00:01Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Large language models (LLMs) have proven promising for synthesising loop invariants, a long-standing obstacle to automated program verification. Yet, frontier LLMs are typically accessible only through third-party APIs, hampering reproducibility and local deployment. Small language models (SLMs) sidestep these obstacles but require task-specific fine-tuning, for which high-quality training data is needed. We present a failure-driven data curation method for fine-tuning language models to synthesise loop invariants. Inspired by mutation testing, our approach applies semantic mutation…",
+   "summary": "Fine-tunes small language models to synthesise loop invariants for program verification using failure-driven data from semantic mutations.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.19505",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Formalizing $\\mathsf{einsum}$ with Named Tensor Notation",
+   "url": "https://arxiv.org/abs/2611.19505",
+   "authors": [
+    "Yafei Yang",
+    "Chung-chieh Shan"
+   ],
+   "published": "2026-11-14T16:56:19Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Einstein notation ($\\mathsf{einsum}$) is a widely adopted tensor operation that has proven useful in areas such as machine learning and quantum computing. But it had no formal semantics until recently, and its properties had no mechanized verification. We formalize the denotational semantics of a language of tensors (multi-dimensional arrays) that supports $\\mathsf{einsum}$ and repeated tensors ($\\mathsf{expand}$). With this semantics, we verify equational rewriting rules about $\\mathsf{einsum}$ and $\\mathsf{expand}$ that improve the performance of tensor computation. Whereas typical…",
+   "summary": "Formalizes the denotational semantics of einsum-style tensor operations and mechanically verifies rewriting rules that improve tensor performance.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:0f2fd79426988985",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "google-deepmind/formal-quantum-computation: A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables.",
+   "url": "https://github.com/google-deepmind/formal-quantum-computation",
+   "authors": [
+    "google-deepmind"
+   ],
+   "published": "2026-11-14T00:01:30Z",
+   "fetched": "2026-11-24T06:31:20Z",
+   "source_text": "A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables. (GitHub repository, created 14 Nov 2026).",
+   "summary": "DeepMind GitHub library in Lean 4 for specifying and verifying quantum programs using quantum Hoare logic.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:e4c2ea4b611338c3",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/CFSG-applications: Published theorems from outside the classification of finite simple groups, formalized in Lean 4 on the CFSG corpus",
+   "url": "https://github.com/AxiomMath/CFSG-applications",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-11-13T18:23:14Z",
+   "fetched": "2026-11-24T06:31:20Z",
+   "source_text": "Published theorems from outside the classification of finite simple groups, formalized in Lean 4 on the CFSG corpus (GitHub repository, created 13 Nov 2026).",
+   "summary": "Lean 4 formalization of published theorems from outside the classification of finite simple groups, built on the CFSG corpus.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.18369",
+   "type": "paper",
+   "source": "arXiv cs.DS",
+   "source_id": "arxiv-api",
+   "title": "How rigid is maximum cardinality search? Stability and locality of MCS orderings under edge updates, verified in Lean",
+   "url": "https://arxiv.org/abs/2611.18369",
+   "authors": [
+    "Md Thoriqul Islam Thonmay",
+    "Gregory Morse"
+   ],
+   "published": "2026-11-13T16:15:18Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "For which sets F of edge modifications do a graph G and the modified graph share a maximum cardinality search (MCS) ordering? We prove that they do whenever, along every proper common MCS prefix, each unchosen vertex's neighbour count in the second graph exceeds its count in the first by zero or one. In particular, inserting or deleting any matching, or flipping a single edge, preserves a common ordering, and under the same hypothesis every common MCS prefix extends to a full common ordering without backtracking. Neither part of the hypothesis can simply be dropped: inserting a triangle, a…",
+   "summary": "Proves maximum cardinality search orderings are preserved under certain edge updates, with the results verified in Lean.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.18220",
+   "type": "paper",
+   "source": "arXiv eess.SY",
+   "source_id": "arxiv-api",
+   "title": "From Pen-and-Paper to Machine-Checked Proofs: Lean for System Identification",
+   "url": "https://arxiv.org/abs/2611.18220",
+   "authors": [
+    "Manas Mejari",
+    "Dario Piga",
+    "Marco Forgione"
+   ],
+   "published": "2026-11-13T14:24:26Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "Mathematical proofs in scientific papers are often long and intricate, relying on chains of references to earlier results. This makes it difficult for readers and reviewers to verify each and every step. Interactive theorem proving offers a complement: the theorem and its proof are written as code, and every inference is checked by a small, trusted piece of software called the kernel. This paper serves as an introduction to the Lean 4 proof assistant for a system identification and control audience, assuming no prior exposure to formal methods. We first show how a Lean proof is read using…",
+   "summary": "Introduces the Lean 4 proof assistant to a system identification and control audience, showing how Lean proofs are read and checked by the kernel.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:0458af2870998c0e",
+   "type": "social",
+   "source": "#agda on Mathstodon",
+   "source_id": "mathstodon-agda",
+   "title": "#Agda 2.9.0 has just been released! github.com/agda/agda/releases/tag/v2.9.0 hackage.haskell.org/package/Agda-2.9.0/changelog",
+   "url": "https://agda.club/objects/30dad3cc-d42b-4172-af44-d73ec6f7ccaf",
+   "authors": [],
+   "published": "2026-11-13T12:36:55Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "#Agda 2.9.0 has just been released! github.com/agda/agda/releases/tag/v2.9.0 hackage.haskell.org/package/Agda-2.9.0/changelog",
+   "summary": "Announcement of Agda 2.9.0, a release of the dependently typed proof assistant with release notes linked.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2611.18055",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "DeCompCert: A Verified Decompiler for CompCert-Generated AArch64",
+   "url": "https://arxiv.org/abs/2611.18055",
+   "authors": [
+    "Swarn Priya",
+    "Basavesh Ammanaghatta Shivakumar",
+    "Thomas Gilray",
+    "Kristopher Micinski"
+   ],
+   "published": "2026-11-13T11:28:29Z",
+   "fetched": "2026-11-23T06:45:41Z",
+   "source_text": "DeCompCert is a Rocq-verified decompiler for AArch64 assembly generated by CompCert. It reconstructs CompCert C through nine reverse passes, combining deductively verified transformations with translation validation. Untrusted OCaml and Datalog analyses propose candidate reconstructions, while verified validators accept only candidates that satisfy the required semantic correspondence. The composed correctness theorem guarantees that every defined, safe behavior of an accepted C reconstruction is matched by the input CompCert assembly; under a safety assumption, the two programs are…",
+   "summary": "DeCompCert is a Rocq-verified decompiler for CompCert-generated AArch64 assembly, combining verified transformations with translation validation.",
+   "score": 4,
    "relevant": true
   }
  ]
