@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T12:28:03Z",
+ "updated": "2026-12-07T18:24:41Z",
  "items": [
   {
    "id": "u:064c515d55ce89b9",
@@ -174,6 +174,23 @@
    "source_text": "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
    "summary": "A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "u:c23e5b105743bf0c",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "authors": [
+    "fbrusch"
+   ],
+   "published": "2026-12-07T07:08:03Z",
+   "fetched": "2026-12-07T18:24:41Z",
+   "source_text": "Link: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html. Discussed on Hacker News: 209 points, 67 comments. https://news.ycombinator.com/item?id=50792109",
+   "summary": "Vitalik Buterin's blog post looks at AI-assisted mathematics through the sub-n-log-n multiplication algorithm, with a Hacker News discussion linked.",
+   "score": 3,
    "relevant": true
   },
   {
@@ -6308,24 +6325,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "A dynamic quantum circuit measures qubits during a run and chooses later operations from the outcomes. These branches make the qubits wait: the outcome must reach the classical controller, and the controller must decide. We present qlin, a compiler that reduces this waiting time. qlin moves operations out of branches without delaying the program, a property proved in Lean 4. For error-correction decoders, which branch on syndromes that are almost always zero, qlin compiles the likely syndromes into one multiway branch and keeps the original program for the rest. A cost model decides when a…",
    "summary": "qlin is a compiler for dynamic quantum circuits that reduces latency via rewrites, with the latency-preserving property proved in Lean 4.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.19569",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Learning from Mutants: Teaching Small Language Models to Synthesise Loop Invariants",
-   "url": "https://arxiv.org/abs/2611.19569",
-   "authors": [
-    "Daragh King",
-    "Vasileios Koutavas"
-   ],
-   "published": "2026-11-14T19:00:01Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Large language models (LLMs) have proven promising for synthesising loop invariants, a long-standing obstacle to automated program verification. Yet, frontier LLMs are typically accessible only through third-party APIs, hampering reproducibility and local deployment. Small language models (SLMs) sidestep these obstacles but require task-specific fine-tuning, for which high-quality training data is needed. We present a failure-driven data curation method for fine-tuning language models to synthesise loop invariants. Inspired by mutation testing, our approach applies semantic mutation…",
-   "summary": "Fine-tunes small language models to synthesise loop invariants for program verification using failure-driven data from semantic mutations.",
    "score": 3,
    "relevant": true
   }

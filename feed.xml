@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-07T12:28:03Z</updated>
+ <updated>2026-12-07T18:24:41Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -144,6 +144,18 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</id>
+  <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
+  <link href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html" rel="alternate" />
+  <published>2026-12-07T07:08:03Z</published>
+  <updated>2026-12-07T07:08:03Z</updated>
+  <author>
+   <name>fbrusch</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Vitalik Buterin's blog post looks at AI-assisted mathematics through the sub-n-log-n multiplication algorithm, with a Hacker News discussion linked. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://www.math.ias.edu/~bhatt/resolutions/index.html</id>
@@ -703,20 +715,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05754</id>
-  <title>Inductive Definitions via Inference Rules in ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05754" rel="alternate" />
-  <published>2026-12-03T14:06:07Z</published>
-  <updated>2026-12-03T14:06:07Z</updated>
-  <author>
-   <name>Alessandro Coglio</name>
-  </author>
-  <author>
-   <name>Grant Jurgensen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics. (arXiv cs.LO)</summary>
  </entry>
 </feed>

@@ -173,6 +173,23 @@
    "relevant": true
   },
   {
+   "id": "u:c23e5b105743bf0c",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "authors": [
+    "fbrusch"
+   ],
+   "published": "2026-12-07T07:08:03Z",
+   "fetched": "2026-12-07T18:24:41Z",
+   "source_text": "Link: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html. Discussed on Hacker News: 209 points, 67 comments. https://news.ycombinator.com/item?id=50792109",
+   "summary": "Vitalik Buterin's blog post looks at AI-assisted mathematics through the sub-n-log-n multiplication algorithm, with a Hacker News discussion linked.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:b8f3df7949fa0e86",
    "type": "social",
    "source": "#formalverification on Mathstodon",
