@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T09:25:46Z",
+ "updated": "2026-12-07T10:21:50Z",
  "items": [
   {
    "id": "u:aa7efde343f9cad0",
@@ -1348,6 +1348,21 @@
    "relevant": false
   },
   {
+   "id": "u:3c06088f03f7a123",
+   "type": "news",
+   "source": "Forsyte, TU Wien",
+   "source_id": "forsyte",
+   "title": "TU Wien Informatics Wins €12.5M in FWF Funding",
+   "url": "https://example.org/news/2026-12-04",
+   "authors": [],
+   "published": "2026-12-04T00:00:00Z",
+   "fetched": "2026-12-07T10:21:50Z",
+   "source_text": "Three TU Wien Informatics projects at the intersection of cybersecurity and AI (CertiSec, SPyCoDe, and the Logic and Algorithms doctoral program) have won more than €12.5 million in FWF funding. The grants support research on certified security for autonomous systems, cryptographic foundations for privacy, and the theory of logic in the age of AI. Read the full news item here.",
+   "summary": "TU Wien Informatics reports more than €12.5M in FWF funding for projects on certified security for autonomous systems, cryptographic privacy foundations and…",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "arxiv:2612.06558",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -2200,6 +2215,21 @@
    "source_text": "We give a new proof of strong density admissibility for the multiple-conclusion hypersequent calculus of involutive uninorm logic. The central step is a separation theorem for contraction residues. The induction uses the sum of the depths of the selected sources and the number of their active occurrences in the complete inputs. Replacing selected sources by a common lower source decreases the first coordinate even when only one selected source is replaced. Once all active lower-source occurrences have been eliminated, the surviving selected-source occurrences in each bad closed unit trace…",
    "summary": "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:276e5717eafe2f10",
+   "type": "news",
+   "source": "Anthropic News",
+   "source_id": "anthropic-news",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "authors": [],
+   "published": "2026-12-02T00:00:00Z",
+   "fetched": "2026-12-07T10:21:50Z",
+   "source_text": "Joint statement on transition to post-quantum cryptography",
+   "summary": "Anthropic joint statement on transitioning to post-quantum cryptography, which the text does not detail further.",
+   "score": 4,
    "relevant": true
   },
   {
@@ -5998,6 +6028,21 @@
    "relevant": true
   },
   {
+   "id": "u:0c2bca83aac92188",
+   "type": "news",
+   "source": "Anthropic Research",
+   "source_id": "anthropic-research",
+   "title": "Updating our coordinated vulnerability disclosure policy timelines",
+   "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+   "authors": [],
+   "published": "2026-11-16T00:00:00Z",
+   "fetched": "2026-12-07T10:21:50Z",
+   "source_text": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
+   "summary": "Anthropic shortens its coordinated vulnerability disclosure window from 90 to 30 days for high and critical issues, and 45 days for others.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:3bb52d5ae84c9b58",
    "type": "social",
    "source": "#rocq on Mathstodon",
@@ -6208,60 +6253,6 @@
    "source_text": "For which sets F of edge modifications do a graph G and the modified graph share a maximum cardinality search (MCS) ordering? We prove that they do whenever, along every proper common MCS prefix, each unchosen vertex's neighbour count in the second graph exceeds its count in the first by zero or one. In particular, inserting or deleting any matching, or flipping a single edge, preserves a common ordering, and under the same hypothesis every common MCS prefix extends to a full common ordering without backtracking. Neither part of the hypothesis can simply be dropped: inserting a triangle, a…",
    "summary": "Proves maximum cardinality search orderings are preserved under certain edge updates, with the results verified in Lean.",
    "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.18220",
-   "type": "paper",
-   "source": "arXiv eess.SY",
-   "source_id": "arxiv-api",
-   "title": "From Pen-and-Paper to Machine-Checked Proofs: Lean for System Identification",
-   "url": "https://arxiv.org/abs/2611.18220",
-   "authors": [
-    "Manas Mejari",
-    "Dario Piga",
-    "Marco Forgione"
-   ],
-   "published": "2026-11-13T14:24:26Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Mathematical proofs in scientific papers are often long and intricate, relying on chains of references to earlier results. This makes it difficult for readers and reviewers to verify each and every step. Interactive theorem proving offers a complement: the theorem and its proof are written as code, and every inference is checked by a small, trusted piece of software called the kernel. This paper serves as an introduction to the Lean 4 proof assistant for a system identification and control audience, assuming no prior exposure to formal methods. We first show how a Lean proof is read using…",
-   "summary": "Introduces the Lean 4 proof assistant to a system identification and control audience, showing how Lean proofs are read and checked by the kernel.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:0458af2870998c0e",
-   "type": "social",
-   "source": "#agda on Mathstodon",
-   "source_id": "mathstodon-agda",
-   "title": "#Agda 2.9.0 has just been released! github.com/agda/agda/releases/tag/v2.9.0 hackage.haskell.org/package/Agda-2.9.0/changelog",
-   "url": "https://agda.club/objects/30dad3cc-d42b-4172-af44-d73ec6f7ccaf",
-   "authors": [],
-   "published": "2026-11-13T12:36:55Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "#Agda 2.9.0 has just been released! github.com/agda/agda/releases/tag/v2.9.0 hackage.haskell.org/package/Agda-2.9.0/changelog",
-   "summary": "Announcement of Agda 2.9.0, a release of the dependently typed proof assistant with release notes linked.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.18055",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "DeCompCert: A Verified Decompiler for CompCert-Generated AArch64",
-   "url": "https://arxiv.org/abs/2611.18055",
-   "authors": [
-    "Swarn Priya",
-    "Basavesh Ammanaghatta Shivakumar",
-    "Thomas Gilray",
-    "Kristopher Micinski"
-   ],
-   "published": "2026-11-13T11:28:29Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "DeCompCert is a Rocq-verified decompiler for AArch64 assembly generated by CompCert. It reconstructs CompCert C through nine reverse passes, combining deductively verified transformations with translation validation. Untrusted OCaml and Datalog analyses propose candidate reconstructions, while verified validators accept only candidates that satisfy the required semantic correspondence. The composed correctness theorem guarantees that every defined, safe behavior of an accepted C reconstruction is matched by the input CompCert assembly; under a safety assumption, the two programs are…",
-   "summary": "DeCompCert is a Rocq-verified decompiler for CompCert-generated AArch64 assembly, combining verified transformations with translation validation.",
-   "score": 4,
    "relevant": true
   }
  ]

@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-07T09:25:46Z</updated>
+ <updated>2026-12-07T10:21:50Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -457,6 +457,18 @@ Related items:
   <summary type="text">A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than… (Lean Zulip announcements)</summary>
  </entry>
  <entry>
+  <id>https://example.org/news/2026-12-04</id>
+  <title>TU Wien Informatics Wins €12.5M in FWF Funding</title>
+  <link href="https://example.org/news/2026-12-04" rel="alternate" />
+  <published>2026-12-04T00:00:00Z</published>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <author>
+   <name>Forsyte, TU Wien</name>
+  </author>
+  <category term="news" />
+  <summary type="text">TU Wien Informatics reports more than €12.5M in FWF funding for projects on certified security for autonomous systems, cryptographic privacy foundations and… (Forsyte, TU Wien)</summary>
+ </entry>
+ <entry>
   <id>https://arxiv.org/abs/2612.06558</id>
   <title>HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model</title>
   <link href="https://arxiv.org/abs/2612.06558" rel="alternate" />
@@ -702,17 +714,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05734</id>
-  <title>An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem</title>
-  <link href="https://arxiv.org/abs/2612.05734" rel="alternate" />
-  <published>2026-12-03T14:02:04Z</published>
-  <updated>2026-12-03T14:02:04Z</updated>
-  <author>
-   <name>Ruben Gamboa</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r). (arXiv cs.LO)</summary>
  </entry>
 </feed>

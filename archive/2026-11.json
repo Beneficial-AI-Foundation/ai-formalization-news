@@ -4174,6 +4174,21 @@
    "relevant": true
   },
   {
+   "id": "u:0c2bca83aac92188",
+   "type": "news",
+   "source": "Anthropic Research",
+   "source_id": "anthropic-research",
+   "title": "Updating our coordinated vulnerability disclosure policy timelines",
+   "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+   "authors": [],
+   "published": "2026-11-16T00:00:00Z",
+   "fetched": "2026-12-07T10:21:50Z",
+   "source_text": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
+   "summary": "Anthropic shortens its coordinated vulnerability disclosure window from 90 to 30 days for high and critical issues, and 45 days for others.",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:3bb52d5ae84c9b58",
    "type": "social",
    "source": "#rocq on Mathstodon",

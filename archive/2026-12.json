@@ -1319,6 +1319,21 @@
    "relevant": false
   },
   {
+   "id": "u:3c06088f03f7a123",
+   "type": "news",
+   "source": "Forsyte, TU Wien",
+   "source_id": "forsyte",
+   "title": "TU Wien Informatics Wins €12.5M in FWF Funding",
+   "url": "https://example.org/news/2026-12-04",
+   "authors": [],
+   "published": "2026-12-04T00:00:00Z",
+   "fetched": "2026-12-07T10:21:50Z",
+   "source_text": "Three TU Wien Informatics projects at the intersection of cybersecurity and AI (CertiSec, SPyCoDe, and the Logic and Algorithms doctoral program) have won more than €12.5 million in FWF funding. The grants support research on certified security for autonomous systems, cryptographic foundations for privacy, and the theory of logic in the age of AI. Read the full news item here.",
+   "summary": "TU Wien Informatics reports more than €12.5M in FWF funding for projects on certified security for autonomous systems, cryptographic privacy foundations and…",
+   "score": 3,
+   "relevant": true
+  },
+  {
    "id": "u:d6fb2ebed7d78ca7",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -2226,6 +2241,21 @@
    "source_text": "We give a new proof of strong density admissibility for the multiple-conclusion hypersequent calculus of involutive uninorm logic. The central step is a separation theorem for contraction residues. The induction uses the sum of the depths of the selected sources and the number of their active occurrences in the complete inputs. Replacing selected sources by a common lower source decreases the first coordinate even when only one selected source is replaced. Once all active lower-source occurrences have been eliminated, the surviving selected-source occurrences in each bad closed unit trace…",
    "summary": "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
    "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:276e5717eafe2f10",
+   "type": "news",
+   "source": "Anthropic News",
+   "source_id": "anthropic-news",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "authors": [],
+   "published": "2026-12-02T00:00:00Z",
+   "fetched": "2026-12-07T10:21:50Z",
+   "source_text": "Joint statement on transition to post-quantum cryptography",
+   "summary": "Anthropic joint statement on transitioning to post-quantum cryptography, which the text does not detail further.",
+   "score": 4,
    "relevant": true
   },
   {

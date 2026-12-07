@@ -926,6 +926,18 @@
    ""
   ],
   [
+   "u:3c06088f03f7a123",
+   "news",
+   "Forsyte, TU Wien",
+   "TU Wien Informatics Wins €12.5M in FWF Funding",
+   "https://example.org/news/2026-12-04",
+   "2026-12-04T00:00:00Z",
+   "TU Wien Informatics reports more than €12.5M in FWF funding for projects on certified security for autonomous systems, cryptographic privacy foundations and…",
+   "",
+   "forsyte",
+   ""
+  ],
+  [
    "arxiv:2612.06558",
    "paper",
    "arXiv cs.CR",
@@ -1499,6 +1511,18 @@
    "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
    "SanMin Wang",
    "arxiv-api",
+   ""
+  ],
+  [
+   "u:276e5717eafe2f10",
+   "news",
+   "Anthropic News",
+   "Joint statement on transition to post-quantum cryptography",
+   "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "2026-12-02T00:00:00Z",
+   "Anthropic joint statement on transitioning to post-quantum cryptography, which the text does not detail further.",
+   "",
+   "anthropic-news",
    ""
   ],
   [
@@ -4019,6 +4043,18 @@
    "Introduces view types for Rust to allow partial borrows, so methods can borrow only the fields they use, reducing borrow conflicts.",
    "Sasha Pak, Richard Willie, Umang Mathur, Fabian Muehlboeck, Alex Potanin",
    "arxiv-api",
+   ""
+  ],
+  [
+   "u:0c2bca83aac92188",
+   "news",
+   "Anthropic Research",
+   "Updating our coordinated vulnerability disclosure policy timelines",
+   "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+   "2026-11-16T00:00:00Z",
+   "Anthropic shortens its coordinated vulnerability disclosure window from 90 to 30 days for high and critical issues, and 45 days for others.",
+   "",
+   "anthropic-research",
    ""
   ],
   [
