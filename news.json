@@ -292,23 +292,6 @@
    "relevant": true
   },
   {
-   "id": "u:e3a840663350f665",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "PaperLib: 8000 math/CS papers formalized by Google",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.208000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949",
-   "authors": [
-    "Roelof van Dijk"
-   ],
-   "published": "2026-12-05T19:44:01Z",
-   "fetched": "2026-12-06T04:22:07Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. Google just uploaded this: https://github.com/google-deepmind/formal-papers > PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it. Kim Morrison this could be quite the harvest for TauCeti.",
-   "summary": "Google DeepMind released PaperLib, a Lean library of about 8000 formalized math and CS papers built on Mathlib, TauCeti, cslib and cslib-frontier.",
-   "score": 4,
-   "relevant": true
-  },
-  {
    "id": "u:2c98554e52d418e1",
    "type": "news",
    "source": "Lean Zulip discussions",
@@ -5300,6 +5283,23 @@
    "fetched": "2026-11-24T04:23:37Z",
    "source_text": "Digitalizing Physics in Lean 4 (An open-source, community project to digitalize results from physics into Lean 4). https://physlib.io/ #LeanProver #LeanLang #ITP #Physics",
    "summary": "PhysLib, a community project digitalizing physics results into Lean 4.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:7e7ff93a0c8a5fcf",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117644039667708626",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-11-19T16:26:25Z",
+   "fetched": "2026-11-24T04:23:37Z",
+   "source_text": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session4-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "Session 4 slides of a course on formalizing mathematics in Lean with AI, covering four areas and a own theorem.",
    "score": 3,
    "relevant": true
   }

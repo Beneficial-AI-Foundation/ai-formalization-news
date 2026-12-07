@@ -214,18 +214,6 @@
   <summary type="text">Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News. (Hacker News)</summary>
  </entry>
  <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.208000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949</id>
-  <title>PaperLib: 8000 math/CS papers formalized by Google</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.208000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949" rel="alternate" />
-  <published>2026-12-05T19:44:01Z</published>
-  <updated>2026-12-05T19:44:01Z</updated>
-  <author>
-   <name>Roelof van Dijk</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Google DeepMind released PaperLib, a Lean library of about 8000 formalized math and CS papers built on Mathlib, TauCeti, cslib and cslib-frontier. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.2024000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949</id>
   <title>PaperLib: 24000 math/CS papers formalized by Google</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.2024000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949" rel="alternate" />
@@ -608,5 +596,17 @@
   </author>
   <category term="lean" />
   <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/google-deepmind/formal-papers-2005</id>
+  <title>google-deepmind/formal-papers-2005</title>
+  <link href="https://github.com/google-deepmind/formal-papers-2005" rel="alternate" />
+  <published>2026-12-05T02:25:05Z</published>
+  <updated>2026-12-05T02:25:05Z</updated>
+  <author>
+   <name>google-deepmind</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>
