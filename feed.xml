@@ -3,12 +3,48 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, Lean and Mathlib updates, and writing on AI for formal verification.</subtitle>
- <updated>2026-12-06T23:20:33Z</updated>
+ <updated>2026-12-07T02:26:41Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117742649975801435</id>
+  <title>Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments…</title>
+  <link href="https://mastodon.social/@h4ckernews/117742649975801435" rel="alternate" />
+  <published>2026-12-07T02:24:19Z</published>
+  <updated>2026-12-07T02:24:19Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Mastodon post linking to an anonymous Lean proof of resolution of singularities, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://www.math.ias.edu/~bhatt/resolutions/index.html</id>
+  <title>Anonymous Lean proof of resolution of singularities</title>
+  <link href="https://www.math.ias.edu/~bhatt/resolutions/index.html" rel="alternate" />
+  <published>2026-12-07T01:58:58Z</published>
+  <updated>2026-12-07T01:58:58Z</updated>
+  <author>
+   <name>fireflysentinel</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Order-18.20tournament.20with.20disjoint.20tournament.20sets/near/647576765</id>
+  <title>Order-18 tournament with disjoint tournament sets</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Order-18.20tournament.20with.20disjoint.20tournament.20sets/near/647576765" rel="alternate" />
+  <published>2026-12-07T01:15:41Z</published>
+  <updated>2026-12-07T01:15:41Z</updated>
+  <author>
+   <name>0xAttrition</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Preprint reporting a Lean 4 formalization of an 18-vertex tournament with pairwise disjoint Copeland, Slater and Banks sets, using a kernel-checked dynamic… (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Resolution.20of.20Singularities/near/647558040</id>
   <title>Resolution of Singularities</title>
@@ -572,41 +608,5 @@
   </author>
   <category term="lean" />
   <summary type="text">Standalone Lean 4 formalizations of mathematical and computer science works from 2022, built on the shared PaperLib library. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-1800s</id>
-  <title>google-deepmind/formal-papers-1800s</title>
-  <link href="https://github.com/google-deepmind/formal-papers-1800s" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-2005</id>
-  <title>google-deepmind/formal-papers-2005</title>
-  <link href="https://github.com/google-deepmind/formal-papers-2005" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-2021</id>
-  <title>google-deepmind/formal-papers-2021</title>
-  <link href="https://github.com/google-deepmind/formal-papers-2021" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2021, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

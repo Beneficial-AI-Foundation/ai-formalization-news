@@ -1,7 +1,58 @@
 {
  "version": 1,
- "updated": "2026-12-06T23:20:33Z",
+ "updated": "2026-12-07T02:26:41Z",
  "items": [
+  {
+   "id": "u:b8f3df7949fa0e86",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117742649975801435",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-07T02:24:19Z",
+   "fetched": "2026-12-07T02:26:41Z",
+   "source_text": "Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments: https://news.ycombinator.com/item?id=50790089 #HackerNews #lean #resolutionofsingularities #algebraicgeometry #formalverification #theoremproving",
+   "summary": "Mastodon post linking to an anonymous Lean proof of resolution of singularities, with a Hacker News discussion link.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:6eb8e07389651902",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "authors": [
+    "fireflysentinel"
+   ],
+   "published": "2026-12-07T01:58:58Z",
+   "fetched": "2026-12-07T02:26:41Z",
+   "source_text": "Link: https://www.math.ias.edu/~bhatt/resolutions/index.html. Discussed on Hacker News: 7 points, 0 comments. https://news.ycombinator.com/item?id=50790089",
+   "summary": "Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:68358e82c3f2a0cd",
+   "type": "paper",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Order-18 tournament with disjoint tournament sets",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Order-18.20tournament.20with.20disjoint.20tournament.20sets/near/647576765",
+   "authors": [
+    "0xAttrition"
+   ],
+   "published": "2026-12-07T01:15:41Z",
+   "fetched": "2026-12-07T02:26:41Z",
+   "source_text": "I formalized an 18-vertex tournament whose Copeland, Slater, and Banks sets are pairwise disjoint in Lean 4 (without Mathlib). This improves the 1991 upper bound of 139 vertices down to 18, narrowing the open minimum order window to {13, ..., 18} alongside Hudry's 1999 lower bound. The construction uses block substitution on an 11-vertex base tournament, reducing Slater to a weighted tournament settled via a dynamic programming table checked by Lean's kernel. - Preprint (DOI: 10.5281/zenodo.24909669): https://doi.org/10.5281/zenodo.24909669 - GitHub repo…",
+   "summary": "Preprint reporting a Lean 4 formalization of an 18-vertex tournament with pairwise disjoint Copeland, Slater and Banks sets, using a kernel-checked dynamic…",
+   "score": 4,
+   "relevant": true
+  },
   {
    "id": "u:d2daa1e8bed6df3b",
    "type": "news",
@@ -5247,63 +5298,6 @@
    "fetched": "2026-11-23T06:45:41Z",
    "source_text": "Autonomous AI agents are increasingly deployed for long-running tasks that execute arbitrary shell commands or programs. However, these actions can result in unauthorized network requests or persistent, malicious changes to the user's file system, processes, or privileges. Existing defense mechanisms rely on either LLM-based monitors, which lack provable safety guarantees, or stateless policy enforcement layers, which miss multi-step data flows and execution side-effects unmodeled by the policy language (e.g., network calls initiated inside a Python script). We introduce Tether, a framework…",
    "summary": "Introduces Tether, a verified stateful policy engine for system-level monitoring of AI agents' shell commands and side effects.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:4108899a165581dd",
-   "type": "news",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Commelin and Topaz Awarded Inaugural AMS \"Milestone Prize\"",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Commelin.20and.20Topaz.20Awarded.20Inaugural.20AMS.20.22Milestone.20Prize.22/near/641706117",
-   "authors": [
-    "Alex Kontorovich"
-   ],
-   "published": "2026-11-18T22:08:59Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Huge congrats to Johan Commelin and Adam Topaz!! https://www.ams.org/news?news_id=7711 According to the award citation, \"This project transforms the Liquid Tensor Experiment into a landmark demonstration and methodology for formalizing frontier-level mathematics in Lean while also demonstrating that state of the art mathematics can be formalized sufficiently quickly to contribute to the real-time verification and digestion of contemporaneous research advance.\"",
-   "summary": "Johan Commelin and Adam Topaz receive the inaugural AMS Milestone Prize for formalizing the Liquid Tensor Experiment in Lean.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.25174",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Formally Verified Semidefinite Programming",
-   "url": "https://arxiv.org/abs/2611.25174",
-   "authors": [
-    "Perry Hart"
-   ],
-   "published": "2026-11-18T21:00:33Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present a formally verified Rust implementation of a first-order semidefinite programming solver, a nontrivial piece of numerical software. We wrote the solver by hand and then directed Claude to generate the entire verification in Verus, an automated theorem prover for Rust programs. We discuss the algorithm underlying the solver, its implementation in Rust, and our pragmatic approach to proving it correct in Verus.",
-   "summary": "Presents a Rust semidefinite programming solver whose full correctness verification in Verus was generated by Claude.",
-   "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2612.02476",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs",
-   "url": "https://arxiv.org/abs/2612.02476",
-   "authors": [
-    "Ishara Mawelle Kankanamge",
-    "Joshua Jeppson",
-    "Bingqing Hu",
-    "Landon Taylor",
-    "Zhen Zhang",
-    "Yihao Sun",
-    "Steve Petruzza"
-   ],
-   "published": "2026-11-18T20:56:45Z",
-   "fetched": "2026-12-03T06:42:21Z",
-   "source_text": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying…",
-   "summary": "Interactive visual analytics framework for probabilistic model checking results of Population CTMCs, linking tool outputs to formal verification.",
    "score": 3,
    "relevant": true
   }

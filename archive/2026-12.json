@@ -3,6 +3,57 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:b8f3df7949fa0e86",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117742649975801435",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-07T02:24:19Z",
+   "fetched": "2026-12-07T02:26:41Z",
+   "source_text": "Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments: https://news.ycombinator.com/item?id=50790089 #HackerNews #lean #resolutionofsingularities #algebraicgeometry #formalverification #theoremproving",
+   "summary": "Mastodon post linking to an anonymous Lean proof of resolution of singularities, with a Hacker News discussion link.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:6eb8e07389651902",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "authors": [
+    "fireflysentinel"
+   ],
+   "published": "2026-12-07T01:58:58Z",
+   "fetched": "2026-12-07T02:26:41Z",
+   "source_text": "Link: https://www.math.ias.edu/~bhatt/resolutions/index.html. Discussed on Hacker News: 7 points, 0 comments. https://news.ycombinator.com/item?id=50790089",
+   "summary": "Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:68358e82c3f2a0cd",
+   "type": "paper",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Order-18 tournament with disjoint tournament sets",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Order-18.20tournament.20with.20disjoint.20tournament.20sets/near/647576765",
+   "authors": [
+    "0xAttrition"
+   ],
+   "published": "2026-12-07T01:15:41Z",
+   "fetched": "2026-12-07T02:26:41Z",
+   "source_text": "I formalized an 18-vertex tournament whose Copeland, Slater, and Banks sets are pairwise disjoint in Lean 4 (without Mathlib). This improves the 1991 upper bound of 139 vertices down to 18, narrowing the open minimum order window to {13, ..., 18} alongside Hudry's 1999 lower bound. The construction uses block substitution on an 11-vertex base tournament, reducing Slater to a weighted tournament settled via a dynamic programming table checked by Lean's kernel. - Preprint (DOI: 10.5281/zenodo.24909669): https://doi.org/10.5281/zenodo.24909669 - GitHub repo…",
+   "summary": "Preprint reporting a Lean 4 formalization of an 18-vertex tournament with pairwise disjoint Copeland, Slater and Banks sets, using a kernel-checked dynamic…",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:d2daa1e8bed6df3b",
    "type": "news",
    "source": "Lean Zulip announcements",
