@@ -16,7 +16,7 @@ SCHEMA_PATH = ROOT / "schema" / "news.schema.json"
 NEWS_LIMIT = 300
 HIDDEN_LIMIT = 300
 SEARCH_TEXT_LIMIT = 300
-SEARCH_FIELDS = ["id", "type", "source", "title", "url", "published", "text", "authors", "source_id"]
+SEARCH_FIELDS = ["id", "type", "source", "title", "url", "published", "text", "authors", "source_id", "group"]
 
 
 class SchemaError(ValueError):
@@ -134,9 +134,34 @@ def _document(items: list[dict[str, Any]], limit: int) -> dict[str, Any]:
     return {"version": 1, "updated": updated, "items": items}
 
 
-def news_document(archive_items: list[dict[str, Any]]) -> dict[str, Any]:
-    """The newest items the page shows: everything except hidden items."""
-    return _document([i for i in archive_items if not is_hidden(i)], NEWS_LIMIT)
+def news_document(archive_items: list[dict[str, Any]], groups: dict[str, str] | None = None) -> dict[str, Any]:
+    """The newest items the page shows: everything except hidden items.
+
+    `groups` maps the id of each grouped item to its group's lead (news.groups). A group
+    counts as one entry toward NEWS_LIMIT, placed by its newest item, and brings all its
+    items, each marked with `group`, the lead's id."""
+    visible = sort_newest_first([i for i in archive_items if not is_hidden(i)])
+    if not groups:
+        return _document(visible, NEWS_LIMIT)
+    members: dict[str, list[dict[str, Any]]] = {}
+    for i in visible:
+        if i["id"] in groups:
+            members.setdefault(groups[i["id"]], []).append(i)
+    chosen: list[dict[str, Any]] = []
+    entries: set[str] = set()
+    for i in visible:
+        if len(entries) >= NEWS_LIMIT:
+            break
+        lead = groups.get(i["id"])
+        key = lead or i["id"]
+        if key in entries:
+            continue
+        entries.add(key)
+        if lead:
+            chosen.extend(dict(m, group=lead) for m in members[lead])
+        else:
+            chosen.append(i)
+    return _document(chosen, len(chosen))
 
 
 def hidden_document(archive_items: list[dict[str, Any]]) -> dict[str, Any]:
@@ -144,14 +169,19 @@ def hidden_document(archive_items: list[dict[str, Any]]) -> dict[str, Any]:
     return _document([i for i in archive_items if is_hidden(i)], HIDDEN_LIMIT)
 
 
-def search_document(archive_items: list[dict[str, Any]], synonyms: list[list[str]]) -> dict[str, Any]:
+def search_document(archive_items: list[dict[str, Any]], synonyms: list[list[str]],
+                    groups: dict[str, str] | None = None) -> dict[str, Any]:
+    """Every visible item for the search box. `group` is the lead's id for a grouped item,
+    otherwise empty, so a hit on any item can show its whole group."""
+    groups = groups or {}
     rows = []
     for i in sort_newest_first(archive_items):
         if is_hidden(i):
             continue
         text = (i.get("summary") or i.get("source_text") or "")[:SEARCH_TEXT_LIMIT]
         authors = ", ".join(i.get("authors", [])[:5])
-        rows.append([i["id"], i["type"], i["source"], i["title"], i["url"], i["published"], text, authors, i["source_id"]])
+        rows.append([i["id"], i["type"], i["source"], i["title"], i["url"], i["published"], text, authors, i["source_id"],
+                     groups.get(i["id"], "")])
     return {"version": 1, "fields": SEARCH_FIELDS, "rows": rows, "synonyms": synonyms}
 
 

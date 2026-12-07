@@ -78,8 +78,10 @@ def _zulip_hash(text: str) -> str:
 
 
 def _text(message: dict[str, Any]) -> str:
-    """Message text without HTML, with mentions (@**Name**, @_**Name|12**) reduced to the name."""
-    return re.sub(r"@_?\*\*([^*|]+)(?:\|\d+)?\*\*", r"\1", strip_html(message.get("content")))
+    """Message text without HTML, with mentions (@**Name**, @_**Name|12**) reduced to the name.
+    Links written as <https://...> keep their address (as tags, strip_html would drop them)."""
+    content = re.sub(r"<(https?://[^\s<>]+)>", r"\1", str(message.get("content") or ""))
+    return re.sub(r"@_?\*\*([^*|]+)(?:\|\d+)?\*\*", r"\1", strip_html(content))
 
 
 # Zulip's own system bots. When a topic moves to another channel, Notification Bot leaves

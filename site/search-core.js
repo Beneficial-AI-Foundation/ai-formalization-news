@@ -31,7 +31,7 @@
   ]);
 
   var FIELDS = ['title', 'source', 'authors', 'text'];
-  var STORE_FIELDS = ['type', 'source', 'title', 'url', 'published', 'text', 'authors', 'sourceId'];
+  var STORE_FIELDS = ['type', 'source', 'title', 'url', 'published', 'text', 'authors', 'sourceId', 'group'];
   var BOOST = { title: 3, source: 1.5, authors: 1.5, text: 1 };
   var FUZZY = 0.2;
   var FUZZY_MIN_LENGTH = 5;
@@ -131,10 +131,58 @@
         published: valueAt(row, col.published),
         text: valueAt(row, col.text),
         authors: valueAt(row, col.authors),
-        sourceId: valueAt(row, col.source_id)
+        sourceId: valueAt(row, col.source_id),
+        group: valueAt(row, col.group)
       });
     }
     return docs;
+  }
+
+  // The documents of each group of related items, keyed by the lead's id (the "group"
+  // column of search.json), newest first.
+  function groupMembers(docs) {
+    var groups = {};
+    for (var i = 0; i < docs.length; i++) {
+      var g = docs[i].group;
+      if (g) (groups[g] = groups[g] || []).push(docs[i]);
+    }
+    Object.keys(groups).forEach(function (g) {
+      groups[g].sort(function (a, b) {
+        if (a.published !== b.published) return a.published < b.published ? 1 : -1;
+        return a.id < b.id ? -1 : (a.id > b.id ? 1 : 0);
+      });
+    });
+    return groups;
+  }
+
+  // One result per group: the first hit of a group stands for all of it. Its lead is the
+  // group's lead when the type and source filters keep it, else the hit itself; the other
+  // members the filters keep go in "related", newest first. Terms from every hit in the
+  // group are kept for highlighting.
+  function collapseGroups(results, groups, filter) {
+    var out = [];
+    var at = {};
+    for (var i = 0; i < results.length; i++) {
+      var r = results[i];
+      var members = r.group ? groups[r.group] : null;
+      if (!members) {
+        out.push(r);
+        continue;
+      }
+      if (Object.prototype.hasOwnProperty.call(at, r.group)) {
+        var entry = out[at[r.group]];
+        entry.terms = entry.terms.concat((r.terms || []).filter(function (t) { return entry.terms.indexOf(t) < 0; }));
+        continue;
+      }
+      var kept = members.filter(function (d) { return !filter || filter(d); });
+      var lead = null;
+      for (var k = 0; k < kept.length; k++) if (kept[k].id === r.group) lead = kept[k];
+      lead = lead || r;
+      var related = kept.filter(function (d) { return d.id !== lead.id; });
+      at[r.group] = out.length;
+      out.push(Object.assign({}, lead, { score: r.score, terms: (r.terms || []).slice(), related: related }));
+    }
+    return out;
   }
 
   function valueAt(row, index) {
@@ -246,6 +294,11 @@
       }
     }
     if (opts.sort === 'newest') results.sort(byNewest);
+    if (opts.groups) {
+      results = collapseGroups(results, opts.groups, so.filter || null);
+      // A group sits by its newest item, as in the news list, matched or not.
+      if (opts.sort === 'newest') results.sort(function (a, b) { return byNewest(latestOf(a), latestOf(b)); });
+    }
     var limit = opts.limit || results.length;
     var out = [];
     for (var i = 0; i < results.length && i < limit; i++) {
@@ -253,10 +306,24 @@
       out.push({
         id: r.id, type: r.type, source: r.source, title: r.title, url: r.url,
         published: r.published, text: r.text, authors: r.authors, sourceId: r.sourceId,
-        score: r.score, terms: r.terms
+        score: r.score, terms: r.terms, related: (r.related || []).map(plainDoc)
       });
     }
     return { mode: mode, total: results.length, results: out, variants: variants };
+  }
+
+  // A result with its published date replaced by the newest among it and its related items.
+  function latestOf(r) {
+    var latest = r.published || '';
+    (r.related || []).forEach(function (d) { if ((d.published || '') > latest) latest = d.published; });
+    return { published: latest, score: r.score };
+  }
+
+  function plainDoc(d) {
+    return {
+      id: d.id, type: d.type, source: d.source, title: d.title, url: d.url,
+      published: d.published, text: d.text, authors: d.authors, sourceId: d.sourceId
+    };
   }
 
   // Split text into pieces for highlighting: {text, mark}. A word is marked
@@ -295,6 +362,8 @@
     searchOptions: searchOptions,
     createIndex: createIndex,
     rowsToDocs: rowsToDocs,
+    groupMembers: groupMembers,
+    collapseGroups: collapseGroups,
     prepareSynonyms: prepareSynonyms,
     expandQuery: expandQuery,
     buildQuery: buildQuery,

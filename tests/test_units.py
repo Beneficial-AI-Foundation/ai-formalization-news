@@ -191,9 +191,9 @@ def test_news_document_caps_and_is_stable():
 
 def test_search_document_rows():
     doc = search_document([_item(1, summary="A summary", authors=["A", "B"])], [["coq", "rocq"]])
-    assert doc["fields"] == ["id", "type", "source", "title", "url", "published", "text", "authors", "source_id"]
+    assert doc["fields"] == ["id", "type", "source", "title", "url", "published", "text", "authors", "source_id", "group"]
     row = dict(zip(doc["fields"], doc["rows"][0]))
-    assert row["text"] == "A summary" and row["authors"] == "A, B" and row["source_id"] == "x"
+    assert row["text"] == "A summary" and row["authors"] == "A, B" and row["source_id"] == "x" and row["group"] == ""
     assert doc["synonyms"] == [["coq", "rocq"]]
 
 

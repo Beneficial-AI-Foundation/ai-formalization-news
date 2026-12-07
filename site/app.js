@@ -5,6 +5,8 @@
  * source's items; it combines with the type buttons and with search.
  * Items Claude judged off topic are in data/hidden.json, loaded only when the
  * reader asks to see them; they are then mixed into the list, dimmed.
+ * Related items (the same "group" in news.json, from news/groups.py) show as one
+ * entry, with a list of the others that opens under it.
  *
  * All item text is inserted with textContent or text nodes, never as HTML,
  * because titles and summaries come from outside sources.
@@ -340,6 +342,78 @@
     return li;
   }
 
+  // The related items under an entry, in a list that opens on demand. A line names its
+  // source only when it differs from the lead's, so a burst from one source stays short.
+  function makeRelated(related, leadSource, terms, now) {
+    var details = document.createElement('details');
+    details.className = 'related';
+    var summary = document.createElement('summary');
+    summary.textContent = related.length === 1 ? '1 related item' : related.length + ' related items';
+    details.appendChild(summary);
+    var ul = document.createElement('ul');
+    related.forEach(function (item) {
+      var li = document.createElement('li');
+      if (item.source && item.source !== leadSource) {
+        var source = document.createElement('span');
+        source.className = 'related-source';
+        appendText(source, String(item.source), terms);
+        li.appendChild(source);
+      }
+      var href = safeUrl(item.url);
+      var title = document.createElement(href ? 'a' : 'span');
+      if (href) {
+        title.href = href;
+        title.rel = 'noopener';
+      }
+      appendText(title, String(item.title || 'Untitled'), terms);
+      li.appendChild(title);
+      var date = parseDate(item.published) || parseDate(item.fetched);
+      if (date) {
+        var time = document.createElement('time');
+        time.dateTime = date.toISOString();
+        time.title = dateFormat.format(date) + ', ' + timeFormat.format(date) + ' SGT';
+        time.textContent = relativeAge(date, now);
+        li.appendChild(time);
+      }
+      ul.appendChild(li);
+    });
+    details.appendChild(ul);
+    return details;
+  }
+
+  // One list entry: its lead item, and its related items if it has any.
+  function makeEntry(entry, terms, now) {
+    var li = makeItem(entry.lead, terms, now);
+    if (entry.related.length) li.appendChild(makeRelated(entry.related, entry.lead.source, terms, now));
+    return li;
+  }
+
+  // Items with the same "group" show as one entry, placed where its newest item would be.
+  // The item the group is named after leads; when the type or source filter leaves it out,
+  // the oldest remaining item leads. The others are its related items, newest first.
+  // "items" must be newest first.
+  function entriesOf(items) {
+    var out = [];
+    var byGroup = {};
+    items.forEach(function (item) {
+      var g = item.group;
+      if (!g) {
+        out.push({ lead: item, related: [] });
+        return;
+      }
+      if (!byGroup[g]) {
+        byGroup[g] = { group: g, members: [] };
+        out.push(byGroup[g]);
+      }
+      byGroup[g].members.push(item);
+    });
+    return out.map(function (e) {
+      if (!e.members) return e;
+      var lead = e.members.filter(function (m) { return m.id === e.group; })[0] || e.members[e.members.length - 1];
+      return { lead: lead, related: e.members.filter(function (m) { return m !== lead; }) };
+    });
+  }
+
   // ---- Rendering -----------------------------------------------------------
 
   function byNewest(a, b) {
@@ -452,18 +526,19 @@
       return;
     }
     setStatus('');
-    var shown = state.expanded ? items : items.slice(0, PAGE_SIZE);
+    var entries = entriesOf(items);
+    var shown = state.expanded ? entries : entries.slice(0, PAGE_SIZE);
     var now = Date.now();
     var frag = document.createDocumentFragment();
-    shown.forEach(function (item) { frag.appendChild(makeItem(item, null, now)); });
+    shown.forEach(function (entry) { frag.appendChild(makeEntry(entry, null, now)); });
     el.list.appendChild(frag);
     el.older.textContent = 'Older items';
-    el.older.hidden = state.expanded || items.length <= PAGE_SIZE;
+    el.older.hidden = state.expanded || entries.length <= PAGE_SIZE;
   }
 
   function searchRowToItem(row) {
     return {
-      type: row.type, source: row.source, source_id: row.sourceId || null, title: row.title, url: row.url,
+      id: row.id, type: row.type, source: row.source, source_id: row.sourceId || null, title: row.title, url: row.url,
       published: row.published, summary: null, source_text: row.text, authors: row.authors
     };
   }
@@ -513,7 +588,8 @@
     var now = Date.now();
     var frag = document.createDocumentFragment();
     shown.forEach(function (row) {
-      frag.appendChild(makeItem(searchRowToItem(row), new Set(row.terms || []), now));
+      var entry = { lead: searchRowToItem(row), related: (row.related || []).map(searchRowToItem) };
+      frag.appendChild(makeEntry(entry, new Set(row.terms || []), now));
     });
     el.list.appendChild(frag);
     el.older.textContent = 'More results';

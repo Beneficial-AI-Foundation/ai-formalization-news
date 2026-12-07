@@ -4,6 +4,10 @@ All notable changes to the AI and formalization news site are recorded here: wha
 
 ## [Unreleased]
 
+### Added
+
+- Related items show as one entry with a list of the others: a series of new repositories from one GitHub owner, such as Google DeepMind's 42 `formal-papers` repositories, and posts that link to an item on the page. Search and the feed show one entry per group too ([#28]).
+
 ### Fixed
 
 - A Lean Zulip topic that is renamed or moved to another channel no longer shows up as a second item ([#27]).
@@ -42,3 +46,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#24]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/24
 [#25]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/25
 [#27]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/27
+[#28]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/28

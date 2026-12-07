@@ -177,3 +177,79 @@ test('source filter combines with the type filter and with search', () => {
   const r = SearchCore.runSearch(index, 'isabelle', { sources: ['arxiv-api'] }).results[0];
   assert.equal(r.sourceId, 'arxiv-api');
 });
+
+// ---- groups of related items (news/groups.py; the "group" column of search.json) ----
+
+const GROUP_FIELDS = ['id', 'type', 'source', 'title', 'url', 'published', 'text', 'authors', 'source_id', 'group'];
+const GROUP_DATA = {
+  version: 1,
+  fields: GROUP_FIELDS,
+  rows: [
+    ['g0', 'lean', 'Lab repos', 'acme/formal-papers', 'https://github.com/acme/formal-papers', '2026-11-20T00:00:00Z', 'Open collection of proofs', '', 'lab', 'g0'],
+    ['g1', 'lean', 'Lab repos', 'acme/formal-papers-2026', 'https://github.com/acme/formal-papers-2026', '2026-11-21T00:00:00Z', 'Proofs of 2026 papers', '', 'lab', 'g0'],
+    ['g2', 'social', 'Mathstodon', 'Formal papers by acme', 'https://mathstodon.xyz/@a/1', '2026-11-22T00:00:00Z', 'Proofs of every paper', '', 'masto', 'g0'],
+    ['s1', 'news', 'Quanta', 'Proofs and trust', 'https://e.org/s1', '2026-11-19T00:00:00Z', 'An essay on proofs', '', 'quanta', ''],
+  ],
+  synonyms: [],
+};
+
+function groupSetup() {
+  const index = SearchCore.createIndex(MiniSearch);
+  const docs = SearchCore.rowsToDocs(GROUP_DATA);
+  index.addAll(docs);
+  const groups = SearchCore.groupMembers(docs);
+  return (q, extra = {}) => SearchCore.runSearch(index, q, { synonyms: [], groups, ...extra });
+}
+
+test('a hit on any item of a group shows the whole group once, led by its lead', () => {
+  const search = groupSetup();
+  const out = search('2026');  // only acme/formal-papers-2026 matches
+  assert.equal(out.total, 1);
+  assert.equal(out.results[0].id, 'g0');
+  assert.deepEqual(out.results[0].related.map((r) => r.id), ['g2', 'g1']);  // newest first
+  assert.ok(out.results[0].terms.includes('2026'));
+});
+
+test('several hits in one group count as one result, with every matched term', () => {
+  const search = groupSetup();
+  const out = search('proofs');
+  assert.equal(out.total, 2);
+  assert.deepEqual(out.results.map((r) => r.id).sort(), ['g0', 's1']);
+  assert.deepEqual(out.results.find((r) => r.id === 's1').related, []);
+});
+
+test('filters apply to the group: a filtered-out lead gives way to the hit', () => {
+  const search = groupSetup();
+  const social = search('proofs', { types: ['social'] });
+  assert.equal(social.total, 1);
+  assert.equal(social.results[0].id, 'g2');
+  assert.deepEqual(social.results[0].related, []);
+  const lab = search('proofs', { sources: ['lab'] });
+  assert.equal(lab.results[0].id, 'g0');
+  assert.deepEqual(lab.results[0].related.map((r) => r.id), ['g1']);
+});
+
+test('without groups, results are not collapsed', () => {
+  const index = SearchCore.createIndex(MiniSearch);
+  index.addAll(SearchCore.rowsToDocs(GROUP_DATA));
+  const out = SearchCore.runSearch(index, 'proofs', { synonyms: [] });
+  assert.equal(out.total, 4);
+});
+
+test('newest order places a group by its newest item, matched or not', () => {
+  const data = {
+    version: 1,
+    fields: GROUP_FIELDS,
+    rows: [
+      ['p0', 'lean', 'Lab', 'Proof collection', 'https://e.org/p0', '2026-11-20T00:00:00Z', '', '', 'lab', 'p0'],
+      ['p1', 'lean', 'Lab', 'Release notes', 'https://e.org/p1', '2026-11-22T00:00:00Z', '', '', 'lab', 'p0'],
+      ['s0', 'news', 'Quanta', 'Proof essay', 'https://e.org/s0', '2026-11-21T00:00:00Z', '', '', 'quanta', ''],
+    ],
+    synonyms: [],
+  };
+  const index = SearchCore.createIndex(MiniSearch);
+  const docs = SearchCore.rowsToDocs(data);
+  index.addAll(docs);
+  const out = SearchCore.runSearch(index, 'proof', { synonyms: [], groups: SearchCore.groupMembers(docs), sort: 'newest' });
+  assert.deepEqual(out.results.map((r) => r.id), ['p0', 's0']);
+});
