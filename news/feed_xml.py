@@ -24,7 +24,7 @@ def build_atom(items: list[dict[str, Any]], site: dict[str, str]) -> str:
     feed = ET.Element(f"{{{ATOM_NS}}}feed")
     el(feed, "id", site_url)
     el(feed, "title", f"{title} (Beneficial AI Foundation)")
-    el(feed, "subtitle", "New papers, Lean and Mathlib updates, and writing on AI for formal verification.")
+    el(feed, "subtitle", "New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.")
     # Newest item time, not the run time, so an unchanged run leaves the file unchanged.
     el(feed, "updated", max((i["fetched"] for i in newest), default="1970-01-01T00:00:00Z"))
     el(feed, "link", href=site_url, rel="alternate", type="text/html")

@@ -64,9 +64,9 @@ When you are unsure, or the text is too short to tell, and the item could plausi
 
 type: one of
 - "paper": a research paper, preprint, or formal proof development (arXiv papers, Archive of Formal Proofs entries);
-- "lean": news about Lean, Mathlib or the Lean community itself (releases, blog posts, project announcements);
-- "news": journalism, company or lab announcements, releases of tools other than Lean;
-- "event": the announcement of a specific, dated event or call: a call for papers, talks, participation or problems, or a conference, workshop, school, course, seminar or competition. A discussion thread, question, reaction or opinion is not an event, even when it mentions one: type a forum discussion "lean" when it is about Lean, Mathlib or the Lean community, otherwise "news";
+- "proof_assistant": news from or about the community of a proof assistant (Lean and Mathlib, Isabelle, Rocq, Agda, HOL or any other): releases; libraries, packages, tools and projects built for or with it; formalization projects and milestones; community posts, forum announcements and community blog posts;
+- "news": journalism, company or lab announcements, and releases of tools that are not built for a proof assistant;
+- "event": the announcement of a specific, dated event or call: a call for papers, talks, participation or problems, or a conference, workshop, school, course, seminar or competition. A discussion thread, question, reaction or opinion is not an event, even when it mentions one: type a forum discussion "proof_assistant" when it is about a proof assistant or its community, otherwise "news";
 - "blog": a personal or research blog post, or a newsletter essay;
 - "social": a short post from Bluesky or Mastodon;
 - "opportunity": a job or position (PhD, postdoc, faculty, engineering, internship), a scholarship or fellowship, or a grant or funding call. The page leaves these out whatever their topic, so use this type for them even when they come from a lab or community site.
@@ -79,7 +79,9 @@ summary: one plain sentence of at most 160 characters that says what the item is
 class Judgement(BaseModel):
     id: str
     relevant: bool
-    type: Literal["paper", "lean", "news", "event", "blog", "social", "opportunity"]
+    # Claude answers "proof_assistant"; it is stored as "lean", the type's original name,
+    # so earlier items, the schema and links such as #lean keep working.
+    type: Literal["paper", "lean", "proof_assistant", "news", "event", "blog", "social", "opportunity"]
     score: int
     summary: str
 
@@ -99,7 +101,7 @@ JUDGEMENTS_SCHEMA: dict[str, Any] = {
                 "properties": {
                     "id": {"type": "string"},
                     "relevant": {"type": "boolean"},
-                    "type": {"type": "string", "enum": ["paper", "lean", "news", "event", "blog", "social", "opportunity"]},
+                    "type": {"type": "string", "enum": ["paper", "proof_assistant", "news", "event", "blog", "social", "opportunity"]},
                     "score": {"type": "integer"},
                     "summary": {"type": "string"},
                 },
@@ -201,7 +203,7 @@ def _clean(j: Judgement) -> Judgement:
     return Judgement(
         id=j.id,
         relevant=j.relevant,
-        type=j.type,
+        type="lean" if j.type == "proof_assistant" else j.type,
         score=min(5, max(1, int(j.score))),
         summary=truncate(" ".join(j.summary.split()), SUMMARY_LIMIT),
     )
