@@ -146,10 +146,14 @@ def test_claude_api_error_keeps_items_for_later(tmp_path):
     fake = FakeClaude()
     _run(tmp_path, FixtureFetcher(), use_claude=True, claude_client=fake, now=NOW + timedelta(hours=1))
     assert fake.requests  # retried
-    # too old to retry after retry_days
+    # Stored items too old to retry after retry_days are not sent again. Items from
+    # needs_claude sources are never stored without a verdict, so those still wait.
     fake2 = FakeClaude()
     _run(tmp_path, FixtureFetcher(), use_claude=True, claude_client=fake2, now=NOW + timedelta(days=4))
-    assert not fake2.requests
+    screened = {s.name for s in load_config().enabled_sources if s.param("needs_claude")}
+    sent = {json.loads(line)["source"] for r in fake2.requests
+            for line in r["messages"][0]["content"].splitlines() if line.startswith("{")}
+    assert sent <= screened
 
 
 def test_claude_refusal_retries_items_one_at_a_time(tmp_path):

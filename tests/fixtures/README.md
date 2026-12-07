@@ -24,6 +24,9 @@ Saved on 23 Nov 2026 with the bot's User-Agent, except:
   VP != VNP commits and DeepMind's post on quantum algorithms. `deepmind-blog.xml` keeps the newest
   30 posts. `openai-news.xml` keeps the newest 30 of its 1,425 posts, plus "Sharing AI progress in
   mathematics" (6 Oct 2026), the one post the keyword filter keeps.
+- `anthropic-news.xml`, `anthropic-research.xml` and `anthropic-engineering.xml` (from the third-party
+  Olshansk/rss-feeds project) and `mistral.xml` (Mistral's own feed) were saved on 7 Dec 2026. Each
+  keeps the newest 12 posts published before the tests' fixed time.
 - `lab-lean-repos.json` joins the two replies of GitHub's repository search (Lean repositories of
   the source's 12 organizations created since 26 Jul 2026), saved on 24 Nov 2026. It keeps only
   the fields the parser reads, and repositories created before the tests' fixed time (all 56).

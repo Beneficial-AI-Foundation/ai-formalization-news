@@ -27,6 +27,10 @@
 #   orgs, language, search_days, watch_start  github_repos only: new repositories of
 #            these GitHub organizations in this language, created within search_days
 #            (default 120); see the source's entry for watch_start
+#   stale_after_days  optional: warn (in meta.json and the sources column) when the
+#            source's newest dated post is older than this many days, or when it has shown
+#            no dated post for that long since it was first watched, so a feed that has
+#            stopped is noticed; set it from how often the source posts
 #   note     free text for maintainers
 #
 # To add a blog, copy one of the feed entries, give it a new id, and set its url.
@@ -424,16 +428,25 @@ sources:
     every: 1h
     note: OpenAI's manuscripts and Lean formalizations, updated a few times a month.
 
-  # AI lab blogs, keyword-filtered: posts about formal mathematics and verification, not
-  # every product or model announcement. Anthropic's site has no feed.
+  # AI lab blogs, judged by Claude before anything is stored (#21): posts about formal
+  # mathematics, verification, or security and cryptography where AI or formal methods are
+  # involved, such as the Anthropic and OpenAI statement on weaknesses their models found in
+  # cryptography, which has none of the keywords; not every product or model announcement.
+  # Anthropic has no feed of its own, so its three come from a third-party project
+  # (Olshansk/rss-feeds) that scrapes its pages; stale_after_days flags a feed that stops.
+  # These sources are always fetched in full, so posts Claude has not judged yet come back.
+  # Meta is left out: that project's Meta feed stopped on 27 Jul 2026 (see meta-ai below).
   - id: deepmind-blog
     name: Google DeepMind blog
     kind: feed
     type: blog
     url: https://deepmind.google/blog/rss.xml
     enabled: true
-    filter: keywords
+    filter: none
+    needs_claude: true
     every: 6h
+    stale_after_days: 21
+    note: About 12 posts a month; at most 17 days between posts in the year to Dec 2026.
 
   - id: openai-news
     name: OpenAI news
@@ -441,9 +454,61 @@ sources:
     type: blog
     url: https://openai.com/news/rss.xml
     enabled: true
-    filter: keywords
+    filter: none
+    needs_claude: true
     every: 6h
-    note: About three posts a day, of which few concern formal mathematics.
+    stale_after_days: 21
+    note: About two posts a day, of which few concern this page's topics.
+
+  - id: anthropic-news
+    name: Anthropic News
+    kind: feed
+    type: news
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+    enabled: true
+    filter: none
+    needs_claude: true
+    every: 6h
+    stale_after_days: 30
+    note: Third-party scraper feed. About six posts a month; once 23 days between posts.
+
+  - id: anthropic-research
+    name: Anthropic Research
+    kind: feed
+    type: news
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml
+    enabled: true
+    filter: none
+    needs_claude: true
+    every: 6h
+    stale_after_days: 21
+    note: Third-party scraper feed. About nine posts a month; at most 20 days between posts.
+
+  - id: anthropic-engineering
+    name: Anthropic Engineering
+    kind: feed
+    type: news
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
+    enabled: true
+    filter: none
+    needs_claude: true
+    every: 6h
+    stale_after_days: 180
+    note: >-
+      Third-party scraper feed. Posts rarely: up to 141 days between posts in the year to
+      Dec 2026, so its warning waits 180 days.
+
+  - id: mistral
+    name: Mistral AI
+    kind: feed
+    type: news
+    url: https://mistral.ai/rss.xml
+    enabled: true
+    filter: none
+    needs_claude: true
+    every: 6h
+    stale_after_days: 45
+    note: Mistral's own feed. About six posts a month; up to 35 days between posts.
 
   # New Lean repositories of AI labs and AI-for-mathematics companies. Many publish each result
   # as its own repository (AxiomMath, Google DeepMind). Organizations with at least one Lean
@@ -576,36 +641,6 @@ sources:
     filter: keywords
     every: 6h
 
-  - id: anthropic-news
-    name: Anthropic News
-    kind: feed
-    type: news
-    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
-    enabled: false
-    filter: keywords
-    every: 6h
-    note: Unofficial scraper feed; could stop at any time.
-
-  - id: anthropic-research
-    name: Anthropic Research
-    kind: feed
-    type: news
-    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml
-    enabled: false
-    filter: keywords
-    every: 6h
-    note: Unofficial scraper feed; could stop at any time.
-
-  - id: anthropic-engineering
-    name: Anthropic Engineering
-    kind: feed
-    type: news
-    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
-    enabled: false
-    filter: keywords
-    every: 6h
-    note: Unofficial scraper feed; could stop at any time.
-
   - id: meta-ai
     name: Meta AI
     kind: feed
@@ -614,17 +649,10 @@ sources:
     enabled: false
     filter: keywords
     every: 6h
-    note: Unofficial scraper feed; looked stale on 22 Nov 2026.
-
-  - id: mistral
-    name: Mistral AI
-    kind: feed
-    type: news
-    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml
-    enabled: false
-    filter: keywords
-    every: 6h
-    note: Unofficial scraper feed.
+    note: >-
+      Third-party scraper feed; its newest post was from 27 Jul 2026 when checked on 7 Dec 2026,
+      so Meta is left out of the lab blogs above (#21). Switch on with needs_claude: true if it
+      comes back.
 
   - id: last-week-in-ai
     name: Last Week in AI
