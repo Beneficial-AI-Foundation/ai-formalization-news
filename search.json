@@ -156,6 +156,17 @@
    "hackernews-top"
   ],
   [
+   "zulip:leanprover.zulipchat.com/647498587",
+   "lean",
+   "Lean Zulip discussions",
+   "Harvey Freedman and ZFC",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Harvey.20Freedman.20and.20ZFC/near/647498587",
+   "2026-12-06T13:04:31Z",
+   "Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory.",
+   "Joachim Breitner",
+   "lean-zulip-discussions"
+  ],
+  [
    "u:0c29e86aadf525c5",
    "social",
    "#itp on Mathstodon",

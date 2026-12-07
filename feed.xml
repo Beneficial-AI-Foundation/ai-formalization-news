@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-07T02:26:41Z</updated>
+ <updated>2026-12-07T08:27:50Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -164,6 +164,18 @@
   </author>
   <category term="news" />
   <summary type="text">Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Harvey.20Freedman.20and.20ZFC/near/647498587</id>
+  <title>Harvey Freedman and ZFC</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Harvey.20Freedman.20and.20ZFC/near/647498587" rel="alternate" />
+  <published>2026-12-06T13:04:31Z</published>
+  <updated>2026-12-06T13:04:31Z</updated>
+  <author>
+   <name>Joachim Breitner</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory. (Lean Zulip discussions)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919</id>
@@ -596,17 +608,5 @@
   </author>
   <category term="lean" />
   <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-2005</id>
-  <title>google-deepmind/formal-papers-2005</title>
-  <link href="https://github.com/google-deepmind/formal-papers-2005" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

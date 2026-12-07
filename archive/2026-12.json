@@ -224,6 +224,23 @@
    "relevant": true
   },
   {
+   "id": "zulip:leanprover.zulipchat.com/647498587",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Harvey Freedman and ZFC",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Harvey.20Freedman.20and.20ZFC/near/647498587",
+   "authors": [
+    "Joachim Breitner"
+   ],
+   "published": "2026-12-06T13:04:31Z",
+   "fetched": "2026-12-07T08:27:50Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. Is it sufficient to prove that such a conversion exits for each accepted lean proof (then the theory behind con-leche may suffice, or at least be a good starting point) or does he want that proof to be written out concretely?",
+   "summary": "Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:0c29e86aadf525c5",
    "type": "social",
    "source": "#itp on Mathstodon",

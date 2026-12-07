@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T06:40:40Z",
+ "updated": "2026-12-07T08:27:50Z",
  "items": [
   {
    "id": "u:b8f3df7949fa0e86",
@@ -220,6 +220,23 @@
    "fetched": "2026-12-06T17:20:34Z",
    "source_text": "Link: https://hy.tencent.ai/research/hymath?langVersion=en. Discussed on Hacker News: 268 points, 45 comments. https://news.ycombinator.com/item?id=50784883",
    "summary": "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/647498587",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Harvey Freedman and ZFC",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Harvey.20Freedman.20and.20ZFC/near/647498587",
+   "authors": [
+    "Joachim Breitner"
+   ],
+   "published": "2026-12-06T13:04:31Z",
+   "fetched": "2026-12-07T08:27:50Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. Is it sufficient to prove that such a conversion exits for each accepted lean proof (then the theory behind con-leche may suffice, or at least be a good starting point) or does he want that proof to be written out concretely?",
+   "summary": "Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory.",
    "score": 2,
    "relevant": true
   },
@@ -5283,23 +5300,6 @@
    "fetched": "2026-11-24T04:23:37Z",
    "source_text": "Digitalizing Physics in Lean 4 (An open-source, community project to digitalize results from physics into Lean 4). https://physlib.io/ #LeanProver #LeanLang #ITP #Physics",
    "summary": "PhysLib, a community project digitalizing physics results into Lean 4.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:7e7ff93a0c8a5fcf",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117644039667708626",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-19T16:26:25Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session4-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Session 4 slides of a course on formalizing mathematics in Lean with AI, covering four areas and a own theorem.",
    "score": 3,
    "relevant": true
   }
