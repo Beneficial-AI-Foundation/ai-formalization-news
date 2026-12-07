@@ -4,6 +4,10 @@ All notable changes to the AI and formalization news site are recorded here: wha
 
 ## [Unreleased]
 
+### Fixed
+
+- A Lean Zulip topic that is renamed or moved to another channel no longer shows up as a second item ([#27]).
+
 ## [0.1.0] - 2026-12-07
 
 The first tagged release: the site as it has run since 23 November 2026.
@@ -37,3 +41,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#23]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/issues/23
 [#24]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/24
 [#25]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/25
+[#27]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/27
