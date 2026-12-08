@@ -19,7 +19,8 @@
    "summary": "Bounds task confusion in pretrained class-incremental learning, a machine-learning paper with no formal-methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20794.273252
   },
   {
    "id": "arxiv:2612.09773",
@@ -40,7 +41,8 @@
    "summary": "Analyses round complexity of discrete diffusion language models, a machine-learning theory paper with no formal-methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20793.612917
   },
   {
    "id": "arxiv:2612.09573",
@@ -59,7 +61,8 @@
    "summary": "Studies finite bases and circuit constructions for guarded clones of many-valued operations, general logic and algebra without proof-assistant or verification…",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20793.409549
   },
   {
    "id": "u:dc560b621f045e7c",
@@ -77,7 +80,8 @@
    "summary": "Linked essay argues that AI mathematics does not rely on brute force; the text gives no detail on formal proof content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20793.23816
   },
   {
    "id": "arxiv:2612.09318",
@@ -95,7 +99,8 @@
    "summary": "Proves a global identifiability theorem for one-hidden-layer Kolmogorov-Arnold networks, a machine-learning result with no formal-methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20793.103333
   },
   {
    "id": "arxiv:2612.09162",
@@ -113,7 +118,8 @@
    "summary": "Shows that the square term matrix problem for bijections of finite sets is undecidable, with a polynomial-time case for affine operations over vector spaces.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20792.856343
   },
   {
    "id": "u:d6fb2ebed7d78ca7",
@@ -131,7 +137,8 @@
    "summary": "A self-introduction post from a systems engineer with a background in network optimization, posted under a formal verification hashtag.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20790.936644
   },
   {
    "id": "arxiv:2612.05561",
@@ -151,7 +158,8 @@
    "summary": "Represents first-order formulas as PyTorch tensors for saturation-based theorem proving, with no clear formal proof-checking content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20790.509942
   },
   {
    "id": "arxiv:2612.05468",
@@ -170,7 +178,8 @@
    "summary": "Proposes generative cryptography, using AI agents to generate candidate cryptographic algorithms from stated security goals, without formal verification…",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20790.455093
   },
   {
    "id": "arxiv:2612.00659",
@@ -193,7 +202,8 @@
    "summary": "Survey of explainable AI and vision-language models in 6G semantic communications, with no formal methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20788.048866
   },
   {
    "id": "arxiv:2612.00411",
@@ -214,7 +224,8 @@
    "summary": "Proposes FormalClaw, a verification-grounded communication protocol for LLM agents, without formal proof content shown in the excerpt.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20787.906829
   },
   {
    "id": "arxiv:2611.40652",
@@ -232,7 +243,8 @@
    "summary": "Analysis of self-play curricula for theorem proving with a fixed verifier, framed mainly as a learning-theory result on memory and error tolerance.",
    "score": 2,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20794.344329
   },
   {
    "id": "arxiv:2611.39625",
@@ -252,7 +264,8 @@
    "summary": "Decision-theoretic analysis of human-AI complementarity via boundary regret; no formal verification content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20786.526447
   },
   {
    "id": "arxiv:2611.39621",
@@ -270,7 +283,8 @@
    "summary": "Convex optimization result on linear-oracle (Frank-Wolfe) methods and smoothness of feasible sets; no formal methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20786.52537
   },
   {
    "id": "arxiv:2611.39150",
@@ -288,7 +302,8 @@
    "summary": "Base dependence and lowness results for Kolmogorov-Loveland randomness; computability theory without formal proof checking.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20785.967338
   },
   {
    "id": "arxiv:2611.37762",
@@ -306,7 +321,8 @@
    "summary": "Universality of certifiably 1-Lipschitz ReLU networks; a machine-learning result with no formal-methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20784.710278
   },
   {
    "id": "u:870f3639fc42e78f",
@@ -324,7 +340,8 @@
    "summary": "A Spanish-language roundup of math advances covering VP versus VNP, matrix multiplication and the Riemann hypothesis, with no formalization content in the text.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20784.485741
   },
   {
    "id": "u:c7e50e0086f57ff1",
@@ -342,7 +359,8 @@
    "summary": "Tenure-track faculty openings at Max Planck Institutes for Informatics, Security & Privacy, and Software Systems, with a December 1, 2026 deadline; no…",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20784.467442
   },
   {
    "id": "arxiv:2611.37245",
@@ -362,7 +380,8 @@
    "summary": "Approximate counting of words accepted by symbolic automata; no formal verification or proof assistant content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20784.455266
   },
   {
    "id": "arxiv:2612.10728",
@@ -380,7 +399,8 @@
    "summary": "Studies sets and membership predicates in grounded arithmetic proof systems, a logic paper with limited proof-assistant or verification angle.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20784.335312
   },
   {
    "id": "arxiv:2611.36690",
@@ -402,7 +422,8 @@
    "summary": "Single-pass decision models with typed readout heads and multi-goal trade-offs; no formal verification or proof content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20783.923519
   },
   {
    "id": "arxiv:2611.35250",
@@ -431,7 +452,8 @@
    "summary": "A benchmark for whether coding agents can autonomously find and fix bugs in software repositories.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20782.90544
   },
   {
    "id": "u:cbdde3b97d33780e",
@@ -449,7 +471,8 @@
    "summary": "An independent researcher introduces themselves on Mastodon, listing interests in mathematics, physics and computing without any formal-methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20782.895671
   },
   {
    "id": "arxiv:2611.33068",
@@ -470,7 +493,8 @@
    "summary": "Derives error-rate bounds for error-correcting output codes with noisy binary classifiers, a machine-learning result without formal methods.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20781.75441
   },
   {
    "id": "arxiv:2611.33044",
@@ -488,7 +512,8 @@
    "summary": "Analyzes when product decoding of error-correcting output codes agrees with Bayes-optimal classification, a machine-learning result without formal methods.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20781.746042
   },
   {
    "id": "arxiv:2611.31858",
@@ -506,7 +531,8 @@
    "summary": "A functional language integrating port-hypergraph transformation with pattern matching, without a stated verification or proof focus.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20781.119606
   },
   {
    "id": "u:0300f8b15bfa7c75",
@@ -524,7 +550,8 @@
    "summary": "A fan art post about drawing an Animal Crossing dog character with explicit sexual hashtags; unrelated to proof assistants or formal methods.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20781.10522
   },
   {
    "id": "arxiv:2611.31798",
@@ -544,7 +571,8 @@
    "summary": "Proposes a type-system calculus for borrowability in references, without a stated formal verification or proof-assistant focus.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20781.077465
   },
   {
    "id": "arxiv:2611.31775",
@@ -562,7 +590,8 @@
    "summary": "Defines mathematical structures and a theory family tree using a minimal programming language, with no formal verification or proof checking focus.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20781.060868
   },
   {
    "id": "u:cec9b28dda26c3f4",
@@ -580,7 +609,8 @@
    "summary": "Funded PhD position at Washington State University on programming languages and formally verified techniques for software and hardware security.",
    "score": 3,
    "relevant": true,
-   "hidden": true
+   "hidden": true,
+   "rank": 20791.727596
   },
   {
    "id": "u:0d9065be53393b71",
@@ -598,7 +628,8 @@
    "summary": "Warning to Lean and Mathlib contributors about a suspected phishing email asking them to run a script.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20780.284062
   },
   {
    "id": "arxiv:2611.29381",
@@ -616,7 +647,8 @@
    "summary": "Spectral analysis of periodic Jacobi matrices and Gaussian belief propagation on trees; no formal verification content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20779.452315
   },
   {
    "id": "arxiv:2611.28727",
@@ -635,7 +667,8 @@
    "summary": "Exact Littlestone dimensions for intervals and unions of intervals in online learning theory; no formal-methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20778.450567
   },
   {
    "id": "arxiv:2611.27631",
@@ -656,7 +689,8 @@
    "summary": "Introduces epistemic typestates as a type discipline for safe multi-agent reinforcement learning, not involving formal proofs.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20777.581285
   },
   {
    "id": "u:3d403f7f34e4908a",
@@ -674,7 +708,8 @@
    "summary": "Fully funded PhD position on modular algebraic verification of compilers at IT University of Copenhagen, deadline 1 January 2027.",
    "score": 3,
    "relevant": true,
-   "hidden": true
+   "hidden": true,
+   "rank": 20787.474622
   },
   {
    "id": "arxiv:2611.22748",
@@ -692,7 +727,8 @@
    "summary": "Reconstructs EOPL definitional interpreters in statically typed purely functional Haskell.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20774.553229
   },
   {
    "id": "arxiv:2611.22572",
@@ -711,7 +747,8 @@
    "summary": "Kamot tool converts algebraic datatypes into zipper implementations proved correct against a reference traversal.",
    "score": 2,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20781.45684
   },
   {
    "id": "arxiv:2611.21914",
@@ -730,7 +767,8 @@
    "summary": "Algebraic evaluation framework for data streams with delayed labels and distribution shifts.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20773.895127
   },
   {
    "id": "arxiv:2611.21402",
@@ -750,7 +788,8 @@
    "summary": "Harmonic-mean aggregation of continuous-time Markov chains with reachability error bounds.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20773.704502
   },
   {
    "id": "u:4a892923ba4c5006",
@@ -768,7 +807,8 @@
    "summary": "French news article about a leadership change at Euroméditerranée in Marseille, unrelated to formal methods.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20770.807674
   },
   {
    "id": "arxiv:2611.18541",
@@ -787,7 +827,8 @@
    "summary": "Shows no free lattice contains an infinite ascending chain of copies of FL(3), a lattice theory result.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20770.784329
   },
   {
    "id": "arxiv:2611.15992",
@@ -806,7 +847,8 @@
    "summary": "Proves the multiplicative complexity of the three-bit low-half multiplier is six, a Boolean circuit lower bound.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20768.864502
   },
   {
    "id": "arxiv:2612.02471",
@@ -824,7 +866,8 @@
    "summary": "Study of how language models respond to false Lean 4 interface reports about elementary proof statements, measuring keep, revise and reject decisions.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20767.980509
   },
   {
    "id": "u:0dcaf857d606a986",
@@ -842,7 +885,8 @@
    "summary": "Lean FRO is hiring a full-time remote Technical Communications and Content Lead.",
    "score": 2,
    "relevant": true,
-   "hidden": true
+   "hidden": true,
+   "rank": 20774.938194
   },
   {
    "id": "arxiv:2611.14586",
@@ -860,7 +904,8 @@
    "summary": "Closed-form forgetting window analysis for streaming prior-anchored ridge regression.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20767.279699
   },
   {
    "id": "arxiv:2611.14573",
@@ -878,7 +923,8 @@
    "summary": "Exact approximation ratio of the k-means++ initialization for k-means clustering; no formal methods content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20766.915729
   },
   {
    "id": "arxiv:2611.12712",
@@ -899,7 +945,8 @@
    "summary": "Uses LLMs to generate and correct SystemVerilog assertions for RTL verification via a snapshot-based framework.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20766.710579
   },
   {
    "id": "arxiv:2611.11805",
@@ -919,7 +966,8 @@
    "summary": "Operator learning surrogates for homogenized inelastic constitutive laws in materials modelling.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20766.130856
   },
   {
    "id": "arxiv:2611.11633",
@@ -940,7 +988,8 @@
    "summary": "Interpretable fuzzy tree for turbofan remaining useful life prediction with per-component diagnostics.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20765.897187
   },
   {
    "id": "arxiv:2611.10810",
@@ -958,7 +1007,8 @@
    "summary": "Extends DBLog incremental snapshots to handle orphan rows in change data capture pipelines.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20764.654884
   },
   {
    "id": "arxiv:2611.10800",
@@ -980,7 +1030,8 @@
    "summary": "Improves Turkish LLM mathematical reasoning via fine-tuning, model merging and search; no formal proofs involved.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20764.644167
   },
   {
    "id": "arxiv:2611.09410",
@@ -1002,7 +1053,8 @@
    "summary": "Reinterprets Java synchronisation to achieve data-race freedom, a programming-language design topic without formal proofs described.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20763.529954
   },
   {
    "id": "arxiv:2611.08675",
@@ -1024,7 +1076,8 @@
    "summary": "Process calculus for Hamiltonian quantum programming with a complete calculus; no proof-assistant or verification content evident.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20762.854444
   },
   {
    "id": "arxiv:2611.06003",
@@ -1043,7 +1096,8 @@
    "summary": "Studies imbalance of Latin rectangles via simulated annealing and combinatorial bounds.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20761.245
   },
   {
    "id": "arxiv:2611.04561",
@@ -1066,7 +1120,8 @@
    "summary": "Shows LTL distributed synthesis under message adversaries is undecidable; reactive synthesis, not formal proof checking.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20760.393229
   },
   {
    "id": "arxiv:2611.04377",
@@ -1084,7 +1139,8 @@
    "summary": "A finite computational model based on analytic continuation and monodromy coverings.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20760.252558
   },
   {
    "id": "u:2293a386457393ed",
@@ -1102,7 +1158,8 @@
    "summary": "Personal post about learning Haskell, type safety and property testing with QuickCheck, not formal verification.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20759.656215
   },
   {
    "id": "arxiv:2611.02237",
@@ -1121,7 +1178,8 @@
    "summary": "Nonreciprocal spherical attention framework giving coarsening and retrieval bounds for attention dynamics.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20758.915764
   },
   {
    "id": "arxiv:2611.02215",
@@ -1140,7 +1198,8 @@
    "summary": "Algebraic matrix framework unifying classifier discrimination, calibration and ranking measures.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20758.891181
   },
   {
    "id": "u:95f5b8b4456c962d",
@@ -1158,7 +1217,8 @@
    "summary": "Unmaintained research prototype for zero-knowledge proofs of AI inference; not about formal verification of software or proofs.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20756.812488
   },
   {
    "id": "arxiv:2610.37739",
@@ -1178,7 +1238,8 @@
    "summary": "Open research problems corpus and benchmark for LLM scientific rediscovery, with no formal proof checking described.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20753.701076
   },
   {
    "id": "arxiv:2610.37524",
@@ -1196,7 +1257,8 @@
    "summary": "A graph neural network alternative to Transformers for long-sequence extrapolation; theorem proving is mentioned only as a motivating application.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20753.698252
   },
   {
    "id": "u:bb9c52d036502ca1",
@@ -1214,7 +1276,8 @@
    "summary": "Announcement of PhD scholarships at Strathclyde's Mathematically Structured Programming Group for UK students.",
    "score": 2,
    "relevant": true,
-   "hidden": true
+   "hidden": true,
+   "rank": 20760.629329
   },
   {
    "id": "arxiv:2610.37107",
@@ -1234,7 +1297,8 @@
    "summary": "Counterexample to completeness of the KL1 deontic logic calculus, with no formal verification or proof-assistant content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20753.504641
   },
   {
    "id": "arxiv:2610.36534",
@@ -1252,7 +1316,8 @@
    "summary": "Studies completely normal elements of finite fields via Lagrange resolvents, with no formal verification content.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20753.11662
   },
   {
    "id": "arxiv:2610.36105",
@@ -1274,7 +1339,8 @@
    "summary": "Constrained decoding for LLM code generation that enforces semantic attribute constraints during generation.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20752.762975
   },
   {
    "id": "u:23c121e454afa508",
@@ -1292,7 +1358,8 @@
    "summary": "Post on Terence Tao's view that AI-generated proofs risk prioritizing answers over understanding, not about formal verification.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "rank": 20750.596447
   }
  ]
 }

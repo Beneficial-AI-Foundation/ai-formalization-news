@@ -18,7 +18,11 @@
    "summary": "Mastodon post by Joseph Tooby-Smith presenting Physlib, a community-run library of formalized physics in Lean.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20806.558592
   },
   {
    "id": "u:5b494d42e35d478f",
@@ -36,7 +40,8 @@
    "summary": "A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.440386
   },
   {
    "id": "u:3a63ea61655465e3",
@@ -54,7 +59,11 @@
    "summary": "Describes formalize-paper, an open-source tool for formalizing research papers in Lean that runs on an ordinary computer.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20809.342662
   },
   {
    "id": "u:f8def85e571c5533",
@@ -72,7 +81,8 @@
    "summary": "A book on checking agent-written Rust against a small Lean 4 specification using differential tests, certificates and proofs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.418569
   },
   {
    "id": "zulip:leanprover.zulipchat.com/648018692",
@@ -90,7 +100,8 @@
    "summary": "Announces a DNS message codec and parser in core Lean 4, with decoding formally verified using leanchecker.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.329483
   },
   {
    "id": "u:92d990962796c55e",
@@ -108,7 +119,12 @@
    "summary": "A GitHub project claims to encode a Riemann Hypothesis proof as TypeScript types, checked by a single tsc build; the text gives no verification details.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 82,
+    "hn_comments": 32
+   },
+   "rank": 20803.006504
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647947555",
@@ -126,7 +142,8 @@
    "summary": "Lean Zulip discussion of a statements-only release of new Diophantine and approximation results by Alpöge and an anonymous author, with no proofs yet.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.098499
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647931584",
@@ -144,7 +161,8 @@
    "summary": "Announces three Lean libraries for PDEs: PDEAtlas for functional analysis following Evans, plus SymLean and BlowupZoo.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20808.954016
   },
   {
    "id": "u:d230deaf9d75d7c6",
@@ -162,7 +180,8 @@
    "summary": "Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.036508
   },
   {
    "id": "u:b1a40cbb30124a41",
@@ -180,7 +199,12 @@
    "summary": "An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 470,
+    "hn_comments": 170
+   },
+   "rank": 20803.796552
   },
   {
    "id": "arxiv:2612.10971",
@@ -199,7 +223,8 @@
    "summary": "Presents EvoSVA, a multi-agent LLM framework that generates SystemVerilog assertions for hardware formal verification.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20805.621902
   },
   {
    "id": "u:064c515d55ce89b9",
@@ -218,7 +243,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "arxiv:2612.05743",
-   "group": "arxiv:2612.05743"
+   "group": "arxiv:2612.05743",
+   "rank": 20801.680444
   },
   {
    "id": "u:cb5e94286c2cb0d7",
@@ -236,7 +262,8 @@
    "summary": "Arxiv paper by David M. Russinoff presenting a formal theory of algebraic field extensions, tagged for ACL2.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20805.593777
   },
   {
    "id": "u:a91bef4657838622",
@@ -255,7 +282,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "arxiv:2612.05734",
-   "group": "arxiv:2612.05734"
+   "group": "arxiv:2612.05734",
+   "rank": 20804.584769
   },
   {
    "id": "u:25c42d547cc2326a",
@@ -274,7 +302,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "arxiv:2612.05731",
-   "group": "arxiv:2612.05731"
+   "group": "arxiv:2612.05731",
+   "rank": 20804.584525
   },
   {
    "id": "u:c5d24f0beaa215ed",
@@ -292,7 +321,11 @@
    "summary": "Preprint by Miltiadis Karazoupis on the limits of machine-certified mathematics with AI, as a constructive adversarial experiment in Lean 4.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20808.489977
   },
   {
    "id": "u:c6fbfaed8c303fba",
@@ -310,7 +343,11 @@
    "summary": "Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20805.580339
   },
   {
    "id": "u:1c6ce5f083ab7dc7",
@@ -329,7 +366,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "arxiv:2612.05735",
-   "group": "arxiv:2612.05735"
+   "group": "arxiv:2612.05735",
+   "rank": 20801.679738
   },
   {
    "id": "u:0927ee0d02af5b4b",
@@ -347,7 +385,8 @@
    "summary": "Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20808.433472
   },
   {
    "id": "arxiv:2612.10679",
@@ -367,7 +406,8 @@
    "summary": "Proposes VERST, which uses a symbolic solver's formal verification to give process supervision signals for LLM logical reasoning training.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20805.487457
   },
   {
    "id": "u:aa7efde343f9cad0",
@@ -386,7 +426,11 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:f5e860f3afe79973",
-   "group": "u:f5e860f3afe79973"
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "group": "u:f5e860f3afe79973",
+   "rank": 20801.356597
   },
   {
    "id": "u:f5e860f3afe79973",
@@ -405,7 +449,11 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:aa7efde343f9cad0",
-   "group": "u:f5e860f3afe79973"
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "group": "u:f5e860f3afe79973",
+   "rank": 20801.356597
   },
   {
    "id": "u:c23e5b105743bf0c",
@@ -423,7 +471,12 @@
    "summary": "Vitalik Buterin's blog post looks at AI-assisted mathematics through the sub-n-log-n multiplication algorithm, with a Hacker News discussion linked.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 255,
+    "hn_comments": 100
+   },
+   "rank": 20806.948741
   },
   {
    "id": "u:b8f3df7949fa0e86",
@@ -442,7 +495,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:6eb8e07389651902",
-   "group": "u:6eb8e07389651902"
+   "group": "u:6eb8e07389651902",
+   "rank": 20812.846307
   },
   {
    "id": "u:6eb8e07389651902",
@@ -461,7 +515,15 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:b8f3df7949fa0e86",
-   "group": "u:6eb8e07389651902"
+   "engagement": {
+    "hn_points": 501,
+    "hn_comments": 363
+   },
+   "also_from": [
+    "hackernews-top"
+   ],
+   "group": "u:6eb8e07389651902",
+   "rank": 20812.846307
   },
   {
    "id": "u:68358e82c3f2a0cd",
@@ -479,7 +541,8 @@
    "summary": "Preprint reporting a Lean 4 formalization of an 18-vertex tournament with pairwise disjoint Copeland, Slater and Banks sets, using a kernel-checked dynamic…",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20808.052558
   },
   {
    "id": "u:d2daa1e8bed6df3b",
@@ -498,7 +561,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:6eb8e07389651902",
-   "group": "u:6eb8e07389651902"
+   "group": "u:6eb8e07389651902",
+   "rank": 20812.846307
   },
   {
    "id": "u:eec62e863ace3632",
@@ -517,7 +581,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:d707e63610a4162d",
@@ -536,7 +601,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:c530817b6e5adc06",
@@ -555,7 +621,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:b6164fa98363c994",
@@ -574,7 +641,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:aed5d2c5cd790e61",
@@ -593,7 +661,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:882c031a92c30720",
@@ -612,7 +681,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:4ea6430c9551710a",
@@ -631,7 +701,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:1eb182edd9e90a68",
@@ -650,7 +721,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:f2d94beae2b6d679",
@@ -668,7 +740,12 @@
    "summary": "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 977,
+    "hn_comments": 343
+   },
+   "rank": 20802.923416
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647498587",
@@ -686,7 +763,8 @@
    "summary": "Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.544803
   },
   {
    "id": "u:0c29e86aadf525c5",
@@ -704,7 +782,8 @@
    "summary": "An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20804.449402
   },
   {
    "id": "u:6fa38b3d8bdc0d10",
@@ -723,7 +802,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:02d6fe1619a13427",
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:02d6fe1619a13427",
@@ -742,7 +822,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:6c178d1d4272c9a2",
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:6c178d1d4272c9a2",
@@ -761,7 +842,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:02d6fe1619a13427",
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "arxiv:2612.09157",
@@ -780,7 +862,8 @@
    "summary": "Measures how often arXiv engineering preprints report Lean proofs over time, finding the share rising from zero to 1.28% by November 2026.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.851933
   },
   {
    "id": "u:2c98554e52d418e1",
@@ -799,7 +882,8 @@
    "score": 4,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:cc3d98aa244ae340",
@@ -817,7 +901,8 @@
    "summary": "A new Lean repository named AxiomMath/NewmanParity was created on GitHub on 05 Dec 2026.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.814248
   },
   {
    "id": "u:29691fea3880e2e6",
@@ -833,7 +918,8 @@
    "summary": "A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.765096
   },
   {
    "id": "arxiv:2612.08936",
@@ -851,7 +937,8 @@
    "summary": "Compares expert iteration and GRPO for training a 4B Lean 4 theorem prover with search and reinforcement learning under matched compute budgets.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.607581
   },
   {
    "id": "u:5eae38ca5c1ab182",
@@ -869,7 +956,8 @@
    "summary": "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.490671
   },
   {
    "id": "arxiv:2612.08781",
@@ -888,7 +976,8 @@
    "summary": "Gives sound and complete proof calculi for modal logics via deep embeddings, relating them to shallow embeddings in classical higher-order logic for proof…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.555119
   },
   {
    "id": "u:c4ac0c200dd219e8",
@@ -906,7 +995,8 @@
    "summary": "A short working note proposes a notation for an LLM pipeline where outputs are sampled, verified by Lean or a compiler, and accepted, with expected samples…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.534575
   },
   {
    "id": "u:1137eeeb09e53da6",
@@ -925,7 +1015,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:fe08c2ad3c66aa70",
@@ -944,7 +1035,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:fc7fbc2ef1bedc91",
@@ -963,7 +1055,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:e980708edeb4b818",
@@ -982,7 +1075,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:e879ee46e15c8be1",
@@ -1001,7 +1095,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:e5192aa5919a2a42",
@@ -1019,7 +1114,8 @@
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-pre1500, with no description provided.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.100752
   },
   {
    "id": "u:d0cde1ae3ace6558",
@@ -1038,7 +1134,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:c211eb2a485d3f22",
@@ -1057,7 +1154,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:bf2ae805ecdcfc91",
@@ -1076,7 +1174,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:b45aace88d2c0ee1",
@@ -1095,7 +1194,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:ad45721da93a9741",
@@ -1114,7 +1214,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:93e1277c73870740",
@@ -1133,7 +1234,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:916a9b8ba0a4fdfa",
@@ -1152,7 +1254,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:86476d46fb5de9f2",
@@ -1171,7 +1274,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:808046984819a7dd",
@@ -1190,7 +1294,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:7de4cc80382d4dc6",
@@ -1209,7 +1314,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:6cbebfdcb0979f48",
@@ -1228,7 +1334,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:64dc7c6d09b39462",
@@ -1247,7 +1354,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:64d4bb8950af56b4",
@@ -1266,7 +1374,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:5f1acbaa845cb4e5",
@@ -1285,7 +1394,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:5bfc747a611eef32",
@@ -1304,7 +1414,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:59a0103c3aa00e7f",
@@ -1323,7 +1434,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:596a1aec07364b96",
@@ -1342,7 +1454,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:5754b1234fca9ff6",
@@ -1361,7 +1474,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:4b5e93cd158b3178",
@@ -1380,7 +1494,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:4247f2bc0d4c7171",
@@ -1399,7 +1514,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:315a383a40292cc3",
@@ -1418,7 +1534,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:30d74531e4668fb2",
@@ -1437,7 +1554,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:208d7bd214198965",
@@ -1456,7 +1574,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:2050ccc2ca719354",
@@ -1475,7 +1594,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:16ae451174176618",
@@ -1494,7 +1614,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:11b10535026c9983",
@@ -1513,7 +1634,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:0322532b44872830",
@@ -1532,7 +1654,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:003bdfe2414f9bfd",
@@ -1551,7 +1674,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "u:5fce9c40e814463b",
@@ -1569,7 +1693,8 @@
    "summary": "Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.039074
   },
   {
    "id": "u:e60e38ec0b08d98a",
@@ -1585,7 +1710,8 @@
    "summary": "Anthropic and OpenAI joint statement on cryptography weaknesses their researchers found while testing unreleased models, and support for post-quantum standards.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.0
   },
   {
    "id": "arxiv:2612.08419",
@@ -1603,7 +1729,8 @@
    "summary": "Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.069575
   },
   {
    "id": "arxiv:2612.08350",
@@ -1626,7 +1753,8 @@
    "summary": "Proposes a method to measure autoformalization faithfulness exactly by rendering formal statements into matched natural-language versions and grading…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.006913
   },
   {
    "id": "arxiv:2612.08225",
@@ -1644,7 +1772,8 @@
    "summary": "Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20805.804641
   },
   {
    "id": "arxiv:2612.07926",
@@ -1665,7 +1794,8 @@
    "summary": "UnderPar, an LLM agent harness entered in the Lean Refactor Arena, shortens Lean 4 proofs under a per-problem model budget while preserving statements.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.866543
   },
   {
    "id": "arxiv:2612.07924",
@@ -1683,7 +1813,8 @@
    "summary": "Gives a new proof in homotopy type theory that Brunerie's number is -2 (up to sign), using the James-Hopf invariant in univalent foundations.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20805.770394
   },
   {
    "id": "u:492dfff77440ce86",
@@ -1702,7 +1833,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:02d6fe1619a13427",
-   "group": "u:492dfff77440ce86"
+   "group": "u:492dfff77440ce86",
+   "rank": 20809.813418
   },
   {
    "id": "arxiv:2612.07590",
@@ -1720,7 +1852,8 @@
    "summary": "Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.714263
   },
   {
    "id": "u:aa1921768805b08f",
@@ -1738,7 +1871,8 @@
    "summary": "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.70733
   },
   {
    "id": "arxiv:2612.07506",
@@ -1756,7 +1890,8 @@
    "summary": "Describes KM, an OWL 2 DL reasoner of about a million lines of Rust and Lean 4 written by coding agents, with lessons on agent behaviours.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.675015
   },
   {
    "id": "arxiv:2612.07505",
@@ -1775,7 +1910,8 @@
    "summary": "Proposes verified compilers parameterized by custom implementations of source types and functions, for extraction from interactive theorem provers.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20805.580081
   },
   {
    "id": "arxiv:2612.07376",
@@ -1797,7 +1933,8 @@
    "summary": "R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20805.514641
   },
   {
    "id": "u:25f57eee5f102a34",
@@ -1815,7 +1952,11 @@
    "summary": "Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code.",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20807.716865
   },
   {
    "id": "u:7f466de1efca1152",
@@ -1833,7 +1974,11 @@
    "summary": "A video playlist course teaching Lean 4 to developers and mathematicians.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20802.537238
   },
   {
    "id": "u:9079b75439c80691",
@@ -1851,7 +1996,11 @@
    "summary": "Joachim Breitner's blog post titled \"Riemann con leche\", tagged with Lean, ITP and AI for math topics.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20802.53167
   },
   {
    "id": "u:591848d5993c53b7",
@@ -1870,7 +2019,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "arxiv:2612.05754",
-   "group": "arxiv:2612.05754"
+   "group": "arxiv:2612.05754",
+   "rank": 20804.587581
   },
   {
    "id": "u:8fb8fa3d2bdd5f81",
@@ -1888,7 +2038,11 @@
    "summary": "Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20805.344398
   },
   {
    "id": "u:725c3385cd367f6a",
@@ -1906,7 +2060,11 @@
    "summary": "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "rank": 20802.398001
   },
   {
    "id": "u:ae29117fc1dd82da",
@@ -1924,7 +2082,8 @@
    "summary": "A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.115451
   },
   {
    "id": "arxiv:2612.10752",
@@ -1944,7 +2103,8 @@
    "summary": "Presents a Lean 4 machine-checked proof that a single procedural neuron with a seed resolves XOR and all two-input Boolean functions.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.18593
   },
   {
    "id": "u:5011191f2f5c4482",
@@ -1962,7 +2122,8 @@
    "summary": "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
    "score": 1,
    "relevant": false,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.083218
   },
   {
    "id": "u:3c06088f03f7a123",
@@ -1978,7 +2139,8 @@
    "summary": "TU Wien Informatics reports more than €12.5M in FWF funding for projects on certified security for autonomous systems, cryptographic privacy foundations and…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.094738
   },
   {
    "id": "arxiv:2612.06558",
@@ -1997,7 +2159,8 @@
    "summary": "HyperCryptis extends the Cryptis Iris-based separation logic for Dolev-Yao protocol verification with indistinguishability reasoning, building on ReLoC.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20804.901493
   },
   {
    "id": "u:66faf40651da1593",
@@ -2015,7 +2178,8 @@
    "summary": "Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.993314
   },
   {
    "id": "arxiv:2612.06157",
@@ -2035,7 +2199,8 @@
    "summary": "MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20804.739444
   },
   {
    "id": "arxiv:2612.06123",
@@ -2054,7 +2219,8 @@
    "summary": "Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.824494
   },
   {
    "id": "u:23fa3d3aa45a78ac",
@@ -2072,7 +2238,8 @@
    "summary": "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.722199
   },
   {
    "id": "arxiv:2612.06013",
@@ -2090,7 +2257,8 @@
    "summary": "Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20804.684225
   },
   {
    "id": "u:7627f3bfc50d421b",
@@ -2109,7 +2277,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:cf2fba6bbc0ef3cb",
-   "group": "u:cf2fba6bbc0ef3cb"
+   "group": "u:cf2fba6bbc0ef3cb",
+   "rank": 20801.666937
   },
   {
    "id": "arxiv:2612.05824",
@@ -2127,7 +2296,8 @@
    "summary": "Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20804.610822
   },
   {
    "id": "arxiv:2612.05755",
@@ -2145,7 +2315,8 @@
    "summary": "Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20804.587813
   },
   {
    "id": "arxiv:2612.05754",
@@ -2165,7 +2336,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:591848d5993c53b7",
-   "group": "arxiv:2612.05754"
+   "group": "arxiv:2612.05754",
+   "rank": 20804.587581
   },
   {
    "id": "arxiv:2612.05753",
@@ -2183,7 +2355,8 @@
    "summary": "Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.587338
   },
   {
    "id": "arxiv:2612.05752",
@@ -2201,7 +2374,8 @@
    "summary": "Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.587106
   },
   {
    "id": "arxiv:2612.05751",
@@ -2220,7 +2394,8 @@
    "summary": "Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.586863
   },
   {
    "id": "arxiv:2612.05749",
@@ -2240,7 +2415,8 @@
    "summary": "Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.681138
   },
   {
    "id": "arxiv:2612.05748",
@@ -2259,7 +2435,8 @@
    "summary": "ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.680895
   },
   {
    "id": "arxiv:2612.05746",
@@ -2277,7 +2454,8 @@
    "summary": "Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.585926
   },
   {
    "id": "arxiv:2612.05743",
@@ -2296,7 +2474,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:064c515d55ce89b9",
-   "group": "arxiv:2612.05743"
+   "group": "arxiv:2612.05743",
+   "rank": 20801.680444
   },
   {
    "id": "arxiv:2612.05735",
@@ -2315,7 +2494,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:1c6ce5f083ab7dc7",
-   "group": "arxiv:2612.05735"
+   "group": "arxiv:2612.05735",
+   "rank": 20801.679738
   },
   {
    "id": "arxiv:2612.05734",
@@ -2334,7 +2514,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:a91bef4657838622",
-   "group": "arxiv:2612.05734"
+   "group": "arxiv:2612.05734",
+   "rank": 20804.584769
   },
   {
    "id": "arxiv:2612.05731",
@@ -2353,7 +2534,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:25c42d547cc2326a",
-   "group": "arxiv:2612.05731"
+   "group": "arxiv:2612.05731",
+   "rank": 20804.584525
   },
   {
    "id": "arxiv:2612.05729",
@@ -2373,7 +2555,8 @@
    "summary": "ACL2 formalization of a proof that the matrix multiplication flip graph over F_2 is connected.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20804.584062
   },
   {
    "id": "u:cf2fba6bbc0ef3cb",
@@ -2392,7 +2575,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:7627f3bfc50d421b",
-   "group": "u:cf2fba6bbc0ef3cb"
+   "group": "u:cf2fba6bbc0ef3cb",
+   "rank": 20801.666937
   },
   {
    "id": "arxiv:2612.05654",
@@ -2413,7 +2597,8 @@
    "summary": "TensorLean formally verifies production GPU kernels by checking compiled PTX against tensor-level specifications.",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20806.80433
   },
   {
    "id": "u:842ef6ef8b28d3c4",
@@ -2432,7 +2617,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:aafef5c22dcd6a46",
-   "group": "u:aafef5c22dcd6a46"
+   "group": "u:aafef5c22dcd6a46",
+   "rank": 20797.47809
   },
   {
    "id": "u:aafef5c22dcd6a46",
@@ -2451,7 +2637,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:842ef6ef8b28d3c4",
-   "group": "u:aafef5c22dcd6a46"
+   "group": "u:aafef5c22dcd6a46",
+   "rank": 20797.47809
   },
   {
    "id": "arxiv:2612.05016",
@@ -2469,7 +2656,8 @@
    "summary": "Audits four open-source dive planners against gradient factor settings, using Lean 4 proved endpoint theorems for ascent ceiling checks.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.31917
   },
   {
    "id": "arxiv:2612.04978",
@@ -2493,7 +2681,8 @@
    "summary": "Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.294981
   },
   {
    "id": "arxiv:2612.04726",
@@ -2514,7 +2703,8 @@
    "summary": "Extends Isabelle/HOL's rely-guarantee library and verifies a hierarchy of queue locks, from abstract queue lock to MCS lock.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.053893
   },
   {
    "id": "arxiv:2612.04709",
@@ -2534,7 +2724,8 @@
    "summary": "Operational approach to proving grade soundness for graded monads in type theories, using flexibly graded effect trees.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.045154
   },
   {
    "id": "arxiv:2612.04693",
@@ -2553,7 +2744,8 @@
    "summary": "STILL, a tactic-based theorem prover for dependent session types that extracts correct-by-construction pi-calculus processes from proofs.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.931262
   },
   {
    "id": "u:4715f4a7e5a73910",
@@ -2572,7 +2764,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:c2d7506785d5ce28",
-   "group": "u:c2d7506785d5ce28"
+   "group": "u:c2d7506785d5ce28",
+   "rank": 20807.850467
   },
   {
    "id": "u:f5e50966e2678249",
@@ -2591,7 +2784,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:4715f4a7e5a73910",
-   "group": "u:c2d7506785d5ce28"
+   "group": "u:c2d7506785d5ce28",
+   "rank": 20807.850467
   },
   {
    "id": "u:c2d7506785d5ce28",
@@ -2610,7 +2804,8 @@
    "score": 5,
    "relevant": true,
    "same_as": "u:4715f4a7e5a73910",
-   "group": "u:c2d7506785d5ce28"
+   "group": "u:c2d7506785d5ce28",
+   "rank": 20807.850467
   },
   {
    "id": "u:99d37ccfd6ddcaa6",
@@ -2628,7 +2823,8 @@
    "summary": "Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.795131
   },
   {
    "id": "u:e37900c4bc16b2a2",
@@ -2646,7 +2842,8 @@
    "summary": "Left to Prove is a project to reimplement small Unix utilities in WebAssembly and prove their properties using WasmCert-Rocq.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.65963
   },
   {
    "id": "u:ea2b028e88175711",
@@ -2664,7 +2861,8 @@
    "summary": "Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.708406
   },
   {
    "id": "arxiv:2612.03923",
@@ -2682,7 +2880,8 @@
    "summary": "LeanInfoTheory, a Lean 4 library above mathlib covering finite discrete information theory, with interfaces for distributions and semantic bridges.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.607176
   },
   {
    "id": "arxiv:2612.03715",
@@ -2700,7 +2899,8 @@
    "summary": "Corrected proof of density elimination for involutive uninorm logic, with a Lean formalization and explicit separation procedure.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.510058
   },
   {
    "id": "arxiv:2612.03645",
@@ -2719,7 +2919,8 @@
    "summary": "Proceedings of the 20th ACL2 Theorem Prover Workshop, the main forum for ACL2 users to present research and applications.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.573256
   },
   {
    "id": "u:880aa0ca1622b6c3",
@@ -2737,7 +2938,8 @@
    "summary": "A paper presents formal modeling and verification of value-list B+ trees in Coq (Rocq).",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.435671
   },
   {
    "id": "u:7ffb2389cb57e19b",
@@ -2755,7 +2957,8 @@
    "summary": "Announces that Lean can be used for programming tasks on code.golf, with the current version 4.36 to be updated regularly.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20796.236956
   },
   {
    "id": "arxiv:2612.02353",
@@ -2776,7 +2979,8 @@
    "summary": "Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.303071
   },
   {
    "id": "arxiv:2612.02057",
@@ -2794,7 +2998,8 @@
    "summary": "An executable semantic framework for general fault trees in Lean 4 with machine-checked metatheory for AND, OR, NOT, NAND and NOR gates.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.208333
   },
   {
    "id": "arxiv:2612.01898",
@@ -2812,7 +3017,8 @@
    "summary": "A short note claiming undecidability of unification for modal logic K, with an accompanying Lean formalization of the simplified proof.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.208333
   },
   {
    "id": "arxiv:2612.00686",
@@ -2833,7 +3039,8 @@
    "summary": "A work-in-progress framework for empirically verifying LLM-generated parallel scientific code transformations, with formal proof noted as impractical for many…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.303071
   },
   {
    "id": "arxiv:2612.00494",
@@ -2852,7 +3059,8 @@
    "summary": "A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.208333
   },
   {
    "id": "arxiv:2612.03145",
@@ -2873,7 +3081,8 @@
    "summary": "TensorRace, an automated framework that verifies data-race freedom of modern GPU kernels including asynchronous operations using a happens-before graph.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.198553
   },
   {
    "id": "arxiv:2612.03082",
@@ -2891,7 +3100,8 @@
    "summary": "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.248603
   },
   {
    "id": "u:5f60d312cd535357",
@@ -2907,7 +3117,8 @@
    "summary": "Archive of Formal Proofs entry for Nano Refine, a lightweight top-down refinement development in Isabelle's AFP.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.094738
   },
   {
    "id": "u:276e5717eafe2f10",
@@ -2923,7 +3134,8 @@
    "summary": "Anthropic joint statement on transitioning to post-quantum cryptography, which the text does not detail further.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.0
   },
   {
    "id": "u:ad3a8b3df3f6a3d1",
@@ -2941,7 +3153,8 @@
    "summary": "A GitHub repository of LeanEval problems proved in Lean 4 by AxiomMath.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.9477
   },
   {
    "id": "u:4985f82fb8ffa87e",
@@ -2959,7 +3172,8 @@
    "summary": "Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.849074
   },
   {
    "id": "u:3ebff099730f12cf",
@@ -2977,7 +3191,8 @@
    "summary": "A team of AI agents ported the Lean 4 consistency proof of con-leche to HOL4, with the HOL version released on GitHub for feedback.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.902805
   },
   {
    "id": "u:81b204f10d7b2b76",
@@ -2995,7 +3210,8 @@
    "summary": "A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.758129
   },
   {
    "id": "arxiv:2612.01482",
@@ -3017,7 +3233,8 @@
    "summary": "SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.434815
   },
   {
    "id": "u:dbb72220c0881e79",
@@ -3035,7 +3252,8 @@
    "summary": "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.419298
   },
   {
    "id": "arxiv:2612.01141",
@@ -3053,7 +3271,8 @@
    "summary": "LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.293634
   },
   {
    "id": "u:eef77dda27bae294",
@@ -3071,7 +3290,8 @@
    "summary": "Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.281913
   },
   {
    "id": "u:2d1d4af35d80d385",
@@ -3089,7 +3309,8 @@
    "summary": "A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.219217
   },
   {
    "id": "u:a9b7ffe2fbe75ac9",
@@ -3108,7 +3329,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:14d23998f9e80a28",
-   "group": "u:14d23998f9e80a28"
+   "group": "u:14d23998f9e80a28",
+   "rank": 20801.871042
   },
   {
    "id": "u:008e79103fab3d63",
@@ -3126,7 +3348,8 @@
    "summary": "Paper on galactic quasi-polynomial quantum algorithms for integral and module lattices, hosted in a formal-math repository. The text is too thin to confirm…",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.958819
   },
   {
    "id": "u:56333e76468c808e",
@@ -3145,7 +3368,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:0e3bf56e0ae9b22b",
-   "group": "u:0e3bf56e0ae9b22b"
+   "group": "u:0e3bf56e0ae9b22b",
+   "rank": 20799.049969
   },
   {
    "id": "u:0e3bf56e0ae9b22b",
@@ -3164,7 +3388,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:56333e76468c808e",
-   "group": "u:0e3bf56e0ae9b22b"
+   "group": "u:0e3bf56e0ae9b22b",
+   "rank": 20799.049969
   },
   {
    "id": "u:04092bee77c6b97e",
@@ -3182,7 +3407,8 @@
    "summary": "Announces ACPOG, a Lean 4 proof checker that certifies exact model counts, addressing silent solver bugs in counting.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.94728
   },
   {
    "id": "u:14d23998f9e80a28",
@@ -3201,7 +3427,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:a9b7ffe2fbe75ac9",
-   "group": "u:14d23998f9e80a28"
+   "group": "u:14d23998f9e80a28",
+   "rank": 20801.871042
   },
   {
    "id": "u:1892041b9673a0f0",
@@ -3219,7 +3446,8 @@
    "summary": "A Lean Zulip project proposes an updated, searchable Counterexamples in Topology database, using an Equational Theories style approach with LLMs resolving…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.955883
   },
   {
    "id": "arxiv:2611.41820",
@@ -3240,7 +3468,8 @@
    "summary": "Describes an open-weight LLM agent for Lean 4 proof refactoring, entered in the Lean Refactor Arena, running on four A100 GPUs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.863499
   },
   {
    "id": "u:d30aa515f1d3a186",
@@ -3258,7 +3487,8 @@
    "summary": "Shares a pure Lean 4.36.0 formalization, without Mathlib, of upper and lower bounds for the Zarankiewicz problem z(m,n;3,3) over a range of m and n values.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.861879
   },
   {
    "id": "arxiv:2611.41529",
@@ -3276,7 +3506,8 @@
    "summary": "Machine-checked Lean 4 account of depth-constrained costs for Grover attacks on AES and SHA-2, extending DeepMind's formal quantum library with circuit-depth…",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.678414
   },
   {
    "id": "arxiv:2611.41065",
@@ -3294,7 +3525,8 @@
    "summary": "Machine-checked Lean 4 and mathlib formalization of dynamic time warping, including lower bounds and DP recurrence correctness.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.527755
   },
   {
    "id": "u:3368f56fa6f7a433",
@@ -3312,7 +3544,8 @@
    "summary": "A shared video link to Kevin Hartnett's piece about a proof too big to read, tagged with Lean and AI for mathematics.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.462859
   },
   {
    "id": "u:91a957ba6d70a3ff",
@@ -3330,7 +3563,8 @@
    "summary": "A shared video by Mihai Nica walking through a first Lean proof step by step, tagged with Lean and ITP.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.459444
   },
   {
    "id": "u:162f8ada9c8b8205",
@@ -3348,7 +3582,8 @@
    "summary": "A collaborative registry of open mathematical problems and AI-solved problems for multi-agent research, tagged with Lean and ITP topics.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.550825
   },
   {
    "id": "u:633f57daa51dca0a",
@@ -3366,7 +3601,8 @@
    "summary": "Qedium is a browser-native IDE for Lean 4, announced on Mastodon with a link to the project site.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.547863
   },
   {
    "id": "arxiv:2611.40888",
@@ -3386,7 +3622,8 @@
    "summary": "Formally verified compilation from sequential imperative programs to concurrent, distributed dataflow applications on serverless platforms.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.443067
   },
   {
    "id": "u:828043bf40df6b00",
@@ -3404,7 +3641,8 @@
    "summary": "Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.436296
   },
   {
    "id": "u:ccaec40f84545e43",
@@ -3422,7 +3660,8 @@
    "summary": "Mastodon post on a blog entry describing an archive logic proved in Rocq, extracted to OCaml, model-checked in TLA+, and used as reference for C++ and Rust…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.507863
   },
   {
    "id": "u:f5482e9c18f67da1",
@@ -3441,7 +3680,12 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:5141771c6d92367d",
-   "group": "u:5141771c6d92367d"
+   "also_from": [
+    "mathstodon-formalverification",
+    "mathstodon-rocq"
+   ],
+   "group": "u:5141771c6d92367d",
+   "rank": 20794.336493
   },
   {
    "id": "arxiv:2611.40707",
@@ -3470,7 +3714,8 @@
    "summary": "OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.37037
   },
   {
    "id": "arxiv:2611.40661",
@@ -3489,7 +3734,8 @@
    "summary": "CoreFi, a core calculus for embedded systems with bounded shared-memory channels, aimed at reasoning about communicating components.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.444691
   },
   {
    "id": "u:5141771c6d92367d",
@@ -3508,7 +3754,12 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:f5482e9c18f67da1",
-   "group": "u:5141771c6d92367d"
+   "also_from": [
+    "mathstodon-formalverification",
+    "mathstodon-rocq"
+   ],
+   "group": "u:5141771c6d92367d",
+   "rank": 20794.336493
   },
   {
    "id": "arxiv:2611.40606",
@@ -3527,7 +3778,8 @@
    "summary": "sail-x86, an executable formal Sail specification of x86-64 for full-system execution and machine-code verification.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.314097
   },
   {
    "id": "arxiv:2611.40581",
@@ -3546,7 +3798,8 @@
    "summary": "Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.294051
   },
   {
    "id": "arxiv:2611.40489",
@@ -3568,7 +3821,8 @@
    "summary": "Case study formally verifying termination and correctness of the partitioning engine in the VeRAPAk neural network verifier.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.234433
   },
   {
    "id": "arxiv:2611.40479",
@@ -3589,7 +3843,8 @@
    "summary": "Integrates formal verification with nuXmv into Common Model of Cognition cognitive models via state machine translation.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.325663
   },
   {
    "id": "arxiv:2611.40218",
@@ -3608,7 +3863,8 @@
    "summary": "Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.037523
   },
   {
    "id": "arxiv:2611.41292",
@@ -3644,7 +3900,8 @@
    "summary": "Eureka, a public Lean proof-completion service running an open-weight model on TACC, proves 1,896 of 2,012 benchmark entries and checks statements are…",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20800.791667
   },
   {
    "id": "u:2e439887033e7ae8",
@@ -3662,7 +3919,8 @@
    "summary": "A Lean 4 repository giving a proof of the extended Riemann hypothesis for Dedekind zeta functions of totally real fields, conditional on three published…",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20803.033867
   },
   {
    "id": "u:d3a1837c3c720226",
@@ -3680,7 +3938,8 @@
    "summary": "First call for participation in JFLA 2027, a French conference on applicative languages, formal proof and verification, held in Dinard in January 2027.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.808117
   },
   {
    "id": "u:0ed3c424cdb8e4a2",
@@ -3698,7 +3957,8 @@
    "summary": "A Mastodon post defends Agda and Idris over Rocq and Lean on syntax grounds, noting Agda's layout rules can be replaced with explicit braces and semicolons.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.634271
   },
   {
    "id": "u:5ae52d992c379b60",
@@ -3716,7 +3976,8 @@
    "summary": "Release of an unconditional computer-assisted proof of the lonely runner conjecture for up to 18 runners, with a Lean 4 and Mathlib formalization.",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20802.805835
   },
   {
    "id": "u:06ecdf3a4c445a24",
@@ -3734,7 +3995,8 @@
    "summary": "A Lean Zulip post reporting a formalization of first sign changes in primitive representation counts for two families of Gross lattices at p=59.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.588291
   },
   {
    "id": "u:d509fda5ea349d68",
@@ -3752,7 +4014,8 @@
    "summary": "Announces a computer-search result settling Harary's Snaky hexomino on 9×9 boards, with a 3.65M-node Breaker certificate as the proof.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20796.91895
   },
   {
    "id": "u:1ade05498a3430d5",
@@ -3770,7 +4033,8 @@
    "summary": "A zero-Mathlib Lean 4 proof suite certifying binary deletion-correcting code bounds up to 4,096 vertices, checked in the pure kernel without native_decide or…",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.674271
   },
   {
    "id": "u:81a7e9efd637659f",
@@ -3788,7 +4052,8 @@
    "summary": "Announces a Lean 4 formalization of the eight-runner Lonely Runner theorem for real velocities, building on Rosenfeld's integer result.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20799.589977
   },
   {
    "id": "arxiv:2611.38669",
@@ -3820,7 +4085,8 @@
    "summary": "Traces declarations across three versions of a 17-million-line Lean 4 proof of the Riemann Hypothesis, comparing pruning and rewriting.",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20801.635476
   },
   {
    "id": "u:35bf6a73d3b632e9",
@@ -3839,7 +4105,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:46cd86bf0efb5023",
-   "group": "u:46cd86bf0efb5023"
+   "group": "u:46cd86bf0efb5023",
+   "rank": 20798.223681
   },
   {
    "id": "arxiv:2611.37927",
@@ -3858,7 +4125,8 @@
    "summary": "Formalizes the syntax and semantics of the LMNtal graph rewriting language in the Rocq proof assistant.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.883534
   },
   {
    "id": "arxiv:2611.37742",
@@ -3877,7 +4145,8 @@
    "summary": "ProofVMM, a five-tier maturity model for auditing whether Lean proofs match their intended source claims.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.797596
   },
   {
    "id": "arxiv:2611.37697",
@@ -3895,7 +4164,8 @@
    "summary": "LeanSafeHRC, a Lean 4 framework with machine-checked proofs of policy soundness for runtime safety monitoring in human-robot collaboration.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.68147
   },
   {
    "id": "arxiv:2611.37651",
@@ -3915,7 +4185,8 @@
    "summary": "Formalizes six general-purpose CPU scheduler policies in Rocq with machine-checked proofs of correctness.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.66228
   },
   {
    "id": "u:e20b8c05499c1f61",
@@ -3933,7 +4204,8 @@
    "summary": "Daniel J. Bernstein's page on false computer-checked proofs, linked from a Hacker News discussion with 202 points and 79 comments.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.737897
   },
   {
    "id": "arxiv:2611.37492",
@@ -3951,7 +4223,8 @@
    "summary": "Independent build and dependency audit of the Alpöge Lean 4 archive for the Riemann Hypothesis, examining a trivially true predicate.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.682492
   },
   {
    "id": "arxiv:2611.37395",
@@ -3970,7 +4243,8 @@
    "summary": "AutoSpec is a Rust-to-Lean toolchain and 159-case benchmark for coding agents proving specifications of program implementations.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.541991
   },
   {
    "id": "u:7aa9aa5a892f67f7",
@@ -3988,7 +4262,8 @@
    "summary": "Announces an Isabelle/HOL formalization of lexicographic breadth-first search in the Archive of Formal Proofs.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.488704
   },
   {
    "id": "u:e35dbdbf6c3b7f68",
@@ -4006,7 +4281,8 @@
    "summary": "A Catalan-language blog post by Joaquim Puig describing the anatomy of a Lean project.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.576103
   },
   {
    "id": "u:f8ff7915aa72f1b8",
@@ -4024,7 +4300,8 @@
    "summary": "A countable infinite version of Dilworth's theorem, presented as an Isabelle/HOL Archive of Formal Proofs entry.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.54505
   },
   {
    "id": "u:820feee778b0b131",
@@ -4042,7 +4319,12 @@
    "summary": "Andrea Vestrucci's work on machine-checked mechanizations of Gödel's incompleteness theorems in systems such as Nqthm, HOL Light, Rocq and Isabelle/HOL.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-isabelle",
+    "mathstodon-rocq"
+   ],
+   "rank": 20798.448669
   },
   {
    "id": "u:98c3c19a86436942",
@@ -4060,7 +4342,8 @@
    "summary": "Jin-Cheng Guu's paper formalizing the Moonshine conjecture in Lean.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.441215
   },
   {
    "id": "arxiv:2611.37210",
@@ -4079,7 +4362,8 @@
    "summary": "Composes SAT (LRAT) and algebraic (PAC) certificates in Lean for end-to-end verification of multiplier circuits.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.437523
   },
   {
    "id": "arxiv:2611.37167",
@@ -4111,7 +4395,8 @@
    "summary": "Analyses unused declarations in a Lean 4 formalization of the Riemann Hypothesis using a reverse-lookup index of compiled files.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.514471
   },
   {
    "id": "u:434b175e0c1fc34e",
@@ -4129,7 +4414,8 @@
    "summary": "Post promoting a talk by Leonardo de Moura on Lean for machine-checked mathematics, software and AI, with a video link.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.435548
   },
   {
    "id": "arxiv:2611.36985",
@@ -4150,7 +4436,8 @@
    "summary": "Entry to the Lean Refactor Arena that uses a frontier model and compiler-measured cost to shorten Lean 4 proofs while keeping them compiling.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.377828
   },
   {
    "id": "u:46cd86bf0efb5023",
@@ -4169,7 +4456,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:35bf6a73d3b632e9",
-   "group": "u:46cd86bf0efb5023"
+   "group": "u:46cd86bf0efb5023",
+   "rank": 20798.223681
   },
   {
    "id": "arxiv:2611.36857",
@@ -4200,7 +4488,8 @@
    "summary": "TheoremV, an agentic framework using Lean 4 to prove end-to-end functional equivalence between large-scale RTL designs and reference models.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20798.161412
   },
   {
    "id": "u:6a600a25eeb83136",
@@ -4216,7 +4505,8 @@
    "summary": "An Archive of Formal Proofs entry titled Term Indexing, providing a formal development on term indexing in Isabelle.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.0
   },
   {
    "id": "u:895ee05f2dddba85",
@@ -4234,7 +4524,8 @@
    "summary": "A Show HN post presenting an interactive explorer for a 17-million-line Lean proof of the Riemann Hypothesis.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.947863
   },
   {
    "id": "arxiv:2611.36474",
@@ -4253,7 +4544,8 @@
    "summary": "Implements Angluin's L* automata learning algorithm in Lean 4 and proves its properties directly about the executable code.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.747014
   },
   {
    "id": "u:e25551c98e2b4987",
@@ -4271,7 +4563,8 @@
    "summary": "A README update adding the vp-vnp project to a formal-math project table.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20790.680822
   },
   {
    "id": "u:2b486b30a6ceff4e",
@@ -4289,7 +4582,8 @@
    "summary": "A README edit removing a review note from the vp-vnp row of a formal-math project table.",
    "score": 1,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20783.680822
   },
   {
    "id": "arxiv:2611.35799",
@@ -4308,7 +4602,8 @@
    "summary": "Agent-driven search for Kochen-Specker sets in R^3 with certificate checkers proven sound in Lean 4, giving a certified lower bound of 25.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.388796
   },
   {
    "id": "u:f63b444c28a023e4",
@@ -4326,7 +4621,8 @@
    "summary": "Guide to a reusable layer of 56 machine-checked Lean 4 theorems from formalization papers, with an example importing a Wolstenholme congruence.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.327214
   },
   {
    "id": "arxiv:2611.33181",
@@ -4346,7 +4642,8 @@
    "summary": "SeQLean uses Lean formal verification, with SQL modelled via relational algebra, to check natural-language-to-SQL translations using internal consistency…",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20797.208333
   },
   {
    "id": "u:e78d2ef884e8ada4",
@@ -4364,7 +4661,8 @@
    "summary": "A beginner asks whether a GMKtec G3 Pro mini PC with a Core i3 is sufficient for running the Rocq Prover comfortably.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20790.038958
   },
   {
    "id": "u:cfeb72fa187c686b",
@@ -4382,7 +4680,8 @@
    "summary": "A Lean 4 and Mathlib formalization of division-free Collatz dynamics, with proofs of reversibility, periodicity, and non-existence of short odd cycles, all…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.116312
   },
   {
    "id": "u:b5b5c623ab73bdb8",
@@ -4398,7 +4697,8 @@
    "summary": "An Archive of Formal Proofs entry formalizing Brownian motion, a mechanised proof development in Isabelle.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.094738
   },
   {
    "id": "u:f63f4cad14680799",
@@ -4416,7 +4716,8 @@
    "summary": "A shorter Lean verification of the generalized Riemann hypothesis (GRH) attributed to Anthropic, linked to a GitHub repository with a Hacker News discussion.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.003187
   },
   {
    "id": "arxiv:2611.35233",
@@ -4440,7 +4741,8 @@
    "summary": "Uses agentic LLM methods with behavioral modeling and spurious-loop search to construct helper assertions for unbounded formal verification of RTL proofs.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20796.886562
   },
   {
    "id": "u:c31465abe4a576c3",
@@ -4458,7 +4760,8 @@
    "summary": "Scott Aaronson's blog post on algorithmic complexity lower bounds, shared on Hacker News; the text is too thin to confirm any formal-methods content.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.799618
   },
   {
    "id": "u:db1eefc7606d9ab4",
@@ -4476,7 +4779,8 @@
    "summary": "A Lean Zulip post presents Paralever, a project to prove that parallel programs such as CUDA code are equivalent to their sequential runs and race-free.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.892967
   },
   {
    "id": "arxiv:2611.36564",
@@ -4500,7 +4804,8 @@
    "summary": "LEAP uses a language-model agent to write the set of feasible robot actions as a Lean 4 action family over a shared library of physical laws, so actions are…",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20796.791667
   },
   {
    "id": "u:f13df2f7366e7faa",
@@ -4518,7 +4823,8 @@
    "summary": "A blog post reports checking Clojure's core library with Lean and finding previously unreported bugs; a Hacker News discussion is linked.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20796.622824
   },
   {
    "id": "u:abef7dcffe0c6e9b",
@@ -4536,7 +4842,8 @@
    "summary": "Google research repository releasing Cogentic papers on integer factorization and discrete logarithms; the text is only a link and a discussion count, so the…",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.564664
   },
   {
    "id": "u:06c11231112b85cd",
@@ -4554,7 +4861,8 @@
    "summary": "Call for workshop and tutorial proposals for ITP 2027, the 18th Interactive Theorem Proving conference, held 2-7 August 2027 at Strathclyde, Glasgow.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20796.544051
   },
   {
    "id": "u:8eebf1ba75f66ad0",
@@ -4572,7 +4880,8 @@
    "summary": "Trailmark v0.9.0 is a code-graph tool that adds support for formal verification languages including Lean 4, Dafny, F*, Rocq, WhyML and TLA+.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.59821
   },
   {
    "id": "u:8b94c66e8a517a89",
@@ -4590,7 +4899,8 @@
    "summary": "Release of garry-ultimate-oss v4.0.0, a Rust checker and Lean 4/Mathlib library for verifying 3D Navier-Stokes results, with 463 declarations audited for…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.563302
   },
   {
    "id": "arxiv:2611.33817",
@@ -4617,7 +4927,8 @@
    "summary": "SentryWard applies formal verification to warp-specialized GPU kernels to check synchronization ordering that testing alone cannot guarantee.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.33593
   },
   {
    "id": "arxiv:2611.33741",
@@ -4635,7 +4946,8 @@
    "summary": "FlashProve-Next produces zero-knowledge proofs that individual LLM API responses were generated by the advertised model, without modifying native serving.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.167789
   },
   {
    "id": "arxiv:2611.33676",
@@ -4656,7 +4968,8 @@
    "summary": "Merlin-Bench evaluates LLM agents on producing proofs that formal verification tools or humans can independently check, using interactive proof systems.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.20792
   },
   {
    "id": "u:eeae32f6d664109e",
@@ -4674,7 +4987,8 @@
    "summary": "Lean Zulip thread discussing how to manage citations as a graph linked to Lean formalizations, including crawling citations and matching them to library…",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.027419
   },
   {
    "id": "u:88f828918873667e",
@@ -4692,7 +5006,8 @@
    "summary": "A GitHub commit adding November 24 mathematics manuscripts together with their Lean formalizations.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.09799
   },
   {
    "id": "u:d7b4da5585693ea1",
@@ -4710,7 +5025,8 @@
    "summary": "Lean Zulip thread asks which non-constructive principles, such as the axiom of choice, are used in the Lean proof of GRH in Alpöge's work.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.02071
   },
   {
    "id": "u:b1de6c65dd1db693",
@@ -4728,7 +5044,8 @@
    "summary": "Mastodon post pointing to a blog post by June Rousseau on her formal verification work on the CHERIoT switcher, the core of its trusted computing base.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.601655
   },
   {
    "id": "u:f96dd7c4d2354d51",
@@ -4746,7 +5063,8 @@
    "summary": "Florent Schaffhauser's compact course on interactive theorem proving in Lean, published as a 2026 online course page.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20792.517029
   },
   {
    "id": "u:895750397c9318dd",
@@ -4764,7 +5082,8 @@
    "summary": "A Mastodon post announcing a site where a coordinated AI agent fleet attacks whether P = NP, tagged for AI for math and Lean.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20788.407743
   },
   {
    "id": "arxiv:2611.32123",
@@ -4782,7 +5101,8 @@
    "summary": "A machine-checked soundness proof in Dafny of a type system for nontransitive noninterference information flow security.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.31956
   },
   {
    "id": "u:e4163c7a33d62c86",
@@ -4801,7 +5121,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:3bb089a1d8c6c38f",
-   "group": "u:3bb089a1d8c6c38f"
+   "group": "u:3bb089a1d8c6c38f",
+   "rank": 20798.931358
   },
   {
    "id": "arxiv:2611.31811",
@@ -4819,7 +5140,8 @@
    "summary": "Measures distances between proofs in a proof kernel and in Lean/Mathlib, motivated by machine-generated mathematical proofs.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.085104
   },
   {
    "id": "u:d13658d18a086f0b",
@@ -4838,7 +5160,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:e4163c7a33d62c86",
-   "group": "u:3bb089a1d8c6c38f"
+   "group": "u:3bb089a1d8c6c38f",
+   "rank": 20798.931358
   },
   {
    "id": "arxiv:2611.31762",
@@ -4858,7 +5181,8 @@
    "summary": "Uses a local Qwen model with Codex CLI to refactor Lean 4 proofs while keeping theorem statements and checking across Lean versions.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20795.046238
   },
   {
    "id": "arxiv:2611.31751",
@@ -4876,7 +5200,8 @@
    "summary": "Corrects a density-elimination argument for weakly commutative pseudo-uninorm logic and gives an explicit completeness proof.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20788.041736
   },
   {
    "id": "arxiv:2611.31692",
@@ -4899,7 +5224,8 @@
    "summary": "Presents compositional symbolic execution tooling built from combinators, with meta-theory mechanised in the Rocq proof assistant.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20792.072434
   },
   {
    "id": "u:b84001c676297b44",
@@ -4918,7 +5244,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:3bb089a1d8c6c38f",
-   "group": "u:3bb089a1d8c6c38f"
+   "group": "u:3bb089a1d8c6c38f",
+   "rank": 20798.931358
   },
   {
    "id": "u:117b43a505c0195e",
@@ -4937,7 +5264,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:3bb089a1d8c6c38f",
-   "group": "u:3bb089a1d8c6c38f"
+   "group": "u:3bb089a1d8c6c38f",
+   "rank": 20798.931358
   },
   {
    "id": "u:7e689a2455fd0b6d",
@@ -4956,7 +5284,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:117b43a505c0195e",
-   "group": "u:3bb089a1d8c6c38f"
+   "group": "u:3bb089a1d8c6c38f",
+   "rank": 20798.931358
   },
   {
    "id": "arxiv:2611.31591",
@@ -4974,7 +5303,8 @@
    "summary": "Survey and a claimed formalization within Peano Arithmetic of its Hilbertian consistency, addressing whether consistency is provable.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.995744
   },
   {
    "id": "arxiv:2611.31571",
@@ -4993,7 +5323,8 @@
    "summary": "Uses LLMs to generate candidate formulas for autoformalization and certifies one-sided logical adequacy via entailment graphs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.979217
   },
   {
    "id": "u:3bb089a1d8c6c38f",
@@ -5012,7 +5343,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:117b43a505c0195e",
-   "group": "u:3bb089a1d8c6c38f"
+   "group": "u:3bb089a1d8c6c38f",
+   "rank": 20798.931358
   },
   {
    "id": "arxiv:2611.31449",
@@ -5030,7 +5362,8 @@
    "summary": "A Clang plugin that certifies cost bounds for real-time C and C++ functions, using SMT-synthesized ranking potentials and emitting checkable certificates.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.903823
   },
   {
    "id": "arxiv:2611.31430",
@@ -5048,7 +5381,8 @@
    "summary": "Maps imperative program cost bounds to constrained optimization and presents a sound cost logic with a verified certificate checker.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.897481
   },
   {
    "id": "arxiv:2611.31127",
@@ -5068,7 +5402,8 @@
    "summary": "ConfID, a framework for identifying uncertainty sets from measured traces that give reachset, trace and simulation conformance guarantees for formal…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.844807
   },
   {
    "id": "u:9016d6da961860c1",
@@ -5086,7 +5421,8 @@
    "summary": "Student asks how autoformalized Navier-Stokes code can stay faithful to the original informal statement, citing arXiv 2610.08144.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.823059
   },
   {
    "id": "u:61dcf1169479ac82",
@@ -5102,7 +5438,8 @@
    "summary": "DeepMind blog on using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.708102
   },
   {
    "id": "u:9f25ad42f11c6720",
@@ -5120,7 +5457,8 @@
    "summary": "Call for papers for ITP 2027, the eighteenth Interactive Theorem Proving conference, held August 3–6, 2027 in Glasgow.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.690104
   },
   {
    "id": "arxiv:2612.04372",
@@ -5142,7 +5480,8 @@
    "summary": "Measures knowledge compression and reuse in AI and human mathematics using dependency structure recorded in shared formal libraries of theorems.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.750941
   },
   {
    "id": "u:f7558c896f7eaef5",
@@ -5160,7 +5499,8 @@
    "summary": "Call for problems for VerifyThis 2027, the verification competition held at ETAPS on 10–11 April 2027, with submissions due 18 December 2026.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.632593
   },
   {
    "id": "u:8860a2ec668aefee",
@@ -5178,7 +5518,8 @@
    "summary": "An experimental Rocq plugin that extracts Rocq definitions to TypeScript ES modules, generating strict-mode-checked code.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.724448
   },
   {
    "id": "arxiv:2611.30750",
@@ -5198,7 +5539,8 @@
    "summary": "Non-amplification rule for AI agent tool schema updates, with a Coq proof of composition and regression tests.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.695154
   },
   {
    "id": "u:41cf18d0c932cd46",
@@ -5216,7 +5558,8 @@
    "summary": "Lean0 is a work-in-progress axiomatization of Lean 4's type theory in Metamath Zero, with proof extraction from nanoda and validation of Init and Std.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.55603
   },
   {
    "id": "u:379edcc2ec0682c5",
@@ -5235,7 +5578,8 @@
    "score": 2,
    "relevant": true,
    "same_as": "u:8653215793e071f4",
-   "group": "u:8653215793e071f4"
+   "group": "u:8653215793e071f4",
+   "rank": 20791.606462
   },
   {
    "id": "u:8653215793e071f4",
@@ -5254,7 +5598,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:379edcc2ec0682c5",
-   "group": "u:8653215793e071f4"
+   "group": "u:8653215793e071f4",
+   "rank": 20791.606462
   },
   {
    "id": "u:d3573e18bce86ec3",
@@ -5272,7 +5617,8 @@
    "summary": "Post linking to the Lean reference documentation page on validating Lean proofs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.588406
   },
   {
    "id": "u:fc55ee4efb9bd311",
@@ -5290,7 +5636,8 @@
    "summary": "Post linking to Peter Selinger's course page on using Lean for mathematics.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.58564
   },
   {
    "id": "u:75aa9643fd43477d",
@@ -5308,7 +5655,8 @@
    "summary": "A post by Dhruv Gupta says he formalized the fundamental theorem of statistical learning in Lean in three weeks, linking an OpenReview paper.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.567284
   },
   {
    "id": "u:e96a58f2056fe94b",
@@ -5326,7 +5674,8 @@
    "summary": "Paper on interval-based verification of neural networks, presented as formally verified in Isabelle/HOL.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.539008
   },
   {
    "id": "u:a0961ac118cfb251",
@@ -5345,7 +5694,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:61a6efb4d54ffc9b",
-   "group": "u:61a6efb4d54ffc9b"
+   "group": "u:61a6efb4d54ffc9b",
+   "rank": 20791.444263
   },
   {
    "id": "u:61a6efb4d54ffc9b",
@@ -5364,7 +5714,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:a0961ac118cfb251",
-   "group": "u:61a6efb4d54ffc9b"
+   "group": "u:61a6efb4d54ffc9b",
+   "rank": 20791.444263
   },
   {
    "id": "u:cd311e7d91784d10",
@@ -5382,7 +5733,8 @@
    "summary": "A Lean Zulip discussion on whether a formally verified Lean proof with a misleading definition establishes a claimed result, framed around an AI-generated…",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.33375
   },
   {
    "id": "u:610f4df395ff3d12",
@@ -5400,7 +5752,11 @@
    "summary": "Richard MacManus argues that formal verification is an emerging way to fight low-quality AI-generated content, linking to a Latent Space essay.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-formalverification"
+   ],
+   "rank": 20791.42755
   },
   {
    "id": "u:76af61a66b4b6ea1",
@@ -5418,7 +5774,8 @@
    "summary": "Lean Zulip discussion on why to clean up the multimillion-line Riemann hypothesis proof and what it would achieve.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.397747
   },
   {
    "id": "u:ca09765b33ea4531",
@@ -5436,7 +5793,8 @@
    "summary": "Blog post discussing the scale of a 17-million-line Lean codebase.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.303638
   },
   {
    "id": "arxiv:2611.26906",
@@ -5456,7 +5814,8 @@
    "summary": "Presents BudgetPV, a budget-aware predict-and-verify system allocating heterogeneous LLM solvers across subgoals in theorem proving.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.303071
   },
   {
    "id": "u:ea6aea79862d0c1c",
@@ -5474,7 +5833,8 @@
    "summary": "Lean Zulip discussion on whether Lean 4 is equiconsistent with ZFC, noting a gap in an earlier thesis and the lack of an agreed definition of Lean 4.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.285675
   },
   {
    "id": "u:b0da3d1e88e0981a",
@@ -5492,7 +5852,8 @@
    "summary": "Hacker News item linking to a treemap visualization of the Riemann Hypothesis Lean proof.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.171393
   },
   {
    "id": "u:be95130e07f461d2",
@@ -5510,7 +5871,8 @@
    "summary": "Post on the limitations of formal verification, applied to the recent Lean proof of the Riemann Hypothesis.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.067608
   },
   {
    "id": "u:494cdeeb76e81318",
@@ -5528,7 +5890,8 @@
    "summary": "Lean Zulip post from the Lean FRO and Mathlib Initiative about community statements, with a dissenting comment.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.969606
   },
   {
    "id": "u:ae6e6a35191d1707",
@@ -5546,7 +5909,8 @@
    "summary": "Hacker News item linking to a progress map for a Lean formalization of Alessandro Masullo's manuscript.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.06152
   },
   {
    "id": "u:9d290273e9d2442b",
@@ -5564,7 +5928,8 @@
    "summary": "Claims a Lean-verified result that the maximum nonlinearity of a balanced 9-variable Boolean function is 240.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20790.968302
   },
   {
    "id": "arxiv:2611.29738",
@@ -5584,7 +5949,8 @@
    "summary": "TPTL-dist temporal logic and sequent calculus for verifying real-time distributed systems, formalised in Agda with proof search.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.837419
   },
   {
    "id": "u:26b8afe8d4a5e32b",
@@ -5602,7 +5968,8 @@
    "summary": "684-page natural-language exposition of Alpöge's Lean proof of the Riemann Hypothesis, with a mapping to Lean declarations.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.811389
   },
   {
    "id": "u:4333f1d3c2e0802a",
@@ -5620,7 +5987,8 @@
    "summary": "Lean Zulip discussion on the role of AI and human-tool relationships after a formally verified Riemann hypothesis proof in Lean.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20790.89895
   },
   {
    "id": "u:cdc30122f86829d6",
@@ -5638,7 +6006,8 @@
    "summary": "Lean Zulip thread on hosting a repo that freezes the original Riemann Hypothesis proof attempt so it can be compiled and publicly verified.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20790.894031
   },
   {
    "id": "arxiv:2611.29603",
@@ -5659,7 +6028,8 @@
    "summary": "Hashing-based equivalence search that finds duplicate theorems across about 200k Mathlib theorems, beyond the syntactic duplicate linter.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20793.703287
   },
   {
    "id": "u:d528d8cd29196429",
@@ -5677,7 +6047,8 @@
    "summary": "Link to an interactive dependency tree for exploring the Lean proof of the Riemann Hypothesis.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20790.615814
   },
   {
    "id": "u:4d92dcb72ea011ac",
@@ -5695,7 +6066,8 @@
    "summary": "Lean course through examples, from basics to AI-assisted formalization, by David Muñoz-Lahoz.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20790.550536
   },
   {
    "id": "u:e97da3b0e0d370d2",
@@ -5713,7 +6085,8 @@
    "summary": "Site offering tools to autoformalize mathematics in Lean by David Muñoz-Lahoz.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.451875
   },
   {
    "id": "u:73966443581772ee",
@@ -5731,7 +6104,8 @@
    "summary": "Beginner's guide to autoformalizing mathematics in Lean by Liehr, Muñoz-Lahoz and Taylor.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20790.446011
   },
   {
    "id": "u:d70b47a7896f1646",
@@ -5750,7 +6124,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:08638e800f91cf17",
-   "group": "u:08638e800f91cf17"
+   "group": "u:08638e800f91cf17",
+   "rank": 20792.719873
   },
   {
    "id": "u:befaa0b537b99747",
@@ -5769,7 +6144,8 @@
    "score": 5,
    "relevant": true,
    "same_as": "u:9c836c18b69ca883",
-   "group": "u:18d9f9bc59b30c8a"
+   "group": "u:18d9f9bc59b30c8a",
+   "rank": 20798.231346
   },
   {
    "id": "u:8c2ea09b22312bd6",
@@ -5787,7 +6163,8 @@
    "summary": "Lean game by Emily Riehl introducing informal dependent type theory at an introduction-to-proofs level.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20785.753322
   },
   {
    "id": "u:08638e800f91cf17",
@@ -5806,7 +6183,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:d70b47a7896f1646",
-   "group": "u:08638e800f91cf17"
+   "group": "u:08638e800f91cf17",
+   "rank": 20792.719873
   },
   {
    "id": "arxiv:2611.28916",
@@ -5826,7 +6204,8 @@
    "summary": "End-to-end theory of compositional symbolic execution formalized in Rocq, connecting expressive specifications to verified SMT-LIB solver use.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20792.697778
   },
   {
    "id": "u:7285cad39d74b239",
@@ -5845,7 +6224,8 @@
    "score": 5,
    "relevant": true,
    "same_as": "u:9c836c18b69ca883",
-   "group": "u:18d9f9bc59b30c8a"
+   "group": "u:18d9f9bc59b30c8a",
+   "rank": 20798.231346
   },
   {
    "id": "u:1e3f9e33b1752f77",
@@ -5863,7 +6243,8 @@
    "summary": "Verbose Lean edition of Reintroduction to Proofs, a Lean-based course by Bentkamp and Eugster.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.757029
   },
   {
    "id": "u:9c836c18b69ca883",
@@ -5882,7 +6263,8 @@
    "score": 5,
    "relevant": true,
    "same_as": "u:7285cad39d74b239",
-   "group": "u:18d9f9bc59b30c8a"
+   "group": "u:18d9f9bc59b30c8a",
+   "rank": 20798.231346
   },
   {
    "id": "arxiv:2611.28819",
@@ -5904,7 +6286,8 @@
    "summary": "Collects 4,076 audited examples of changes between paper text and Lean formalizations from 832 projects to study autoformalization fidelity.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20792.58956
   },
   {
    "id": "u:18d9f9bc59b30c8a",
@@ -5923,7 +6306,8 @@
    "score": 5,
    "relevant": true,
    "same_as": "u:9c836c18b69ca883",
-   "group": "u:18d9f9bc59b30c8a"
+   "group": "u:18d9f9bc59b30c8a",
+   "rank": 20798.231346
   },
   {
    "id": "u:b0b14f1bf3f84607",
@@ -5941,7 +6325,8 @@
    "summary": "Paper on using Lean to move system identification proofs from pen-and-paper to machine-checked form.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.64468
   },
   {
    "id": "u:ba4bc0e3f651c8d8",
@@ -5959,7 +6344,8 @@
    "summary": "Paper on refining LLM math proofs from sorry placeholders to complete proofs via angelic execution, with Lean.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20792.546366
   },
   {
    "id": "u:898fcec95b056c4f",
@@ -5978,7 +6364,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "arxiv:2611.21299",
-   "group": "arxiv:2611.21299"
+   "group": "arxiv:2611.21299",
+   "rank": 20789.92198
   },
   {
    "id": "u:14594582fd53b35d",
@@ -5996,7 +6383,8 @@
    "summary": "Shares a CMU report on domain theory formalized in Lean 4 by Ericson, Scott, D'Silva and Milnes.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.632249
   },
   {
    "id": "u:ad70c7b93318521d",
@@ -6014,7 +6402,8 @@
    "summary": "Formally verified convergence theorem for the tug-of-war scheme of the normalized p-Laplacian, by Manfredi and Moosavi.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.62902
   },
   {
    "id": "arxiv:2611.28704",
@@ -6032,7 +6421,8 @@
    "summary": "Proposes verified checkers that do not trust SAT, SMT or answer-set solvers, so solver unsat answers can be checked in formal verification.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.510073
   },
   {
    "id": "arxiv:2611.28436",
@@ -6050,7 +6440,8 @@
    "summary": "SafeJIT, a JavaScript engine with a speculating JIT, has a machine-checked Lean 4 proof that its RISC-V and x86-64 binaries never crash.",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20794.26595
   },
   {
    "id": "arxiv:2611.28430",
@@ -6069,7 +6460,8 @@
    "summary": "Statistical comparison of two human-written and four AI-generated Lean libraries against Mathlib, with released analysis package.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.096416
   },
   {
    "id": "arxiv:2611.28388",
@@ -6090,7 +6482,8 @@
    "summary": "Verified Hamiltonian simulation compiler in the Rocq proof assistant, proving an end-to-end approximation error bound for generated circuits.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.949942
   },
   {
    "id": "u:a0929aaff4953010",
@@ -6108,7 +6501,8 @@
    "summary": "Live feed monitoring an independent Lean check of the GRH proof.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.00218
   },
   {
    "id": "u:1b9cafd171f4a5b1",
@@ -6126,7 +6520,8 @@
    "summary": "Social post encouraging newcomers to start learning Lean without needing a PhD.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20784.90353
   },
   {
    "id": "u:1b599e79317e20ab",
@@ -6145,7 +6540,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:fd71a9d69b0ab322",
-   "group": "u:fd71a9d69b0ab322"
+   "group": "u:fd71a9d69b0ab322",
+   "rank": 20791.681308
   },
   {
    "id": "u:7eb958ff228ce115",
@@ -6163,7 +6559,8 @@
    "summary": "Archive of Formal Proofs entry formalizing path lifting and homology of the circle and punctured plane in Isabelle/HOL.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20788.822261
   },
   {
    "id": "u:fd71a9d69b0ab322",
@@ -6182,7 +6579,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:1b599e79317e20ab",
-   "group": "u:fd71a9d69b0ab322"
+   "group": "u:fd71a9d69b0ab322",
+   "rank": 20791.681308
   },
   {
    "id": "arxiv:2611.27553",
@@ -6202,7 +6600,8 @@
    "summary": "Presents iBuchi, a compositional temporal specification language for reasoning about Interaction Trees in effectful programs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20788.629298
   },
   {
    "id": "arxiv:2611.27487",
@@ -6220,7 +6619,8 @@
    "summary": "Presents a Lean 4 formalisation of neural tangent kernel convergence theory for two-layer networks with an end-to-end machine-checked theorem.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20791.481157
   },
   {
    "id": "u:8676f7f6becc11a9",
@@ -6238,7 +6638,8 @@
    "summary": "Lean v4.37.0-rc1 cuts Mathlib build instructions by 23.6%, the largest drop since the December 2025 peak.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.935015
   },
   {
    "id": "u:456db17d91515c25",
@@ -6256,7 +6657,8 @@
    "summary": "Podcast episode discussing what mathematical proof can tell us about software and AI's role in formal code verification.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20783.83478
   },
   {
    "id": "arxiv:2611.26754",
@@ -6276,7 +6678,8 @@
    "summary": "Argues that LLM-driven science needs human re-checking and contrasts it with proof assistants like Lean 4 and Coq in mathematics.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20783.825764
   },
   {
    "id": "arxiv:2611.26507",
@@ -6294,7 +6697,8 @@
    "summary": "New proof that hereditary permutations of simply typed lambda-calculus isomorphisms are definable, staying within normal typed terms.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.841775
   },
   {
    "id": "u:c6031e195e7bf55c",
@@ -6312,7 +6716,8 @@
    "summary": "PhysLib, a community project digitalizing physics results into Lean 4.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.791531
   },
   {
    "id": "u:7e7ff93a0c8a5fcf",
@@ -6330,7 +6735,8 @@
    "summary": "Session 4 slides of a course on formalizing mathematics in Lean with AI, covering four areas and a own theorem.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.779749
   },
   {
    "id": "arxiv:2611.26221",
@@ -6351,7 +6757,8 @@
    "summary": "Proves and mechanizes in Lean 4 a data-flow summary approach for calls from programs to LLMs in LLM-integrated applications.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.720027
   },
   {
    "id": "u:d33c9070af27009e",
@@ -6369,7 +6776,8 @@
    "summary": "Security advisory for an XSS vulnerability in Verso's generated HTML, fixed in v4.36.0; not about formal methods.",
    "score": 2,
    "relevant": false,
-   "same_as": null
+   "same_as": null,
+   "rank": 20783.571377
   },
   {
    "id": "u:fc3fa5dac97aa48c",
@@ -6387,7 +6795,8 @@
    "summary": "Session 3 slides of a course on formalizing mathematics in Lean with AI, covering AI tools.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.661983
   },
   {
    "id": "u:0489b0a7435fbe6d",
@@ -6405,7 +6814,8 @@
    "summary": "Session slides from a course on formalizing mathematics in Lean with AI, covering paper-to-Lean translation.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.614147
   },
   {
    "id": "arxiv:2611.25599",
@@ -6427,7 +6837,8 @@
    "summary": "Introduces Tether, a verified stateful policy engine for system-level monitoring of AI agents' shell commands and side effects.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.376994
   },
   {
    "id": "u:4108899a165581dd",
@@ -6445,7 +6856,8 @@
    "summary": "Johan Commelin and Adam Topaz receive the inaugural AMS Milestone Prize for formalizing the Liquid Tensor Experiment in Lean.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.017643
   },
   {
    "id": "arxiv:2611.25174",
@@ -6463,7 +6875,8 @@
    "summary": "Presents a Rust semidefinite programming solver whose full correctness verification in Verus was generated by Claude.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.875382
   },
   {
    "id": "arxiv:2612.02476",
@@ -6487,7 +6900,8 @@
    "summary": "Interactive visual analytics framework for probabilistic model checking results of Population CTMCs, linking tool outputs to formal verification.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.967481
   },
   {
    "id": "arxiv:2611.24788",
@@ -6506,7 +6920,8 @@
    "summary": "Describes Isabelle Pool Server, a pooled HTTP verification service for warm Isabelle sessions supporting proof checking, branching and multi-agent proving.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20789.733183
   },
   {
    "id": "arxiv:2611.24649",
@@ -6526,7 +6941,8 @@
    "summary": "Presents Nyarlathotep, an asynchronous nondeterministic choreographic programming framework with labelled transition system semantics for distributed systems.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.756057
   },
   {
    "id": "u:bc0aec336467039e",
@@ -6544,7 +6960,8 @@
    "summary": "Release candidate 1 of Lean 4 v4.37.0, with a link to the release notes.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.670212
   },
   {
    "id": "arxiv:2611.24083",
@@ -6565,7 +6982,8 @@
    "summary": "Proposes verifiable symbolic policy adaptation for safe reinforcement learning, using formal verification to check policy safety constraints.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.477585
   },
   {
    "id": "u:6b47f3e610f3622c",
@@ -6581,7 +6999,8 @@
    "summary": "Formalization of lexicographic breadth-first search entered in the Archive of Formal Proofs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.094738
   },
   {
    "id": "u:2226859d230100de",
@@ -6600,7 +7019,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:d0f99c471d88ac28",
-   "group": "u:6657ef7daff028e4"
+   "group": "u:6657ef7daff028e4",
+   "rank": 20789.910059
   },
   {
    "id": "u:d0f99c471d88ac28",
@@ -6619,7 +7039,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:2226859d230100de",
-   "group": "u:6657ef7daff028e4"
+   "group": "u:6657ef7daff028e4",
+   "rank": 20789.910059
   },
   {
    "id": "u:586bb6a14034af20",
@@ -6637,7 +7058,8 @@
    "summary": "Announcement of the TLA+ 2026 Community Survey asking about TLA+ use.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20781.747685
   },
   {
    "id": "arxiv:2611.22613",
@@ -6657,7 +7079,8 @@
    "summary": "Adds a Python backend to the Isabelle/HOL code generator, extending verified implementations to Python for scientific computing and education.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20785.573881
   },
   {
    "id": "u:e9b2b2f349e2a752",
@@ -6675,7 +7098,8 @@
    "summary": "Rocq 9.2 and coq-lsp compiled to WebAssembly, running in the browser with 57 downloadable packages.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20788.445579
   },
   {
    "id": "arxiv:2611.22523",
@@ -6694,7 +7118,8 @@
    "summary": "Formalises Markov chains and reward models in Isabelle/HOL using a free monoid view for path abstraction and cumulative rewards.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20785.523152
   },
   {
    "id": "arxiv:2611.21826",
@@ -6714,7 +7139,8 @@
    "summary": "Argues category theory offers reusable programming language semantics and logical relations for proof assistants, a position on metatheory reuse.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20780.821181
   },
   {
    "id": "u:57a3597d55b9adc6",
@@ -6732,7 +7158,8 @@
    "summary": "Lean formalization of the minimal model program in dimension at most four.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.77934
   },
   {
    "id": "arxiv:2611.21421",
@@ -6756,7 +7183,8 @@
    "summary": "AuXSpec autoformalizes program specifications in Lean using executable postconditions as scalable feedback for training specification models.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20784.811393
   },
   {
    "id": "arxiv:2611.21299",
@@ -6790,7 +7218,8 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:898fcec95b056c4f",
-   "group": "arxiv:2611.21299"
+   "group": "arxiv:2611.21299",
+   "rank": 20789.92198
   },
   {
    "id": "u:385a630bf442ac11",
@@ -6808,7 +7237,8 @@
    "summary": "Blueprint and paper with Isabelle/HOL formal pieces for a robust offset result, with statement status tracking.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20784.759263
   },
   {
    "id": "u:6657ef7daff028e4",
@@ -6827,7 +7257,8 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:2226859d230100de",
-   "group": "u:6657ef7daff028e4"
+   "group": "u:6657ef7daff028e4",
+   "rank": 20789.910059
   },
   {
    "id": "arxiv:2611.21084",
@@ -6848,7 +7279,8 @@
    "summary": "CompCert4Lean ports CompCert's verified compiler core from Rocq to Lean in six weeks using parallel LLM agents, discharging all 4,908 proof obligations.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20787.564317
   },
   {
    "id": "arxiv:2611.21009",
@@ -6867,7 +7299,8 @@
    "summary": "Learns neural controllers and control Lyapunov functions with structural guarantees, using mixed-integer programming to formally verify stability conditions.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20784.617932
   },
   {
    "id": "arxiv:2611.20781",
@@ -6890,7 +7323,8 @@
    "summary": "ReachECO uses failed multi-step reachability analysis to synthesize constraints that repair learned controllers for safety.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20784.491751
   },
   {
    "id": "u:468a3240a3c2be4d",
@@ -6908,7 +7342,8 @@
    "summary": "Discussion of AI-generated simplified proofs compared with Rocq tactics like auto that generate proofs automatically.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20780.360463
   },
   {
    "id": "arxiv:2611.20671",
@@ -6931,7 +7366,8 @@
    "summary": "MASTA is a multi-agent system that turns natural-language protocol descriptions into complete Tamarin models for security protocol verification.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20784.409575
   },
   {
    "id": "arxiv:2611.20576",
@@ -6953,7 +7389,8 @@
    "summary": "Introduces view types for Rust to allow partial borrows, so methods can borrow only the fields they use, reducing borrow conflicts.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20784.34542
   },
   {
    "id": "u:0c2bca83aac92188",
@@ -6969,7 +7406,8 @@
    "summary": "Anthropic shortens its coordinated vulnerability disclosure window from 90 to 30 days for high and critical issues, and 45 days for others.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20784.094738
   },
   {
    "id": "u:3bb52d5ae84c9b58",
@@ -6987,7 +7425,8 @@
    "summary": "Brief post noting that the Coq proof assistant has been renamed to Rocq.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20779.954896
   },
   {
    "id": "u:5ad97a007096098b",
@@ -7005,7 +7444,8 @@
    "summary": "Programmer learning Agda syntax and tactics, comparing them with Idris.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20779.953634
   },
   {
    "id": "arxiv:2611.33193",
@@ -7028,7 +7468,8 @@
    "summary": "Formal foundations for open-source game theory, with a concrete proof system, a resolved open problem, and the framework mechanized in Lean.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.913623
   },
   {
    "id": "u:fd66bb890c55936e",
@@ -7046,7 +7487,8 @@
    "summary": "Post on an infidelity bound for phonon-memory processors with a paper and blueprint, which may include Isabelle formal content.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20779.763333
   },
   {
    "id": "arxiv:2611.19940",
@@ -7064,7 +7506,8 @@
    "summary": "Hypersequent calculus for cyclic involutive residuated lattices with a strong standard completeness proof for many-valued logic.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20779.468426
   },
   {
    "id": "arxiv:2611.23319",
@@ -7083,7 +7526,8 @@
    "summary": "Reuses a formal Lean 4 relativistic Vlasov-Maxwell library to produce proofs and numerical bounds certifying particle-in-cell plasma simulation references.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20786.339687
   },
   {
    "id": "arxiv:2611.19618",
@@ -7101,7 +7545,8 @@
    "summary": "qlin is a compiler for dynamic quantum circuits that reduces latency via rewrites, with the latency-preserving property proved in Lean 4.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20782.969691
   },
   {
    "id": "arxiv:2611.19569",
@@ -7120,7 +7565,8 @@
    "summary": "Fine-tunes small language models to synthesise loop invariants for program verification using failure-driven data from semantic mutations.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20782.886416
   },
   {
    "id": "arxiv:2611.19505",
@@ -7139,7 +7585,8 @@
    "summary": "Formalizes the denotational semantics of einsum-style tensor operations and mechanically verifies rewriting rules that improve tensor performance.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "rank": 20782.800513
   }
  ]
 }

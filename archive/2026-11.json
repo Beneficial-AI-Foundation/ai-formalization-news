@@ -368,7 +368,11 @@
    "summary": "A weekly reading roundup from a Mastodon post covering AI for math, formal verification, and proof assistants such as Lean and Isabelle.",
    "score": 2,
    "relevant": true,
-   "same_as": "u:5141771c6d92367d"
+   "same_as": "u:5141771c6d92367d",
+   "also_from": [
+    "mathstodon-formalverification",
+    "mathstodon-rocq"
+   ]
   },
   {
    "id": "arxiv:2611.40707",
@@ -452,7 +456,11 @@
    "summary": "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
    "score": 2,
    "relevant": true,
-   "same_as": "u:f5482e9c18f67da1"
+   "same_as": "u:f5482e9c18f67da1",
+   "also_from": [
+    "mathstodon-formalverification",
+    "mathstodon-rocq"
+   ]
   },
   {
    "id": "arxiv:2611.40606",
@@ -1115,7 +1123,11 @@
    "summary": "Andrea Vestrucci's work on machine-checked mechanizations of Gödel's incompleteness theorems in systems such as Nqthm, HOL Light, Rocq and Isabelle/HOL.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-isabelle",
+    "mathstodon-rocq"
+   ]
   },
   {
    "id": "u:98c3c19a86436942",
@@ -2680,7 +2692,10 @@
    "summary": "Richard MacManus argues that formal verification is an emerging way to fight low-quality AI-generated content, linking to a Latent Space essay.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-formalverification"
+   ]
   },
   {
    "id": "u:76af61a66b4b6ea1",

@@ -18,7 +18,10 @@
    "summary": "Mastodon post by Joseph Tooby-Smith presenting Physlib, a community-run library of formalized physics in Lean.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:5b494d42e35d478f",
@@ -54,7 +57,10 @@
    "summary": "Describes formalize-paper, an open-source tool for formalizing research papers in Lean that runs on an ordinary computer.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:f8def85e571c5533",
@@ -108,7 +114,11 @@
    "summary": "A GitHub project claims to encode a Riemann Hypothesis proof as TypeScript types, checked by a single tsc build; the text gives no verification details.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 82,
+    "hn_comments": 32
+   }
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647947555",
@@ -180,7 +190,11 @@
    "summary": "An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 470,
+    "hn_comments": 170
+   }
   },
   {
    "id": "arxiv:2612.10971",
@@ -289,7 +303,10 @@
    "summary": "Preprint by Miltiadis Karazoupis on the limits of machine-certified mathematics with AI, as a constructive adversarial experiment in Lean 4.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:c6fbfaed8c303fba",
@@ -307,7 +324,10 @@
    "summary": "Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:1c6ce5f083ab7dc7",
@@ -381,7 +401,10 @@
    "summary": "A weekly reading roundup from Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
    "score": 2,
    "relevant": true,
-   "same_as": "u:f5e860f3afe79973"
+   "same_as": "u:f5e860f3afe79973",
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:f5e860f3afe79973",
@@ -399,7 +422,10 @@
    "summary": "A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
    "score": 2,
    "relevant": true,
-   "same_as": "u:aa7efde343f9cad0"
+   "same_as": "u:aa7efde343f9cad0",
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:c23e5b105743bf0c",
@@ -417,7 +443,11 @@
    "summary": "Vitalik Buterin's blog post looks at AI-assisted mathematics through the sub-n-log-n multiplication algorithm, with a Hacker News discussion linked.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 255,
+    "hn_comments": 100
+   }
   },
   {
    "id": "arxiv:2612.10430",
@@ -472,7 +502,14 @@
    "summary": "Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News.",
    "score": 4,
    "relevant": true,
-   "same_as": "u:b8f3df7949fa0e86"
+   "same_as": "u:b8f3df7949fa0e86",
+   "engagement": {
+    "hn_points": 501,
+    "hn_comments": 363
+   },
+   "also_from": [
+    "hackernews-top"
+   ]
   },
   {
    "id": "u:68358e82c3f2a0cd",
@@ -670,7 +707,11 @@
    "summary": "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 977,
+    "hn_comments": 343
+   }
   },
   {
    "id": "arxiv:2612.09773",
@@ -1873,7 +1914,10 @@
    "summary": "Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code.",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:7f466de1efca1152",
@@ -1891,7 +1935,10 @@
    "summary": "A video playlist course teaching Lean 4 to developers and mathematicians.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:9079b75439c80691",
@@ -1909,7 +1956,10 @@
    "summary": "Joachim Breitner's blog post titled \"Riemann con leche\", tagged with Lean, ITP and AI for math topics.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:591848d5993c53b7",
@@ -1945,7 +1995,10 @@
    "summary": "Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:725c3385cd367f6a",
@@ -1963,7 +2016,10 @@
    "summary": "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "mathstodon-itp"
+   ]
   },
   {
    "id": "u:ae29117fc1dd82da",
