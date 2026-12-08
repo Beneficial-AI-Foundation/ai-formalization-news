@@ -3,12 +3,48 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-08T06:30:12Z</updated>
+ <updated>2026-12-08T08:24:59Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860</id>
+  <title>Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860" rel="alternate" />
+  <published>2026-12-08T08:17:44Z</published>
+  <updated>2026-12-08T08:17:44Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117749685036383475</id>
+  <title>formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer. ~ Runtian Zhou, Xichen Tang…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117749685036383475" rel="alternate" />
+  <published>2026-12-08T08:13:26Z</published>
+  <updated>2026-12-08T08:13:26Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Describes formalize-paper, an open-source tool for formalizing research papers in Lean that runs on an ordinary computer. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://fosstodon.org/@vpavlyshyn/117749578439001229</id>
+  <title>Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust…</title>
+  <link href="https://fosstodon.org/@vpavlyshyn/117749578439001229" rel="alternate" />
+  <published>2026-12-08T07:46:19Z</published>
+  <updated>2026-12-08T07:46:19Z</updated>
+  <author>
+   <name>@vpavlyshyn@fosstodon.org</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A book on checking agent-written Rust against a small Lean 4 specification using differential tests, certificates and proofs. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4-dns-compress/near/648018692</id>
   <title>lean4-dns-compress</title>
@@ -696,48 +732,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Joachim Breitner's blog post titled "Riemann con leche", tagged with Lean, ITP and AI for math topics. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05754</id>
-  <title>Inductive Definitions via Inference Rules in ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05754" rel="alternate" />
-  <published>2026-12-03T14:06:07Z</published>
-  <updated>2026-12-04T08:24:49Z</updated>
-  <author>
-   <name>Alessandro Coglio</name>
-  </author>
-  <author>
-   <name>Grant Jurgensen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics. (arXiv cs.LO, and 1 related item)</summary>
-  <content type="text">A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics. (arXiv cs.LO)
-
-Related items:
-- Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844</content>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464</id>
-  <title>A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464" rel="alternate" />
-  <published>2026-12-04T08:15:56Z</published>
-  <updated>2026-12-04T08:15:56Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117726812757283215</id>
-  <title>What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117726812757283215" rel="alternate" />
-  <published>2026-12-04T07:16:42Z</published>
-  <updated>2026-12-04T07:16:42Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

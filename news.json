@@ -1,7 +1,61 @@
 {
  "version": 1,
- "updated": "2026-12-08T06:30:12Z",
+ "updated": "2026-12-08T08:24:59Z",
  "items": [
+  {
+   "id": "u:5b494d42e35d478f",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-08T08:17:44Z",
+   "fetched": "2026-12-08T08:24:59Z",
+   "source_text": "Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf #RocqProver #ITP",
+   "summary": "A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:3a63ea61655465e3",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer. ~ Runtian Zhou, Xichen Tang…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117749685036383475",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-08T08:13:26Z",
+   "fetched": "2026-12-08T08:24:59Z",
+   "source_text": "formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer. ~ Runtian Zhou, Xichen Tang. https://hal.science/hal-05864536/document #LeanProver #LeanLang #ITP #Math",
+   "summary": "Describes formalize-paper, an open-source tool for formalizing research papers in Lean that runs on an ordinary computer.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:f8def85e571c5533",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust…",
+   "url": "https://fosstodon.org/@vpavlyshyn/117749578439001229",
+   "authors": [
+    "@vpavlyshyn@fosstodon.org"
+   ],
+   "published": "2026-12-08T07:46:19Z",
+   "fetched": "2026-12-08T08:24:59Z",
+   "source_text": "Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust is checked against it by differential tests, certificates and proofs, and every chapter ends with a trust ledger: checked, trusting, only hope. Lean is on it…",
+   "summary": "A book on checking agent-written Rust against a small Lean 4 specification using differential tests, certificates and proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/648018692",
    "type": "lean",
@@ -7084,63 +7138,6 @@
    "source_text": "A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables. (GitHub repository, created 14 Nov 2026).",
    "summary": "DeepMind GitHub library in Lean 4 for specifying and verifying quantum programs using quantum Hoare logic.",
    "score": 4,
-   "relevant": true,
-   "same_as": null
-  },
-  {
-   "id": "u:e4c2ea4b611338c3",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/CFSG-applications: Published theorems from outside the classification of finite simple groups, formalized in Lean 4 on the CFSG corpus",
-   "url": "https://github.com/AxiomMath/CFSG-applications",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-13T18:23:14Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Published theorems from outside the classification of finite simple groups, formalized in Lean 4 on the CFSG corpus (GitHub repository, created 13 Nov 2026).",
-   "summary": "Lean 4 formalization of published theorems from outside the classification of finite simple groups, built on the CFSG corpus.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null
-  },
-  {
-   "id": "arxiv:2611.18369",
-   "type": "paper",
-   "source": "arXiv cs.DS",
-   "source_id": "arxiv-api",
-   "title": "How rigid is maximum cardinality search? Stability and locality of MCS orderings under edge updates, verified in Lean",
-   "url": "https://arxiv.org/abs/2611.18369",
-   "authors": [
-    "Md Thoriqul Islam Thonmay",
-    "Gregory Morse"
-   ],
-   "published": "2026-11-13T16:15:18Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "For which sets F of edge modifications do a graph G and the modified graph share a maximum cardinality search (MCS) ordering? We prove that they do whenever, along every proper common MCS prefix, each unchosen vertex's neighbour count in the second graph exceeds its count in the first by zero or one. In particular, inserting or deleting any matching, or flipping a single edge, preserves a common ordering, and under the same hypothesis every common MCS prefix extends to a full common ordering without backtracking. Neither part of the hypothesis can simply be dropped: inserting a triangle, a…",
-   "summary": "Proves maximum cardinality search orderings are preserved under certain edge updates, with the results verified in Lean.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null
-  },
-  {
-   "id": "arxiv:2611.18220",
-   "type": "paper",
-   "source": "arXiv eess.SY",
-   "source_id": "arxiv-api",
-   "title": "From Pen-and-Paper to Machine-Checked Proofs: Lean for System Identification",
-   "url": "https://arxiv.org/abs/2611.18220",
-   "authors": [
-    "Manas Mejari",
-    "Dario Piga",
-    "Marco Forgione"
-   ],
-   "published": "2026-11-13T14:24:26Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Mathematical proofs in scientific papers are often long and intricate, relying on chains of references to earlier results. This makes it difficult for readers and reviewers to verify each and every step. Interactive theorem proving offers a complement: the theorem and its proof are written as code, and every inference is checked by a small, trusted piece of software called the kernel. This paper serves as an introduction to the Lean 4 proof assistant for a system identification and control audience, assuming no prior exposure to formal methods. We first show how a Lean proof is read using…",
-   "summary": "Introduces the Lean 4 proof assistant to a system identification and control audience, showing how Lean proofs are read and checked by the kernel.",
-   "score": 3,
    "relevant": true,
    "same_as": null
   }

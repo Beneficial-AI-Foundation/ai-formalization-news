@@ -14,6 +14,42 @@
  ],
  "rows": [
   [
+   "u:5b494d42e35d478f",
+   "social",
+   "#itp on Mathstodon",
+   "Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860",
+   "2026-12-08T08:17:44Z",
+   "A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:3a63ea61655465e3",
+   "social",
+   "#leanprover on Mathstodon",
+   "formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer. ~ Runtian Zhou, Xichen Tang…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117749685036383475",
+   "2026-12-08T08:13:26Z",
+   "Describes formalize-paper, an open-source tool for formalizing research papers in Lean that runs on an ordinary computer.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:f8def85e571c5533",
+   "social",
+   "#formalverification on Mathstodon",
+   "Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust…",
+   "https://fosstodon.org/@vpavlyshyn/117749578439001229",
+   "2026-12-08T07:46:19Z",
+   "A book on checking agent-written Rust against a small Lean 4 specification using differential tests, certificates and proofs.",
+   "@vpavlyshyn@fosstodon.org",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/648018692",
    "lean",
    "Lean Zulip announcements",

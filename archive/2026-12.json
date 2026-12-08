@@ -3,6 +3,60 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:5b494d42e35d478f",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-08T08:17:44Z",
+   "fetched": "2026-12-08T08:24:59Z",
+   "source_text": "Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf #RocqProver #ITP",
+   "summary": "A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:3a63ea61655465e3",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer. ~ Runtian Zhou, Xichen Tang…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117749685036383475",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-08T08:13:26Z",
+   "fetched": "2026-12-08T08:24:59Z",
+   "source_text": "formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer. ~ Runtian Zhou, Xichen Tang. https://hal.science/hal-05864536/document #LeanProver #LeanLang #ITP #Math",
+   "summary": "Describes formalize-paper, an open-source tool for formalizing research papers in Lean that runs on an ordinary computer.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:f8def85e571c5533",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust…",
+   "url": "https://fosstodon.org/@vpavlyshyn/117749578439001229",
+   "authors": [
+    "@vpavlyshyn@fosstodon.org"
+   ],
+   "published": "2026-12-08T07:46:19Z",
+   "fetched": "2026-12-08T08:24:59Z",
+   "source_text": "Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust is checked against it by differential tests, certificates and proofs, and every chapter ends with a trust ledger: checked, trusting, only hope. Lean is on it…",
+   "summary": "A book on checking agent-written Rust against a small Lean 4 specification using differential tests, certificates and proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/648018692",
    "type": "lean",
    "source": "Lean Zulip announcements",
