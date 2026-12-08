@@ -20,7 +20,8 @@
    "source_text": "The kernel of the Lean proof assistant checks that a proof establishes its statement. Whether the statement says what was intended is left to human reviewers. This is the old problem of validating a specification, and it grows more pressing as language models write formal statements in bulk and agents edit formal developments continuously. We present ProofPatch, a tool that helps reviewers judge Lean statements and keeps their judgments valid while the development changes. A reviewer can ask the kernel targeted questions about a statement, such as whether a hypothesis is needed or whether a…",
    "summary": "ProofPatch helps reviewers judge Lean statements and keeps their judgments valid as formalizations change, using targeted kernel questions.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2611.00340",
@@ -40,7 +41,8 @@
    "source_text": "Agentic systems translate natural-language requests into executable artifacts while managing ambiguity and inference cost. We evaluate seven autoformalization workflows on SQL and first-order logic benchmarks for ambiguous inputs. Across five SQL workflows, the raw model leads with F1 of 53.35% on AMBROSIA and 60.85% on AmbiQT. On AmP, DRIFT gains 15.98 F1 points over the raw model at 2.03 times its token cost, whereas LoC uses 18.65 times the raw model's tokens with lower F1. Within AutoCedar, structured interpretation lowers F1 by 6.44-6.95 points and raises AMBROSIA token use 2.2-fold…",
    "summary": "Evaluates autoformalization workflows translating ambiguous natural language into SQL and first-order logic, comparing F1 and token cost.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:95f5b8b4456c962d",
@@ -78,7 +80,8 @@
    "source_text": "Concurrent software underpins critical infrastructure, including operating systems and databases, yet thread interactions can have bugs that bypass conventional testing. Verus extends Rust with formal verification capabilities, enabling developers to specify, implement and prove the correctness of concurrent code in the same language. Although coding agents have been explored for automated proof construction, existing Verus benchmarks offer limited coverage of concurrency-specific examples that connect atomic operations to abstract protocols. To address this gap, we introduce VerusWeave, the…",
    "summary": "VerusWeave is a benchmark for proof repair in concurrent Verus programs, targeting coding agents on atomic operations and abstract protocols.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2611.00269",
@@ -98,7 +101,8 @@
    "source_text": "Automated theorem generation (ATG) seeks to construct new theorems rather than merely prove given conjectures. Existing approaches typically generate candidate statements that require subsequent proof or formal verification. We propose a constructive framework for ATG in first-order logic based on triangular standard contradictions. The method constructs minimally unsatisfiable clause sets from selected first-order literals, then forms theorems by retaining some clauses as premises and taking the negation of one clause, or a conjunction of clauses, as the conclusion. Minimal unsatisfiability…",
    "summary": "Constructive framework for automated theorem generation in first-order logic from minimally unsatisfiable clause sets.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2611.00176",
@@ -115,7 +119,8 @@
    "source_text": "A grounded arithmetic counts a sentence true only when a terminating process establishes it; a sentence no such process settles has no value. Such a logic can state that an event happens, but not that it never happens under unbounded choice. This paper extends such a logic so that it can. The base is Reflective Grounded Arithmetic (RGA) with Inductive Grounded Arithmetic (IGA)'s least-fixed-point reading and ground induction. It adds a separate greatest-fixed-point former $ν$ with Park's coinduction rule, proves that one former cannot carry both ground induction and coinduction, and adds a…",
    "summary": "Extends Reflective Grounded Arithmetic with a greatest-fixed-point coinduction former and proves a limitation on combining it with ground induction.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.41536",
@@ -136,7 +141,8 @@
    "source_text": "LLM-based theorem proving in Lean 4 has advanced rapidly, but provers are difficult to leverage newly contributed lemmas, because retrieval skews toward popular foundational lemmas, leaving the right premises buried among hundreds of thousands of candidates. Existing neural selectors rank candidates by semantic similarity, with three intrinsic limitations: frequency-skewed retrieval, isolated pairwise ranking, and degradation on out-of-distribution queries such as competition problems and informal language. Given that mathematics is structured by dependencies rather than similarities, we…",
    "summary": "DAPS is a dependency-aware premise selection method for LLM theorem proving in Lean 4, addressing retrieval skew toward popular lemmas.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.41202",
@@ -155,7 +161,8 @@
    "source_text": "Today, semantic models of languages with concurrency and higher-order state are constructed using step-indexed predicates over resources and higher-order ghost state. There are two main lines of work for constructing such models. On the one hand, Iris provides these in full generality, at the cost of a large body of mechanised domain theory that is difficult to learn and port to new proof assistants. On the other hand, Indirection Theory is much simpler through the use of ordinary dependent types, but its foundation in separation algebra limits the expressiveness of its resource model…",
    "summary": "Proposes lightweight higher-order ghost state for semantic models using Indirection Theory with ordinary dependent types, as an alternative to Iris.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:9907ee82031e32b0",
@@ -172,7 +179,8 @@
    "source_text": "Freek Wiedijk has for many years maintained [a list of 100 significant theorems in mathematics](https://www.cs.ru.nl/F.Wiedijk/100/index.html), and kept track of which interactive theorem proving languages have checked proofs of these theorems. He's recently had a chance to update the list, and now records that all 100 theorems have been proved in Lean. ... and I'm very pleased that the 100th theorem completed in Lean was [a formulation of Green's theorem](https://taucetiproject.org/docs/TauCeti/Analysis/Green/IndexOne.html#TauCeti.Green.green_ac_index_one), which landed in [Tau…",
    "summary": "Freek Wiedijk's list of 100 significant theorems is now fully checked in Lean, with the 100th completed being Green's theorem.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:1f14d58ee86cfc79",
@@ -187,7 +195,8 @@
    "source_text": "Finite-Dimensional Algebras and Scalar Towers in the AFP",
    "summary": "Archive of Formal Proofs entry on finite-dimensional algebras and scalar towers.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:1b2aa0c97e1dbc92",
@@ -204,7 +213,8 @@
    "source_text": "Align CM Hodge comparator declarations with the Lean solution",
    "summary": "Commit aligning CM Hodge comparator declarations with the Lean solution.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.40503",
@@ -224,7 +234,8 @@
    "source_text": "AI has made remarkable progress in mathematics, solving challenging problems with machine-checkable proofs in Lean, yet typically relying on predefined mathematical definitions and formal specifications. This raises a natural question: can it reason rigorously about an unknown world? We introduce the Algebraic World Model (AWM), a framework that turns interaction with unfamiliar environments into explicit mathematical models supporting formal reasoning. AWM explores the environment and develops executable Python hypotheses, continually testing and revising them against observations. It then…",
    "summary": "Algebraic World Model turns interaction with unknown environments into executable Python hypotheses for formal reasoning, mentioning Lean only as background.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.40310",
@@ -242,7 +253,8 @@
    "source_text": "We present Vampire-Hammer, a hammer for the Lean interactive theorem prover that discharges goals using the Vampire automated theorem prover and reconstructs proofs checked by the Lean kernel. Vampire-Hammer uses the Lean-auto framework to process goals and premises before dispatching them to Vampire for proof search. Doing so, we rely on standard TPTP problem formats and annotated TSTP proofs that support proof reconstruction. With a 10-second budget on 196,083 eligible Mathlib theorems, Vampire-Hammer solves 21,158 problems not solved by other evaluated tools within the same budget.",
    "summary": "Vampire-Hammer is a hammer for Lean that sends goals to the Vampire prover and reconstructs proofs checked by the Lean kernel, solving 21,158 extra Mathlib…",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.39536",
@@ -260,7 +272,8 @@
    "source_text": "Monotonic semantic path orders (MSPOs) are powerful reduction orders, but their effective use in theorem proving and termination analysis raises three issues: efficient comparison of terms, ground totality, and a reduction-pair formulation. Inspired by weighted path orders (WPOs), we introduce generalized weighted path orders (GWPOs) which encompass both WPOs and MSPOs. GWPOs and MSPOs coincide as classes of reduction orders, thereby yielding efficient and ground-total subclasses of MSPOs. We further formulate the reduction-pair version of the GWPO for the dependency pair method, from which…",
    "summary": "Introduces generalized weighted path orders that coincide with monotonic semantic path orders, giving efficient ground-total reduction orders for theorem…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.39354",
@@ -277,7 +290,8 @@
    "source_text": "We examine whether the integers admit a topology whose connected subsets are precisely the sets of consecutive integers. The main result gives a construction for every integer lattice {\\mathbb{Z}}^{n}, n>0; the answer for Z is then obtained as a corollary. We prove that the neighborhoods determined by the parity of the sum of the coordinates form a basis and that topological connectedness agrees exactly with accessibility by finite paths of unit lattice steps. We also present a deductive audit and the correspondence between this argument and a verification in Lean 4 and Mathlib, including…",
    "summary": "Constructs a topology on Z^n whose connected subsets are consecutive-integer sets, with the argument audited against a Lean 4 and Mathlib verification.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:c9c88a36243c11f2",
@@ -292,7 +306,8 @@
    "source_text": "The Isoperimetric Inequality for Rectifiable Simple Closed Curves in the AFP",
    "summary": "Archive of Formal Proofs entry on the isoperimetric inequality for rectifiable simple closed curves.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:a61c6a480c5fc6ba",
@@ -307,7 +322,8 @@
    "source_text": "Type safety for Isabelle/Solidity in the AFP",
    "summary": "Archive of Formal Proofs entry on type safety for Isabelle/Solidity.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.38687",
@@ -330,7 +346,8 @@
    "source_text": "Language models are increasingly being deployed in regulated settings, where a model must apply given rules to the facts of a situation to determine a verdict. Benchmarking this capability, known as deontic reasoning, remains a costly and manual process, with existing datasets largely hand-crafted. In this paper, we present DeoGen, a scalable, automatic, and parametrizable benchmark generator for deontic reasoning. By autoformalizing policy rules to first-order logic, we can construct decision trees that capture possible outcome trajectories. Each path down a tree becomes a benchmark entry…",
    "summary": "Automatically generates deontic reasoning benchmarks by autoformalizing policy rules into first-order logic.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:40a7bdb3b59075e5",
@@ -347,7 +364,8 @@
    "source_text": "Thanks to Yaroslav Kharkov for the benchmarking at https://www.legendre-leaderboard.com/ Lean Finder v2 is now online, outperforming other Mathlib search engines by a large margin: Web Service: https://leanfinder.github.io/ Paper: [arxiv#2610.30843](https://arxiv.org/abs/2610.30843) Two core features: 1. Lean Finder v2 is highly robust to ambiguous math queries. We can disambiguate queries even when they contain just one or two vague tokens. 2. We are the first search engine to support the great [TauCeti project](https://github.com/TauCetiProject/TauCeti) led by Kim Morrison. Lean Finder…",
    "summary": "Lean Finder v2 Mathlib search engine released with TauCeti support, with an accompanying arXiv paper.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:3bc5130d598bc7c1",
@@ -364,7 +382,8 @@
    "source_text": "Modular tensor categories in Lean 4 (GitHub repository, created 28 Oct 2026).",
    "summary": "Lean 4 library formalizing modular tensor categories.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.38616",
@@ -381,7 +400,8 @@
    "source_text": "Order maintenance asks for a data structure that keeps a sequence of elements under insertions and deletions and tells which of two elements comes first. We give an algorithm, assembled from published components, that performs each operation in worst-case constant time, and verify it in Lean 4. The algorithm is a program for a random-access machine deeply embedded in Lean, whose interpreter counts every instruction. We prove that the program answers every query as a simple reference specification does, that each operation takes at most a fixed number of steps, independent of the number of…",
    "summary": "Presents an order maintenance algorithm with worst-case constant-time operations, verified in Lean 4 on a deeply embedded random-access machine model.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:51293388c5d6f617",
@@ -396,7 +416,8 @@
    "source_text": "The Abel-Ruffini theorem and the unsolvability of the quintic in the AFP",
    "summary": "Archive of Formal Proofs entry on the Abel-Ruffini theorem and the unsolvability of the quintic.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:1a8dd355632befa1",
@@ -413,7 +434,8 @@
    "source_text": "This is release candidate 2 for the v4.36.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.36.0/) for more information.",
    "summary": "Release candidate 2 of Lean 4 v4.36.0, with a link to the release notes.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:2fe0a337539450f5",
@@ -430,7 +452,8 @@
    "source_text": "Software Verification in Lean on November 7 has reached in-person capacity! If you're interested in attending live, please join the waitlist: A livestream link will be shared with all waitlisted registrants a few days before the event. [contains quote post or other embedded content]",
    "summary": "Software Verification in Lean on November 7 has reached in-person capacity and is taking a waitlist.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.37739",
@@ -485,7 +508,8 @@
    "source_text": "Diaconescu's theorem derives excluded middle from the axiom of choice, using propositional extensionality. We show that in dependent type theory without propositional extensionality, global choice alone does not imply excluded middle. We consider extensional Martin-Löf type theory with an impredicative universe of propositions included in the universe of types, extended with a global choice operator. We construct a consistent model of this type theory and show that the model refutes excluded middle and propositional extensionality. The model is built from staged sets, sets whose elements…",
    "summary": "Shows in dependent type theory that global choice without propositional extensionality does not imply excluded middle, via a consistent model.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:b1cc44b2ee28b986",
@@ -502,7 +526,8 @@
    "source_text": "FRIDA @ POPL 2027 - 13th Workshop on Formal Reasoning in Distributed Algorithms Monday 11 January 2027, Mexico City Submission deadline: Friday 6 November 2026 (AoE) popl27.sigplan.org FRIDA 2027 - (Workshop on Formal Reasoning in Distributed Algorithms) - POPL... FRIDA 2027, the 13th Workshop on Formal Reasoning in Distributed Algorithms, is a one-day workshop held on Monday 11 January 2027. The call for talks is open: submit a short abstract and a PDF of at most 2 pages at https://frida2027.hotcrp.com/ by... Dear colleagues, FRIDA brings together researchers in distributed algorithms…",
    "summary": "Call for talks at FRIDA 2027, the workshop on formal reasoning in distributed algorithms at POPL, January 2027.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:bb9c52d036502ca1",
@@ -540,7 +565,8 @@
    "source_text": "Program specifications in separation logic describe ownership of resources and serve as logical interfaces for local reasoning. Compiler correctness, expressed as semantics preservation, does not by itself supply such an interface for compiled code, because it does not explicitly relate source and target resources and assertions. We investigate WP-preserving compilation: when a compiler translates a source program, the weakest preconditions that the program satisfies in a separation logic carry over to the compiled program. Our proof technique consists of a resource-aware simulation over…",
    "summary": "Studies compilation that preserves separation logic weakest preconditions from source to compiled programs, using a resource-aware simulation proof technique.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:8f9efac550fde9af",
@@ -557,7 +583,8 @@
    "source_text": "A Lean formalization of the Classification of Finite Simple Groups (GitHub repository, created 27 Oct 2026).",
    "summary": "A Lean formalization of the Classification of Finite Simple Groups.",
    "score": 5,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.37107",
@@ -596,7 +623,8 @@
    "source_text": "First-class environments expose runtime environments as ordinary values and support a substitution-free, environment-based operational semantics. They also support applications such as first-class modules, dynamic composition of environment fragments, and sandboxing via local environments. Existing environment-based calculi, however, are mostly studied in a simply typed setting and stop short of System F and polymorphism. We present $F_E$, a polymorphic calculus with first-class environments that conservatively extends System F with a small-step environment semantics. $F_E$ eliminates all…",
    "summary": "Presents F_E, a polymorphic System F extension with first-class environments and a small-step environment semantics.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:e3f6455a0f2c3881",
@@ -613,7 +641,8 @@
    "source_text": "Hello. In lights of the recent announcement by Open AI, I would like to share the project I had been working the past few months. I have formalized the coercivity lemma of Balaban´s 3D UV renormalization group. It is a crucial building block of any would-be proof of 3D Yang Mills that goes through his work. On his papers, Balaban supplies the proof for flat fields (U=1), while deferring the proof for general U as something that \"Follows from the methods in Sect. B\", this project finishes that proof, providing a functional version of the lemma depicted in p.428 of \"Propagators for lattice…",
    "summary": "Formalization in Lean of the coercivity lemma from Balaban's 3D UV renormalization group, a step toward 3D Yang-Mills.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.36669",
@@ -634,7 +663,8 @@
    "source_text": "Maintaining formal proofs in response to breaking changes in their dependencies is a major challenge of proof engineering. Proof repair is a kind of proof automation that lessens the burden of this challenge by automatically adapting proofs in response to those changes. While proof repair is well understood through an algorithmic lens, it has, until now, been poorly understood through a theoretical lens. We address this gap by giving the first foundational treatment of proof repair, focusing in particular on type-theoretic proof repair in response to changes in datatypes. Our key insight is…",
    "summary": "Gives a first foundational treatment of type-theoretic proof repair for changes in datatypes, using (co)algebra equivalences.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:a8f7a54fc3e7e452",
@@ -651,7 +681,8 @@
    "source_text": "Add eth: paper and Lean 4 formalization of \"A 2^o(n) Time Algorithm for 3-SAT\" (#31) Adds eth/, a self-contained Lake project (Lean v4.33.1, Mathlib v4.33.1), with the paper as eth/paper.pdf. MainResults.lean states two propositions on Mathlib's Turing machines: that the Exponential Time Hypothesis is false, and the paper's main theorem, that one deterministic machine counts, for every k, the satisfying assignments of k-CNF formulas within the stated time bound. Solution.lean proves both from the files under proof/, and comparator.json names them for Comparator. The only two sorry are in…",
    "summary": "Anthropic repository adding a paper and Lean 4 formalization of a 2^o(n) time algorithm for 3-SAT, with Comparator config.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.36534",
@@ -686,7 +717,8 @@
    "source_text": "We present Alaska's ranked-choice elections as a case study in Formally Verified Democracy, a program to establish election results through formally checked proofs. We formalize an interpretation of Alaska's tabulation rules in Lean, verify its implementation, and prove election-specific results. Across 115 ranked-choice contests in Alaska since 2022, we identify 75 ballot records across 10 contests that were counted differently from this interpretation by a program reproducing the published results, without changing any winners. We trace these differences to overvotes and duplicate rankings…",
    "summary": "Formalizes Alaska's ranked-choice tabulation rules in Lean and verifies the implementation, finding 75 ballot records across 10 contests counted differently.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:39cd992d3362e240",
@@ -701,7 +733,8 @@
    "source_text": "Path Lifting and Homology of the Circle and Punctured Plane in the AFP",
    "summary": "Archive of Formal Proofs entry on path lifting and homology of the circle and punctured plane.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:1d8ce2c9ec3e5bcd",
@@ -718,7 +751,8 @@
    "source_text": "Software Verification in Lean comes to Stanford University on November 7, co-organized by the Beneficial AI Foundation and the Lean FRO. Talks will cover Rust verification with the Aeneas framework, low-level software verification, and formally verified OS kernels. Speakers include Max Tegmark…",
    "summary": "Software Verification in Lean event at Stanford on November 7, with talks on Rust verification and verified OS kernels.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:843c731b7747185b"
   },
   {
    "id": "u:843c731b7747185b",
@@ -735,7 +769,8 @@
    "source_text": "Software Verification in Lean (SVIL) comes to Stanford University on Saturday, November 7, co-organized by the Beneficial AI Foundation and the Lean FRO. Program and registration: beneficial-ai-foundation.github.io/SVIL2026_Fall/ https://beneficial-ai-foundation.github.io/SVIL2026_Fall/",
    "summary": "Software Verification in Lean (SVIL) at Stanford on November 7, co-organized by Beneficial AI Foundation and Lean FRO.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:1d8ce2c9ec3e5bcd"
   },
   {
    "id": "arxiv:2610.36343",
@@ -753,7 +788,8 @@
    "source_text": "The genetic code exhibits redundancy, meaning that multiple distinct nucleotide sequences can encode the same amino acid sequence, a property mathematically characterized as non-injectivity. While this phenomenon is well studied in molecular biology, its rigorous verification within a computational framework remains limited. In this work, we present a machine-verified model of the central dogma of molecular biology using the Lean 4 interactive theorem prover. We formalize nucleic acid bases and amino acids as inductive types and define transcription and translation as functions mapping DNA…",
    "summary": "Presents a machine-verified model of the central dogma in Lean 4, formalizing bases, amino acids, transcription and translation to check genetic code…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:33a98e206eee67d7",
@@ -770,7 +806,8 @@
    "source_text": "Update math/cs papers, formalizations, and verification data",
    "summary": "Commit updating math and cs papers, formalizations and verification data.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.36196",
@@ -788,7 +825,8 @@
    "source_text": "We present count-catcher, a tool that turns a CPOG certificate of a count by the exact model counter d4 into a Lean theorem that a CNF formula defined in Lean has exactly N models over V variables. With an encoding lemma, this theorem becomes a theorem about the number of combinatorial objects. A CPOG certificate consists of a Boolean circuit equivalent to the formula and a proof of equivalence. count-catcher checks in Lean that the formula implies the circuit (forward check) and the circuit implies the formula (reverse check). For the forward check, lrat-catcher streams a refutation through…",
    "summary": "count-catcher turns CPOG certificates of d4 model counts into Lean theorems stating a CNF formula has exactly N models, with forward and reverse checks.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.36105",
@@ -827,7 +865,8 @@
    "source_text": "Verifying Signal's security at the machine-code level (GitHub repository, created 26 Oct 2026).",
    "summary": "DeepMind repository verifying Signal's security at the machine-code level.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.35596",
@@ -845,7 +884,8 @@
    "source_text": "Papers in statistical theory rest on long proofs that few readers check line by line. We present KAPPA (Kit of Agents for Proof-checking Papers with a proof Assistant), open-source software that organizes language model agents, run by Claude Code, to translate the proofs of a LaTeX paper into the proof assistant Lean 4 with its library Mathlib and check them there, result by result. Each numbered result receives one of four verdicts: verified unconditionally; verified conditionally, with every cited or unproved input stated as a named hypothesis; issue recorded, with its place in the paper…",
    "summary": "KAPPA is open-source software that uses language model agents to translate statistics paper proofs into Lean 4 with Mathlib and check them result by result.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:c0045f3b65218ae3",
@@ -862,7 +902,8 @@
    "source_text": "Both families are proved for every n and checked in Isabelle/HOL; the two smallest pairs are also checked in Lean 4. Note (English and Spanish), with the programs of the search: https://doi.org/10.5281/zenodo.23656979 Blueprint, with every statement and its dependencies, the formal proofs opening…",
    "summary": "Two families of results proved for every n in Isabelle/HOL, with the smallest pairs also checked in Lean 4, plus a blueprint.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.34723",
@@ -881,7 +922,8 @@
    "source_text": "Verifying quantum programs today requires specialized proof systems built on interactive theorem provers such as Rocq, Lean, Isabelle, or Why3, and even modest quantum algorithms cost substantial human effort to verify. Because quantum programs cannot be effectively checked by runtime testing, formal verification is the only viable path to correctness, making the cost of these bespoke systems the chief barrier to scalable quantum software assurance. We show that verifying a quantum program should be no harder than verifying a classical array program, a paradigm commonly used in parallel…",
    "summary": "Proposes verifying quantum programs with Hoare-style array program reasoning instead of bespoke proof systems built on Rocq, Lean, Isabelle or Why3.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:c43bf589360c3c1a",
@@ -896,7 +938,8 @@
    "source_text": "In our Renaissance Philanthropy-funded project Copilots for Isabelle, we develop methods and tools that allow AI agents to conveniently interface with Isabelle. One major outcome of the project so far is Kevin Kappelmann’s PIDE MCP component1, which presents AI agents with a live view of Isabelle much like we human users have it through Isabelle/jEdit. I am trying to keep Claude entertained through ((semi-)auto-)formalization case studies using this tool; this was also the goal for my summer vacation (with a week of FLoC in the middle) where I was looking for a larger project on which Claude…",
    "summary": "Traytel on using Claude with Isabelle through a PIDE MCP component for (semi-)automatic formalization case studies.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:6c31240bd09b10ee",
@@ -911,7 +954,8 @@
    "source_text": "The Irrationality of ζ(5) in the AFP",
    "summary": "Archive of Formal Proofs entry on the irrationality of zeta(5).",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.34548",
@@ -928,7 +972,8 @@
    "source_text": "What does a recursive definition mean in a grounded logic, where a sentence is true only if a terminating process makes it so? This paper takes Kripke's answer for truth, the least fixed point, as a rule. Reflective Grounded Arithmetic (RGA) writes any recursive definition as one self-referential term; Inductive Grounded Arithmetic (IGA) adds the elimination rule for every positive one, making each an inductive definition. IGA is omega-sound and proof-grounded: sound and complete for a semantics whose certificates are its own proofs. IGA proves Goodstein's theorem, the Kirby-Paris hydra game…",
    "summary": "Extends Inductive Grounded Arithmetic with inductive definitions, proving Goodstein's theorem and the Kirby-Paris hydra game in a grounded logic.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.34490",
@@ -948,7 +993,8 @@
    "source_text": "In formal systems such as Lean 4, efficiently finding answers to mathematical problems and generating verifiable proofs is an important task in automated mathematical reasoning. In the traditional way where an upstream solver provides multiple candidate answers, the common workflow requires searching for proofs for each candidate separately, incurring redundant computational cost. To this end, we propose a joint proof framework that integrates candidate answer selection, answer supplementation, and formal proof generation into a unified reasoning process. At its core is a trained prover that…",
    "summary": "A joint proof framework that selects candidate answers, supplements answers and generates formal Lean 4 proofs in one reasoning process.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:ffcb3fc1a985ade9",
@@ -965,7 +1011,8 @@
    "source_text": "Hello, I recently put together a small project called *lean-qverify*, which grew out of my interest in applying formal methods to verify quantum circuits. I have implemented some initial examples in Lean 4, including Bell and GHZ circuits. I have also created a short workbook documenting these experiments. Here is the [repo](https://github.com/akkeshavan/lean-qverify) Here is the [book](https://github.com/akkeshavan/lean-qverify/blob/main/book/book.pdf) The basic idea is to write a quantum circuit in Qiskit, export it to OpenQASM 3, and have Lean's proof kernel verify it satisfies a formal…",
    "summary": "lean-qverify bridges Qiskit and Lean 4 by checking exported OpenQASM 3 quantum circuits such as Bell and GHZ with proofs.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.34264",
@@ -982,7 +1029,8 @@
    "source_text": "We present Unit, a type checker for dependent type theory with a module system in the tradition of Automath and a uniform treatment of definitions. There is no unification, no instance search, no tactics and no unfolding heuristic, so the work of checking can be observed and compared with the informal proof. With Unit we have checked a model of univalent type theory, synthetic algebraic geometry, and synthetic Stone duality with its cohomology, and results in commutative algebra, like finite free resolutions and Zariski Main Theorem. These developments show that a small, uniform system…",
    "summary": "Unit is a type checker for dependent type theory with a module system, used to check developments including univalent type theory models and results in…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.35962",
@@ -1003,7 +1051,8 @@
    "source_text": "While progress in informal mathematics has come largely from scaling the chain-of-thought and agentic reasoning of frontier language models, formal theorem proving has increasingly relied on human-designed workflows around these models, such as planning, decomposition, and orchestrating specialized provers. This raises a bitter-lesson question: can a simple agentic loop that scales test-time compute match these workflows? The answer matters as formal verification must scale to keep up with frontier models producing research mathematics, yet new workflows rarely settle it, as their gains are…",
    "summary": "Tests whether a simple agentic loop scaling test-time compute can match human-designed workflows for automated theorem proving in formal verification.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:76889b5641555263",
@@ -1020,7 +1069,8 @@
    "source_text": "@modul_ds @mergesort @nesevis #Kani, a model checker for #Rust, has an experimental feature for coverage - it reports how much code you've covered with your spec and if there are any gaps: https://model-checking.github.io/kani/reference/experimental/coverage.html If a spec fails, it can also…",
    "summary": "Post on Kani, a Rust model checker, and its experimental coverage feature for reporting spec gaps.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2610.33860",
@@ -1041,7 +1091,8 @@
    "source_text": "Numina Fuse is an agent-native application for formalizing mathematics in Lean 4. Since Lean can compile while not representing its intended informal meaning, and agents now write Lean faster than people can read it, we built Fuse around human supervision of agent work. A user works with an AI orchestrator on a Lean project and supervises it through views of the blueprint, the dependency graph, and the Lean code, while the backend keeps the project's derived state and runs agents for hours without the user present. We describe the development of Fuse throughout 2026, as it moved from a…",
    "summary": "Numina Fuse is an agent-based application for autoformalizing mathematics in Lean 4, with human supervision of agent work through blueprint and dependency…",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:23c121e454afa508",

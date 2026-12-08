@@ -961,7 +961,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2026, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:fc7fbc2ef1bedc91",
@@ -978,7 +979,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2014, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:e980708edeb4b818",
@@ -995,7 +997,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2013, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:e879ee46e15c8be1",
@@ -1012,7 +1015,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1500s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:e5192aa5919a2a42",
@@ -1029,7 +1033,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-pre1500, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:d0cde1ae3ace6558",
@@ -1046,7 +1051,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2008, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:c211eb2a485d3f22",
@@ -1063,7 +1069,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1970s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:bf2ae805ecdcfc91",
@@ -1080,7 +1087,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2017, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:b45aace88d2c0ee1",
@@ -1097,7 +1105,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2009, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2009, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:ad45721da93a9741",
@@ -1114,7 +1123,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2010, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:93e1277c73870740",
@@ -1131,7 +1141,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2023, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:916a9b8ba0a4fdfa",
@@ -1148,7 +1159,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2015, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2015, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:86476d46fb5de9f2",
@@ -1165,7 +1177,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1920s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:808046984819a7dd",
@@ -1182,7 +1195,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2025, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:7de4cc80382d4dc6",
@@ -1199,7 +1213,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2007, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:6cbebfdcb0979f48",
@@ -1216,7 +1231,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1910s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:64dc7c6d09b39462",
@@ -1233,7 +1249,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1930s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:64d4bb8950af56b4",
@@ -1250,7 +1267,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2018, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:5f1acbaa845cb4e5",
@@ -1267,7 +1285,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2004, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:5bfc747a611eef32",
@@ -1284,7 +1303,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2011, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:59a0103c3aa00e7f",
@@ -1301,7 +1321,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2016, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2016, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:596a1aec07364b96",
@@ -1318,7 +1339,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1700s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:5754b1234fca9ff6",
@@ -1335,7 +1357,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1600s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:4b5e93cd158b3178",
@@ -1352,7 +1375,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2012, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:4247f2bc0d4c7171",
@@ -1369,7 +1393,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2022, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2022, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:315a383a40292cc3",
@@ -1386,7 +1411,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:30d74531e4668fb2",
@@ -1403,7 +1429,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:208d7bd214198965",
@@ -1420,7 +1447,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2021, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:2050ccc2ca719354",
@@ -1437,7 +1465,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2019, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:16ae451174176618",
@@ -1454,7 +1483,8 @@
    "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 1900s, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
    "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from the 1900s, built on the shared PaperLib library.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:11b10535026c9983",
@@ -1471,7 +1501,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1950s, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:0322532b44872830",
@@ -1488,7 +1519,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2020, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:003bdfe2414f9bfd",
@@ -1505,7 +1537,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2006, with no description provided.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:5fce9c40e814463b",
@@ -1522,7 +1555,8 @@
    "source_text": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
    "summary": "Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:e60e38ec0b08d98a",
@@ -1653,7 +1687,8 @@
    "source_text": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4 (GitHub repository, created 04 Dec 2026).",
    "summary": "Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:02d6fe1619a13427"
   },
   {
    "id": "arxiv:2612.07590",
@@ -1688,7 +1723,8 @@
    "source_text": "Discussed on the Lean Zulip in #AI authored projects: 15 messages from 5 people. Since the name of this channel is “AI authored projects” I hope this is an appropriate place to discuss… With the use of AI I believe I have solved 5 open math problems (all minor compared to RH) and I’m in the process of writing up the papers now. For each discovery my planned process is: 1) Push the lean and manuscript to a private GitHub repo. 2) Create a draft with manuscript and documents on Zenodo 3) Reach out to relevant mathematicians as a courtesy and for feedback if they wish 4) After a few days…",
    "summary": "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.07506",
@@ -1764,7 +1800,8 @@
    "source_text": "Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune its 17 million lines of code). ~ Zack Savitsky. https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof #LeanProver…",
    "summary": "Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code.",
    "score": 5,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:7f466de1efca1152",
@@ -1781,7 +1818,8 @@
    "source_text": "Both Doors: a course in Lean 4 for developers and for mathematicians. https://youtube.com/playlist?list=PLOe5AYv8oePg #LeanProver #LeanLang #ITP #Math",
    "summary": "A video playlist course teaching Lean 4 to developers and mathematicians.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:9079b75439c80691",
@@ -1798,7 +1836,8 @@
    "source_text": "Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
    "summary": "Joachim Breitner's blog post titled \"Riemann con leche\", tagged with Lean, ITP and AI for math topics.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:591848d5993c53b7",
@@ -1815,7 +1854,8 @@
    "source_text": "Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2 #ITP",
    "summary": "Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "arxiv:2612.05754"
   },
   {
    "id": "u:8fb8fa3d2bdd5f81",
@@ -1832,7 +1872,8 @@
    "source_text": "A verified implementation of the L*-algorithm in Lean. ~ Dominik Mascherbauer, Bernhard K. Aichernig. https://arxiv.org/abs/2611.36474 #LeanProver #LeanLang #ITP",
    "summary": "Mascherbauer and Aichernig describe a verified implementation of the L* automata learning algorithm in Lean.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:725c3385cd367f6a",
@@ -1849,7 +1890,8 @@
    "source_text": "What is Lean? A guide to the software verifying AI maths breakthroughs. ~ Kaia Glickman. https://www.nature.com/articles/d41586-026-03876-5 #LeanProver #LeanLang #ITP #Math",
    "summary": "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:ae29117fc1dd82da",
@@ -1866,7 +1908,8 @@
    "source_text": "I’m looking at getting a 50-inch 4K LED smart TV and I want to model how the streaming apps hand off between inputs before I commit, since I’ve read that some sets are slow to switch back from an app to an HDMI source. I own a small home setup with just a console and a media stick on HDMI, and I mostly care about the state machine of “app open, input selected, app closed.” I’d like to encode those transitions in Rocq and prove that switching to HDMI always leaves the app in a consistent quit state, but I don’t know how to represent the asynchronous callbacks the remote triggers without…",
    "summary": "A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.10752",
@@ -1903,7 +1946,8 @@
    "source_text": "This Lean project formalizes two theorems from my preprint on finite-time blow-up in the three-dimensional compressible Navier–Stokes equations with constant viscosity. Both solutions share an exactly self-similar core in which viscosity contributes to the balance up to blow-up. One solution has smooth exterior forcing and finite relative energy. The other is unforced and has infinite total energy, with finite energy on every bounded ball. The project builds without `sorry`. Both theorems depend only on Lean’s standard axioms (`propext`, `Classical.choice`, and `Quot.sound`) and the axioms…",
    "summary": "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
    "score": 1,
-   "relevant": false
+   "relevant": false,
+   "same_as": null
   },
   {
    "id": "u:3c06088f03f7a123",
@@ -1973,7 +2017,8 @@
    "source_text": "Discussed on the Lean Zulip in #general: 12 messages from 5 people. Hey all, What may lie ahead in mathematics, and how should one prepare? I want to offer a few cents on the topic. I think the following might have a meaningful impact on how mathematics is created and curated in the future: 1. **Pressure to formalize**: As paper output increases and formalization becomes easier, the pressure on individuals to formalize their work grows. At first the pressure can be social, later institutional. So, I expect formalization to become a bigger part of academic mathematics. As people want to…",
    "summary": "Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.06157",
@@ -1992,7 +2037,8 @@
    "source_text": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their interactive safety world model. Focusing on oncology, we introduce MedLean, a two-stage Lean 4…",
    "summary": "MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.06123",
@@ -2010,7 +2056,8 @@
    "source_text": "We give a deterministic algorithm that writes a bounded-depth threshold Frege ($\\mathsf{TC}^0$-Frege) refutation of every unsatisfiable CNF in subexponential time. Up to polynomial factors in the input length, both the running time and the proof size are $2^{o(n)}$ for fixed-width CNFs on $n$ variables and $2^{O(m/\\log\\log m)}$ for arbitrary CNFs with $m$ literal occurrences. The refutations use only the input variables. We use a determinant to express the satisfaction test as a signed sum. We sum the squared values of the current expression over one block of bits at a time and prove each…",
    "summary": "Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:23fa3d3aa45a78ac",
@@ -2027,7 +2074,8 @@
    "source_text": "Discussed on the Lean Zulip in #general: 21 messages from 7 people. I'm happy Tau Ceti turned out the way it is, and I understand the need for it e.g. I use it myself for maths research projects. I'm annoyed at the frequent mentions (around 28:30) that \"humans write the roadmaps\" when *it's simply not true*. My understanding of the common process is that \"humans tell AI to generate the roadmaps\", and then read/curate/justify them if needed. It may be the best/fastest way of writing the roadmaps nowadays, but it's *not the same as humans writing the roadmaps*. It should be an important…",
    "summary": "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.06013",
@@ -2044,7 +2092,8 @@
    "source_text": "In 2026, frontier AI tools have adopted the TLA+ trifecta (TLC, Apalache, and TLAPS) for protocol verification, alongside Lean 4. As LLMs rely on the verdicts of model checkers and proof assistants to guide specification and verification, these formal verification tools must themselves be as free of bugs as possible. Until recently, soundness and completeness issues in these tools were mostly found by human experts. A bug in a verification tool has two consequences: (1) a false negative may misguide AI-driven proof search, and, more importantly, (2) a false positive may give designers false…",
    "summary": "Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:7627f3bfc50d421b",
@@ -2061,7 +2110,8 @@
    "source_text": "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550 #HackerNews #FormalVerification #FormalMethods #SoftwareEngineering #ProgramVerification #HackerNews",
    "summary": "A Mastodon post linking to a site titled \"What formal verification is in reality\" and its Hacker News discussion.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:cf2fba6bbc0ef3cb"
   },
   {
    "id": "arxiv:2612.05824",
@@ -2078,7 +2128,8 @@
    "source_text": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We present case studies including sample lectures on vector spaces and a term's worth of lectures proving both versions of Menger's theorem from…",
    "summary": "Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05755",
@@ -2095,7 +2146,8 @@
    "source_text": "Aeneas translates safe Rust programs into pure functional code by symbolically resolving borrows, with existing backends for F*, Rocq, HOL4, and Lean. We present an ACL2 backend for Aeneas, together with supporting changes to Aeneas and to its Rust front end Charon, and use it to verify a real-world cryptographic implementation: the RustCrypto project's 32-bit fixsliced AES-128, extracted essentially verbatim from the upstream crate. We prove that the extracted encryption and decryption functions, key schedule included, equal the existing ACL2 AES-128 specification for all keys and blocks…",
    "summary": "Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05754",
@@ -2113,7 +2165,8 @@
    "source_text": "Certain predicates are best defined inductively as the smallest ones that satisfy some inference rules. Prime examples are typing judgments and evaluation reductions in programming language semantics, and logical assertions in formal deductive systems. While inference rules are readily expressible as logical implications, the 'smallest' requirement needs some machinery to be expressed in ACL2. This paper describes a tool to automate that machinery: given signatures for one or more predicates, and inference rules involving the predicates, the tool generates definitions of the predicates…",
    "summary": "A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:591848d5993c53b7"
   },
   {
    "id": "arxiv:2612.05753",
@@ -2130,7 +2183,8 @@
    "source_text": "Closed-form expressions for the average and RMS output voltage of q-pulse rectifiers are usually quoted topology by topology. We mechanize in ACL2(r) the unified model of a companion paper, built on the sampling function Sa(x)=sin(x)/x: thirteen certified theorems give exact values of Sa, confirm a frequently misquoted three-phase bridge coefficient, expose an inconsistency in a published table row, and prove three semi-converter cross-checks. Most are instances of facts in the trigonometric library, and the circuits are ideal; we also locate the differentiability fact that the…",
    "summary": "Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05752",
@@ -2147,7 +2201,8 @@
    "source_text": "We use ACL2 and ACL2(r) as an independent proof checker for a chain of hand-derived algebraic steps in a vectorial reformulation of the classical complex-domain model of the symmetric three-phase AC machine (Leonhard, Control of Electrical Drives). Complex numbers and planar vectors are represented as pairs of ACL2 numbers; the few transcendental facts needed (Euler's formula, angle-difference identities) are isolated in an encapsulate. We mechanically prove the complex/dot/cross-product correspondences, the three-phase collapse lemma, the algebraic core of the space-vector angle, and a…",
    "summary": "Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05751",
@@ -2165,7 +2220,8 @@
    "source_text": "We present an evaluator in ACL2 for Erlang, a functional language for concurrent programming. The evaluator is written in two parts: an AST evaluator and a scheduler. The AST evaluator uses continuation-passing style. At each point in an execution, each process has a current continuation that holds all state needed for further execution of the process. Thus, the global state of an Erlang program is a mapping from Erlang process identifiers to their continuations. The scheduler provides a non-deterministic interleaving of processes between globally visible actions such as process spawns and…",
    "summary": "Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05749",
@@ -2184,7 +2240,8 @@
    "source_text": "There is a long history of integration between the ACL2 theorem prover and satisfiability modulo theories (SMT) solvers. While both systems operate over first-order logic, translating between their languages requires careful consideration of their differing semantics and typing disciplines. Many projects have taken an ad hoc approach to translation, validating the results through proof reconstruction. Another approach is to write a compiler and verify it, but this poses a substantial proof burden. In this paper, we present Smtlink 3, which uses the ACL2 rewriter to infer types and translate…",
    "summary": "Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05748",
@@ -2202,7 +2259,8 @@
    "source_text": "The correctness of the Chandy Lamport snapshot algorithm relies on a reordering argument that relates the recorded snapshot to a reachable global state. The original proof observes that, whenever a postrecording event immediately precedes a prerecording event, the two events can be exchanged without changing the relevant execution state. Repeated application of this transformation yields an equivalent execution in which all prerecording events occur before all postrecording events. We present an ACL2 formalization of this argument. Our model captures process steps, FIFO communication…",
    "summary": "ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05746",
@@ -2219,7 +2277,8 @@
    "source_text": "Rust has gained significant popularity as a modern, type-safe, memory-safe, and formally analyzable programming language. We also see potential for Rust as a High-Level Synthesis (HLS) language, providing hardware/software co-assurance for critical systems, and have crafted a Rust subset for this purpose inspired by Russinoff's Restricted Algorithmic C (RAC), a language we have imaginatively named Restricted Algorithmic Rust (RAR). In this paper, we revisit an array-backed set (technically, a multiset) data structure, suitable for hardware implementation and previously implemented using a…",
    "summary": "Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05743",
@@ -2236,7 +2295,8 @@
    "source_text": "Unique representations allow ACL2 users to reason about data structures with ordinary equality rather than weaker equivalence relations. The osets library uses totally ordered lists to uniquely model finite sets, but this representation results in linear time for core primitives like membership, insertion, and deletion. We present the new treeset library, an alternative representation of ordered finite sets based on hash-ordered treaps. Like osets, the data structure is purely functional with a unique representation, while achieving expected logarithmic time for the basic search and update…",
    "summary": "Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:064c515d55ce89b9"
   },
   {
    "id": "arxiv:2612.05735",
@@ -2253,7 +2313,8 @@
    "source_text": "We discuss ACL2(zfc), which integrates first-order set theory with ACL2.",
    "summary": "Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:1c6ce5f083ab7dc7"
   },
   {
    "id": "arxiv:2612.05734",
@@ -2270,7 +2331,8 @@
    "source_text": "Leonhard Euler showed in 1735 that the sum of the squares of the reciprocals of the positive integers is exactly pi^2/6. The problem was originally posed in 1650, but it eluded even the greatest mathematical minds of the time, including the Bernoullis, Leibniz, Stirling, and de Moivre. When a young Euler solved this problem, his reputation as a top mathematician was ensured. In this paper, we present a proof in ACL2(r) of this remarkable result. Rather than formalizing Euler's original proof, we use a more modern argument that is more suitable to the logic of ACL2(r). This proof is an…",
    "summary": "Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r).",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:a91bef4657838622"
   },
   {
    "id": "arxiv:2612.05731",
@@ -2287,7 +2349,8 @@
    "source_text": "Stirling's approximation to the factorial function is used extensively in science, appearing, for example, in thermal physics, where it is used to calculate entropy. It is also relevant to computer science, where it can be used to estimate the log of the factorial function, resulting in the familiar O(n log n) bound for sorting. This paper describes a formalization in ACL2(r) of Stirling's approximation to the factorial function and its logarithm. Following the original mathematical derivation, the proofs proceed by first showing that Stirling's formula is correct up to a constant factor…",
    "summary": "Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r).",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:25c42d547cc2326a"
   },
   {
    "id": "arxiv:2612.05729",
@@ -2306,7 +2369,8 @@
    "source_text": "The vertices of the matrix multiplication flip graph are ways to compute the product of matrices; some ways require fewer scalar multiplications than others. Several recent records for computing the matrix product with as few multiplications as possible have been found by searching the flip graph. One important property for search is that the graph is connected: all unknown schemes are reachable from known ones. We give a complete ACL2 formalization of a proof of flip graph connectivity over F_2, and prove that the vertices of the graph are exactly the bilinear matrix multiplication…",
    "summary": "ACL2 formalization of a proof that the matrix multiplication flip graph over F_2 is connected.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:cf2fba6bbc0ef3cb",
@@ -2323,7 +2387,8 @@
    "source_text": "Link: https://formalverification.fail/. Discussed on Hacker News: 21 points, 10 comments. https://news.ycombinator.com/item?id=50745550",
    "summary": "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:7627f3bfc50d421b"
   },
   {
    "id": "arxiv:2612.05654",
@@ -2343,7 +2408,8 @@
    "source_text": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels. To reduce manual effort, TensorLean verifies the kernel's compiled PTX against tensor-level specifications that can be shared across kernels and their thousands of instances. Given the…",
    "summary": "TensorLean formally verifies production GPU kernels by checking compiled PTX against tensor-level specifications.",
    "score": 5,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.05561",
@@ -2380,7 +2446,8 @@
    "source_text": "The future of mathematics (video). ~ Jeremy Avigad. https://www.youtube.com/live/-7lkWWYNkN4 #AI4Math #AI #Math #LeanProver",
    "summary": "A video of Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:aafef5c22dcd6a46"
   },
   {
    "id": "u:aafef5c22dcd6a46",
@@ -2397,7 +2464,8 @@
    "source_text": "The future of mathematics. ~ Jeremy Avigad. https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf #AI4Math #AI #Math #LeanProver",
    "summary": "Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:842ef6ef8b28d3c4"
   },
   {
    "id": "arxiv:2612.05468",
@@ -2433,7 +2501,8 @@
    "source_text": "Planners implementing the Bühlmann ZHL-16C model with gradient factors (GF) are rarely tested against their own settings. We asked whether four open-source planners (dive-deco, OSTC4, hwOS, Subsurface) keep the GF line reconstructed from their settings and reported anchor depths, and which code is responsible when they do not. We proved in Lean 4 when endpoint ceiling checks certify a whole constant-rate ascent and built an interval-arithmetic scorer on these theorems. Each planner, built at a pinned commit on a host computer, planned 720 air profiles; observation builds logged internal…",
    "summary": "Audits four open-source dive planners against gradient factor settings, using Lean 4 proved endpoint theorems for ascent ceiling checks.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.04978",
@@ -2456,7 +2525,8 @@
    "source_text": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes the quality of agents in the verified setting. We study how this search cost, measured in output…",
    "summary": "Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.04726",
@@ -2476,7 +2546,8 @@
    "source_text": "We present an extension to Isabelle/HOL's built-in rely-guarantee library, used here to verify a hierarchy of queue locks. The extension incorporates recent Isabelle features to enable flexible syntax, assertion annotations, and tactics for both automated and structured proofs. Together, these afford an elegant top-down specification style, which we demonstrate on a hierarchy of locks ranging from an Abstract Queue Lock down to the more concrete Ticket Lock, Circular Buffer Lock, and MCS Lock.",
    "summary": "Extends Isabelle/HOL's rely-guarantee library and verifies a hierarchy of queue locks, from abstract queue lock to MCS lock.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.04709",
@@ -2495,7 +2566,8 @@
    "source_text": "Graded monads attach a grade index to the monadic type of a computation to describe its computational effects. Grade soundness states that the grade of a computation bounds the computational effects it performs. We develop an operational approach to proving grade soundness in type theories with a graded monad. Our monadic small-step semantics runs a term to a tree of its executed operations. We grade the tree flexibly so that each leaf carries the grade of what remains to be run. The grade of the tree then bounds every trace through it followed by the grade of what remains at its end. We…",
    "summary": "Operational approach to proving grade soundness for graded monads in type theories, using flexibly graded effect trees.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.04693",
@@ -2513,7 +2585,8 @@
    "source_text": "STILL is an interactive, tactic-based theorem prover for dependent session types with polymorphism and coinduction. Under the Curry-Howard correspondence between session types and intuitionistic linear logic, propositions are session types and proofs are processes, so STILL extracts correct-by-construction $π$-calculus processes from proofs. STILL provides tactic engines and kernels for two dependent type systems: a session type layer for specifying protocols and a functional layer, the Extended Calculus of Constructions, for the data and computations within processes. A central challenge…",
    "summary": "STILL, a tactic-based theorem prover for dependent session types that extracts correct-by-construction pi-calculus processes from proofs.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:4715f4a7e5a73910",
@@ -2530,7 +2603,8 @@
    "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50734823",
    "summary": "A paper giving a counterexample to the invariant subspace problem on the Hilbert space l^2, hosted in a formal-math repository, with a Hacker News discussion.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:c2d7506785d5ce28"
   },
   {
    "id": "u:f5e50966e2678249",
@@ -2547,7 +2621,8 @@
    "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf. Discussed on Hacker News: 13 points, 2 comments. https://news.ycombinator.com/item?id=50734752",
    "summary": "A paper giving a counterexample to the invariant subspace problem, hosted in a formal-math repository, with a Hacker News discussion.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:4715f4a7e5a73910"
   },
   {
    "id": "u:c2d7506785d5ce28",
@@ -2564,7 +2639,8 @@
    "source_text": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial closed invariant subspace (paper and Lean proof) Adds isp-hilbert-spaces/: the paper \"A counterexample to the invariant subspace problem on l^2\" (Claude, Anthropic) as paper.pdf with its LaTeX source, and its Lean 4 formalization (Lean 4.34.1, Mathlib d13f23b7) in this repository's layout: Statement.lean (Mathlib-only statements OnL2, ISP, HilbertSpaceForm), Challenge.lean (the same with sorry, for Comparator), Solution.lean (proofs from Minimal/), comparator.json, scripts/PrintAxioms.lean, DEVIATIONS.md, LICENSE and NOTICE…",
    "summary": "A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs.",
    "score": 5,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:4715f4a7e5a73910"
   },
   {
    "id": "u:99d37ccfd6ddcaa6",
@@ -2581,7 +2657,8 @@
    "source_text": "This is release candidate 2 for the v4.37.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.37.0/) for more information.",
    "summary": "Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:e37900c4bc16b2a2",
@@ -2598,7 +2675,8 @@
    "source_text": "lefttoprove.com Left to Prove An open directory of Unix utilities to specify, implement in WebAssembly, and formally verify. We’re building Left to Prove, a project to reimplement small Unix utilities in WebAssembly and prove specific properties of the binaries with WasmCert-Rocq. Inspired by Left to Solve, our approach involves orchestrating an agent swarm to create useful formally verified software. We’re starting with Unix-like utilities as a first testing ground. Any person or agent can join. We plugged in rocq-web from @rboudrouss too so anyone browsing the directory of utilities can…",
    "summary": "Left to Prove is a project to reimplement small Unix utilities in WebAssembly and prove their properties using WasmCert-Rocq.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:ea2b028e88175711",
@@ -2615,7 +2693,8 @@
    "source_text": "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre, barrier‑invariánsokra. Unsafe‑mentes \"speed‑of‑light\" kernekek, 45 páros GPU‑sync teszt, és MSVC Windows host/device támogatás. #CUDA #Rust #GPU #Lean4…",
    "summary": "Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.03923",
@@ -2632,7 +2711,8 @@
    "source_text": "We present LeanInfoTheory, a Lean 4 library providing a reusable information-theoretic layer above mathlib, with current coverage of finite discrete information theory. Checking a formal proof does not by itself establish that its statement and definitions express the intended mathematics. Once the mathematical meaning of shared definitions and theorem statements has been reviewed, subsequent papers can reuse that review. This can reduce repeated checking of shared foundations. We explain the library's interfaces for joint distributions and random variables, semantic bridges between…",
    "summary": "LeanInfoTheory, a Lean 4 library above mathlib covering finite discrete information theory, with interfaces for distributions and semantic bridges.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.03715",
@@ -2649,7 +2729,8 @@
    "source_text": "We revisit the density-elimination argument for involutive uninorm logic and give a corrected construction for its multiple-conclusion hypersequent calculus. The proof retains the derivation-grafting method and the two-stage, five-step separation procedure of the author's 2019 paper. We make component occurrences, closed labelled copies, complete current inputs, and their ancestry explicit. The revised extraction construction handles all permitted open inputs, while finite elimination of predecessor families preserves protected occurrences and excludes previously eliminated sources. An…",
    "summary": "Corrected proof of density elimination for involutive uninorm logic, with a Lean formalization and explicit separation procedure.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.03645",
@@ -2667,7 +2748,8 @@
    "source_text": "The ACL2 Workshop series is the major technical forum for users of the ACL2 theorem proving system to present research related to the ACL2 theorem prover and its applications. ACL2 is an industrial-strength automated reasoning system, the latest in the Boyer-Moore family of theorem provers. The 2005 ACM Software System Award was awarded to Boyer, Kaufmann, and Moore for their work on ACL2 and the other theorem provers in the Boyer-Moore family.",
    "summary": "Proceedings of the 20th ACL2 Theorem Prover Workshop, the main forum for ACL2 users to present research and applications.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:880aa0ca1622b6c3",
@@ -2684,7 +2766,8 @@
    "source_text": "Formal modeling and verification of value-list B+ trees in Coq. ~ Xuejian Li, Kai Lin. https://www.mdpi.com/2073-431X/15/12/876/pdf #CoqProver #RocqProver #ITP",
    "summary": "A paper presents formal modeling and verification of value-list B+ trees in Coq (Rocq).",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:7ffb2389cb57e19b",
@@ -2701,7 +2784,8 @@
    "source_text": "Now you can solve various programming tasks on [code.golf](https://code.golf) using Lean! The current version is 4.36, and will be regularly updated (likely on each stable version).",
    "summary": "Announces that Lean can be used for programming tasks on code.golf, with the current version 4.36 to be updated regularly.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.02353",
@@ -2721,7 +2805,8 @@
    "source_text": "Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics but its consistency with physical principles. Autoformalising a physics library requires more than…",
    "summary": "Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.02057",
@@ -2738,7 +2823,8 @@
    "source_text": "Fault Tree Analysis (FTA) is widely used to model and analyze failure propagation in safety-critical systems. While interactive theorem proving has been applied to formalize fault-tree analyses, comparatively less attention has been devoted to reusable semantic foundations upon which multiple verified analyses can be systematically developed. This paper presents an executable semantic framework for general fault trees in the Lean 4 interactive theorem prover. The framework defines a unified abstract syntax supporting AND, OR, NOT, NAND, and NOR gates, together with Boolean semantics over…",
    "summary": "An executable semantic framework for general fault trees in Lean 4 with machine-checked metatheory for AND, OR, NOT, NAND and NOR gates.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.01898",
@@ -2755,7 +2841,8 @@
    "source_text": "We show that unification in the modal logic K is undecidable. On 9.09.2026 we started working on the problem of decidability of unification. After long hours of back and forth, using a custom harness and browser interactions, we arrived at the proof on 29.11.2026. Here we present a short note with an accompanying Lean formalization. It is not the original proof that the LLMs managed to construct. The original proof was very convoluted and not easy for us to read. Here we present a simplification, which we obtained in a dialogue with the models. Later we plan to develop a full paper, since we…",
    "summary": "A short note claiming undecidability of unification for modal logic K, with an accompanying Lean formalization of the simplified proof.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.00686",
@@ -2775,7 +2862,8 @@
    "source_text": "Large language models transform parallel scientific code faster than humans can review. Existing pipelines accept transformations that compile, run, and satisfy an LLM judge, none of which provides evidence for behavior preservation, while whole-program formal proof remains impractical for kernels lacking formal specifications. We present LASSI-Verify, a work-in-progress adaptive empirical verification framework treating the source's observable behavior as its specification and grounding acceptance in three tiers: invariant assertions, observational equivalence, and metamorphic relations. A…",
    "summary": "A work-in-progress framework for empirically verifying LLM-generated parallel scientific code transformations, with formal proof noted as impractical for many…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.00494",
@@ -2793,7 +2881,8 @@
    "source_text": "We present LeanExplore Bench, a benchmark for search engines that index Lean 4 declarations. It consists of 3,200 queries about Mathlib, split evenly across four types of query: names and keywords; natural language; formal statements and proof states; and questions derived from Lean Zulip threads. Every query is paired with one or more Mathlib declarations that answer it. We report scores for four hosted engines, a BM25 baseline, and Lumen, the development version of LeanExplore. Among the hosted engines, Lean Finder leads with an MRR@10 of 83.4, ahead of LeanSearch at 73.6, Octo Search at…",
    "summary": "A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.03145",
@@ -2813,7 +2902,8 @@
    "source_text": "GPU kernels are the computational core of modern AI, yet a single data race can silently violate the integrity of training and inference. Formal verification promises data-race freedom, but no existing automated verifier handles asynchronous operations across general kernel inputs. We present TensorRace, the first automated framework to verify data-race freedom of modern GPU kernels. TensorRace builds a happens-before graph of the kernel to capture both synchronous and asynchronous operations as nodes and their orderings as edges. To build the graph soundly and efficiently, TensorRace…",
    "summary": "TensorRace, an automated framework that verifies data-race freedom of modern GPU kernels including asynchronous operations using a happens-before graph.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.03082",
@@ -2830,7 +2920,8 @@
    "source_text": "We give a new proof of strong density admissibility for the multiple-conclusion hypersequent calculus of involutive uninorm logic. The central step is a separation theorem for contraction residues. The induction uses the sum of the depths of the selected sources and the number of their active occurrences in the complete inputs. Replacing selected sources by a common lower source decreases the first coordinate even when only one selected source is replaced. Once all active lower-source occurrences have been eliminated, the surviving selected-source occurrences in each bad closed unit trace…",
    "summary": "Simplified proof of density elimination for involutive uninorm logic via hypersequent calculus, a proof-theoretic result in mathematical logic.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:5f60d312cd535357",
@@ -2879,7 +2970,8 @@
    "source_text": "Some LeanEval problems proved in Lean 4 (GitHub repository, created 25 Nov 2026).",
    "summary": "A GitHub repository of LeanEval problems proved in Lean 4 by AxiomMath.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:4985f82fb8ffa87e",
@@ -2896,7 +2988,8 @@
    "source_text": "Hi all! I work on the [Quint](https://github.com/quint-co/quint) specification language, which is based on TLA+. We were motivated by the Veil project to finally work in an integration with Lean, which we've released last week! [https://quint.sh/posts/quint-and-lean](https://quint.sh/posts/quint-and-lean) The way I see it, this could help with the problem of developers vibeprooving things in Lean without having a clue about what they are proving. Quint is a much simpler language, and developers can normally follow what the spec is saying quite well - both from reading the programming-style…",
    "summary": "Quint, a TLA+-based specification language, has released an integration with Lean, motivated by the Veil project.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:3ebff099730f12cf",
@@ -2913,7 +3006,8 @@
    "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 5 people. Over the holiday weekend (Thanksgiving in the US) I had a team of Claude and GPT agents port the consistency proof of con-leche from Lean4 to HOL4, now available at [con-leche-hol](https://github.com/AndrewVSutherland/con-leche-hol). Feedback welcome (especially from anyone with HOL expertise/experience).",
    "summary": "A team of AI agents ported the Lean 4 consistency proof of con-leche to HOL4, with the HOL version released on GitHub for feedback.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:81b204f10d7b2b76",
@@ -2930,7 +3024,8 @@
    "source_text": "Link: https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/. Discussed on Hacker News: 6 points, 0 comments. https://news.ycombinator.com/item?id=50716524",
    "summary": "A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.01482",
@@ -2951,7 +3046,8 @@
    "source_text": "LLMs now generate large amounts of usable code, but formal verification can certify it only against a specification, and in practice the intended specification usually exists only as an informal natural-language comment. We study Formal Specification Synthesis: given a natural-language requirement and a fixed formal signature, synthesize a Lean specification of the intended input-output relation. Direct LLM translation makes formalization choices, such as relation shape, guard scope, and collection semantics, implicitly in one step, and often yields plausible but under-constrained…",
    "summary": "SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:dbb72220c0881e79",
@@ -2968,7 +3064,8 @@
    "source_text": "The Little Leaner (Dependent types and proofs in Lean 4, one question at a time). ~ Volodymyr Pavlyshyn. https://little-leaner.org #LeanProver #LeanLang #ITP",
    "summary": "The Little Leaner is an online resource on dependent types and proofs in Lean 4, presented as one question at a time.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.01141",
@@ -2985,7 +3082,8 @@
    "source_text": "We present LAIF (Low hAngIng Fruits), autoresearch for the rest of us: a framework for autoresearch on open computational problems that individuals can run without fleet-scale infrastructure, unpublished frontier models or unlimited token budgets. LAIF does not aim at the great open problems of mathematics and science, such as the Riemann hypothesis, for which a machine-checked proof has recently been released. It aims at the ordinary results that most research consists of: the low-hanging fruits on which more spectacular work can build. Language-model agents select open questions stated in…",
    "summary": "LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:eef77dda27bae294",
@@ -3002,7 +3100,8 @@
    "source_text": "I recently had to deal with neural searches from autoresearch pipelines that needed to improve upon pre-existing results from an established baseline theory. This prompted me to put down some initial ideas on theorem subsumption and a way to formally verify whether a new result constitutes an improvement over an old one. Of course the motivation was to do this in a deterministic way and better yet via a lean certificate since a lot of the criteria can actually be stated mathematically, e.g. a theorem with weaker assumptions and stronger conclusions subsumes another one with stronger…",
    "summary": "Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:2d1d4af35d80d385",
@@ -3019,7 +3118,8 @@
    "source_text": "This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell & Whitehead. For the first milestone: look at this cute baby, he's saying hello world #RocqProver #TheoremProving #formalverification #AI4Math #typetheory #PrincipiaMathematica",
    "summary": "A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.00659",
