@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:d31b9da25effdb1a",
+   "social",
+   "#leanprover on Mathstodon",
+   "Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm…",
+   "https://mathstodon.xyz/@gotrevor/117752460232230761",
+   "2026-12-08T19:59:12Z",
+   "Claude reportedly proved a conjecture by Harrington, Klein, Lowrance and Trifonov on covering systems in Lean, with the proof kernel-checked.",
+   "@gotrevor@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "u:d506052e5653a68d",
    "event",
    "Rocq Discourse",

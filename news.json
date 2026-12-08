@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-08T15:21:38Z",
+ "updated": "2026-12-08T20:21:36Z",
  "items": [
+  {
+   "id": "u:d31b9da25effdb1a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm…",
+   "url": "https://mathstodon.xyz/@gotrevor/117752460232230761",
+   "authors": [
+    "@gotrevor@mathstodon.xyz"
+   ],
+   "published": "2026-12-08T19:59:12Z",
+   "fetched": "2026-12-08T20:21:36Z",
+   "source_text": "Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm 2ᵃ·3²·5, for any a. Claude proved it in Lean, kernel-checked: https://github.com/gotrevor/lean-formalizations/blob/main/docs/notes/hklt-problems-2-and-4.md #math…",
+   "summary": "Claude reportedly proved a conjecture by Harrington, Klein, Lowrance and Trifonov on covering systems in Lean, with the proof kernel-checked.",
+   "score": 5,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20812.086274
+  },
   {
    "id": "u:d506052e5653a68d",
    "type": "event",
@@ -140,10 +159,10 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 84,
+    "hn_points": 85,
     "hn_comments": 33
    },
-   "rank": 20803.029378
+   "rank": 20803.040795
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647947555",
@@ -220,7 +239,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 478,
+    "hn_points": 479,
     "hn_comments": 175
    },
    "rank": 20803.796552
@@ -492,8 +511,8 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 257,
-    "hn_comments": 104
+    "hn_points": 258,
+    "hn_comments": 106
    },
    "rank": 20806.948741
   },
@@ -535,7 +554,7 @@
    "relevant": true,
    "same_as": "u:b8f3df7949fa0e86",
    "engagement": {
-    "hn_points": 502,
+    "hn_points": 503,
     "hn_comments": 370
    },
    "also_from": [
@@ -7566,26 +7585,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20782.969691
-  },
-  {
-   "id": "arxiv:2611.19569",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Learning from Mutants: Teaching Small Language Models to Synthesise Loop Invariants",
-   "url": "https://arxiv.org/abs/2611.19569",
-   "authors": [
-    "Daragh King",
-    "Vasileios Koutavas"
-   ],
-   "published": "2026-11-14T19:00:01Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Large language models (LLMs) have proven promising for synthesising loop invariants, a long-standing obstacle to automated program verification. Yet, frontier LLMs are typically accessible only through third-party APIs, hampering reproducibility and local deployment. Small language models (SLMs) sidestep these obstacles but require task-specific fine-tuning, for which high-quality training data is needed. We present a failure-driven data curation method for fine-tuning language models to synthesise loop invariants. Inspired by mutation testing, our approach applies semantic mutation…",
-   "summary": "Fine-tunes small language models to synthesise loop invariants for program verification using failure-driven data from semantic mutations.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20782.886416
   }
  ]
 }

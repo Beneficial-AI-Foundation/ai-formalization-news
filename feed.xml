@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-08T15:21:38Z</updated>
+ <updated>2026-12-08T20:21:36Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@gotrevor/117752460232230761</id>
+  <title>Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm…</title>
+  <link href="https://mathstodon.xyz/@gotrevor/117752460232230761" rel="alternate" />
+  <published>2026-12-08T19:59:12Z</published>
+  <updated>2026-12-08T19:59:12Z</updated>
+  <author>
+   <name>@gotrevor@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Claude reportedly proved a conjecture by Harrington, Klein, Lowrance and Trifonov on covering systems in Lean, with the proof kernel-checked. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://discourse.rocq-prover.org/t/types-2027-call-for-contributions/3304</id>
   <title>TYPES 2027 Call for Contributions</title>
@@ -720,17 +732,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153</id>
-  <title>Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153" rel="alternate" />
-  <published>2026-12-04T11:07:15Z</published>
-  <updated>2026-12-04T11:07:15Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>
