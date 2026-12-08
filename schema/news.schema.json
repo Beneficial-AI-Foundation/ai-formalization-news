@@ -12,6 +12,11 @@
     "items": {"type": "array", "items": {"$ref": "#/$defs/item"}}
   },
   "additionalProperties": false,
+  "if": {"required": ["month"]},
+  "then": {
+    "description": "A monthly archive file: rank and group are worked out for news.json and hidden.json on every run and never stored.",
+    "properties": {"items": {"items": {"not": {"anyOf": [{"required": ["rank"]}, {"required": ["group"]}]}}}}
+  },
   "$defs": {
     "item": {
       "type": "object",
@@ -33,7 +38,25 @@
         "relevant": {"type": ["boolean", "null"]},
         "group": {"type": "string", "pattern": "^(arxiv|zulip|u):[A-Za-z0-9./\\-]+$", "description": "In news.json only: the id of the lead of the item's group of related items (news/groups.py). Items with the same group show as one entry."},
         "same_as": {"type": ["string", "null"], "pattern": "^(arxiv|zulip|u):[A-Za-z0-9./\\-]+$", "description": "Set once Claude has checked the item for repeats (news.claude.match): the id of another item it found reports the same news event, or null for none. Absent on items never checked. news/groups.py joins the two in a group when both are visible and the group stays within 7 days; a value naming a hidden or missing item is ignored."},
-        "hidden": {"const": true, "description": "Judged off topic by Claude, from a source that is not trusted: left out of news.json, search.json and the feed, and listed in hidden.json."}
+        "hidden": {"const": true, "description": "Judged off topic by Claude, from a source that is not trusted: left out of news.json, search.json and the feed, and listed in hidden.json."},
+        "engagement": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "hn_points": {"type": "integer", "minimum": 0, "maximum": 999999999999999999},
+            "hn_comments": {"type": "integer", "minimum": 0, "maximum": 999999999999999999},
+            "hf_upvotes": {"type": "integer", "minimum": 0, "maximum": 999999999999999999}
+          },
+          "description": "Counts the sources reported for the story: Hacker News points and comments, Hugging Face upvotes. Each keeps the largest value seen, so a story that turns up again in a later poll can raise them. Used by news/rank.py."
+        },
+        "earliest_published": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$", "description": "Set when another delivery of the same item (the same id) reported an earlier publication time than `published`: the earliest such time. The Top order counts a story's age from it (news/rank.py); `published` still places the item in Newest."},
+        "also_from": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "uniqueItems": true,
+          "description": "Ids of other sources that delivered the same item (the same id) after it was first kept, in sorted order. Counted as coverage by news/rank.py."
+        },
+        "rank": {"type": "number", "description": "In news.json and hidden.json only: the Top order, highest first (news/rank.py). The same for every item of a group."}
       }
     }
   }
