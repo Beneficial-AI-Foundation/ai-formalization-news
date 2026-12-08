@@ -210,8 +210,8 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 470,
-    "hn_comments": 170
+    "hn_points": 473,
+    "hn_comments": 173
    }
   },
   {
@@ -464,7 +464,7 @@
    "same_as": null,
    "engagement": {
     "hn_points": 255,
-    "hn_comments": 100
+    "hn_comments": 102
    }
   },
   {
@@ -523,7 +523,7 @@
    "same_as": "u:b8f3df7949fa0e86",
    "engagement": {
     "hn_points": 501,
-    "hn_comments": 364
+    "hn_comments": 368
    },
    "also_from": [
     "hackernews-top"
