@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-08T11:21:07Z",
+ "updated": "2026-12-08T15:21:38Z",
  "items": [
+  {
+   "id": "u:d506052e5653a68d",
+   "type": "event",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "TYPES 2027 Call for Contributions",
+   "url": "https://discourse.rocq-prover.org/t/types-2027-call-for-contributions/3304",
+   "authors": [
+    "hoheinzollern"
+   ],
+   "published": "2026-12-08T13:04:12Z",
+   "fetched": "2026-12-08T15:21:38Z",
+   "source_text": "TL;DR: Submit your TYPES 2027 abstract by 19 February 2027 to Types 2027 TYPES 2027 Call for Contributions 33rd International Conference on Types for Proofs and Programs, 7–11 June 2027, Udine, Italy, https://types2027.uniud.it Overview The TYPES meetings are a forum to present new and ongoing work in all aspects of type theory and its applications, especially in formalised and computer assisted reasoning and computer programming. The TYPES areas of interest include, but are not limited to: foundations of type theory and constructive mathematics; applications of type theory; dependently…",
+   "summary": "Call for contributions to TYPES 2027, a conference on type theory and its applications in formalised reasoning, held 7–11 June 2027 in Udine, Italy, with…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20809.544583
+  },
   {
    "id": "u:a9a292d0bf4405ca",
    "type": "social",
@@ -121,10 +140,10 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 82,
+    "hn_points": 83,
     "hn_comments": 32
    },
-   "rank": 20803.006504
+   "rank": 20803.017947
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647947555",
@@ -517,7 +536,7 @@
    "same_as": "u:b8f3df7949fa0e86",
    "engagement": {
     "hn_points": 501,
-    "hn_comments": 363
+    "hn_comments": 364
    },
    "also_from": [
     "hackernews-top"
@@ -743,7 +762,7 @@
    "same_as": null,
    "engagement": {
     "hn_points": 977,
-    "hn_comments": 343
+    "hn_comments": 344
    },
    "rank": 20802.923416
   },
@@ -7567,26 +7586,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20782.886416
-  },
-  {
-   "id": "arxiv:2611.19505",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Formalizing $\\mathsf{einsum}$ with Named Tensor Notation",
-   "url": "https://arxiv.org/abs/2611.19505",
-   "authors": [
-    "Yafei Yang",
-    "Chung-chieh Shan"
-   ],
-   "published": "2026-11-14T16:56:19Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Einstein notation ($\\mathsf{einsum}$) is a widely adopted tensor operation that has proven useful in areas such as machine learning and quantum computing. But it had no formal semantics until recently, and its properties had no mechanized verification. We formalize the denotational semantics of a language of tensors (multi-dimensional arrays) that supports $\\mathsf{einsum}$ and repeated tensors ($\\mathsf{expand}$). With this semantics, we verify equational rewriting rules about $\\mathsf{einsum}$ and $\\mathsf{expand}$ that improve the performance of tensor computation. Whereas typical…",
-   "summary": "Formalizes the denotational semantics of einsum-style tensor operations and mechanically verifies rewriting rules that improve tensor performance.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20782.800513
   }
  ]
 }
