@@ -1,7 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-07T23:20:15Z",
+ "updated": "2026-12-08T02:25:38Z",
  "items": [
+  {
+   "id": "u:92d990962796c55e",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+   "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+   "authors": [
+    "FrickHazard"
+   ],
+   "published": "2026-12-08T00:30:19Z",
+   "fetched": "2026-12-08T02:25:38Z",
+   "source_text": "Link: https://github.com/FrickHazard/typescript-riemann-hypothesis. All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
+   "summary": "A GitHub project claims to encode a Riemann Hypothesis proof as TypeScript types, checked by a single tsc build; the text gives no verification details.",
+   "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/647947555",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "New results by Alpöge and anonymous author",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647947555",
+   "authors": [
+    "Chris Birkbeck"
+   ],
+   "published": "2026-12-08T00:05:25Z",
+   "fetched": "2026-12-08T02:25:38Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 22 messages from 9 people. It seems we have more coming from Levent + Claude + ??. There are only statements of results at the moment via this [tweet](https://x.com/__alpoge__/status/2130080183470411888) with the files [here](https://alpo.ge/statements_only.tar.gz). There are no proofs yet, but it seems quite big (list made by codex) :robot: **Diophantine equations and approximation** * **abc and Szpiro.** Explicit abc inequalities over ℚ and number fields, including relative versions. Szpiro-type bounds relate the discriminant and conductor of an…",
+   "summary": "Lean Zulip discussion of a statements-only release of new Diophantine and approximation results by Alpöge and an anonymous author, with no proofs yet.",
+   "score": 3,
+   "relevant": true
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/647931584",
    "type": "lean",
@@ -6284,45 +6318,6 @@
    "source_text": "TIL: #Coq has been renamed to #Rocq. I wonder why 🤔 What's next? Renaming Uranus? (inb4 Urectum)",
    "summary": "Brief post noting that the Coq proof assistant has been renamed to Rocq.",
    "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "u:5ad97a007096098b",
-   "type": "social",
-   "source": "#agda on Mathstodon",
-   "source_id": "mathstodon-agda",
-   "title": "I'm merely just trying to get familiar with the syntax. It's been quite a ride. The main issue is trying to figure out how I can do the…",
-   "url": "https://chaos.social/@raichoo/117622911460179225",
-   "authors": [
-    "@raichoo@chaos.social"
-   ],
-   "published": "2026-11-15T22:53:14Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "I'm merely just trying to get familiar with the syntax. It's been quite a ride. The main issue is trying to figure out how I can do the things I'm used to from using #Idris and #Agda. Tactics still feel a little heavy handed to me, but I'm getting there.",
-   "summary": "Programmer learning Agda syntax and tactics, comparing them with Idris.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.33193",
-   "type": "paper",
-   "source": "arXiv cs.GT",
-   "source_id": "arxiv-api",
-   "title": "Formalization, Transparency, and Collusion in Open-Source Game Theory",
-   "url": "https://arxiv.org/abs/2611.33193",
-   "authors": [
-    "Colomban Duclaux",
-    "Riccardo Formenti",
-    "Pepijn Cobben",
-    "Terry Jingchen Zhang",
-    "Bernhard Schölkopf",
-    "Zhijing Jin"
-   ],
-   "published": "2026-11-15T21:55:37Z",
-   "fetched": "2026-11-26T06:31:27Z",
-   "source_text": "Cooperation among AI agents will undermine alignment protocols when it takes the form of collusion. Under these protocols, agents often have some information about one another, and how much they have may determine whether they collude. Open-source game theory studies the extreme case, in which each program reads its opponent's source code and acts based on what it can prove about it. We develop formal foundations for this theory: we specify a concrete proof system, resolve an open problem concerning DupocBot and CupodBot through a transposition argument, and mechanize the framework in Lean…",
-   "summary": "Formal foundations for open-source game theory, with a concrete proof system, a resolved open problem, and the framework mechanized in Lean.",
-   "score": 4,
    "relevant": true
   }
  ]

@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-07T23:20:15Z</updated>
+ <updated>2026-12-08T02:25:38Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/FrickHazard/typescript-riemann-hypothesis</id>
+  <title>Building a theorem prover in pure TypeScript Types and proving Riemann with it</title>
+  <link href="https://github.com/FrickHazard/typescript-riemann-hypothesis" rel="alternate" />
+  <published>2026-12-08T00:30:19Z</published>
+  <updated>2026-12-08T00:30:19Z</updated>
+  <author>
+   <name>FrickHazard</name>
+  </author>
+  <category term="news" />
+  <summary type="text">A GitHub project claims to encode a Riemann Hypothesis proof as TypeScript types, checked by a single tsc build; the text gives no verification details. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647947555</id>
+  <title>New results by Alpöge and anonymous author</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647947555" rel="alternate" />
+  <published>2026-12-08T00:05:25Z</published>
+  <updated>2026-12-08T00:05:25Z</updated>
+  <author>
+   <name>Chris Birkbeck</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip discussion of a statements-only release of new Diophantine and approximation results by Alpöge and an anonymous author, with no proofs yet. (Lean Zulip discussions)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanPDE.3A.20PDEAtlas.2C.20SymLean.20and.20BlowupZoo/near/647931584</id>
   <title>LeanPDE: PDEAtlas, SymLean and BlowupZoo</title>
@@ -687,29 +711,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122</id>
-  <title>Musings on use of formalization</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122" rel="alternate" />
-  <published>2026-12-03T17:19:58Z</published>
-  <updated>2026-12-03T17:19:58Z</updated>
-  <author>
-   <name>David Ang</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.06013</id>
-  <title>Who Checks the Model Checkers: Hardened Testing of TLA+ Tools</title>
-  <link href="https://arxiv.org/abs/2612.06013" rel="alternate" />
-  <published>2026-12-03T16:25:17Z</published>
-  <updated>2026-12-03T16:25:17Z</updated>
-  <author>
-   <name>Igor Konnov</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers. (arXiv cs.SE)</summary>
  </entry>
 </feed>

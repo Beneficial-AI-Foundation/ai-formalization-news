@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:92d990962796c55e",
+   "news",
+   "Hacker News",
+   "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+   "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+   "2026-12-08T00:30:19Z",
+   "A GitHub project claims to encode a Riemann Hypothesis proof as TypeScript types, checked by a single tsc build; the text gives no verification details.",
+   "FrickHazard",
+   "hackernews",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/647947555",
+   "lean",
+   "Lean Zulip discussions",
+   "New results by Alpöge and anonymous author",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647947555",
+   "2026-12-08T00:05:25Z",
+   "Lean Zulip discussion of a statements-only release of new Diophantine and approximation results by Alpöge and an anonymous author, with no proofs yet.",
+   "Chris Birkbeck",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/647931584",
    "lean",
    "Lean Zulip announcements",
