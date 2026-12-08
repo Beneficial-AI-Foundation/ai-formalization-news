@@ -4,6 +4,10 @@ All notable changes to the AI and formalization news site are recorded here: wha
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-08
+
+AI lab news, repeats of one story shown as one entry, and a Top view that ranks stories by importance.
+
 ### Added
 
 - A Top view: "Sorting: Newest | Top" above the list orders stories by importance, from Claude's score, how many platforms carried the story, and Hacker News points or Hugging Face upvotes, with older stories sinking: each doubling of importance counts as a week fresher ([#31]).
@@ -30,7 +34,8 @@ The first tagged release: the site as it has run since 23 November 2026.
 - Job posts and funding calls are left out, whatever their source, and the Lean 4 exercise series on the #leanprover feed is skipped ([#16]).
 - This changelog, and a footer line with the site's version and links to its release notes and source code ([#23]).
 
-[Unreleased]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/releases/tag/v0.2.0
 [0.1.0]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/releases/tag/v0.1.0
 [#2]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/2
 [#3]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/3

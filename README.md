@@ -207,16 +207,16 @@ GitHub disables scheduled workflows in a public repository after 60 days with no
 
 Changes to `main` go through pull requests. Each pull request adds a line to `CHANGELOG.md` under Unreleased, in the group that fits (Added, Changed, Fixed or Removed), written for readers of the page and linking to the pull request; the pull request form has a reminder. A change nobody outside would notice, such as a test or a comment, needs no line, and neither does a fix to an item on the `data` branch.
 
-Releases mark milestones, not every change: v0.1.0 is the site as it ran in December 2026, v0.2.0 is to add lab news, grouping and ranking, and v1.0.0 to run the hourly job on the Lean backend ([issue #23](https://github.com/Beneficial-AI-Foundation/ai-formalization-news/issues/23)). Version numbers follow Semantic Versioning, so a fix between milestones would be, for example, v0.1.1. To release version 0.2.0:
+Releases mark milestones, not every change: v0.1.0 is the site as it ran in December 2026, v0.2.0 (8 December 2026) added lab news, grouping and ranking, and v1.0.0 is to run the hourly job on the Lean backend ([issue #23](https://github.com/Beneficial-AI-Foundation/ai-formalization-news/issues/23)). Version numbers follow Semantic Versioning, so a fix between milestones would be, for example, v0.2.1. To release version 1.0.0:
 
-1. In a pull request, move the lines under Unreleased into a new section `## [0.2.0] - YYYY-MM-DD` below an empty `## [Unreleased]`, and update the links at the end of the file: `[Unreleased]` compares from `v0.2.0`, and a new `[0.2.0]` link points at its release. Set the same version in the footer text of `site/index.html` and in `pyproject.toml`. A test checks that the three agree and that the changelog's headings, dates and links are in order.
+1. In a pull request, move the lines under Unreleased into a new section `## [1.0.0] - YYYY-MM-DD` below an empty `## [Unreleased]`, and update the links at the end of the file: `[Unreleased]` compares from `v1.0.0`, and a new `[1.0.0]` link points at its release. Set the same version in the footer text of `site/index.html` and in `pyproject.toml`. A test checks that the three agree and that the changelog's headings, dates and links are in order.
 2. After merging, tag the release pull request's merge commit, with that commit's changelog section as the notes. Until the release exists, the footer's "latest release" link still opens the previous one.
 
    ```
    sha=$(gh pr view NUMBER --json mergeCommit --jq .mergeCommit.oid)
    git fetch origin && git switch --detach "$sha"
-   notes=$(mktemp) && .venv/bin/python -m news.changelog 0.2.0 > "$notes" &&
-     gh release create v0.2.0 --target "$sha" --title v0.2.0 --notes-file "$notes"
+   notes=$(mktemp) && .venv/bin/python -m news.changelog 1.0.0 > "$notes" &&
+     gh release create v1.0.0 --target "$sha" --title v1.0.0 --notes-file "$notes"
    git switch main
    ```
 
