@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-08T08:24:59Z</updated>
+ <updated>2026-12-08T11:21:07Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117750371255156094</id>
+  <title>Physlib: A community-run library of formalized physics. ~ Joseph Tooby-Smith. https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.p…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117750371255156094" rel="alternate" />
+  <published>2026-12-08T11:07:57Z</published>
+  <updated>2026-12-08T11:07:57Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Mastodon post by Joseph Tooby-Smith presenting Physlib, a community-run library of formalized physics in Lean. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860</id>
   <title>Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf…</title>
@@ -720,17 +732,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A video playlist course teaching Lean 4 to developers and mathematicians. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720</id>
-  <title>Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720" rel="alternate" />
-  <published>2026-12-04T10:29:11Z</published>
-  <updated>2026-12-04T10:29:11Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Joachim Breitner's blog post titled "Riemann con leche", tagged with Lean, ITP and AI for math topics. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

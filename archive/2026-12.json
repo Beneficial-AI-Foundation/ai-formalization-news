@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:a9a292d0bf4405ca",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Physlib: A community-run library of formalized physics. ~ Joseph Tooby-Smith. https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.p…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117750371255156094",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-08T11:07:57Z",
+   "fetched": "2026-12-08T11:21:07Z",
+   "source_text": "Physlib: A community-run library of formalized physics. ~ Joseph Tooby-Smith. https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.pdf #LeanProver #LeanLang #ITP #Physics",
+   "summary": "Mastodon post by Joseph Tooby-Smith presenting Physlib, a community-run library of formalized physics in Lean.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:5b494d42e35d478f",
    "type": "social",
    "source": "#itp on Mathstodon",

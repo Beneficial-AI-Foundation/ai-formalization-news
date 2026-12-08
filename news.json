@@ -1,7 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-08T08:24:59Z",
+ "updated": "2026-12-08T11:21:07Z",
  "items": [
+  {
+   "id": "u:a9a292d0bf4405ca",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Physlib: A community-run library of formalized physics. ~ Joseph Tooby-Smith. https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.p…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117750371255156094",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-08T11:07:57Z",
+   "fetched": "2026-12-08T11:21:07Z",
+   "source_text": "Physlib: A community-run library of formalized physics. ~ Joseph Tooby-Smith. https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.pdf #LeanProver #LeanLang #ITP #Physics",
+   "summary": "Mastodon post by Joseph Tooby-Smith presenting Physlib, a community-run library of formalized physics in Lean.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
   {
    "id": "u:5b494d42e35d478f",
    "type": "social",
@@ -7120,24 +7138,6 @@
    "source_text": "Einstein notation ($\\mathsf{einsum}$) is a widely adopted tensor operation that has proven useful in areas such as machine learning and quantum computing. But it had no formal semantics until recently, and its properties had no mechanized verification. We formalize the denotational semantics of a language of tensors (multi-dimensional arrays) that supports $\\mathsf{einsum}$ and repeated tensors ($\\mathsf{expand}$). With this semantics, we verify equational rewriting rules about $\\mathsf{einsum}$ and $\\mathsf{expand}$ that improve the performance of tensor computation. Whereas typical…",
    "summary": "Formalizes the denotational semantics of einsum-style tensor operations and mechanically verifies rewriting rules that improve tensor performance.",
    "score": 3,
-   "relevant": true,
-   "same_as": null
-  },
-  {
-   "id": "u:0f2fd79426988985",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-quantum-computation: A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables.",
-   "url": "https://github.com/google-deepmind/formal-quantum-computation",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-11-14T00:01:30Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "A Lean 4 library for formally specifying and verifying quantum programs, grounded in quantum Hoare logic with classical variables. (GitHub repository, created 14 Nov 2026).",
-   "summary": "DeepMind GitHub library in Lean 4 for specifying and verifying quantum programs using quantum Hoare logic.",
-   "score": 4,
    "relevant": true,
    "same_as": null
   }
