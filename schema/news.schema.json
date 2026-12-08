@@ -32,6 +32,7 @@
         "score": {"type": ["integer", "null"], "minimum": 1, "maximum": 5},
         "relevant": {"type": ["boolean", "null"]},
         "group": {"type": "string", "pattern": "^(arxiv|zulip|u):[A-Za-z0-9./\\-]+$", "description": "In news.json only: the id of the lead of the item's group of related items (news/groups.py). Items with the same group show as one entry."},
+        "same_as": {"type": ["string", "null"], "pattern": "^(arxiv|zulip|u):[A-Za-z0-9./\\-]+$", "description": "Set once Claude has checked the item for repeats (news.claude.match): the id of another item it found reports the same news event, or null for none. Absent on items never checked. news/groups.py joins the two in a group when both are visible and the group stays within 7 days; a value naming a hidden or missing item is ignored."},
         "hidden": {"const": true, "description": "Judged off topic by Claude, from a source that is not trusted: left out of news.json, search.json and the feed, and listed in hidden.json."}
       }
     }

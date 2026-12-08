@@ -25,7 +25,7 @@ flowchart TD
     rel -- no --> hidden(["Hidden, in hidden.json:<br>the switch below the<br>list shows it"])
 ```
 
-Items on the page go into `news.json` (newest 300 entries), `search.json` and `feed.xml` (newest 50 entries). Related items show as one entry that opens to list the others (`news/groups.py`): repositories from the same GitHub owner whose names differ only by a year, decade or version (`formal-papers`, `formal-papers-2026`), and a social post or Lean Zulip topic whose text links to exactly one other item. A group spans at most 7 days, from its first item to its last. The job commits to the `data` branch only if something changed, then deploys the page. Items Claude could not judge are retried on later runs for up to 3 days; an item Claude refuses to judge is not sent again. Hacker News stories also need 5 points.
+Items on the page go into `news.json` (newest 300 entries), `search.json` and `feed.xml` (newest 50 entries). Related items show as one entry that opens to list the others (`news/groups.py`): repositories from the same GitHub owner whose names differ only by a year, decade or version (`formal-papers`, `formal-papers-2026`), a social post or Lean Zulip topic whose text links to exactly one other item, and items Claude finds report the same news event (the same announcement, release, paper or repository, from different sources). A group spans at most 7 days, from its first item to its last. The job commits to the `data` branch only if something changed, then deploys the page. Items Claude could not judge are retried on later runs for up to 3 days; an item Claude refuses to judge is not sent again. Hacker News stories also need 5 points.
 
 Broad sources take a shorter path: every Hacker News story with 200 points or more (`hackernews-top`) and every post on the AI labs' blogs (Google DeepMind, OpenAI, Anthropic news, research and engineering, Mistral) go straight to Claude, whatever their words; these sources are marked `needs_claude`. Claude's verdict comes before anything is stored: on topic, the post is kept like any item; off topic, it is dropped, not hidden, so the hidden list is not filled with general news. Without Claude these posts wait; these sources are always fetched in full, so a post left unjudged comes back on the next run. Anthropic has no feed of its own, so its three come from a third-party project (Olshansk/rss-feeds) that scrapes its pages; Meta is left out because that project's Meta feed stopped in July 2026.
 
@@ -41,6 +41,7 @@ Where each rule is set:
 | When a source counts as stopped | `stale_after_days` for the source (the AI lab blogs) |
 | The model, and how many items it judges per run | `claude.model` (or the repository variable `CLAUDE_MODEL`) and `claude.max_items_per_run` |
 | What counts as relevant | the instructions to Claude (`SYSTEM_PROMPT`) in `news/claude.py` |
+| What counts as the same news event | the instructions to Claude (`MATCH_PROMPT`) in `news/claude.py` |
 
 Step by step:
 
@@ -53,6 +54,8 @@ Step by step:
    Two types get special handling. Calls for papers and announcements of conferences, workshops, schools, courses and competitions are typed `event` and have their own Events button (posts from Bluesky and Mastodon stay under Social). Job and position posts, scholarships, fellowships, and grant or funding calls are typed `opportunity` and hidden from every source, trusted or not; from a `needs_claude` source they are dropped. The Lean 4 exercise series on Mathstodon ("Lean 4 challenge N", "Reto N de Lean 4") is skipped at the source by `exclude_titles`.
 
    The Proof assistants button shows news from the community of any proof assistant (Lean and Mathlib, Isabelle, Rocq, Agda, HOL and others): releases, libraries and tools built for one, formalization projects and milestones, and community announcements. In the data and in links the type keeps its original name, `lean` (for example `#lean`); Claude answers `proof_assistant`, which the job stores as `lean`.
+
+   A second Claude request, at medium effort, checks each item judged in the last 3 days, once, against the judged items on the page published nearest to it, within 7 days, and asks whether it reports the same news event as one of them. The answer is stored on the item as `same_as`: the other item's id, or `null` for none. An item without a usable answer (an API error, a refusal, an answer naming an item too far apart) is checked again on the next run, within those 3 days.
 6. The job groups related items (see above), then writes `news.json` (newest 300 entries), `hidden.json` (newest 300 hidden items), `archive/YYYY-MM.json` (every kept item, never trimmed), `search.json` (compact rows for search), `meta.json` (run time, counts, errors) and `feed.xml`, checks them against `schema/news.schema.json`, commits them to the `data` branch only if items changed, and deploys the page (trying twice more, 2 and 5 minutes later, if GitHub's deploy fails).
 
 A failing source never stops the run; its error shows in `meta.json` and on the page.
@@ -80,6 +83,7 @@ Every item is stored in `archive/YYYY-MM.json` on the `data` branch, where `YYYY
 | Hide an item | Add the line `"hidden": true,`. The item moves behind the switch below the list. This works for items from `trusted` sources too. |
 | Take an item off the site entirely | Delete its whole `{ ... }` block, and the comma that separates it from the next block. `seen.json` keeps the item from coming back. |
 | Correct a summary | Edit `summary`, at most 160 characters. |
+| Take an item out of a group Claude made | Change its `same_as` to `null`. If other items name this one in their `same_as`, change theirs too. Groups made by the fixed rules (repository names, links) cannot be undone this way. An id that names no item on the page is ignored (the items stay apart), so check the spelling when adding one by hand. To have Claude check an item again, delete its `same_as` line; this works only within 3 days of the item's `fetched` time. |
 | Have Claude judge an item again | Set `relevant`, `score` and `summary` to `null`, and delete `"hidden": true` if it is there. This works only within 3 days of the item's `fetched` time, and Claude may hide it again. |
 
 Check the "Update news" run after your edit. A file that is not valid JSON (often a missing or extra comma) or that breaks a rule in `schema/news.schema.json` (such as a summary over 160 characters) stops the run: the page stops updating, while still showing its last good version, until the file is fixed. If the hourly job is running when you commit, it replays its own commit on top of yours, so your edit is not lost; if both changed the same lines, that run fails and the next run starts from your edit.
@@ -142,7 +146,7 @@ The keyword list, the Claude model and the synonym groups are in the same two co
 - Add `ANTHROPIC_API_KEY` as a secret of the `github-pages` environment (Settings, Environments, github-pages, Environment secrets, Add environment secret). The workflow switches the Claude step on only when the secret exists.
 - Why an environment secret: only jobs running on `main` may use the `github-pages` environment, so only they can read its secrets. A repository secret would also reach a workflow pushed on any branch, and every BAIF member can push branches here. A repository secret with the same name still works, but is less protected.
 - The model is `claude-haiku-5-5` by default (`claude.model` in `config/sources.yaml`). To change it without a commit, set the repository variable `CLAUDE_MODEL`.
-- Each run logs input and output token counts; `meta.json` keeps them under `claude`.
+- Each run logs input and output token counts; `meta.json` keeps them under `claude`, the same-story check included, with `same_story_checked` and `same_story_found` counting its answers.
 - If Claude refuses to judge an item (rare), the item is kept with its source text and no summary, and is not sent again. With a Sonnet or Opus model the request first falls back to another model server-side; a refusal means the whole chain declined.
 - Set a monthly spending cap on the key in the Claude Console.
 

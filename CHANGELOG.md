@@ -6,6 +6,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 
 ### Added
 
+- Repeats of one story from different sources now show as one entry too, such as a paper and the posts sharing it, or a release and the Hacker News story about it: Claude checks each new item against the week's items for the same news event ([#30]).
 - AI lab news: the Anthropic news, research and engineering blogs and Mistral's blog, with Google DeepMind's and OpenAI's, are judged by Claude instead of the keyword list, so lab announcements without formal-methods words get through. Security and cryptography now count where AI or formal methods are involved, such as the Anthropic and OpenAI statement on weaknesses their models found in cryptography. A source that stops posting is marked "no recent posts" ([#29]).
 - Related items show as one entry with a list of the others: a series of new repositories from one GitHub owner, such as Google DeepMind's 42 `formal-papers` repositories, and posts that link to an item on the page. Search and the feed show one entry per group too ([#28]).
 
@@ -49,3 +50,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#27]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/27
 [#28]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/28
 [#29]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/29
+[#30]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/30

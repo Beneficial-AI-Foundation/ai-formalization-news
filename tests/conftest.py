@@ -10,6 +10,7 @@ from typing import Any
 
 import pytest
 
+from news.claude import MATCH_PROMPT
 from news.config import load_config
 from news.net import FetchError
 from news.sources import (SourceResult, arxiv, arxiv_rss, feed, github_releases, github_repos, hackernews, hf_papers,
@@ -99,18 +100,29 @@ class FakeClaude:
     item dicts sent and returning (stop_reason, list of judgement dicts or None).
     None rows give the text a real reply would have: prose for a refusal, JSON
     cut off for max_tokens. When the script runs out, every item is judged relevant.
+
+    Same-story requests (news.claude.match) go to `match_requests` instead, so tests that
+    count judge requests see only those. `match_script` holds one callable per such request,
+    taking the ids to check and the item dicts sent and returning (stop_reason, list of
+    {"id", "same_as"} dicts or None); when it runs out, no item matches. `match_tokens`
+    adds up the input tokens these replies report.
     """
 
-    def __init__(self, script=None, error: Exception | None = None):
+    def __init__(self, script=None, error: Exception | None = None, match_script=None):
         self.script = list(script or [])
+        self.match_script = list(match_script or [])
         self.error = error
         self.requests: list[dict[str, Any]] = []
+        self.match_requests: list[dict[str, Any]] = []
+        self.match_tokens = 0
         self.messages = SimpleNamespace(create=self._create)
         self.beta = SimpleNamespace(messages=SimpleNamespace(create=self._create))
 
     def _create(self, **kwargs):
         import json
 
+        if kwargs.get("system") == MATCH_PROMPT:
+            return self._match(kwargs)
         self.requests.append(kwargs)
         if self.error is not None:
             raise self.error
@@ -136,4 +148,29 @@ class FakeClaude:
             stop_details=details,
             content=[SimpleNamespace(type="text", text=text)],
             usage=SimpleNamespace(input_tokens=100 * len(lines), output_tokens=30 * len(lines)),
+        )
+
+    def _match(self, kwargs):
+        import json
+
+        self.match_requests.append(kwargs)
+        if self.error is not None:
+            raise self.error
+        body = kwargs["messages"][0]["content"]
+        items = [json.loads(line) for line in body.split("</items>")[0].splitlines() if line.startswith("{")]
+        check = body.split("<check>")[1].split("</check>")[0].split()
+        step = self.match_script.pop(0) if self.match_script else None
+        stop, rows = ("end_turn", [{"id": c, "same_as": ""} for c in check]) if step is None else step(check, items)
+        if rows is not None:
+            text = json.dumps({"items": rows})
+        elif stop == "refusal":
+            text = "I can't help with comparing these items."
+        else:
+            text = '{"items": [{"id": "'
+        self.match_tokens += 10 * len(items)
+        return SimpleNamespace(
+            stop_reason=stop,
+            stop_details=None,
+            content=[SimpleNamespace(type="text", text=text)],
+            usage=SimpleNamespace(input_tokens=10 * len(items), output_tokens=10 * len(check)),
         )
