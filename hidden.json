@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06T08:23:02Z",
+ "updated": "2026-12-08T03:23:41Z",
  "items": [
   {
    "id": "u:dc560b621f045e7c",
@@ -16,6 +16,24 @@
    "fetched": "2026-12-06T08:23:02Z",
    "source_text": "Link: https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50781318",
    "summary": "Linked essay argues that AI mathematics does not rely on brute force; the text gives no detail on formal proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.09162",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Undecidability of the square term matrix problem",
+   "url": "https://arxiv.org/abs/2612.09162",
+   "authors": [
+    "Søren Riis"
+   ],
+   "published": "2026-12-05T20:33:08Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Can three given terms in three variables define a bijection of $A^3$ for some finite set $A$ with at least two elements, when each operation symbol can be assigned any table? This problem is undecidable, even for a fixed signature of one constant and three binary operations. The proof uses a marker lemma that makes bijectivity force a pointwise identity. With affine operations over finite vector spaces, the decision problem is polynomial-time solvable. For each fixed $d\\ge3$, the undecidability theorem also gives a one-unit gap: deciding whether a term tuple can attain at least $n^d$…",
+   "summary": "Shows that the square term matrix problem for bijections of finite sets is undecidable, with a polynomial-time case for affine operations over vector spaces.",
    "score": 1,
    "relevant": false,
    "hidden": true

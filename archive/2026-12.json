@@ -599,6 +599,42 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.09162",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Undecidability of the square term matrix problem",
+   "url": "https://arxiv.org/abs/2612.09162",
+   "authors": [
+    "Søren Riis"
+   ],
+   "published": "2026-12-05T20:33:08Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Can three given terms in three variables define a bijection of $A^3$ for some finite set $A$ with at least two elements, when each operation symbol can be assigned any table? This problem is undecidable, even for a fixed signature of one constant and three binary operations. The proof uses a marker lemma that makes bijectivity force a pointwise identity. With affine operations over finite vector spaces, the decision problem is polynomial-time solvable. For each fixed $d\\ge3$, the undecidability theorem also gives a one-unit gap: deciding whether a term tuple can attain at least $n^d$…",
+   "summary": "Shows that the square term matrix problem for bijections of finite sets is undecidable, with a polynomial-time case for affine operations over vector spaces.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.09157",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Lean Adoption in Engineering Research: A Longitudinal Empirical Study of arXiv Preprints and Formal Proof Artifacts",
+   "url": "https://arxiv.org/abs/2612.09157",
+   "authors": [
+    "Scott Moeller",
+    "Bhaskar Krishnamachari"
+   ],
+   "published": "2026-12-05T20:26:47Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Mathematical models and proofs underpin much of theoretical engineering research. Recent advances in machine-checked proofs, particularly with Lean and AI-assisted proof construction, raise the question of how this practice is spreading from mathematics into engineering. We examine 12,613 arXiv preprints across 15 engineering and applied-theory categories in three matched 19-day windows. The share reporting a Lean proof at first submission rose from zero in November 2025 to 0.17% in May 2026 and 1.28% in November 2026. Among November papers estimated to contain original mathematical…",
+   "summary": "Measures how often arXiv engineering preprints report Lean proofs over time, finding the share rising from zero to 1.28% by November 2026.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:2c98554e52d418e1",
    "type": "news",
    "source": "Lean Zulip discussions",
@@ -648,6 +684,23 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.08936",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO",
+   "url": "https://arxiv.org/abs/2612.08936",
+   "authors": [
+    "Bertil Braun"
+   ],
+   "published": "2026-12-05T14:34:55Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "When a language model learns from its own attempts at a task with a checkable outcome, should it imitate only its successes, or should every step be rewarded by how much it helped? We study this choice in formal theorem proving, where Lean 4 checks every proof exactly. Our prover combines a 4-billion-parameter policy, a 2-billion-parameter value model that estimates how far a proof state is from done, and best-first search, trained in a closed loop on its own search trees. A first reinforcement-learning run raised the share of 2,000 held-out problems from the training distribution that the…",
+   "summary": "Compares expert iteration and GRPO for training a 4B Lean 4 theorem prover with search and reinforcement learning under matched compute budgets.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:5eae38ca5c1ab182",
    "type": "news",
    "source": "Hacker News",
@@ -662,6 +715,24 @@
    "source_text": "Link: https://brightsec.com/resources/research/findings/. Discussed on Hacker News: 5 points, 3 comments. https://news.ycombinator.com/item?id=50772544",
    "summary": "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.08781",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Sound and Complete Calculi for Deep and Shallow Embeddings of Modal Logics in HOL",
+   "url": "https://arxiv.org/abs/2612.08781",
+   "authors": [
+    "Christoph Benzmüller",
+    "Luca Pasetto"
+   ],
+   "published": "2026-12-05T11:02:57Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Shallow embeddings of modal logics in classical higher-order logic (HOL) make the automation of proof assistants available for these logics. However, they have no object-level syntax and hence no proof calculi. We obtain such calculi from a deep embedding. Benzmueller (CADE 2025) related a deep embedding of propositional modal logic to two shallow embeddings by faithfulness theorems. In the maximal shallow embedding, a formula takes the set of worlds, the accessibility relation and the valuation as arguments. In the minimal one, as in earlier shallow embeddings, a formula is a predicate on…",
+   "summary": "Gives sound and complete proof calculi for modal logics via deep embeddings, relating them to shallow embeddings in classical higher-order logic for proof…",
+   "score": 3,
    "relevant": true
   },
   {
@@ -1273,6 +1344,77 @@
    "fetched": "2026-12-05T02:25:05Z",
    "source_text": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
    "summary": "Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:e60e38ec0b08d98a",
+   "type": "news",
+   "source": "Anthropic News",
+   "source_id": "anthropic-news",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "authors": [],
+   "published": "2026-12-05T00:00:00Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+   "summary": "Anthropic and OpenAI joint statement on cryptography weaknesses their researchers found while testing unreleased models, and support for post-quantum standards.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.08419",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
+   "url": "https://arxiv.org/abs/2612.08419",
+   "authors": [
+    "Kostas Stathis"
+   ],
+   "published": "2026-12-04T23:23:46Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Formalizing knowledge expressed in natural language is a key challenge of knowledge representation, and its bottleneck helped define knowledge engineering. Large language models reopen it as autoformalization: translating informal language into formal representations that machines can reason with. Mathematics came first, thanks to its checkers and libraries, but most domains lack both. We argue that autoformalization should be viewed not merely as a task of semantic parsing but as one of knowledge engineering, in which formal theories are constructed by making explicit the assumptions left…",
+   "summary": "Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.08350",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+   "url": "https://arxiv.org/abs/2612.08350",
+   "authors": [
+    "Oren E. Hartstein",
+    "Denis F. Lim",
+    "Harsh Soni",
+    "Ke Zhang",
+    "Luiza Corpaci",
+    "Shivam Raval"
+   ],
+   "published": "2026-12-04T21:53:32Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search. We describe an experimental methodology that avoids this for a controlled class of statements. Deterministic renderers turn a formal statement into several matched natural-language versions. Models are asked to recover the formal statement from one of these versions, and their answers are graded against the original. This allows faithfulness to be measured exactly on text that describes everyday objects and actions, which…",
+   "summary": "Proposes a method to measure autoformalization faithfulness exactly by rendering formal statements into matched natural-language versions and grading…",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.08225",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+   "url": "https://arxiv.org/abs/2612.08225",
+   "authors": [
+    "Ahmad B. Hassanat"
+   ],
+   "published": "2026-12-04T19:18:41Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "In November 2026 Levent Alpöge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was written by Claude: about 300,000 lines of code that compile against Mathlib and prove Mathlib's RiemannHypothesis using only Lean's three standard axioms. Kernel checking does not by itself give mathematicians a human understanding of the argument, or a check that the formal statement says what is intended, and the readable edition is far longer…",
+   "summary": "Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib.",
    "score": 4,
    "relevant": true
   },

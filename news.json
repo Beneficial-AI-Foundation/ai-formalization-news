@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T02:25:38Z",
+ "updated": "2026-12-08T03:23:41Z",
  "items": [
   {
    "id": "u:92d990962796c55e",
@@ -597,6 +597,24 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.09157",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Lean Adoption in Engineering Research: A Longitudinal Empirical Study of arXiv Preprints and Formal Proof Artifacts",
+   "url": "https://arxiv.org/abs/2612.09157",
+   "authors": [
+    "Scott Moeller",
+    "Bhaskar Krishnamachari"
+   ],
+   "published": "2026-12-05T20:26:47Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Mathematical models and proofs underpin much of theoretical engineering research. Recent advances in machine-checked proofs, particularly with Lean and AI-assisted proof construction, raise the question of how this practice is spreading from mathematics into engineering. We examine 12,613 arXiv preprints across 15 engineering and applied-theory categories in three matched 19-day windows. The share reporting a Lean proof at first submission rose from zero in November 2025 to 0.17% in May 2026 and 1.28% in November 2026. Among November papers estimated to contain original mathematical…",
+   "summary": "Measures how often arXiv engineering preprints report Lean proofs over time, finding the share rising from zero to 1.28% by November 2026.",
+   "score": 2,
+   "relevant": true
+  },
+  {
    "id": "u:2c98554e52d418e1",
    "type": "news",
    "source": "Lean Zulip discussions",
@@ -647,6 +665,23 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.08936",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO",
+   "url": "https://arxiv.org/abs/2612.08936",
+   "authors": [
+    "Bertil Braun"
+   ],
+   "published": "2026-12-05T14:34:55Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "When a language model learns from its own attempts at a task with a checkable outcome, should it imitate only its successes, or should every step be rewarded by how much it helped? We study this choice in formal theorem proving, where Lean 4 checks every proof exactly. Our prover combines a 4-billion-parameter policy, a 2-billion-parameter value model that estimates how far a proof state is from done, and best-first search, trained in a closed loop on its own search trees. A first reinforcement-learning run raised the share of 2,000 held-out problems from the training distribution that the…",
+   "summary": "Compares expert iteration and GRPO for training a 4B Lean 4 theorem prover with search and reinforcement learning under matched compute budgets.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:5eae38ca5c1ab182",
    "type": "news",
    "source": "Hacker News",
@@ -661,6 +696,24 @@
    "source_text": "Link: https://brightsec.com/resources/research/findings/. Discussed on Hacker News: 5 points, 3 comments. https://news.ycombinator.com/item?id=50772544",
    "summary": "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
    "score": 2,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.08781",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Sound and Complete Calculi for Deep and Shallow Embeddings of Modal Logics in HOL",
+   "url": "https://arxiv.org/abs/2612.08781",
+   "authors": [
+    "Christoph Benzmüller",
+    "Luca Pasetto"
+   ],
+   "published": "2026-12-05T11:02:57Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Shallow embeddings of modal logics in classical higher-order logic (HOL) make the automation of proof assistants available for these logics. However, they have no object-level syntax and hence no proof calculi. We obtain such calculi from a deep embedding. Benzmueller (CADE 2025) related a deep embedding of propositional modal logic to two shallow embeddings by faithfulness theorems. In the maximal shallow embedding, a formula takes the set of worlds, the accessibility relation and the valuation as arguments. In the minimal one, as in earlier shallow embeddings, a formula is a predicate on…",
+   "summary": "Gives sound and complete proof calculi for modal logics via deep embeddings, relating them to shallow embeddings in classical higher-order logic for proof…",
+   "score": 3,
    "relevant": true
   },
   {
@@ -1305,6 +1358,77 @@
    "fetched": "2026-12-05T02:25:05Z",
    "source_text": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
    "summary": "Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "u:e60e38ec0b08d98a",
+   "type": "news",
+   "source": "Anthropic News",
+   "source_id": "anthropic-news",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "authors": [],
+   "published": "2026-12-05T00:00:00Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+   "summary": "Anthropic and OpenAI joint statement on cryptography weaknesses their researchers found while testing unreleased models, and support for post-quantum standards.",
+   "score": 4,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.08419",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
+   "url": "https://arxiv.org/abs/2612.08419",
+   "authors": [
+    "Kostas Stathis"
+   ],
+   "published": "2026-12-04T23:23:46Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Formalizing knowledge expressed in natural language is a key challenge of knowledge representation, and its bottleneck helped define knowledge engineering. Large language models reopen it as autoformalization: translating informal language into formal representations that machines can reason with. Mathematics came first, thanks to its checkers and libraries, but most domains lack both. We argue that autoformalization should be viewed not merely as a task of semantic parsing but as one of knowledge engineering, in which formal theories are constructed by making explicit the assumptions left…",
+   "summary": "Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics.",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.08350",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+   "url": "https://arxiv.org/abs/2612.08350",
+   "authors": [
+    "Oren E. Hartstein",
+    "Denis F. Lim",
+    "Harsh Soni",
+    "Ke Zhang",
+    "Luiza Corpaci",
+    "Shivam Raval"
+   ],
+   "published": "2026-12-04T21:53:32Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search. We describe an experimental methodology that avoids this for a controlled class of statements. Deterministic renderers turn a formal statement into several matched natural-language versions. Models are asked to recover the formal statement from one of these versions, and their answers are graded against the original. This allows faithfulness to be measured exactly on text that describes everyday objects and actions, which…",
+   "summary": "Proposes a method to measure autoformalization faithfulness exactly by rendering formal statements into matched natural-language versions and grading…",
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "arxiv:2612.08225",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+   "url": "https://arxiv.org/abs/2612.08225",
+   "authors": [
+    "Ahmad B. Hassanat"
+   ],
+   "published": "2026-12-04T19:18:41Z",
+   "fetched": "2026-12-08T03:23:41Z",
+   "source_text": "In November 2026 Levent Alpöge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was written by Claude: about 300,000 lines of code that compile against Mathlib and prove Mathlib's RiemannHypothesis using only Lean's three standard axioms. Kernel checking does not by itself give mathematicians a human understanding of the argument, or a check that the formal statement says what is intended, and the readable edition is far longer…",
+   "summary": "Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib.",
    "score": 4,
    "relevant": true
   },
@@ -6186,138 +6310,6 @@
    "source_text": "We present CompCert4Lean, a large-scale port of CompCert 3.17's verified compiler core from Rocq to Lean, completed in approximately six weeks by one expert directing parallel LLM agents. Our migration workflow partitions the development along its dependencies, audits translated definitions and theorem statements before large-scale proof reconstruction, and then reconstructs proofs in parallel against stable interfaces. The resulting compiler covers typed CompCert C through x86-64 assembly, discharges all 4,908 recorded proof obligations without project-specific axioms, and produces…",
    "summary": "CompCert4Lean ports CompCert's verified compiler core from Rocq to Lean in six weeks using parallel LLM agents, discharging all 4,908 proof obligations.",
    "score": 4,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.21009",
-   "type": "paper",
-   "source": "arXiv eess.SY",
-   "source_id": "arxiv-api",
-   "title": "Learning and Verifying Stabilizing Controllers with Structured Neural Control Lyapunov Functions",
-   "url": "https://arxiv.org/abs/2611.21009",
-   "authors": [
-    "Jose Luis Ledesma Martin",
-    "Patricia Pauli"
-   ],
-   "published": "2026-11-16T12:33:24Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "This work investigates the joint learning of neural controllers and control Lyapunov functions (CLFs) for nonlinear discrete-time systems. We exploit the structural properties of Input Convex Neural Networks and Polyak-Łojasiewicz Networks to guarantee positive definiteness of CLF candidates by construction, reducing the conditions requiring formal verification. We develop a mixed-integer programming framework to formally verify the remaining stability conditions and introduce an iterative region of attraction (ROA) expansion procedure to enlarge the certified ROA without retraining…",
-   "summary": "Learns neural controllers and control Lyapunov functions with structural guarantees, using mixed-integer programming to formally verify stability conditions.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.20781",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Verification-Guided Safety-Repair of Learned Controllers",
-   "url": "https://arxiv.org/abs/2611.20781",
-   "authors": [
-    "Fabian Kresse",
-    "Sobhan Gharanfoli",
-    "Nikolaus Vertovec",
-    "Alessandro Abate",
-    "Thomas A. Henzinger",
-    "Christoph H. Lampert"
-   ],
-   "published": "2026-11-16T09:31:42Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Formal verification can certify that a learned controller is safe. But what should be done when verification fails? Simply suppressing actions that lead to unsafe next states is insufficient because the dangerous action that ultimately caused the safety violation might have occurred many steps earlier. Retraining modifies the policy globally, thereby potentially introducing new failures. Instead, we introduce ReachECO, a verification-guided repair procedure that exploits the information of failed multi-step reachability analysis for synthesizing explicit constraints on controller behavior…",
-   "summary": "ReachECO uses failed multi-step reachability analysis to synthesize constraints that repair learned controllers for safety.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:468a3240a3c2be4d",
-   "type": "social",
-   "source": "#rocq on Mathstodon",
-   "source_id": "mathstodon-rocq",
-   "title": "We've had extremely light weight versions of this for ages in #rocq. Some tactics (e.g. auto) are basically trying to auto-generate…",
-   "url": "https://chaos.social/@raichoo/117625215008934995",
-   "authors": [
-    "@raichoo@chaos.social"
-   ],
-   "published": "2026-11-16T08:39:04Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "We've had extremely light weight versions of this for ages in #rocq. Some tactics (e.g. auto) are basically trying to auto-generate proofs. Actually having some sort of AI generated and simplified proof would probably be more informative than `Proof. auto. Qed.` Letting a computer check that the…",
-   "summary": "Discussion of AI-generated simplified proofs compared with Rocq tactics like auto that generate proofs automatically.",
-   "score": 2,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.20671",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "source_id": "arxiv-api",
-   "title": "MASTA: A Feedback-Scheduled Multi-Agent System for End-to-End Tamarin Modeling and Analysis",
-   "url": "https://arxiv.org/abs/2611.20671",
-   "authors": [
-    "Yongkang Xiao",
-    "Qiyi Deng",
-    "Jing Chen",
-    "Min Shi",
-    "Ju Ma",
-    "Ruiying Du"
-   ],
-   "published": "2026-11-16T07:33:22Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Tamarin-based formal verification of security protocols requires expert-authored multiset rewriting rules and temporal-logic lemmas. Translating a natural-language protocol description into a complete formal model with an LLM is hard because syntactic, reachability, and property-level errors compound across the multi-step modeling process, and a single agent that both authors and self-evaluates cannot reliably localize them. We present MASTA, a multi-agent system that addresses these difficulties through three innovations. First, an operational--evaluative role decomposition assigns rule…",
-   "summary": "MASTA is a multi-agent system that turns natural-language protocol descriptions into complete Tamarin models for security protocol verification.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "arxiv:2611.20576",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Partial Borrows in Rust",
-   "url": "https://arxiv.org/abs/2611.20576",
-   "authors": [
-    "Sasha Pak",
-    "Richard Willie",
-    "Umang Mathur",
-    "Fabian Muehlboeck",
-    "Alex Potanin"
-   ],
-   "published": "2026-11-16T06:00:59Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Rust ensures memory safety by requiring exclusive access to mutably borrowed data. However, a borrow can prevent access to more data than necessary. For example, a method with an &mut self parameter borrows the entire struct, even when the method uses only some of its fields. Calling the method can therefore conflict with an existing borrow of a field the method never uses, causing Rust to reject the program. Resolving such conflicts can require programmers to compromise useful abstractions, make non-local changes to their programs, or worse, resort to unsafe code. We introduce view types, a…",
-   "summary": "Introduces view types for Rust to allow partial borrows, so methods can borrow only the fields they use, reducing borrow conflicts.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:0c2bca83aac92188",
-   "type": "news",
-   "source": "Anthropic Research",
-   "source_id": "anthropic-research",
-   "title": "Updating our coordinated vulnerability disclosure policy timelines",
-   "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-   "authors": [],
-   "published": "2026-11-16T00:00:00Z",
-   "fetched": "2026-12-07T10:21:50Z",
-   "source_text": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
-   "summary": "Anthropic shortens its coordinated vulnerability disclosure window from 90 to 30 days for high and critical issues, and 45 days for others.",
-   "score": 3,
-   "relevant": true
-  },
-  {
-   "id": "u:3bb52d5ae84c9b58",
-   "type": "social",
-   "source": "#rocq on Mathstodon",
-   "source_id": "mathstodon-rocq",
-   "title": "TIL: #Coq has been renamed to #Rocq. I wonder why 🤔 What's next? Renaming Uranus? (inb4 Urectum)",
-   "url": "https://chaos.social/@raichoo/117622918546222228",
-   "authors": [
-    "@raichoo@chaos.social"
-   ],
-   "published": "2026-11-15T22:55:03Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "TIL: #Coq has been renamed to #Rocq. I wonder why 🤔 What's next? Renaming Uranus? (inb4 Urectum)",
-   "summary": "Brief post noting that the Coq proof assistant has been renamed to Rocq.",
-   "score": 2,
    "relevant": true
   }
  ]

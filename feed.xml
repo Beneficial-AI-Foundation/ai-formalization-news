@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-08T02:25:38Z</updated>
+ <updated>2026-12-08T03:23:41Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -365,6 +365,21 @@ Related items:
   <summary type="text">Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News. (Hacker News)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.09157</id>
+  <title>Lean Adoption in Engineering Research: A Longitudinal Empirical Study of arXiv Preprints and Formal Proof Artifacts</title>
+  <link href="https://arxiv.org/abs/2612.09157" rel="alternate" />
+  <published>2026-12-05T20:26:47Z</published>
+  <updated>2026-12-05T20:26:47Z</updated>
+  <author>
+   <name>Scott Moeller</name>
+  </author>
+  <author>
+   <name>Bhaskar Krishnamachari</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Measures how often arXiv engineering preprints report Lean proofs over time, finding the share rising from zero to 1.28% by November 2026. (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
   <id>https://github.com/AxiomMath/NewmanParity</id>
   <title>AxiomMath/NewmanParity</title>
   <link href="https://github.com/AxiomMath/NewmanParity" rel="alternate" />
@@ -389,6 +404,18 @@ Related items:
   <summary type="text">A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.08936</id>
+  <title>Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO</title>
+  <link href="https://arxiv.org/abs/2612.08936" rel="alternate" />
+  <published>2026-12-05T14:34:55Z</published>
+  <updated>2026-12-05T14:34:55Z</updated>
+  <author>
+   <name>Bertil Braun</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Compares expert iteration and GRPO for training a 4B Lean 4 theorem prover with search and reinforcement learning under matched compute budgets. (arXiv cs.LG)</summary>
+ </entry>
+ <entry>
   <id>https://brightsec.com/resources/research/findings</id>
   <title>Why fake Lean4 proof if you can RCE instead?</title>
   <link href="https://brightsec.com/resources/research/findings" rel="alternate" />
@@ -399,6 +426,21 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.08781</id>
+  <title>Sound and Complete Calculi for Deep and Shallow Embeddings of Modal Logics in HOL</title>
+  <link href="https://arxiv.org/abs/2612.08781" rel="alternate" />
+  <published>2026-12-05T11:02:57Z</published>
+  <updated>2026-12-05T11:02:57Z</updated>
+  <author>
+   <name>Christoph Benzmüller</name>
+  </author>
+  <author>
+   <name>Luca Pasetto</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Gives sound and complete proof calculi for modal logics via deep embeddings, relating them to shallow embeddings in classical higher-order logic for proof… (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Masaki_Jodoi/117733248346936545</id>
@@ -435,6 +477,66 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization. (OpenAI math (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://www.anthropic.com/news/joint-statement-cryptography</id>
+  <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+  <link href="https://www.anthropic.com/news/joint-statement-cryptography" rel="alternate" />
+  <published>2026-12-05T00:00:00Z</published>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author>
+   <name>Anthropic News</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Anthropic and OpenAI joint statement on cryptography weaknesses their researchers found while testing unreleased models, and support for post-quantum standards. (Anthropic News)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.08419</id>
+  <title>Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models</title>
+  <link href="https://arxiv.org/abs/2612.08419" rel="alternate" />
+  <published>2026-12-04T23:23:46Z</published>
+  <updated>2026-12-04T23:23:46Z</updated>
+  <author>
+   <name>Kostas Stathis</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.08350</id>
+  <title>Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation</title>
+  <link href="https://arxiv.org/abs/2612.08350" rel="alternate" />
+  <published>2026-12-04T21:53:32Z</published>
+  <updated>2026-12-04T21:53:32Z</updated>
+  <author>
+   <name>Oren E. Hartstein</name>
+  </author>
+  <author>
+   <name>Denis F. Lim</name>
+  </author>
+  <author>
+   <name>Harsh Soni</name>
+  </author>
+  <author>
+   <name>Ke Zhang</name>
+  </author>
+  <author>
+   <name>Luiza Corpaci</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes a method to measure autoformalization faithfulness exactly by rendering formal statements into matched natural-language versions and grading… (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.08225</id>
+  <title>The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis</title>
+  <link href="https://arxiv.org/abs/2612.08225" rel="alternate" />
+  <published>2026-12-04T19:18:41Z</published>
+  <updated>2026-12-04T19:18:41Z</updated>
+  <author>
+   <name>Ahmad B. Hassanat</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.07926</id>
@@ -615,101 +717,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294</id>
-  <title>Can I prove TV streaming app behavior in Rocq without a real device?</title>
-  <link href="https://discourse.rocq-prover.org/t/can-i-prove-tv-streaming-app-behavior-in-rocq-without-a-real-device/3294" rel="alternate" />
-  <published>2026-12-04T02:46:15Z</published>
-  <updated>2026-12-04T02:46:15Z</updated>
-  <author>
-   <name>michaelwilson</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863</id>
-  <title>Finite-time blow-up in compressible Navier–Stokes (Lean)</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863" rel="alternate" />
-  <published>2026-12-04T01:59:50Z</published>
-  <updated>2026-12-04T01:59:50Z</updated>
-  <author>
-   <name>Andrey Borovikov</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://example.org/news/2026-12-04</id>
-  <title>TU Wien Informatics Wins €12.5M in FWF Funding</title>
-  <link href="https://example.org/news/2026-12-04" rel="alternate" />
-  <published>2026-12-04T00:00:00Z</published>
-  <updated>2026-12-04T00:00:00Z</updated>
-  <author>
-   <name>Forsyte, TU Wien</name>
-  </author>
-  <category term="news" />
-  <summary type="text">TU Wien Informatics reports more than €12.5M in FWF funding for projects on certified security for autonomous systems, cryptographic privacy foundations and… (Forsyte, TU Wien)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.06558</id>
-  <title>HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model</title>
-  <link href="https://arxiv.org/abs/2612.06558" rel="alternate" />
-  <published>2026-12-03T21:38:09Z</published>
-  <updated>2026-12-03T21:38:09Z</updated>
-  <author>
-   <name>Chandradeep Dey</name>
-  </author>
-  <author>
-   <name>Arthur Azevedo de Amorim</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">HyperCryptis extends the Cryptis Iris-based separation logic for Dolev-Yao protocol verification with indistinguishability reasoning, building on ReLoC. (arXiv cs.CR)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Sketching.20a.20future.20for.20mathematics/near/645934735</id>
-  <title>Sketching a future for mathematics</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Sketching.20a.20future.20for.20mathematics/near/645934735" rel="alternate" />
-  <published>2026-12-03T21:33:57Z</published>
-  <updated>2026-12-03T21:33:57Z</updated>
-  <author>
-   <name>David Forsman</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.06157</id>
-  <title>MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs</title>
-  <link href="https://arxiv.org/abs/2612.06157" rel="alternate" />
-  <published>2026-12-03T17:44:48Z</published>
-  <updated>2026-12-03T17:44:48Z</updated>
-  <author>
-   <name>Zhihao Tang</name>
-  </author>
-  <author>
-   <name>Chao Li</name>
-  </author>
-  <author>
-   <name>Jun Zhao</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.06123</id>
-  <title>Uniform Subexponential $\mathsf{TC}^0$-Frege Refutations of CNFs</title>
-  <link href="https://arxiv.org/abs/2612.06123" rel="alternate" />
-  <published>2026-12-03T17:30:51Z</published>
-  <updated>2026-12-03T17:30:51Z</updated>
-  <author>
-   <name>Yuya Uezato</name>
-  </author>
-  <author>
-   <name>Sho Sonoda</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result. (arXiv cs.LO)</summary>
  </entry>
 </feed>

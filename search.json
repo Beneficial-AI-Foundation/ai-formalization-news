@@ -422,6 +422,18 @@
    ""
   ],
   [
+   "arxiv:2612.09157",
+   "paper",
+   "arXiv cs.SE",
+   "Lean Adoption in Engineering Research: A Longitudinal Empirical Study of arXiv Preprints and Formal Proof Artifacts",
+   "https://arxiv.org/abs/2612.09157",
+   "2026-12-05T20:26:47Z",
+   "Measures how often arXiv engineering preprints report Lean proofs over time, finding the share rising from zero to 1.28% by November 2026.",
+   "Scott Moeller, Bhaskar Krishnamachari",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:2c98554e52d418e1",
    "news",
    "Lean Zulip discussions",
@@ -458,6 +470,18 @@
    ""
   ],
   [
+   "arxiv:2612.08936",
+   "paper",
+   "arXiv cs.LG",
+   "Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO",
+   "https://arxiv.org/abs/2612.08936",
+   "2026-12-05T14:34:55Z",
+   "Compares expert iteration and GRPO for training a 4B Lean 4 theorem prover with search and reinforcement learning under matched compute budgets.",
+   "Bertil Braun",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:5eae38ca5c1ab182",
    "news",
    "Hacker News",
@@ -467,6 +491,18 @@
    "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
    "bararchy",
    "hackernews",
+   ""
+  ],
+  [
+   "arxiv:2612.08781",
+   "paper",
+   "arXiv cs.LO",
+   "Sound and Complete Calculi for Deep and Shallow Embeddings of Modal Logics in HOL",
+   "https://arxiv.org/abs/2612.08781",
+   "2026-12-05T11:02:57Z",
+   "Gives sound and complete proof calculi for modal logics via deep embeddings, relating them to shallow embeddings in classical higher-order logic for proof…",
+   "Christoph Benzmüller, Luca Pasetto",
+   "arxiv-api",
    ""
   ],
   [
@@ -899,6 +935,54 @@
    "Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization.",
    "dr-openai",
    "openai-math",
+   ""
+  ],
+  [
+   "u:e60e38ec0b08d98a",
+   "news",
+   "Anthropic News",
+   "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "https://www.anthropic.com/news/joint-statement-cryptography",
+   "2026-12-05T00:00:00Z",
+   "Anthropic and OpenAI joint statement on cryptography weaknesses their researchers found while testing unreleased models, and support for post-quantum standards.",
+   "",
+   "anthropic-news",
+   ""
+  ],
+  [
+   "arxiv:2612.08419",
+   "paper",
+   "arXiv cs.AI",
+   "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
+   "https://arxiv.org/abs/2612.08419",
+   "2026-12-04T23:23:46Z",
+   "Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics.",
+   "Kostas Stathis",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.08350",
+   "paper",
+   "arXiv cs.AI",
+   "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+   "https://arxiv.org/abs/2612.08350",
+   "2026-12-04T21:53:32Z",
+   "Proposes a method to measure autoformalization faithfulness exactly by rendering formal statements into matched natural-language versions and grading…",
+   "Oren E. Hartstein, Denis F. Lim, Harsh Soni, Ke Zhang, Luiza Corpaci",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.08225",
+   "paper",
+   "arXiv cs.AI",
+   "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+   "https://arxiv.org/abs/2612.08225",
+   "2026-12-04T19:18:41Z",
+   "Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib.",
+   "Ahmad B. Hassanat",
+   "arxiv-api",
    ""
   ],
   [
