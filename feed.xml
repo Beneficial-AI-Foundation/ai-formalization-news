@@ -698,16 +698,23 @@ Related items:
   <summary type="text">Joachim Breitner's blog post titled "Riemann con leche", tagged with Lean, ITP and AI for math topics. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844</id>
-  <title>Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844" rel="alternate" />
-  <published>2026-12-04T08:20:00Z</published>
-  <updated>2026-12-04T08:20:00Z</updated>
+  <id>https://arxiv.org/abs/2612.05754</id>
+  <title>Inductive Definitions via Inference Rules in ACL2</title>
+  <link href="https://arxiv.org/abs/2612.05754" rel="alternate" />
+  <published>2026-12-03T14:06:07Z</published>
+  <updated>2026-12-04T08:24:49Z</updated>
   <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+   <name>Alessandro Coglio</name>
   </author>
-  <category term="social" />
-  <summary type="text">Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2. (#itp on Mathstodon)</summary>
+  <author>
+   <name>Grant Jurgensen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics. (arXiv cs.LO, and 1 related item)</summary>
+  <content type="text">A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics. (arXiv cs.LO)
+
+Related items:
+- Inductive definitions via inference rules in ACL2. ~ Alessandro Coglio, Grant Jurgensen. https://alessandrocoglio.info/acl2-2026.pdf #ACL2… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117727061618524844</content>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117727045671528464</id>

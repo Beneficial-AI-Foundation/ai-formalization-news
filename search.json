@@ -1163,7 +1163,7 @@
    "Coglio and Jurgensen present a paper on defining inductive relations via inference rules in ACL2.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
-   ""
+   "arxiv:2612.05754"
   ],
   [
    "u:8fb8fa3d2bdd5f81",
@@ -1355,7 +1355,7 @@
    "A tool that generates least-fixpoint definitions of inductive predicates from inference rules in ACL2, for use in programming language semantics.",
    "Alessandro Coglio, Grant Jurgensen",
    "arxiv-api",
-   ""
+   "arxiv:2612.05754"
   ],
   [
    "arxiv:2612.05753",
@@ -1523,7 +1523,7 @@
    "A video of Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:aafef5c22dcd6a46"
   ],
   [
    "u:aafef5c22dcd6a46",
@@ -1535,7 +1535,7 @@
    "Slides from Jeremy Avigad's talk on the future of mathematics, tagged with AI for math and Lean.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:aafef5c22dcd6a46"
   ],
   [
    "arxiv:2612.05016",
@@ -1607,7 +1607,7 @@
    "A paper giving a counterexample to the invariant subspace problem on the Hilbert space l^2, hosted in a formal-math repository, with a Hacker News discussion.",
    "MableCookie",
    "hackernews",
-   ""
+   "u:c2d7506785d5ce28"
   ],
   [
    "u:f5e50966e2678249",
@@ -1619,7 +1619,7 @@
    "A paper giving a counterexample to the invariant subspace problem, hosted in a formal-math repository, with a Hacker News discussion.",
    "marvinborner",
    "hackernews",
-   ""
+   "u:c2d7506785d5ce28"
   ],
   [
    "u:c2d7506785d5ce28",
@@ -1631,7 +1631,7 @@
    "A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs.",
    "claude",
    "anthropic-formal-math",
-   ""
+   "u:c2d7506785d5ce28"
   ],
   [
    "u:99d37ccfd6ddcaa6",
@@ -1955,7 +1955,7 @@
    "Hacker News link to Anthropic's formal-math repository collection of papers on lattice attacks. The text is too thin to confirm formal content.",
    "j2kun",
    "hackernews",
-   ""
+   "u:14d23998f9e80a28"
   ],
   [
    "u:008e79103fab3d63",
@@ -1979,7 +1979,7 @@
    "A CIRG statement assessing Anthropic's findings on lattice cryptography, with a Hacker News discussion linked; the text is thin, so formal-methods content is…",
    "nwcs",
    "hackernews-top",
-   ""
+   "u:0e3bf56e0ae9b22b"
   ],
   [
    "u:0e3bf56e0ae9b22b",
@@ -1991,7 +1991,7 @@
    "Initial assessment of Anthropic's findings on lattice cryptography, a statement from cirg.org discussed on Hacker News.",
    "nwcs",
    "hackernews-top",
-   ""
+   "u:0e3bf56e0ae9b22b"
   ],
   [
    "u:04092bee77c6b97e",
@@ -2015,7 +2015,7 @@
    "Commit adding four lattice papers and their Lean formalization to the Anthropic formal-math repository.",
    "zygi-anthropic",
    "anthropic-formal-math",
-   ""
+   "u:14d23998f9e80a28"
   ],
   [
    "u:1892041b9673a0f0",
@@ -2171,7 +2171,7 @@
    "A weekly reading roundup from a Mastodon post covering AI for math, formal verification, and proof assistants such as Lean and Isabelle.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:5141771c6d92367d"
   ],
   [
    "arxiv:2611.40707",
@@ -2207,7 +2207,7 @@
    "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:5141771c6d92367d"
   ],
   [
    "arxiv:2611.40606",
@@ -2399,7 +2399,7 @@
    "A Mastodon post pointing to an essay arguing for a mainstream verifiable language such as Ada/SPARK to counter LLM-generated software.",
    "@rmathew@mastodon.social",
    "mathstodon-formalverification",
-   ""
+   "u:46cd86bf0efb5023"
   ],
   [
    "arxiv:2611.37927",
@@ -2603,7 +2603,7 @@
    "Blog post arguing for a mainstream programming language that is formally verifiable, discussed on Hacker News with 195 comments.",
    "todsacerdoti",
    "hackernews-top",
-   ""
+   "u:46cd86bf0efb5023"
   ],
   [
    "arxiv:2611.36857",
@@ -2999,7 +2999,7 @@
    "A linked Anthropic formal-math repository contains a PDF claiming a proof that VP is not equal to VNP over every field, discussed on Hacker News.",
    "mhabera",
    "hackernews",
-   ""
+   "u:3bb089a1d8c6c38f"
   ],
   [
    "arxiv:2611.31811",
@@ -3023,7 +3023,7 @@
    "Commit adding a VP != VNP manuscript and Lean files.",
    "dr-openai",
    "openai-math",
-   ""
+   "u:3bb089a1d8c6c38f"
   ],
   [
    "arxiv:2611.31762",
@@ -3071,7 +3071,7 @@
    "Lean Zulip thread reporting an Anthropic Lean proof that VP != VNP, with a link to the paper.",
    "Simon DeDeo",
    "lean-zulip-discussions",
-   ""
+   "u:3bb089a1d8c6c38f"
   ],
   [
    "u:117b43a505c0195e",
@@ -3083,7 +3083,7 @@
    "Hacker News link to a PDF titled VP != VNP over every field, with no further detail in the item.",
    "behrlich",
    "hackernews",
-   ""
+   "u:3bb089a1d8c6c38f"
   ],
   [
    "u:7e689a2455fd0b6d",
@@ -3095,7 +3095,7 @@
    "Hacker News item linking to a GitHub Anthropic formal-math paper on VP != VNP over every field.",
    "mikeryan52",
    "hackernews",
-   ""
+   "u:3bb089a1d8c6c38f"
   ],
   [
    "arxiv:2611.31591",
@@ -3131,7 +3131,7 @@
    "Anthropic repository with a paper and Lean proof of VP != VNP.",
    "steinke-ant",
    "anthropic-formal-math",
-   ""
+   "u:3bb089a1d8c6c38f"
   ],
   [
    "arxiv:2611.31449",
@@ -3275,7 +3275,7 @@
    "Lean Zulip discussion thread for the new extensible auto-formatter announcement.",
    "Marc Huisinga",
    "lean-zulip-discussions",
-   ""
+   "u:8653215793e071f4"
   ],
   [
    "u:8653215793e071f4",
@@ -3287,7 +3287,7 @@
    "Announcement that an extensible auto-formatter for Lean has been merged, to be released in v4.38.0-rc1.",
    "Marc Huisinga",
    "lean-zulip",
-   ""
+   "u:8653215793e071f4"
   ],
   [
    "u:d3573e18bce86ec3",
@@ -3347,7 +3347,7 @@
    "English version of the weekly reading list covering AI for math, autoformalization, and interactive theorem provers including Lean, Coq and Isabelle.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:61a6efb4d54ffc9b"
   ],
   [
    "u:61a6efb4d54ffc9b",
@@ -3359,7 +3359,7 @@
    "Weekly reading list from José A. Alonso covering AI for math, autoformalization, and proof assistants such as Lean, Coq, Isabelle and HOL Light.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:61a6efb4d54ffc9b"
   ],
   [
    "u:cd311e7d91784d10",
@@ -3623,7 +3623,7 @@
    "Lean and Mathlib communities confirm Alpöge's 17-million-line Riemann Hypothesis proof passed independent checks including the kernel.",
    "@nemo@manganiello.tech",
    "mathstodon-leanprover",
-   ""
+   "u:18d9f9bc59b30c8a"
   ],
   [
    "u:8c2ea09b22312bd6",
@@ -3695,7 +3695,7 @@
    "Joint Lean and Mathlib statement endorsed by Lean FRO and Mathlib Initiative on the Lean verification of the Riemann Hypothesis.",
    "@leanprover@functional.cafe",
    "mathstodon-formalverification",
-   ""
+   "u:18d9f9bc59b30c8a"
   ],
   [
    "arxiv:2611.28819",
@@ -3863,7 +3863,7 @@
    "Scientific American report on an Anthropic mathematician's claimed proof of the Riemann Hypothesis.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:fd71a9d69b0ab322"
   ],
   [
    "u:7eb958ff228ce115",
@@ -3887,7 +3887,7 @@
    "Shared HN thread on Levent Alpöge's claimed proof of the Riemann Hypothesis, developed with Claude.",
    "@best30@welley.social",
    "mathstodon-formalverification",
-   ""
+   "u:fd71a9d69b0ab322"
   ],
   [
    "arxiv:2611.27553",
@@ -4151,7 +4151,7 @@
    "Lean 4.36.0 release with 222 changes focused on consolidation and performance, including a 12% faster Mathlib build.",
    "Lean FRO",
    "lean-fro-bluesky",
-   ""
+   "u:6657ef7daff028e4"
   ],
   [
    "u:d0f99c471d88ac28",
@@ -4163,7 +4163,7 @@
    "Announcement of Lean 4.36.0 with 222 changes, including 30 performance improvements.",
    "@leanprover@functional.cafe",
    "mathstodon-formalverification",
-   ""
+   "u:6657ef7daff028e4"
   ],
   [
    "u:586bb6a14034af20",
@@ -4283,7 +4283,7 @@
    "Release of Lean 4 v4.36.0 with a link to the release notes.",
    "github-actions[bot]",
    "lean4-releases",
-   ""
+   "u:6657ef7daff028e4"
   ],
   [
    "arxiv:2611.21084",
@@ -4535,7 +4535,7 @@
    "Announcement of Agda 2.9.0, a release of the dependently typed proof assistant with release notes linked.",
    "",
    "mathstodon-agda",
-   ""
+   "u:a59c66f716370b1a"
   ],
   [
    "arxiv:2611.18055",
@@ -4571,7 +4571,7 @@
    "Release notes for Agda 2.9.0, covering parallel type checking, WASM support, local rewrite rules and a termination checker update.",
    "github-actions[bot]",
    "agda-releases",
-   ""
+   "u:a59c66f716370b1a"
   ],
   [
    "u:030bafd6394647a8",
@@ -4655,7 +4655,7 @@
    "Post on Ars Technica coverage of Signal's encryption passing an AI-powered formal verification check.",
    "@GeorgWeissenbacher@fediscience.org",
    "mathstodon-formalverification",
-   ""
+   "u:f8c1a7370c130fe5"
   ],
   [
    "u:f237589ca492ef3e",
@@ -4703,7 +4703,7 @@
    "Post on DeepMind agents formally verifying Signal's code down to machine instructions in Lean, finding two old bugs.",
    "@mohith808@mastodon.social",
    "mathstodon-formalverification",
-   ""
+   "u:f8c1a7370c130fe5"
   ],
   [
    "arxiv:2611.15548",
@@ -4787,7 +4787,7 @@
    "Post reporting DeepMind researchers used an AI tool to formally verify that the Signal protocol works as intended.",
    "@BenjaminHCCarr@hachyderm.io",
    "mathstodon-formalverification",
-   ""
+   "u:f8c1a7370c130fe5"
   ],
   [
    "u:24979e228fa3949b",
@@ -5783,7 +5783,7 @@
    "Software Verification in Lean event at Stanford on November 7, with talks on Rust verification and verified OS kernels.",
    "@leanprover@functional.cafe",
    "mathstodon-formalverification",
-   ""
+   "u:843c731b7747185b"
   ],
   [
    "u:843c731b7747185b",
@@ -5795,7 +5795,7 @@
    "Software Verification in Lean (SVIL) at Stanford on November 7, co-organized by Beneficial AI Foundation and Lean FRO.",
    "Lean FRO",
    "lean-fro-bluesky",
-   ""
+   "u:843c731b7747185b"
   ],
   [
    "arxiv:2610.36343",
