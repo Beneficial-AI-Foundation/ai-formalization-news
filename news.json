@@ -140,10 +140,10 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 83,
+    "hn_points": 84,
     "hn_comments": 33
    },
-   "rank": 20803.017947
+   "rank": 20803.029378
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647947555",
@@ -220,7 +220,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 474,
+    "hn_points": 478,
     "hn_comments": 174
    },
    "rank": 20803.796552
@@ -492,8 +492,8 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 255,
-    "hn_comments": 103
+    "hn_points": 257,
+    "hn_comments": 104
    },
    "rank": 20806.948741
   },
