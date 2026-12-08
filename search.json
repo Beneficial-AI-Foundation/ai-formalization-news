@@ -26,6 +26,18 @@
    ""
   ],
   [
+   "u:32a73805d6620782",
+   "news",
+   "OpenAI news",
+   "Scaling a coordinated response to critical vulnerabilities",
+   "https://openai.com/index/vulnerability-response-with-ai",
+   "2026-12-08T18:00:00Z",
+   "OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist.",
+   "",
+   "openai-news",
+   ""
+  ],
+  [
    "u:d506052e5653a68d",
    "event",
    "Rocq Discourse",
@@ -1091,6 +1103,18 @@
    "Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib.",
    "Ahmad B. Hassanat",
    "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2609.33066",
+   "paper",
+   "Hugging Face Daily Papers",
+   "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
+   "https://arxiv.org/abs/2609.33066",
+   "2026-12-04T19:00:00Z",
+   "Version 3 of a constant-storage procedural boundary verification bridge, with formal verification in Lean 4 and bare-metal validation, discussing neural…",
+   "Volkan Dagli, Zerrin Dagli, Daghan Dagli, Volkan Dağlı",
+   "hf-daily-papers",
    ""
   ],
   [

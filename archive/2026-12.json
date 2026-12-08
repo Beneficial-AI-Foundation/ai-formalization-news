@@ -21,6 +21,22 @@
    "same_as": null
   },
   {
+   "id": "u:32a73805d6620782",
+   "type": "news",
+   "source": "OpenAI news",
+   "source_id": "openai-news",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "authors": [],
+   "published": "2026-12-08T18:00:00Z",
+   "fetched": "2026-12-08T21:20:39Z",
+   "source_text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "summary": "OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:d506052e5653a68d",
    "type": "event",
    "source": "Rocq Discourse",
@@ -228,7 +244,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 479,
+    "hn_points": 481,
     "hn_comments": 175
    }
   },
@@ -540,7 +556,7 @@
    "relevant": true,
    "same_as": "u:b8f3df7949fa0e86",
    "engagement": {
-    "hn_points": 503,
+    "hn_points": 504,
     "hn_comments": 370
    },
    "also_from": [
@@ -1783,6 +1799,30 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2609.33066",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
+   "url": "https://arxiv.org/abs/2609.33066",
+   "authors": [
+    "Volkan Dagli",
+    "Zerrin Dagli",
+    "Daghan Dagli",
+    "Volkan Dağlı"
+   ],
+   "published": "2026-12-04T19:00:00Z",
+   "fetched": "2026-12-08T21:20:39Z",
+   "source_text": "1 upvotes on Hugging Face. Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM). While feedforward ReLU verification is NP-complete via SMT and bound-propagation tools (Reluplex, Marabou, alpha,beta-CROWN, VNN-COMP), unbounded orbit halting over continuous domains is undecidable in the Blum-Shub-Smale model. We present Version 3 of our two-tier constant-storage procedural boundary verification bridge unifying FNS v4.0, OED v4.0…",
+   "summary": "Version 3 of a constant-storage procedural boundary verification bridge, with formal verification in Lean 4 and bare-metal validation, discussing neural…",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hf_upvotes": 1
+   },
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.07926",
    "type": "paper",
    "source": "arXiv cs.AI",
@@ -2093,7 +2133,14 @@
    "summary": "Presents a Lean 4 machine-checked proof that a single procedural neuron with a seed resolves XOR and all two-input Boolean functions.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "hf-daily-papers"
+   ],
+   "engagement": {
+    "hf_upvotes": 0
+   },
+   "earliest_published": "2026-12-03T19:00:00Z"
   },
   {
    "id": "u:5011191f2f5c4482",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08T20:21:36Z",
+ "updated": "2026-12-08T21:20:39Z",
  "items": [
   {
    "id": "u:d31b9da25effdb1a",
@@ -20,6 +20,23 @@
    "relevant": true,
    "same_as": null,
    "rank": 20812.086274
+  },
+  {
+   "id": "u:32a73805d6620782",
+   "type": "news",
+   "source": "OpenAI news",
+   "source_id": "openai-news",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "authors": [],
+   "published": "2026-12-08T18:00:00Z",
+   "fetched": "2026-12-08T21:20:39Z",
+   "source_text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "summary": "OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20806.844738
   },
   {
    "id": "u:d506052e5653a68d",
@@ -239,7 +256,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 479,
+    "hn_points": 481,
     "hn_comments": 175
    },
    "rank": 20803.796552
@@ -554,7 +571,7 @@
    "relevant": true,
    "same_as": "u:b8f3df7949fa0e86",
    "engagement": {
-    "hn_points": 503,
+    "hn_points": 504,
     "hn_comments": 370
    },
    "also_from": [
@@ -1814,6 +1831,31 @@
    "rank": 20805.804641
   },
   {
+   "id": "arxiv:2609.33066",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
+   "url": "https://arxiv.org/abs/2609.33066",
+   "authors": [
+    "Volkan Dagli",
+    "Zerrin Dagli",
+    "Daghan Dagli",
+    "Volkan Dağlı"
+   ],
+   "published": "2026-12-04T19:00:00Z",
+   "fetched": "2026-12-08T21:20:39Z",
+   "source_text": "1 upvotes on Hugging Face. Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM). While feedforward ReLU verification is NP-complete via SMT and bound-propagation tools (Reluplex, Marabou, alpha,beta-CROWN, VNN-COMP), unbounded orbit halting over continuous domains is undecidable in the Blum-Shub-Smale model. We present Version 3 of our two-tier constant-storage procedural boundary verification bridge unifying FNS v4.0, OED v4.0…",
+   "summary": "Version 3 of a constant-storage procedural boundary verification bridge, with formal verification in Lean 4 and bare-metal validation, discussing neural…",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hf_upvotes": 1
+   },
+   "same_as": null,
+   "rank": 20798.91712
+  },
+  {
    "id": "arxiv:2612.07926",
    "type": "paper",
    "source": "arXiv cs.AI",
@@ -2142,7 +2184,14 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "rank": 20802.18593
+   "also_from": [
+    "hf-daily-papers"
+   ],
+   "engagement": {
+    "hf_upvotes": 0
+   },
+   "earliest_published": "2026-12-03T19:00:00Z",
+   "rank": 20804.791667
   },
   {
    "id": "u:5011191f2f5c4482",
@@ -7546,45 +7595,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20779.468426
-  },
-  {
-   "id": "arxiv:2611.23319",
-   "type": "paper",
-   "source": "arXiv physics.plasm-ph",
-   "source_id": "arxiv-api",
-   "title": "Reusing formal Vlasov-Maxwell proofs to certify plasma solver outputs",
-   "url": "https://arxiv.org/abs/2611.23319",
-   "authors": [
-    "Bowen Zhu",
-    "Jian Wu"
-   ],
-   "published": "2026-11-15T08:09:09Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "AI now produces machine-checked mathematics faster than researchers can read it. Can such theorems do practical computational work? We reuse one from \\mbox{OpenAI's} Lean~4 relativistic Vlasov--Maxwell library: initial fields determine the field at an outside point until plasma signals reach it, and the energy leaving a surrounding box before they reach its faces. New Lean proofs and numerical bounds give particle-free references for particle-in-cell simulations across three tasks. Domain size follows analytically from observation time, exposing boundary and initialization errors in WarpX…",
-   "summary": "Reuses a formal Lean 4 relativistic Vlasov-Maxwell library to produce proofs and numerical bounds certifying particle-in-cell plasma simulation references.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20786.339687
-  },
-  {
-   "id": "arxiv:2611.19618",
-   "type": "paper",
-   "source": "arXiv quant-ph",
-   "source_id": "arxiv-api",
-   "title": "Latency-Preserving Rewrites and Translation Validation for Dynamic Quantum Circuits",
-   "url": "https://arxiv.org/abs/2611.19618",
-   "authors": [
-    "Rylan Malarchick"
-   ],
-   "published": "2026-11-14T20:59:56Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "A dynamic quantum circuit measures qubits during a run and chooses later operations from the outcomes. These branches make the qubits wait: the outcome must reach the classical controller, and the controller must decide. We present qlin, a compiler that reduces this waiting time. qlin moves operations out of branches without delaying the program, a property proved in Lean 4. For error-correction decoders, which branch on syndromes that are almost always zero, qlin compiles the likely syndromes into one multiway branch and keeps the original program for the rest. A cost model decides when a…",
-   "summary": "qlin is a compiler for dynamic quantum circuits that reduces latency via rewrites, with the latency-preserving property proved in Lean 4.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20782.969691
   }
  ]
 }

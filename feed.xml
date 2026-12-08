@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-08T20:21:36Z</updated>
+ <updated>2026-12-08T21:20:39Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -20,6 +20,18 @@
   </author>
   <category term="social" />
   <summary type="text">Claude reportedly proved a conjecture by Harrington, Klein, Lowrance and Trifonov on covering systems in Lean, with the proof kernel-checked. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://openai.com/index/vulnerability-response-with-ai</id>
+  <title>Scaling a coordinated response to critical vulnerabilities</title>
+  <link href="https://openai.com/index/vulnerability-response-with-ai" rel="alternate" />
+  <published>2026-12-08T18:00:00Z</published>
+  <updated>2026-12-08T18:00:00Z</updated>
+  <author>
+   <name>OpenAI news</name>
+  </author>
+  <category term="news" />
+  <summary type="text">OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist. (OpenAI news)</summary>
  </entry>
  <entry>
   <id>https://discourse.rocq-prover.org/t/types-2027-call-for-contributions/3304</id>
@@ -626,6 +638,27 @@ Related items:
   <summary type="text">Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib. (arXiv cs.AI)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2609.33066</id>
+  <title>Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation</title>
+  <link href="https://arxiv.org/abs/2609.33066" rel="alternate" />
+  <published>2026-12-04T19:00:00Z</published>
+  <updated>2026-12-04T19:00:00Z</updated>
+  <author>
+   <name>Volkan Dagli</name>
+  </author>
+  <author>
+   <name>Zerrin Dagli</name>
+  </author>
+  <author>
+   <name>Daghan Dagli</name>
+  </author>
+  <author>
+   <name>Volkan Dağlı</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Version 3 of a constant-storage procedural boundary verification bridge, with formal verification in Lean 4 and bare-metal validation, discussing neural… (Hugging Face Daily Papers)</summary>
+ </entry>
+ <entry>
   <id>https://arxiv.org/abs/2612.07926</id>
   <title>UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization</title>
   <link href="https://arxiv.org/abs/2612.07926" rel="alternate" />
@@ -693,44 +726,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Describes KM, an OWL 2 DL reasoner of about a million lines of Rust and Lean 4 written by coding agents, with lessons on agent behaviours. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.07505</id>
-  <title>Verified Compilation Modulo Custom Type and Function Implementations</title>
-  <link href="https://arxiv.org/abs/2612.07505" rel="alternate" />
-  <published>2026-12-04T13:55:19Z</published>
-  <updated>2026-12-04T13:55:19Z</updated>
-  <author>
-   <name>Jérémy Thibault</name>
-  </author>
-  <author>
-   <name>Clément Pit-Claudel</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes verified compilers parameterized by custom implementations of source types and functions, for extraction from interactive theorem provers. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.07376</id>
-  <title>Directed Multi-Relational GCNs for Premise Selection in Lean</title>
-  <link href="https://arxiv.org/abs/2612.07376" rel="alternate" />
-  <published>2026-12-04T12:21:05Z</published>
-  <updated>2026-12-04T12:21:05Z</updated>
-  <author>
-   <name>Shu Miao</name>
-  </author>
-  <author>
-   <name>Zichen Wang</name>
-  </author>
-  <author>
-   <name>Anjie Dong</name>
-  </author>
-  <author>
-   <name>Yishan Wu</name>
-  </author>
-  <author>
-   <name>Zaiwen Wen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving. (arXiv cs.LO)</summary>
  </entry>
 </feed>
