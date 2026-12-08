@@ -103,3 +103,28 @@ def make_item(
         "score": None,
         "relevant": None,
     }
+
+
+COUNT_DIGITS = 18  # a longer number is not a count; it is left out, never passed to int()
+
+
+def bounded_int(text: str) -> int | str:
+    """For json.loads(parse_int=...): a number with more than COUNT_DIGITS digits stays text,
+    so a broken reply cannot reach Python's limit on converting long numbers (4300 digits),
+    which would fail the whole reply, and two long ids stay different. Counts in text form
+    longer than that are left out by engagement()."""
+    return int(text) if len(text.lstrip("-")) <= COUNT_DIGITS else text
+
+
+def engagement(**counts: Any) -> dict[str, int]:
+    """Counts a source reported, for an item's `engagement` (for example
+    hn_points=...). A count that is not a whole number from 0 to COUNT_DIGITS digits, as a
+    number or as ASCII digits, is left out, so a malformed value never costs the item its
+    place."""
+    out: dict[str, int] = {}
+    for key, value in counts.items():
+        if isinstance(value, str) and re.fullmatch(r"[0-9]{1,%d}" % COUNT_DIGITS, value.strip()):
+            value = int(value.strip())  # ASCII digits only: "²" passes str.isdigit but not int()
+        if isinstance(value, int) and not isinstance(value, bool) and 0 <= value < 10 ** COUNT_DIGITS:
+            out[key] = value
+    return out

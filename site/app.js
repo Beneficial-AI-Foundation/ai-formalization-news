@@ -7,6 +7,10 @@
  * reader asks to see them; they are then mixed into the list, dimmed.
  * Related items (the same "group" in news.json, from news/groups.py) show as one
  * entry, with a list of the others that opens under it.
+ * "Sorting: Newest | Top" above the list orders the entries by time or by their
+ * rank in news.json (news/rank.py); Top is kept in the URL as ?sort=top. The
+ * grouping, the ordering and the URL format live in feed-core.js, which the site
+ * build (news/serve.py) puts in front of this file.
  *
  * All item text is inserted with textContent or text nodes, never as HTML,
  * because titles and summaries come from outside sources.
@@ -16,6 +20,7 @@
 (function () {
   'use strict';
 
+  var Feed = window.BAIFFeed; // feed-core.js, put in front of this file by the site build
   var FILTERS = { all: null, papers: 'paper', lean: 'lean', news: 'news', events: 'event', blogs: 'blog', social: 'social' };
   // The type "lean" keeps its original name in the data and in links (#lean); it now covers
   // every proof assistant, so the page calls it that.
@@ -40,6 +45,7 @@
     newsStatus: 'loading', // loading | ready | error
     filter: 'all',
     source: null, // a source id from config/sources.yaml, or null for every source
+    sort: 'newest', // newest | top
     expanded: false,
     search: null, // set by search.js: {q, status, mode, total, results, sort, expanded, message}
     hiddenItems: null, // data/hidden.json items, once loaded
@@ -70,14 +76,21 @@
     el.sourceFilterText = $('source-filter-text');
     el.hiddenNote = $('hidden-note');
     el.hiddenToggle = $('hidden-toggle');
+    el.feedSort = $('feed-sort');
+    el.sortButtons = Array.prototype.slice.call(document.querySelectorAll('[data-feed-sort]'));
 
     state.filter = filterFromUrl();
     state.source = sourceFromUrl();
+    state.sort = Feed.sortFromSearch(location.search);
     updateChips();
+    updateSortButtons();
     renderSourceFilter();
 
     el.chips.forEach(function (chip) {
       chip.addEventListener('click', function () { setFilter(chip.getAttribute('data-filter'), true); });
+    });
+    el.sortButtons.forEach(function (b) {
+      b.addEventListener('click', function () { setSort(b.getAttribute('data-feed-sort')); });
     });
     el.older.addEventListener('click', showOlder);
     $('source-filter-clear').addEventListener('click', function () { setSource(null, null); });
@@ -96,6 +109,15 @@
     window.addEventListener('hashchange', function () {
       var name = filterFromHash();
       if (name && name !== state.filter) setFilter(name, false);
+    });
+    // Back and Forward restore an address: take Newest or Top from it, without writing it.
+    window.addEventListener('popstate', function () {
+      var sort = Feed.sortFromSearch(location.search);
+      if (sort === state.sort) return;
+      state.sort = sort;
+      state.expanded = false;
+      updateSortButtons();
+      render();
     });
 
     loadData();
@@ -121,21 +143,16 @@
   }
 
   // A search or a chosen source goes in the query string
-  // (?q=isabelle&type=papers&source=afp); otherwise the type filter goes in the
-  // hash (#papers). Anchors such as #sources are left alone.
+  // (?q=isabelle&type=papers&source=afp&sort=top); otherwise the type filter goes in
+  // the hash (#papers, or ?sort=top#papers). Anchors such as #sources are left alone.
   function syncUrl() {
-    var url;
-    var q = state.search && state.search.q;
-    if (q || state.source) {
-      var params = new URLSearchParams();
-      if (q) params.set('q', q);
-      if (state.filter !== 'all') params.set('type', state.filter);
-      if (state.source) params.set('source', state.source);
-      url = location.pathname + '?' + params.toString();
-    } else {
-      var keepHash = location.hash && !filterFromHash() ? location.hash : '';
-      url = location.pathname + (state.filter !== 'all' ? '#' + state.filter : keepHash);
-    }
+    var url = Feed.buildUrl(location.pathname, {
+      q: state.search && state.search.q,
+      filter: state.filter,
+      source: state.source,
+      sort: state.sort,
+      otherHash: location.hash && !filterFromHash() ? location.hash : ''
+    });
     if (url !== location.pathname + location.search + location.hash) {
       history.replaceState(null, '', url);
     }
@@ -388,32 +405,6 @@
     return li;
   }
 
-  // Items with the same "group" show as one entry, placed where its newest item would be.
-  // The item the group is named after leads; when the type or source filter leaves it out,
-  // the oldest remaining item leads. The others are its related items, newest first.
-  // "items" must be newest first.
-  function entriesOf(items) {
-    var out = [];
-    var byGroup = {};
-    items.forEach(function (item) {
-      var g = item.group;
-      if (!g) {
-        out.push({ lead: item, related: [] });
-        return;
-      }
-      if (!byGroup[g]) {
-        byGroup[g] = { group: g, members: [] };
-        out.push(byGroup[g]);
-      }
-      byGroup[g].members.push(item);
-    });
-    return out.map(function (e) {
-      if (!e.members) return e;
-      var lead = e.members.filter(function (m) { return m.id === e.group; })[0] || e.members[e.members.length - 1];
-      return { lead: lead, related: e.members.filter(function (m) { return m !== lead; }) };
-    });
-  }
-
   // ---- Rendering -----------------------------------------------------------
 
   function byNewest(a, b) {
@@ -446,6 +437,7 @@
   }
 
   function render() {
+    if (el.feedSort) el.feedSort.hidden = true; // renderNews shows it when there is a list to order
     if (state.search) renderSearch();
     else renderNews();
     renderHiddenToggle();
@@ -526,13 +518,15 @@
       return;
     }
     setStatus('');
-    var entries = entriesOf(items);
-    var shown = state.expanded ? entries : entries.slice(0, PAGE_SIZE);
+    if (el.feedSort) el.feedSort.hidden = false;
+    var page = Feed.pageOf(items, state.sort, state.expanded, PAGE_SIZE); // group, order, then cut
+    var entries = page.entries;
+    var shown = page.shown;
     var now = Date.now();
     var frag = document.createDocumentFragment();
     shown.forEach(function (entry) { frag.appendChild(makeEntry(entry, null, now)); });
     el.list.appendChild(frag);
-    el.older.textContent = 'Older items';
+    el.older.textContent = state.sort === 'top' ? 'More items' : 'Older items';
     el.older.hidden = state.expanded || entries.length <= PAGE_SIZE;
   }
 
@@ -735,6 +729,23 @@
     el.chips.forEach(function (chip) {
       chip.setAttribute('aria-pressed', chip.getAttribute('data-filter') === state.filter ? 'true' : 'false');
     });
+  }
+
+  function updateSortButtons() {
+    el.sortButtons.forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-feed-sort') === state.sort ? 'true' : 'false');
+    });
+  }
+
+  // Newest or Top for the news list. Search results keep their own order, so the
+  // control is hidden during a search; the choice stays in the URL and comes back after.
+  function setSort(name) {
+    if (name !== 'newest' && name !== 'top') return;
+    state.sort = name;
+    state.expanded = false;
+    updateSortButtons();
+    syncUrl();
+    render();
   }
 
   function setFilter(name, fromClick) {

@@ -31,6 +31,10 @@
 #            source's newest dated post is older than this many days, or when it has shown
 #            no dated post for that long since it was first watched, so a feed that has
 #            stopped is noticed; set it from how often the source posts
+#   platform  optional: sources that can deliver the same post or article share one
+#            platform name (the Mathstodon hashtag feeds, Hacker News search and top
+#            stories, the GitHub feeds), so the Top order counts a story's coverage once
+#            per platform (default: the source's id)
 #   note     free text for maintainers
 #
 # To add a blog, copy one of the feed entries, give it a new id, and set its url.
@@ -93,6 +97,7 @@ sources:
     name: arXiv
     kind: arxiv
     type: paper
+    platform: arxiv
     enabled: true
     filter: none
     every: daily
@@ -109,6 +114,7 @@ sources:
     name: arXiv cs.LO and cs.PL
     kind: arxiv_rss
     type: paper
+    platform: arxiv
     url: https://rss.arxiv.org/rss/cs.LO+cs.PL
     enabled: true
     filter: keywords
@@ -129,6 +135,7 @@ sources:
     name: Lean 4 releases
     kind: github_releases
     type: lean
+    platform: github
     repo: leanprover/lean4
     label: Lean 4
     enabled: true
@@ -140,6 +147,7 @@ sources:
     name: Hacker News
     kind: hackernews
     type: news
+    platform: hackernews
     enabled: true
     filter: keywords
     every: 1h
@@ -151,6 +159,7 @@ sources:
     name: Hacker News (200+ points)
     kind: hackernews
     type: news
+    platform: hackernews
     enabled: true
     filter: none
     match: any
@@ -170,6 +179,7 @@ sources:
     name: Lean Zulip announcements
     kind: zulip
     type: lean
+    platform: lean-zulip
     site: https://leanprover.zulipchat.com
     channels: [General announcements, Project announcements]
     messages: 100
@@ -184,6 +194,7 @@ sources:
     name: Lean Zulip discussions
     kind: zulip
     type: news
+    platform: lean-zulip
     site: https://leanprover.zulipchat.com
     channels: [general, AI authored projects, Autoformalization, Machine Learning for Theorem Proving]
     min_messages: 10
@@ -229,6 +240,7 @@ sources:
     name: Lean FRO on Bluesky
     kind: feed
     type: social
+    platform: bluesky
     url: https://bsky.app/profile/lean-lang.org/rss
     author: Lean FRO
     enabled: true
@@ -261,6 +273,7 @@ sources:
     name: Agda releases
     kind: github_releases
     type: lean
+    platform: github
     repo: agda/agda
     label: Agda
     enabled: true
@@ -274,6 +287,7 @@ sources:
     name: Quanta Magazine, mathematics
     kind: feed
     type: news
+    platform: quanta
     url: https://www.quantamagazine.org/mathematics/feed/
     enabled: true
     filter: keywords
@@ -283,6 +297,7 @@ sources:
     name: Quanta Magazine, computer science
     kind: feed
     type: news
+    platform: quanta
     url: https://www.quantamagazine.org/computer-science/feed/
     enabled: true
     filter: keywords
@@ -330,6 +345,7 @@ sources:
     name: "#leanprover on Mathstodon"
     kind: feed
     type: social
+    platform: mastodon
     url: https://mathstodon.xyz/tags/leanprover.rss
     enabled: true
     filter: none
@@ -341,6 +357,7 @@ sources:
     name: "#formalverification on Mathstodon"
     kind: feed
     type: social
+    platform: mastodon
     url: https://mathstodon.xyz/tags/formalverification.rss
     enabled: true
     filter: none
@@ -350,6 +367,7 @@ sources:
     name: "#itp on Mathstodon"
     kind: feed
     type: social
+    platform: mastodon
     url: https://mathstodon.xyz/tags/itp.rss
     enabled: true
     filter: none
@@ -360,6 +378,7 @@ sources:
     name: "#agda on Mathstodon"
     kind: feed
     type: social
+    platform: mastodon
     url: https://mathstodon.xyz/tags/agda.rss
     enabled: true
     filter: none
@@ -369,6 +388,7 @@ sources:
     name: "#rocq on Mathstodon"
     kind: feed
     type: social
+    platform: mastodon
     url: https://mathstodon.xyz/tags/rocq.rss
     enabled: true
     filter: none
@@ -378,6 +398,7 @@ sources:
     name: "#isabelle on Mathstodon"
     kind: feed
     type: social
+    platform: mastodon
     url: https://mathstodon.xyz/tags/isabelle.rss
     enabled: true
     filter: none
@@ -410,6 +431,7 @@ sources:
     name: Anthropic formal-math (GitHub)
     kind: feed
     type: paper
+    platform: github
     url: https://github.com/anthropics/formal-math/commits/main.atom
     enabled: true
     filter: none
@@ -421,6 +443,7 @@ sources:
     name: OpenAI math (GitHub)
     kind: feed
     type: paper
+    platform: github
     url: https://github.com/openai/math/commits/main.atom
     enabled: true
     filter: none
@@ -464,6 +487,7 @@ sources:
     name: Anthropic News
     kind: feed
     type: news
+    platform: anthropic
     url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
     enabled: true
     filter: none
@@ -476,6 +500,7 @@ sources:
     name: Anthropic Research
     kind: feed
     type: news
+    platform: anthropic
     url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml
     enabled: true
     filter: none
@@ -488,6 +513,7 @@ sources:
     name: Anthropic Engineering
     kind: feed
     type: news
+    platform: anthropic
     url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
     enabled: true
     filter: none
@@ -517,6 +543,7 @@ sources:
     name: New Lean repositories of AI labs (GitHub)
     kind: github_repos
     type: paper
+    platform: github
     orgs: [anthropics, openai, google-deepmind, facebookresearch, microsoft, mistralai, MoonshotAI,
            ByteDance-Seed, AxiomMath, math-inc, harmonic-ai, project-numina]
     language: Lean
@@ -545,6 +572,7 @@ sources:
     name: Rocq releases
     kind: github_releases
     type: news
+    platform: github
     repo: rocq-prover/rocq
     label: Rocq
     enabled: false
@@ -732,6 +760,7 @@ sources:
     name: Kevin Buzzard on Bluesky
     kind: feed
     type: social
+    platform: bluesky
     url: https://bsky.app/profile/xenaproject.bsky.social/rss
     author: Kevin Buzzard
     enabled: false
@@ -742,6 +771,7 @@ sources:
     name: Terence Tao on Mathstodon
     kind: feed
     type: social
+    platform: mastodon
     url: https://mathstodon.xyz/@tao.rss
     author: Terence Tao
     enabled: false
@@ -752,6 +782,7 @@ sources:
     name: Lean on Mastodon
     kind: feed
     type: social
+    platform: mastodon
     url: https://functional.cafe/@leanprover.rss
     author: Lean
     enabled: false

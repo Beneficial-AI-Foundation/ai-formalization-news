@@ -50,9 +50,18 @@ def build_site(out: Path, site_dir: Path = ROOT / "site", data_dir: Path = ROOT 
     inside them, symbolic links, and non-empty directories it did not build.
     """
     _check_output(out, ROOT, [site_dir, data_dir])
+    # The news list's shared code (feed-core.js, also loaded by the Node tests) ships inside
+    # app.js, so app.js never waits for a second file: a browser holding a cached older
+    # index.html, which loads app.js alone, gets it too. Both are read before the previous
+    # build is removed, so a missing file fails the build and leaves the old one in place.
+    missing = [name for name in ("feed-core.js", "app.js") if not (site_dir / name).is_file()]
+    if missing:
+        raise FileNotFoundError(f"site build needs {', '.join(missing)} in {site_dir}")
+    app_js = (site_dir / "feed-core.js").read_text(encoding="utf-8") + "\n" + (site_dir / "app.js").read_text(encoding="utf-8")
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(site_dir, out)
+    (out / "app.js").write_text(app_js, encoding="utf-8")
     (out / "data").mkdir(parents=True, exist_ok=True)
     for name in PUBLIC_DATA:
         src = data_dir / name

@@ -42,12 +42,13 @@ Where each rule is set:
 | The model, and how many items it judges per run | `claude.model` (or the repository variable `CLAUDE_MODEL`) and `claude.max_items_per_run` |
 | What counts as relevant | the instructions to Claude (`SYSTEM_PROMPT`) in `news/claude.py` |
 | What counts as the same news event | the instructions to Claude (`MATCH_PROMPT`) in `news/claude.py` |
+| How Top orders the news | the numbers at the top of `news/rank.py`, and each source's `platform` |
 
 Step by step:
 
 1. `.github/workflows/update.yml` runs at minute 17 of every hour (UTC), or by hand from the Actions tab.
 2. `python -m news.run` fetches every enabled source in `config/sources.yaml` that is due, sending `If-None-Match` and `If-Modified-Since`, so unchanged feeds answer 304.
-3. Links are normalised and each item gets an id. Items already seen, or with the same title as an item kept in the last 7 days, are dropped.
+3. Links are normalised and each item gets an id. Items already seen, or with the same title as an item kept in the last 7 days, are dropped. An item that arrives again under the id of a stored item, from another source or in a later poll, is not new, but for the Top order its source joins the stored item's `also_from`, its Hacker News or Hugging Face counts raise the stored ones (`engagement`), and an earlier publication time is kept as `earliest_published`. Which copy is kept when several sources deliver the same item does not change: the first, in the order of `config/sources.yaml`.
 4. Sources marked `filter: keywords` keep only items that match a keyword.
 5. If an `ANTHROPIC_API_KEY` or `OPENROUTER_API_KEY` secret is set (see Claude summaries), one Claude request tags each new item as relevant or not, picks its type, scores it from 1 to 5 and writes a summary of at most 160 characters. Items judged off topic are hidden, not deleted: the page, search and the feed leave them out, and a switch below the list shows them. Items from sources marked `trusted` are never hidden. Without the key, the page shows each source's own text.
 
@@ -60,6 +61,18 @@ Step by step:
 
 A failing source never stops the run; its error shows in `meta.json` and on the page.
 
+## How Top orders the news
+
+"Sorting: Newest | Top" sits above the list. Newest, the default, shows the newest entries first. Top orders the same entries, the latest 300 in `news.json`, by a rank the hourly job writes on each item (`news/rank.py`); every item of a group carries the group's rank. Top is kept in the address (`?sort=top`), so a reload or a shared link keeps it. Search results keep their own order.
+
+Each entry, a group or a single item, gets points:
+
+- the Claude score (1 to 5) of the item the entry is named after. If Claude has not judged it, the score of the group's earliest judged item counts instead, or 3, the median score, for as long as no item of the entry is judged (Claude retries an item for 3 days, and never an item it refused);
+- +1 for each platform after the first that carried the story, at most +2. Feeds of one site count once: sources that can deliver the same post share a `platform` in `config/sources.yaml` (the Mathstodon hashtag feeds, Hacker News search and top stories, and so on). This is the coverage the job saw: an item that arrives again under the same id adds its source, but a copy recognised only by its title does not;
+- up to +0.5 from Hacker News points (all of it at 200 points) or Hugging Face upvotes (at 20).
+
+The rank is the time the entry first appeared (the earliest publication time any of its items, or any delivery of them, reported) plus 7 days × log2(points): each doubling of points counts as 7 days fresher, so a story with 6 points stays above a fresh story with 3 for a week. Age runs from the entry's earliest item, so a later repost does not make a story fresher. The rank depends only on the data, not on when the job runs: it stays the same while a story's score, group, platforms, counts and first appearance stay the same. An entry with no readable date gets no rank and comes last in Top.
+
 ## Where the data lives
 
 The code is on `main`; the generated data is on a separate `data` branch, which the workflow starts on its first run and commits to every hour that brings something new. The page is built from `main`'s `site/` and the `data` branch's files. So `main` keeps its pull-request rule and holds only code, and the hourly commits stay out of its history.
@@ -70,7 +83,7 @@ The code is on `main`; the generated data is on a separate `data` branch, which 
 
 ## Fix an item on the page
 
-Every item is stored in `archive/YYYY-MM.json` on the `data` branch, where `YYYY-MM` is the month in the item's `published` date. Each run rebuilds `news.json`, `hidden.json`, `search.json` and `feed.xml` from the archive, so edit only the archive. The job judges only items that have no verdict yet and never rewrites an item already in the archive, so a hand edit stays.
+Every item is stored in `archive/YYYY-MM.json` on the `data` branch, where `YYYY-MM` is the month in the item's `published` date. Each run rebuilds `news.json`, `hidden.json`, `search.json` and `feed.xml` from the archive, so edit only the archive. The job judges only items that have no verdict yet and never changes what an archived item says, so a hand edit stays; it only adds `same_as` once, and updates `also_from`, `engagement` and `earliest_published` when the story arrives again.
 
 1. On GitHub, switch to the `data` branch, open the archive file and choose "Edit this file" (the pencil).
 2. Press Ctrl+F and search for the item's link, as shown on the page. Each item is one `{ ... }` block that starts with its `"id"`.
@@ -84,9 +97,10 @@ Every item is stored in `archive/YYYY-MM.json` on the `data` branch, where `YYYY
 | Take an item off the site entirely | Delete its whole `{ ... }` block, and the comma that separates it from the next block. `seen.json` keeps the item from coming back. |
 | Correct a summary | Edit `summary`, at most 160 characters. |
 | Take an item out of a group Claude made | Change its `same_as` to `null`. If other items name this one in their `same_as`, change theirs too. Groups made by the fixed rules (repository names, links) cannot be undone this way. An id that names no item on the page is ignored (the items stay apart), so check the spelling when adding one by hand. To have Claude check an item again, delete its `same_as` line; this works only within 3 days of the item's `fetched` time. |
+| Move a story up or down in Top | Change the `score` (1 to 5) of the item the entry's rank is based on: in `news.json`, find the row and look at its `group`; edit the archived item with that id, or the row's own id when it has no `group`. Under a filter the page may show another item of the group first, but its rank still comes from that item. This works for an item Claude has judged (`relevant` is not `null`); for one still waiting, Claude's verdict would replace your score, so either wait for it or set `relevant` (and `summary`) along with `score`. The rank follows on the next run. |
 | Have Claude judge an item again | Set `relevant`, `score` and `summary` to `null`, and delete `"hidden": true` if it is there. This works only within 3 days of the item's `fetched` time, and Claude may hide it again. |
 
-Check the "Update news" run after your edit. A file that is not valid JSON (often a missing or extra comma) or that breaks a rule in `schema/news.schema.json` (such as a summary over 160 characters) stops the run: the page stops updating, while still showing its last good version, until the file is fixed. If the hourly job is running when you commit, it replays its own commit on top of yours, so your edit is not lost; if both changed the same lines, that run fails and the next run starts from your edit.
+Each run checks every archive file before it does anything else. Check the "Update news" run after your edit. A file that is not valid JSON (often a missing or extra comma) or that breaks a rule in `schema/news.schema.json` (such as a summary over 160 characters) stops the run: the page stops updating, while still showing its last good version, until the file is fixed. If the hourly job is running when you commit, it replays its own commit on top of yours, so your edit is not lost; if both changed the same lines, that run fails and the next run starts from your edit.
 
 ## Repository layout
 
@@ -133,6 +147,7 @@ Edit `config/sources.yaml`. Copy an existing entry, give it a new `id`, and set:
 - `trusted`: optional. Set `true` for a source that is on topic by design (a Lean or proof-assistant blog, for example). With Claude on, its items still get a summary but are never hidden as not relevant.
 - `stable_only`: optional, for `github_releases` sources. Set `true` to skip release candidates and nightly builds.
 - `exclude_titles`: optional, for `feed` sources. A regular expression; entries whose title matches it anywhere, ignoring case, are skipped. The GitHub commit feeds use `'^(Merge pull request|Merge branch|Bump )'`.
+- `platform`: optional. Sources that can deliver the same post or article share a platform name (`mastodon`, `hackernews`, `github`, `quanta`, and so on), so Top counts a story's coverage once per platform. The default is the source's own `id`.
 - `stale_after_days`: optional. When the source's newest post is older than this many days, `meta.json` and the sources column say "no recent posts", so a feed that has stopped (such as a third-party scraper feed) is noticed. Set it from how often the source posts: the lab blogs use 21 to 180 days. A feed that shows no dated post at all is flagged once this many days have passed since it was first watched.
 - `channels`, `min_messages`, `min_people` and `lookback_hours`: for `zulip` sources (see Lean Zulip).
 - `orgs`, `language` and `watch_start`: for `github_repos` sources, which list new repositories of some GitHub organizations. `lab-lean-repos` watches the Lean repositories of AI labs and AI-for-mathematics companies; to watch another organization, add it to `orgs`. GitHub does not say when a repository became public, so after `watch_start` a repository found more than 2 days after its creation (it was private until then) is dated by the run that finds it.
