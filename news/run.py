@@ -20,7 +20,7 @@ from news.config import ROOT, Config, load_config, load_synonyms
 from news.dedup import SeenStore, title_key
 from news.feed_xml import build_atom
 from news.fetch import DEFAULT_MAX_AGE_DAYS, fetch_sources
-from news.groups import group_ids
+from news.groups import CHECK_LIMIT, group_ids, plan_check, unchecked
 from news.keywords import compile_keywords, item_matches
 from news.net import HttpClient
 from news.store import (
@@ -146,7 +146,10 @@ def run(
     claude_meta: dict[str, Any] = {"enabled": bool(use_claude), "model": None, "route": None, "fallback": False,
                                    "input_tokens": 0, "output_tokens": 0,
                                    "requests": 0, "items_sent": 0, "judged": 0, "hidden": 0, "dropped": 0, "kept_trusted": 0,
-                                   "released": 0, "refusals": [], "errors": []}
+                                   "released": 0, "refusals": [], "errors": [],
+                                   "same_story_checked": 0, "same_story_found": 0}
+    # No Claude request (judging or the same-story check) starts later than this.
+    claude_deadline = time.monotonic() + claude.BUDGET_SECONDS
     if use_claude:
         # Stored items first; screened items fill what is left of max_items_per_run.
         queue = sorted(waiting(), key=lambda i: (i["fetched"], i["id"])) + to_screen
@@ -208,6 +211,33 @@ def run(
         else:
             log("[claude] no items waiting; no request sent")
             claude_meta.update(model=claude.model_name(cfg.claude), route=claude.api_route())
+
+        # 3b. Claude: does an item judged in the last few days report the same news event as
+        # another visible item? The answer is stored on the item as `same_as` (an id, or null for
+        # none), so each item is checked once; news.groups joins the pairs. An item with no usable
+        # answer is checked again on the next run, while it is younger than retry_days.
+        visible = [i for i in archive.all_items() if not is_hidden(i)]
+        queue = unchecked(visible, now, retry_days)
+        check, pool = plan_check(visible, queue, most=min(cfg.claude.max_items_per_run, CHECK_LIMIT))
+        if check:
+            m = claude.match(check, pool, cfg.claude, client=claude_client,
+                             deadline=claude_deadline, on_openrouter=bool(claude_meta["fallback"]))
+            for item_id, same in m.matches.items():
+                archive.put(dict(archive.get(item_id), same_as=same))
+            found = sum(1 for same in m.matches.values() if same)
+            claude_meta.update(
+                requests=claude_meta["requests"] + m.requests,
+                input_tokens=claude_meta["input_tokens"] + m.input_tokens,
+                output_tokens=claude_meta["output_tokens"] + m.output_tokens,
+                seconds=round(claude_meta.get("seconds", 0.0) + m.seconds, 1),
+                errors=[*claude_meta["errors"], *m.errors],
+                same_story_checked=len(m.matches), same_story_found=found,
+            )
+            if m.fallback:
+                claude_meta.update(fallback=True, route=m.route, model=m.model)
+            log(f"[claude] same story: {len(queue)} waiting, {len(check)} sent with {len(pool)} to compare, "
+                f"{len(m.matches)} checked, {found} found, "
+                f"input {m.input_tokens} tokens, output {m.output_tokens} tokens, {len(m.errors)} errors")
 
     for rep in reports:
         rep.kept = sum(1 for i, s in origin.items() if s == rep.id and (archive.get(i) or {"hidden": True}).get("hidden") is not True)

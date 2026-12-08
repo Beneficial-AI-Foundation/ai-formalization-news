@@ -1,6 +1,6 @@
-"""Group items about the same story, so the page shows them as one entry (issue #20, step 1).
+"""Group items about the same story, so the page shows them as one entry (issue #20).
 
-Two fixed rules, no model:
+Two fixed rules (step 1), then Claude's verdicts (steps 2 and 3):
 
 - Repository series: links to GitHub repositories (github.com/<owner>/<name>, nothing after)
   from the same owner whose names match once a trailing year, decade or version is removed,
@@ -12,6 +12,11 @@ Two fixed rules, no model:
   since a second link may be missing. An item seen to link to two or more (a round-up) takes no
   part on either side. A round-up whose other links are hidden (cut off, or behind HTML text)
   can still join posts that link to it; so can a post that only cites an item.
+- Same news event: an item joins the item Claude found reports the same news event, its
+  stored `same_as` (news.claude.match). Claude checks each item once, after judging it, against
+  the judged visible items published within WINDOW of it (`unchecked`, `plan_check`); `same_as`
+  is null when it found none and absent on items never checked. These verdicts only add joins:
+  a link-rule pair stays even when Claude matched the post to nothing.
 
 A whole group must fit within WINDOW, from its first item to its last, so a post that links
 to an old item, or a repository added to a series weeks later, shows as news of its own.
@@ -19,7 +24,7 @@ Hidden items take no part: the caller passes the visible items only.
 
 Each group has a lead, the item the page shows first: an item that joined by no link (the
 original the others point to), preferring a repository name without a suffix, then the
-earliest published.
+earliest published. A join by Claude's verdict does not count as a link here.
 """
 
 from __future__ import annotations
@@ -29,9 +34,13 @@ from datetime import datetime, timedelta
 from typing import Any
 
 from news.dedup import normalize_url, zulip_message
+from news.store import sort_newest_first
 from news.util import parse_iso
 
 WINDOW = timedelta(days=7)
+POOL_LIMIT = 300  # items sent with one same-story check, the checked ones included
+REACH = 200  # nearest items each checked item is compared with
+CHECK_LIMIT = 100  # items checked in one request, at most; the rest wait for the next run
 
 _REPO = re.compile(r"^https://github\.com/([^/?#]+)/([^/?#]+)$")
 # One trailing year, decade or version with its separator: -2026, -1990s, -1500s, -v2, -v1.2,
@@ -71,6 +80,49 @@ def _shares_links(item: dict[str, Any]) -> bool:
     if item["type"] != "social" and zulip_message(item["url"]) is None:
         return False
     return not (item.get("source_text") or "").endswith(CUT)
+
+
+def unchecked(items: list[dict[str, Any]], now: datetime, days: int) -> list[dict[str, Any]]:
+    """Items Claude has judged but not yet checked for the same news event (no `same_as` key),
+    fetched within `days` of `now`, oldest fetch first. The caller passes the visible items."""
+    cut = now - timedelta(days=days)
+    out = [i for i in items
+           if i.get("relevant") is not None and "same_as" not in i and (parse_iso(i["fetched"]) or now) >= cut]
+    return sorted(out, key=lambda i: (i["fetched"], i["id"]))
+
+
+def plan_check(items: list[dict[str, Any]], queue: list[dict[str, Any]], limit: int = POOL_LIMIT,
+               reach: int = REACH, most: int = CHECK_LIMIT) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """This run's same-story check: which items of `queue` (oldest first) to check, and the pool
+    they are compared with, newest first. Each checked item brings its `reach` nearest judged
+    items published within WINDOW of it: all of them in a quiet week; in a busy one the farthest
+    (about 4 days away or more) are left out. An item whose neighbours would push the pool past
+    `limit` waits for a later run (the first always fits), as do items beyond `most`. Unjudged
+    items are left out of the pool: the judge step may still hide them, which would undo a
+    group built on them. The caller passes the visible items."""
+    judged = {i["id"]: i for i in items if i.get("relevant") is not None}
+    check: list[dict[str, Any]] = []
+    pool: set[str] = set()
+    for q in queue:
+        if len(check) >= most:
+            break
+        want = pool | {q["id"]} | set(_nearest(q, judged.values(), reach))
+        if check and len(want) > limit:
+            continue
+        check.append(q)
+        pool = want
+    by_id = {**judged, **{c["id"]: c for c in check}}
+    return check, sort_newest_first([by_id[x] for x in pool])
+
+
+def _nearest(item: dict[str, Any], others: Any, n: int) -> list[str]:
+    """Ids of the `n` items of `others` published nearest to `item`, within WINDOW."""
+    t = parse_iso(item["published"])
+    if t is None:
+        return []
+    near = sorted((abs(u - t), i["id"]) for i in others
+                  if i["id"] != item["id"] and (u := parse_iso(i["published"])) is not None and abs(u - t) <= WINDOW)
+    return [x for _, x in near[:n]]
 
 
 def group_ids(items: list[dict[str, Any]]) -> dict[str, str]:
@@ -133,6 +185,12 @@ def group_ids(items: list[dict[str, Any]]) -> dict[str, str]:
             target = next(iter(t))
             if target not in roundups and join(i["id"], target):
                 linking.add(i["id"])
+
+    # Claude's verdicts: the same news event as another visible item.
+    for i in sorted(items, key=lambda i: order(i["id"])):
+        same = i.get("same_as")
+        if same and same != i["id"] and same in parent:
+            join(i["id"], same)
 
     members: dict[str, list[str]] = {}
     for x in parent:
