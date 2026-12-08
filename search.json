@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/648018692",
+   "lean",
+   "Lean Zulip announcements",
+   "lean4-dns-compress",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4-dns-compress/near/648018692",
+   "2026-12-08T05:38:02Z",
+   "Announces a DNS message codec and parser in core Lean 4, with decoding formally verified using leanchecker.",
+   "Adithya Srivatsa",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:92d990962796c55e",
    "news",
    "Hacker News",
@@ -71,6 +83,18 @@
    "An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked.",
    "int08h",
    "hackernews-top",
+   ""
+  ],
+  [
+   "arxiv:2612.10971",
+   "paper",
+   "arXiv cs.AI",
+   "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+   "https://arxiv.org/abs/2612.10971",
+   "2026-12-07T12:39:07Z",
+   "Presents EvoSVA, a multi-agent LLM framework that generates SystemVerilog assertions for hardware formal verification.",
+   "Wenbin Che, Hongce Zhang",
+   "arxiv-api",
    ""
   ],
   [
@@ -170,6 +194,18 @@
    ""
   ],
   [
+   "arxiv:2612.10679",
+   "paper",
+   "arXiv cs.AI",
+   "Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure",
+   "https://arxiv.org/abs/2612.10679",
+   "2026-12-07T09:25:31Z",
+   "Proposes VERST, which uses a symbolic solver's formal verification to give process supervision signals for LLM logical reasoning training.",
+   "Zhening Li, Renfei Dang, Shujian Huang",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:aa7efde343f9cad0",
    "social",
    "#leanprover on Mathstodon",
@@ -179,7 +215,7 @@
    "A weekly reading roundup from Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:f5e860f3afe79973"
   ],
   [
    "u:f5e860f3afe79973",
@@ -191,7 +227,7 @@
    "A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
-   ""
+   "u:f5e860f3afe79973"
   ],
   [
    "u:c23e5b105743bf0c",
@@ -407,7 +443,7 @@
    "Initial release of Formal Papers, Lean 4 formalizations of over 20k permissively licensed papers, and PaperLib, a shared Lean library built on Mathlib…",
    "Edward Lockhart",
    "lean-zulip",
-   ""
+   "u:492dfff77440ce86"
   ],
   [
    "u:6c178d1d4272c9a2",
@@ -419,7 +455,7 @@
    "Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News.",
    "317070",
    "hackernews",
-   ""
+   "u:492dfff77440ce86"
   ],
   [
    "arxiv:2612.09157",
@@ -1163,6 +1199,18 @@
    "A Rocq Discourse question asks how to model asynchronous streaming app and input switching behaviour and prove a consistency property.",
    "michaelwilson",
    "rocq-discourse",
+   ""
+  ],
+  [
+   "arxiv:2612.10752",
+   "paper",
+   "arXiv cs.LG",
+   "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
+   "https://arxiv.org/abs/2612.10752",
+   "2026-12-04T02:11:19Z",
+   "Presents a Lean 4 machine-checked proof that a single procedural neuron with a seed resolves XOR and all two-input Boolean functions.",
+   "Volkan Dagli, Zerrin Dagli, Daghan Dagli",
+   "arxiv-api",
    ""
   ],
   [

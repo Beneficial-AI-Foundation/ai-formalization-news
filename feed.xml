@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-08T03:23:41Z</updated>
+ <updated>2026-12-08T06:30:12Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4-dns-compress/near/648018692</id>
+  <title>lean4-dns-compress</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4-dns-compress/near/648018692" rel="alternate" />
+  <published>2026-12-08T05:38:02Z</published>
+  <updated>2026-12-08T05:38:02Z</updated>
+  <author>
+   <name>Adithya Srivatsa</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces a DNS message codec and parser in core Lean 4, with decoding formally verified using leanchecker. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://github.com/FrickHazard/typescript-riemann-hypothesis</id>
   <title>Building a theorem prover in pure TypeScript Types and proving Riemann with it</title>
@@ -68,6 +80,21 @@
   </author>
   <category term="blog" />
   <summary type="text">An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.10971</id>
+  <title>EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories</title>
+  <link href="https://arxiv.org/abs/2612.10971" rel="alternate" />
+  <published>2026-12-07T12:39:07Z</published>
+  <updated>2026-12-07T12:39:07Z</updated>
+  <author>
+   <name>Wenbin Che</name>
+  </author>
+  <author>
+   <name>Hongce Zhang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents EvoSVA, a multi-agent LLM framework that generates SystemVerilog assertions for hardware formal verification. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.05743</id>
@@ -182,28 +209,38 @@ Related items:
   <summary type="text">Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353</id>
-  <title>Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353" rel="alternate" />
-  <published>2026-12-07T08:34:27Z</published>
-  <updated>2026-12-07T08:34:27Z</updated>
+  <id>https://arxiv.org/abs/2612.10679</id>
+  <title>Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure</title>
+  <link href="https://arxiv.org/abs/2612.10679" rel="alternate" />
+  <published>2026-12-07T09:25:31Z</published>
+  <updated>2026-12-07T09:25:31Z</updated>
   <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+   <name>Zhening Li</name>
   </author>
-  <category term="social" />
-  <summary type="text">A weekly reading roundup from Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics. (#leanprover on Mathstodon)</summary>
+  <author>
+   <name>Renfei Dang</name>
+  </author>
+  <author>
+   <name>Shujian Huang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes VERST, which uses a symbolic solver's formal verification to give process supervision signals for LLM logical reasoning training. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117744101621972039</id>
   <title>Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math…</title>
   <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744101621972039" rel="alternate" />
   <published>2026-12-07T08:33:30Z</published>
-  <updated>2026-12-07T08:33:30Z</updated>
+  <updated>2026-12-07T09:25:46Z</updated>
   <author>
    <name>@Jose_A_Alonso@mathstodon.xyz</name>
   </author>
   <category term="social" />
-  <summary type="text">A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics. (#leanprover on Mathstodon)</summary>
+  <summary type="text">A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics. (#leanprover on Mathstodon, and 1 related item)</summary>
+  <content type="text">A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics. (#leanprover on Mathstodon)
+
+Related items:
+- Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353</content>
  </entry>
  <entry>
   <id>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</id>
@@ -256,7 +293,7 @@ Related items:
    <name>google-deepmind</name>
   </author>
   <category term="lean" />
-  <summary type="text">Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026. (New Lean repositories of AI labs (GitHub), and 43 related items)</summary>
+  <summary type="text">Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026. (New Lean repositories of AI labs (GitHub), and 45 related items)</summary>
   <content type="text">Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026. (New Lean repositories of AI labs (GitHub))
 
 Related items:
@@ -269,6 +306,8 @@ Related items:
 - google-deepmind/formal-papers-2002 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2002
 - google-deepmind/formal-papers-1940s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1940s
 - Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386
+- Formal Papers (Lean Zulip announcements): https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073
+- DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers (Hacker News): https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers
 - PaperLib: 24000 math/CS papers formalized by Google (Lean Zulip discussions): https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.2024000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949
 - google-deepmind/formal-papers-2024 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2024
 - google-deepmind/formal-papers-2026 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2026
@@ -339,30 +378,6 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073</id>
-  <title>Formal Papers</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073" rel="alternate" />
-  <published>2026-12-05T22:59:01Z</published>
-  <updated>2026-12-05T22:59:01Z</updated>
-  <author>
-   <name>Edward Lockhart</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Initial release of Formal Papers, Lean 4 formalizations of over 20k permissively licensed papers, and PaperLib, a shared Lean library built on Mathlib… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers</id>
-  <title>DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers</title>
-  <link href="https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers" rel="alternate" />
-  <published>2026-12-05T22:28:08Z</published>
-  <updated>2026-12-05T22:28:08Z</updated>
-  <author>
-   <name>317070</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News. (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.09157</id>

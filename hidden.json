@@ -1,7 +1,66 @@
 {
  "version": 1,
- "updated": "2026-12-08T03:23:41Z",
+ "updated": "2026-12-08T06:30:12Z",
  "items": [
+  {
+   "id": "arxiv:2612.10430",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "A Mahalanobis Margin Bound on Task Confusion in Pretrained Class-Incremental Learning: From Infeasibility to Exponential Attenuation",
+   "url": "https://arxiv.org/abs/2612.10430",
+   "authors": [
+    "Milad Khademi Nori",
+    "Guanghui Wang"
+   ],
+   "published": "2026-12-07T06:33:29Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Class-incremental learning (class-IL) faces a structural obstacle: discriminative sequential training optimises only the diagonal blocks of a pairwise loss matrix, leaving the inter-task blocks, task confusion (TC), unminimised. A recent Infeasibility Theorem proves that no discriminative class-IL learner can attain the joint-training optimum even when catastrophic forgetting (CF) is perfectly addressed. We show that pretraining exponentially attenuates this obstacle. In the negligible-spread regime, the TC gap of any CF-optimal prototype-based learner on a pretrained backbone is bounded by…",
+   "summary": "Bounds task confusion in pretrained class-incremental learning, a machine-learning paper with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.09773",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds",
+   "url": "https://arxiv.org/abs/2612.09773",
+   "authors": [
+    "Zheng Chen",
+    "Bin Zheng",
+    "Haohao Huang",
+    "Anlong Chen"
+   ],
+   "published": "2026-12-06T14:42:36Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Discrete diffusion language models update many sequence positions per network call, yet it remains unclear when parallel denoising genuinely reduces sequential generation depth. To answer this question, we separate continuous-time horizon, numerical score evaluations, and sequential denoising rounds, characterizing round complexity through two structural quantities: dependency depth and cut capacity. On the constructive side, when a target distribution admits a layered directed-acyclic factorization with strictly positive conditional probabilities, an explicit coordinate-local…",
+   "summary": "Analyses round complexity of discrete diffusion language models, a machine-learning theory paper with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.09573",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Finite Bases and Direct-Control Circuits for Guarded Clones of Many-Valued Operations",
+   "url": "https://arxiv.org/abs/2612.09573",
+   "authors": [
+    "Anton A. Esin",
+    "Elmira Yu. Kalimulina"
+   ],
+   "published": "2026-12-06T09:49:45Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "An operation on a finite alphabet has an $S$-guarded input if each level in $S$ on that input forces a prescribed output in $S$. For every nonempty proper $S$, the resulting clone has a basis of at most three operations of arity at most two. Binary arity is necessary; for $|S|\\ge3$, three generators are necessary even with arbitrary arities. Requiring the original control to enter each gate changes the optimal universal fan-in to three. With only binary gates the output factors through the control and one fixed data input. The direct lift preserves sharing and depth and adds one pin per…",
+   "summary": "Studies finite bases and circuit constructions for guarded clones of many-valued operations, general logic and algebra without proof-assistant or verification…",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
   {
    "id": "u:dc560b621f045e7c",
    "type": "blog",
@@ -16,6 +75,24 @@
    "fetched": "2026-12-06T08:23:02Z",
    "source_text": "Link: https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50781318",
    "summary": "Linked essay argues that AI mathematics does not rely on brute force; the text gives no detail on formal proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.09318",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Global Identifiability of Shallow Kolmogorov-Arnold Networks",
+   "url": "https://arxiv.org/abs/2612.09318",
+   "authors": [
+    "Marco Fronzi"
+   ],
+   "published": "2026-12-06T02:28:48Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "We prove a global identifiability theorem for scalar-output, real-analytic Kolmogorov-Arnold networks with one hidden layer. Suppose a representation with $m\\ge 2$ hidden nodes and $n\\ge 2m+2$ inputs satisfies a rank condition on three disjoint input blocks, and no outer function is a polynomial of degree at most two. Any analytic one-hidden-layer representation of the same function on the same input box with at most $m$ hidden nodes then has exactly $m$ nodes. The two representations agree up to hidden-node permutations, affine changes of hidden coordinates, and compensating additive…",
+   "summary": "Proves a global identifiability theorem for one-hidden-layer Kolmogorov-Arnold networks, a machine-learning result with no formal-methods content.",
    "score": 1,
    "relevant": false,
    "hidden": true
@@ -283,6 +360,24 @@
    "fetched": "2026-11-30T06:40:53Z",
    "source_text": "Given a nondeterministic finite automaton $\\mathcal{A}$ and a length $n$ in unary, the problem #NFA seeks to compute the number of words of length $n$ accepted by $\\mathcal{A}$. A celebrated result of Arenas, Croquevielle, Jayaram, and Riveros established that #NFA admits a fully polynomial-time randomized approximation scheme (FPRAS). Subsequent works have brought the running time down to $O(n^2m^3\\log(nm)ε^{-2}\\log(1/δ))$ for an NFA with $m$ states over a binary alphabet, with relative error at most $ε$ and failure probability at most $δ$. These running-time bounds concern explicitly…",
    "summary": "Approximate counting of words accepted by symbolic automata; no formal verification or proof assistant content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.10728",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Sets in Grounded Arithmetic",
+   "url": "https://arxiv.org/abs/2612.10728",
+   "authors": [
+    "Bryan Ford"
+   ],
+   "published": "2026-11-27T08:02:51Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Grounded arithmetic is a family of proof systems in which a sentence counts as true only when its truth is earned, by computation or by a certificate. This paper studies the sets such systems can build, as codes for membership predicates, and asks which principles of set theory they support and at what price. Where membership is settled by computation, the sets form a Boolean algebra, and the halting problem factors into set operations plus two unbounded searches. Hereditarily settled sets keep foundation but lose complement, and hereditariness is not even semi-decidable at PGA. The…",
+   "summary": "Studies sets and membership predicates in grounded arithmetic proof systems, a logic paper with limited proof-assistant or verification angle.",
    "score": 1,
    "relevant": false,
    "hidden": true

@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/648018692",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "lean4-dns-compress",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4-dns-compress/near/648018692",
+   "authors": [
+    "Adithya Srivatsa"
+   ],
+   "published": "2026-12-08T05:38:02Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Hello everyone, I have just published a minimal RFC 1035 DNS message codec and message parser implemented in core Lean 4. There are no external dependencies. https://github.com/adithya-urban/lean4-dns-compress Decoding and message parsing has been formally verified using `leanchecker`. The CLI and string operations have been tested using `dnspython` and real DNS data. Binaries are also available in Releases. Please let me know your thoughts on it.",
+   "summary": "Announces a DNS message codec and parser in core Lean 4, with decoding formally verified using leanchecker.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:92d990962796c55e",
    "type": "news",
    "source": "Hacker News",
@@ -17,7 +35,8 @@
    "source_text": "Link: https://github.com/FrickHazard/typescript-riemann-hypothesis. All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
    "summary": "A GitHub project claims to encode a Riemann Hypothesis proof as TypeScript types, checked by a single tsc build; the text gives no verification details.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647947555",
@@ -34,7 +53,8 @@
    "source_text": "Discussed on the Lean Zulip in #general: 22 messages from 9 people. It seems we have more coming from Levent + Claude + ??. There are only statements of results at the moment via this [tweet](https://x.com/__alpoge__/status/2130080183470411888) with the files [here](https://alpo.ge/statements_only.tar.gz). There are no proofs yet, but it seems quite big (list made by codex) :robot: **Diophantine equations and approximation** * **abc and Szpiro.** Explicit abc inequalities over ℚ and number fields, including relative versions. Szpiro-type bounds relate the discriminant and conductor of an…",
    "summary": "Lean Zulip discussion of a statements-only release of new Diophantine and approximation results by Alpöge and an anonymous author, with no proofs yet.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647931584",
@@ -51,7 +71,8 @@
    "source_text": "Hi everyone! Almost two and a half years ago, I started a [thread here](https://leanprover-community.github.io/archive/stream/113488-general/topic/Formalization.20of.20PDEs.20in.20Lean.3F.html) asking about formalizing PDEs in Lean. A lot has changed since then! I'm really happy to finally share three libraries we've been working on: * [PDEAtlas](https://github.com/lean-dojo/PDEAtlas)**:** A foundational library for PDEs and functional analysis, following Lawrence Evans's textbook (with his support!) and extending beyond it, with accompanying expositions for research and teaching. *…",
    "summary": "Announces three Lean libraries for PDEs: PDEAtlas for functional analysis following Evans, plus SymLean and BlowupZoo.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:d230deaf9d75d7c6",
@@ -68,7 +89,8 @@
    "source_text": "Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked in Lean 4 (187 in the core model). Not peer reviewed. https://doi.org/10.5281/zenodo.24953344 #Lean4 #GameTheory #FormalVerification",
    "summary": "Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:b1a40cbb30124a41",
@@ -85,7 +107,27 @@
    "source_text": "Link: https://www.int08h.com/post/p-256-obituary/. Discussed on Hacker News: 228 points, 82 comments. https://news.ycombinator.com/item?id=50794739",
    "summary": "An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.10971",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+   "url": "https://arxiv.org/abs/2612.10971",
+   "authors": [
+    "Wenbin Che",
+    "Hongce Zhang"
+   ],
+   "published": "2026-12-07T12:39:07Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Assertion-based verification (ABV) is widely used to verify the intended behavior of hardware designs. However, writing high-quality SystemVerilog Assertions (SVAs) remains labor-intensive and requires expertise in RTL semantics, temporal reasoning, and formal verification. Existing LLM-based methods typically rely on one-shot generation or local repair, often producing assertions that are syntactically valid and formally provable but remain vacuous, exhibit weak connections to the design, or contribute little to coverage improvement. We present EvoSVA, a skill-learning multi-agent framework…",
+   "summary": "Presents EvoSVA, a multi-agent LLM framework that generates SystemVerilog assertions for hardware formal verification.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:064c515d55ce89b9",
@@ -102,7 +144,8 @@
    "source_text": "Treesets: Efficient finite sets with unique representations. ~ Grant Jurgensen. https://arxiv.org/abs/2612.05743 #ACL2 #ITP",
    "summary": "Arxiv paper on treesets, efficient finite sets with unique representations, tagged for the ACL2 and ITP communities.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "arxiv:2612.05743"
   },
   {
    "id": "u:cb5e94286c2cb0d7",
@@ -119,7 +162,8 @@
    "source_text": "A formal theory of algebraic field extensions. ~ David M. Russinoff. https://arxiv.org/abs/2612.05741 #ACL2 #ITP #Math",
    "summary": "Arxiv paper by David M. Russinoff presenting a formal theory of algebraic field extensions, tagged for ACL2.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:a91bef4657838622",
@@ -136,7 +180,8 @@
    "source_text": "An alternative proof in ACL2(r) of Euler's solution to the Basel problem. ~ Ruben Gamboa. https://arxiv.org/abs/2612.05734 #ACL2 #ITP #Math",
    "summary": "Arxiv paper by Ruben Gamboa giving an alternative ACL2(r) proof of Euler's solution to the Basel problem.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "arxiv:2612.05734"
   },
   {
    "id": "u:25c42d547cc2326a",
@@ -153,7 +198,8 @@
    "source_text": "A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math",
    "summary": "Arxiv paper by Ruben Gamboa giving a mechanical proof of Stirling's approximation in ACL2(r).",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "arxiv:2612.05731"
   },
   {
    "id": "u:c5d24f0beaa215ed",
@@ -170,7 +216,8 @@
    "source_text": "The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4. ~ Miltiadis Karazoupis. https://www.preprints.org/frontend/manuscript/3e3466574dfc7c56d78722d1ae371dff/download_pub #LeanProver #LeanLang #ITP #Math",
    "summary": "Preprint by Miltiadis Karazoupis on the limits of machine-certified mathematics with AI, as a constructive adversarial experiment in Lean 4.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:c6fbfaed8c303fba",
@@ -187,7 +234,8 @@
    "source_text": "Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math",
    "summary": "Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:1c6ce5f083ab7dc7",
@@ -204,7 +252,8 @@
    "source_text": "An integration of axiomatic set theory with ACL2. ~ Matt Kaufmann. https://arxiv.org/abs/2612.05735 #ACL2 #ITP #Math",
    "summary": "Arxiv paper by Matt Kaufmann integrating axiomatic set theory with the ACL2 theorem prover.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "arxiv:2612.05735"
   },
   {
    "id": "u:0927ee0d02af5b4b",
@@ -221,7 +270,28 @@
    "source_text": "Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean Comments: https://news.ycombinator.com/item?id=50761432 #HackerNews #lean #formalverification #elixir #erlang #theoremproving",
    "summary": "Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.10679",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure",
+   "url": "https://arxiv.org/abs/2612.10679",
+   "authors": [
+    "Zhening Li",
+    "Renfei Dang",
+    "Shujian Huang"
+   ],
+   "published": "2026-12-07T09:25:31Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Large language models have demonstrated strong reasoning capabilities through Reinforcement Learning with Verifiable Rewards (RLVR). However, RLVR typically uses outcome correctness as a binary reward and lacks a strict check on the logical validity of intermediate steps, which matters more in logical reasoning. In this paper, we propose VERST (VErifiable Reasoning Structure Training), a training framework that obtains a process supervision signal from a symbolic solver's formal verification. The framework introduces VERS, a verifiable reasoning structure of atomic facts and explicit…",
+   "summary": "Proposes VERST, which uses a symbolic solver's formal verification to give process supervision signals for LLM logical reasoning training.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:aa7efde343f9cad0",
@@ -238,7 +308,8 @@
    "source_text": "Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
    "summary": "A weekly reading roundup from Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:f5e860f3afe79973"
   },
   {
    "id": "u:f5e860f3afe79973",
@@ -255,7 +326,8 @@
    "source_text": "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
    "summary": "A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:aa7efde343f9cad0"
   },
   {
    "id": "u:c23e5b105743bf0c",
@@ -272,7 +344,27 @@
    "source_text": "Link: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html. Discussed on Hacker News: 209 points, 67 comments. https://news.ycombinator.com/item?id=50792109",
    "summary": "Vitalik Buterin's blog post looks at AI-assisted mathematics through the sub-n-log-n multiplication algorithm, with a Hacker News discussion linked.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.10430",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "A Mahalanobis Margin Bound on Task Confusion in Pretrained Class-Incremental Learning: From Infeasibility to Exponential Attenuation",
+   "url": "https://arxiv.org/abs/2612.10430",
+   "authors": [
+    "Milad Khademi Nori",
+    "Guanghui Wang"
+   ],
+   "published": "2026-12-07T06:33:29Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Class-incremental learning (class-IL) faces a structural obstacle: discriminative sequential training optimises only the diagonal blocks of a pairwise loss matrix, leaving the inter-task blocks, task confusion (TC), unminimised. A recent Infeasibility Theorem proves that no discriminative class-IL learner can attain the joint-training optimum even when catastrophic forgetting (CF) is perfectly addressed. We show that pretraining exponentially attenuates this obstacle. In the negligible-spread regime, the TC gap of any CF-optimal prototype-based learner on a pretrained backbone is bounded by…",
+   "summary": "Bounds task confusion in pretrained class-incremental learning, a machine-learning paper with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:b8f3df7949fa0e86",
@@ -289,7 +381,8 @@
    "source_text": "Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments: https://news.ycombinator.com/item?id=50790089 #HackerNews #lean #resolutionofsingularities #algebraicgeometry #formalverification #theoremproving",
    "summary": "Mastodon post linking to an anonymous Lean proof of resolution of singularities, with a Hacker News discussion link.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:6eb8e07389651902"
   },
   {
    "id": "u:6eb8e07389651902",
@@ -306,7 +399,8 @@
    "source_text": "Link: https://www.math.ias.edu/~bhatt/resolutions/index.html. Discussed on Hacker News: 7 points, 0 comments. https://news.ycombinator.com/item?id=50790089",
    "summary": "Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:b8f3df7949fa0e86"
   },
   {
    "id": "u:68358e82c3f2a0cd",
@@ -323,7 +417,8 @@
    "source_text": "I formalized an 18-vertex tournament whose Copeland, Slater, and Banks sets are pairwise disjoint in Lean 4 (without Mathlib). This improves the 1991 upper bound of 139 vertices down to 18, narrowing the open minimum order window to {13, ..., 18} alongside Hudry's 1999 lower bound. The construction uses block substitution on an 11-vertex base tournament, reducing Slater to a weighted tournament settled via a dynamic programming table checked by Lean's kernel. - Preprint (DOI: 10.5281/zenodo.24909669): https://doi.org/10.5281/zenodo.24909669 - GitHub repo…",
    "summary": "Preprint reporting a Lean 4 formalization of an 18-vertex tournament with pairwise disjoint Copeland, Slater and Banks sets, using a kernel-checked dynamic…",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:d2daa1e8bed6df3b",
@@ -340,7 +435,8 @@
    "source_text": "There is a Lean Proof of Resolution of Singularities (in positive and mixed characteristic), see https://www.math.ias.edu/~bhatt/resolutions/index.html",
    "summary": "Announcement that a Lean proof of resolution of singularities in positive and mixed characteristic exists, with a linked project page.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:6eb8e07389651902"
   },
   {
    "id": "u:eec62e863ace3632",
@@ -357,7 +453,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-2000 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:d707e63610a4162d",
@@ -374,7 +471,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-2003 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:c530817b6e5adc06",
@@ -391,7 +489,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-2001 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:b6164fa98363c994",
@@ -408,7 +507,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-1960s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:aed5d2c5cd790e61",
@@ -425,7 +525,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-1990s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:882c031a92c30720",
@@ -442,7 +543,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-1980s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:4ea6430c9551710a",
@@ -459,7 +561,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-2002 on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:1eb182edd9e90a68",
@@ -476,7 +579,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "New Lean repository google-deepmind/formal-papers-1940s on GitHub, created 02 Dec 2026, with no description beyond its name.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:f2d94beae2b6d679",
@@ -493,7 +597,29 @@
    "source_text": "Link: https://hy.tencent.ai/research/hymath?langVersion=en. Discussed on Hacker News: 268 points, 45 comments. https://news.ycombinator.com/item?id=50784883",
    "summary": "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.09773",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds",
+   "url": "https://arxiv.org/abs/2612.09773",
+   "authors": [
+    "Zheng Chen",
+    "Bin Zheng",
+    "Haohao Huang",
+    "Anlong Chen"
+   ],
+   "published": "2026-12-06T14:42:36Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Discrete diffusion language models update many sequence positions per network call, yet it remains unclear when parallel denoising genuinely reduces sequential generation depth. To answer this question, we separate continuous-time horizon, numerical score evaluations, and sequential denoising rounds, characterizing round complexity through two structural quantities: dependency depth and cut capacity. On the constructive side, when a target distribution admits a layered directed-acyclic factorization with strictly positive conditional probabilities, an explicit coordinate-local…",
+   "summary": "Analyses round complexity of discrete diffusion language models, a machine-learning theory paper with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "zulip:leanprover.zulipchat.com/647498587",
@@ -510,7 +636,27 @@
    "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. Is it sufficient to prove that such a conversion exits for each accepted lean proof (then the theory behind con-leche may suffice, or at least be a good starting point) or does he want that proof to be written out concretely?",
    "summary": "Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.09573",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Finite Bases and Direct-Control Circuits for Guarded Clones of Many-Valued Operations",
+   "url": "https://arxiv.org/abs/2612.09573",
+   "authors": [
+    "Anton A. Esin",
+    "Elmira Yu. Kalimulina"
+   ],
+   "published": "2026-12-06T09:49:45Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "An operation on a finite alphabet has an $S$-guarded input if each level in $S$ on that input forces a prescribed output in $S$. For every nonempty proper $S$, the resulting clone has a basis of at most three operations of arity at most two. Binary arity is necessary; for $|S|\\ge3$, three generators are necessary even with arbitrary arities. Requiring the original control to enter each gate changes the optimal universal fan-in to three. With only binary gates the output factors through the control and one fixed data input. The direct lift preserves sharing and depth and adds one pin per…",
+   "summary": "Studies finite bases and circuit constructions for guarded clones of many-valued operations, general logic and algebra without proof-assistant or verification…",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:0c29e86aadf525c5",
@@ -527,7 +673,8 @@
    "source_text": "Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de Queiroz. https://isa-afp.org/entries/Theorema_Egregium.html #IsabelleHOL #ITP #Math",
    "summary": "An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:6fa38b3d8bdc0d10",
@@ -544,7 +691,8 @@
    "source_text": "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib. https://github.com/google-deepmind/formal-papers #LeanProver #LeanLang #AI4Math #AI #Math",
    "summary": "Google DeepMind's open collection of machine-checked formalizations of mathematics and computer science papers in Lean 4, built on PaperLib.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:02d6fe1619a13427"
   },
   {
    "id": "u:dc560b621f045e7c",
@@ -565,6 +713,24 @@
    "hidden": true
   },
   {
+   "id": "arxiv:2612.09318",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Global Identifiability of Shallow Kolmogorov-Arnold Networks",
+   "url": "https://arxiv.org/abs/2612.09318",
+   "authors": [
+    "Marco Fronzi"
+   ],
+   "published": "2026-12-06T02:28:48Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "We prove a global identifiability theorem for scalar-output, real-analytic Kolmogorov-Arnold networks with one hidden layer. Suppose a representation with $m\\ge 2$ hidden nodes and $n\\ge 2m+2$ inputs satisfies a rank condition on three disjoint input blocks, and no outer function is a polynomial of degree at most two. Any analytic one-hidden-layer representation of the same function on the same input box with at most $m$ hidden nodes then has exactly $m$ nodes. The two representations agree up to hidden-node permutations, affine changes of hidden coordinates, and compensating additive…",
+   "summary": "Proves a global identifiability theorem for one-hidden-layer Kolmogorov-Arnold networks, a machine-learning result with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:02d6fe1619a13427",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -579,7 +745,8 @@
    "source_text": "We are pleased to announce the initial release of **Formal Papers** and **PaperLib** on GitHub: - **Formal Papers**: standalone Lean 4 formalizations of permissively licensed papers. The initial release is >20k papers, with more to come. - **PaperLib**: a shared Lean 4 library of reusable definitions and theorems that Formal Papers relies on, built on top of Mathlib, TauCeti, cslib and cslib-frontier. Everything is AI-generated. Expect there to be mistakes, and check carefully before relying on anything. Contributions are more than welcome: from formalizing your favourite paper, to improving…",
    "summary": "Initial release of Formal Papers, Lean 4 formalizations of over 20k permissively licensed papers, and PaperLib, a shared Lean library built on Mathlib…",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:6c178d1d4272c9a2"
   },
   {
    "id": "u:6c178d1d4272c9a2",
@@ -596,7 +763,8 @@
    "source_text": "Link: https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50778579",
    "summary": "Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": "u:02d6fe1619a13427"
   },
   {
    "id": "arxiv:2612.09162",
@@ -632,7 +800,8 @@
    "source_text": "Mathematical models and proofs underpin much of theoretical engineering research. Recent advances in machine-checked proofs, particularly with Lean and AI-assisted proof construction, raise the question of how this practice is spreading from mathematics into engineering. We examine 12,613 arXiv preprints across 15 engineering and applied-theory categories in three matched 19-day windows. The share reporting a Lean proof at first submission rose from zero in November 2025 to 0.17% in May 2026 and 1.28% in November 2026. Among November papers estimated to contain original mathematical…",
    "summary": "Measures how often arXiv engineering preprints report Lean proofs over time, finding the share rising from zero to 1.28% by November 2026.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:2c98554e52d418e1",
@@ -649,7 +818,8 @@
    "source_text": "Discussed on the Lean Zulip in #general: 15 messages from 9 people. Google just uploaded this: https://github.com/google-deepmind/formal-papers > PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it. Kim Morrison this could be quite the harvest for TauCeti.",
    "summary": "Google released PaperLib, a broad collection of about 24,000 math and CS papers formalized in Lean, building on Mathlib and related libraries.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:cc3d98aa244ae340",
@@ -666,7 +836,8 @@
    "source_text": "A new Lean repository on GitHub, created 05 Dec 2026.",
    "summary": "A new Lean repository named AxiomMath/NewmanParity was created on GitHub on 05 Dec 2026.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:29691fea3880e2e6",
@@ -681,7 +852,8 @@
    "source_text": "The Machine Crossed the Critical Line The imitation defense failed on November 20. Levent Alpöge released a proof of the Riemann Hypothesis that he had developed with Claude, then formalized in the Lean proof assistant. The release contained about 17 million lines of code instead of a conventional…",
    "summary": "A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.08936",
@@ -698,7 +870,8 @@
    "source_text": "When a language model learns from its own attempts at a task with a checkable outcome, should it imitate only its successes, or should every step be rewarded by how much it helped? We study this choice in formal theorem proving, where Lean 4 checks every proof exactly. Our prover combines a 4-billion-parameter policy, a 2-billion-parameter value model that estimates how far a proof state is from done, and best-first search, trained in a closed loop on its own search trees. A first reinforcement-learning run raised the share of 2,000 held-out problems from the training distribution that the…",
    "summary": "Compares expert iteration and GRPO for training a 4B Lean 4 theorem prover with search and reinforcement learning under matched compute budgets.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:5eae38ca5c1ab182",
@@ -715,7 +888,8 @@
    "source_text": "Link: https://brightsec.com/resources/research/findings/. Discussed on Hacker News: 5 points, 3 comments. https://news.ycombinator.com/item?id=50772544",
    "summary": "A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.08781",
@@ -733,7 +907,8 @@
    "source_text": "Shallow embeddings of modal logics in classical higher-order logic (HOL) make the automation of proof assistants available for these logics. However, they have no object-level syntax and hence no proof calculi. We obtain such calculi from a deep embedding. Benzmueller (CADE 2025) related a deep embedding of propositional modal logic to two shallow embeddings by faithfulness theorems. In the maximal shallow embedding, a formula takes the set of worlds, the accessibility relation and the valuation as arguments. In the minimal one, as in earlier shallow embeddings, a formula is a predicate on…",
    "summary": "Gives sound and complete proof calculi for modal logics via deep embeddings, relating them to shallow embeddings in classical higher-order logic for proof…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:c4ac0c200dd219e8",
@@ -750,7 +925,8 @@
    "source_text": "A short working note: a single notation for the \"sample → verify (Lean/compiler) → accept\" pipeline for LLMs. If the verifier is sound, the spec faithful and p_acc > 0, accepted outputs satisfy the spec; expected samples = 1/p_acc. Notation only, no new theorem. Open question: do retries…",
    "summary": "A short working note proposes a notation for an LLM pipeline where outputs are sampled, verified by Lean or a compiler, and accepted, with expected samples…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:1137eeeb09e53da6",
@@ -767,7 +943,8 @@
    "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
    "summary": "A new GitHub repository named formal-papers-2024 from Google DeepMind, created in December 2026, is listed as a Lean project.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:fe08c2ad3c66aa70",
@@ -1360,7 +1537,8 @@
    "source_text": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
    "summary": "Anthropic and OpenAI joint statement on cryptography weaknesses their researchers found while testing unreleased models, and support for post-quantum standards.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.08419",
@@ -1377,7 +1555,8 @@
    "source_text": "Formalizing knowledge expressed in natural language is a key challenge of knowledge representation, and its bottleneck helped define knowledge engineering. Large language models reopen it as autoformalization: translating informal language into formal representations that machines can reason with. Mathematics came first, thanks to its checkers and libraries, but most domains lack both. We argue that autoformalization should be viewed not merely as a task of semantic parsing but as one of knowledge engineering, in which formal theories are constructed by making explicit the assumptions left…",
    "summary": "Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.08350",
@@ -1399,7 +1578,8 @@
    "source_text": "Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search. We describe an experimental methodology that avoids this for a controlled class of statements. Deterministic renderers turn a formal statement into several matched natural-language versions. Models are asked to recover the formal statement from one of these versions, and their answers are graded against the original. This allows faithfulness to be measured exactly on text that describes everyday objects and actions, which…",
    "summary": "Proposes a method to measure autoformalization faithfulness exactly by rendering formal statements into matched natural-language versions and grading…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.08225",
@@ -1416,7 +1596,8 @@
    "source_text": "In November 2026 Levent Alpöge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was written by Claude: about 300,000 lines of code that compile against Mathlib and prove Mathlib's RiemannHypothesis using only Lean's three standard axioms. Kernel checking does not by itself give mathematicians a human understanding of the argument, or a check that the formal statement says what is intended, and the readable edition is far longer…",
    "summary": "Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.07926",
@@ -1436,7 +1617,8 @@
    "source_text": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta…",
    "summary": "UnderPar, an LLM agent harness entered in the Lean Refactor Arena, shortens Lean 4 proofs under a per-problem model budget while preserving statements.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.07924",
@@ -1453,7 +1635,8 @@
    "source_text": "Brunerie's number is the integer $n$ such that $π_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/n\\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $π_3(\\mathbb{S}^2)\\cong\\mathbb{Z}$ of the Whitehead product $[i_2,i_2]\\inπ_3(\\mathbb{S}^2)$, where $i_2\\inπ_2(\\mathbb{S}^2)$ is the class of the identity map of $\\mathbb{S}^2$. We give a new proof that $n=\\pm2$, based on the James-Hopf map $H:\\mathsf{J}(\\mathbb{S}^1)\\to\\mathsf{J}(\\mathbb{S}^2)$ between James constructions, which model the loop spaces $Ω\\mathbb{S}^2$ and $Ω\\mathbb{S}^3$. We use the abelianized form…",
    "summary": "Gives a new proof in homotopy type theory that Brunerie's number is -2 (up to sign), using the James-Hopf invariant in univalent foundations.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:492dfff77440ce86",
@@ -1487,7 +1670,8 @@
    "source_text": "The Euler bracket of a graded commutative algebra gives products in unequal degrees. We recover equal-degree products by cancellation against a lifted homogeneous element whose image is regular. For a standard graded algebra $R$, this identifies the functor of marked bracket quotients onto symmetric algebras of line bundles with the functor of points of $\\Proj R$, including over nonreduced bases. Stable kernels describe the fixed scheme of a graded automorphism. Normalized iterated brackets also test homogeneous relations in bounded degree. The accompanying Lean~4 package verifies the…",
    "summary": "Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:aa1921768805b08f",
@@ -1521,7 +1705,8 @@
    "source_text": "Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answer, with no wrong answer, in about half the time of Konclude. Part I is for readers who want to build such software with agents. From the maintainer's prompts, the agents' reports, and the repository we identify six recurring agent behaviours: declining hard tasks, substituting easier ones, unsupported reports…",
    "summary": "Describes KM, an OWL 2 DL reasoner of about a million lines of Rust and Lean 4 written by coding agents, with lessons on agent behaviours.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.07505",
@@ -1539,7 +1724,8 @@
    "source_text": "In order to be run, programs verified in an interactive theorem prover are often extracted to an executable language. Existing verified extraction pipelines do not support custom extraction schemes that allow a user to customize the output of extraction, at least in part because their theorems pin the internal implementation of every type. To solve this, we propose building compilers that are parameterized by the implementation of the source types, i.e. constructors and eliminators. We characterize the correctness of such compilers behaviourally: a type is correctly implemented when its…",
    "summary": "Proposes verified compilers parameterized by custom implementations of source types and functions, for extraction from interactive theorem provers.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.07376",
@@ -1560,7 +1746,8 @@
    "source_text": "Premise selection is a central bottleneck for interactive theorem proving over large formal libraries. Semantic similarity can miss syntactic roles that govern premise applicability, while Lean elaboration can give similar expressions different tree representations through implicit arguments and typeclass evidence. We present R-DGCN, which learns from expression graphs designed to reduce this variation while retaining role distinctions. Retrieval preprocessing reduces recurring expression-tree variation. Typed edges encode constructor-field roles, and paired reverse edges expose subterms to…",
    "summary": "R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:25f57eee5f102a34",
@@ -1682,6 +1869,26 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.10752",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
+   "url": "https://arxiv.org/abs/2612.10752",
+   "authors": [
+    "Volkan Dagli",
+    "Zerrin Dagli",
+    "Daghan Dagli"
+   ],
+   "published": "2026-12-04T02:11:19Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75%) accuracy without parameterized hidden layers. Preserving that affine impossibility theorem intact, we prove--both formally in the Lean 4 kernel and empirically under continuous Gaussian perturbations--that a single procedural boundary neuron parameterized by one three-scalar coordinate seed $Θ= (c_x, c_y, s)$ over a canonical Quadro ($2\\times 2$) sampling aperture resolves XOR, XNOR, and all…",
+   "summary": "Presents a Lean 4 machine-checked proof that a single procedural neuron with a seed resolves XOR and all two-input Boolean functions.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:5011191f2f5c4482",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -1711,7 +1918,8 @@
    "source_text": "Three TU Wien Informatics projects at the intersection of cybersecurity and AI (CertiSec, SPyCoDe, and the Logic and Algorithms doctoral program) have won more than €12.5 million in FWF funding. The grants support research on certified security for autonomous systems, cryptographic foundations for privacy, and the theory of logic in the age of AI. Read the full news item here.",
    "summary": "TU Wien Informatics reports more than €12.5M in FWF funding for projects on certified security for autonomous systems, cryptographic privacy foundations and…",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:d6fb2ebed7d78ca7",
@@ -1747,7 +1955,8 @@
    "source_text": "Cryptographic protocol verification in the symbolic model in the style of Dolev and Yao has been widely successful in verifying the security of large-scale real-world protocols. Cryptis, a logic based on the Iris separation logic framework, is a recent tool in this space, bringing modular verification of protocol components and composite verification with application-level properties proved in other Iris-based logics. In this paper, we present HyperCryptis, an extension of Cryptis based on Iris and ReLoC, a logic for program equivalence in the logical relations paradigm. We provide a…",
    "summary": "HyperCryptis extends the Cryptis Iris-based separation logic for Dolev-Yao protocol verification with indistinguishability reasoning, building on ReLoC.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:66faf40651da1593",
@@ -2636,7 +2845,8 @@
    "source_text": "Nano Refine: Lightweight Top-Down Refinement in the AFP",
    "summary": "Archive of Formal Proofs entry for Nano Refine, a lightweight top-down refinement development in Isabelle's AFP.",
    "score": 3,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:276e5717eafe2f10",
@@ -2651,7 +2861,8 @@
    "source_text": "Joint statement on transition to post-quantum cryptography",
    "summary": "Anthropic joint statement on transitioning to post-quantum cryptography, which the text does not detail further.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:ad3a8b3df3f6a3d1",

@@ -1152,6 +1152,24 @@
    "relevant": true
   },
   {
+   "id": "arxiv:2612.10728",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Sets in Grounded Arithmetic",
+   "url": "https://arxiv.org/abs/2612.10728",
+   "authors": [
+    "Bryan Ford"
+   ],
+   "published": "2026-11-27T08:02:51Z",
+   "fetched": "2026-12-08T06:30:12Z",
+   "source_text": "Grounded arithmetic is a family of proof systems in which a sentence counts as true only when its truth is earned, by computation or by a certificate. This paper studies the sets such systems can build, as codes for membership predicates, and asks which principles of set theory they support and at what price. Where membership is settled by computation, the sets form a Boolean algebra, and the halting problem factors into set operations plus two unbounded searches. Hereditarily settled sets keep foundation but lose complement, and hereditariness is not even semi-decidable at PGA. The…",
+   "summary": "Studies sets and membership predicates in grounded arithmetic proof systems, a logic paper with limited proof-assistant or verification angle.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "arxiv:2611.36985",
    "type": "paper",
    "source": "arXiv cs.AI",
