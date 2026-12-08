@@ -10,7 +10,7 @@ from typing import Any
 import jsonschema
 
 from news.config import ROOT
-from news.util import parse_iso
+from news.util import bounded_int, parse_iso
 
 SCHEMA_PATH = ROOT / "schema" / "news.schema.json"
 NEWS_LIMIT = 300
@@ -66,19 +66,54 @@ class Validator:
         if errors:
             first = errors[0]
             where = "/".join(str(p) for p in first.path)
+            path = list(first.path)
+            rows = doc.get("items") if isinstance(doc, dict) else None
+            if len(path) >= 2 and path[0] == "items" and isinstance(path[1], int) and isinstance(rows, list) and path[1] < len(rows):
+                row = rows[path[1]]
+                where += f" (item {row.get('id')})" if isinstance(row, dict) and row.get("id") else f" (item number {path[1]})"
             raise SchemaError(f"{label}: {len(errors)} schema error(s); first at {where}: {first.message}")
+
+
+def _no_repeated_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
+    """For json.loads: a key given twice in one object (json keeps the last, silently)."""
+    out: dict[str, Any] = {}
+    for key, value in pairs:
+        if key in out:
+            raise ValueError(f"key {key!r} appears twice in one object")
+        out[key] = value
+    return out
 
 
 class Archive:
     """Every kept item, one file per month of `published`, never trimmed."""
 
-    def __init__(self, data_dir: Path):
+    def __init__(self, data_dir: Path, validator: Validator | None = None):
+        """With a validator, every month file is checked as it is read, before the run does
+        anything else: a hand edit that breaks a file (a misspelt or repeated "items", a stray
+        field, an item id used twice, a number too long to be a count) stops the run instead
+        of losing rows, which the next write of that month would make permanent."""
         self.dir = data_dir / "archive"
         self.months: dict[str, dict[str, dict[str, Any]]] = {}
         self.dirty: set[str] = set()
+        where: dict[str, str] = {}  # item id -> the file and position it was first read at
         if self.dir.exists():
             for f in sorted(self.dir.glob("*.json")):
-                doc = json.loads(f.read_text(encoding="utf-8"))
+                text = f.read_text(encoding="utf-8")
+                if validator is None:
+                    doc = json.loads(text)
+                else:
+                    label = f"archive/{f.name}"
+                    try:
+                        doc = json.loads(text, object_pairs_hook=_no_repeated_keys, parse_int=bounded_int)
+                    except ValueError as e:
+                        raise SchemaError(f"{label}: {e}") from e
+                    validator.check(doc, label)
+                    if doc.get("month") != f.stem:
+                        raise SchemaError(f"{label}: month {doc.get('month')!r} does not match the file name")
+                    for n, i in enumerate(doc["items"]):
+                        if i["id"] in where:
+                            raise SchemaError(f"{label}: item {i['id']} (number {n}) is also at {where[i['id']]}")
+                        where[i["id"]] = f"{label} number {n}"
                 self.months[f.stem] = {i["id"]: i for i in doc.get("items", [])}
 
     @staticmethod

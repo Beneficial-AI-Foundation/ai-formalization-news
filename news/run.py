@@ -17,12 +17,13 @@ from typing import Any, Callable
 
 from news import claude
 from news.config import ROOT, Config, load_config, load_synonyms
-from news.dedup import SeenStore, title_key
+from news.dedup import SeenStore, make_id, title_key
 from news.feed_xml import build_atom
 from news.fetch import DEFAULT_MAX_AGE_DAYS, fetch_sources
 from news.groups import CHECK_LIMIT, group_ids, plan_check, unchecked
 from news.keywords import compile_keywords, item_matches
 from news.net import HttpClient
+from news.rank import platform_of, rank_document, with_coverage
 from news.store import (
     Archive,
     Validator,
@@ -59,6 +60,10 @@ def run(
     http = http or HttpClient(cache.setdefault("validators", {}))
     synonyms = load_synonyms() if synonyms is None else synonyms
     use_claude = claude.enabled() if use_claude is None else use_claude
+    # The archive first: a month file broken by a hand edit stops the run before any source is
+    # fetched or Claude is asked, and before anything could be written.
+    validator = Validator()
+    archive = Archive(data_dir, validator)
 
     # 1. Fetch.
     kwargs: dict[str, Any] = {"ignore_schedule": ignore_schedule, "log": log, "max_age_days": DEFAULT_MAX_AGE_DAYS}
@@ -68,7 +73,6 @@ def run(
 
     # 2. Dedup and keyword filter. Links were normalised and ids set in the fetch stage.
     seen = SeenStore.load(data_dir / "seen.json")
-    archive = Archive(data_dir)
     renamed = seen.add_current_ids(archive.all_items(), now)
     if renamed:
         log(f"[dedup] {renamed} stored items have a new id; marked seen under it too")
@@ -104,11 +108,38 @@ def run(
     # list of hidden items stays worth reading; not judged, they are left for the next run.
     to_screen: list[dict[str, Any]] = []
     origin: dict[str, str] = {}  # item id -> source id, for per-source counts
+    kept: dict[str, dict[str, Any]] = {}  # this run's items to store or to screen, by id
+    covered: set[str] = set()  # stored items that gained a source, a count or an earlier date
+    # Stored items whose id has changed since (make_id's rule moved on, as for Zulip
+    # messages): their current id, when only one stored item has it, maps to the stored id.
+    current: dict[str, list[str]] = {}
+    for i in archive.all_items():
+        new_id = make_id(i["url"])
+        if new_id != i["id"]:
+            current.setdefault(new_id, []).append(i["id"])
+    stored_as = {new_id: ids[0] for new_id, ids in current.items() if len(ids) == 1}
     rejected = 0
     for rep in reports:
         src = cfg.source(rep.id)
         for item in rep.items:
-            if item["id"] in batch_ids or seen.has_item(item, now) or archive.get(item["id"]):
+            # The same item again (the same id), from another source or a later poll: not
+            # new, but its source, counts and date feed the Top order (news.rank). Which copy
+            # is kept does not change: the first one this run, as before. A copy found only by
+            # its title is skipped below without this, as its origin is uncertain.
+            stored = archive.get(item["id"]) or archive.get(stored_as.get(item["id"], ""))
+            if stored is not None:
+                updated = with_coverage(stored, item)
+                if updated is not None:
+                    archive.put(updated)
+                    covered.add(stored["id"])
+                continue
+            if item["id"] in batch_ids:
+                first = kept.get(item["id"])
+                updated = with_coverage(first, item) if first is not None else None
+                if updated is not None:
+                    first.update(updated)
+                continue
+            if seen.has_item(item, now):
                 continue
             tkey = title_key(item["title"])
             if seen.has_title(item["title"], now):
@@ -119,6 +150,7 @@ def run(
                     batch_ids.add(item["id"])
                     rep.new += 1
                     to_screen.append(item)
+                    kept[item["id"]] = item
                 continue
             batch_ids.add(item["id"])
             rep.new += 1
@@ -136,11 +168,25 @@ def run(
                 else:
                     seen.add_title(item["title"], now)  # kept now, so later copies are duplicates
             new_items.append(item)
+            kept[item["id"]] = item
             origin[item["id"]] = src.id
+
+    # Copies of a kept item that came before it in this run (for example a screened copy left
+    # for a run with Claude, ahead of a trusted source's copy) add their coverage too, so it is
+    # complete in the first run; later copies were merged as they came.
+    for rep in reports:
+        for item in rep.items:
+            first = kept.get(item["id"])
+            if first is not None and first is not item:
+                updated = with_coverage(first, item)
+                if updated is not None:
+                    first.update(updated)
 
     for item in new_items:
         archive.put(item)
         seen.add(item["id"], now)
+    if covered:
+        log(f"[coverage] {len(covered)} stored items gained a source, a larger count or an earlier date")
 
     # 3. Claude: judge new items and any earlier ones still waiting.
     claude_meta: dict[str, Any] = {"enabled": bool(use_claude), "model": None, "route": None, "fallback": False,
@@ -243,16 +289,21 @@ def run(
         rep.kept = sum(1 for i, s in origin.items() if s == rep.id and (archive.get(i) or {"hidden": True}).get("hidden") is not True)
 
     # 4. Build every output, check the schema, then write.
-    validator = Validator()
     all_items = archive.all_items()
     groups = group_ids([i for i in all_items if not is_hidden(i)])
     news_doc = news_document(all_items, groups)
-    validator.check(news_doc, "news.json")
     hidden_doc = hidden_document(all_items)
+    # The Top order, for the entries actually published; hidden items stand alone.
+    platform = platform_of(cfg)
+    unranked = rank_document(news_doc, platform) + rank_document(hidden_doc, platform)
+    if unranked:
+        log(f"[rank] no readable date, left without a rank: {', '.join(unranked[:10])}")
+    validator.check(news_doc, "news.json")
     validator.check(hidden_doc, "hidden.json")
+    # Every month again, as the run may have changed them (each file was checked as read).
     archive_docs = archive.documents()
-    for month in archive.dirty:
-        validator.check(archive_docs[month], f"archive/{month}.json")
+    for month, doc in archive_docs.items():
+        validator.check(doc, f"archive/{month}.json")
     search_doc = search_document(all_items, synonyms, groups)
     seen.prune(now, waiting_ids={i['id'] for i in waiting()} if use_claude else set())
 
