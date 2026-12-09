@@ -37,8 +37,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 211,
-    "hn_comments": 74
+    "hn_points": 243,
+    "hn_comments": 87
    },
    "same_as": null
   },
@@ -266,7 +266,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 489,
+    "hn_points": 490,
     "hn_comments": 175
    }
   },
