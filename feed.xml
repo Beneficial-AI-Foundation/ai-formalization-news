@@ -3,12 +3,28 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-09T11:24:45Z</updated>
+ <updated>2026-12-09T13:25:33Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/google/anneal</id>
+  <title>Anneal – Formal verification for Rust programs in Lean 4</title>
+  <link href="https://github.com/google/anneal" rel="alternate" />
+  <published>2026-12-09T03:30:24Z</published>
+  <updated>2026-12-09T13:25:33Z</updated>
+  <author>
+   <name>droidjj</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News. (Hacker News, and 1 related item)</summary>
+  <content type="text">Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News. (Hacker News)
+
+Related items:
+- Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal &amp; https://anneal.rs/). On… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117756521733491739</content>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135</id>
   <title>Atlas of Spheres</title>
@@ -74,18 +90,6 @@ Related items:
   <summary type="text">LiquidWasm compiles refinement contracts into WebAssembly component monitors at interface boundaries, with Lean proofs covering predicate lowering. (arXiv cs.PL)</summary>
  </entry>
  <entry>
-  <id>https://github.com/google/anneal</id>
-  <title>Anneal – Formal verification for Rust programs in Lean 4</title>
-  <link href="https://github.com/google/anneal" rel="alternate" />
-  <published>2026-12-09T03:30:24Z</published>
-  <updated>2026-12-09T03:30:24Z</updated>
-  <author>
-   <name>droidjj</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News. (Hacker News)</summary>
- </entry>
- <entry>
   <id>https://mathstodon.xyz/@gotrevor/117752460232230761</id>
   <title>Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm…</title>
   <link href="https://mathstodon.xyz/@gotrevor/117752460232230761" rel="alternate" />
@@ -132,6 +136,18 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist. (OpenAI news)</summary>
+ </entry>
+ <entry>
+  <id>https://claude.com/changelog/cyber-safeguards-cryptanalysis</id>
+  <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
+  <link href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" rel="alternate" />
+  <published>2026-12-08T17:19:39Z</published>
+  <updated>2026-12-08T17:19:39Z</updated>
+  <author>
+   <name>meetpateltech</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.13519</id>
@@ -700,20 +716,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">A Bright Security research write-up with a Hacker News discussion about a Lean 4 proof-related exploit involving remote code execution, from the title alone. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.08781</id>
-  <title>Sound and Complete Calculi for Deep and Shallow Embeddings of Modal Logics in HOL</title>
-  <link href="https://arxiv.org/abs/2612.08781" rel="alternate" />
-  <published>2026-12-05T11:02:57Z</published>
-  <updated>2026-12-05T11:02:57Z</updated>
-  <author>
-   <name>Christoph Benzmüller</name>
-  </author>
-  <author>
-   <name>Luca Pasetto</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Gives sound and complete proof calculi for modal logics via deep embeddings, relating them to shallow embeddings in classical higher-order logic for proof… (arXiv cs.LO)</summary>
  </entry>
 </feed>

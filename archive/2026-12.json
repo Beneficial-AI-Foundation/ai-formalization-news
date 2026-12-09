@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:8acbe05cc4acd2c6",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal & https://anneal.rs/). On…",
+   "url": "https://mastodon.social/@rmathew/117756521733491739",
+   "authors": [
+    "@rmathew@mastodon.social"
+   ],
+   "published": "2026-12-09T13:12:05Z",
+   "fetched": "2026-12-09T13:25:33Z",
+   "source_text": "Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal & https://anneal.rs/). On HN: https://news.ycombinator.com/item?id=50818064 On Lobsters: https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust #Anneal #FormalVerification…",
+   "summary": "Mastodon post about Anneal, a work-in-progress tool for formally verifying Rust programs in Lean, with links to its repository and site.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:c6fc9559d3306599"
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/648458135",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -139,8 +157,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 427,
-    "hn_comments": 125
+    "hn_points": 468,
+    "hn_comments": 135
    },
    "same_as": null,
    "also_from": [
@@ -182,8 +200,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 384,
-    "hn_comments": 153
+    "hn_points": 399,
+    "hn_comments": 159
    },
    "same_as": null
   },
@@ -261,6 +279,28 @@
    "summary": "OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist.",
    "score": 3,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:9e5d683e023b351b",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "authors": [
+    "meetpateltech"
+   ],
+   "published": "2026-12-08T17:19:39Z",
+   "fetched": "2026-12-09T13:25:33Z",
+   "source_text": "Link: https://claude.com/changelog/cyber-safeguards-cryptanalysis. Discussed on Hacker News: 202 points, 195 comments. https://news.ycombinator.com/item?id=50811208",
+   "summary": "Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 202,
+    "hn_comments": 195
+   },
    "same_as": null
   },
   {

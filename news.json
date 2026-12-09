@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-09T11:24:45Z",
+ "updated": "2026-12-09T13:25:33Z",
  "items": [
+  {
+   "id": "u:8acbe05cc4acd2c6",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal & https://anneal.rs/). On…",
+   "url": "https://mastodon.social/@rmathew/117756521733491739",
+   "authors": [
+    "@rmathew@mastodon.social"
+   ],
+   "published": "2026-12-09T13:12:05Z",
+   "fetched": "2026-12-09T13:25:33Z",
+   "source_text": "Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal & https://anneal.rs/). On HN: https://news.ycombinator.com/item?id=50818064 On Lobsters: https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust #Anneal #FormalVerification…",
+   "summary": "Mastodon post about Anneal, a work-in-progress tool for formally verifying Rust programs in Lean, with links to its repository and site.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:c6fc9559d3306599",
+   "group": "u:c6fc9559d3306599",
+   "rank": 20813.362132
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/648458135",
    "type": "lean",
@@ -147,14 +167,15 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 427,
-    "hn_comments": 125
+    "hn_points": 468,
+    "hn_comments": 135
    },
    "same_as": null,
    "also_from": [
     "hackernews-top"
    ],
-   "rank": 20811.335586
+   "group": "u:c6fc9559d3306599",
+   "rank": 20813.362132
   },
   {
    "id": "u:d31b9da25effdb1a",
@@ -192,8 +213,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 384,
-    "hn_comments": 153
+    "hn_points": 399,
+    "hn_comments": 159
    },
    "same_as": null,
    "rank": 20805.085094
@@ -236,6 +257,29 @@
    "relevant": true,
    "same_as": null,
    "rank": 20806.844738
+  },
+  {
+   "id": "u:9e5d683e023b351b",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "authors": [
+    "meetpateltech"
+   ],
+   "published": "2026-12-08T17:19:39Z",
+   "fetched": "2026-12-09T13:25:33Z",
+   "source_text": "Link: https://claude.com/changelog/cyber-safeguards-cryptanalysis. Discussed on Hacker News: 202 points, 195 comments. https://news.ycombinator.com/item?id=50811208",
+   "summary": "Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 202,
+    "hn_comments": 195
+   },
+   "same_as": null,
+   "rank": 20810.911454
   },
   {
    "id": "arxiv:2612.13519",
@@ -7570,31 +7614,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20787.77934
-  },
-  {
-   "id": "arxiv:2611.21421",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "AuXSpec: Learning to Autoformalize Program Specifications via Executable Postconditions",
-   "url": "https://arxiv.org/abs/2611.21421",
-   "authors": [
-    "Haocheng Wang",
-    "Weixuan Yuan",
-    "Florian Hübler",
-    "Yinya Huang",
-    "Zhijiang Guo",
-    "Sorrachai Yingchareonthawornchai",
-    "Rasmus Kyng"
-   ],
-   "published": "2026-11-16T17:11:59Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Formal specifications define intended program behavior and underpin verification, but writing them in theorem provers such as Lean is slow and expertise-intensive, making specification a major bottleneck to scaling formally correct code. Autoformalization from natural-language problems is promising, yet training specification models requires scalable feedback on whether generated specifications capture intended behavior. Prior approaches obtain this feedback through explicit proofs or separately implemented code with formal correspondence proofs, both expensive. We introduce AuXSpec, a Lean…",
-   "summary": "AuXSpec autoformalizes program specifications in Lean using executable postconditions as scalable feedback for training specification models.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20784.811393
   },
   {
    "id": "arxiv:2611.21299",

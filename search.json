@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:8acbe05cc4acd2c6",
+   "social",
+   "#formalverification on Mathstodon",
+   "Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal & https://anneal.rs/). On…",
+   "https://mastodon.social/@rmathew/117756521733491739",
+   "2026-12-09T13:12:05Z",
+   "Mastodon post about Anneal, a work-in-progress tool for formally verifying Rust programs in Lean, with links to its repository and site.",
+   "@rmathew@mastodon.social",
+   "mathstodon-formalverification",
+   "u:c6fc9559d3306599"
+  ],
+  [
    "zulip:leanprover.zulipchat.com/648458135",
    "lean",
    "Lean Zulip announcements",
@@ -95,7 +107,7 @@
    "Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News.",
    "droidjj",
    "hackernews",
-   ""
+   "u:c6fc9559d3306599"
   ],
   [
    "u:d31b9da25effdb1a",
@@ -143,6 +155,18 @@
    "OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist.",
    "",
    "openai-news",
+   ""
+  ],
+  [
+   "u:9e5d683e023b351b",
+   "news",
+   "Hacker News (200+ points)",
+   "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "2026-12-08T17:19:39Z",
+   "Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points.",
+   "meetpateltech",
+   "hackernews-top",
    ""
   ],
   [
