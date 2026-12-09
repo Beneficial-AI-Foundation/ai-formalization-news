@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:121d89a00e87c0ff",
+   "lean",
+   "Rocq Discourse",
+   "Escaping the Error monad of CompCert using an anonymous function or something else",
+   "https://discourse.rocq-prover.org/t/escaping-the-error-monad-of-compcert-using-an-anonymous-function-or-something-else/3306",
+   "2026-12-09T15:06:49Z",
+   "Rocq forum question on extracting a value from CompCert's error monad, where the attempted anonymous-function definition fails to type check.",
+   "cl1nical",
+   "rocq-discourse",
+   ""
+  ],
+  [
    "u:8acbe05cc4acd2c6",
    "social",
    "#formalverification on Mathstodon",

@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-09T13:25:33Z",
+ "updated": "2026-12-09T15:25:07Z",
  "items": [
+  {
+   "id": "u:121d89a00e87c0ff",
+   "type": "lean",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Escaping the Error monad of CompCert using an anonymous function or something else",
+   "url": "https://discourse.rocq-prover.org/t/escaping-the-error-monad-of-compcert-using-an-anonymous-function-or-something-else/3306",
+   "authors": [
+    "cl1nical"
+   ],
+   "published": "2026-12-09T15:06:49Z",
+   "fetched": "2026-12-09T15:25:07Z",
+   "source_text": "Dear Rocq forum, I am working with the error monad from the Module Errors of CompCert. And is defined as: Inductive res (A: Type) : Type := | OK: A -> res A | Error: errmsg -> res A. I would like to know if it is possible to extract a value that is wrapped in the error monad? My ideas was to use an anonymous function: Definition escape_monad {A : Type} (v : res A) : A := (fun OK v => v). Which gives the following error: The type of this term is a product while it is expected to be A. I was thinking that someone in this forum knows how to extract a value v that is wrapped with OK v? Best…",
+   "summary": "Rocq forum question on extracting a value from CompCert's error monad, where the attempted anonymous-function definition fails to type check.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20803.629734
+  },
   {
    "id": "u:8acbe05cc4acd2c6",
    "type": "social",
@@ -167,8 +186,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 530,
-    "hn_comments": 148
+    "hn_points": 568,
+    "hn_comments": 166
    },
    "same_as": null,
    "also_from": [
@@ -213,8 +232,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 414,
-    "hn_comments": 165
+    "hn_points": 426,
+    "hn_comments": 175
    },
    "same_as": null,
    "rank": 20805.085094
@@ -275,8 +294,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 207,
-    "hn_comments": 202
+    "hn_points": 215,
+    "hn_comments": 208
    },
    "same_as": null,
    "rank": 20810.911454
@@ -7595,25 +7614,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20780.821181
-  },
-  {
-   "id": "u:57a3597d55b9adc6",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "AxiomMath/MMP: The minimal model program in dimension at most four, in Lean",
-   "url": "https://github.com/AxiomMath/MMP",
-   "authors": [
-    "AxiomMath"
-   ],
-   "published": "2026-11-16T18:42:15Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "The minimal model program in dimension at most four, in Lean (GitHub repository, created 16 Nov 2026).",
-   "summary": "Lean formalization of the minimal model program in dimension at most four.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20787.77934
   },
   {
    "id": "arxiv:2611.21299",
