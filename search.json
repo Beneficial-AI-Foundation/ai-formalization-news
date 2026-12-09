@@ -14,6 +14,54 @@
  ],
  "rows": [
   [
+   "u:c836388e51010450",
+   "social",
+   "#leanprover on Mathstodon",
+   "Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant. ~ Adrien Lemercier…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117755356791773560",
+   "2026-12-09T08:15:50Z",
+   "A resource introducing Lean as a programming language and proof assistant for mathematicians, by Adrien Lemercier.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:9c6a466e579bf7ff",
+   "social",
+   "#leanprover on Mathstodon",
+   "When can we trust a proof the computer has checked?. ~ Jeremy Avigad. https://youtu.be/phJuX__-a5Q #LeanProver #LeanLang #ITP",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117755331532135096",
+   "2026-12-09T08:09:24Z",
+   "A talk by Jeremy Avigad asking when a proof checked by a computer can be trusted, shared via a video link.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:47439e2a8453be29",
+   "social",
+   "#itp on Mathstodon",
+   "Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117755317781152149",
+   "2026-12-09T08:05:55Z",
+   "A blog post formalizing the Knaster–Tarski and Banach fixed-point theorems and their applications in Agda.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "u:7067545f9f7cf5df"
+  ],
+  [
+   "u:7067545f9f7cf5df",
+   "social",
+   "#itp on Mathstodon",
+   "Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda. ~ Rodrigo Geraldo Ribeiro…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117755310352757047",
+   "2026-12-09T08:04:01Z",
+   "Portuguese version of a blog post on the Knaster–Tarski and Banach fixed-point theorems formalized in Agda.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "u:7067545f9f7cf5df"
+  ],
+  [
    "arxiv:2612.13498",
    "paper",
    "arXiv cs.PL",

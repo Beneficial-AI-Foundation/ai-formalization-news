@@ -3,12 +3,52 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-09T06:36:57Z</updated>
+ <updated>2026-12-09T08:29:34Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117755356791773560</id>
+  <title>Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant. ~ Adrien Lemercier…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117755356791773560" rel="alternate" />
+  <published>2026-12-09T08:15:50Z</published>
+  <updated>2026-12-09T08:15:50Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A resource introducing Lean as a programming language and proof assistant for mathematicians, by Adrien Lemercier. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117755331532135096</id>
+  <title>When can we trust a proof the computer has checked?. ~ Jeremy Avigad. https://youtu.be/phJuX__-a5Q #LeanProver #LeanLang #ITP</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117755331532135096" rel="alternate" />
+  <published>2026-12-09T08:09:24Z</published>
+  <updated>2026-12-09T08:09:24Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A talk by Jeremy Avigad asking when a proof checked by a computer can be trusted, shared via a video link. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117755310352757047</id>
+  <title>Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda. ~ Rodrigo Geraldo Ribeiro…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117755310352757047" rel="alternate" />
+  <published>2026-12-09T08:04:01Z</published>
+  <updated>2026-12-09T08:29:34Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Portuguese version of a blog post on the Knaster–Tarski and Banach fixed-point theorems formalized in Agda. (#itp on Mathstodon, and 1 related item)</summary>
+  <content type="text">Portuguese version of a blog post on the Knaster–Tarski and Banach fixed-point theorems formalized in Agda. (#itp on Mathstodon)
+
+Related items:
+- Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117755317781152149</content>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.13498</id>
   <title>Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries</title>
@@ -669,41 +709,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-pre1500, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33</id>
-  <title>Add six manuscripts on exotic four-spheres and the accompanying Lean …</title>
-  <link href="https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33" rel="alternate" />
-  <published>2026-12-05T00:56:16Z</published>
-  <updated>2026-12-05T00:56:16Z</updated>
-  <author>
-   <name>dr-openai</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization. (OpenAI math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://www.anthropic.com/news/joint-statement-cryptography</id>
-  <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
-  <link href="https://www.anthropic.com/news/joint-statement-cryptography" rel="alternate" />
-  <published>2026-12-05T00:00:00Z</published>
-  <updated>2026-12-05T00:00:00Z</updated>
-  <author>
-   <name>Anthropic News</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Anthropic and OpenAI joint statement on cryptography weaknesses their researchers found while testing unreleased models, and support for post-quantum standards. (Anthropic News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.08419</id>
-  <title>Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models</title>
-  <link href="https://arxiv.org/abs/2612.08419" rel="alternate" />
-  <published>2026-12-04T23:23:46Z</published>
-  <updated>2026-12-04T23:23:46Z</updated>
-  <author>
-   <name>Kostas Stathis</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics. (arXiv cs.AI)</summary>
  </entry>
 </feed>

@@ -1,7 +1,97 @@
 {
  "version": 1,
- "updated": "2026-12-09T06:36:57Z",
+ "updated": "2026-12-09T08:29:34Z",
  "items": [
+  {
+   "id": "u:c836388e51010450",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant. ~ Adrien Lemercier…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755356791773560",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-09T08:15:50Z",
+   "fetched": "2026-12-09T08:29:34Z",
+   "source_text": "Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant. ~ Adrien Lemercier. https://www.leanmath.ai/ #LeanProver #LeanLang #ITP #Math",
+   "summary": "A resource introducing Lean as a programming language and proof assistant for mathematicians, by Adrien Lemercier.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null,
+   "rank": 20807.439066
+  },
+  {
+   "id": "u:9c6a466e579bf7ff",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "When can we trust a proof the computer has checked?. ~ Jeremy Avigad. https://youtu.be/phJuX__-a5Q #LeanProver #LeanLang #ITP",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755331532135096",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-09T08:09:24Z",
+   "fetched": "2026-12-09T08:29:34Z",
+   "source_text": "When can we trust a proof the computer has checked?. ~ Jeremy Avigad. https://youtu.be/phJuX__-a5Q #LeanProver #LeanLang #ITP",
+   "summary": "A talk by Jeremy Avigad asking when a proof checked by a computer can be trusted, shared via a video link.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null,
+   "rank": 20807.434599
+  },
+  {
+   "id": "u:47439e2a8453be29",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755317781152149",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-09T08:05:55Z",
+   "fetched": "2026-12-09T08:29:34Z",
+   "source_text": "Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro. https://rodrigogribeiro.github.io/blog/2026/fixed-point-theorems/ #Agda #ITP #Math",
+   "summary": "A blog post formalizing the Knaster–Tarski and Banach fixed-point theorems and their applications in Agda.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda"
+   ],
+   "same_as": "u:7067545f9f7cf5df",
+   "group": "u:7067545f9f7cf5df",
+   "rank": 20807.43086
+  },
+  {
+   "id": "u:7067545f9f7cf5df",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda. ~ Rodrigo Geraldo Ribeiro…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755310352757047",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-09T08:04:01Z",
+   "fetched": "2026-12-09T08:29:34Z",
+   "source_text": "Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda. ~ Rodrigo Geraldo Ribeiro. https://rodrigogribeiro.github.io/pt/blog/2026/teoremas-de-ponto-fixo/ #Agda #ITP #Math",
+   "summary": "Portuguese version of a blog post on the Knaster–Tarski and Banach fixed-point theorems formalized in Agda.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda"
+   ],
+   "same_as": "u:47439e2a8453be29",
+   "group": "u:7067545f9f7cf5df",
+   "rank": 20807.43086
+  },
   {
    "id": "arxiv:2612.13498",
    "type": "paper",
@@ -38,11 +128,14 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 181,
-    "hn_comments": 56
+    "hn_points": 250,
+    "hn_comments": 84
    },
    "same_as": null,
-   "rank": 20811.22842
+   "also_from": [
+    "hackernews-top"
+   ],
+   "rank": 20811.335586
   },
   {
    "id": "u:d31b9da25effdb1a",
@@ -80,8 +173,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 300,
-    "hn_comments": 113
+    "hn_points": 334,
+    "hn_comments": 122
    },
    "same_as": null,
    "rank": 20805.085094
@@ -431,7 +524,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 490,
+    "hn_points": 491,
     "hn_comments": 176
    },
    "rank": 20803.796552
@@ -7555,69 +7648,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20787.564317
-  },
-  {
-   "id": "arxiv:2611.21009",
-   "type": "paper",
-   "source": "arXiv eess.SY",
-   "source_id": "arxiv-api",
-   "title": "Learning and Verifying Stabilizing Controllers with Structured Neural Control Lyapunov Functions",
-   "url": "https://arxiv.org/abs/2611.21009",
-   "authors": [
-    "Jose Luis Ledesma Martin",
-    "Patricia Pauli"
-   ],
-   "published": "2026-11-16T12:33:24Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "This work investigates the joint learning of neural controllers and control Lyapunov functions (CLFs) for nonlinear discrete-time systems. We exploit the structural properties of Input Convex Neural Networks and Polyak-Łojasiewicz Networks to guarantee positive definiteness of CLF candidates by construction, reducing the conditions requiring formal verification. We develop a mixed-integer programming framework to formally verify the remaining stability conditions and introduce an iterative region of attraction (ROA) expansion procedure to enlarge the certified ROA without retraining…",
-   "summary": "Learns neural controllers and control Lyapunov functions with structural guarantees, using mixed-integer programming to formally verify stability conditions.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20784.617932
-  },
-  {
-   "id": "arxiv:2611.20781",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Verification-Guided Safety-Repair of Learned Controllers",
-   "url": "https://arxiv.org/abs/2611.20781",
-   "authors": [
-    "Fabian Kresse",
-    "Sobhan Gharanfoli",
-    "Nikolaus Vertovec",
-    "Alessandro Abate",
-    "Thomas A. Henzinger",
-    "Christoph H. Lampert"
-   ],
-   "published": "2026-11-16T09:31:42Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Formal verification can certify that a learned controller is safe. But what should be done when verification fails? Simply suppressing actions that lead to unsafe next states is insufficient because the dangerous action that ultimately caused the safety violation might have occurred many steps earlier. Retraining modifies the policy globally, thereby potentially introducing new failures. Instead, we introduce ReachECO, a verification-guided repair procedure that exploits the information of failed multi-step reachability analysis for synthesizing explicit constraints on controller behavior…",
-   "summary": "ReachECO uses failed multi-step reachability analysis to synthesize constraints that repair learned controllers for safety.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20784.491751
-  },
-  {
-   "id": "u:468a3240a3c2be4d",
-   "type": "social",
-   "source": "#rocq on Mathstodon",
-   "source_id": "mathstodon-rocq",
-   "title": "We've had extremely light weight versions of this for ages in #rocq. Some tactics (e.g. auto) are basically trying to auto-generate…",
-   "url": "https://chaos.social/@raichoo/117625215008934995",
-   "authors": [
-    "@raichoo@chaos.social"
-   ],
-   "published": "2026-11-16T08:39:04Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "We've had extremely light weight versions of this for ages in #rocq. Some tactics (e.g. auto) are basically trying to auto-generate proofs. Actually having some sort of AI generated and simplified proof would probably be more informative than `Proof. auto. Qed.` Letting a computer check that the…",
-   "summary": "Discussion of AI-generated simplified proofs compared with Rocq tactics like auto that generate proofs automatically.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20780.360463
   }
  ]
 }

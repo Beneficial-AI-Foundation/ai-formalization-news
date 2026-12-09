@@ -3,6 +3,90 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:c836388e51010450",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant. ~ Adrien Lemercier…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755356791773560",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-09T08:15:50Z",
+   "fetched": "2026-12-09T08:29:34Z",
+   "source_text": "Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant. ~ Adrien Lemercier. https://www.leanmath.ai/ #LeanProver #LeanLang #ITP #Math",
+   "summary": "A resource introducing Lean as a programming language and proof assistant for mathematicians, by Adrien Lemercier.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "u:9c6a466e579bf7ff",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "When can we trust a proof the computer has checked?. ~ Jeremy Avigad. https://youtu.be/phJuX__-a5Q #LeanProver #LeanLang #ITP",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755331532135096",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-09T08:09:24Z",
+   "fetched": "2026-12-09T08:29:34Z",
+   "source_text": "When can we trust a proof the computer has checked?. ~ Jeremy Avigad. https://youtu.be/phJuX__-a5Q #LeanProver #LeanLang #ITP",
+   "summary": "A talk by Jeremy Avigad asking when a proof checked by a computer can be trusted, shared via a video link.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "u:47439e2a8453be29",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755317781152149",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-09T08:05:55Z",
+   "fetched": "2026-12-09T08:29:34Z",
+   "source_text": "Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro. https://rodrigogribeiro.github.io/blog/2026/fixed-point-theorems/ #Agda #ITP #Math",
+   "summary": "A blog post formalizing the Knaster–Tarski and Banach fixed-point theorems and their applications in Agda.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda"
+   ],
+   "same_as": "u:7067545f9f7cf5df"
+  },
+  {
+   "id": "u:7067545f9f7cf5df",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda. ~ Rodrigo Geraldo Ribeiro…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755310352757047",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-09T08:04:01Z",
+   "fetched": "2026-12-09T08:29:34Z",
+   "source_text": "Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda. ~ Rodrigo Geraldo Ribeiro. https://rodrigogribeiro.github.io/pt/blog/2026/teoremas-de-ponto-fixo/ #Agda #ITP #Math",
+   "summary": "Portuguese version of a blog post on the Knaster–Tarski and Banach fixed-point theorems formalized in Agda.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda"
+   ],
+   "same_as": "u:47439e2a8453be29"
+  },
+  {
    "id": "arxiv:2612.13498",
    "type": "paper",
    "source": "arXiv cs.PL",
@@ -37,10 +121,13 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 181,
-    "hn_comments": 56
+    "hn_points": 250,
+    "hn_comments": 84
    },
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "hackernews-top"
+   ]
   },
   {
    "id": "u:d31b9da25effdb1a",
@@ -77,8 +164,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 300,
-    "hn_comments": 113
+    "hn_points": 334,
+    "hn_comments": 122
    },
    "same_as": null
   },
@@ -472,7 +559,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 490,
+    "hn_points": 491,
     "hn_comments": 176
    }
   },
