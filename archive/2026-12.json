@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/648458135",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Atlas of Spheres",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135",
+   "authors": [
+    "Konrad Voelkel"
+   ],
+   "published": "2026-12-09T10:43:21Z",
+   "fetched": "2026-12-09T11:24:45Z",
+   "source_text": "Hi! I've not been very active here, occasionally lurking, but today I'll show you my weekend project as it may be of interest to autoformalization efforts (and TauCeti in particular) and anyone who studied a bit of homotopy theory in their life as well, I guess: https://spheres.konradvoelkel.com/lean/ It's mostly the realization of what I always wanted after my first contact with the subject. I take suggestions on where to take this, if you have any :-) Thanks to Joachim Breitner for suggesting this venue to post this.",
+   "summary": "A Lean community member announces a weekend project, an online atlas of spheres in homotopy theory, relevant to autoformalization efforts.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:c836388e51010450",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -121,8 +139,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 336,
-    "hn_comments": 107
+    "hn_points": 383,
+    "hn_comments": 116
    },
    "same_as": null,
    "also_from": [
@@ -164,8 +182,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 352,
-    "hn_comments": 141
+    "hn_points": 365,
+    "hn_comments": 145
    },
    "same_as": null
   },

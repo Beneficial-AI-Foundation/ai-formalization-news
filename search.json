@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/648458135",
+   "lean",
+   "Lean Zulip announcements",
+   "Atlas of Spheres",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135",
+   "2026-12-09T10:43:21Z",
+   "A Lean community member announces a weekend project, an online atlas of spheres in homotopy theory, relevant to autoformalization efforts.",
+   "Konrad Voelkel",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:c836388e51010450",
    "social",
    "#leanprover on Mathstodon",

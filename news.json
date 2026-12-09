@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-09T09:27:16Z",
+ "updated": "2026-12-09T11:24:45Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/648458135",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Atlas of Spheres",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135",
+   "authors": [
+    "Konrad Voelkel"
+   ],
+   "published": "2026-12-09T10:43:21Z",
+   "fetched": "2026-12-09T11:24:45Z",
+   "source_text": "Hi! I've not been very active here, occasionally lurking, but today I'll show you my weekend project as it may be of interest to autoformalization efforts (and TauCeti in particular) and anyone who studied a bit of homotopy theory in their life as well, I guess: https://spheres.konradvoelkel.com/lean/ It's mostly the realization of what I always wanted after my first contact with the subject. I take suggestions on where to take this, if you have any :-) Thanks to Joachim Breitner for suggesting this venue to post this.",
+   "summary": "A Lean community member announces a weekend project, an online atlas of spheres in homotopy theory, relevant to autoformalization efforts.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20807.541508
+  },
   {
    "id": "u:c836388e51010450",
    "type": "social",
@@ -128,8 +147,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 336,
-    "hn_comments": 107
+    "hn_points": 383,
+    "hn_comments": 116
    },
    "same_as": null,
    "also_from": [
@@ -173,8 +192,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 352,
-    "hn_comments": 141
+    "hn_points": 365,
+    "hn_comments": 145
    },
    "same_as": null,
    "rank": 20805.085094
@@ -7611,25 +7630,6 @@
    "same_as": "u:898fcec95b056c4f",
    "group": "arxiv:2611.21299",
    "rank": 20789.92198
-  },
-  {
-   "id": "u:385a630bf442ac11",
-   "type": "social",
-   "source": "#isabelle on Mathstodon",
-   "source_id": "mathstodon-isabelle",
-   "title": "Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250503 Blueprint, each statement with its status, the Isabelle/HOL pieces…",
-   "url": "https://mathstodon.xyz/@karlesmarin/117626936724114885",
-   "authors": [
-    "@karlesmarin@mathstodon.xyz"
-   ],
-   "published": "2026-11-16T15:56:55Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250503 Blueprint, each statement with its status, the Isabelle/HOL pieces and labs in the browser: https://karlesmarin.github.io/blueprints/robust-offset/ Companion paper, yesterday's puzzle: https://doi.org/10.5281/zenodo.24250501…",
-   "summary": "Blueprint and paper with Isabelle/HOL formal pieces for a robust offset result, with statement status tracking.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20784.759263
   },
   {
    "id": "u:6657ef7daff028e4",

@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-09T09:27:16Z</updated>
+ <updated>2026-12-09T11:24:45Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135</id>
+  <title>Atlas of Spheres</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135" rel="alternate" />
+  <published>2026-12-09T10:43:21Z</published>
+  <updated>2026-12-09T10:43:21Z</updated>
+  <author>
+   <name>Konrad Voelkel</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean community member announces a weekend project, an online atlas of spheres in homotopy theory, relevant to autoformalization efforts. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117755356791773560</id>
   <title>Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant. ~ Adrien Lemercier…</title>
@@ -703,17 +715,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Gives sound and complete proof calculi for modal logics via deep embeddings, relating them to shallow embeddings in classical higher-order logic for proof… (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Masaki_Jodoi/117733248346936545</id>
-  <title>A short working note: a single notation for the "sample → verify (Lean/compiler) → accept" pipeline for LLMs. If the verifier is sound…</title>
-  <link href="https://mathstodon.xyz/@Masaki_Jodoi/117733248346936545" rel="alternate" />
-  <published>2026-12-05T10:33:22Z</published>
-  <updated>2026-12-05T10:33:22Z</updated>
-  <author>
-   <name>@Masaki_Jodoi@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A short working note proposes a notation for an LLM pipeline where outputs are sampled, verified by Lean or a compiler, and accepted, with expected samples… (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>
