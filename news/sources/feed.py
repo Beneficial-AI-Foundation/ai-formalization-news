@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import io
 import re
 from datetime import datetime
 from typing import Any
@@ -11,7 +12,7 @@ import feedparser
 
 from news.config import Source
 from news.net import FetchError
-from news.sources import FetchContext, SourceResult
+from news.sources import FetchContext, SourceResult, entry_warnings, skip_entry
 from news.util import from_struct_time, make_item, strip_html, truncate
 
 SOCIAL_TEXT_LIMIT = 300
@@ -22,12 +23,16 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
     resp = ctx.http.get(source.url, conditional=ctx.conditional)
     if resp.not_modified:
         return SourceResult(items=[], http_status=304, not_modified=True)
-    return SourceResult(items=parse(source, resp.content, ctx.now), http_status=resp.status)
+    problems: list[str] = []
+    items = parse(source, resp.content, ctx.now, problems)
+    return SourceResult(items=items, http_status=resp.status, warnings=entry_warnings(problems))
 
 
 def parse_feed(content: bytes) -> Any:
-    """Parse bytes with feedparser; raise FetchError if nothing usable came back."""
-    d = feedparser.parse(content)
+    """Parse bytes with feedparser; raise FetchError if nothing usable came back. The body goes
+    in as a byte stream: given bytes or text, feedparser first tries them as the name of a file
+    to open (or an address to fetch), so a reply that happens to name one would be read from it."""
+    d = feedparser.parse(io.BytesIO(content))
     if d.bozo and not d.entries:
         raise FetchError(f"not a valid feed: {d.get('bozo_exception')!r}")
     if not d.entries and not d.get("feed", {}).get("title"):
@@ -79,7 +84,9 @@ def mastodon_author(link: str) -> str | None:
     return None
 
 
-def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]:
+def parse(source: Source, content: bytes, now: datetime, problems: list[str] | None = None) -> list[dict[str, Any]]:
+    """The feed's items. An entry whose link Python's URL parser refuses is skipped, with a line
+    in `problems` when that is given; the rest of the feed still counts."""
     d = parse_feed(content)
     wanted_categories = {c.lower() for c in source.param("categories", []) or []}
     exclude = source.param("exclude_titles")
@@ -102,7 +109,11 @@ def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]
         if source.type == "social":
             # Posts have no title: show the opening words, keep at most 300 characters,
             # credit the author and link back to the post.
-            author = source.param("author") or (authors[0] if authors else None) or mastodon_author(link)
+            try:
+                author = source.param("author") or (authors[0] if authors else None) or mastodon_author(link)
+            except ValueError as e:
+                skip_entry(problems, link, e)
+                continue
             title = truncate(text.split("\n")[0], SOCIAL_TITLE_LIMIT) if text else (entry.get("title") or "Post")
             items.append(
                 make_item(

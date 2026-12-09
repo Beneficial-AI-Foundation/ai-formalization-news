@@ -10,7 +10,8 @@ from typing import Any
 import jsonschema
 
 from news.config import ROOT
-from news.util import COUNT_DIGITS, parse_iso
+from news.dedup import make_id
+from news.util import COUNT_DIGITS, parse_iso, unwritable_text
 
 SCHEMA_PATH = ROOT / "schema" / "news.schema.json"
 NEWS_LIMIT = 300
@@ -35,15 +36,31 @@ def dump_json(data: Any) -> str:
     return json.dumps(data, ensure_ascii=False, indent=1) + "\n"
 
 
-def write_if_changed(path: Path, text: str) -> bool:
-    """Write only when the content differs, so unchanged files keep a clean git diff."""
-    if path.exists() and path.read_text(encoding="utf-8") == text:
+def write_if_changed(path: Path, text: str | bytes) -> bool:
+    """Write only when the content differs, so unchanged files keep a clean git diff. Text is
+    written as UTF-8, and the file's bytes are compared, not its text: read as text, a file
+    that differs only in line endings (CRLF) would pass as unchanged and never be rewritten."""
+    data = text.encode("utf-8") if isinstance(text, str) else text
+    if path.exists() and path.read_bytes() == data:
         return False
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(text, encoding="utf-8")
+    tmp.write_bytes(data)
     tmp.replace(path)
     return True
+
+
+def encode_outputs(outputs: list[tuple[str, str]]) -> list[tuple[str, bytes]]:
+    """Every output as UTF-8, before the first file is replaced: a text that cannot be written
+    (a lone surrogate) stops the run with every file as it was, instead of after some files
+    were already replaced."""
+    encoded = []
+    for name, text in outputs:
+        try:
+            encoded.append((name, text.encode("utf-8")))
+        except UnicodeEncodeError as e:
+            raise ValueError(f"{name} cannot be written as UTF-8 ({e}); no file was written") from e
+    return encoded
 
 
 class Validator:
@@ -103,15 +120,55 @@ def _stored_int(text: str) -> int | _NotAStoredNumber:
     return int(text) if len(text.lstrip("-")) <= COUNT_DIGITS else _NotAStoredNumber(text)
 
 
+def _stored_row_problem(item: dict[str, Any]) -> str | None:
+    """Why a schema-valid row cannot be carried by a run, or None: a text that cannot be written
+    as UTF-8 (a lone surrogate, which would stop the run when its month is written), or a link
+    that does not normalise (each run works out every stored item's current id from its link)."""
+    where = unwritable_text(item)
+    if where:
+        return f"{where} cannot be written as UTF-8"
+    try:
+        make_id(item["url"])
+    except ValueError as e:
+        return f"link {item['url'][:80]!r} does not normalise: {e}"
+    return None
+
+
+def row_problem(item: Any, validator: Validator) -> str | None:
+    """Why the checked archive loader would refuse `item` as a stored row, or None. The row is
+    written and read back as the loader reads a month file (repeated keys, numbers with a
+    fraction or an exponent, NaN, more than COUNT_DIGITS digits), checked as the only row of a
+    month file (the month's schema also forbids fields such as `group` and `rank`, which only
+    the page files carry), then for its texts and its link. Incoming rows and held-back copies
+    from `seen.json` pass this before they are stored, so a run never writes a month the next
+    run cannot load."""
+    where = unwritable_text(item)
+    if where:
+        return f"{where} cannot be written as UTF-8"
+    try:
+        reread = json.loads(json.dumps(item), object_pairs_hook=_no_repeated_keys, parse_int=_stored_int,
+                            parse_float=_NotAStoredNumber, parse_constant=_NotAStoredNumber)
+    except (TypeError, ValueError) as e:
+        return str(e)
+    published = reread.get("published") if isinstance(reread, dict) else None
+    month = published[:7] if isinstance(published, str) else "0000-00"
+    try:
+        validator.check({"version": 1, "month": month, "items": [reread]}, "row")
+    except SchemaError as e:
+        return str(e).removeprefix("row: ")
+    return _stored_row_problem(reread)
+
+
 class Archive:
     """Every kept item, one file per month of `published`, never trimmed."""
 
     def __init__(self, data_dir: Path, validator: Validator | None = None):
         """With a validator, every month file is checked as it is read, before the run does
         anything else: a hand edit that breaks a file (a misspelt or repeated "items", a stray
-        field, an item id used twice, a number written as a decimal or too long to be a count)
-        stops the run instead of losing rows or changing values, which the next write of that
-        month would make permanent."""
+        field, an item id used twice, a number written as a decimal or too long to be a count,
+        a link that does not normalise, a text that cannot be written as UTF-8) stops the run
+        instead of losing rows or changing values, which the next write of that month would
+        make permanent."""
         self.dir = data_dir / "archive"
         self.months: dict[str, dict[str, dict[str, Any]]] = {}
         self.dirty: set[str] = set()
@@ -135,6 +192,9 @@ class Archive:
                         if i["id"] in where:
                             raise SchemaError(f"{label}: item {i['id']} (number {n}) is also at {where[i['id']]}")
                         where[i["id"]] = f"{label} number {n}"
+                        problem = _stored_row_problem(i)
+                        if problem:
+                            raise SchemaError(f"{label}: item {i['id']!r} (number {n}): {problem}")
                 self.months[f.stem] = {i["id"]: i for i in doc.get("items", [])}
 
     @staticmethod

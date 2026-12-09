@@ -519,25 +519,44 @@ def match(
     if parsed is None:  # a refusal, a reply cut off at max_tokens, or text that does not match the schema
         result.errors.append(f"same-story check: no usable output (stop_reason={stop}); {len(check)} item(s) wait")
         return result
+    matches, errors = accept_matches([(m.id, m.same_as) for m in parsed.items], check, sent)
+    result.matches.update(matches)
+    result.errors.extend(errors)
+    return result
+
+
+def accept_matches(
+    answers: list[tuple[str, str]], check: list[dict[str, Any]], sent: dict[str, dict[str, Any]]
+) -> tuple[dict[str, str | None], list[str]]:
+    """Which same-story answers to keep. `answers` holds the reply's (id, same_as) pairs in its
+    order, `check` the items asked about, `sent` every item sent, by id. Returns each checked
+    id with a usable answer (the id of the item about the same news event, or None for none),
+    and an error line for each answer ignored and for the ids left without one.
+
+    An answer is ignored when its id was not asked about or was answered already, or when it
+    names the item itself, an item not sent, or one more than WINDOW apart: that id is left
+    unchecked, to be asked again on a later run."""
     wanted = {i["id"] for i in check}
     answered: set[str] = set()
-    for m in parsed.items:
-        if m.id not in wanted or m.id in answered:
-            result.errors.append(f"ignored a same-story answer for {m.id[:60]!r}: not asked, or repeated")
+    matches: dict[str, str | None] = {}
+    errors: list[str] = []
+    for item_id, same_as in answers:
+        if item_id not in wanted or item_id in answered:
+            errors.append(f"ignored a same-story answer for {item_id[:60]!r}: not asked, or repeated")
             continue
-        answered.add(m.id)
-        target = m.same_as.strip()
-        if target and not _within(sent[m.id], sent.get(target) if target != m.id else None):
+        answered.add(item_id)
+        target = same_as.strip()
+        if target and not _within(sent[item_id], sent.get(target) if target != item_id else None):
             # Left unchecked, to be asked again: the schema allows only ids sent, so this is
             # the item itself or one too far apart in time to share its group.
-            result.errors.append(f"ignored a same-story answer for {m.id!r}: {target[:60]!r} is the item itself, "
-                                 f"not sent, or more than {WINDOW.days} days apart")
+            errors.append(f"ignored a same-story answer for {item_id!r}: {target[:60]!r} is the item itself, "
+                          f"not sent, or more than {WINDOW.days} days apart")
             continue
-        result.matches[m.id] = target or None
+        matches[item_id] = target or None
     missing = wanted - answered
     if missing:
-        result.errors.append(f"no same-story answer for {len(missing)} item(s): {', '.join(sorted(missing)[:5])}")
-    return result
+        errors.append(f"no same-story answer for {len(missing)} item(s): {', '.join(sorted(missing)[:5])}")
+    return matches, errors
 
 
 def _within(item: dict[str, Any], other: dict[str, Any] | None) -> bool:

@@ -17,8 +17,8 @@ from urllib.parse import quote
 
 from news.config import Source
 from news.net import FetchError
-from news.sources import FetchContext, SourceResult
-from news.util import make_item, strip_html
+from news.sources import FetchContext, SourceResult, entry_warnings
+from news.util import make_item, strip_html, unwritable_text, writable
 
 DEFAULT_SITE = "https://leanprover.zulipchat.com"
 
@@ -57,9 +57,10 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
             errors.append(f"{channel}: {e}")
     if not replies:
         raise FetchError("every Zulip channel failed: " + "; ".join(errors[:3]))
-    items = select(source, replies, ctx.now, first_message)
+    problems: list[str] = []
+    items = select(source, replies, ctx.now, first_message, problems)
     warnings = [f"{len(errors)} channel(s) failed, first: {errors[0]}"[:200]] if errors else []
-    return SourceResult(items=items, http_status=200, warnings=warnings)
+    return SourceResult(items=items, http_status=200, warnings=warnings + entry_warnings(problems))
 
 
 def _reply(content: bytes) -> dict[str, Any]:
@@ -98,9 +99,14 @@ def is_system_notice(message: dict[str, Any]) -> bool:
 
 
 def select(source: Source, replies: dict[str, dict[str, Any]], now: datetime,
-           first_message: FirstMessage | None = None) -> list[dict[str, Any]]:
+           first_message: FirstMessage | None = None, problems: list[str] | None = None) -> list[dict[str, Any]]:
     """One item per topic that started within `lookback_hours` and has at least
     `min_messages` messages from `min_people` people in the window.
+
+    A topic whose name cannot be written as UTF-8 (a lone surrogate in the JSON reply) is skipped
+    before its first message is looked up; one whose channel's display name (from that first
+    message) cannot be written is skipped before its link is built. Either adds a line to
+    `problems` when that is given: the link quotes both names, so it could not be built.
 
     Each reply holds a channel's newest messages, so a long-quiet topic with a new reply
     looks new. `first_message` looks up the real start of each topic that qualifies; the
@@ -123,6 +129,9 @@ def select(source: Source, replies: dict[str, dict[str, Any]], now: datetime,
             first = msgs[0]
             if since is not None and (first.get("timestamp") or 0) < since:
                 continue
+            if unwritable_text(topic):  # checked before the topic is looked up or quoted
+                _skip_topic(problems, channel, topic)
+                continue
             people = len({m.get("sender_id") or m.get("sender_full_name") for m in msgs})
             if len(msgs) < min_messages or people < min_people:
                 continue
@@ -134,6 +143,9 @@ def select(source: Source, replies: dict[str, dict[str, Any]], now: datetime,
                     if real is None or (since is not None and (real.get("timestamp") or 0) < since):
                         continue  # an older topic with new replies, not a new one
                     first = real
+            if unwritable_text(str(first.get("display_recipient") or channel)):
+                _skip_topic(problems, channel, topic)
+                continue
             text = _text(first)
             if busy_only:
                 text = f"Discussed on the Lean Zulip in #{channel}: {len(msgs)} messages from {people} people. {text}"
@@ -153,6 +165,11 @@ def select(source: Source, replies: dict[str, dict[str, Any]], now: datetime,
                 )
             )
     return items
+
+
+def _skip_topic(problems: list[str] | None, channel: str, topic: str) -> None:
+    if problems is not None:
+        problems.append(f"topic {writable(topic)[:80]!r} in #{writable(channel)}: a name cannot be written as UTF-8")
 
 
 def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]:

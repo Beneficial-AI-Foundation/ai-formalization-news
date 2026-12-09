@@ -20,8 +20,8 @@ from news.dedup import make_id, normalize_url
 from news.keywords import compile_keywords
 from news.net import FetchError, HttpClient
 from news.sources import FetchContext, SourceResult, fetcher_for
-from news.store import Validator
-from news.util import iso, parse_iso, utcnow
+from news.store import Validator, row_problem
+from news.util import iso, parse_iso, unwritable_text, utcnow, writable
 
 US_EASTERN = ZoneInfo("America/New_York")
 # A little under the nominal interval, because scheduled runs start a few minutes late.
@@ -83,9 +83,12 @@ def note_last_post(src: Source, st: dict[str, Any], rep: SourceReport, items: li
         published = i.get("published")
         if not published or published == i.get("fetched") or published > iso(now):
             continue
+        url = i.get("url")
+        if not isinstance(url, str) or unwritable_text(url):
+            continue
         try:
-            normalize_url(i["url"])
-        except (ValueError, KeyError, TypeError):
+            normalize_url(url)
+        except ValueError:
             continue
         dates.append(published)
     newest = max(dates, default=None)
@@ -135,17 +138,28 @@ def within_age(source: Source, items: list[dict[str, Any]], now: datetime, max_a
 
 
 def prepare_items(items: list[dict[str, Any]], validator: Validator) -> tuple[list[dict[str, Any]], list[str]]:
-    """Normalise each link, set the id, and check the item against the schema.
-    A malformed item is dropped on its own; the rest of the source still counts."""
+    """Check that every text of the item as delivered can be written as UTF-8, normalise its
+    link, set the id, and check the item against the schema. A malformed item is dropped on its
+    own; the rest of the source still counts."""
     good, problems = [], []
     for item in items:
-        try:
-            item["url"] = normalize_url(item["url"])
-            item["id"] = make_id(item["url"])
-        except (ValueError, KeyError, TypeError) as e:
-            problems.append(f"bad link {str(item.get('url'))[:80]!r}: {e}")
+        url = item.get("url")
+        if not isinstance(url, str):
+            problems.append(f"bad link {str(url)[:80]!r}: not text")
             continue
-        err = validator.item_error(item)
+        # A lone surrogate (a JSON reply's "\ud800") would stop the run when its file is written.
+        # The item is checked as delivered: normalising could drop the part that holds one.
+        where = unwritable_text(item)
+        if where:
+            problems.append(f"{url[:80]!r}: {where} cannot be written as UTF-8")
+            continue
+        try:
+            item["url"] = normalize_url(url)
+            item["id"] = make_id(item["url"])
+        except ValueError as e:
+            problems.append(f"bad link {url[:80]!r}: {e}")
+            continue
+        err = row_problem(item, validator)  # the schema, as the archive's own check reads a row
         if err:
             problems.append(f"{item.get('url', '')[:80]}: {err}")
             continue
@@ -195,7 +209,10 @@ def fetch_sources(
                            conditional=conditional and not src.param("needs_claude"), deadline=deadline)
         try:
             result = fetcher(src.kind)(src, ctx)
-            items, problems = prepare_items(within_age(src, result.items, now, max_age_days), validator)
+            # Every delivered row is checked before the age filter reads its date, and only checked
+            # rows count toward the source's newest post.
+            valid, problems = prepare_items(result.items, validator)
+            items = within_age(src, valid, now, max_age_days)
             rep.items = items
             rep.fetched = len(items)
             rep.http_status = result.http_status
@@ -203,8 +220,10 @@ def fetch_sources(
             notes = list(result.warnings)
             if problems:
                 notes.append(f"{len(problems)} malformed item(s) skipped, first: {problems[0]}")
-            rep.warning = "; ".join(notes)[:300] or None
-            note_last_post(src, st, rep, result.items, now)
+            # A skipped row's problem line can quote its text (Python's URL parser copies the host
+            # into its error), so a lone surrogate is escaped: written raw, it would stop the run.
+            rep.warning = writable("; ".join(notes))[:300] or None
+            note_last_post(src, st, rep, valid, now)
             http.commit()
             st["last_fetch"] = iso(now)
             rep.last_fetch = st["last_fetch"]
@@ -212,12 +231,12 @@ def fetch_sources(
                 f"{rep.fetched} kept for dedup" + (f" ({rep.warning})" if rep.warning else ""))
         except FetchError as e:
             http.discard()
-            rep.status, rep.error, rep.http_status = "error", str(e)[:300], e.http_status
+            rep.status, rep.error, rep.http_status = "error", writable(str(e))[:300], e.http_status
             log(f"[error] {src.id}: {rep.error}")
             note_last_post(src, st, rep, [], now)
         except Exception as e:  # a parser bug in one source must not stop the others
             http.discard()
-            rep.status, rep.error = "error", f"{type(e).__name__}: {e}"[:300]
+            rep.status, rep.error = "error", writable(f"{type(e).__name__}: {e}")[:300]
             log(f"[error] {src.id}: {rep.error}")
             traceback.print_exc(file=sys.stderr)
             note_last_post(src, st, rep, [], now)

@@ -8,9 +8,9 @@ from typing import Any
 
 from news.config import Source
 from news.dedup import arxiv_id_from_url
-from news.sources import FetchContext, SourceResult
+from news.sources import FetchContext, SourceResult, entry_warnings, skip_entry
 from news.sources.feed import entry_authors, entry_published, parse_feed
-from news.util import make_item, parse_iso, strip_html
+from news.util import make_item, strip_html
 
 API_URL = "https://export.arxiv.org/api/query"
 PAGE_SIZE = 100
@@ -28,27 +28,54 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
     }
     timeout = source.param("timeout")
     resp = ctx.http.get(API_URL, params=params, conditional=False, timeout=timeout)
-    items = parse(source, resp.content, ctx.now)
+    problems: list[str] = []
+    d = parse_feed(resp.content)
+    items = parse_entries(source, d, ctx.now, problems)
     warnings = []
     # `published` is the submission time, not when a paper became visible, so it
     # cannot serve as a watermark. Fetch the one permitted extra page whenever the
-    # first page is full and still inside the age window; dedup drops repeats.
+    # first page is full and still inside the age window; dedup drops repeats. A page is
+    # full by its entries, not by the papers kept from it, so a skipped entry does not
+    # stop the second page.
     window = ctx.now - timedelta(days=int(source.param("max_age_days", 30)))
-    if len(items) == PAGE_SIZE and min(parse_iso(i["published"]) for i in items) > window and not ctx.out_of_time():
+
+    def full_and_recent(page: Any) -> bool:
+        """By the page's entries, skipped ones included: every entry counts toward a full page,
+        and every entry's date (the fetch time when it has none, as for a kept paper) toward a
+        recent one."""
+        return (len(page.entries) == PAGE_SIZE
+                and all((entry_published(e) or ctx.now) > window for e in page.entries))
+
+    if full_and_recent(d) and not ctx.out_of_time():
         time.sleep(PAUSE_SECONDS)
         resp2 = ctx.http.get(API_URL, params={**params, "start": PAGE_SIZE}, conditional=False, timeout=timeout)
-        page2 = parse(source, resp2.content, ctx.now)
+        d2 = parse_feed(resp2.content)
+        page2 = parse_entries(source, d2, ctx.now, problems)
         items += page2
-        if len(page2) == PAGE_SIZE and min(parse_iso(i["published"]) for i in page2) > window:
+        if full_and_recent(d2):
             warnings.append("both pages full and recent; older papers may have been missed")
-    return SourceResult(items=items, http_status=resp.status, warnings=warnings)
+    return SourceResult(items=items, http_status=resp.status, warnings=warnings + entry_warnings(problems))
 
 
-def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]:
-    d = parse_feed(content)
+def parse(source: Source, content: bytes, now: datetime, problems: list[str] | None = None) -> list[dict[str, Any]]:
+    """The papers in one page of results. An entry whose link Python's URL parser refuses is
+    skipped, with a line in `problems` when that is given."""
+    return parse_entries(source, parse_feed(content), now, problems)
+
+
+def parse_entries(source: Source, d: Any, now: datetime, problems: list[str] | None = None) -> list[dict[str, Any]]:
+    """`parse` for a feed `parse_feed` has already read."""
     items = []
     for e in d.entries:
-        aid = arxiv_id_from_url(e.get("id", "")) or arxiv_id_from_url(e.get("link", ""))
+        candidate = e.get("id", "")
+        try:
+            aid = arxiv_id_from_url(candidate)
+            if not aid:
+                candidate = e.get("link", "")
+                aid = arxiv_id_from_url(candidate)
+        except ValueError as err:
+            skip_entry(problems, candidate, err)  # the link that failed, not always the entry's id
+            continue
         if not aid:
             continue
         primary = (e.get("arxiv_primary_category") or {}).get("term")

@@ -7,7 +7,7 @@ from datetime import datetime
 from typing import Any
 
 from news.config import Source
-from news.sources import FetchContext, SourceResult
+from news.sources import FetchContext, SourceResult, entry_warnings, skip_entry
 from news.dedup import arxiv_id_from_url
 from news.sources.feed import entry_published, parse_feed
 from news.util import make_item, strip_html
@@ -21,17 +21,25 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
     resp = ctx.http.get(source.url, conditional=ctx.conditional)
     if resp.not_modified:
         return SourceResult(items=[], http_status=304, not_modified=True)
-    return SourceResult(items=parse(source, resp.content, ctx.now), http_status=resp.status)
+    problems: list[str] = []
+    items = parse(source, resp.content, ctx.now, problems)
+    return SourceResult(items=items, http_status=resp.status, warnings=entry_warnings(problems))
 
 
-def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]:
+def parse(source: Source, content: bytes, now: datetime, problems: list[str] | None = None) -> list[dict[str, Any]]:
+    """The new and cross-listed papers. An entry whose link Python's URL parser refuses is
+    skipped, with a line in `problems` when that is given."""
     d = parse_feed(content)
     items = []
     for e in d.entries:
         announce = (e.get("arxiv_announce_type") or "new").strip().lower()
         if announce not in KEEP_ANNOUNCE_TYPES:
             continue
-        aid = arxiv_id_from_url(e.get("link", ""))
+        try:
+            aid = arxiv_id_from_url(e.get("link", ""))
+        except ValueError as err:
+            skip_entry(problems, e.get("link", ""), err)
+            continue
         if not aid:
             continue
         creators = e.get("author") or e.get("dc_creator") or ""

@@ -105,6 +105,38 @@ def make_item(
     }
 
 
+def unwritable_text(value: Any, where: str = "") -> str | None:
+    """Where the first text in `value` (a string, or lists and objects of them, keys included)
+    that cannot be written as UTF-8 sits, as a path such as "authors/1", or None if there is
+    none. Such a text holds a lone surrogate (JSON "\\ud800" reads as one), and would stop
+    the run when its file is written."""
+    if isinstance(value, str):
+        try:
+            value.encode("utf-8")
+        except UnicodeEncodeError:
+            return where or "text"
+        return None
+    if isinstance(value, dict):
+        for key, v in value.items():
+            if unwritable_text(key):
+                return f"{where}/{key!r} (a key)" if where else f"{key!r} (a key)"
+            found = unwritable_text(v, f"{where}/{key}" if where else str(key))
+            if found:
+                return found
+    elif isinstance(value, list):
+        for n, v in enumerate(value):
+            found = unwritable_text(v, f"{where}/{n}" if where else str(n))
+            if found:
+                return found
+    return None
+
+
+def writable(text: str) -> str:
+    """`text` with any lone surrogate escaped (as \\ud800), so it can be written as UTF-8 and
+    printed: for warnings and errors that may quote a malformed reply."""
+    return text.encode("utf-8", "backslashreplace").decode("utf-8")
+
+
 COUNT_DIGITS = 18  # a longer number is not a count; it is left out, never passed to int()
 
 

@@ -34,6 +34,22 @@ class SourceResult:
     warnings: list[str] = field(default_factory=list)
 
 
+def skip_entry(problems: list[str] | None, link: str, error: Exception) -> None:
+    """Note an entry a parser skips because Python's URL parser refuses its link (an invalid
+    IPv6 address, or a host that changes under NFKC normalisation, such as one with a full-width
+    colon): the entry costs only itself, not the whole source."""
+    if problems is not None:
+        problems.append(f"bad link {link[:80]!r}: {error}")
+
+
+def entry_warnings(problems: list[str]) -> list[str]:
+    """The warning for the entries a parser skipped, naming the first, or none."""
+    if not problems:
+        return []
+    n = len(problems)
+    return [f"{n} unreadable entr{'y' if n == 1 else 'ies'} skipped, first: {problems[0]}"]
+
+
 def fetcher_for(kind: str) -> Callable[[Source, FetchContext], SourceResult]:
     from news.sources import arxiv, arxiv_rss, feed, github_releases, github_repos, hackernews, hf_papers, zulip
 
