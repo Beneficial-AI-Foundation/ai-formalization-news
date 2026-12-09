@@ -6,14 +6,15 @@ from __future__ import annotations
 import json
 import math
 import random
+import re
 from datetime import datetime, timedelta
 
 from news.config import load_config
 import pytest
 
 from news.dedup import link_id
-from news.rank import (HALF_LIFE_DAYS, UNJUDGED_SCORE, engagement_bonus, platform_of, points, rank_document,
-                       with_coverage)
+from news.rank import (HALF_LIFE_DAYS, POINT_UNITS, UNJUDGED_SCORE, engagement_bonus, entry_rank, platform_of,
+                       point_units, points, rank_document, with_coverage)
 from news.run import run
 from news.sources import hackernews, hf_papers
 from news.store import SchemaError, Validator, dump_json, hidden_document, news_document
@@ -85,6 +86,23 @@ def test_engagement_bonus_is_capped_and_takes_the_best_count():
     assert engagement_bonus(item("u:a", engagement={"hf_upvotes": 10, "hn_points": 20})) == 0.25
     quiet, loud = item("u:q"), item("u:l", "xena", engagement={"hn_points": 200})
     assert points(quiet, [quiet, loud], PLATFORM) == 3 + 0.5  # one platform, best member's bonus
+
+
+def test_points_are_a_whole_number_of_units():
+    # Score 1 and 56 Hacker News points: added as floats, 1 + 0.5 * (56 / 200) gave
+    # 1.1400000000000001. Counted in 1/400 of a point it is exactly 456, divided once: 1.14. The
+    # Lean port can then start from the same integer (issue #22).
+    lone = item("u:a", score=1, engagement={"hn_points": 56})
+    assert point_units(lone, [lone], PLATFORM) == 456 and points(lone, [lone], PLATFORM) == 456 / POINT_UNITS == 1.14
+    when = datetime.fromisoformat("2026-11-22T10:00:00+00:00").timestamp() / 86400
+    assert entry_rank(lone, [lone], PLATFORM) == round(when + HALF_LIFE_DAYS * math.log2(456 / 400), 6)
+    # The schema also accepts whole numbers written as 1.0; the units stay a Python int.
+    written = item("u:f", score=1.0, engagement={"hn_points": 56.0})
+    assert type(point_units(written, [written], PLATFORM)) is int
+    least = item("u:b", score=1)
+    most = [item("u:c", "xena", score=5, engagement={"hn_points": 10 ** 17}), item("u:d", "arxiv-api"), item("u:e", "hackernews")]
+    units = [point_units(least, [least], PLATFORM), point_units(most[0], most, PLATFORM)]
+    assert units == [400, 3000] and all(type(u) is int for u in units)
 
 
 def test_rank_uses_the_exact_earliest_time():
@@ -472,6 +490,13 @@ SAME_MONTH = FEED.replace(b"https://arxiv.org/abs/2612.05735", b"https://example
     (_json_edit(lambda d: d["items"][0].update(rank=99999.5)), "rank"),  # copied from news.json by mistake
     (_json_edit(lambda d: d["items"][0].update(engagement={"hn_points": 10 ** 18})), "hn_points"),  # past the count limit
     (lambda t: t.replace('"source_text"', '"engagement": {"hn_points": ' + "9" * 4301 + '}, "source_text"', 1), "hn_points"),
+    # Numbers Python would change on reading, where a reader that keeps them exact would not
+    # (issue #22): a decimal count it rounds, a whole number written as a decimal, and a
+    # 19-digit number it would read as text, which then passed as a title.
+    (lambda t: t.replace('"source_text"', '"engagement": {"hn_points": 9007199254740993.0}, "source_text"', 1), "hn_points"),
+    (lambda t: t.replace('"score": null', '"score": 3.0', 1), "score"),
+    (lambda t: t.replace('"score": null', '"score": NaN', 1), "score"),
+    (lambda t: re.sub(r'"title": "[^"]*"', '"title": 1234567890123456789', t, count=1), "title"),
 ])
 def test_a_broken_month_file_stops_the_run_before_anything_happens(tmp_path, change, message):
     cfg = _cfg("xena")

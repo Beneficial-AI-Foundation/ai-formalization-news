@@ -10,7 +10,7 @@ from typing import Any
 import jsonschema
 
 from news.config import ROOT
-from news.util import bounded_int, parse_iso
+from news.util import COUNT_DIGITS, parse_iso
 
 SCHEMA_PATH = ROOT / "schema" / "news.schema.json"
 NEWS_LIMIT = 300
@@ -84,14 +84,34 @@ def _no_repeated_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
     return out
 
 
+class _NotAStoredNumber:
+    """A number in an archive file that no stored field holds: one written with a fraction or an
+    exponent (scores and counts are whole numbers, and Python would round a large one, while a
+    reader that keeps numbers exact would not), NaN or Infinity, or a whole number of more than
+    COUNT_DIGITS digits (which Python would otherwise read as text, so it could pass as a title).
+    The schema check rejects it where it stands, naming the field."""
+
+    def __init__(self, text: str):
+        self.text = text
+
+    def __repr__(self) -> str:
+        shown = self.text if len(self.text) <= 30 else self.text[:30] + "…"
+        return f"the number {shown} (not a whole number of at most {COUNT_DIGITS} digits)"
+
+
+def _stored_int(text: str) -> int | _NotAStoredNumber:
+    return int(text) if len(text.lstrip("-")) <= COUNT_DIGITS else _NotAStoredNumber(text)
+
+
 class Archive:
     """Every kept item, one file per month of `published`, never trimmed."""
 
     def __init__(self, data_dir: Path, validator: Validator | None = None):
         """With a validator, every month file is checked as it is read, before the run does
         anything else: a hand edit that breaks a file (a misspelt or repeated "items", a stray
-        field, an item id used twice, a number too long to be a count) stops the run instead
-        of losing rows, which the next write of that month would make permanent."""
+        field, an item id used twice, a number written as a decimal or too long to be a count)
+        stops the run instead of losing rows or changing values, which the next write of that
+        month would make permanent."""
         self.dir = data_dir / "archive"
         self.months: dict[str, dict[str, dict[str, Any]]] = {}
         self.dirty: set[str] = set()
@@ -104,7 +124,8 @@ class Archive:
                 else:
                     label = f"archive/{f.name}"
                     try:
-                        doc = json.loads(text, object_pairs_hook=_no_repeated_keys, parse_int=bounded_int)
+                        doc = json.loads(text, object_pairs_hook=_no_repeated_keys, parse_int=_stored_int,
+                                         parse_float=_NotAStoredNumber, parse_constant=_NotAStoredNumber)
                     except ValueError as e:
                         raise SchemaError(f"{label}: {e}") from e
                     validator.check(doc, label)

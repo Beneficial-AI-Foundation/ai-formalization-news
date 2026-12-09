@@ -2,11 +2,20 @@
 
 from __future__ import annotations
 
+import re
 import xml.etree.ElementTree as ET
 from typing import Any
 
 ATOM_NS = "http://www.w3.org/2005/Atom"
 FEED_LIMIT = 50
+# Characters XML 1.0 does not allow: control characters other than tab, newline and carriage
+# return, lone surrogates, U+FFFE and U+FFFF. ElementTree writes them as they are, and a feed
+# reader then rejects the whole file, so they are left out of every text and attribute.
+_NOT_XML = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\ud800-\udfff\ufffe\uffff]")
+
+
+def xml_safe(text: str) -> str:
+    return _NOT_XML.sub("", text)
 
 
 def entries(items: list[dict[str, Any]]) -> list[tuple[dict[str, Any], list[dict[str, Any]]]]:
@@ -31,9 +40,9 @@ def build_atom(items: list[dict[str, Any]], site: dict[str, str]) -> str:
     ET.register_namespace("", ATOM_NS)
 
     def el(parent: ET.Element, tag: str, text: str | None = None, **attrs: str) -> ET.Element:
-        e = ET.SubElement(parent, f"{{{ATOM_NS}}}{tag}", attrs)
+        e = ET.SubElement(parent, f"{{{ATOM_NS}}}{tag}", {k: xml_safe(v) for k, v in attrs.items()})
         if text is not None:
-            e.text = text
+            e.text = xml_safe(text)
         return e
 
     site_url = site.get("url", "").rstrip("/") + "/"

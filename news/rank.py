@@ -9,6 +9,10 @@ Each entry (a group of items about one story, or a single item) gets points:
   feeds of one site count once; the sources an item lists in `also_from` count too.
 - engagement: up to ENGAGEMENT_MAX from Hacker News points or Hugging Face upvotes.
 
+Points are counted in 1/POINT_UNITS of a point, so every part is a whole number and both
+backends (this one and the Lean port, issues #18 and #22) start from the same integer; it is
+divided once, in entry_rank.
+
 The rank is the entry's first appearance in days plus HALF_LIFE_DAYS * log2(points), where
 the first appearance is the earliest `published` or `earliest_published` of its items.
 Sorting by it gives the order of points * 0.5 ** (age / HALF_LIFE_DAYS) at any moment, up to
@@ -31,6 +35,9 @@ UNJUDGED_SCORE = 3      # the median Claude score, used while an entry has no ju
 ENGAGEMENT_MAX = 0.5
 HN_POINTS_FULL = 200    # points that earn the whole engagement bonus
 HF_UPVOTES_FULL = 20
+POINT_UNITS = 400       # 1/400 of a point: the engagement bonus is a whole number of them
+HN_UNITS = round(ENGAGEMENT_MAX * POINT_UNITS / HN_POINTS_FULL)  # per Hacker News point: 1
+HF_UNITS = round(ENGAGEMENT_MAX * POINT_UNITS / HF_UPVOTES_FULL)  # per Hugging Face upvote: 10
 DIGITS = 6              # rank precision, about a tenth of a second
 
 PlatformOf = Callable[[str], str]
@@ -47,12 +54,18 @@ def platform_of(cfg: Any) -> PlatformOf:
     return lookup
 
 
-def engagement_bonus(item: dict[str, Any]) -> float:
+def engagement_units(item: dict[str, Any]) -> int:
+    """The engagement bonus in 1/POINT_UNITS of a point, from 0 to ENGAGEMENT_MAX * POINT_UNITS."""
     counts = item.get("engagement") or {}
-    # Capped before dividing, so any count the schema allows is safe.
-    hn = min(counts.get("hn_points", 0), HN_POINTS_FULL) / HN_POINTS_FULL
-    hf = min(counts.get("hf_upvotes", 0), HF_UPVOTES_FULL) / HF_UPVOTES_FULL
-    return ENGAGEMENT_MAX * max(hn, hf)
+    # Capped first, so any count the schema allows is safe; int() because the schema also
+    # accepts a whole number written as 6.0.
+    hn = int(min(counts.get("hn_points", 0), HN_POINTS_FULL)) * HN_UNITS
+    hf = int(min(counts.get("hf_upvotes", 0), HF_UPVOTES_FULL)) * HF_UNITS
+    return max(hn, hf)
+
+
+def engagement_bonus(item: dict[str, Any]) -> float:
+    return engagement_units(item) / POINT_UNITS
 
 
 def judged(item: dict[str, Any]) -> bool:
@@ -61,17 +74,23 @@ def judged(item: dict[str, Any]) -> bool:
     return item.get("relevant") is not None and item.get("score") is not None
 
 
-def points(lead: dict[str, Any], members: list[dict[str, Any]], platform: PlatformOf) -> float:
+def point_units(lead: dict[str, Any], members: list[dict[str, Any]], platform: PlatformOf) -> int:
+    """The entry's points in 1/POINT_UNITS of a point: a whole number from POINT_UNITS (score 1,
+    nothing else) to (5 + MAX_COVERAGE + ENGAGEMENT_MAX) * POINT_UNITS."""
     if judged(lead):
-        base = lead["score"]
+        base = int(lead["score"])
     else:  # the earliest judged member, by when it first appeared; unreadable dates last
         scored = sorted((m for m in members if judged(m)),
                         key=lambda m: (first_seen(m) is None, first_seen(m) or 0, m["id"]))
-        base = scored[0]["score"] if scored else UNJUDGED_SCORE
+        base = int(scored[0]["score"]) if scored else UNJUDGED_SCORE
     platforms = {platform(m["source_id"]) for m in members}
     platforms.update(platform(s) for m in members for s in m.get("also_from") or [])
     coverage = min(MAX_COVERAGE, len(platforms) - 1)
-    return base + coverage + max(engagement_bonus(m) for m in members)
+    return (base + coverage) * POINT_UNITS + max(engagement_units(m) for m in members)
+
+
+def points(lead: dict[str, Any], members: list[dict[str, Any]], platform: PlatformOf) -> float:
+    return point_units(lead, members, platform) / POINT_UNITS
 
 
 def first_seen(item: dict[str, Any]):

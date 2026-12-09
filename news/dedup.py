@@ -19,9 +19,18 @@ _ARXIV_PATH = re.compile(r"^/(?:abs|pdf|html)/" + ARXIV_ID + r"(?:\.pdf)?/?$")
 _HF_PAPER_PATH = re.compile(r"^/papers/(?P<id>\d{4}\.\d{4,5})/?$")
 
 
+def _without_default_port(scheme: str, host: str) -> str:
+    """`host` without the port its scheme uses anyway (:80 for http, :443 for https), however
+    often it is repeated, so that a second pass finds none left."""
+    port = {"http": ":80", "https": ":443"}.get(scheme)
+    while port and host.endswith(port):
+        host = host[: -len(port)]
+    return host
+
+
 def arxiv_id_from_url(url: str) -> str | None:
     p = urlsplit(url.strip())
-    host = p.netloc.lower()
+    host = _without_default_port((p.scheme or "https").lower(), p.netloc.lower())
     if host in _ARXIV_HOSTS:
         m = _ARXIV_PATH.match(p.path)
         return m.group("id") if m else None
@@ -37,6 +46,9 @@ def _keep_fragment(host: str, fragment: str) -> bool:
     return host.endswith(".zulipchat.com") and fragment.startswith("narrow/")
 
 
+_PATH_END = re.compile(r"[/\s]+$")
+
+
 def normalize_url(url: str) -> str:
     """Lower-case scheme and host, drop utm_* parameters and the fragment (except
     Zulip message fragments), map arXiv links (abs, pdf, html, any version,
@@ -47,17 +59,21 @@ def normalize_url(url: str) -> str:
         return f"https://arxiv.org/abs/{aid}"
     p = urlsplit(url)
     scheme = (p.scheme or "https").lower()
-    host = p.netloc.lower()
-    if host.endswith(":80") and scheme == "http":
-        host = host[:-3]
-    if host.endswith(":443") and scheme == "https":
-        host = host[:-4]
+    host = _without_default_port(scheme, p.netloc.lower())
+    # A link with no host ("/blog/post", "https:example.org", "https:////example.org",
+    # "https://:443/") is a bad link: written out, it would read differently on a second pass.
+    if not host:
+        raise ValueError("link without a host")
     query = urlencode([(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if not k.lower().startswith("utm_")])
-    path = p.path or "/"
-    if len(path) > 1 and path.endswith("/"):
-        path = path.rstrip("/")
+    # Trailing slashes and spaces go together: "//" becomes "/", as "" does, and a space left at
+    # the end (before a dropped fragment) would be stripped on a second pass.
+    path = _PATH_END.sub("", p.path) or "/"
     fragment = p.fragment if _keep_fragment(host, p.fragment) else ""
-    return urlunsplit((scheme, host, path, query, fragment))
+    out = urlunsplit((scheme, host, path, query, fragment))
+    # A paper link recognised only once normalised (such as ".../abs/2401.12345//") maps now,
+    # not on a second pass.
+    aid = arxiv_id_from_url(out)
+    return f"https://arxiv.org/abs/{aid}" if aid else out
 
 
 _ZULIP_NEAR = re.compile(r"^narrow/.*/near/(?P<id>\d+)$")
