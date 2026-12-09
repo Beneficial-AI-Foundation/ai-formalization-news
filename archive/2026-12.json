@@ -21,6 +21,28 @@
    "same_as": null
   },
   {
+   "id": "u:c4d12c020c937e9f",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "authors": [
+    "tptacek"
+   ],
+   "published": "2026-12-08T19:57:30Z",
+   "fetched": "2026-12-09T02:25:35Z",
+   "source_text": "Link: https://web.eecs.umich.edu/~paulgrub/essay.html. Discussed on Hacker News: 211 points, 74 comments. https://news.ycombinator.com/item?id=50813672",
+   "summary": "Essay by Paul Grubbs arguing that restricting LLM use for cryptography research is harmful, discussed on Hacker News with 211 points.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 211,
+    "hn_comments": 74
+   },
+   "same_as": null
+  },
+  {
    "id": "u:32a73805d6620782",
    "type": "news",
    "source": "OpenAI news",
@@ -168,7 +190,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 85,
+    "hn_points": 86,
     "hn_comments": 33
    }
   },
@@ -244,7 +266,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 487,
+    "hn_points": 489,
     "hn_comments": 175
    }
   },
@@ -497,7 +519,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 259,
+    "hn_points": 263,
     "hn_comments": 106
    }
   },
