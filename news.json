@@ -256,7 +256,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 486,
+    "hn_points": 487,
     "hn_comments": 175
    },
    "rank": 20803.796552
@@ -528,7 +528,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 258,
+    "hn_points": 259,
     "hn_comments": 106
    },
    "rank": 20806.948741
@@ -571,8 +571,8 @@
    "relevant": true,
    "same_as": "u:b8f3df7949fa0e86",
    "engagement": {
-    "hn_points": 504,
-    "hn_comments": 371
+    "hn_points": 505,
+    "hn_comments": 377
    },
    "also_from": [
     "hackernews-top"
