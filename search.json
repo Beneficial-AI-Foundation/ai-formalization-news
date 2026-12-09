@@ -290,6 +290,18 @@
    ""
   ],
   [
+   "arxiv:2612.13303",
+   "paper",
+   "Hugging Face Daily Papers",
+   "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+   "https://arxiv.org/abs/2612.13303",
+   "2026-12-07T19:00:00Z",
+   "Proposes a rate-distortion framework for compressing a 71k-line Lean proof of the Riemann Hypothesis into concise human-readable mathematical language.",
+   "Zhou Ziheng, Demetri Terzopoulos, Ying Nian Wu",
+   "hf-daily-papers",
+   ""
+  ],
+  [
    "arxiv:2612.11211",
    "paper",
    "arXiv cs.CR",

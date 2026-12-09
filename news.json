@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T08:29:34Z",
+ "updated": "2026-12-09T09:27:16Z",
  "items": [
   {
    "id": "u:c836388e51010450",
@@ -128,8 +128,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 250,
-    "hn_comments": 84
+    "hn_points": 291,
+    "hn_comments": 100
    },
    "same_as": null,
    "also_from": [
@@ -173,8 +173,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 334,
-    "hn_comments": 122
+    "hn_points": 343,
+    "hn_comments": 132
    },
    "same_as": null,
    "rank": 20805.085094
@@ -424,7 +424,7 @@
    "same_as": null,
    "engagement": {
     "hn_points": 86,
-    "hn_comments": 33
+    "hn_comments": 34
    },
    "rank": 20803.0522
   },
@@ -486,6 +486,30 @@
    "rank": 20806.036508
   },
   {
+   "id": "arxiv:2612.13303",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+   "url": "https://arxiv.org/abs/2612.13303",
+   "authors": [
+    "Zhou Ziheng",
+    "Demetri Terzopoulos",
+    "Ying Nian Wu"
+   ],
+   "published": "2026-12-07T19:00:00Z",
+   "fetched": "2026-12-09T09:27:16Z",
+   "source_text": "1 upvotes on Hugging Face. Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit together, while still being able to follow any step correctly when they need to. Our starting point is that understanding is compression for a particular reader. Writing this as a rate distortion problem, we identify four choices that must be made before any compression…",
+   "summary": "Proposes a rate-distortion framework for compressing a 71k-line Lean proof of the Riemann Hypothesis into concise human-readable mathematical language.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hf_upvotes": 1
+   },
+   "same_as": null,
+   "rank": 20808.854588
+  },
+  {
    "id": "arxiv:2612.11211",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -524,7 +548,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 491,
+    "hn_points": 492,
     "hn_comments": 176
    },
    "rank": 20803.796552
@@ -7626,28 +7650,6 @@
    "same_as": "u:2226859d230100de",
    "group": "u:6657ef7daff028e4",
    "rank": 20789.910059
-  },
-  {
-   "id": "arxiv:2611.21084",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "CompCert4Lean: Porting a Verified C Compiler to Lean in Six Weeks with Parallel Coding Agents",
-   "url": "https://arxiv.org/abs/2611.21084",
-   "authors": [
-    "Cong Wang",
-    "Zhiyang Chen",
-    "Fan Long",
-    "Martin Rinard"
-   ],
-   "published": "2026-11-16T13:32:37Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present CompCert4Lean, a large-scale port of CompCert 3.17's verified compiler core from Rocq to Lean, completed in approximately six weeks by one expert directing parallel LLM agents. Our migration workflow partitions the development along its dependencies, audits translated definitions and theorem statements before large-scale proof reconstruction, and then reconstructs proofs in parallel against stable interfaces. The resulting compiler covers typed CompCert C through x86-64 assembly, discharges all 4,908 recorded proof obligations without project-specific axioms, and produces…",
-   "summary": "CompCert4Lean ports CompCert's verified compiler core from Rocq to Lean in six weeks using parallel LLM agents, discharging all 4,908 proof obligations.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20787.564317
   }
  ]
 }

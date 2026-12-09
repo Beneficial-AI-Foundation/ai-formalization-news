@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-09T08:29:34Z</updated>
+ <updated>2026-12-09T09:27:16Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -279,6 +279,24 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.13303</id>
+  <title>Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis</title>
+  <link href="https://arxiv.org/abs/2612.13303" rel="alternate" />
+  <published>2026-12-07T19:00:00Z</published>
+  <updated>2026-12-07T19:00:00Z</updated>
+  <author>
+   <name>Zhou Ziheng</name>
+  </author>
+  <author>
+   <name>Demetri Terzopoulos</name>
+  </author>
+  <author>
+   <name>Ying Nian Wu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes a rate-distortion framework for compressing a 71k-line Lean proof of the Riemann Hypothesis into concise human-readable mathematical language. (Hugging Face Daily Papers)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.11211</id>
@@ -697,17 +715,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A short working note proposes a notation for an LLM pipeline where outputs are sampled, verified by Lean or a compiler, and accepted, with expected samples… (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers-pre1500</id>
-  <title>google-deepmind/formal-papers-pre1500</title>
-  <link href="https://github.com/google-deepmind/formal-papers-pre1500" rel="alternate" />
-  <published>2026-12-05T02:25:05Z</published>
-  <updated>2026-12-05T02:25:05Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new GitHub Lean repository from google-deepmind named formal-papers-pre1500, with no description provided. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

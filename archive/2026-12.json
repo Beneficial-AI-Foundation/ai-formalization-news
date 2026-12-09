@@ -121,8 +121,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 250,
-    "hn_comments": 84
+    "hn_points": 291,
+    "hn_comments": 100
    },
    "same_as": null,
    "also_from": [
@@ -164,8 +164,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 334,
-    "hn_comments": 122
+    "hn_points": 343,
+    "hn_comments": 132
    },
    "same_as": null
   },
@@ -442,7 +442,7 @@
    "same_as": null,
    "engagement": {
     "hn_points": 86,
-    "hn_comments": 33
+    "hn_comments": 34
    }
   },
   {
@@ -522,6 +522,29 @@
    "hidden": true
   },
   {
+   "id": "arxiv:2612.13303",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+   "url": "https://arxiv.org/abs/2612.13303",
+   "authors": [
+    "Zhou Ziheng",
+    "Demetri Terzopoulos",
+    "Ying Nian Wu"
+   ],
+   "published": "2026-12-07T19:00:00Z",
+   "fetched": "2026-12-09T09:27:16Z",
+   "source_text": "1 upvotes on Hugging Face. Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit together, while still being able to follow any step correctly when they need to. Our starting point is that understanding is compression for a particular reader. Writing this as a rate distortion problem, we identify four choices that must be made before any compression…",
+   "summary": "Proposes a rate-distortion framework for compressing a 71k-line Lean proof of the Riemann Hypothesis into concise human-readable mathematical language.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hf_upvotes": 1
+   },
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.11211",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -559,7 +582,7 @@
    "relevant": true,
    "same_as": null,
    "engagement": {
-    "hn_points": 491,
+    "hn_points": 492,
     "hn_comments": 176
    }
   },
