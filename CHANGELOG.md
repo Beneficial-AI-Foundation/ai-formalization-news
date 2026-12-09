@@ -4,6 +4,10 @@ All notable changes to the AI and formalization news site are recorded here: wha
 
 ## [Unreleased]
 
+### Added
+
+- `docs/LEAN_BACKEND.md`: what the planned Lean backend must match, how the two backends are tested against each other, and the exact properties to be proved about it (issues #18 and #22) ([#35]).
+
 ### Fixed
 
 - A character that XML does not allow, such as a control character in a title, no longer makes the Atom feed unreadable. Rare malformed links, such as one with a repeated default port or extra slashes, are now normalised in one pass, and a link with no host is skipped. Top's points are counted as a whole number. A number in an archive file that Python would change on reading, such as a count written as a decimal, now stops the run with a clear error, as does a `stale_after_days` over 3650. These let the Lean backend match the rules exactly ([#34]).
@@ -63,3 +67,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#30]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/30
 [#31]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/31
 [#34]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/34
+[#35]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/35

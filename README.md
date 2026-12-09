@@ -114,7 +114,7 @@ schema/news.schema.json        item schema
 data/                          generated data from local runs (git-ignored; the workflow keeps its data on the data branch)
 site/                          the page: HTML, CSS, JavaScript, fonts, MiniSearch
 tests/                         pytest on saved responses; tests/js for search
-docs/                          build plan, sketch, implementation notes, model comparison
+docs/                          build plan, sketch, implementation notes, model comparison, the Lean backend's spec
 CHANGELOG.md                   what changed in each release
 ```
 
