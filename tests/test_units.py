@@ -75,10 +75,51 @@ def test_arxiv_rss_author_list_with_oxford_comma():
         ("https://Example.ORG/post/?utm_source=x&id=3&utm_medium=y#frag", "https://example.org/post?id=3"),
         ("https://example.org:443/a/", "https://example.org/a"),
         ("https://example.org", "https://example.org/"),
+        # Each of these took two passes before (issue #22).
+        ("https://arxiv.org:443/pdf/2401.12345v2.pdf", "https://arxiv.org/abs/2401.12345"),
+        ("https://arxiv.org/pdf/2401.12345v2.pdf//", "https://arxiv.org/abs/2401.12345"),
+        ("https://example.org//", "https://example.org/"),
+        ("https://example.org:443:443/a", "https://example.org/a"),
+        ("https://example.org/a #top", "https://example.org/a"),
     ],
 )
 def test_normalize_url(url, expected):
     assert normalize_url(url) == expected
+
+
+@pytest.mark.parametrize("url", ["https://:443/", "https:///", "https://", "?a=1", "/blog/post", "https:example.org/a",
+                                 "https:////example.org/"])
+def test_a_link_without_a_host_is_rejected(url):
+    with pytest.raises(ValueError):
+        normalize_url(url)
+
+
+def test_normalize_url_is_idempotent():
+    # A normalised link must come back unchanged (issue #22): ids are made from links that have
+    # already been normalised once, and the Lean port proves this property of its own copy.
+    import itertools
+    import random
+    schemes = ["https://", "http://", "HTTPS://", "https:", "https:/", "https:///", "https:////", "//", ""]
+    hosts = ["arxiv.org", "Export.ArXiv.org", "huggingface.co", "Example.ORG", "leanprover.zulipchat.com"]
+    ports = ["", ":443", ":80", ":8080", ":443:443"]
+    paths = ["", "/", "//", "/abs/2401.12345v2/", "/abs/2401.12345//", "/pdf/2401.12345v2.pdf//", "/papers/2401.12345//",
+             "/a//", "/a /", "/%7Eu/"]
+    queries = ["", "?a=1&utm_source=x", "?x=%zz", "?é=ü"]
+    fragments = ["", "#top", "#narrow/stream/1-x/topic/y/near/123"]
+    links = ["".join(parts) for parts in itertools.product(schemes, hosts, ports, paths, queries, fragments)]
+    # Random links from URL-like pieces, which found cases the grid missed.
+    pieces = ["https:", "http:", "/", "//", "///", "arxiv.org", "huggingface.co", "Example.ORG", ":443", ":80", ":", "@",
+              "abs", "pdf", "papers", "2401.12345", "v2", ".pdf", "?", "&", "=", "a", "utm_source", "#", "narrow", "near",
+              "123", "%", "zz", "é", " ", "+", ";", ".", "[", "]", "\t", "-"]
+    rng = random.Random(22)
+    starts = ["https://", "http://", "HTTPS://", "//", ""]
+    links += [rng.choice(starts) + "".join(rng.choice(pieces) for _ in range(rng.randint(1, 14))) for _ in range(20000)]
+    for link in links:
+        try:
+            once = normalize_url(link)
+        except ValueError:
+            continue
+        assert normalize_url(once) == once, link
 
 
 def test_zulip_links_keep_their_message_fragment():
@@ -195,6 +236,21 @@ def test_search_document_rows():
     row = dict(zip(doc["fields"], doc["rows"][0]))
     assert row["text"] == "A summary" and row["authors"] == "A, B" and row["source_id"] == "x" and row["group"] == ""
     assert doc["synonyms"] == [["coq", "rocq"]]
+
+
+def test_atom_feed_is_well_formed_whatever_the_text():
+    # ElementTree writes control characters and lone surrogates as they are, which no XML
+    # parser accepts; one such title used to break the whole feed.
+    import xml.etree.ElementTree as ET
+    bad = "".join(chr(c) for c in range(0x20) if c not in (0x9, 0xA, 0xD)) + "\ud800\udfff\ufffe\uffff"
+    lead = _item(1, title=f"A{bad}B", summary=f"S{bad}", source=f"Src{bad}", authors=[f"Ann{bad}"])
+    lead["group"] = lead["id"]
+    items = [lead, _item(2, title=f"Related{bad}", group=lead["id"]), _item(3)]
+    xml = build_atom(items, {"url": "https://example.org/news/", "title": f"News{bad}"})
+    root = ET.fromstring(xml.encode("utf-8"))  # encoding fails on a lone surrogate, parsing on the rest
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    titles = [e.findtext("a:title", namespaces=ns) for e in root.findall("a:entry", ns)]
+    assert "AB" in titles and "Related" in xml
 
 
 def test_atom_feed_parses():

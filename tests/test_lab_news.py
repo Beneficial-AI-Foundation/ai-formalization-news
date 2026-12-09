@@ -46,7 +46,7 @@ def test_the_prompt_covers_ai_and_security_but_not_security_products():
     assert "no connection to AI, proof assistants or formal methods" in SYSTEM_PROMPT
 
 
-@pytest.mark.parametrize("value", [0, -3, "21", 2.5, True])
+@pytest.mark.parametrize("value", [0, -3, "21", 2.5, True, 3651, 1000000])
 def test_stale_after_days_must_be_a_whole_number_of_days(tmp_path, value):
     p = tmp_path / "s.yaml"
     p.write_text("sources:\n  - {id: a, name: A, kind: feed, type: news, url: 'https://e.org', stale_after_days: %s}\n"
