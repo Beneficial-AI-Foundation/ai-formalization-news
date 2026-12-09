@@ -28,16 +28,44 @@ from news.store import (
     Archive,
     Validator,
     dump_json,
+    encode_outputs,
     hidden_document,
     is_hidden,
     load_json,
     news_document,
+    row_problem,
     search_document,
     write_if_changed,
 )
-from news.util import iso, utcnow
+from news.util import iso, unwritable_text, utcnow, writable
 
 DATA_DIR = ROOT / "data"
+
+
+def keep_storable_alts(seen: SeenStore, validator: Validator, log: Callable[[str], None]) -> int:
+    """Drop the held-back copies in `seen.json` that could not be stored: one the archive's
+    check would refuse (`row_problem`), or a queue whose item id cannot be written as UTF-8.
+    `seen.json` is read without the archive's checks, and a damaged copy would otherwise stop
+    the run when the file is written, or when a new copy of the same story is held behind it.
+    The other copies keep their order. Returns how many were dropped."""
+    dropped = 0
+    for rep_id in list(seen.alts):
+        copies = seen.alts[rep_id] if isinstance(seen.alts[rep_id], list) else [seen.alts[rep_id]]
+        if unwritable_text(rep_id):
+            del seen.alts[rep_id]
+            dropped += len(copies)
+            log(f"[dedup] held-back copies of {writable(rep_id)[:60]!r} dropped: the id cannot be written as UTF-8")
+            continue
+        kept = []
+        for n, copy in enumerate(copies):
+            problem = row_problem(copy, validator)
+            if problem:
+                dropped += 1
+                log(f"[dedup] held-back copy number {n} of {rep_id} dropped: {writable(problem)[:200]}")
+            else:
+                kept.append(copy)
+        seen.alts[rep_id] = kept
+    return dropped
 
 
 def run(
@@ -73,6 +101,9 @@ def run(
 
     # 2. Dedup and keyword filter. Links were normalised and ids set in the fetch stage.
     seen = SeenStore.load(data_dir / "seen.json")
+    dropped = keep_storable_alts(seen, validator, log)
+    if dropped:
+        log(f"[dedup] {dropped} damaged held-back copies dropped from seen.json")
     renamed = seen.add_current_ids(archive.all_items(), now)
     if renamed:
         log(f"[dedup] {renamed} stored items have a new id; marked seen under it too")
@@ -118,6 +149,12 @@ def run(
         if new_id != i["id"]:
             current.setdefault(new_id, []).append(i["id"])
     stored_as = {new_id: ids[0] for new_id, ids in current.items() if len(ids) == 1}
+
+    def stored_copy(item_id: str) -> dict[str, Any] | None:
+        """The stored item with this id, or else the one stored item under an earlier id whose
+        current id it is."""
+        return archive.get(item_id) or archive.get(stored_as.get(item_id, ""))
+
     rejected = 0
     for rep in reports:
         src = cfg.source(rep.id)
@@ -126,7 +163,7 @@ def run(
             # new, but its source, counts and date feed the Top order (news.rank). Which copy
             # is kept does not change: the first one this run, as before. A copy found only by
             # its title is skipped below without this, as its origin is uncertain.
-            stored = archive.get(item["id"]) or archive.get(stored_as.get(item["id"], ""))
+            stored = stored_copy(item["id"])
             if stored is not None:
                 updated = with_coverage(stored, item)
                 if updated is not None:
@@ -242,13 +279,25 @@ def run(
                 archive.put(item)
                 if hide:
                     claude_meta["hidden"] += 1
+                    # Give the next copy of the same story its own judgement on a later run: the
+                    # first held-back copy not already stored is released, and the copies after it
+                    # stay held behind it. A copy already stored, under its id or, as at intake,
+                    # under an earlier id with the same current id, is passed over, since putting
+                    # it would replace that row and its verdict. Every held copy passed the
+                    # archive's row check (at intake, or when seen.json was loaded).
                     alts = seen.alts.pop(item_id, [])
-                    if alts:  # give the next copy of the same story its own judgement on a later run
-                        nxt = dict(alts[0], fetched=iso(now))
+                    for n, alt in enumerate(alts):
+                        nxt = dict(alt, fetched=iso(now))
+                        if stored_copy(nxt["id"]) or stored_copy(make_id(nxt["url"])):
+                            continue
                         archive.put(nxt)
-                        if alts[1:]:
-                            seen.alts[nxt["id"]] = alts[1:]
+                        current_id = make_id(nxt["url"])
+                        if current_id != nxt["id"]:  # a later release of the same item must find it
+                            stored_as[current_id] = nxt["id"]
+                        if alts[n + 1:]:
+                            seen.alts[nxt["id"]] = alts[n + 1:]
                         claude_meta["released"] += 1
+                        break
                     continue
                 if not j.relevant:
                     claude_meta["kept_trusted"] += 1  # on topic by design: shown, marked not relevant
@@ -305,7 +354,9 @@ def run(
     for month, doc in archive_docs.items():
         validator.check(doc, f"archive/{month}.json")
     search_doc = search_document(all_items, synonyms, groups)
-    seen.prune(now, waiting_ids={i['id'] for i in waiting()} if use_claude else set())
+    # Held-back copies are kept while their item still waits for Claude, with Claude on or off:
+    # a run without Claude must not lose the copies a later rejection would release.
+    seen.prune(now, waiting_ids={i['id'] for i in waiting()} if seen.alts else set())
 
     errors = [{"source": r.id, "error": r.error} for r in reports if r.status == "error"]
     if claude_meta["errors"]:
@@ -328,18 +379,18 @@ def run(
         "claude": claude_meta,
     }
 
+    # Every output is encoded before the first file is replaced, so one with a text that cannot be
+    # written as UTF-8 leaves every file as it was. meta.json and http_cache.json change every run and are not
+    # reported as changed.
+    outputs = [(f"archive/{month}.json", dump_json(archive_docs[month])) for month in sorted(archive.dirty)]
+    outputs += [(name, dump_json(doc)) for name, doc in (("news.json", news_doc), ("hidden.json", hidden_doc),
+                                                         ("search.json", search_doc), ("seen.json", seen.to_json()))]
+    outputs += [("feed.xml", build_atom(news_doc["items"], cfg.site)), ("meta.json", dump_json(meta)),
+                ("http_cache.json", json.dumps(cache, indent=1, sort_keys=True) + "\n")]
     changed = []
-    for month in sorted(archive.dirty):
-        if write_if_changed(data_dir / "archive" / f"{month}.json", dump_json(archive_docs[month])):
-            changed.append(f"archive/{month}.json")
-    for name, doc in (("news.json", news_doc), ("hidden.json", hidden_doc), ("search.json", search_doc),
-                      ("seen.json", seen.to_json())):
-        if write_if_changed(data_dir / name, dump_json(doc)):
+    for name, data in encode_outputs(outputs):
+        if write_if_changed(data_dir / name, data) and name not in ("meta.json", "http_cache.json"):
             changed.append(name)
-    if write_if_changed(data_dir / "feed.xml", build_atom(news_doc["items"], cfg.site)):
-        changed.append("feed.xml")
-    write_if_changed(data_dir / "meta.json", dump_json(meta))
-    write_if_changed(cache_path, json.dumps(cache, indent=1, sort_keys=True) + "\n")
 
     log(f"[done] {meta['counts']['new_kept']} new items kept, {meta['counts']['new_rejected']} rejected by keywords, "
         f"{meta['counts']['new_hidden']} hidden by Claude, {meta['counts']['new_dropped']} dropped by Claude, "

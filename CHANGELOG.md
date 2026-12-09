@@ -11,6 +11,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 ### Fixed
 
 - A character that XML does not allow, such as a control character in a title, no longer makes the Atom feed unreadable. Rare malformed links, such as one with a repeated default port or extra slashes, are now normalised in one pass, and a link with no host is skipped. Top's points are counted as a whole number. A number in an archive file that Python would change on reading, such as a count written as a decimal, now stops the run with a clear error, as does a `stale_after_days` over 3650. These let the Lean backend match the rules exactly ([#34]).
+- One entry with an unreadable link, or one item whose text cannot be saved, no longer costs its source the whole run: it is skipped with a warning. A damaged row in the archive now stops the run before anything is fetched, and a run with a text that cannot be saved leaves every file as it was. A held-back repeat of a story no longer replaces an item already stored when it is released, and runs without Claude keep the held-back repeats ([#36]).
 
 ## [0.2.0] - 2026-12-08
 
@@ -68,3 +69,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#31]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/31
 [#34]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/34
 [#35]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/35
+[#36]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/36
