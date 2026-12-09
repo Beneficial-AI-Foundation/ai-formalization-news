@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/648671813",
+   "lean",
+   "Lean Zulip announcements",
+   "Pure-core Lean 4 (zero Mathlib) verified MCP & DB suite",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Pure-core.20Lean.204.20.28zero.20Mathlib.29.20verified.20MCP.20.26.20DB.20suite/near/648671813",
+   "2026-12-09T21:36:48Z",
+   "Announces a suite of MCP and database repositories built in pure core Lean 4 with Lean proofs and parity binaries, including PostgreSQL governance guard…",
+   "Goutham Reddy Aenugu",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:121d89a00e87c0ff",
    "lean",
    "Rocq Discourse",

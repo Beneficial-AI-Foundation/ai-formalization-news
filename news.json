@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-09T15:25:07Z",
+ "updated": "2026-12-09T22:22:46Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/648671813",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Pure-core Lean 4 (zero Mathlib) verified MCP & DB suite",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Pure-core.20Lean.204.20.28zero.20Mathlib.29.20verified.20MCP.20.26.20DB.20suite/near/648671813",
+   "authors": [
+    "Goutham Reddy Aenugu"
+   ],
+   "published": "2026-12-09T21:36:48Z",
+   "fetched": "2026-12-09T22:22:46Z",
+   "source_text": "Hi all — sharing a small suite of Apache-2.0 systems & MCP repositories I recently built using **pure core Lean 4 (`v4.35.0`, `\"packages\": []`, zero Mathlib, `-DwarningAsError=true`)**, each pairing Lean proofs with an executable native Lean parity binary and CI axiom-injection checks: - [**`pg-mcp-governance-guard`**](https://github.com/gouthamaenugu/pg-mcp-governance-guard) (22 theorems, 562 constants): PostgreSQL 18 SQL capability & governance MCP guard (`EXPLAIN` vs. `EXPLAIN ANALYZE` separation, delegated-role containment, fail-closed AST normalization)…",
+   "summary": "Announces a suite of MCP and database repositories built in pure core Lean 4 with Lean proofs and parity binaries, including PostgreSQL governance guard…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20807.995293
+  },
   {
    "id": "u:121d89a00e87c0ff",
    "type": "lean",
@@ -186,7 +205,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 719,
+    "hn_points": 730,
     "hn_comments": 205
    },
    "same_as": null,
@@ -232,8 +251,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 482,
-    "hn_comments": 190
+    "hn_points": 487,
+    "hn_comments": 193
    },
    "same_as": null,
    "rank": 20805.085094
@@ -7593,27 +7612,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20785.523152
-  },
-  {
-   "id": "arxiv:2611.21826",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Logical Relations on Display",
-   "url": "https://arxiv.org/abs/2611.21826",
-   "authors": [
-    "Steven Schaefer",
-    "Johnson He",
-    "Max S. New"
-   ],
-   "published": "2026-11-16T19:42:30Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The metatheory of programming languages suffers from a lack of reuse. Researchers develop individual calculi and prove standard properties, but very few results are truly reused across papers. The problem is worse in proof assistants, where developments routinely duplicate code from prior work or rebuild it from scratch. Category theory provides the most promising path toward reusable programming language semantics. Universal properties capture the type connectives---products, functions, sums---together with their $β$/$η$ laws. Free categorical structures identify syntactic calculi…",
-   "summary": "Argues category theory offers reusable programming language semantics and logical relations for proof assistants, a position on metatheory reuse.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20780.821181
   },
   {
    "id": "arxiv:2611.21299",
