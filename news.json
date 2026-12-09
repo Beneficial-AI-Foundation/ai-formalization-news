@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-09T02:25:35Z",
+ "updated": "2026-12-09T04:27:51Z",
  "items": [
+  {
+   "id": "u:c6fc9559d3306599",
+   "type": "lean",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "authors": [
+    "droidjj"
+   ],
+   "published": "2026-12-09T03:30:24Z",
+   "fetched": "2026-12-09T04:27:51Z",
+   "source_text": "Link: https://github.com/google/anneal. Discussed on Hacker News: 61 points, 15 comments. https://news.ycombinator.com/item?id=50818064",
+   "summary": "Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 61,
+    "hn_comments": 15
+   },
+   "same_as": null,
+   "rank": 20810.523972
+  },
   {
    "id": "u:d31b9da25effdb1a",
    "type": "social",
@@ -38,8 +61,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 243,
-    "hn_comments": 87
+    "hn_points": 261,
+    "hn_comments": 95
    },
    "same_as": null,
    "rank": 20805.085094
@@ -7580,25 +7603,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20786.913623
-  },
-  {
-   "id": "u:fd66bb890c55936e",
-   "type": "social",
-   "source": "#isabelle on Mathstodon",
-   "source_id": "mathstodon-isabelle",
-   "title": "For a recent phonon-memory processor (ETH Zurich) the bound gives 1.00–1.14 % average infidelity per write, against 1.71 % measured…",
-   "url": "https://mathstodon.xyz/@karlesmarin/117621833923812937",
-   "authors": [
-    "@karlesmarin@mathstodon.xyz"
-   ],
-   "published": "2026-11-15T18:19:12Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "For a recent phonon-memory processor (ETH Zurich) the bound gives 1.00–1.14 % average infidelity per write, against 1.71 % measured: within the model, shaping the pulse can recover only the part above the limit. Paper (English and Spanish): https://doi.org/10.5281/zenodo.24250501 Blueprint, each…",
-   "summary": "Post on an infidelity bound for phonon-memory processors with a paper and blueprint, which may include Isabelle formal content.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20779.763333
   }
  ]
 }

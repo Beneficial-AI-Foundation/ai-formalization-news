@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-09T02:25:35Z</updated>
+ <updated>2026-12-09T04:27:51Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/google/anneal</id>
+  <title>Anneal – Formal verification for Rust programs in Lean 4</title>
+  <link href="https://github.com/google/anneal" rel="alternate" />
+  <published>2026-12-09T03:30:24Z</published>
+  <updated>2026-12-09T03:30:24Z</updated>
+  <author>
+   <name>droidjj</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@gotrevor/117752460232230761</id>
   <title>Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm…</title>
@@ -714,17 +726,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results. (arXiv math.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510</id>
-  <title>Feedback request: writing up AI-discovered results</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510" rel="alternate" />
-  <published>2026-12-04T14:42:08Z</published>
-  <updated>2026-12-04T14:42:08Z</updated>
-  <author>
-   <name>Michael Righi</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts. (Lean Zulip discussions)</summary>
  </entry>
 </feed>

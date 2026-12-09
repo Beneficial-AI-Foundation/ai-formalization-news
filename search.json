@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:c6fc9559d3306599",
+   "lean",
+   "Hacker News",
+   "Anneal – Formal verification for Rust programs in Lean 4",
+   "https://github.com/google/anneal",
+   "2026-12-09T03:30:24Z",
+   "Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News.",
+   "droidjj",
+   "hackernews",
+   ""
+  ],
+  [
    "u:d31b9da25effdb1a",
    "social",
    "#leanprover on Mathstodon",
