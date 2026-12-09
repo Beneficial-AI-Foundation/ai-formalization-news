@@ -193,8 +193,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 730,
-    "hn_comments": 205
+    "hn_points": 739,
+    "hn_comments": 206
    },
    "same_as": null,
    "also_from": [
@@ -236,7 +236,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 487,
+    "hn_points": 491,
     "hn_comments": 193
    },
    "same_as": null
@@ -334,8 +334,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 226,
-    "hn_comments": 220
+    "hn_points": 227,
+    "hn_comments": 221
    },
    "same_as": null
   },
