@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "arxiv:2612.13498",
+   "paper",
+   "arXiv cs.PL",
+   "Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries",
+   "https://arxiv.org/abs/2612.13498",
+   "2026-12-09T05:00:00Z",
+   "LiquidWasm compiles refinement contracts into WebAssembly component monitors at interface boundaries, with Lean proofs covering predicate lowering.",
+   "Ryan Williams",
+   "arxiv-rss",
+   ""
+  ],
+  [
    "u:c6fc9559d3306599",
    "lean",
    "Hacker News",
@@ -50,6 +62,18 @@
    ""
   ],
   [
+   "arxiv:2612.13640",
+   "paper",
+   "arXiv cs.LO",
+   "Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables",
+   "https://arxiv.org/abs/2612.13640",
+   "2026-12-08T18:25:52Z",
+   "Proves polynomial simulation results between DBC, DSR and DRAT clausal proof systems without new variables, relevant to SAT proof certification.",
+   "Shu Chi",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:32a73805d6620782",
    "news",
    "OpenAI news",
@@ -59,6 +83,30 @@
    "OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist.",
    "",
    "openai-news",
+   ""
+  ],
+  [
+   "arxiv:2612.13519",
+   "paper",
+   "arXiv cs.PL",
+   "Proteus: A WebAssembly Analyzer Proved Sound Against Its Own Control-Flow Graph",
+   "https://arxiv.org/abs/2612.13519",
+   "2026-12-08T17:08:32Z",
+   "Proteus, a WebAssembly interval analyzer in Lean 4, proved sound relative to a control-flow graph linked to an executable interpreter.",
+   "Ryan Williams",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.13307",
+   "paper",
+   "arXiv cs.LO",
+   "Global Convergence of Weakly Reversible Deficiency Zero Mass Action Systems",
+   "https://arxiv.org/abs/2612.13307",
+   "2026-12-08T14:50:35Z",
+   "Proof of global convergence for weakly reversible deficiency zero mass-action systems, together with a Lean 4 formalization of the statements.",
+   "Jiangtao Liu, Pengtao Huang",
+   "arxiv-api",
    ""
   ],
   [
@@ -95,6 +143,18 @@
    "A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
+   ""
+  ],
+  [
+   "arxiv:2612.12706",
+   "paper",
+   "arXiv cs.PL",
+   "Leveraging Graph Decompositions for Faster Program Analysis and Compiler Optimization",
+   "https://arxiv.org/abs/2612.12706",
+   "2026-12-08T08:14:19Z",
+   "Thesis applying parameterized complexity to program analysis, formal verification and compiler optimization over control-flow and call graphs.",
+   "Kerim Kochekov",
+   "arxiv-api",
    ""
   ],
   [
@@ -179,6 +239,18 @@
    "Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed.",
    "@wewaymethod@mathstodon.xyz",
    "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "arxiv:2612.11211",
+   "paper",
+   "arXiv cs.CR",
+   "Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance",
+   "https://arxiv.org/abs/2612.11211",
+   "2026-12-07T14:43:28Z",
+   "Survey of AI-assisted cryptographic asset discovery, migration and verification for moving applications to post-quantum cryptography.",
+   "Vishnu Narayanan Anilkumar, Abhijith Babu, Nandana Thilak",
+   "arxiv-api",
    ""
   ],
   [

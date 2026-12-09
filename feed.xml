@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-09T04:27:51Z</updated>
+ <updated>2026-12-09T06:36:57Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.13498</id>
+  <title>Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries</title>
+  <link href="https://arxiv.org/abs/2612.13498" rel="alternate" />
+  <published>2026-12-09T05:00:00Z</published>
+  <updated>2026-12-09T05:00:00Z</updated>
+  <author>
+   <name>Ryan Williams</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">LiquidWasm compiles refinement contracts into WebAssembly component monitors at interface boundaries, with Lean proofs covering predicate lowering. (arXiv cs.PL)</summary>
+ </entry>
  <entry>
   <id>https://github.com/google/anneal</id>
   <title>Anneal – Formal verification for Rust programs in Lean 4</title>
@@ -46,6 +58,18 @@
   <summary type="text">Essay by Paul Grubbs arguing that restricting LLM use for cryptography research is harmful, discussed on Hacker News with 211 points. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.13640</id>
+  <title>Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables</title>
+  <link href="https://arxiv.org/abs/2612.13640" rel="alternate" />
+  <published>2026-12-08T18:25:52Z</published>
+  <updated>2026-12-08T18:25:52Z</updated>
+  <author>
+   <name>Shu Chi</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proves polynomial simulation results between DBC, DSR and DRAT clausal proof systems without new variables, relevant to SAT proof certification. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://openai.com/index/vulnerability-response-with-ai</id>
   <title>Scaling a coordinated response to critical vulnerabilities</title>
   <link href="https://openai.com/index/vulnerability-response-with-ai" rel="alternate" />
@@ -56,6 +80,33 @@
   </author>
   <category term="news" />
   <summary type="text">OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist. (OpenAI news)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.13519</id>
+  <title>Proteus: A WebAssembly Analyzer Proved Sound Against Its Own Control-Flow Graph</title>
+  <link href="https://arxiv.org/abs/2612.13519" rel="alternate" />
+  <published>2026-12-08T17:08:32Z</published>
+  <updated>2026-12-08T17:08:32Z</updated>
+  <author>
+   <name>Ryan Williams</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proteus, a WebAssembly interval analyzer in Lean 4, proved sound relative to a control-flow graph linked to an executable interpreter. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.13307</id>
+  <title>Global Convergence of Weakly Reversible Deficiency Zero Mass Action Systems</title>
+  <link href="https://arxiv.org/abs/2612.13307" rel="alternate" />
+  <published>2026-12-08T14:50:35Z</published>
+  <updated>2026-12-08T14:50:35Z</updated>
+  <author>
+   <name>Jiangtao Liu</name>
+  </author>
+  <author>
+   <name>Pengtao Huang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proof of global convergence for weakly reversible deficiency zero mass-action systems, together with a Lean 4 formalization of the statements. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://discourse.rocq-prover.org/t/types-2027-call-for-contributions/3304</id>
@@ -92,6 +143,18 @@
   </author>
   <category term="social" />
   <summary type="text">A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.12706</id>
+  <title>Leveraging Graph Decompositions for Faster Program Analysis and Compiler Optimization</title>
+  <link href="https://arxiv.org/abs/2612.12706" rel="alternate" />
+  <published>2026-12-08T08:14:19Z</published>
+  <updated>2026-12-08T08:14:19Z</updated>
+  <author>
+   <name>Kerim Kochekov</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Thesis applying parameterized complexity to program analysis, formal verification and compiler optimization over control-flow and call graphs. (arXiv cs.PL)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117749685036383475</id>
@@ -176,6 +239,24 @@
   </author>
   <category term="social" />
   <summary type="text">Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.11211</id>
+  <title>Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance</title>
+  <link href="https://arxiv.org/abs/2612.11211" rel="alternate" />
+  <published>2026-12-07T14:43:28Z</published>
+  <updated>2026-12-07T14:43:28Z</updated>
+  <author>
+   <name>Vishnu Narayanan Anilkumar</name>
+  </author>
+  <author>
+   <name>Abhijith Babu</name>
+  </author>
+  <author>
+   <name>Nandana Thilak</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Survey of AI-assisted cryptographic asset discovery, migration and verification for moving applications to post-quantum cryptography. (arXiv cs.CR)</summary>
  </entry>
  <entry>
   <id>https://www.int08h.com/post/p-256-obituary</id>
@@ -624,107 +705,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.08350</id>
-  <title>Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation</title>
-  <link href="https://arxiv.org/abs/2612.08350" rel="alternate" />
-  <published>2026-12-04T21:53:32Z</published>
-  <updated>2026-12-04T21:53:32Z</updated>
-  <author>
-   <name>Oren E. Hartstein</name>
-  </author>
-  <author>
-   <name>Denis F. Lim</name>
-  </author>
-  <author>
-   <name>Harsh Soni</name>
-  </author>
-  <author>
-   <name>Ke Zhang</name>
-  </author>
-  <author>
-   <name>Luiza Corpaci</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes a method to measure autoformalization faithfulness exactly by rendering formal statements into matched natural-language versions and grading… (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.08225</id>
-  <title>The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis</title>
-  <link href="https://arxiv.org/abs/2612.08225" rel="alternate" />
-  <published>2026-12-04T19:18:41Z</published>
-  <updated>2026-12-04T19:18:41Z</updated>
-  <author>
-   <name>Ahmad B. Hassanat</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2609.33066</id>
-  <title>Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation</title>
-  <link href="https://arxiv.org/abs/2609.33066" rel="alternate" />
-  <published>2026-12-04T19:00:00Z</published>
-  <updated>2026-12-04T19:00:00Z</updated>
-  <author>
-   <name>Volkan Dagli</name>
-  </author>
-  <author>
-   <name>Zerrin Dagli</name>
-  </author>
-  <author>
-   <name>Daghan Dagli</name>
-  </author>
-  <author>
-   <name>Volkan Dağlı</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Version 3 of a constant-storage procedural boundary verification bridge, with formal verification in Lean 4 and bare-metal validation, discussing neural… (Hugging Face Daily Papers)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.07926</id>
-  <title>UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization</title>
-  <link href="https://arxiv.org/abs/2612.07926" rel="alternate" />
-  <published>2026-12-04T18:31:24Z</published>
-  <updated>2026-12-04T18:31:24Z</updated>
-  <author>
-   <name>Xinyu Guo</name>
-  </author>
-  <author>
-   <name>Zelin Zhao</name>
-  </author>
-  <author>
-   <name>Cassie S. Mitchell</name>
-  </author>
-  <author>
-   <name>Yongxin Chen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">UnderPar, an LLM agent harness entered in the Lean Refactor Arena, shortens Lean 4 proofs under a per-problem model budget while preserving statements. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.07924</id>
-  <title>The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again</title>
-  <link href="https://arxiv.org/abs/2612.07924" rel="alternate" />
-  <published>2026-12-04T18:29:22Z</published>
-  <updated>2026-12-04T18:29:22Z</updated>
-  <author>
-   <name>Pierre Cagne</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Gives a new proof in homotopy type theory that Brunerie's number is -2 (up to sign), using the James-Hopf invariant in univalent foundations. (arXiv math.AT)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.07590</id>
-  <title>The Euler Bracket and \texorpdfstring{$\Proj$}{Proj}</title>
-  <link href="https://arxiv.org/abs/2612.07590" rel="alternate" />
-  <published>2026-12-04T14:52:07Z</published>
-  <updated>2026-12-04T14:52:07Z</updated>
-  <author>
-   <name>Geoffrey Mboya</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results. (arXiv math.LO)</summary>
  </entry>
 </feed>

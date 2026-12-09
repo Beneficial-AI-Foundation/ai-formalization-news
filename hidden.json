@@ -1,7 +1,91 @@
 {
  "version": 1,
- "updated": "2026-12-08T06:30:12Z",
+ "updated": "2026-12-09T06:36:57Z",
  "items": [
+  {
+   "id": "arxiv:2612.13660",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+   "url": "https://arxiv.org/abs/2612.13660",
+   "authors": [
+    "Takuo Hamaguchi"
+   ],
+   "published": "2026-12-08T18:41:26Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect…",
+   "summary": "Proposes a coherent fitting account of why deep networks generalize; a machine-learning paper with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20795.778773
+  },
+  {
+   "id": "arxiv:2612.13627",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+   "url": "https://arxiv.org/abs/2612.13627",
+   "authors": [
+    "Manjeet Singh"
+   ],
+   "published": "2026-12-08T18:14:05Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor. We present Blaze, a typed loop language (.blz), declarative schedule language (Lum, .lum), and MLIR compiler targeting six native backends…",
+   "summary": "Blaze, a typed loop language and MLIR compiler for portable ML kernels; memory safety is mentioned but no formal proofs are central.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true,
+   "rank": 20795.75978
+  },
+  {
+   "id": "arxiv:2612.12033",
+   "type": "paper",
+   "source": "arXiv math.FA",
+   "source_id": "arxiv-api",
+   "title": "Bounded Linear Operators Without Non-Trivial Closed Invariant Subspaces on $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ for $1<p<\\infty$",
+   "url": "https://arxiv.org/abs/2612.12033",
+   "authors": [
+    "Daidipya Mathur",
+    "Devansh Gupta"
+   ],
+   "published": "2026-12-07T20:22:41Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "We construct, for every $1 < p < \\infty$, a bounded linear operator $T$ of norm at most $1$ on the complex Lebesgue space $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ whose only closed invariant subspaces are $\\{0\\}$ and the whole space. This generalizes the recent Hilbert-space ($\\ell^{2}$) counterexample of Anthropic (2026) to all reflexive Lebesgue spaces $1 < p < \\infty$, recovering the $\\ell^{2}(\\mathbb{N},\\mathbb{C})$ result as a special case when $p = 2$. The core of the proof adapts the finite-dimensional perturbation step (the Step Lemma) to $\\ell^{p}$-product blocks $(K^{D}, S)$ using…",
+   "summary": "Constructs a bounded operator without nontrivial invariant subspaces on Lebesgue spaces; general functional analysis with no formalization angle.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true,
+   "rank": 20794.849086
+  },
+  {
+   "id": "arxiv:2612.11856",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+   "url": "https://arxiv.org/abs/2612.11856",
+   "authors": [
+    "Geunbin Yu",
+    "Inho Choi"
+   ],
+   "published": "2026-12-07T12:21:53Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under fixed-length output truncation, and silent capability regression. We present PESCO-RSI, a constitutional multi-order recursive self-improvement architecture separating an immutable SHA-256-pinned verification kernel (Ring 0) from mutable task policies (Order 1), evolutionary proposer…",
+   "summary": "Self-improving agent architecture with a hash-pinned verification kernel and statistical gating; formal verification is not the main content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20794.515197
+  },
   {
    "id": "arxiv:2612.10430",
    "type": "paper",
@@ -829,6 +913,29 @@
    "relevant": false,
    "hidden": true,
    "rank": 20770.784329
+  },
+  {
+   "id": "arxiv:2612.11763",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Line Connectivity Is All You Need to Compile Quantum Conditionals",
+   "url": "https://arxiv.org/abs/2612.11763",
+   "authors": [
+    "John Zhuoyang Ye",
+    "Jens Palsberg"
+   ],
+   "published": "2026-11-13T08:20:45Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Quantum conditionals (multi-controlled X gates) are widely used in quantum algorithms, but restricted qubit connectivity makes their compilation costly. Previously known circuits without helper qubits either require quadratically many CNOTs on a line or achieve a linear CNOT count only with unrestricted connectivity. We overcome this limitation with an exact $N$-qubit conditional using at most $66(N-1)$ CNOTs, all between adjacent qubits on a line, and no helper qubits. It runs on any path of $N$ qubits without routing. It also needs fewer T gates than the state of the art: at most $36(N-1)$…",
+   "summary": "Compiles multi-controlled X gates for quantum circuits on line-connected qubits with fewer CNOTs and T gates; not formal methods.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true,
+   "rank": 20770.347743
   },
   {
    "id": "arxiv:2611.15992",

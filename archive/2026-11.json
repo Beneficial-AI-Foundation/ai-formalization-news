@@ -4818,6 +4818,28 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.11763",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Line Connectivity Is All You Need to Compile Quantum Conditionals",
+   "url": "https://arxiv.org/abs/2612.11763",
+   "authors": [
+    "John Zhuoyang Ye",
+    "Jens Palsberg"
+   ],
+   "published": "2026-11-13T08:20:45Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Quantum conditionals (multi-controlled X gates) are widely used in quantum algorithms, but restricted qubit connectivity makes their compilation costly. Previously known circuits without helper qubits either require quadratically many CNOTs on a line or achieve a linear CNOT count only with unrestricted connectivity. We overcome this limitation with an exact $N$-qubit conditional using at most $66(N-1)$ CNOTs, all between adjacent qubits on a line, and no helper qubits. It runs on any path of $N$ qubits without routing. It also needs fewer T gates than the state of the art: at most $36(N-1)$…",
+   "summary": "Compiles multi-controlled X gates for quantum circuits on line-connected qubits with fewer CNOTs and T gates; not formal methods.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
+  },
+  {
    "id": "u:9a5d4cfa33de8a17",
    "type": "paper",
    "source": "Archive of Formal Proofs",

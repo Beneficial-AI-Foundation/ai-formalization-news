@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "arxiv:2612.13498",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-rss",
+   "title": "Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries",
+   "url": "https://arxiv.org/abs/2612.13498",
+   "authors": [
+    "Ryan Williams"
+   ],
+   "published": "2026-12-09T05:00:00Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "The Wasm Interface Type (WIT) language lets separately compiled components agree on the shape of exchanged values. How can an interface owner enforce rules about which values are acceptable while preserving the provider's signature? We built LiquidWasm, which compiles refinement contracts into WebAssembly components that import and export the provider's interface. Each monitor checks arguments, calls the provider at most once, preserves provider errors, checks successful results, and reports violations through declared payload-free error cases. Lean proofs cover predicate lowering and an…",
+   "summary": "LiquidWasm compiles refinement contracts into WebAssembly component monitors at interface boundaries, with Lean proofs covering predicate lowering.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:c6fc9559d3306599",
    "type": "lean",
    "source": "Hacker News",
@@ -19,8 +37,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 124,
-    "hn_comments": 41
+    "hn_points": 181,
+    "hn_comments": 56
    },
    "same_as": null
   },
@@ -59,10 +77,70 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 276,
-    "hn_comments": 101
+    "hn_points": 300,
+    "hn_comments": 113
    },
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.13660",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+   "url": "https://arxiv.org/abs/2612.13660",
+   "authors": [
+    "Takuo Hamaguchi"
+   ],
+   "published": "2026-12-08T18:41:26Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect…",
+   "summary": "Proposes a coherent fitting account of why deep networks generalize; a machine-learning paper with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.13640",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables",
+   "url": "https://arxiv.org/abs/2612.13640",
+   "authors": [
+    "Shu Chi"
+   ],
+   "published": "2026-12-08T18:25:52Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Clausal proof systems without new variables capture what SAT solvers can certify on the input alphabet. Buss and Thapen (2021) showed that, with clause deletion, DRAT$^-$, DSPR$^-$ and DPR$^-$ are polynomially equivalent, and singled out the relative strength of DPR$^-$ and deletion substitution redundancy (DSR$^-$) as an open question. We prove that DSR$^-$ is not stronger: deletion blocked-clause proofs without new variables (DBC$^-$) polynomially simulate DSR$^-$, also in the more general form of substitution redundancy checked by current SR proof checkers, so all these systems are…",
+   "summary": "Proves polynomial simulation results between DBC, DSR and DRAT clausal proof systems without new variables, relevant to SAT proof certification.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.13627",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+   "url": "https://arxiv.org/abs/2612.13627",
+   "authors": [
+    "Manjeet Singh"
+   ],
+   "published": "2026-12-08T18:14:05Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor. We present Blaze, a typed loop language (.blz), declarative schedule language (Lum, .lum), and MLIR compiler targeting six native backends…",
+   "summary": "Blaze, a typed loop language and MLIR compiler for portable ML kernels; memory safety is mentioned but no formal proofs are central.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
   },
   {
    "id": "u:32a73805d6620782",
@@ -78,6 +156,49 @@
    "summary": "OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist.",
    "score": 3,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.13519",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Proteus: A WebAssembly Analyzer Proved Sound Against Its Own Control-Flow Graph",
+   "url": "https://arxiv.org/abs/2612.13519",
+   "authors": [
+    "Ryan Williams"
+   ],
+   "published": "2026-12-08T17:08:32Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "A WebAssembly branch can discard operands as it unwinds the runtime stack. A control-flow graph (CFG) that records only the branch target can therefore propagate an interval for the wrong operand, even when the solver returns a valid post-fixpoint for that graph. We present Proteus, an executable WebAssembly interval analyzer in Lean 4. We relate the CFG produced by its builder to the steps of SolidWasm's executable interpreter. For a function that passes three checks on stack heights, convergence, and call arities, the theorem describes successful executions under explicit instance, store…",
+   "summary": "Proteus, a WebAssembly interval analyzer in Lean 4, proved sound relative to a control-flow graph linked to an executable interpreter.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.13307",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Global Convergence of Weakly Reversible Deficiency Zero Mass Action Systems",
+   "url": "https://arxiv.org/abs/2612.13307",
+   "authors": [
+    "Jiangtao Liu",
+    "Pengtao Huang"
+   ],
+   "published": "2026-12-08T14:50:35Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "We give a proof that, for every weakly reversible mass-action system of deficiency zero and every choice of positive rate constants, the stoichiometric compatibility class of each positive initial state contains exactly one positive equilibrium, a solution from that state exists for all forward time, every such solution converges to the equilibrium, and the equilibrium is asymptotically stable relative to its class, together with a Lean 4 formalization of these statements. The deficiency zero theorem of Horn, Jackson and Feinberg gives a complex-balanced equilibrium, and the global attractor…",
+   "summary": "Proof of global convergence for weakly reversible deficiency zero mass-action systems, together with a Lean 4 formalization of the statements.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
    "same_as": null
   },
   {
@@ -135,6 +256,27 @@
    "summary": "A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving.",
    "score": 3,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.12706",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Leveraging Graph Decompositions for Faster Program Analysis and Compiler Optimization",
+   "url": "https://arxiv.org/abs/2612.12706",
+   "authors": [
+    "Kerim Kochekov"
+   ],
+   "published": "2026-12-08T08:14:19Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Parameterized complexity offers a principled way to tackle computationally hard problems by exploiting structural properties of inputs. This thesis applies this framework to program analysis, formal verification, and compiler optimization, focusing on graph-based representations of programs such as control-flow and call graphs. For program analysis, we leverage structural parameters such as treewidth and treedepth to design fixed-parameter tractable algorithms within the Algebraic Program Analysis (APA) framework. We present an efficient on-demand APA approach that answers multiple…",
+   "summary": "Thesis applying parameterized complexity to program analysis, formal verification and compiler optimization over control-flow and call graphs.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
    "same_as": null
   },
   {
@@ -271,6 +413,48 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.12033",
+   "type": "paper",
+   "source": "arXiv math.FA",
+   "source_id": "arxiv-api",
+   "title": "Bounded Linear Operators Without Non-Trivial Closed Invariant Subspaces on $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ for $1<p<\\infty$",
+   "url": "https://arxiv.org/abs/2612.12033",
+   "authors": [
+    "Daidipya Mathur",
+    "Devansh Gupta"
+   ],
+   "published": "2026-12-07T20:22:41Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "We construct, for every $1 < p < \\infty$, a bounded linear operator $T$ of norm at most $1$ on the complex Lebesgue space $L^{p}(\\mathbb{N}\\times[0,1),\\mathbb{C})$ whose only closed invariant subspaces are $\\{0\\}$ and the whole space. This generalizes the recent Hilbert-space ($\\ell^{2}$) counterexample of Anthropic (2026) to all reflexive Lebesgue spaces $1 < p < \\infty$, recovering the $\\ell^{2}(\\mathbb{N},\\mathbb{C})$ result as a special case when $p = 2$. The core of the proof adapts the finite-dimensional perturbation step (the Step Lemma) to $\\ell^{p}$-product blocks $(K^{D}, S)$ using…",
+   "summary": "Constructs a bounded operator without nontrivial invariant subspaces on Lebesgue spaces; general functional analysis with no formalization angle.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.11211",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance",
+   "url": "https://arxiv.org/abs/2612.11211",
+   "authors": [
+    "Vishnu Narayanan Anilkumar",
+    "Abhijith Babu",
+    "Nandana Thilak"
+   ],
+   "published": "2026-12-07T14:43:28Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Moving an application to post-quantum cryptography requires changes to its code, key formats, protocols, and deployment. Large language models can help with this work, but a successful patch leaves important questions unanswered: were all relevant assets found, were their replacements used correctly, and will the changed system still satisfy its security requirements? We survey AI-assisted cryptographic asset discovery, migration, and verification through these questions. The scoping review covers 107 sources, bringing together direct AI/PQC studies, cryptographic analysis and repair tools…",
+   "summary": "Survey of AI-assisted cryptographic asset discovery, migration and verification for moving applications to post-quantum cryptography.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:b1a40cbb30124a41",
    "type": "blog",
    "source": "Hacker News (200+ points)",
@@ -289,7 +473,7 @@
    "same_as": null,
    "engagement": {
     "hn_points": 490,
-    "hn_comments": 175
+    "hn_comments": 176
    }
   },
   {
@@ -310,6 +494,25 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.11856",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+   "url": "https://arxiv.org/abs/2612.11856",
+   "authors": [
+    "Geunbin Yu",
+    "Inho Choi"
+   ],
+   "published": "2026-12-07T12:21:53Z",
+   "fetched": "2026-12-09T06:36:57Z",
+   "source_text": "Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under fixed-length output truncation, and silent capability regression. We present PESCO-RSI, a constitutional multi-order recursive self-improvement architecture separating an immutable SHA-256-pinned verification kernel (Ring 0) from mutable task policies (Order 1), evolutionary proposer…",
+   "summary": "Self-improving agent architecture with a hash-pinned verification kernel and statistical gating; formal verification is not the main content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:064c515d55ce89b9",
@@ -3061,7 +3264,11 @@
    "summary": "Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a…",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-01T18:11:44Z"
   },
   {
    "id": "arxiv:2612.02057",
@@ -3079,7 +3286,11 @@
    "summary": "An executable semantic framework for general fault trees in Lean 4 with machine-checked metatheory for AND, OR, NOT, NAND and NOR gates.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-01T15:37:02Z"
   },
   {
    "id": "arxiv:2612.01898",
@@ -3137,7 +3348,11 @@
    "summary": "A 3,200-query benchmark for searching Lean 4 Mathlib declarations, comparing hosted search engines, a BM25 baseline and the LeanExplore development version.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-11-30T22:50:50Z"
   },
   {
    "id": "arxiv:2612.03145",
