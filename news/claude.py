@@ -19,30 +19,44 @@ credit. Anthropic wins when both keys are set.
 
 from __future__ import annotations
 
+import email.utils
 import json
 import os
 import re
 import copy
-import time
 from dataclasses import dataclass, field, replace
-from typing import Any, Literal
+from typing import Any, Callable, Literal
 
 import anthropic
 from pydantic import BaseModel, ValidationError
 
+from news import util
 from news.config import ClaudeSettings
 from news.groups import WINDOW
-from news.util import parse_iso, truncate
+from news.util import MIN_ATTEMPT_SECONDS, NAME_LIMIT, Deadline, parse_iso, plain, quoted, truncate
 
 SUMMARY_LIMIT = 160
 SPLIT_CHUNK = 20
-# Time limits, so a stalled API never uses up the workflow's 15 minutes before
-# the run can save its data: each call may take 120 s (one retry), and no new
-# call starts more than 120 s after the step began. Unjudged items wait for the
-# next run.
+# Time limits (D54). The hourly run gives both Claude steps one end, 480 s after it starts, which
+# keeps a minute for building and writing the files: each attempt may take CALL_TIMEOUT_SECONDS
+# or the time left, whichever is shorter, and is retried CALL_RETRIES times, by the SDK's rule
+# but in our own loop, so that no wait outlasts the end. Unjudged items wait for the next run.
 CALL_TIMEOUT_SECONDS = 120.0
 CALL_RETRIES = 1
-BUDGET_SECONDS = 120.0
+# A judge step called on its own (the model comparison, tests) ends this long after it starts:
+# time for an attempt of CALL_TIMEOUT_SECONDS, its wait and one retry (Jin, 10 Dec 2026).
+BUDGET_SECONDS = 300.0
+# A longer Retry-After means a quota, which the next run or OpenRouter handles better than a
+# wait; 60 s was the SDK's own cap before it lifted it. Such a call ends at once.
+MAX_RETRY_AFTER_SECONDS = 60.0
+# The SDK's backoff when the server gives no Retry-After (anthropic/_constants.py).
+INITIAL_RETRY_DELAY = 0.5
+MAX_RETRY_DELAY = 8.0
+SERVER_TEXT_LIMIT = 200  # characters of the error type and message a failed call's reply gives
+# The stop reasons the SDK knows (StopReason and BetaStopReason); any other reads "unknown" in an
+# error, since the reply's text could be anything.
+STOP_REASONS = ("end_turn", "max_tokens", "stop_sequence", "tool_use", "pause_turn", "compaction", "refusal",
+                "model_context_window_exceeded")
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
 # Models with a server-side refusal fallback. Haiku 5.5 has none. Only on the
 # Anthropic route: OpenRouter's model names never match these.
@@ -128,10 +142,10 @@ class StepResult:
     route: str | None = None
     input_tokens: int = 0
     output_tokens: int = 0
-    requests: int = 0
+    requests: int = 0  # replies received: a failed attempt, a retry or a request never sent does not count
     seconds: float = 0.0
     errors: list[str] = field(default_factory=list)
-    fallback: bool = False  # Anthropic failed and the run switched to OpenRouter
+    fallback: bool = False  # Anthropic failed and an OpenRouter request was then attempted
 
     def usage(self) -> dict[str, Any]:
         return {
@@ -189,11 +203,67 @@ def model_name(settings: ClaudeSettings) -> str:
     return route_model(os.environ.get("CLAUDE_MODEL", "").strip() or settings.model, api_route())
 
 
+def _count(value: Any) -> int:
+    """A token count from a reply: a whole number of at least 0 (a missing one counts as 0)."""
+    if value is None:
+        return 0
+    if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+        raise CallFailed("unexpected reply")
+    return value
+
+
+def reply_tokens(resp: Any) -> tuple[int, int]:
+    """The input and output token counts a reply gives; CallFailed(`unexpected reply`) for a count
+    that is not a whole number of at least 0."""
+    usage = getattr(resp, "usage", None)
+    if usage is None:
+        return 0, 0
+    return _count(getattr(usage, "input_tokens", None)), _count(getattr(usage, "output_tokens", None))
+
+
+def reply_texts(resp: Any) -> list[str]:
+    """The texts of a reply's text blocks; CallFailed(`unexpected reply`) when the content is not a
+    list or a text block's text is not text."""
+    content = getattr(resp, "content", None)
+    if content is None:
+        return []
+    if not isinstance(content, list):
+        raise CallFailed("unexpected reply")
+    texts = []
+    for block in content:
+        if getattr(block, "type", None) == "text":
+            text = getattr(block, "text", None)
+            if not isinstance(text, str):
+                raise CallFailed("unexpected reply")
+            texts.append(text)
+    return texts
+
+
+def stop_wording(stop: Any) -> str:
+    """A reply's stop reason for an error line: one the SDK knows, or `unknown`."""
+    return stop if stop in STOP_REASONS else "unknown"
+
+
+def refusal_category(details: Any) -> str | None:
+    """The category a refusal's stop details give, for `meta.json`: the server's word through
+    `plain` (at most 60 characters), or None."""
+    category = getattr(details, "category", None) if details else None
+    return plain(category, 60) if isinstance(category, str) else None
+
+
+def without_sdk_retries(client: Any) -> Any:
+    """An SDK client that makes no retries of its own (a supplied one may): `_Call` retries, and
+    the SDK's would sleep outside the deadline and multiply the attempts. Test doubles pass as
+    they are."""
+    return client.with_options(max_retries=0) if isinstance(client, anthropic.Anthropic) else client
+
+
 def make_client(route: str | None, **kwargs: Any) -> anthropic.Anthropic:
     """An SDK client for the route. Passing the OpenRouter key as `auth_token`
-    stops the SDK from reading ANTHROPIC_API_KEY from the environment."""
+    stops the SDK from reading ANTHROPIC_API_KEY from the environment. The SDK makes no retries
+    of its own: `_Call` retries, and keeps every wait within the step's end."""
     kwargs.setdefault("timeout", CALL_TIMEOUT_SECONDS)
-    kwargs.setdefault("max_retries", CALL_RETRIES)
+    kwargs.setdefault("max_retries", 0)
     if route == "openrouter":
         return anthropic.Anthropic(base_url=OPENROUTER_BASE_URL, auth_token=os.environ["OPENROUTER_API_KEY"].strip(), **kwargs)
     return anthropic.Anthropic(**kwargs)
@@ -220,12 +290,93 @@ def _clean(j: Judgement) -> Judgement:
     )
 
 
+class CallFailed(Exception):
+    """A Claude call that failed after its retries, with `wording`, what went wrong in our own
+    words (`call_wording`), for the run's errors."""
+
+    def __init__(self, wording: str):
+        super().__init__(wording)
+        self.wording = wording
+
+
+OUT_OF_TIME = "time budget used up"
+
+
+def call_wording(error: anthropic.APIError) -> str:
+    """A failed call in our own words, never the SDK's text or class name: `HTTP {status}
+    {type}: {message}` with the error type and message the reply's body gives (the server's own
+    words through `plain`, so a line break or a lone surrogate reads as an escape, each in at
+    most SERVER_TEXT_LIMIT characters; whichever is missing is left out), `timed out`, `could
+    not connect`, or `unexpected reply` for a reply the SDK could not read."""
+    if isinstance(error, anthropic.APITimeoutError):
+        return "timed out"
+    if isinstance(error, anthropic.APIConnectionError):
+        return "could not connect"
+    if isinstance(error, anthropic.APIStatusError):
+        body = error.body if isinstance(error.body, dict) else {}
+        detail = body.get("error") if isinstance(body.get("error"), dict) else {}
+        kind, message = detail.get("type"), detail.get("message")
+        text = f"HTTP {error.status_code}"
+        if isinstance(kind, str) and kind:
+            text += " " + plain(kind, SERVER_TEXT_LIMIT)
+        if isinstance(message, str) and message:
+            text += ": " + plain(message, SERVER_TEXT_LIMIT)
+        return text
+    return "unexpected reply"
+
+
+def retry_after(headers: Any) -> float | None:
+    """The wait a reply asks for, in seconds, or None: `retry-after-ms`, else `retry-after` as
+    seconds or as an HTTP date (against `util.wall_clock`). Copied from the SDK's
+    `_parse_retry_after_header`, except that a date Python cannot convert (a year past 9999)
+    counts as no Retry-After, where the SDK raises."""
+    try:
+        return float(headers.get("retry-after-ms", None)) / 1000
+    except (TypeError, ValueError):
+        pass
+    value = headers.get("retry-after")
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        pass
+    try:
+        date = email.utils.parsedate_tz(value) if value else None
+        return None if date is None else float(email.utils.mktime_tz(date) - util.wall_clock())
+    except (TypeError, ValueError, OverflowError, IndexError):
+        return None
+
+
+def retry_wait(error: anthropic.APIError, retries_taken: int) -> float | None:
+    """How long to wait before retrying a failed call, or None if it is not retried. The SDK's
+    rule (`_should_retry` and `_calculate_retry_timeout`): a connection error or a timeout is
+    retried, and a status error when `x-should-retry` says so, or else for 408, 409, 429 and 5xx;
+    the wait is the reply's Retry-After when it gives a positive one, otherwise 0.5 s doubled for
+    each retry taken, at most 8 s, less up to a quarter at random (`util.jitter`)."""
+    if isinstance(error, anthropic.APIConnectionError):
+        headers = None
+    elif isinstance(error, anthropic.APIStatusError):
+        headers = error.response.headers
+        should = headers.get("x-should-retry")
+        if should == "false":
+            return None
+        if should != "true" and error.status_code not in (408, 409, 429) and error.status_code < 500:
+            return None
+    else:
+        return None
+    asked = retry_after(headers) if headers is not None else None
+    if asked is not None and asked > 0:
+        return asked
+    return min(INITIAL_RETRY_DELAY * 2.0 ** min(retries_taken, 1000), MAX_RETRY_DELAY) * (1 - 0.25 * util.jitter())
+
+
 class _Call:
     """One request with `system` as the instructions and a reply constrained by `schema`.
-    Returns (stop_reason, the reply parsed as `reply`, or None, stop_details)."""
+    Returns (stop_reason, the reply parsed as `reply`, or None, stop_details), or raises
+    CallFailed. No attempt or wait passes `deadline`."""
 
     def __init__(self, client: Any, model: str, settings: ClaudeSettings, result: StepResult,
-                 system: str, schema: dict[str, Any], reply: type[BaseModel]):
+                 system: str, schema: dict[str, Any], reply: type[BaseModel], deadline: Deadline | None = None,
+                 on_start: Callable[[], None] | None = None):
         self.client = client
         self.model = model
         self.settings = settings
@@ -233,6 +384,51 @@ class _Call:
         self.system = system
         self.schema = schema
         self.reply = reply
+        self.deadline = deadline
+        self.on_start = on_start  # called once, just before the first attempt is sent
+
+    def _send(self, kwargs: dict[str, Any]) -> Any:
+        """Up to 1 + CALL_RETRIES attempts, each with a timeout of CALL_TIMEOUT_SECONDS or the time
+        left, whichever is shorter (one reading of the clock, after any wait, decides both). A wait
+        longer than MAX_RETRY_AFTER_SECONDS, or one after which too little time would be left,
+        ends the call at once with `time budget used up`, as does a timeout while the time left
+        set the limit (as for sources). A reply the SDK cannot read ends it with `unexpected
+        reply`.
+
+        The deadline is a cutoff for starting attempts, waits included, not for ending them. The
+        SDK gives each operation of an attempt (looking up the host, connecting, sending, each
+        read) the attempt's timeout, and each redirect it follows starts those again with the same
+        timeout, so an attempt in flight can end well after the deadline; there is no fixed bound.
+        A reply that arrives late is used; no later attempt starts."""
+        for attempt in range(1 + CALL_RETRIES):
+            timeout = CALL_TIMEOUT_SECONDS
+            if self.deadline is not None:
+                left = self.deadline.left()
+                if left < MIN_ATTEMPT_SECONDS:
+                    raise CallFailed(OUT_OF_TIME)
+                timeout = min(timeout, left)
+            if self.on_start is not None:
+                self.on_start()
+                self.on_start = None
+            try:
+                if self.model.startswith(MODELS_WITH_FALLBACK):
+                    return self.client.beta.messages.create(betas=[FALLBACK_BETA], fallbacks="default",
+                                                            timeout=timeout, **kwargs)
+                return self.client.messages.create(timeout=timeout, **kwargs)
+            except anthropic.APIError as e:
+                if isinstance(e, anthropic.APITimeoutError) and timeout < CALL_TIMEOUT_SECONDS:
+                    raise CallFailed(OUT_OF_TIME) from e
+                if attempt == CALL_RETRIES:  # before the reply's timing is read: it is not needed
+                    raise CallFailed(call_wording(e)) from e
+                wait = retry_wait(e, attempt)
+                if wait is None:
+                    raise CallFailed(call_wording(e)) from e
+                if wait > MAX_RETRY_AFTER_SECONDS or (self.deadline is not None and not self.deadline.allows(wait)):
+                    raise CallFailed(OUT_OF_TIME) from e
+                util.sleep(wait)
+            except ValueError as e:  # a reply that does not decode as JSON or as the SDK's types
+                raise CallFailed("unexpected reply") from e
+        raise AssertionError("unreachable")
 
     def __call__(self, content: str) -> tuple[str | None, Any, Any]:
         kwargs: dict[str, Any] = dict(
@@ -242,25 +438,24 @@ class _Call:
             messages=[{"role": "user", "content": content}],
             output_config={"effort": self.settings.effort, "format": {"type": "json_schema", "schema": self.schema}},
         )
-        t0 = time.monotonic()
+        t0 = util.clock()
         try:
-            if self.model.startswith(MODELS_WITH_FALLBACK):
-                resp = self.client.beta.messages.create(betas=[FALLBACK_BETA], fallbacks="default", **kwargs)
-            else:
-                resp = self.client.messages.create(**kwargs)
+            resp = self._send(kwargs)
         finally:
-            self.result.seconds += time.monotonic() - t0
+            self.result.seconds += util.clock() - t0
+        # Every field used below is checked before anything is counted: the SDK builds the reply
+        # without checking its types, so a count or a text could be anything.
+        tokens = reply_tokens(resp)
+        texts = reply_texts(resp)
         self.result.requests += 1
-        usage = getattr(resp, "usage", None)
-        if usage is not None:
-            self.result.input_tokens += int(getattr(usage, "input_tokens", 0) or 0)
-            self.result.output_tokens += int(getattr(usage, "output_tokens", 0) or 0)
+        self.result.input_tokens += tokens[0]
+        self.result.output_tokens += tokens[1]
         stop = getattr(resp, "stop_reason", None)
         details = getattr(resp, "stop_details", None)
         # Check stop_reason before reading the content.
         if stop in ("refusal", "max_tokens"):
             return stop, None, details
-        text = "".join(getattr(b, "text", "") for b in getattr(resp, "content", []) or [] if getattr(b, "type", "") == "text")
+        text = "".join(texts)
         try:
             return stop, self.reply.model_validate_json(text), details
         except (ValidationError, ValueError):
@@ -270,36 +465,54 @@ class _Call:
 class _Requests:
     """The requests of one Claude step. They go to the run's route; if a request to Anthropic
     fails and OPENROUTER_API_KEY is set, `fall_back` switches the rest of the step to OpenRouter,
-    once, and records the error, so the cause stays visible. `on_openrouter` starts the step
+    once. The Anthropic error is recorded at the switch (`Anthropic failed (...)`), so the cause
+    stays visible whatever happens next; when the first OpenRouter attempt starts, that entry
+    gains `; this run used OpenRouter instead` and `fallback`, the route and the model are set
+    (`fallback` means an OpenRouter request was attempted). `on_openrouter` starts the step
     there, for a later step in a run whose judge step already fell back."""
 
     def __init__(self, result: StepResult, settings: ClaudeSettings, base: str, client: Any | None,
                  fallback_client: Any | None, system: str, schema: dict[str, Any], reply: type[BaseModel],
-                 on_openrouter: bool = False):
+                 on_openrouter: bool = False, deadline: Deadline | None = None):
         self.result, self.settings, self.base = result, settings, base
         self.fallback_client = fallback_client
         self.ask = (system, schema, reply)
+        self.deadline = deadline
         self.can_fall_back = result.route == "anthropic" and bool(os.environ.get("OPENROUTER_API_KEY", "").strip())
+        self.switched = False
         if on_openrouter and self.can_fall_back:
-            self._to_openrouter()
+            self.switched = True
+            self._on_openrouter()
+            self.call = self._make(self._fallback_client(), openrouter_model(base))
         else:
-            self.call = self._make(client or make_client(result.route))
+            self.call = self._make(without_sdk_retries(client) if client is not None else make_client(result.route),
+                                   result.model)
 
-    def _make(self, client: Any) -> _Call:
-        return _Call(client, self.result.model, self.settings, self.result, *self.ask)
+    def _make(self, client: Any, model: str, on_start: Callable[[], None] | None = None) -> _Call:
+        return _Call(client, model, self.settings, self.result, *self.ask, deadline=self.deadline, on_start=on_start)
 
-    def _to_openrouter(self) -> None:
+    def _fallback_client(self) -> Any:
+        return without_sdk_retries(self.fallback_client) if self.fallback_client is not None else make_client("openrouter")
+
+    def _on_openrouter(self) -> None:
         r = self.result
         r.fallback, r.route, r.model = True, "openrouter", openrouter_model(self.base)
-        self.call = self._make(self.fallback_client or make_client("openrouter"))
 
-    def fall_back(self, error: Exception) -> bool:
-        """Switch the rest of the step to OpenRouter, once. True if it switched."""
-        if not self.can_fall_back or self.result.fallback:
+    def fall_back(self, error: CallFailed) -> bool:
+        """Switch the rest of the step to OpenRouter, once, if a request can still start. True if
+        it switched. The Anthropic error is recorded now; the use of OpenRouter when its first
+        attempt starts."""
+        if not self.can_fall_back or self.switched or (self.deadline is not None and not self.deadline.allows()):
             return False
-        self._to_openrouter()
-        self.result.errors.append(f"Anthropic failed ({type(error).__name__}: {getattr(error, 'message', str(error))[:200]}); "
-                                  f"this run used OpenRouter instead")
+        self.switched = True
+        self.result.errors.append(f"Anthropic failed ({error.wording})")
+        entry = len(self.result.errors) - 1
+
+        def record() -> None:
+            self._on_openrouter()
+            self.result.errors[entry] += "; this run used OpenRouter instead"
+
+        self.call = self._make(self._fallback_client(), openrouter_model(self.base), on_start=record)
         return True
 
 
@@ -310,9 +523,11 @@ def judge(
     model: str | None = None,
     budget_seconds: float = BUDGET_SECONDS,
     fallback_client: Any | None = None,
+    deadline: Deadline | None = None,
 ) -> JudgeResult:
     """Judge up to `max_items_per_run` items. Items missing from the result were not
-    judged (API error, refusal, time budget, or left out) and keep null fields.
+    judged (API error, refusal, time budget, or left out) and keep null fields. No request or
+    retry wait passes `deadline` (the run's Claude end), or else `budget_seconds` from now.
 
     On the Anthropic route, if a request fails (no credit, a bad key, an outage) and
     OPENROUTER_API_KEY is set, the request is sent again through OpenRouter, and the rest
@@ -324,8 +539,10 @@ def judge(
     batch = items[: settings.max_items_per_run]
     if not batch:
         return result
-    requests = _Requests(result, settings, base, client, fallback_client, SYSTEM_PROMPT, JUDGEMENTS_SCHEMA, Judgements)
-    deadline = time.monotonic() + budget_seconds
+    if deadline is None:
+        deadline = Deadline.after(budget_seconds)
+    requests = _Requests(result, settings, base, client, fallback_client, SYSTEM_PROMPT, JUDGEMENTS_SCHEMA, Judgements,
+                         deadline=deadline)
 
     def ids(chunk: list[dict[str, Any]]) -> str:
         shown = ", ".join(i["id"] for i in chunk[:5])
@@ -337,7 +554,7 @@ def judge(
         got: set[str] = set()
         for j in parsed.items:
             if j.id not in wanted or j.id in got or j.id in result.judgements:
-                result.errors.append(f"ignored a judgement for {j.id!r}: not in this request, or repeated")
+                result.errors.append(f"ignored a judgement for {quoted(j.id, NAME_LIMIT)}: not in this request, or repeated")
                 continue
             got.add(j.id)
             result.judgements[j.id] = _clean(j)
@@ -346,21 +563,21 @@ def judge(
             result.errors.append(f"no judgement returned for {len(missing)} item(s): {', '.join(sorted(missing)[:5])}")
 
     def run(chunk: list[dict[str, Any]], allow_split: bool) -> None:
-        if time.monotonic() >= deadline:
+        if not deadline.allows():
             result.errors.append(f"time budget used up; {len(chunk)} item(s) wait for the next run: {ids(chunk)}")
             return
         try:
             stop, parsed, details = requests.call(render_items(chunk))
-        except anthropic.APIError as e:
+        except CallFailed as e:
             if requests.fall_back(e):
                 run(chunk, allow_split)
                 return
-            result.errors.append(f"{type(e).__name__}: {getattr(e, 'message', str(e))[:200]} (items: {ids(chunk)})")
+            result.errors.append(f"{e.wording} (items: {ids(chunk)})")
             return
         if stop == "refusal":
             if len(chunk) == 1:
                 result.refusals.append(
-                    {"id": chunk[0]["id"], "category": getattr(details, "category", None) if details else None}
+                    {"id": chunk[0]["id"], "category": refusal_category(details)}
                 )
                 return
             for one in chunk:  # retry the items one at a time
@@ -371,7 +588,7 @@ def judge(
                 for k in range(0, len(chunk), SPLIT_CHUNK):
                     run(chunk[k : k + SPLIT_CHUNK], allow_split=False)
             else:
-                result.errors.append(f"no usable output (stop_reason={stop}) for items: {ids(chunk)}")
+                result.errors.append(f"no usable output (stop_reason={stop_wording(stop)}) for items: {ids(chunk)}")
             return
         accept(chunk, parsed)
 
@@ -472,13 +689,13 @@ def match(
     client: Any | None = None,
     model: str | None = None,
     fallback_client: Any | None = None,
-    deadline: float | None = None,
+    deadline: Deadline | None = None,
     on_openrouter: bool = False,
 ) -> MatchResult:
     """For each of up to `max_items_per_run` items in `check`, the item in `pool` (or `check`)
     published within WINDOW of it that reports the same news event, if any, in one request. No
-    request starts after `deadline` (a time.monotonic() value); the judge step's fallback rules
-    apply."""
+    request or retry wait passes `deadline` (the run's Claude end); the judge step's fallback
+    rules apply."""
     settings = replace(settings, effort=MATCH_EFFORT)
     route = api_route()
     base = model or os.environ.get("CLAUDE_MODEL", "").strip() or settings.model
@@ -488,7 +705,7 @@ def match(
         return result
 
     def late() -> bool:
-        if deadline is not None and time.monotonic() >= deadline:
+        if deadline is not None and not deadline.allows():
             result.errors.append(f"time budget used up; {len(check)} item(s) wait for the same-story check on the next run")
             return True
         return False
@@ -498,7 +715,7 @@ def match(
     sent = {i["id"]: i for i in pool + check}
     schema = matches_schema([i["id"] for i in check], sorted(sent))
     requests = _Requests(result, settings, base, client, fallback_client, MATCH_PROMPT, schema, Matches,
-                         on_openrouter=on_openrouter)
+                         on_openrouter=on_openrouter, deadline=deadline)
     content = render_match(check, pool)
 
     def ask() -> tuple[str | None, Any, Any] | None:
@@ -506,10 +723,10 @@ def match(
             return None
         try:
             return requests.call(content)
-        except anthropic.APIError as e:
+        except CallFailed as e:
             if requests.fall_back(e):
                 return ask()  # fall_back succeeds once, so this recurses at most once
-            result.errors.append(f"same-story check: {type(e).__name__}: {getattr(e, 'message', str(e))[:200]}")
+            result.errors.append(f"same-story check: {e.wording}")
             return None
 
     reply = ask()
@@ -517,7 +734,7 @@ def match(
         return result
     stop, parsed, _ = reply
     if parsed is None:  # a refusal, a reply cut off at max_tokens, or text that does not match the schema
-        result.errors.append(f"same-story check: no usable output (stop_reason={stop}); {len(check)} item(s) wait")
+        result.errors.append(f"same-story check: no usable output (stop_reason={stop_wording(stop)}); {len(check)} item(s) wait")
         return result
     matches, errors = accept_matches([(m.id, m.same_as) for m in parsed.items], check, sent)
     result.matches.update(matches)
@@ -542,14 +759,14 @@ def accept_matches(
     errors: list[str] = []
     for item_id, same_as in answers:
         if item_id not in wanted or item_id in answered:
-            errors.append(f"ignored a same-story answer for {item_id[:60]!r}: not asked, or repeated")
+            errors.append(f"ignored a same-story answer for {quoted(item_id, NAME_LIMIT)}: not asked, or repeated")
             continue
         answered.add(item_id)
         target = same_as.strip()
         if target and not _within(sent[item_id], sent.get(target) if target != item_id else None):
             # Left unchecked, to be asked again: the schema allows only ids sent, so this is
             # the item itself or one too far apart in time to share its group.
-            errors.append(f"ignored a same-story answer for {item_id!r}: {target[:60]!r} is the item itself, "
+            errors.append(f"ignored a same-story answer for {quoted(item_id)}: {quoted(target, NAME_LIMIT)} is the item itself, "
                           f"not sent, or more than {WINDOW.days} days apart")
             continue
         matches[item_id] = target or None

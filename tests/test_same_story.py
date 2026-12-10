@@ -9,15 +9,15 @@ from datetime import timedelta
 
 import pytest
 
-from news import claude
+from news import claude, util
 from news.config import load_config
 from news.dedup import make_id
 from news.groups import CHECK_LIMIT, POOL_LIMIT, REACH, group_ids, plan_check, unchecked
 from news.store import Archive, Validator
-from news.util import iso, make_item
+from news.util import Deadline, iso, make_item
 
 from .conftest import NOW, FakeClaude, FixtureFetcher
-from .test_openrouter import _no_credit
+from .test_openrouter import CREDIT, _no_credit
 from .test_pipeline import _news, _run
 
 
@@ -123,12 +123,12 @@ def test_a_refusal_or_cut_off_reply_stores_nothing(stop):
 
 def test_an_api_error_stores_nothing():
     r = claude.match([_item("a")], [], load_config().claude, client=FakeClaude(error=_no_credit()))
-    assert r.matches == {} and r.errors[0].startswith("same-story check: BadRequestError")
+    assert r.matches == {} and r.errors == [f"same-story check: HTTP 400 invalid_request_error: {CREDIT}"]
 
 
 def test_nothing_is_sent_once_the_deadline_passes_while_preparing(monkeypatch):
     clock = [100.0]
-    monkeypatch.setattr(claude.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(util, "clock", lambda: clock[0])
     render = claude.render_match
 
     def slow_render(check, pool):
@@ -137,13 +137,13 @@ def test_nothing_is_sent_once_the_deadline_passes_while_preparing(monkeypatch):
 
     monkeypatch.setattr(claude, "render_match", slow_render)
     fake = FakeClaude()
-    r = claude.match([_item("a")], [], load_config().claude, client=fake, deadline=150.0)
+    r = claude.match([_item("a")], [], load_config().claude, client=fake, deadline=Deadline(150.0))
     assert fake.match_requests == [] and "time budget used up" in r.errors[0]
 
 
 def test_nothing_is_sent_after_the_deadline():
     fake = FakeClaude()
-    r = claude.match([_item("a")], [], load_config().claude, client=fake, deadline=time.monotonic() - 1)
+    r = claude.match([_item("a")], [], load_config().claude, client=fake, deadline=Deadline(time.monotonic() - 1))
     assert fake.match_requests == [] and r.requests == 0 and "time budget used up" in r.errors[0]
 
 

@@ -18,7 +18,7 @@ from urllib.parse import quote
 from news.config import Source
 from news.net import FetchError
 from news.sources import FetchContext, SourceResult, entry_warnings
-from news.util import make_item, strip_html, unwritable_text, writable
+from news.util import LINK_LIMIT, clip, make_item, plain, quoted, strip_html, unwritable_text, writable
 
 DEFAULT_SITE = "https://leanprover.zulipchat.com"
 
@@ -54,22 +54,30 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
             replies[channel] = get([{"operator": "channel", "operand": channel}], anchor="newest",
                                    num_before=int(source.param("messages", 1000)), num_after=0)
         except FetchError as e:  # for example a renamed channel: report it, keep the others
+            if e.kind == "out_of_time":
+                raise  # the source fails and is fetched in full on the next run
             errors.append(f"{channel}: {e}")
     if not replies:
         raise FetchError("every Zulip channel failed: " + "; ".join(errors[:3]))
     problems: list[str] = []
     items = select(source, replies, ctx.now, first_message, problems)
-    warnings = [f"{len(errors)} channel(s) failed, first: {errors[0]}"[:200]] if errors else []
+    warnings = [clip(f"{len(errors)} channel(s) failed, first: {errors[0]}", 200)] if errors else []
     return SourceResult(items=items, http_status=200, warnings=warnings + entry_warnings(problems))
 
 
 def _reply(content: bytes) -> dict[str, Any]:
+    """The reply as an object, or a FetchError in our own words; Zulip's own error message (its
+    `msg`) is kept when it gives one, as the server's words (`plain`: its line breaks and other
+    control characters escaped, at most 200 characters)."""
     try:
         data = json.loads(content)
     except ValueError as e:
-        raise FetchError(f"Zulip response is not JSON: {e}") from e
-    if not isinstance(data, dict) or data.get("result") != "success":
-        raise FetchError(f"Zulip error: {data.get('msg') if isinstance(data, dict) else data!r}")
+        raise FetchError("Zulip response is not JSON") from e
+    if not isinstance(data, dict):
+        raise FetchError("unexpected Zulip response")
+    if data.get("result") != "success":
+        msg = data.get("msg")
+        raise FetchError(f"Zulip error: {plain(msg, 200)}" if isinstance(msg, str) and msg else "Zulip error")
     return data
 
 
@@ -169,7 +177,8 @@ def select(source: Source, replies: dict[str, dict[str, Any]], now: datetime,
 
 def _skip_topic(problems: list[str] | None, channel: str, topic: str) -> None:
     if problems is not None:
-        problems.append(f"topic {writable(topic)[:80]!r} in #{writable(channel)}: a name cannot be written as UTF-8")
+        # The channel is the config's name; the topic is the reply's, so it is quoted.
+        problems.append(f"topic {quoted(topic, LINK_LIMIT)} in #{writable(channel)}: a name cannot be written as UTF-8")
 
 
 def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]:
@@ -178,7 +187,7 @@ def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]
     try:
         data = json.loads(content)
     except ValueError as e:
-        raise FetchError(f"Zulip response is not JSON: {e}") from e
+        raise FetchError("Zulip response is not JSON") from e
     if isinstance(data, dict) and "result" in data:
         data = {channels_of(source)[0]: data}
     if not isinstance(data, dict):

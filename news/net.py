@@ -1,26 +1,112 @@
-"""HTTP client: timeouts, retries, a plain User-Agent, and conditional requests."""
+"""HTTP client: deadlines, retries, a plain User-Agent, and conditional requests."""
 
 from __future__ import annotations
 
 import os
+import re
 from dataclasses import dataclass, field
 from typing import Any
 
 import requests
+import urllib3.exceptions
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
+from news import util
+from news.util import MIN_ATTEMPT_SECONDS, Deadline, clip
+
 USER_AGENT = "baif-news-bot/1.0 (+https://github.com/Beneficial-AI-Foundation/ai-formalization-news)"
-TIMEOUT_SECONDS = 20
-RETRIES = 2
+TIMEOUT_SECONDS = 20  # each attempt's limit, connect and body together, unless a source sets its own
+ATTEMPTS = 3
+# Before the second and the third attempt (what urllib3's Retry with backoff_factor=1 waited).
+# A server's Retry-After is ignored: it may ask for an hour, which would use up the run.
+RETRY_WAITS = (0.0, 2.0)
+RETRY_STATUSES = frozenset({429, 500, 502, 503, 504})
+# Body reads return as soon as some bytes arrive (`read1`), so the attempt's limit is checked
+# between them even when a server sends one byte at a time.
+CHUNK_BYTES = 65536
+
+# How a request failed, in the words `meta.json` shows (`request to {url} failed: {phrase}`);
+# a status of 400 or more reads `HTTP {status} from {url}` instead (kind "http"), and a reply
+# that a source cannot read has the source's own fixed words (kind "reply").
+PHRASES = {
+    "connect": "could not connect",  # DNS, refused, TLS
+    "timeout": "timed out",
+    "broken": "connection lost",
+    "redirects": "too many redirects",
+    "address": "invalid address",
+    "out_of_time": "time budget used up",
+}
+RETRIED_KINDS = frozenset({"connect", "timeout", "broken"})  # and kind "http" with a status in RETRY_STATUSES
 
 
 class FetchError(RuntimeError):
-    """A source could not be fetched or parsed."""
+    """A source could not be fetched or parsed. `kind` says how (see PHRASES); the message is
+    fixed wording of our own, never a library's text."""
 
-    def __init__(self, message: str, http_status: int | None = None):
+    def __init__(self, message: str, http_status: int | None = None, kind: str = "reply"):
         super().__init__(message)
         self.http_status = http_status
+        self.kind = kind
+
+
+_USERINFO = re.compile(r"^([A-Za-z][A-Za-z0-9+.-]*://)[^/?#]*@")
+
+
+# A source's error in meta.json has at most this many characters (fetch_sources cuts there).
+ERROR_LIMIT = 300
+
+
+def shown_url(url: str, room: int = ERROR_LIMIT) -> str:
+    """`url` for an error that `meta.json` publishes: trimmed of white space at either end (as
+    `requests` trims it before sending), then without a user name or password before the host
+    (everything up to the last @ between // and the next /, ? or #), then cut to `room`
+    characters, so the error keeps its reason. The query is kept, so a source's address must not
+    carry a key there (README)."""
+    return clip(_USERINFO.sub(r"\1", url.strip()), room)
+
+
+def request_failed(url: str, kind: str, http_status: int | None = None) -> FetchError:
+    frame = ("request to ", f" failed: {PHRASES[kind]}")
+    shown = shown_url(url, ERROR_LIMIT - len(frame[0]) - len(frame[1]))
+    return FetchError(frame[0] + shown + frame[1], http_status, kind)
+
+
+def status_failed(url: str, status: int) -> FetchError:
+    prefix = f"HTTP {status} from "
+    return FetchError(prefix + shown_url(url, ERROR_LIMIT - len(prefix)), http_status=status, kind="http")
+
+
+def failure_kind(error: BaseException) -> str:
+    """The kind of a failed attempt, from the exception `requests` (or, while the body is read,
+    urllib3) raised. A timeout is checked before a connection error: ConnectTimeout is both."""
+    if isinstance(error, requests.TooManyRedirects):
+        return "redirects"
+    if isinstance(error, (requests.exceptions.InvalidURL, requests.exceptions.MissingSchema,
+                          requests.exceptions.InvalidSchema, requests.exceptions.URLRequired)):
+        return "address"
+    if isinstance(error, (requests.Timeout, urllib3.exceptions.TimeoutError, TimeoutError)):  # the last is socket's
+        return "timeout"
+    if isinstance(error, requests.ConnectionError) and not isinstance(error, requests.exceptions.SSLError):
+        # Raised for a connection that broke after it was made too (urllib3's ProtocolError), and
+        # for a read that timed out while `requests` read a redirect's body (ReadTimeoutError).
+        reason = error.args[0] if error.args else None
+        reason = getattr(reason, "reason", reason)
+        if isinstance(reason, urllib3.exceptions.TimeoutError):
+            return "timeout"
+        return "broken" if isinstance(reason, urllib3.exceptions.ProtocolError) else "connect"
+    if isinstance(error, requests.exceptions.SSLError):
+        return "connect"
+    return "broken"  # a reply cut short or not decodable, or any other failure on the way
+
+
+def body_socket(raw: Any) -> Any:
+    """The socket a reply's body is read from, or None once the body has ended. http.client's
+    reader holds it (`raw._fp.fp.raw._sock`) whether or not the connection stays open; urllib3's
+    connection keeps it (`raw.connection.sock`) only while the connection may be reused."""
+    reader = getattr(getattr(raw, "_fp", None), "fp", None)
+    sock = getattr(getattr(reader, "raw", None), "_sock", None)
+    return sock if sock is not None else getattr(getattr(raw, "connection", None), "sock", None)
 
 
 @dataclass
@@ -44,39 +130,39 @@ class Response:
 
 
 class HttpClient:
-    """Thin wrapper over requests.Session.
+    """Thin wrapper over requests.Session, with our own retries and deadline.
 
     `validators` maps a cache key (normally the URL) to the ETag and
     Last-Modified values from the last successful fetch. Sources send them back
     with If-None-Match and If-Modified-Since. New validators are collected in
     `pending` and only stored by the caller after the response parsed cleanly,
     so a parse failure never hides items behind a 304 on the next run.
+
+    `deadline` is the end of the phase the client serves (the fetch stage sets it): every
+    attempt and wait is cut to the time left (`_attempt` says what can still pass it), and a
+    request that cannot finish by then fails with `time budget used up`.
     """
 
     def __init__(self, validators: dict[str, dict[str, str]] | None = None, session: requests.Session | None = None):
         self.validators = validators if validators is not None else {}
         self.pending: dict[str, dict[str, str]] = {}
-        self.session = session or self._make_session()
+        self.session = self._without_retries(session) if session is not None else self._make_session()
+        self.deadline: Deadline | None = None
+
+    @staticmethod
+    def _without_retries(session: requests.Session) -> requests.Session:
+        """A supplied session's `requests` adapters set to make no retries of their own, which
+        would sleep outside the deadline and multiply ATTEMPTS. Other adapters are left alone."""
+        for adapter in session.adapters.values():
+            if isinstance(adapter, HTTPAdapter):
+                adapter.max_retries = Retry(0, read=False)
+        return session
 
     @staticmethod
     def _make_session() -> requests.Session:
+        # The adapters' default makes no retries; `get` retries in its own loop, which can cap
+        # every attempt and wait by the deadline (urllib3's Retry cannot).
         s = requests.Session()
-        retry = Retry(
-            total=RETRIES,
-            connect=RETRIES,
-            read=RETRIES,
-            status=RETRIES,
-            backoff_factor=1.0,
-            status_forcelist=(429, 500, 502, 503, 504),
-            allowed_methods=frozenset({"GET"}),
-            # A server may ask for an hour's wait; that would eat the whole run.
-            # Back off 1 s and 2 s instead and let the next hourly run try again.
-            respect_retry_after_header=False,
-            raise_on_status=False,
-        )
-        adapter = HTTPAdapter(max_retries=retry)
-        s.mount("https://", adapter)
-        s.mount("http://", adapter)
         s.headers["User-Agent"] = USER_AGENT
         return s
 
@@ -90,6 +176,12 @@ class HttpClient:
         auth: tuple[str, str] | None = None,
         timeout: float | None = None,
     ) -> Response:
+        """Up to ATTEMPTS attempts, waiting RETRY_WAITS between them. A failure to connect, a
+        timeout, a reply cut short and a status in RETRY_STATUSES are retried; any other status
+        of 400 or more, too many redirects and an invalid address are not. Each attempt, connect
+        and body together, is limited to `timeout` (TIMEOUT_SECONDS by default) or to the time
+        left before the deadline, whichever is shorter; no attempt starts with less than
+        MIN_ATTEMPT_SECONDS left, and no wait is started that would leave less."""
         hdrs = dict(headers or {})
         key = url if not params else url + "?" + "&".join(f"{k}={v}" for k, v in sorted(params.items()))
         if conditional:
@@ -98,15 +190,83 @@ class HttpClient:
                 hdrs["If-None-Match"] = cached["etag"]
             if cached.get("last_modified"):
                 hdrs["If-Modified-Since"] = cached["last_modified"]
+        timeout = timeout or TIMEOUT_SECONDS
+        last_status: int | None = None  # only the status is kept: a failed attempt's body is let go
+        for attempt in range(ATTEMPTS):
+            if attempt:
+                wait = RETRY_WAITS[attempt - 1]
+                if self.deadline is not None and not self.deadline.allows(wait):
+                    raise request_failed(url, "out_of_time", last_status)
+                util.sleep(wait)
+            # One reading of the clock, after any wait, decides both whether the attempt may
+            # start and its limit (a wait can end late).
+            started = util.clock()
+            left = self.deadline.at - started if self.deadline is not None else None
+            if left is not None and left < MIN_ATTEMPT_SECONDS:
+                raise request_failed(url, "out_of_time", last_status)
+            try:
+                resp = self._attempt(url, params, hdrs, auth, timeout, started, left)
+            except FetchError as e:
+                retried = e.kind in RETRIED_KINDS or (e.kind == "http" and e.http_status in RETRY_STATUSES)
+                if not retried or attempt == ATTEMPTS - 1:
+                    raise
+                last_status = e.http_status
+                continue
+            # Only an accepted attempt stages its validators.
+            if conditional and resp.status == 200 and resp.validators():
+                self.pending[key] = resp.validators()
+            return resp
+        raise AssertionError("unreachable")
+
+    def _attempt(self, url: str, params: dict[str, Any] | None, headers: dict[str, str],
+                 auth: tuple[str, str] | None, timeout: float, started: float, left: float | None) -> Response:
+        """One attempt, limited as a whole to `timeout` or to the time `left` before the
+        deadline, whichever is shorter, counted from `started`. A timeout while the time left
+        set the limit reads `time budget used up`, otherwise `timed out`.
+
+        Connecting, the headers and any redirects happen inside `requests`: each socket operation
+        there, on each redirect hop, gets the whole limit, and looking up the host's address is
+        not limited by it at all. The body is read here: before each read the socket's timeout is
+        set to what is left of the limit (a read that must take several packets before it can
+        decode anything gives each of them that time). The clock is checked when the headers
+        are in, before a status is read, and again after the response is closed, before it is
+        accepted: a reply past the limit fails like a late body, whatever its status."""
+        capped = left is not None and left < timeout
+        limit = left if capped else timeout
+        timed_out = "out_of_time" if capped else "timeout"
+        end = started + limit
         try:
-            r = self.session.get(url, params=params, headers=hdrs, timeout=timeout or TIMEOUT_SECONDS, auth=auth)
+            r = self.session.get(url, params=params, headers=headers, timeout=limit, auth=auth, stream=True)
         except requests.RequestException as e:
-            raise FetchError(f"request failed: {type(e).__name__}: {e}") from e
-        resp = Response(url=r.url, status=r.status_code, content=r.content, headers={k.lower(): v for k, v in r.headers.items()})
-        if resp.status >= 400:
-            raise FetchError(f"HTTP {resp.status} from {url}", http_status=resp.status)
-        if conditional and resp.status == 200 and resp.validators():
-            self.pending[key] = resp.validators()
+            kind = failure_kind(e)
+            raise request_failed(url, timed_out if kind == "timeout" else kind) from e
+        try:
+            if util.clock() >= end:  # the headers came too late: no status counts
+                raise request_failed(url, timed_out)
+            if r.status_code >= 400:
+                raise status_failed(url, r.status_code)
+            chunks = []
+            while True:
+                remaining = end - util.clock()
+                if remaining <= 0:
+                    raise request_failed(url, timed_out)
+                sock = body_socket(r.raw)
+                if sock is not None:
+                    sock.settimeout(remaining)
+                try:
+                    chunk = r.raw.read1(CHUNK_BYTES, decode_content=True)
+                except (urllib3.exceptions.HTTPError, requests.RequestException, OSError) as e:
+                    kind = failure_kind(e)
+                    raise request_failed(url, timed_out if kind == "timeout" else kind) from e
+                if not chunk:
+                    break
+                chunks.append(chunk)
+            resp = Response(url=r.url, status=r.status_code, content=b"".join(chunks),
+                            headers={k.lower(): v for k, v in r.headers.items()})
+        finally:
+            r.close()
+        if util.clock() >= end:  # the end of the body, or closing, came too late
+            raise request_failed(url, timed_out)
         return resp
 
     def commit(self) -> None:

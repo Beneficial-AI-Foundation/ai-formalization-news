@@ -12,9 +12,9 @@ from typing import Any
 
 from news.config import Source
 from news.keywords import Keyword, matched
-from news.net import FetchError
+from news.net import FetchError, request_failed
 from news.sources import FetchContext, SourceResult
-from news.util import bounded_int, engagement, make_item, strip_html
+from news.util import bounded_int, clip, engagement, make_item, strip_html
 
 API_URL = "https://hn.algolia.com/api/v1/search_by_date"
 
@@ -44,18 +44,23 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
         try:
             resp = ctx.http.get(API_URL, params=params, conditional=False)
         except FetchError as e:
-            errors.append(f"{kw.phrase}: {e}")
+            if e.kind == "out_of_time":  # cut by the end of the fetch stage: skipped, like the rest
+                skipped += 1
+            else:
+                errors.append(f"{kw.phrase}: {e}")
             continue
         status = resp.status
         for h in _hits(resp.content):
             oid = str(h.get("objectID"))
             hits[oid] = _with_larger_counts(h, hits.get(oid))
+    if status is None and skipped and not errors:  # every keyword skipped: the source stays due
+        raise request_failed(API_URL, "out_of_time")
     if status is None:
         raise FetchError("every Hacker News query failed: " + "; ".join(errors[:3]))
     items = select(source, list(hits.values()), ctx.keywords, ctx.now)
     warnings = [f"{skipped} keyword searches skipped (time budget)"] if skipped else []
     if errors:
-        warnings.append(f"{len(errors)} keyword searches failed, first: {errors[0]}"[:200])
+        warnings.append(clip(f"{len(errors)} keyword searches failed, first: {errors[0]}", 200))
     return SourceResult(items=items, http_status=status, warnings=warnings)
 
 
@@ -80,7 +85,7 @@ def _hits(content: bytes) -> list[dict]:
     try:
         data = json.loads(content, parse_int=bounded_int)
     except ValueError as e:
-        raise FetchError(f"Hacker News response is not JSON: {e}") from e
+        raise FetchError("Hacker News response is not JSON") from e
     if not isinstance(data, dict) or not isinstance(data.get("hits"), list):
         raise FetchError("Hacker News response has no hits list")
     return data["hits"]

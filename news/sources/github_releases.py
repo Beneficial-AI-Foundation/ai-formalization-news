@@ -27,9 +27,9 @@ def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]
     try:
         releases = json.loads(content)
     except ValueError as e:
-        raise FetchError(f"releases response is not JSON: {e}") from e
+        raise FetchError("releases response is not JSON") from e
     if not isinstance(releases, list):
-        raise FetchError(f"unexpected releases response: {str(releases)[:200]}")
+        raise FetchError("unexpected releases response")
     label = source.param("label") or source.param("repo")
     items = []
     for r in releases:

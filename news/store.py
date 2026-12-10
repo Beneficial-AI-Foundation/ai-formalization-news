@@ -11,7 +11,7 @@ import jsonschema
 
 from news.config import ROOT
 from news.dedup import make_id
-from news.util import COUNT_DIGITS, parse_iso, unwritable_text
+from news.util import COUNT_DIGITS, LINK_LIMIT, NAME_LIMIT, clip, parse_iso, path_segment, quoted, unwritable_text
 
 SCHEMA_PATH = ROOT / "schema" / "news.schema.json"
 NEWS_LIMIT = 300
@@ -22,6 +22,55 @@ SEARCH_FIELDS = ["id", "type", "source", "title", "url", "published", "text", "a
 
 class SchemaError(ValueError):
     """An item file failed the schema check; nothing was written."""
+
+
+PATH_LIMIT = 100  # characters of a field's path in a schema warning
+
+# A failed schema keyword in our own words, for the warning about a skipped row: jsonschema's
+# message quotes the value as Python writes it, which another backend could not reproduce.
+SCHEMA_RULES = {
+    "type": "has the wrong type",
+    "required": "is missing",
+    "additionalProperties": "is not allowed",
+    "enum": "is not one of the allowed values",
+    "const": "is not the allowed value",
+    "pattern": "does not match the allowed pattern",
+    "format": "is not in the allowed format",
+    "minLength": "is too short",
+    "maxLength": "is too long",
+    "minimum": "is below the minimum",
+    "maximum": "is above the maximum",
+    "minItems": "has too few entries",
+    "maxItems": "has too many entries",
+    "uniqueItems": "has repeated entries",
+    "anyOf": "matches none of the allowed forms",
+    "not": "is not allowed here",
+}
+
+
+def schema_problem(error: jsonschema.ValidationError, prefix: tuple[Any, ...] = ()) -> str:
+    """`{path}: {rule} ({keyword})` for one schema error, with the path taken below `prefix`
+    ("item" when it is the row itself). A missing field, a field the schema does not allow (the
+    first in code-point order, whatever the row's order), or a field a forbidden form requires
+    (`not` with `required`, as for `group` in a month file; the first in the schema's order) is
+    named in the path. Each name in the path is escaped as JSON escapes a string's characters
+    (`path_segment`), and the path is cut to PATH_LIMIT characters."""
+    path = list(error.path)
+    if path[:len(prefix)] == list(prefix):
+        path = path[len(prefix):]
+    instance = error.instance
+    if error.validator == "required" and isinstance(instance, dict):
+        path += [next((f for f in error.validator_value if f not in instance), "")]
+    elif error.validator == "additionalProperties" and isinstance(instance, dict):
+        allowed = error.schema.get("properties", {}) if isinstance(error.schema, dict) else {}
+        path += sorted(f for f in instance if f not in allowed)[:1]
+    elif error.validator == "not" and isinstance(instance, dict) and isinstance(error.validator_value, dict):
+        forms = error.validator_value.get("anyOf", [error.validator_value])
+        named = [f for form in forms if isinstance(form, dict) for f in form.get("required", []) if f in instance]
+        path += named[:1]
+    where = clip("/".join(path_segment(p) for p in path), PATH_LIMIT) or "item"
+    rule = SCHEMA_RULES.get(str(error.validator), "breaks a rule of the schema")
+    return f"{where}: {rule} ({error.validator})"
 
 
 def _sort_key(item: dict[str, Any]) -> tuple[str, str]:
@@ -78,8 +127,12 @@ class Validator:
         where = "/".join(str(p) for p in err.path) or "item"
         return f"{where}: {err.message}"[:200]
 
+    def errors(self, doc: dict[str, Any]) -> list[jsonschema.ValidationError]:
+        """The schema errors of a document, by path (`check` names the first)."""
+        return sorted(self._v.iter_errors(doc), key=lambda e: list(e.path))
+
     def check(self, doc: dict[str, Any], label: str) -> None:
-        errors = sorted(self._v.iter_errors(doc), key=lambda e: list(e.path))
+        errors = self.errors(doc)
         if errors:
             first = errors[0]
             where = "/".join(str(p) for p in first.path)
@@ -96,7 +149,7 @@ def _no_repeated_keys(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
     out: dict[str, Any] = {}
     for key, value in pairs:
         if key in out:
-            raise ValueError(f"key {key!r} appears twice in one object")
+            raise ValueError(f"key {quoted(key, NAME_LIMIT)} appears twice in one object")
         out[key] = value
     return out
 
@@ -129,8 +182,8 @@ def _stored_row_problem(item: dict[str, Any]) -> str | None:
         return f"{where} cannot be written as UTF-8"
     try:
         make_id(item["url"])
-    except ValueError as e:
-        return f"link {item['url'][:80]!r} does not normalise: {e}"
+    except ValueError:  # Python's message is left out, as for a bad link at intake
+        return f"link {quoted(item['url'], LINK_LIMIT)} does not normalise"
     return None
 
 
@@ -141,21 +194,24 @@ def row_problem(item: Any, validator: Validator) -> str | None:
     month file (the month's schema also forbids fields such as `group` and `rank`, which only
     the page files carry), then for its texts and its link. Incoming rows and held-back copies
     from `seen.json` pass this before they are stored, so a run never writes a month the next
-    run cannot load."""
+    run cannot load. The answer is in our own words (`schema_problem` for a schema error)."""
     where = unwritable_text(item)
     if where:
         return f"{where} cannot be written as UTF-8"
     try:
-        reread = json.loads(json.dumps(item), object_pairs_hook=_no_repeated_keys, parse_int=_stored_int,
+        text = json.dumps(item)
+    except (TypeError, ValueError):  # a value JSON has no form for, such as a set
+        return "the row cannot be written as JSON"
+    try:
+        reread = json.loads(text, object_pairs_hook=_no_repeated_keys, parse_int=_stored_int,
                             parse_float=_NotAStoredNumber, parse_constant=_NotAStoredNumber)
-    except (TypeError, ValueError) as e:
+    except ValueError as e:  # json.dumps wrote the text, so only our own check of keys can refuse it
         return str(e)
     published = reread.get("published") if isinstance(reread, dict) else None
     month = published[:7] if isinstance(published, str) else "0000-00"
-    try:
-        validator.check({"version": 1, "month": month, "items": [reread]}, "row")
-    except SchemaError as e:
-        return str(e).removeprefix("row: ")
+    errors = validator.errors({"version": 1, "month": month, "items": [reread]})
+    if errors:
+        return schema_problem(errors[0], ("items", 0))
     return _stored_row_problem(reread)
 
 
@@ -187,14 +243,14 @@ class Archive:
                         raise SchemaError(f"{label}: {e}") from e
                     validator.check(doc, label)
                     if doc.get("month") != f.stem:
-                        raise SchemaError(f"{label}: month {doc.get('month')!r} does not match the file name")
+                        raise SchemaError(f"{label}: month {quoted(doc.get('month'))} does not match the file name")
                     for n, i in enumerate(doc["items"]):
                         if i["id"] in where:
                             raise SchemaError(f"{label}: item {i['id']} (number {n}) is also at {where[i['id']]}")
                         where[i["id"]] = f"{label} number {n}"
                         problem = _stored_row_problem(i)
                         if problem:
-                            raise SchemaError(f"{label}: item {i['id']!r} (number {n}): {problem}")
+                            raise SchemaError(f"{label}: item {quoted(i['id'])} (number {n}): {problem}")
                 self.months[f.stem] = {i["id"]: i for i in doc.get("items", [])}
 
     @staticmethod

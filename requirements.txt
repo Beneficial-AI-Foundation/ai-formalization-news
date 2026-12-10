@@ -5,3 +5,5 @@ jsonschema==4.26.0
 pydantic==2.14.4
 PyYAML==6.0.4
 requests==2.34.2
+# news/net.py reads reply bodies with urllib3 2's read1(decode_content=...) (also a dependency of requests).
+urllib3==2.8.0

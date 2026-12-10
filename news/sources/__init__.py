@@ -9,6 +9,7 @@ from typing import Any, Callable
 from news.config import Source
 from news.keywords import Keyword
 from news.net import HttpClient
+from news.util import LINK_LIMIT, Deadline, quoted
 
 
 @dataclass
@@ -18,12 +19,13 @@ class FetchContext:
     keywords: list[Keyword]
     state: dict[str, Any] = field(default_factory=dict)  # this source's saved state
     conditional: bool = True  # send If-None-Match and If-Modified-Since
-    deadline: float | None = None  # time.monotonic() value after which no new request starts
+    deadline: Deadline | None = None  # the end of the fetch stage; `http` keeps to it too
 
-    def out_of_time(self) -> bool:
-        import time
-
-        return self.deadline is not None and time.monotonic() >= self.deadline
+    def out_of_time(self, wait: float = 0.0) -> bool:
+        """Whether a request started after waiting `wait` seconds would have too little time
+        before the end of the fetch stage (the client would refuse it). A source that can do
+        without the request (more Hacker News keywords, arXiv's second page) skips it."""
+        return self.deadline is not None and not self.deadline.allows(wait)
 
 
 @dataclass
@@ -34,12 +36,13 @@ class SourceResult:
     warnings: list[str] = field(default_factory=list)
 
 
-def skip_entry(problems: list[str] | None, link: str, error: Exception) -> None:
+def skip_entry(problems: list[str] | None, link: str) -> None:
     """Note an entry a parser skips because Python's URL parser refuses its link (an invalid
     IPv6 address, or a host that changes under NFKC normalisation, such as one with a full-width
-    colon): the entry costs only itself, not the whole source."""
+    colon): the entry costs only itself, not the whole source. The line is in our own words (the
+    parser's message is Python's), the link quoted in at most LINK_LIMIT characters."""
     if problems is not None:
-        problems.append(f"bad link {link[:80]!r}: {error}")
+        problems.append(f"bad link {quoted(link, LINK_LIMIT)}: not readable")
 
 
 def entry_warnings(problems: list[str]) -> list[str]:

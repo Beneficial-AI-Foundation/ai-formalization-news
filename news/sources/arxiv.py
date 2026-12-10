@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
-import time
+import time  # noqa: F401 (the pause goes through util.sleep; earlier tests patch arxiv.time.sleep)
 from datetime import datetime, timedelta
 from typing import Any
 
+from news import util
 from news.config import Source
 from news.dedup import arxiv_id_from_url
+from news.net import FetchError
 from news.sources import FetchContext, SourceResult, entry_warnings, skip_entry
 from news.sources.feed import entry_authors, entry_published, parse_feed
 from news.util import make_item, strip_html
@@ -15,6 +17,7 @@ from news.util import make_item, strip_html
 API_URL = "https://export.arxiv.org/api/query"
 PAGE_SIZE = 100
 PAUSE_SECONDS = 3.0
+SECOND_PAGE_SKIPPED = "second page skipped (time budget); older papers may have been missed"
 
 
 def fetch(source: Source, ctx: FetchContext) -> SourceResult:
@@ -46,14 +49,25 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
         return (len(page.entries) == PAGE_SIZE
                 and all((entry_published(e) or ctx.now) > window for e in page.entries))
 
-    if full_and_recent(d) and not ctx.out_of_time():
-        time.sleep(PAUSE_SECONDS)
-        resp2 = ctx.http.get(API_URL, params={**params, "start": PAGE_SIZE}, conditional=False, timeout=timeout)
-        d2 = parse_feed(resp2.content)
-        page2 = parse_entries(source, d2, ctx.now, problems)
-        items += page2
-        if full_and_recent(d2):
-            warnings.append("both pages full and recent; older papers may have been missed")
+    # The second page is skipped when the pause and a request no longer fit before the end of
+    # the fetch stage, or when its request is cut there; the first page's papers still count,
+    # with a warning. Any other failure of the second page fails the source, as before.
+    if full_and_recent(d):
+        resp2 = None
+        if not ctx.out_of_time(PAUSE_SECONDS):
+            util.sleep(PAUSE_SECONDS)
+            try:
+                resp2 = ctx.http.get(API_URL, params={**params, "start": PAGE_SIZE}, conditional=False, timeout=timeout)
+            except FetchError as e:
+                if e.kind != "out_of_time":
+                    raise
+        if resp2 is None:
+            warnings.append(SECOND_PAGE_SKIPPED)
+        else:
+            d2 = parse_feed(resp2.content)
+            items += parse_entries(source, d2, ctx.now, problems)
+            if full_and_recent(d2):
+                warnings.append("both pages full and recent; older papers may have been missed")
     return SourceResult(items=items, http_status=resp.status, warnings=warnings + entry_warnings(problems))
 
 
@@ -73,8 +87,8 @@ def parse_entries(source: Source, d: Any, now: datetime, problems: list[str] | N
             if not aid:
                 candidate = e.get("link", "")
                 aid = arxiv_id_from_url(candidate)
-        except ValueError as err:
-            skip_entry(problems, candidate, err)  # the link that failed, not always the entry's id
+        except ValueError:
+            skip_entry(problems, candidate)  # the link that failed, not always the entry's id
             continue
         if not aid:
             continue
