@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:b8cbc998fdfed690",
+   "social",
+   "#rocq on Mathstodon",
+   "My merge request to add support for the #Rocq (former #coq) language to #KDE's Syntax Highlighting Engine was accepted (…",
+   "https://lipn.info/@clementaubert/117759363707082145",
+   "2026-12-10T01:14:50Z",
+   "A Mastodon post announces that a merge request adding Rocq (formerly Coq) syntax highlighting to KDE's Syntax Highlighting Engine was accepted.",
+   "@clementaubert@lipn.info",
+   "mathstodon-rocq",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/648671813",
    "lean",
    "Lean Zulip announcements",
@@ -120,6 +132,18 @@
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
    "u:7067545f9f7cf5df"
+  ],
+  [
+   "u:3975bc84902d87d4",
+   "blog",
+   "Hacker News",
+   "New Internet Protocols Should Come with a Formal Model",
+   "https://www.peterkrantz.com/2026/internet-protocols-formal-verification",
+   "2026-12-09T05:29:01Z",
+   "Peter Krantz argues that new internet protocols should be published with a formal model, linking to a post on formal verification of protocols.",
+   "pkz",
+   "hackernews",
+   ""
   ],
   [
    "arxiv:2612.13498",

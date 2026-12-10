@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:b8cbc998fdfed690",
+   "type": "social",
+   "source": "#rocq on Mathstodon",
+   "source_id": "mathstodon-rocq",
+   "title": "My merge request to add support for the #Rocq (former #coq) language to #KDE's Syntax Highlighting Engine was accepted (…",
+   "url": "https://lipn.info/@clementaubert/117759363707082145",
+   "authors": [
+    "@clementaubert@lipn.info"
+   ],
+   "published": "2026-12-10T01:14:50Z",
+   "fetched": "2026-12-10T02:31:28Z",
+   "source_text": "My merge request to add support for the #Rocq (former #coq) language to #KDE's Syntax Highlighting Engine was accepted ( https://invent.kde.org/frameworks/syntax-highlighting/-/merge_requests/857 )! It's kind of a big deal to me because it's my first request to such a large project, I use the…",
+   "summary": "A Mastodon post announces that a merge request adding Rocq (formerly Coq) syntax highlighting to KDE's Syntax Highlighting Engine was accepted.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/648671813",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -37,8 +55,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 209,
-    "hn_comments": 194
+    "hn_points": 213,
+    "hn_comments": 196
    },
    "same_as": "u:9e5d683e023b351b"
   },
@@ -181,6 +199,28 @@
    "same_as": "u:47439e2a8453be29"
   },
   {
+   "id": "u:3975bc84902d87d4",
+   "type": "blog",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "New Internet Protocols Should Come with a Formal Model",
+   "url": "https://www.peterkrantz.com/2026/internet-protocols-formal-verification",
+   "authors": [
+    "pkz"
+   ],
+   "published": "2026-12-09T05:29:01Z",
+   "fetched": "2026-12-10T02:31:28Z",
+   "source_text": "Link: https://www.peterkrantz.com/2026/internet-protocols-formal-verification/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50818794",
+   "summary": "Peter Krantz argues that new internet protocols should be published with a formal model, linking to a post on formal verification of protocols.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.13498",
    "type": "paper",
    "source": "arXiv cs.PL",
@@ -215,8 +255,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 748,
-    "hn_comments": 206
+    "hn_points": 751,
+    "hn_comments": 207
    },
    "same_as": null,
    "also_from": [
@@ -258,8 +298,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 493,
-    "hn_comments": 195
+    "hn_points": 495,
+    "hn_comments": 198
    },
    "same_as": null
   },
@@ -357,7 +397,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 227,
-    "hn_comments": 222
+    "hn_comments": 224
    },
    "same_as": null
   },

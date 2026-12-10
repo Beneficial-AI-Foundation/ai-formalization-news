@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-10T00:46:43Z</updated>
+ <updated>2026-12-10T02:31:28Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://lipn.info/@clementaubert/117759363707082145</id>
+  <title>My merge request to add support for the #Rocq (former #coq) language to #KDE's Syntax Highlighting Engine was accepted (…</title>
+  <link href="https://lipn.info/@clementaubert/117759363707082145" rel="alternate" />
+  <published>2026-12-10T01:14:50Z</published>
+  <updated>2026-12-10T01:14:50Z</updated>
+  <author>
+   <name>@clementaubert@lipn.info</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post announces that a merge request adding Rocq (formerly Coq) syntax highlighting to KDE's Syntax Highlighting Engine was accepted. (#rocq on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Pure-core.20Lean.204.20.28zero.20Mathlib.29.20verified.20MCP.20.26.20DB.20suite/near/648671813</id>
   <title>Pure-core Lean 4 (zero Mathlib) verified MCP &amp; DB suite</title>
@@ -116,6 +128,18 @@ Related items:
 
 Related items:
 - Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117755317781152149</content>
+ </entry>
+ <entry>
+  <id>https://www.peterkrantz.com/2026/internet-protocols-formal-verification</id>
+  <title>New Internet Protocols Should Come with a Formal Model</title>
+  <link href="https://www.peterkrantz.com/2026/internet-protocols-formal-verification" rel="alternate" />
+  <published>2026-12-09T05:29:01Z</published>
+  <updated>2026-12-09T05:29:01Z</updated>
+  <author>
+   <name>pkz</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Peter Krantz argues that new internet protocols should be published with a formal model, linking to a post on formal verification of protocols. (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.13498</id>
@@ -696,29 +720,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Measures how often arXiv engineering preprints report Lean proofs over time, finding the share rising from zero to 1.28% by November 2026. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/NewmanParity</id>
-  <title>AxiomMath/NewmanParity</title>
-  <link href="https://github.com/AxiomMath/NewmanParity" rel="alternate" />
-  <published>2026-12-05T19:32:31Z</published>
-  <updated>2026-12-05T19:32:31Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A new Lean repository named AxiomMath/NewmanParity was created on GitHub on 05 Dec 2026. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://bolesblogs.com/2026/12/05/the-machine-crossed-the-critical-line</id>
-  <title>The Machine Crossed the Critical Line The imitation defense failed on November 20. Levent Alpöge released a proof of the Riemann…</title>
-  <link href="https://bolesblogs.com/2026/12/05/the-machine-crossed-the-critical-line" rel="alternate" />
-  <published>2026-12-05T16:05:19Z</published>
-  <updated>2026-12-05T16:05:19Z</updated>
-  <author>
-   <name>#formalverification on Mathstodon</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post claims Levent Alpöge released a Riemann Hypothesis proof developed with Claude and formalized in Lean, with about 17 million lines of code. (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>
