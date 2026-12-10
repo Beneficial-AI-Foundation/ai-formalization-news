@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/648917628",
+   "lean",
+   "Lean Zulip announcements",
+   "Modernizing mathlib's cache (action required!)",
+   "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Modernizing.20mathlib.27s.20cache.20.28action.20required.21.29/near/648917628",
+   "2026-12-10T14:46:07Z",
+   "Lean community announcement on modernizing the mathlib cache, asking projects to migrate using an environment variable setting.",
+   "Marcelo Lynch",
+   "lean-zulip",
+   "u:bb48e4735ae95e88"
+  ],
+  [
    "u:ffa2b1f85ce15f81",
    "social",
    "#leanprover on Mathstodon",
@@ -71,6 +83,18 @@
    "A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:7a80a241f5a89ad8",
+   "event",
+   "Rocq Discourse",
+   "Dec 14, 10:30: Proof Assistant Seminar at ENS de Lyon (Amphi L)",
+   "https://discourse.rocq-prover.org/t/dec-14-10-proof-assistant-seminar-at-ens-de-lyon-amphi-l/3309",
+   "2026-12-10T10:20:45Z",
+   "Dec 14 hybrid seminar at ENS de Lyon on proof assistants, with a talk on functional correctness of an optimized modular inversion algorithm.",
+   "CohenCyril",
+   "rocq-discourse",
    ""
   ],
   [
@@ -227,7 +251,7 @@
    "Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated.",
    "Marcelo Lynch (Mathlib Initiative)",
    "lean-blog",
-   ""
+   "u:bb48e4735ae95e88"
   ],
   [
    "arxiv:2612.14757",

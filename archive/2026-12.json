@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/648917628",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Modernizing mathlib's cache (action required!)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Modernizing.20mathlib.27s.20cache.20.28action.20required.21.29/near/648917628",
+   "authors": [
+    "Marcelo Lynch"
+   ],
+   "published": "2026-12-10T14:46:07Z",
+   "fetched": "2026-12-10T15:23:21Z",
+   "source_text": "I posted on the Lean community blog: [Modernizing the mathlib cache infrastructure (we need your help!)](https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure/) Over the past months we have been working on modernizing the mathlib cache to improve performance and reduce community infrastructure costs. However, we have found that many new projects still require older versions of mathlib (that still reference the old infrastructure), but can be migrated with some simple manual settings (an environment variable). The post goes into some more detail, but…",
+   "summary": "Lean community announcement on modernizing the mathlib cache, asking projects to migrate using an environment variable setting.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:bb48e4735ae95e88"
+  },
+  {
    "id": "u:ffa2b1f85ce15f81",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -88,6 +106,24 @@
    "fetched": "2026-12-10T11:25:07Z",
    "source_text": "Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence. ~ Rosidah et al. https://ejournal.abcollab.id/index.php/VOICE/article/view/1740/1041 #ITP #ATP #Teaching #Logic #Math",
    "summary": "A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:7a80a241f5a89ad8",
+   "type": "event",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Dec 14, 10:30: Proof Assistant Seminar at ENS de Lyon (Amphi L)",
+   "url": "https://discourse.rocq-prover.org/t/dec-14-10-proof-assistant-seminar-at-ens-de-lyon-amphi-l/3309",
+   "authors": [
+    "CohenCyril"
+   ],
+   "published": "2026-12-10T10:20:45Z",
+   "fetched": "2026-12-10T15:23:21Z",
+   "source_text": "Dear all, It is our pleasure to announce the second session of the second year of our working group dedicated to proof assistants and their use at ENS de Lyon, this Monday. The working group will be hybrid, see the locations at the bottom of the mail. This session will be shorter than usual, since because of the short notice we scheduled only one talk this month. Dec 14, 2026, 10:30-11:30 Tomás Vallejos Title: Functional correctness of an optimized modular inversion algorithm. Joint work with Assia Mahboubi, Guillaume Melquiond, Pierre-Yves Strub. Abstract: In this talk I describe the first…",
+   "summary": "Dec 14 hybrid seminar at ENS de Lyon on proof assistants, with a talk on functional correctness of an optimized modular inversion algorithm.",
    "score": 3,
    "relevant": true,
    "same_as": null
@@ -284,8 +320,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 232,
-    "hn_comments": 199
+    "hn_points": 233,
+    "hn_comments": 200
    },
    "same_as": "u:9e5d683e023b351b"
   },
@@ -575,8 +611,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 766,
-    "hn_comments": 215
+    "hn_points": 767,
+    "hn_comments": 216
    },
    "same_as": null,
    "also_from": [

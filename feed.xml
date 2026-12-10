@@ -3,12 +3,28 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-10T12:33:16Z</updated>
+ <updated>2026-12-10T15:23:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure</id>
+  <title>Modernizing the mathlib cache infrastructure (we need your help!)</title>
+  <link href="https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure" rel="alternate" />
+  <published>2026-12-09T12:00:00Z</published>
+  <updated>2026-12-10T15:23:21Z</updated>
+  <author>
+   <name>Marcelo Lynch (Mathlib Initiative)</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated. (Lean community blog, and 1 related item)</summary>
+  <content type="text">Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated. (Lean community blog)
+
+Related items:
+- Modernizing mathlib's cache (action required!) (Lean Zulip announcements): https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Modernizing.20mathlib.27s.20cache.20.28action.20required.21.29/near/648917628</content>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117761868422646876</id>
   <title>Lean for machine learning researchers (Video). ~ Sean Welleck. https://youtu.be/kV598ytepMI #LeanProver #LeanLang #AI</title>
@@ -68,6 +84,18 @@
   </author>
   <category term="social" />
   <summary type="text">A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://discourse.rocq-prover.org/t/dec-14-10-proof-assistant-seminar-at-ens-de-lyon-amphi-l/3309</id>
+  <title>Dec 14, 10:30: Proof Assistant Seminar at ENS de Lyon (Amphi L)</title>
+  <link href="https://discourse.rocq-prover.org/t/dec-14-10-proof-assistant-seminar-at-ens-de-lyon-amphi-l/3309" rel="alternate" />
+  <published>2026-12-10T10:20:45Z</published>
+  <updated>2026-12-10T10:20:45Z</updated>
+  <author>
+   <name>CohenCyril</name>
+  </author>
+  <category term="event" />
+  <summary type="text">Dec 14 hybrid seminar at ENS de Lyon on proof assistants, with a talk on functional correctness of an optimized modular inversion algorithm. (Rocq Discourse)</summary>
  </entry>
  <entry>
   <id>https://fosstodon.org/@vpavlyshyn/117761196212461579</id>
@@ -226,18 +254,6 @@ Related items:
 
 Related items:
 - Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal &amp; https://anneal.rs/). On… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117756521733491739</content>
- </entry>
- <entry>
-  <id>https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure</id>
-  <title>Modernizing the mathlib cache infrastructure (we need your help!)</title>
-  <link href="https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure" rel="alternate" />
-  <published>2026-12-09T12:00:00Z</published>
-  <updated>2026-12-09T12:00:00Z</updated>
-  <author>
-   <name>Marcelo Lynch (Mathlib Initiative)</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated. (Lean community blog)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.14757</id>
@@ -665,17 +681,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Survey of AI-assisted cryptographic asset discovery, migration and verification for moving applications to post-quantum cryptography. (arXiv cs.CR)</summary>
- </entry>
- <entry>
-  <id>https://www.int08h.com/post/p-256-obituary</id>
-  <title>P-256, Workhorse Elliptic Curve, Dies at 29</title>
-  <link href="https://www.int08h.com/post/p-256-obituary" rel="alternate" />
-  <published>2026-12-07T13:02:00Z</published>
-  <updated>2026-12-07T13:02:00Z</updated>
-  <author>
-   <name>int08h</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked. (Hacker News (200+ points))</summary>
  </entry>
 </feed>
