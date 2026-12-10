@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:f8c50c096605a627",
+   "news",
+   "Hacker News",
+   "AI can now do your taxes with readable Lean proofs",
+   "https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs",
+   "2026-12-10T19:57:01Z",
+   "A blog post from Pramaana Labs says AI can prepare tax returns with readable Lean proofs, discussed on Hacker News with few comments.",
+   "porridgeraisin",
+   "hackernews",
+   ""
+  ],
+  [
+   "u:e992028b4542dd7e",
+   "lean",
+   "Rocq Discourse",
+   "Vintage Rocq : prooftext and cyp",
+   "https://discourse.rocq-prover.org/t/vintage-rocq-prooftext-and-cyp/3311",
+   "2026-12-10T17:19:32Z",
+   "Two older Coq projects, prooftext for generating text from proofs and Cyp for adding structure to proofs, have been ported to Rocq with live browser demos.",
+   "lthery",
+   "rocq-discourse",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/648917628",
    "lean",
    "Lean Zulip announcements",
@@ -167,6 +191,18 @@
    "Announces a suite of MCP and database repositories built in pure core Lean 4 with Lean proofs and parity binaries, including PostgreSQL governance guard…",
    "Goutham Reddy Aenugu",
    "lean-zulip",
+   ""
+  ],
+  [
+   "u:6cd5c664d0de3d7c",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "facebookresearch/ProvenChance: ProvenChance is a Lean 4 library for randomized algorithms. It proves what those algorithms are supposed to do and it ties those proofs to the code that actually runs. You write an algorithm as a Lean and use the library to prove which probability distribution it produces, how large its numerical error can be, and which statistical guarantees hold.",
+   "https://github.com/facebookresearch/ProvenChance",
+   "2026-12-09T21:00:24Z",
+   "ProvenChance is a Lean 4 library for proving properties of randomized algorithms, including output distributions, numerical error and statistical guarantees…",
+   "facebookresearch",
+   "lab-lean-repos",
    ""
   ],
   [

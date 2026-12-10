@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-10T15:23:21Z</updated>
+ <updated>2026-12-10T21:23:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs</id>
+  <title>AI can now do your taxes with readable Lean proofs</title>
+  <link href="https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs" rel="alternate" />
+  <published>2026-12-10T19:57:01Z</published>
+  <updated>2026-12-10T19:57:01Z</updated>
+  <author>
+   <name>porridgeraisin</name>
+  </author>
+  <category term="news" />
+  <summary type="text">A blog post from Pramaana Labs says AI can prepare tax returns with readable Lean proofs, discussed on Hacker News with few comments. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://discourse.rocq-prover.org/t/vintage-rocq-prooftext-and-cyp/3311</id>
+  <title>Vintage Rocq : prooftext and cyp</title>
+  <link href="https://discourse.rocq-prover.org/t/vintage-rocq-prooftext-and-cyp/3311" rel="alternate" />
+  <published>2026-12-10T17:19:32Z</published>
+  <updated>2026-12-10T17:19:32Z</updated>
+  <author>
+   <name>lthery</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Two older Coq projects, prooftext for generating text from proofs and Cyp for adding structure to proofs, have been ported to Rocq with live browser demos. (Rocq Discourse)</summary>
+ </entry>
  <entry>
   <id>https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure</id>
   <title>Modernizing the mathlib cache infrastructure (we need your help!)</title>
@@ -168,6 +192,18 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Announces a suite of MCP and database repositories built in pure core Lean 4 with Lean proofs and parity binaries, including PostgreSQL governance guard… (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/facebookresearch/ProvenChance</id>
+  <title>facebookresearch/ProvenChance: ProvenChance is a Lean 4 library for randomized algorithms. It proves what those algorithms are supposed to do and it ties those proofs to the code that actually runs. You write an algorithm as a Lean and use the library to prove which probability distribution it produces, how large its numerical error can be, and which statistical guarantees hold.</title>
+  <link href="https://github.com/facebookresearch/ProvenChance" rel="alternate" />
+  <published>2026-12-09T21:00:24Z</published>
+  <updated>2026-12-09T21:00:24Z</updated>
+  <author>
+   <name>facebookresearch</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">ProvenChance is a Lean 4 library for proving properties of randomized algorithms, including output distributions, numerical error and statistical guarantees… (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.15368</id>
@@ -630,56 +666,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.11972</id>
-  <title>Beyond Reduction: Formalizing Undecidability Via Effective Inseparability</title>
-  <link href="https://arxiv.org/abs/2612.11972" rel="alternate" />
-  <published>2026-12-07T19:26:26Z</published>
-  <updated>2026-12-07T19:26:26Z</updated>
-  <author>
-   <name>Arthur Azevedo de Amorim</name>
-  </author>
-  <author>
-   <name>Jeremy Stratton-Smith</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Formalizes effective inseparability in two Rocq computability libraries, including Myhill and Smullyan results on Sigma-0-1-complete sets. (arXiv cs.CL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.13303</id>
-  <title>Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis</title>
-  <link href="https://arxiv.org/abs/2612.13303" rel="alternate" />
-  <published>2026-12-07T19:00:00Z</published>
-  <updated>2026-12-07T19:00:00Z</updated>
-  <author>
-   <name>Zhou Ziheng</name>
-  </author>
-  <author>
-   <name>Demetri Terzopoulos</name>
-  </author>
-  <author>
-   <name>Ying Nian Wu</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes a rate-distortion framework for compressing a 71k-line Lean proof of the Riemann Hypothesis into concise human-readable mathematical language. (Hugging Face Daily Papers)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.11211</id>
-  <title>Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance</title>
-  <link href="https://arxiv.org/abs/2612.11211" rel="alternate" />
-  <published>2026-12-07T14:43:28Z</published>
-  <updated>2026-12-07T14:43:28Z</updated>
-  <author>
-   <name>Vishnu Narayanan Anilkumar</name>
-  </author>
-  <author>
-   <name>Abhijith Babu</name>
-  </author>
-  <author>
-   <name>Nandana Thilak</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Survey of AI-assisted cryptographic asset discovery, migration and verification for moving applications to post-quantum cryptography. (arXiv cs.CR)</summary>
  </entry>
 </feed>

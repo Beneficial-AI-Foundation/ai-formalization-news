@@ -3,6 +3,46 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:f8c50c096605a627",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "AI can now do your taxes with readable Lean proofs",
+   "url": "https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs",
+   "authors": [
+    "porridgeraisin"
+   ],
+   "published": "2026-12-10T19:57:01Z",
+   "fetched": "2026-12-10T21:23:21Z",
+   "source_text": "Link: https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs. Discussed on Hacker News: 5 points, 1 comments. https://news.ycombinator.com/item?id=50843453",
+   "summary": "A blog post from Pramaana Labs says AI can prepare tax returns with readable Lean proofs, discussed on Hacker News with few comments.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "same_as": null
+  },
+  {
+   "id": "u:e992028b4542dd7e",
+   "type": "lean",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Vintage Rocq : prooftext and cyp",
+   "url": "https://discourse.rocq-prover.org/t/vintage-rocq-prooftext-and-cyp/3311",
+   "authors": [
+    "lthery"
+   ],
+   "published": "2026-12-10T17:19:32Z",
+   "fetched": "2026-12-10T21:23:21Z",
+   "source_text": "We are happy to announce two old Coq contributions revitalized for Rocq in GitHub - thery/rocq-text: Generating text for Rocq · GitHub Prooftext corresponds to generating text from proof : Y. Coscoy, G. Kahn, L. Théry, “Extracting Text from Proofs”, TLCA 1995 (LNCS 902). and Cyp to adding proof structure to text: L. Théry “Colouring proofs: a lightweight approach to adding formal structure to proofs”, UITP 2003 There are live demos: for prooftext rocq-web: the Rocq prover in the browser and for cyp rocq-web: the Rocq prover in the browser 1 post - 1 participant Read full topic",
+   "summary": "Two older Coq projects, prooftext for generating text from proofs and Cyp for adding structure to proofs, have been ported to Rocq with live browser demos.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/648917628",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -262,6 +302,24 @@
    "same_as": null
   },
   {
+   "id": "u:6cd5c664d0de3d7c",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "facebookresearch/ProvenChance: ProvenChance is a Lean 4 library for randomized algorithms. It proves what those algorithms are supposed to do and it ties those proofs to the code that actually runs. You write an algorithm as a Lean and use the library to prove which probability distribution it produces, how large its numerical error can be, and which statistical guarantees hold.",
+   "url": "https://github.com/facebookresearch/ProvenChance",
+   "authors": [
+    "facebookresearch"
+   ],
+   "published": "2026-12-09T21:00:24Z",
+   "fetched": "2026-12-10T21:23:21Z",
+   "source_text": "ProvenChance is a Lean 4 library for randomized algorithms. It proves what those algorithms are supposed to do and it ties those proofs to the code that actually runs. You write an algorithm as a Lean and use the library to prove which probability distribution it produces, how large its numerical error can be, and which statistical guarantees hold. (GitHub repository, created 09 Dec 2026).",
+   "summary": "ProvenChance is a Lean 4 library for proving properties of randomized algorithms, including output distributions, numerical error and statistical guarantees…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.15368",
    "type": "paper",
    "source": "arXiv cs.CL",
@@ -320,7 +378,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 233,
+    "hn_points": 234,
     "hn_comments": 204
    },
    "same_as": "u:9e5d683e023b351b"
@@ -612,7 +670,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 769,
-    "hn_comments": 218
+    "hn_comments": 219
    },
    "same_as": null,
    "also_from": [
