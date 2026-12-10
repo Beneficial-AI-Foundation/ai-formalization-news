@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-09T22:22:46Z</updated>
+ <updated>2026-12-10T00:46:43Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -20,6 +20,22 @@
   </author>
   <category term="lean" />
   <summary type="text">Announces a suite of MCP and database repositories built in pure core Lean 4 with Lean proofs and parity binaries, including PostgreSQL governance guard… (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://claude.com/changelog/cyber-safeguards-cryptanalysis</id>
+  <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
+  <link href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" rel="alternate" />
+  <published>2026-12-08T17:19:39Z</published>
+  <updated>2026-12-10T00:46:43Z</updated>
+  <author>
+   <name>meetpateltech</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points. (Hacker News (200+ points), and 1 related item)</summary>
+  <content type="text">Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points. (Hacker News (200+ points))
+
+Related items:
+- Anthropic tries to block Claude from being used to crack security systems (Hacker News (200+ points)): https://www.bbc.com/news/articles/cmg46px4gee7o</content>
  </entry>
  <entry>
   <id>https://discourse.rocq-prover.org/t/escaping-the-error-monad-of-compcert-using-an-anonymous-function-or-something-else/3306</id>
@@ -160,18 +176,6 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist. (OpenAI news)</summary>
- </entry>
- <entry>
-  <id>https://claude.com/changelog/cyber-safeguards-cryptanalysis</id>
-  <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
-  <link href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" rel="alternate" />
-  <published>2026-12-08T17:19:39Z</published>
-  <updated>2026-12-08T17:19:39Z</updated>
-  <author>
-   <name>meetpateltech</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.13519</id>

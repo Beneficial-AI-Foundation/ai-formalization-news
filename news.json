@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T22:22:46Z",
+ "updated": "2026-12-10T00:46:43Z",
  "items": [
   {
    "id": "zulip:leanprover.zulipchat.com/648671813",
@@ -20,6 +20,30 @@
    "relevant": true,
    "same_as": null,
    "rank": 20807.995293
+  },
+  {
+   "id": "u:7f8934d3c92924ee",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Anthropic tries to block Claude from being used to crack security systems",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "authors": [
+    "geox"
+   ],
+   "published": "2026-12-09T17:06:21Z",
+   "fetched": "2026-12-10T00:46:43Z",
+   "source_text": "Link: https://www.bbc.com/news/articles/cmg46px4gee7o. Discussed on Hacker News: 209 points, 194 comments. https://news.ycombinator.com/item?id=50825328",
+   "summary": "Anthropic is reportedly trying to stop Claude from being used to crack security systems, a story with a possible AI security angle but thin detail in the item.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 209,
+    "hn_comments": 194
+   },
+   "same_as": "u:9e5d683e023b351b",
+   "group": "u:9e5d683e023b351b",
+   "rank": 20810.911454
   },
   {
    "id": "u:121d89a00e87c0ff",
@@ -205,7 +229,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 739,
+    "hn_points": 748,
     "hn_comments": 206
    },
    "same_as": null,
@@ -251,8 +275,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 491,
-    "hn_comments": 193
+    "hn_points": 493,
+    "hn_comments": 195
    },
    "same_as": null,
    "rank": 20805.085094
@@ -314,9 +338,10 @@
    "relevant": true,
    "engagement": {
     "hn_points": 227,
-    "hn_comments": 221
+    "hn_comments": 222
    },
    "same_as": null,
+   "group": "u:9e5d683e023b351b",
    "rank": 20810.911454
   },
   {

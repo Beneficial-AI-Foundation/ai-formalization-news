@@ -26,6 +26,18 @@
    ""
   ],
   [
+   "u:7f8934d3c92924ee",
+   "news",
+   "Hacker News (200+ points)",
+   "Anthropic tries to block Claude from being used to crack security systems",
+   "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "2026-12-09T17:06:21Z",
+   "Anthropic is reportedly trying to stop Claude from being used to crack security systems, a story with a possible AI security angle but thin detail in the item.",
+   "geox",
+   "hackernews-top",
+   "u:9e5d683e023b351b"
+  ],
+  [
    "u:121d89a00e87c0ff",
    "lean",
    "Rocq Discourse",
@@ -191,7 +203,7 @@
    "Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points.",
    "meetpateltech",
    "hackernews-top",
-   ""
+   "u:9e5d683e023b351b"
   ],
   [
    "arxiv:2612.13519",
