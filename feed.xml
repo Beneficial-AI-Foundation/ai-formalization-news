@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-10T03:29:26Z</updated>
+ <updated>2026-12-10T06:37:13Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -34,6 +34,30 @@
   <summary type="text">Announces a suite of MCP and database repositories built in pure core Lean 4 with Lean proofs and parity binaries, including PostgreSQL governance guard… (Lean Zulip announcements)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.15368</id>
+  <title>HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs</title>
+  <link href="https://arxiv.org/abs/2612.15368" rel="alternate" />
+  <published>2026-12-09T17:46:31Z</published>
+  <updated>2026-12-09T17:46:31Z</updated>
+  <author>
+   <name>Lin Yao</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">HyperLean builds a multi-corpus Lean 4 proof hypergraph and dataset from research-level formalizations for training neural theorem provers. (arXiv cs.CL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.15324</id>
+  <title>LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4</title>
+  <link href="https://arxiv.org/abs/2612.15324" rel="alternate" />
+  <published>2026-12-09T17:14:21Z</published>
+  <updated>2026-12-09T17:14:21Z</updated>
+  <author>
+   <name>Nelson Higuera Ruiz</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">LeanASP formalises stable-model semantics of Answer Set Programming in Lean 4 with no sorry, proving agreement across several semantics and a splitting theorem. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
   <id>https://claude.com/changelog/cyber-safeguards-cryptanalysis</id>
   <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
   <link href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" rel="alternate" />
@@ -48,6 +72,24 @@
 
 Related items:
 - Anthropic tries to block Claude from being used to crack security systems (Hacker News (200+ points)): https://www.bbc.com/news/articles/cmg46px4gee7o</content>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.15219</id>
+  <title>Diffo: Differential Auditing of Formalizations of Code</title>
+  <link href="https://arxiv.org/abs/2612.15219" rel="alternate" />
+  <published>2026-12-09T16:06:50Z</published>
+  <updated>2026-12-09T16:06:50Z</updated>
+  <author>
+   <name>Yifeng He</name>
+  </author>
+  <author>
+   <name>Yinzhe Zhao</name>
+  </author>
+  <author>
+   <name>Hao Chen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Diffo audits whether Lean theorems about a model transfer to the original program, addressing the gap between verified models and correct code. (arXiv cs.SE)</summary>
  </entry>
  <entry>
   <id>https://discourse.rocq-prover.org/t/escaping-the-error-monad-of-compcert-using-an-anonymous-function-or-something-else/3306</id>
@@ -88,6 +130,30 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated. (Lean community blog)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.14757</id>
+  <title>Ghost: A Formal DSL for Secondary School Geometric Proof</title>
+  <link href="https://arxiv.org/abs/2612.14757" rel="alternate" />
+  <published>2026-12-09T10:45:34Z</published>
+  <updated>2026-12-09T10:45:34Z</updated>
+  <author>
+   <name>Hwei-Shin Harriman</name>
+  </author>
+  <author>
+   <name>Quyen Tran</name>
+  </author>
+  <author>
+   <name>Sam Estep</name>
+  </author>
+  <author>
+   <name>Sally Lee</name>
+  </author>
+  <author>
+   <name>Dominik Moritz</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Ghost is a formal DSL and web system that represents, verifies and renders secondary school geometric proofs. (arXiv cs.PL)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135</id>
@@ -142,6 +208,27 @@ Related items:
 - Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117755317781152149</content>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.14408</id>
+  <title>Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild</title>
+  <link href="https://arxiv.org/abs/2612.14408" rel="alternate" />
+  <published>2026-12-09T06:08:05Z</published>
+  <updated>2026-12-09T06:08:05Z</updated>
+  <author>
+   <name>Hantao Lou</name>
+  </author>
+  <author>
+   <name>Zhe Ye</name>
+  </author>
+  <author>
+   <name>Hao Wang</name>
+  </author>
+  <author>
+   <name>Dawn Song</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes counterexample-based faithfulness, a reference-free metric for checking formal repository translations between Coq, Isabelle and Lean. (arXiv cs.LG)</summary>
+ </entry>
+ <entry>
   <id>https://www.peterkrantz.com/2026/internet-protocols-formal-verification</id>
   <title>New Internet Protocols Should Come with a Formal Model</title>
   <link href="https://www.peterkrantz.com/2026/internet-protocols-formal-verification" rel="alternate" />
@@ -166,6 +253,42 @@ Related items:
   <summary type="text">LiquidWasm compiles refinement contracts into WebAssembly component monitors at interface boundaries, with Lean proofs covering predicate lowering. (arXiv cs.PL)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.14168</id>
+  <title>LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels</title>
+  <link href="https://arxiv.org/abs/2612.14168" rel="alternate" />
+  <published>2026-12-09T01:52:53Z</published>
+  <updated>2026-12-09T01:52:53Z</updated>
+  <author>
+   <name>Tianle Liu</name>
+  </author>
+  <author>
+   <name>Zeyu Wang</name>
+  </author>
+  <author>
+   <name>Sihan Liu</name>
+  </author>
+  <author>
+   <name>Yiheng Duan</name>
+  </author>
+  <author>
+   <name>Chuan He</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">LePallas is a Lean 4 framework that formally verifies TPU Pallas kernels against tiling, DMA synchronization and JAX reference defects. (arXiv cs.LG)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.14040</id>
+  <title>Verified Automation of Input/Output Logics with Constraints and Norm Preferences</title>
+  <link href="https://arxiv.org/abs/2612.14040" rel="alternate" />
+  <published>2026-12-08T22:14:24Z</published>
+  <updated>2026-12-08T22:14:24Z</updated>
+  <author>
+   <name>Alexander Steen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">An Isabelle/HOL formalization of four propositional Input/Output logic operators with a verified executable procedure and exposed flaws in prior proofs. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@gotrevor/117752460232230761</id>
   <title>Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm…</title>
   <link href="https://mathstodon.xyz/@gotrevor/117752460232230761" rel="alternate" />
@@ -188,6 +311,18 @@ Related items:
   </author>
   <category term="blog" />
   <summary type="text">Essay by Paul Grubbs arguing that restricting LLM use for cryptography research is harmful, discussed on Hacker News with 211 points. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.13897</id>
+  <title>Satisfiability of Word Equations with Length Constraints Is Undecidable</title>
+  <link href="https://arxiv.org/abs/2612.13897" rel="alternate" />
+  <published>2026-12-08T19:23:15Z</published>
+  <updated>2026-12-08T19:23:15Z</updated>
+  <author>
+   <name>Sankalp Gambhir</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proves that satisfiability of word equations with length constraints is undecidable over the binary alphabet, with a mechanized check of the reduction. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.13640</id>
@@ -373,6 +508,21 @@ Related items:
   <summary type="text">Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.11972</id>
+  <title>Beyond Reduction: Formalizing Undecidability Via Effective Inseparability</title>
+  <link href="https://arxiv.org/abs/2612.11972" rel="alternate" />
+  <published>2026-12-07T19:26:26Z</published>
+  <updated>2026-12-07T19:26:26Z</updated>
+  <author>
+   <name>Arthur Azevedo de Amorim</name>
+  </author>
+  <author>
+   <name>Jeremy Stratton-Smith</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Formalizes effective inseparability in two Rocq computability libraries, including Myhill and Smullyan results on Sigma-0-1-complete sets. (arXiv cs.CL)</summary>
+ </entry>
+ <entry>
   <id>https://arxiv.org/abs/2612.13303</id>
   <title>Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis</title>
   <link href="https://arxiv.org/abs/2612.13303" rel="alternate" />
@@ -546,176 +696,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.10679</id>
-  <title>Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure</title>
-  <link href="https://arxiv.org/abs/2612.10679" rel="alternate" />
-  <published>2026-12-07T09:25:31Z</published>
-  <updated>2026-12-07T09:25:31Z</updated>
-  <author>
-   <name>Zhening Li</name>
-  </author>
-  <author>
-   <name>Renfei Dang</name>
-  </author>
-  <author>
-   <name>Shujian Huang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes VERST, which uses a symbolic solver's formal verification to give process supervision signals for LLM logical reasoning training. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117744101621972039</id>
-  <title>Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744101621972039" rel="alternate" />
-  <published>2026-12-07T08:33:30Z</published>
-  <updated>2026-12-07T09:25:46Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics. (#leanprover on Mathstodon, and 1 related item)</summary>
-  <content type="text">A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics. (#leanprover on Mathstodon)
-
-Related items:
-- Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353</content>
- </entry>
- <entry>
-  <id>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</id>
-  <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
-  <link href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html" rel="alternate" />
-  <published>2026-12-07T07:08:03Z</published>
-  <updated>2026-12-07T07:08:03Z</updated>
-  <author>
-   <name>fbrusch</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">Vitalik Buterin's blog post looks at AI-assisted mathematics through the sub-n-log-n multiplication algorithm, with a Hacker News discussion linked. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://www.math.ias.edu/~bhatt/resolutions/index.html</id>
-  <title>Anonymous Lean proof of resolution of singularities</title>
-  <link href="https://www.math.ias.edu/~bhatt/resolutions/index.html" rel="alternate" />
-  <published>2026-12-07T01:58:58Z</published>
-  <updated>2026-12-07T02:26:41Z</updated>
-  <author>
-   <name>fireflysentinel</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News. (Hacker News, and 2 related items)</summary>
-  <content type="text">Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News. (Hacker News)
-
-Related items:
-- Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117742649975801435
-- Resolution of Singularities (Lean Zulip announcements): https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Resolution.20of.20Singularities/near/647558040</content>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Order-18.20tournament.20with.20disjoint.20tournament.20sets/near/647576765</id>
-  <title>Order-18 tournament with disjoint tournament sets</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Order-18.20tournament.20with.20disjoint.20tournament.20sets/near/647576765" rel="alternate" />
-  <published>2026-12-07T01:15:41Z</published>
-  <updated>2026-12-07T01:15:41Z</updated>
-  <author>
-   <name>0xAttrition</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Preprint reporting a Lean 4 formalization of an 18-vertex tournament with pairwise disjoint Copeland, Slater and Banks sets, using a kernel-checked dynamic… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-deepmind/formal-papers</id>
-  <title>google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4</title>
-  <link href="https://github.com/google-deepmind/formal-papers" rel="alternate" />
-  <published>2026-12-04T17:14:54Z</published>
-  <updated>2026-12-06T19:20:45Z</updated>
-  <author>
-   <name>google-deepmind</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026. (New Lean repositories of AI labs (GitHub), and 45 related items)</summary>
-  <content type="text">Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026. (New Lean repositories of AI labs (GitHub))
-
-Related items:
-- google-deepmind/formal-papers-2000 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2000
-- google-deepmind/formal-papers-2003 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2003
-- google-deepmind/formal-papers-2001 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2001
-- google-deepmind/formal-papers-1960s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1960s
-- google-deepmind/formal-papers-1990s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1990s
-- google-deepmind/formal-papers-1980s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1980s
-- google-deepmind/formal-papers-2002 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2002
-- google-deepmind/formal-papers-1940s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1940s
-- Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386
-- Formal Papers (Lean Zulip announcements): https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073
-- DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers (Hacker News): https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers
-- PaperLib: 24000 math/CS papers formalized by Google (Lean Zulip discussions): https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.2024000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949
-- google-deepmind/formal-papers-2024 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2024
-- google-deepmind/formal-papers-2026 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2026
-- google-deepmind/formal-papers-2014 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2014
-- google-deepmind/formal-papers-2013 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2013
-- google-deepmind/formal-papers-1500s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1500s
-- google-deepmind/formal-papers-2008 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2008
-- google-deepmind/formal-papers-1970s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1970s
-- google-deepmind/formal-papers-2017 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2017
-- google-deepmind/formal-papers-2009 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2009
-- google-deepmind/formal-papers-2010 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2010
-- google-deepmind/formal-papers-2023 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2023
-- google-deepmind/formal-papers-2015 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2015
-- google-deepmind/formal-papers-1920s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1920s
-- google-deepmind/formal-papers-2025 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2025
-- google-deepmind/formal-papers-2007 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2007
-- google-deepmind/formal-papers-1910s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1910s
-- google-deepmind/formal-papers-1930s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1930s
-- google-deepmind/formal-papers-2018 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2018
-- google-deepmind/formal-papers-2004 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2004
-- google-deepmind/formal-papers-2011 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2011
-- google-deepmind/formal-papers-2016 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2016
-- google-deepmind/formal-papers-1700s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1700s
-- google-deepmind/formal-papers-1600s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1600s
-- google-deepmind/formal-papers-2012 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2012
-- google-deepmind/formal-papers-2022 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2022
-- google-deepmind/formal-papers-1800s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1800s
-- google-deepmind/formal-papers-2005 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2005
-- google-deepmind/formal-papers-2021 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2021
-- google-deepmind/formal-papers-2019 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2019
-- google-deepmind/formal-papers-1900s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1900s
-- google-deepmind/formal-papers-1950s (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-1950s
-- google-deepmind/formal-papers-2020 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2020
-- google-deepmind/formal-papers-2006 (New Lean repositories of AI labs (GitHub)): https://github.com/google-deepmind/formal-papers-2006</content>
- </entry>
- <entry>
-  <id>https://hy.tencent.ai/research/hymath?langVersion=en</id>
-  <title>Tencent solves 65 unsolved math problems with open-weight models and traces</title>
-  <link href="https://hy.tencent.ai/research/hymath?langVersion=en" rel="alternate" />
-  <published>2026-12-06T16:04:41Z</published>
-  <updated>2026-12-06T16:04:41Z</updated>
-  <author>
-   <name>iamjs</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Harvey.20Freedman.20and.20ZFC/near/647498587</id>
-  <title>Harvey Freedman and ZFC</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Harvey.20Freedman.20and.20ZFC/near/647498587" rel="alternate" />
-  <published>2026-12-06T13:04:31Z</published>
-  <updated>2026-12-06T13:04:31Z</updated>
-  <author>
-   <name>Joachim Breitner</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919</id>
-  <title>Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919" rel="alternate" />
-  <published>2026-12-06T08:30:43Z</published>
-  <updated>2026-12-06T08:30:43Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
  </entry>
 </feed>

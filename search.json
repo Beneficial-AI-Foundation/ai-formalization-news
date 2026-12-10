@@ -38,6 +38,30 @@
    ""
   ],
   [
+   "arxiv:2612.15368",
+   "paper",
+   "arXiv cs.CL",
+   "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+   "https://arxiv.org/abs/2612.15368",
+   "2026-12-09T17:46:31Z",
+   "HyperLean builds a multi-corpus Lean 4 proof hypergraph and dataset from research-level formalizations for training neural theorem provers.",
+   "Lin Yao",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.15324",
+   "paper",
+   "arXiv cs.AI",
+   "LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4",
+   "https://arxiv.org/abs/2612.15324",
+   "2026-12-09T17:14:21Z",
+   "LeanASP formalises stable-model semantics of Answer Set Programming in Lean 4 with no sorry, proving agreement across several semantics and a splitting theorem.",
+   "Nelson Higuera Ruiz",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:7f8934d3c92924ee",
    "news",
    "Hacker News (200+ points)",
@@ -48,6 +72,18 @@
    "geox",
    "hackernews-top",
    "u:9e5d683e023b351b"
+  ],
+  [
+   "arxiv:2612.15219",
+   "paper",
+   "arXiv cs.SE",
+   "Diffo: Differential Auditing of Formalizations of Code",
+   "https://arxiv.org/abs/2612.15219",
+   "2026-12-09T16:06:50Z",
+   "Diffo audits whether Lean theorems about a model transfer to the original program, addressing the gap between verified models and correct code.",
+   "Yifeng He, Yinzhe Zhao, Hao Chen",
+   "arxiv-api",
+   ""
   ],
   [
    "u:121d89a00e87c0ff",
@@ -83,6 +119,18 @@
    "Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated.",
    "Marcelo Lynch (Mathlib Initiative)",
    "lean-blog",
+   ""
+  ],
+  [
+   "arxiv:2612.14757",
+   "paper",
+   "arXiv cs.PL",
+   "Ghost: A Formal DSL for Secondary School Geometric Proof",
+   "https://arxiv.org/abs/2612.14757",
+   "2026-12-09T10:45:34Z",
+   "Ghost is a formal DSL and web system that represents, verifies and renders secondary school geometric proofs.",
+   "Hwei-Shin Harriman, Quyen Tran, Sam Estep, Sally Lee, Dominik Moritz",
+   "arxiv-api",
    ""
   ],
   [
@@ -146,6 +194,18 @@
    "u:7067545f9f7cf5df"
   ],
   [
+   "arxiv:2612.14408",
+   "paper",
+   "arXiv cs.LG",
+   "Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild",
+   "https://arxiv.org/abs/2612.14408",
+   "2026-12-09T06:08:05Z",
+   "Proposes counterexample-based faithfulness, a reference-free metric for checking formal repository translations between Coq, Isabelle and Lean.",
+   "Hantao Lou, Zhe Ye, Hao Wang, Dawn Song",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:3975bc84902d87d4",
    "blog",
    "Hacker News",
@@ -182,6 +242,30 @@
    "u:c6fc9559d3306599"
   ],
   [
+   "arxiv:2612.14168",
+   "paper",
+   "arXiv cs.LG",
+   "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+   "https://arxiv.org/abs/2612.14168",
+   "2026-12-09T01:52:53Z",
+   "LePallas is a Lean 4 framework that formally verifies TPU Pallas kernels against tiling, DMA synchronization and JAX reference defects.",
+   "Tianle Liu, Zeyu Wang, Sihan Liu, Yiheng Duan, Chuan He",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.14040",
+   "paper",
+   "arXiv cs.LO",
+   "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
+   "https://arxiv.org/abs/2612.14040",
+   "2026-12-08T22:14:24Z",
+   "An Isabelle/HOL formalization of four propositional Input/Output logic operators with a verified executable procedure and exposed flaws in prior proofs.",
+   "Alexander Steen",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:d31b9da25effdb1a",
    "social",
    "#leanprover on Mathstodon",
@@ -203,6 +287,18 @@
    "Essay by Paul Grubbs arguing that restricting LLM use for cryptography research is harmful, discussed on Hacker News with 211 points.",
    "tptacek",
    "hackernews-top",
+   ""
+  ],
+  [
+   "arxiv:2612.13897",
+   "paper",
+   "arXiv cs.LO",
+   "Satisfiability of Word Equations with Length Constraints Is Undecidable",
+   "https://arxiv.org/abs/2612.13897",
+   "2026-12-08T19:23:15Z",
+   "Proves that satisfiability of word equations with length constraints is undecidable over the binary alphabet, with a mechanized check of the reduction.",
+   "Sankalp Gambhir",
+   "arxiv-api",
    ""
   ],
   [
@@ -395,6 +491,18 @@
    "Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed.",
    "@wewaymethod@mathstodon.xyz",
    "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "arxiv:2612.11972",
+   "paper",
+   "arXiv cs.CL",
+   "Beyond Reduction: Formalizing Undecidability Via Effective Inseparability",
+   "https://arxiv.org/abs/2612.11972",
+   "2026-12-07T19:26:26Z",
+   "Formalizes effective inseparability in two Rocq computability libraries, including Myhill and Smullyan results on Sigma-0-1-complete sets.",
+   "Arthur Azevedo de Amorim, Jeremy Stratton-Smith",
+   "arxiv-api",
    ""
   ],
   [
@@ -1547,6 +1655,18 @@
    "A Nature article by Kaia Glickman explains Lean, the software used to verify AI mathematics breakthroughs.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "arxiv:2612.06863",
+   "paper",
+   "arXiv stat.ME",
+   "DGPType: A Lean-Verified Assumption Checker for Statistical Data-Generating Processes",
+   "https://arxiv.org/abs/2612.06863",
+   "2026-12-04T04:45:07Z",
+   "DGPType is a Lean 4 verified checker that certifies or refutes whether a Python-written statistical data-generating process meets a method's assumptions.",
+   "Lei Yang, Fei Jiang, Tianyu Ding, Yi Wang",
+   "arxiv-api",
    ""
   ],
   [

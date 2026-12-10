@@ -1,7 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-09T06:36:57Z",
+ "updated": "2026-12-10T06:37:13Z",
  "items": [
+  {
+   "id": "arxiv:2612.13742",
+   "type": "paper",
+   "source": "arXiv cs.DB",
+   "source_id": "arxiv-rss",
+   "title": "Detecting Database Migration Non-equivalence through LLM-Assisted Mutation-Score-Guided Testing",
+   "url": "https://arxiv.org/abs/2612.13742",
+   "authors": [
+    "Yuhao Zhang",
+    "Sayan Ghosh",
+    "Amit Kachroo",
+    "Jun Huan"
+   ],
+   "published": "2026-12-10T05:00:00Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "Database migration involves translating schemas, data, and queries from one database system to another. Query translation, a key step in this process, is widely practiced but error-prone: subtle semantic differences between SQL dialects can cause silent data corruption and incorrect query results. As migrations increasingly rely on LLMs, the translated queries lack equivalence validations. Existing formal verification tools cannot handle the full range of features in SQL dialects, and differential testing provides no confidence measure when all tests pass. We propose LAMT, an LLM-assisted…",
+   "summary": "LLM-assisted mutation-score-guided testing to detect non-equivalent SQL queries in database migration; relies on testing rather than formal proof.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20797.208333
+  },
   {
    "id": "arxiv:2612.13660",
    "type": "paper",

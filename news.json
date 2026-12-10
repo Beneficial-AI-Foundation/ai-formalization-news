@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10T03:29:26Z",
+ "updated": "2026-12-10T06:37:13Z",
  "items": [
   {
    "id": "u:b8cbc998fdfed690",
@@ -41,6 +41,50 @@
    "rank": 20807.995293
   },
   {
+   "id": "arxiv:2612.15368",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "source_id": "arxiv-api",
+   "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+   "url": "https://arxiv.org/abs/2612.15368",
+   "authors": [
+    "Lin Yao"
+   ],
+   "published": "2026-12-09T17:46:31Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repository builds (17.24M declarations and 164.3M proof-premise records). We construct frozen whole-paper splits (train, val, test, and…",
+   "summary": "HyperLean builds a multi-corpus Lean 4 proof hypergraph and dataset from research-level formalizations for training neural theorem provers.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20810.740637
+  },
+  {
+   "id": "arxiv:2612.15324",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4",
+   "url": "https://arxiv.org/abs/2612.15324",
+   "authors": [
+    "Nelson Higuera Ruiz"
+   ],
+   "published": "2026-12-09T17:14:21Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "We present LeanASP, a self-contained formalisation of the stable-model semantics of Answer Set Programming in Lean 4, using only standard library and containing no sorry. Every definition in the is executable, and every semantics in the chain -- reduct, completion, formulas, here-and-there, extensions -- is proved to agree with the Gelfond-Lifschitz in minimality form, Fages' tightness theorem, Lin-Zhao its proper loop form, Pearce's equilibrium characterisation, equivalence as here-and-there equivalence (Lifschitz-Pearce-Valverde), and Lifschitz-Turner splitting theorem. Because the…",
+   "summary": "LeanASP formalises stable-model semantics of Answer Set Programming in Lean 4 with no sorry, proving agreement across several semantics and a splitting theorem.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20810.718299
+  },
+  {
    "id": "u:7f8934d3c92924ee",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -57,12 +101,36 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 219,
+    "hn_points": 221,
     "hn_comments": 199
    },
    "same_as": "u:9e5d683e023b351b",
    "group": "u:9e5d683e023b351b",
    "rank": 20810.911454
+  },
+  {
+   "id": "arxiv:2612.15219",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Diffo: Differential Auditing of Formalizations of Code",
+   "url": "https://arxiv.org/abs/2612.15219",
+   "authors": [
+    "Yifeng He",
+    "Yinzhe Zhao",
+    "Hao Chen"
+   ],
+   "published": "2026-12-09T16:06:50Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "Developers and coding agents increasingly label existing software \"verified in Lean\" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet \"verified in Lean\" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original program. We formulate this transfer problem: a theorem about a model transfers to the original at an input if its statement holds of the original's outcome there. We give three conditions under which…",
+   "summary": "Diffo audits whether Lean theorems about a model transfer to the original program, addressing the gap between verified models and correct code.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20810.671412
   },
   {
    "id": "u:121d89a00e87c0ff",
@@ -121,6 +189,33 @@
    "relevant": true,
    "same_as": null,
    "rank": 20807.594738
+  },
+  {
+   "id": "arxiv:2612.14757",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Ghost: A Formal DSL for Secondary School Geometric Proof",
+   "url": "https://arxiv.org/abs/2612.14757",
+   "authors": [
+    "Hwei-Shin Harriman",
+    "Quyen Tran",
+    "Sam Estep",
+    "Sally Lee",
+    "Dominik Moritz",
+    "Joshua Sunshine"
+   ],
+   "published": "2026-12-09T10:45:34Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "Deductive proof is foundational to formal reasoning across mathematics and computer science, yet most students see it only once--in secondary-school geometry--and fail to understand it. While software could offer step-by-step guidance, existing tools either demand expert-authored solution trees for every problem, force low-level axiomatic reasoning misaligned with classroom conventions, or tightly couple logical verification to fixed visual coordinates. We introduce Ghost, a system that represents, verifies, and renders secondary school geometric proofs in an interactive, web-based format…",
+   "summary": "Ghost is a formal DSL and web system that represents, verifies and renders secondary school geometric proofs.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20807.543048
   },
   {
    "id": "zulip:leanprover.zulipchat.com/648458135",
@@ -232,6 +327,31 @@
    "rank": 20807.43086
   },
   {
+   "id": "arxiv:2612.14408",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild",
+   "url": "https://arxiv.org/abs/2612.14408",
+   "authors": [
+    "Hantao Lou",
+    "Zhe Ye",
+    "Hao Wang",
+    "Dawn Song"
+   ],
+   "published": "2026-12-09T06:08:05Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "Large verified developments are scattered across proof systems with different logics, such as Coq, Isabelle, and Lean. Formal repository translation enables their reuse across systems, but checking translation faithfulness, i.e., whether a translation preserves the meaning of its source, is difficult. Most existing faithfulness metrics check a statement against a reference or an informal description within a single logic, so they do not directly apply to translation. To bridge this gap, we propose counterexample-based faithfulness (CEF), a reference-free metric that reduces faithfulness…",
+   "summary": "Proposes counterexample-based faithfulness, a reference-free metric for checking formal repository translations between Coq, Isabelle and Lean.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20810.255613
+  },
+  {
    "id": "u:3975bc84902d87d4",
    "type": "blog",
    "source": "Hacker News",
@@ -290,8 +410,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 755,
-    "hn_comments": 211
+    "hn_points": 757,
+    "hn_comments": 212
    },
    "same_as": null,
    "also_from": [
@@ -299,6 +419,55 @@
    ],
    "group": "u:c6fc9559d3306599",
    "rank": 20813.362132
+  },
+  {
+   "id": "arxiv:2612.14168",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+   "url": "https://arxiv.org/abs/2612.14168",
+   "authors": [
+    "Tianle Liu",
+    "Zeyu Wang",
+    "Sihan Liu",
+    "Yiheng Duan",
+    "Chuan He",
+    "Liang Liu"
+   ],
+   "published": "2026-12-09T01:52:53Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "While custom TPU Pallas kernels are widely deployed to drive the performance of large-scale machine learning workloads, they are vulnerable to subtle defects in block tiling, output-block revisits, asynchronous Direct Memory Access (DMA) synchronization, or discrepancies with JAX references. We present LePallas, a Lean 4 formal verification framework that verifies TPU Pallas kernels against these defects directly on their Mosaic MLIR through two complementary workflows. First, for standalone execution safety, LePallas parses the lowered IR into an AST and proves, against a Lean 4 execution…",
+   "summary": "LePallas is a Lean 4 framework that formally verifies TPU Pallas kernels against tiling, DMA synchronization and JAX reference defects.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20810.078391
+  },
+  {
+   "id": "arxiv:2612.14040",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
+   "url": "https://arxiv.org/abs/2612.14040",
+   "authors": [
+    "Alexander Steen"
+   ],
+   "published": "2026-12-08T22:14:24Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "An Isabelle/HOL formalization of the four propositional Input/Output logic operators is presented. The formalization additionally verifies and exports an executable reasoning procedure for unconstrained, constrained and preferred output, denoted IsaIOL. The development of the formalization exposed various flaws in previously published formal correctness arguments, and guided fixes to the implementation of the rio prover. A reusable and prover-independent benchmark collection consisting of five benchmark suites with 1,836 reasoning scenarios and 18,948 conjectures is presented. These…",
+   "summary": "An Isabelle/HOL formalization of four propositional Input/Output logic operators with a verified executable procedure and exposed flaws in prior proofs.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20809.926667
   },
   {
    "id": "u:d31b9da25effdb1a",
@@ -336,11 +505,33 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 497,
-    "hn_comments": 204
+    "hn_points": 498,
+    "hn_comments": 206
    },
    "same_as": null,
    "rank": 20805.085094
+  },
+  {
+   "id": "arxiv:2612.13897",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Satisfiability of Word Equations with Length Constraints Is Undecidable",
+   "url": "https://arxiv.org/abs/2612.13897",
+   "authors": [
+    "Sankalp Gambhir"
+   ],
+   "published": "2026-12-08T19:23:15Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "We prove that satisfiability of a finite conjunction of word equations and length equalities is undecidable over the binary alphabet, with variables ranging over possibly empty words. We reduce from Diophantine satisfiability through existential Presburger arithmetic with divisibility extended with a binary scale predicate. We realize such a predicate with word equations and length equalities by encoding the lengths of words generated by repeatedly traversing a cycle in a Nielsen graph backwards. We implement the computable reduction and verify its satisfiability-preservation property in the…",
+   "summary": "Proves that satisfiability of word equations with length constraints is undecidable over the binary alphabet, with a mechanized check of the reduction.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20806.90255
   },
   {
    "id": "arxiv:2612.13640",
@@ -671,6 +862,29 @@
    "relevant": true,
    "same_as": null,
    "rank": 20806.036508
+  },
+  {
+   "id": "arxiv:2612.11972",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "source_id": "arxiv-api",
+   "title": "Beyond Reduction: Formalizing Undecidability Via Effective Inseparability",
+   "url": "https://arxiv.org/abs/2612.11972",
+   "authors": [
+    "Arthur Azevedo de Amorim",
+    "Jeremy Stratton-Smith"
+   ],
+   "published": "2026-12-07T19:26:26Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "Proving the undecidability of a problem is often most easily accomplished by the method of reduction: provide a computable translation from a known undecidable problem into the one of interest. Some problems resist proof by this traditional technique and allow much cleaner proof by the technique of effective inseparability. We contribute a formalization of this theory to two sibling Rocq computability libraries, including two results due to Myhill and Smullyan from the 1950's and 60's showing that each of any pair of effectively inseparable sets are $Σ_0^1$-complete. As a case study, we…",
+   "summary": "Formalizes effective inseparability in two Rocq computability libraries, including Myhill and Smullyan results on Sigma-0-1-complete sets.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20808.810023
   },
   {
    "id": "arxiv:2612.13303",
@@ -2624,6 +2838,31 @@
     "mathstodon-itp"
    ],
    "rank": 20802.398001
+  },
+  {
+   "id": "arxiv:2612.06863",
+   "type": "paper",
+   "source": "arXiv stat.ME",
+   "source_id": "arxiv-api",
+   "title": "DGPType: A Lean-Verified Assumption Checker for Statistical Data-Generating Processes",
+   "url": "https://arxiv.org/abs/2612.06863",
+   "authors": [
+    "Lei Yang",
+    "Fei Jiang",
+    "Tianyu Ding",
+    "Yi Wang"
+   ],
+   "published": "2026-12-04T04:45:07Z",
+   "fetched": "2026-12-10T06:37:13Z",
+   "source_text": "The guarantees of a statistical procedure hold only under assumptions on the data-generating process (DGP): finite moments, overlap of propensity scores, independent clusters, or a well-defined target parameter. Simulation studies routinely compose DGPs whose assumptions nobody checks. We present DGPType, a static checker for compositional DGPs written in Python as abstract syntax trees. Given a DGP and a contract, a checker written in Lean 4 and compiled to a native binary returns CERTIFIED, REFUTED or UNKNOWN. Assumption contracts state what a method's theorem requires of the DGP: support…",
+   "summary": "DGPType is a Lean 4 verified checker that certifies or refutes whether a Python-written statistical data-generating process meets a method's assumptions.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20805.197998
   },
   {
    "id": "u:ae29117fc1dd82da",
@@ -7419,227 +7658,6 @@
    "rank": 20787.376994
   },
   {
-   "id": "u:4108899a165581dd",
-   "type": "news",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Commelin and Topaz Awarded Inaugural AMS \"Milestone Prize\"",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Commelin.20and.20Topaz.20Awarded.20Inaugural.20AMS.20.22Milestone.20Prize.22/near/641706117",
-   "authors": [
-    "Alex Kontorovich"
-   ],
-   "published": "2026-11-18T22:08:59Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Huge congrats to Johan Commelin and Adam Topaz!! https://www.ams.org/news?news_id=7711 According to the award citation, \"This project transforms the Liquid Tensor Experiment into a landmark demonstration and methodology for formalizing frontier-level mathematics in Lean while also demonstrating that state of the art mathematics can be formalized sufficiently quickly to contribute to the real-time verification and digestion of contemporaneous research advance.\"",
-   "summary": "Johan Commelin and Adam Topaz receive the inaugural AMS Milestone Prize for formalizing the Liquid Tensor Experiment in Lean.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20787.017643
-  },
-  {
-   "id": "arxiv:2611.25174",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Formally Verified Semidefinite Programming",
-   "url": "https://arxiv.org/abs/2611.25174",
-   "authors": [
-    "Perry Hart"
-   ],
-   "published": "2026-11-18T21:00:33Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "We present a formally verified Rust implementation of a first-order semidefinite programming solver, a nontrivial piece of numerical software. We wrote the solver by hand and then directed Claude to generate the entire verification in Verus, an automated theorem prover for Rust programs. We discuss the algorithm underlying the solver, its implementation in Rust, and our pragmatic approach to proving it correct in Verus.",
-   "summary": "Presents a Rust semidefinite programming solver whose full correctness verification in Verus was generated by Claude.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.875382
-  },
-  {
-   "id": "arxiv:2612.02476",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs",
-   "url": "https://arxiv.org/abs/2612.02476",
-   "authors": [
-    "Ishara Mawelle Kankanamge",
-    "Joshua Jeppson",
-    "Bingqing Hu",
-    "Landon Taylor",
-    "Zhen Zhang",
-    "Yihao Sun",
-    "Steve Petruzza"
-   ],
-   "published": "2026-11-18T20:56:45Z",
-   "fetched": "2026-12-03T06:42:21Z",
-   "source_text": "Although Probabilistic Model Checking (PMC) tools like PRISM and Storm enable precise numerical analysis of Population CTMCs, interpreting the results remains challenging. Existing tools primarily provide static numerical outputs, offering limited support for spatial model exploration or diagnostic reasoning across high-dimensional state spaces. To address this, we present an interactive visual analytics framework specifically tailored for Population CTMCs. Our tool directly ingests structural and transient data from model checkers and links formal verification results to the underlying…",
-   "summary": "Interactive visual analytics framework for probabilistic model checking results of Population CTMCs, linking tool outputs to formal verification.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20786.967481
-  },
-  {
-   "id": "arxiv:2611.24788",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Isabelle Pool Server: a pooled verification service for prover training and multi-agent proving",
-   "url": "https://arxiv.org/abs/2611.24788",
-   "authors": [
-    "Xuanwei Ren",
-    "Wenda Li"
-   ],
-   "published": "2026-11-18T17:35:47Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Isabelle Pool Server (IPS), a verification service with a pool of warm headless Isabelle sessions behind an HTTP API, with session leasing and reclamation, memory-aware admission control, and a time budget on every call. Its verification interface spans single-step execution, block-level proof checking and whole-theory builds, with checkpoints for cheap branching and backtracking, and a build from scratch as the final arbiter. The service runs as a single container with monitoring and is accessible via a Python client, two MCP servers and a raw HTTP API. In our measurements IPS is level with…",
-   "summary": "Describes Isabelle Pool Server, a pooled HTTP verification service for warm Isabelle sessions supporting proof checking, branching and multi-agent proving.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.733183
-  },
-  {
-   "id": "arxiv:2611.24649",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "A Principled Approach to Concurrency, Nondeterminism, and Asynchrony in Choreographies",
-   "url": "https://arxiv.org/abs/2611.24649",
-   "authors": [
-    "Xueying Qin",
-    "Marco Peressotti",
-    "Fabrizio Montesi"
-   ],
-   "published": "2026-11-18T15:52:18Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Choreographic programming (CP) describes a distributed system as a global program and compiles it into communicating network programs via endpoint projection (EPP). Asynchrony captures the independent progress of communicating processes, while nondeterminism captures the range of behaviours that can arise from their interactions. However, the integration of both features into a theory of CP is absent. We present Nyarlathotep, the first asynchronous nondeterministic CP framework. We define its operational semantics of choreographies and networks using labelled transition systems. Besides…",
-   "summary": "Presents Nyarlathotep, an asynchronous nondeterministic choreographic programming framework with labelled transition system semantics for distributed systems.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20786.756057
-  },
-  {
-   "id": "u:bc0aec336467039e",
-   "type": "lean",
-   "source": "Lean 4 releases",
-   "source_id": "lean4-releases",
-   "title": "Lean 4 v4.37.0-rc1 (pre-release)",
-   "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc1",
-   "authors": [
-    "github-actions[bot]"
-   ],
-   "published": "2026-11-18T13:48:41Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "This is release candidate 1 for the v4.37.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.37.0/) for more information.",
-   "summary": "Release candidate 1 of Lean 4 v4.37.0, with a link to the release notes.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20786.670212
-  },
-  {
-   "id": "arxiv:2611.24083",
-   "type": "paper",
-   "source": "arXiv cs.LG",
-   "source_id": "arxiv-api",
-   "title": "VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2611.24083",
-   "authors": [
-    "Paul König",
-    "Sascha Marton",
-    "Stefan Lüdtke",
-    "Christian Bartelt"
-   ],
-   "published": "2026-11-18T09:11:18Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Safe reinforcement learning (RL) aims to prevent agents from taking actions that are dangerous or destructive to their environment. This is especially important for safety-critical domains, such as robotics or autonomous driving. Formal verification can be used to prove agent safety through safety constraints. However, in practice, many policies do violate safety constraints, and thus are verified to be unsafe. Since the goal is to obtain a safe policy, we would need to retrain a new policy from scratch and then verify it again until a candidate happens to pass. Both training and…",
-   "summary": "Proposes verifiable symbolic policy adaptation for safe reinforcement learning, using formal verification to check policy safety constraints.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20786.477585
-  },
-  {
-   "id": "u:6b47f3e610f3622c",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "Formalization of Lexicographic Breadth-First Search",
-   "url": "https://isa-afp.org/entries/Lexicographic_BFS.html",
-   "authors": [],
-   "published": "2026-11-18T00:00:00Z",
-   "fetched": "2026-11-26T19:20:49Z",
-   "source_text": "Formalization of Lexicographic Breadth-First Search in the AFP",
-   "summary": "Formalization of lexicographic breadth-first search entered in the Archive of Formal Proofs.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20786.094738
-  },
-  {
-   "id": "u:2226859d230100de",
-   "type": "social",
-   "source": "Lean FRO on Bluesky",
-   "source_id": "lean-fro-bluesky",
-   "title": "Lean 4.36.0 is out, with 222 changes in a release focused mostly on consolidation. Much of the work went into performance, and Mathlib now…",
-   "url": "https://bsky.app/profile/lean-lang.org/post/3n2jmnojats2f",
-   "authors": [
-    "Lean FRO"
-   ],
-   "published": "2026-11-17T17:59:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Lean 4.36.0 is out, with 222 changes in a release focused mostly on consolidation. Much of the work went into performance, and Mathlib now builds roughly 12% faster than before. 🔗 Release notes: https://lean-lang.org/doc/reference/latest/releases/v4.36.0/",
-   "summary": "Lean 4.36.0 release with 222 changes focused on consolidation and performance, including a 12% faster Mathlib build.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:d0f99c471d88ac28",
-   "group": "u:6657ef7daff028e4",
-   "rank": 20789.910059
-  },
-  {
-   "id": "u:d0f99c471d88ac28",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Lean 4.36.0 has been released. This is mostly a consolidation release, with 222 changes, including 30 performance improvements. From the…",
-   "url": "https://functional.cafe/@leanprover/117633077616639915",
-   "authors": [
-    "@leanprover@functional.cafe"
-   ],
-   "published": "2026-11-17T17:58:38Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Lean 4.36.0 has been released. This is mostly a consolidation release, with 222 changes, including 30 performance improvements. From the highlights: • Much of the work went into performance, including keeping the type class cache between commands and removing several slowdowns that grew…",
-   "summary": "Announcement of Lean 4.36.0 with 222 changes, including 30 performance improvements.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:2226859d230100de",
-   "group": "u:6657ef7daff028e4",
-   "rank": 20789.910059
-  },
-  {
-   "id": "u:586bb6a14034af20",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Do you use TLA+? Whether for work, research, or just tinkering, we'd love to hear from you! The TLA+ 2026 Community Survey is open. Help…",
-   "url": "https://chaos.social/@lmstr/117633069880981216",
-   "authors": [
-    "@lmstr@chaos.social"
-   ],
-   "published": "2026-11-17T17:56:40Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Do you use TLA+? Whether for work, research, or just tinkering, we'd love to hear from you! The TLA+ 2026 Community Survey is open. Help us understand how folks use TLA+, what's working, and what could be better. #TLAPlus #FormalMethods #ModelChecking #FormalVerification #DistributedSystems…",
-   "summary": "Announcement of the TLA+ 2026 Community Survey asking about TLA+ use.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20781.747685
-  },
-  {
    "id": "arxiv:2611.21299",
    "type": "paper",
    "source": "arXiv cs.AI",
@@ -7673,26 +7691,6 @@
    "same_as": "u:898fcec95b056c4f",
    "group": "arxiv:2611.21299",
    "rank": 20789.92198
-  },
-  {
-   "id": "u:6657ef7daff028e4",
-   "type": "lean",
-   "source": "Lean 4 releases",
-   "source_id": "lean4-releases",
-   "title": "Lean 4 v4.36.0",
-   "url": "https://github.com/leanprover/lean4/releases/tag/v4.36.0",
-   "authors": [
-    "github-actions[bot]"
-   ],
-   "published": "2026-11-16T15:45:27Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "This is the v4.36.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.36.0/) for more information.",
-   "summary": "Release of Lean 4 v4.36.0 with a link to the release notes.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:2226859d230100de",
-   "group": "u:6657ef7daff028e4",
-   "rank": 20789.910059
   }
  ]
 }
