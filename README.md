@@ -140,6 +140,7 @@ node --test 'tests/js/*.test.mjs'
 Edit `config/sources.yaml`. Copy an existing entry, give it a new `id`, and set:
 
 - `kind`: `feed` for any RSS or Atom link; the other kinds are for arXiv, GitHub releases, new GitHub repositories, Hacker News, Hugging Face Daily Papers and Lean Zulip.
+- `url`: the feed's address. Never put a password or key in it: an error message in `meta.json`, which the site publishes, shows the address (without a user name and password before the host, but with its query). Credentials go in repository secrets, as for Zulip and GitHub.
 - `type`: the tag on the page (`paper`, `lean`, `news`, `blog`, `social`).
 - `filter`: `none` keeps every item; `keywords` keeps only items that match the `keywords` list. Use `keywords` for broad feeds.
 - `every`: `1h`, `6h` or `daily`.

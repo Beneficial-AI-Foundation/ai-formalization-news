@@ -4,13 +4,71 @@ from __future__ import annotations
 
 import calendar
 import html
+import json
+import random
 import re
 import time
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import Any
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
+
+# The most characters a quoted link or Zulip topic, and a quoted key or id, takes in a problem
+# line or error, so the line keeps its reason within its limit (a source's warning has 300).
+LINK_LIMIT = 80
+NAME_LIMIT = 60
+
+# No request starts with less time than this left before its phase's end: it could hardly do
+# anything in less, and a retry that cannot run is better not waited for.
+MIN_ATTEMPT_SECONDS = 1.0
+
+
+def clock() -> float:
+    """Seconds on a monotonic clock, for the run's deadlines. Read through the module (`util.clock()`),
+    so tests can replace it, as phase 0b's replay will."""
+    return time.monotonic()
+
+
+def sleep(seconds: float) -> None:
+    """Wait before a retry or between pages. Read through the module, like `clock`, so no test
+    waits in real time."""
+    time.sleep(seconds)
+
+
+def wall_clock() -> float:
+    """Seconds since the epoch, for a Retry-After given as an HTTP date. Replaceable like `clock`."""
+    return time.time()
+
+
+def jitter() -> float:
+    """A number from 0 up to 1, for the random part of a Claude retry's wait. Replaceable like
+    `clock`, so a test (and phase 0b's replay) can fix the wait before it is checked against
+    the deadline."""
+    return random.random()
+
+
+@dataclass(frozen=True)
+class Deadline:
+    """A point on `clock()` by which a phase of the run must end. Every request, retry and wait
+    in that phase takes the time left, so none of them outlasts it."""
+
+    at: float
+
+    @classmethod
+    def after(cls, seconds: float) -> Deadline:
+        return cls(clock() + seconds)
+
+    def left(self) -> float:
+        return max(0.0, self.at - clock())
+
+    def passed(self) -> bool:
+        return clock() >= self.at
+
+    def allows(self, wait: float = 0.0) -> bool:
+        """Whether a request that starts after waiting `wait` seconds still has MIN_ATTEMPT_SECONDS."""
+        return self.at - clock() - wait >= MIN_ATTEMPT_SECONDS
 
 
 def utcnow() -> datetime:
@@ -105,11 +163,79 @@ def make_item(
     }
 
 
+def quoted(text: Any, limit: int | None = None) -> str:
+    """`text` in double quotes, as JSON writes a string with ASCII escapes, for a problem line or
+    warning that quotes a link, a name or an id from a reply: a lone surrogate reads \\ud800 and
+    any other character outside ASCII \\uXXXX. Python's repr has its own rules for which
+    characters it escapes, which another backend would have to copy. Another JSON value is
+    written as JSON writes it (a missing value reads null).
+
+    With `limit`, the text is cut first, to its longest beginning whose quoted form has at most
+    `limit` characters, quotes included: the line keeps room for its reason, and no escape is
+    split."""
+    if limit is None or not isinstance(text, str):
+        return json.dumps(text)
+    return '"' + _fit(text, limit - 2, lambda ch: json.dumps(ch)[1:-1]) + '"'
+
+
+def plain(text: str, limit: int | None = None) -> str:
+    """Words a server sent (a Zulip or Claude error message), for a diagnostic: kept as they are,
+    except that a backslash reads \\\\ and line breaks and other control characters (U+0000 to
+    U+001F, U+007F to U+009F, U+2028, U+2029) and lone surrogates read as \\uXXXX escapes, so the
+    text stays on its log line, can be written as UTF-8, and follows the escapes `clip` reads.
+    With `limit`, its longest beginning whose escaped form has at most `limit` characters."""
+    def escape(ch: str) -> str:
+        o = ord(ch)
+        if o < 0x20 or 0x7F <= o <= 0x9F or o in (0x2028, 0x2029) or 0xD800 <= o <= 0xDFFF:
+            return f"\\u{o:04x}"
+        return "\\\\" if ch == "\\" else ch
+
+    return _fit(text, len(text) * 6 if limit is None else limit, escape)
+
+
+def _fit(text: str, limit: int, escape: Any) -> str:
+    """The escaped form of the longest beginning of `text` whose escaped form fits `limit`."""
+    out, size = [], 0
+    for ch in text:
+        e = escape(ch)
+        if size + len(e) > limit:
+            break
+        out.append(e)
+        size += len(e)
+    return "".join(out)
+
+
+def clip(text: str, limit: int) -> str:
+    """`text` cut to at most `limit` characters without splitting an escape that `quoted`,
+    `plain` or `writable` wrote: a backslash and `u` start a six-character escape, a backslash
+    and any other character a two-character one. For a warning or an error made of several
+    parts, after each part's own limit."""
+    if len(text) <= limit:
+        return text
+    i = 0
+    while i < len(text):
+        step = 6 if text.startswith("\\u", i) else 2 if text[i] == "\\" else 1
+        if i + step > limit:
+            break
+        i += step
+    return text[:i]
+
+
+def path_segment(name: Any) -> str:
+    """One name in a field's path for a problem line: a key escaped as JSON escapes a string's
+    characters (no quotes; a line break reads \\n, a lone surrogate \\ud800), an index as it is.
+    An empty key, or one holding `/`, is quoted (`""`, `"engagement/likes"`), so no two paths
+    read the same."""
+    if not isinstance(name, str):
+        return str(name)
+    return json.dumps(name) if name == "" or "/" in name else json.dumps(name)[1:-1]
+
+
 def unwritable_text(value: Any, where: str = "") -> str | None:
     """Where the first text in `value` (a string, or lists and objects of them, keys included)
-    that cannot be written as UTF-8 sits, as a path such as "authors/1", or None if there is
-    none. Such a text holds a lone surrogate (JSON "\\ud800" reads as one), and would stop
-    the run when its file is written."""
+    that cannot be written as UTF-8 sits, as a path such as "authors/1" (names escaped by
+    `path_segment`), or None if there is none. Such a text holds a lone surrogate (JSON
+    "\\ud800" reads as one), and would stop the run when its file is written."""
     if isinstance(value, str):
         try:
             value.encode("utf-8")
@@ -119,8 +245,8 @@ def unwritable_text(value: Any, where: str = "") -> str | None:
     if isinstance(value, dict):
         for key, v in value.items():
             if unwritable_text(key):
-                return f"{where}/{key!r} (a key)" if where else f"{key!r} (a key)"
-            found = unwritable_text(v, f"{where}/{key}" if where else str(key))
+                return f"{where}/{quoted(key, NAME_LIMIT)} (a key)" if where else f"{quoted(key, NAME_LIMIT)} (a key)"
+            found = unwritable_text(v, f"{where}/{path_segment(key)}" if where else path_segment(key))
             if found:
                 return found
     elif isinstance(value, list):
@@ -132,9 +258,11 @@ def unwritable_text(value: Any, where: str = "") -> str | None:
 
 
 def writable(text: str) -> str:
-    """`text` with any lone surrogate escaped (as \\ud800), so it can be written as UTF-8 and
-    printed: for warnings and errors that may quote a malformed reply."""
-    return text.encode("utf-8", "backslashreplace").decode("utf-8")
+    """`text` with each backslash written \\\\ and each lone surrogate escaped (as \\ud800), so it can
+    be written as UTF-8 and printed, and every backslash starts an escape `clip` reads: for
+    warnings and errors that may quote a malformed reply. An escape already in the text (one
+    `quoted` wrote) is escaped again, so it reads \\\\u00e9."""
+    return text.replace("\\", "\\\\").encode("utf-8", "backslashreplace").decode("utf-8")
 
 
 COUNT_DIGITS = 18  # a longer number is not a count; it is left out, never passed to int()

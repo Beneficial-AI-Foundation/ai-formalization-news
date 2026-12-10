@@ -57,8 +57,10 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
                                 headers={**github_headers(), "Accept": "application/vnd.github.raw+json"},
                                 conditional=False)
             readmes[r["full_name"]] = readme_summary(resp.content.decode("utf-8", "replace"))
-        except FetchError:
-            pass  # no README: the item has its name only
+        except FetchError as e:
+            if e.kind == "out_of_time":
+                raise  # the source fails and is fetched in full on the next run
+            # no README: the item has its name only
     return SourceResult(items=select(source, repos, ctx.now, readmes), http_status=status)
 
 
@@ -66,7 +68,7 @@ def _repos(content: bytes) -> list[dict[str, Any]]:
     try:
         data = json.loads(content)
     except ValueError as e:
-        raise FetchError(f"GitHub search response is not JSON: {e}") from e
+        raise FetchError("GitHub search response is not JSON") from e
     if not isinstance(data, dict) or not isinstance(data.get("items"), list):
         raise FetchError("GitHub search response has no items list")
     return data["items"]

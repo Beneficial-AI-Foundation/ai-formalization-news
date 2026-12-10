@@ -37,8 +37,8 @@ def parse(source: Source, content: bytes, now: datetime, problems: list[str] | N
             continue
         try:
             aid = arxiv_id_from_url(e.get("link", ""))
-        except ValueError as err:
-            skip_entry(problems, e.get("link", ""), err)
+        except ValueError:
+            skip_entry(problems, e.get("link", ""))
             continue
         if not aid:
             continue

@@ -31,7 +31,7 @@ from news.config import (CONFIG_PATH, DEFAULT_ZULIP_SITE, KINDS, ROOT, SETTINGS,
                          resolved_settings, settings_of)
 from news.sources.feed import title_starts_with
 
-from .conftest import FIXTURES, NOW, FixtureFetcher, fixture_path
+from .conftest import FIXTURES, NOW, FixtureFetcher, fixture_path, scripted_session
 
 # The settings each kind needs, so a test source differs from a valid one in one setting only.
 NEEDS = {
@@ -747,17 +747,12 @@ def test_resolved_fallbacks_are_what_the_consumers_use(tmp_path, monkeypatch):
     # the release titles
     titles = [i["title"] for i in github_releases.parse(cfg.source("g"), fixture_path("lean4-releases").read_bytes(), NOW)]
     assert titles and all(t.startswith("leanprover/lean4 ") or "leanprover/lean4" in t.lower() for t in titles)
-    # the arXiv request's timeout
-    sent = []
-
-    def session_get(url, **kw):
-        sent.append(kw["timeout"])
-        return SimpleNamespace(url=url, status_code=200, content=fixture_path("arxiv-api").read_bytes(), headers={})
-
-    monkeypatch.setattr(arxiv, "PAUSE_SECONDS", 0)  # a full first page asks for a second one
-    arxiv.fetch(cfg.source("a"), FetchContext(http=HttpClient({}, session=SimpleNamespace(get=session_get)), now=NOW,
-                                              keywords=[]))
-    assert sent and set(sent) == {20}
+    # the arXiv request's timeout (a full first page asks for a second one)
+    page = fixture_path("arxiv-api").read_bytes()
+    session, adapter = scripted_session([(200, {}, page), (200, {}, page)])
+    monkeypatch.setattr(arxiv, "PAUSE_SECONDS", 0)
+    arxiv.fetch(cfg.source("a"), FetchContext(http=HttpClient({}, session=session), now=NOW, keywords=[]))
+    assert adapter.sent and {s["timeout"] for s in adapter.sent} == {20}
     # the Zulip channels and site requested
     monkeypatch.setenv("ZULIP_EMAIL", "bot@example.org")
     monkeypatch.setenv("ZULIP_API_KEY", "key")

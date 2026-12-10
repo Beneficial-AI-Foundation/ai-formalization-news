@@ -24,9 +24,13 @@ jobs:
     # The data branch and the site are shared, so only main may write them.
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    # Normal runs take one to two minutes. The job's own time budgets (fetch 150 s,
-    # Claude about 6 minutes at worst) and the deploy retries (7 minutes of waiting at
-    # worst) keep time to save and deploy within this.
+    # Normal runs take one to two minutes. No fetch attempt or wait starts after 150 s from
+    # the run's start, and no Claude attempt after 8 minutes, holding back a minute for
+    # writing the files (news/run.py, D54). These are cutoffs for starting: an attempt in
+    # flight can end later (each redirect and socket operation gets its timeout, and a DNS
+    # lookup is not limited), and nothing stops building or writing. This limit is the outer
+    # stop: with the commit, the cache and the deploy retries (7 minutes of waiting at worst),
+    # a normal job fits well within it.
     timeout-minutes: 25
     environment:
       name: github-pages

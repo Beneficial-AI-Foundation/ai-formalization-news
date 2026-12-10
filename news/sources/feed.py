@@ -74,10 +74,11 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
 def parse_feed(content: bytes) -> Any:
     """Parse bytes with feedparser; raise FetchError if nothing usable came back. The body goes
     in as a byte stream: given bytes or text, feedparser first tries them as the name of a file
-    to open (or an address to fetch), so a reply that happens to name one would be read from it."""
+    to open (or an address to fetch), so a reply that happens to name one would be read from it.
+    The error is in our own words; feedparser's exception is left out."""
     d = feedparser.parse(io.BytesIO(content))
     if d.bozo and not d.entries:
-        raise FetchError(f"not a valid feed: {d.get('bozo_exception')!r}")
+        raise FetchError("not a valid feed")
     if not d.entries and not d.get("feed", {}).get("title"):
         raise FetchError("feed has no entries and no title")
     return d
@@ -153,8 +154,8 @@ def parse(source: Source, content: bytes, now: datetime, problems: list[str] | N
             # credit the author and link back to the post.
             try:
                 author = source.param("author") or (authors[0] if authors else None) or mastodon_author(link)
-            except ValueError as e:
-                skip_entry(problems, link, e)
+            except ValueError:
+                skip_entry(problems, link)
                 continue
             title = truncate(text.split("\n")[0], SOCIAL_TITLE_LIMIT) if text else (entry.get("title") or "Post")
             items.append(

@@ -10,16 +10,15 @@ from __future__ import annotations
 
 import argparse
 import json
-import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Callable
 
-from news import claude
+from news import claude, util
 from news.config import ROOT, Config, load_config, load_synonyms
 from news.dedup import SeenStore, make_id, title_key
 from news.feed_xml import build_atom
-from news.fetch import DEFAULT_MAX_AGE_DAYS, fetch_sources
+from news.fetch import DEFAULT_MAX_AGE_DAYS, FETCH_SECONDS, fetch_sources
 from news.groups import CHECK_LIMIT, group_ids, plan_check, unchecked
 from news.keywords import compile_keywords, item_matches
 from news.net import HttpClient
@@ -37,9 +36,14 @@ from news.store import (
     search_document,
     write_if_changed,
 )
-from news.util import iso, unwritable_text, utcnow, writable
+from news.util import NAME_LIMIT, Deadline, clip, iso, quoted, unwritable_text, utcnow, writable
 
 DATA_DIR = ROOT / "data"
+# Deadlines, all counted from the start of the run (D54): fetching ends FETCH_SECONDS after it,
+# and the run by RUN_SECONDS; Claude's requests end PUBLISH_RESERVE_SECONDS before that, which
+# keeps time to build, check and write the files (0.2 s on the live archive in December 2026).
+RUN_SECONDS = 540
+PUBLISH_RESERVE_SECONDS = 60
 
 
 def keep_storable_alts(seen: SeenStore, validator: Validator, log: Callable[[str], None]) -> int:
@@ -54,7 +58,7 @@ def keep_storable_alts(seen: SeenStore, validator: Validator, log: Callable[[str
         if unwritable_text(rep_id):
             del seen.alts[rep_id]
             dropped += len(copies)
-            log(f"[dedup] held-back copies of {writable(rep_id)[:60]!r} dropped: the id cannot be written as UTF-8")
+            log(f"[dedup] held-back copies of {quoted(rep_id, NAME_LIMIT)} dropped: the id cannot be written as UTF-8")
             continue
         kept = []
         for n, copy in enumerate(copies):
@@ -81,7 +85,9 @@ def run(
     fetcher: Any | None = None,
     log: Callable[[str], None] = print,
 ) -> dict[str, Any]:
-    t0 = time.monotonic()
+    start = util.clock()
+    fetch_end = Deadline(start + FETCH_SECONDS)
+    claude_end = Deadline(start + RUN_SECONDS - PUBLISH_RESERVE_SECONDS)
     now = now or utcnow()
     cache_path = data_dir / "http_cache.json"
     cache = load_json(cache_path, {"version": 1, "validators": {}, "sources": {}})
@@ -97,7 +103,7 @@ def run(
     kwargs: dict[str, Any] = {"ignore_schedule": ignore_schedule, "log": log, "max_age_days": DEFAULT_MAX_AGE_DAYS}
     if fetcher is not None:
         kwargs["fetcher"] = fetcher
-    reports = fetch_sources(cfg, http, cache, now, **kwargs)
+    reports = fetch_sources(cfg, http, cache, now, deadline=fetch_end, **kwargs)
 
     # 2. Dedup and keyword filter. Links were normalised and ids set in the fetch stage.
     seen = SeenStore.load(data_dir / "seen.json")
@@ -231,14 +237,13 @@ def run(
                                    "requests": 0, "items_sent": 0, "judged": 0, "hidden": 0, "dropped": 0, "kept_trusted": 0,
                                    "released": 0, "refusals": [], "errors": [],
                                    "same_story_checked": 0, "same_story_found": 0}
-    # No Claude request (judging or the same-story check) starts later than this.
-    claude_deadline = time.monotonic() + claude.BUDGET_SECONDS
+    # No Claude request or retry wait (judging or the same-story check) passes claude_end.
     if use_claude:
         # Stored items first; screened items fill what is left of max_items_per_run.
         queue = sorted(waiting(), key=lambda i: (i["fetched"], i["id"])) + to_screen
         screening = {i["id"]: i for i in to_screen}
         if queue:
-            result = claude.judge(queue, cfg.claude, client=claude_client)
+            result = claude.judge(queue, cfg.claude, client=claude_client, deadline=claude_end)
             claude_meta.update(result.usage())
             claude_meta.update(items_sent=min(len(queue), cfg.claude.max_items_per_run), refusals=result.refusals,
                                errors=result.errors, judged=len(result.judgements))
@@ -316,7 +321,7 @@ def run(
         check, pool = plan_check(visible, queue, most=min(cfg.claude.max_items_per_run, CHECK_LIMIT))
         if check:
             m = claude.match(check, pool, cfg.claude, client=claude_client,
-                             deadline=claude_deadline, on_openrouter=bool(claude_meta["fallback"]))
+                             deadline=claude_end, on_openrouter=bool(claude_meta["fallback"]))
             for item_id, same in m.matches.items():
                 archive.put(dict(archive.get(item_id), same_as=same))
             found = sum(1 for same in m.matches.values() if same)
@@ -360,11 +365,11 @@ def run(
 
     errors = [{"source": r.id, "error": r.error} for r in reports if r.status == "error"]
     if claude_meta["errors"]:
-        errors.append({"source": "claude", "error": "; ".join(claude_meta["errors"])[:300]})
+        errors.append({"source": "claude", "error": clip("; ".join(claude_meta["errors"]), 300)})
     meta = {
         "version": 1,
         "last_run": iso(now),
-        "duration_seconds": round(time.monotonic() - t0, 1),
+        "duration_seconds": round(util.clock() - start, 1),
         "counts": {
             "items_in_news": len(news_doc["items"]),
             "items_in_hidden": len(hidden_doc["items"]),

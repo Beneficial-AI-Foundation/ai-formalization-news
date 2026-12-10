@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
-from types import SimpleNamespace
 
 import feedparser
 import pytest
@@ -17,7 +16,7 @@ from news.net import FetchError, HttpClient
 from news.store import SchemaError, Validator, news_document, search_document
 from news.util import make_item, truncate
 
-from .conftest import NOW
+from .conftest import NOW, scripted_session
 
 KW = compile_keywords(load_config().keywords)
 
@@ -280,32 +279,22 @@ def test_config_rejects_bad_entries(tmp_path):
 
 # ---------- HTTP client ----------
 
-class _FakeSession:
-    def __init__(self, responses):
-        self.responses = list(responses)
-        self.sent = []
-
-    def get(self, url, params=None, headers=None, timeout=None, auth=None):
-        self.sent.append({"url": url, "headers": dict(headers or {}), "timeout": timeout})
-        status, hdrs = self.responses.pop(0)
-        return SimpleNamespace(url=url, status_code=status, content=b"<rss/>", headers=hdrs)
-
-
 def test_http_conditional_requests_and_commit():
-    sess = _FakeSession([(200, {"ETag": '"abc"', "Last-Modified": "Mon, 23 Nov 2026 01:00:00 GMT"}), (304, {})])
+    sess, adapter = scripted_session([(200, {"ETag": '"abc"', "Last-Modified": "Mon, 23 Nov 2026 01:00:00 GMT"},
+                                       b"<rss/>"), (304, {}, b"")])
     client = HttpClient({}, session=sess)
     r = client.get("https://e.org/feed")
-    assert r.status == 200 and sess.sent[0]["timeout"] == 20
+    assert r.status == 200 and r.content == b"<rss/>" and adapter.sent[0]["timeout"] == 20
     assert client.validators == {}  # nothing stored until the caller commits
     client.commit()
     r = client.get("https://e.org/feed")
     assert r.not_modified
-    assert sess.sent[1]["headers"]["If-None-Match"] == '"abc"'
-    assert sess.sent[1]["headers"]["If-Modified-Since"].startswith("Mon, 23 Nov 2026")
+    assert adapter.sent[1]["headers"]["If-None-Match"] == '"abc"'
+    assert adapter.sent[1]["headers"]["If-Modified-Since"].startswith("Mon, 23 Nov 2026")
 
 
 def test_http_discard_and_errors():
-    sess = _FakeSession([(200, {"ETag": '"new"'}), (503, {})])
+    sess, _ = scripted_session([(200, {"ETag": '"new"'}, b"<rss/>")] + [(503, {}, b"")] * 3)  # 503 is retried
     client = HttpClient({}, session=sess)
     client.get("https://e.org/feed")
     client.discard()
