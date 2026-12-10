@@ -33,5 +33,9 @@ Saved on 23 Nov 2026 with the bot's User-Agent, except:
 - `hackernews-top.json` is the real Algolia reply, saved on 24 Nov 2026, for stories with 200 points
   or more in the 48 hours before the tests' fixed time (27 stories; points as of the saving day).
   It keeps only the fields the parser reads.
+- `config-yaml-cases.json` is not a source's reply: it lists raw YAML inputs with the value each
+  reads as (written as JSON, so `true` and `1` stay apart), or `"refused": true`, for the config
+  reader of both backends (D53). The expected values were written by hand, not read back from the
+  loader.
 
 To refresh a fixture, download the source's URL again and run `pytest`.

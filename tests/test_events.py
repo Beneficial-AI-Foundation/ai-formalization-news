@@ -45,7 +45,7 @@ def test_lean_exercise_posts_are_skipped():
     content = fixture_path("mathstodon-leanprover").read_bytes()
     titles = [i["title"] for i in feed.parse(src, content, NOW)]
     everything = copy.deepcopy(src)
-    del everything.params["exclude_titles"]
+    del everything.params["exclude_title_starts"]
     all_titles = [i["title"] for i in feed.parse(everything, content, NOW)]
     skipped = [t for t in all_titles if t not in titles]
     assert len(skipped) == 2

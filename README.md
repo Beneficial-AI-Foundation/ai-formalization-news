@@ -52,7 +52,7 @@ Step by step:
 4. Sources marked `filter: keywords` keep only items that match a keyword.
 5. If an `ANTHROPIC_API_KEY` or `OPENROUTER_API_KEY` secret is set (see Claude summaries), one Claude request tags each new item as relevant or not, picks its type, scores it from 1 to 5 and writes a summary of at most 160 characters. Items judged off topic are hidden, not deleted: the page, search and the feed leave them out, and a switch below the list shows them. Items from sources marked `trusted` are never hidden. Without the key, the page shows each source's own text.
 
-   Two types get special handling. Calls for papers and announcements of conferences, workshops, schools, courses and competitions are typed `event` and have their own Events button (posts from Bluesky and Mastodon stay under Social). Job and position posts, scholarships, fellowships, and grant or funding calls are typed `opportunity` and hidden from every source, trusted or not; from a `needs_claude` source they are dropped. The Lean 4 exercise series on Mathstodon ("Lean 4 challenge N", "Reto N de Lean 4") is skipped at the source by `exclude_titles`.
+   Two types get special handling. Calls for papers and announcements of conferences, workshops, schools, courses and competitions are typed `event` and have their own Events button (posts from Bluesky and Mastodon stay under Social). Job and position posts, scholarships, fellowships, and grant or funding calls are typed `opportunity` and hidden from every source, trusted or not; from a `needs_claude` source they are dropped. The Lean 4 exercise series on Mathstodon ("Lean 4 challenge N", "Reto N de Lean 4") is skipped at the source by `exclude_title_starts`.
 
    The Proof assistants button shows news from the community of any proof assistant (Lean and Mathlib, Isabelle, Rocq, Agda, HOL and others): releases, libraries and tools built for one, formalization projects and milestones, and community announcements. In the data and in links the type keeps its original name, `lean` (for example `#lean`); Claude answers `proof_assistant`, which the job stores as `lean`.
 
@@ -146,11 +146,47 @@ Edit `config/sources.yaml`. Copy an existing entry, give it a new `id`, and set:
 - `enabled`: `true` or `false`.
 - `trusted`: optional. Set `true` for a source that is on topic by design (a Lean or proof-assistant blog, for example). With Claude on, its items still get a summary but are never hidden as not relevant.
 - `stable_only`: optional, for `github_releases` sources. Set `true` to skip release candidates and nightly builds.
-- `exclude_titles`: optional, for `feed` sources. A regular expression; entries whose title matches it anywhere, ignoring case, are skipped. The GitHub commit feeds use `'^(Merge pull request|Merge branch|Bump )'`.
+- `exclude_title_starts`: optional, for `feed` sources. A list of up to 20 phrases, each at most 100 characters; an entry is skipped when its title starts with one of them, and for a social source also when its full text does (the post's summary or content with the HTML removed and spaces collapsed, before it is cut for display; the title is checked first). A phrase is matched from the very first character; ASCII letters match in either case, every other character only itself; `#` stands for one or more digits (`0` to `9`). If a phrase ends in an ASCII letter, digit, underscore or `#`, the next character must not be a letter, digit or underscore, so `Bump` skips "Bump lean" and "Bump: lean" but not "Bumped"; any other phrase is a plain prefix, so `a-` skips "a--b" and `Re:` skips "Re: x". The GitHub commit feeds use `["Merge pull request", "Merge branch", "Bump"]`, and the Lean exercise series `["Lean 4 challenge #", "Reto # de Lean 4"]`. Quote a phrase that holds a `#`: after a space, YAML takes the rest of the line for a comment. (This replaced `exclude_titles`, a regular expression, which is now refused.)
 - `platform`: optional. Sources that can deliver the same post or article share a platform name (`mastodon`, `hackernews`, `github`, `quanta`, and so on), so Top counts a story's coverage once per platform. The default is the source's own `id`.
 - `stale_after_days`: optional, from 1 to 3650. When the source's newest post is older than this many days, `meta.json` and the sources column say "no recent posts", so a feed that has stopped (such as a third-party scraper feed) is noticed. Set it from how often the source posts: the lab blogs use 21 to 180 days. A feed that shows no dated post at all is flagged once this many days have passed since it was first watched.
-- `channels`, `min_messages`, `min_people` and `lookback_hours`: for `zulip` sources (see Lean Zulip).
+- `site`, `channels`, `min_messages`, `min_people` and `lookback_hours`: for `zulip` sources (see Lean Zulip).
 - `orgs`, `language` and `watch_start`: for `github_repos` sources, which list new repositories of some GitHub organizations. `lab-lean-repos` watches the Lean repositories of AI labs and AI-for-mathematics companies; to watch another organization, add it to `orgs`. GitHub does not say when a repository became public, so after `watch_start` a repository found more than 2 days after its creation (it was private until then) is dated by the run that finds it.
+
+### How the config is checked
+
+Both config files are read in a small part of YAML and checked against one table of settings (`SETTINGS` in `news/config.py`), the same rules the planned Lean backend will apply (#18). A mistake stops the run before anything is fetched. An error in a setting names the file, the source or section, and the key; a YAML error names the file and the line, and also the section, source and key once the reader has got that far (not for a syntax error, a directive, a document marker or a complex key). A config error never shows a `url` or `site` value, which may hold a password or a token, and describes a list or mapping where a single value belongs only by its type. To check both files offline before pushing a change: `.venv/bin/python -m news.config` (or give the two files' paths; any other argument is refused).
+
+- YAML: mappings and lists, in block form or written `{a: 1}` and `[a, b]`; plain, quoted and block texts (`|`, `>`, `>-`); and comments. Anchors (`&a`), aliases (`*a`), tags (`!!str`), merge keys (`<<`), directives (`%YAML`, `%TAG`), document markers (`---`, `...`, even around the one document), complex keys (`? key`) and a key given twice are refused. An empty file is refused too: write `sources: []` for a config with no sources, and `synonyms: []` (or delete the file) for no synonyms.
+- Values: a boolean is `true` or `false`, and a number is a whole number in decimal without a leading zero or a `+` (`0`, `42`, `-3`), of at most 6 digits. The other spellings YAML 1.1 reads as booleans, null or numbers are refused: `yes`, `no`, `on`, `off`, `true` and `false` written with a capital or in capitals (`Yes`, `TRUE`; `yEs` stays text), `~`, `Null`, `017`, `0x1F`, `1_000`, `1:30`, `+5`, and numbers with a fraction (`1.0`, `.5`); quote them if they are text. `09` and `1e3` are text already. Dates are text (`watch_start: 2026-11-24`). No setting takes `null` or an empty value: leave the key out to get its default. A `\u` escape of a surrogate is refused, even a pair such as `"\ud83d\ude80"`: write the character itself. `tests/fixtures/config-yaml-cases.json` lists these cases with what each reads as.
+- Types: a value of the wrong type is refused, quoted or not. `enabled: "false"` is a text, not a boolean, and `max_tokens: true` is not a number.
+- Keys: a key the source's kind does not have (a typo such as `enable`, or `repo` on a feed) is refused, and so is an unknown key in `site` or `claude`, or an unknown section.
+- Keywords: each must hold something besides spaces and hyphens, which the matcher ignores, and an enabled source that keeps only matching items (`filter: keywords`), or a Hacker News source that searches by keyword (any without `match: any`), needs at least one. Otherwise such a source would reject every item and remember it as seen for 90 days. A source cannot have both `needs_claude: true` and `filter: keywords`: Claude screens its items before the keyword filter, which would never run.
+- Ranges and forms:
+
+  | Setting | Allowed |
+  |---|---|
+  | `id` | lower-case letters, digits and hyphens; each id once |
+  | `kind`, `type`, `filter`, `every`, `match` | one of the values in the header of `config/sources.yaml` (`match`: `any`) |
+  | `enabled`, `trusted`, `needs_claude`, `stable_only` | `true` or `false` |
+  | `url` | an `http://` or `https://` link whose host is an IPv6 address in brackets or ASCII letters, digits and hyphens between dots (an international name in punycode, `xn--`), with a valid port if it names one; needed by `feed`, `arxiv_rss` and `hf_papers`, and not a setting of the other kinds |
+  | `repo` | `owner/name`; needed by `github_releases` |
+  | `orgs` | 1 to 100 names; needed by `github_repos` |
+  | `channels`, `categories` | 1 to 100 names |
+  | `watch_start` | a date, `YYYY-MM-DD` |
+  | `max_age_days`, `stale_after_days`, `search_days` | 1 to 3650 |
+  | `timeout` (arXiv, seconds) | 1 to 120 |
+  | `lookback_hours` | 1 to 8760 |
+  | `min_points` | 0 to 100000 |
+  | `messages` | 1 to 5000 |
+  | `min_messages`, `min_people` | 1 to 1000, and at most `messages` |
+  | `keywords` | 1 to 200 entries, each at most 100 characters |
+  | `exclude_title_starts` | 1 to 20 phrases, each at most 100 characters; a `#` is not followed by a digit or another `#` |
+  | `claude.max_items_per_run` | 1 to 1000 |
+  | `claude.max_tokens` | 1 to 128000 |
+  | `claude.retry_days` | 1 to 30 |
+  | any other text (`name`, `note`, `platform`, `site.title`, `claude.model`, ...) | not empty |
+
+- The Zulip `site`: `https://<name>.zulipchat.com`, with one name before `.zulipchat.com` (compared in lower case), port 443 or none, and a final `/` at most: no user name, other port, path, query or fragment.
 
 Merge the change into `main` through a pull request; the next hourly run picks it up, or run the workflow by hand from the Actions tab. To test it first, run `python -m news.fetch --dry-run --source <id>` locally.
 
@@ -186,6 +222,8 @@ A Zulip bot, "BAIF news reader", reads the Lean Zulip once an hour and never pos
 
 - `lean-zulip` (trusted): every new topic in "General announcements" and "Project announcements", moderated channels with about one new topic every two or three days.
 - `lean-zulip-discussions` (judged by Claude): new topics in `general`, "AI authored projects", "Autoformalization" and "Machine Learning for Theorem Proving" that, within 48 hours of their first message, reach 10 messages from 5 people (`min_messages`, `min_people`, `lookback_hours`). A topic below the thresholds is not marked seen, so it can still qualify on a later run.
+
+A source's `site` is the Zulip organization, `https://leanprover.zulipchat.com` unless set. Only organizations on `zulipchat.com` are accepted: only their message links keep the part that gives each message its own id.
 
 Each item shows the topic title, links to its first message, and keeps up to 600 characters of that message. Zulip returns a channel's newest messages, so for each topic that qualifies the job also asks for the topic's real first message, to skip old topics that only have new replies. Messages from Zulip's own bots (Notification Bot, Welcome Bot) are ignored: when a topic moves to another channel, Notification Bot leaves "This topic was moved to …" as the only message in the old topic, which would otherwise look like a new topic. An item is known by the id of its first message, which Zulip keeps when a topic is renamed or moved, so a renamed topic does not come back as a new item; the page keeps the name it had when it was collected.
 

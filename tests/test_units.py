@@ -273,8 +273,8 @@ def test_config_rejects_bad_entries(tmp_path):
     p.write_text("sources:\n  - {id: a, name: A, kind: feed, type: blog}\n")
     with pytest.raises(ConfigError):
         load_config(p)
-    p.write_text("sources:\n  - {id: a, name: A, kind: feed, type: blog, url: 'https://e.org', exclude_titles: '^(Merge'}\n")
-    with pytest.raises(ConfigError, match="exclude_titles"):
+    p.write_text("sources:\n  - {id: a, name: A, kind: feed, type: blog, url: 'https://e.org', categories: []}\n")
+    with pytest.raises(ConfigError, match="categories"):
         load_config(p)
 
 

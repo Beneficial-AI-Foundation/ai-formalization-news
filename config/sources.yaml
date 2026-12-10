@@ -17,13 +17,18 @@
 #            words (default: a keyword must match)
 #   stable_only  optional, github_releases only: true skips pre-releases (release
 #            candidates, nightly builds); default false keeps them, marked "(pre-release)"
-#   exclude_titles  optional, feed only: a regular expression; entries whose title
-#            matches it anywhere, ignoring case, are skipped (for example merge commits);
-#            for social posts, which have no title, it is matched against the post's text
-#   channels, min_messages, min_people, lookback_hours, messages  zulip only: which
+#   exclude_title_starts  optional, feed only: up to 20 phrases; an entry whose title
+#            starts with one of them is skipped (for example merge commits), and for social
+#            sources also one whose full text does. From the first character; ASCII
+#            letters in either case, other characters exactly; # is one or more digits; if a
+#            phrase ends in a letter, digit, _ or #, the next character must not be one of
+#            those (Bump skips "Bump lean", not "Bumped"), otherwise it is a plain prefix.
+#            Quote phrases with a #, which after a space would start a YAML comment
+#   site, channels, min_messages, min_people, lookback_hours, messages  zulip only: the
+#            organization, https://<name>.zulipchat.com (default the Lean Zulip); which
 #            channels to read; keep only topics that started within lookback_hours and have
-#            at least min_messages messages from min_people people (default 1 and 1); read
-#            the newest `messages` messages of each channel (default 1000)
+#            at least min_messages messages from min_people people (default 1 and 1, each at
+#            most messages); read the newest `messages` messages of each channel (default 1000)
 #   orgs, language, search_days, watch_start  github_repos only: new repositories of
 #            these GitHub organizations in this language, created within search_days
 #            (default 120); see the source's entry for watch_start
@@ -36,6 +41,16 @@
 #            stories, the GitHub feeds), so the Top order counts a story's coverage once
 #            per platform (default: the source's id)
 #   note     free text for maintainers
+#
+# Values: a boolean is true or false; a number is a whole number written in decimal, without
+# a leading zero or a + sign; everything else, dates included, is text (quote a text that
+# would otherwise read as a boolean or a number, such as 'yes', 'Yes' or '017'). Anchors (&),
+# aliases (*), tags (!!), directives (%), document markers (--- and ...), complex keys
+# (? key) and a key given twice are not allowed. Each setting has a type and a range, and a
+# key the source's kind does not have is refused (see "Add or remove a source" in the
+# README). A mistake stops the run before anything is fetched, and the error names the
+# file and the source and key, or for a YAML problem the line. To check this file and the
+# synonyms offline: .venv/bin/python -m news.config
 #
 # To add a blog, copy one of the feed entries, give it a new id, and set its url.
 # Switch a source on or off with enabled. Nothing else in the code needs to change.
@@ -349,7 +364,7 @@ sources:
     url: https://mathstodon.xyz/tags/leanprover.rss
     enabled: true
     filter: none
-    exclude_titles: '^(Lean 4 challenge \d+|Reto \d+ de Lean 4)\b'
+    exclude_title_starts: ["Lean 4 challenge #", "Reto # de Lean 4"]
     every: 1h
     note: The exercise series "Lean 4 challenge N" (and its Spanish twin "Reto N de Lean 4") is skipped; practice exercises are not news.
 
@@ -435,7 +450,7 @@ sources:
     url: https://github.com/anthropics/formal-math/commits/main.atom
     enabled: true
     filter: none
-    exclude_titles: '^(Merge pull request|Merge branch|Bump )'
+    exclude_title_starts: ["Merge pull request", "Merge branch", "Bump"]
     every: 1h
     note: One folder per result, each a paper with its Lean proof (VP != VNP, 3SUM and APSP, the Exponential Time Hypothesis). Merge commits repeat the commit before them, and Bump commits are dependency updates, so both are skipped.
 
@@ -447,7 +462,7 @@ sources:
     url: https://github.com/openai/math/commits/main.atom
     enabled: true
     filter: none
-    exclude_titles: '^(Merge pull request|Merge branch|Bump )'
+    exclude_title_starts: ["Merge pull request", "Merge branch", "Bump"]
     every: 1h
     note: OpenAI's manuscripts and Lean formalizations, updated a few times a month.
 
