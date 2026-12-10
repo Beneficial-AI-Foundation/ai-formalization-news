@@ -3,6 +3,42 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:da2b12901686db7c",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Formalized completeness of Peter B. Andrews’ higher-order logic in Isabelle/HOL. ~ Asta Halkjær Boserup, Jonathan Julián Huerta y Munive…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117761650185166621",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-10T10:56:19Z",
+   "fetched": "2026-12-10T11:25:07Z",
+   "source_text": "Formalized completeness of Peter B. Andrews’ higher-order logic in Isabelle/HOL. ~ Asta Halkjær Boserup, Jonathan Julián Huerta y Munive, Anders Schlichtkrull. https://jjhym.com.mx/files/preprints/2027-cpp-q0-completeness-preprint.pdf #IsabelleHOL #ITP #Logic",
+   "summary": "A formalization of completeness for Peter Andrews' higher-order logic in Isabelle/HOL, by Boserup, Huerta y Munive and Schlichtkrull.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:3a57abbd5fec6ae2",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence. ~…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117761609224374578",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-10T10:45:54Z",
+   "fetched": "2026-12-10T11:25:07Z",
+   "source_text": "Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence. ~ Rosidah et al. https://ejournal.abcollab.id/index.php/VOICE/article/view/1740/1041 #ITP #ATP #Teaching #Logic #Math",
+   "summary": "A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:6a7ffa244161f698",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -194,7 +230,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 227,
+    "hn_points": 229,
     "hn_comments": 199
    },
    "same_as": "u:9e5d683e023b351b"

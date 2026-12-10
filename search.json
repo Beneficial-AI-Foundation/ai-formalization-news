@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:da2b12901686db7c",
+   "social",
+   "#itp on Mathstodon",
+   "Formalized completeness of Peter B. Andrews’ higher-order logic in Isabelle/HOL. ~ Asta Halkjær Boserup, Jonathan Julián Huerta y Munive…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117761650185166621",
+   "2026-12-10T10:56:19Z",
+   "A formalization of completeness for Peter Andrews' higher-order logic in Isabelle/HOL, by Boserup, Huerta y Munive and Schlichtkrull.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:3a57abbd5fec6ae2",
+   "social",
+   "#itp on Mathstodon",
+   "Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence. ~…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117761609224374578",
+   "2026-12-10T10:45:54Z",
+   "A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
    "u:6a7ffa244161f698",
    "social",
    "#formalverification on Mathstodon",

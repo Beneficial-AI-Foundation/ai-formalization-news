@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-10T09:27:16Z</updated>
+ <updated>2026-12-10T11:25:07Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117761650185166621</id>
+  <title>Formalized completeness of Peter B. Andrews’ higher-order logic in Isabelle/HOL. ~ Asta Halkjær Boserup, Jonathan Julián Huerta y Munive…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117761650185166621" rel="alternate" />
+  <published>2026-12-10T10:56:19Z</published>
+  <updated>2026-12-10T10:56:19Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A formalization of completeness for Peter Andrews' higher-order logic in Isabelle/HOL, by Boserup, Huerta y Munive and Schlichtkrull. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117761609224374578</id>
+  <title>Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence. ~…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117761609224374578" rel="alternate" />
+  <published>2026-12-10T10:45:54Z</published>
+  <updated>2026-12-10T10:45:54Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence. (#itp on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://fosstodon.org/@vpavlyshyn/117761196212461579</id>
   <title>For an AI agent, that is a policy you can prove it never leaves. For a payment flow, a guarantee instead of a hope. For a protocol, a spec…</title>
@@ -660,37 +684,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Arxiv paper by David M. Russinoff presenting a formal theory of algebraic field extensions, tagged for ACL2. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05734</id>
-  <title>An Alternative Proof in ACL2(r) of Euler's Solution to the Basel Problem</title>
-  <link href="https://arxiv.org/abs/2612.05734" rel="alternate" />
-  <published>2026-12-03T14:02:04Z</published>
-  <updated>2026-12-07T12:28:03Z</updated>
-  <author>
-   <name>Ruben Gamboa</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r). (arXiv cs.LO, and 1 related item)</summary>
-  <content type="text">Presents a modern proof of Euler's solution to the Basel problem, formalized in ACL2(r). (arXiv cs.LO)
-
-Related items:
-- An alternative proof in ACL2(r) of Euler's solution to the Basel problem. ~ Ruben Gamboa. https://arxiv.org/abs/2612.05734 #ACL2 #ITP #Math (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744898534147368</content>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05731</id>
-  <title>A Mechanical Proof of Stirling's Approximation in ACL2(r)</title>
-  <link href="https://arxiv.org/abs/2612.05731" rel="alternate" />
-  <published>2026-12-03T14:01:43Z</published>
-  <updated>2026-12-07T12:28:03Z</updated>
-  <author>
-   <name>Ruben Gamboa</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r). (arXiv cs.LO, and 1 related item)</summary>
-  <content type="text">Mechanical proof of Stirling's approximation to the factorial and its logarithm in ACL2(r). (arXiv cs.LO)
-
-Related items:
-- A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744881212320253</content>
  </entry>
 </feed>

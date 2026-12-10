@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updated": "2026-12-10T09:27:16Z",
+ "updated": "2026-12-10T11:25:07Z",
  "items": [
+  {
+   "id": "u:da2b12901686db7c",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Formalized completeness of Peter B. Andrews’ higher-order logic in Isabelle/HOL. ~ Asta Halkjær Boserup, Jonathan Julián Huerta y Munive…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117761650185166621",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-10T10:56:19Z",
+   "fetched": "2026-12-10T11:25:07Z",
+   "source_text": "Formalized completeness of Peter B. Andrews’ higher-order logic in Isabelle/HOL. ~ Asta Halkjær Boserup, Jonathan Julián Huerta y Munive, Anders Schlichtkrull. https://jjhym.com.mx/files/preprints/2027-cpp-q0-completeness-preprint.pdf #IsabelleHOL #ITP #Logic",
+   "summary": "A formalization of completeness for Peter Andrews' higher-order logic in Isabelle/HOL, by Boserup, Huerta y Munive and Schlichtkrull.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.455775
+  },
+  {
+   "id": "u:3a57abbd5fec6ae2",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence. ~…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117761609224374578",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-10T10:45:54Z",
+   "fetched": "2026-12-10T11:25:07Z",
+   "source_text": "Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence. ~ Rosidah et al. https://ejournal.abcollab.id/index.php/VOICE/article/view/1740/1041 #ITP #ATP #Teaching #Logic #Math",
+   "summary": "A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20808.543279
+  },
   {
    "id": "u:6a7ffa244161f698",
    "type": "social",
@@ -181,7 +219,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 227,
+    "hn_points": 229,
     "hn_comments": 199
    },
    "same_as": "u:9e5d683e023b351b",
@@ -7615,47 +7653,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20787.791531
-  },
-  {
-   "id": "u:7e7ff93a0c8a5fcf",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117644039667708626",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-19T16:26:25Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Formalizing mathematics in Lean with AI (Session 4: Four areas, and your own theorem). ~ Michail Karatarakis. https://raw.githubusercontent.com/mkaratarakis/from-paper-to-proof/main/slides/BGSMath-Lean-session4-draft.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Session 4 slides of a course on formalizing mathematics in Lean with AI, covering four areas and a own theorem.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20787.779749
-  },
-  {
-   "id": "arxiv:2611.26221",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Sightline: Calibrated Data-Flow Summaries for LLM-Integrated Applications",
-   "url": "https://arxiv.org/abs/2611.26221",
-   "authors": [
-    "Zihao Xu",
-    "Yuekang Li",
-    "Ruitao Feng",
-    "Haifeng Shen"
-   ],
-   "published": "2026-11-19T15:00:25Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Programs increasingly call large language models (LLMs), filling prompt placeholders with program values and consuming the output. Such a call crosses the boundary between natural language and programming language (NL/PL). To follow data across it, an analysis needs a data-flow summary of which placeholders the output uses, but no code describes what the model does. Analyses of these LLM-integrated applications therefore taint every output with every input, creating spurious flows, or ask a second model to label each call, which is costly. We prove, and mechanize in Lean 4, that a…",
-   "summary": "Proves and mechanizes in Lean 4 a data-flow summary approach for calls from programs to LLMs in LLM-integrated applications.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20787.720027
   },
   {
    "id": "arxiv:2611.21299",
