@@ -174,15 +174,35 @@ runs; the executable does not depend on the proofs library.
   `config/sources.yaml`, except that with Claude off a screened copy does not reserve its id (a
   later ordinary copy is kept), while an ordinary copy rejected by keywords does. #32 may change
   this rule.
-- Zulip sources on a host other than `*.zulipchat.com` get `u:` ids from the whole link.
+- Zulip sources in the config: the config admits a Zulip source only on
+  `https://<name>.zulipchat.com`, with one label before `.zulipchat.com`, port 443 or none, and no
+  user part, path, query or fragment (D53). That rule decides which sources may be configured, not
+  what id a link gets.
+- Ids of delivered and stored links, whatever source delivered them (`make_id` in
+  `news/dedup.py`): `normalize_url` lower-cases scheme and host, drops a default port and `utm_*`
+  parameters, and drops the fragment unless the host ends in `.zulipchat.com` and the fragment
+  starts with `narrow/`. Then an arXiv link gets `arxiv:<id>`; a link whose host ends in
+  `.zulipchat.com` and whose fragment is `narrow/.../near/<n>` gets `zulip:<host>/<n>`, also on a
+  host with more labels (`a.b.zulipchat.com` gives `zulip:a.b.zulipchat.com/41` and `/42`); and any
+  other link gets `u:` and the first 16 hex digits of the SHA-1 of the normalised link. So a Zulip
+  link on another host loses its fragment first: messages 41 and 42 on `chat.example.org` share one
+  `u:` id.
 
 ### Configuration
 
 - `--config` is read as YAML when the program runs; a JSON copy made in CI can only serve the
   bundled default.
-- Patterns in `config/sources.yaml`, or in a file given with `--config`, match as Python's `re`
-  matches them, with the same flags. A simpler pattern language means changing both backends
-  together.
+- The config holds no regular expressions. A feed source's `exclude_title_starts` is a list of up
+  to 20 phrases (D53, `title_starts_with` in `news/sources/feed.py`). An entry is skipped when its
+  parsed title starts with a phrase (checked first, before the category filter) or, for a social
+  source, when its full text does: the entry's summary, else its first content value, with HTML
+  tags removed, entities decoded and whitespace collapsed (checked after the category filter, and
+  before the text is cut for display). A phrase matches from the first character of the text as
+  given, ASCII letters in either case and every other character exactly, with `#` taking one or
+  more ASCII digits (all of them). If the phrase's last character is an ASCII letter, digit or
+  `_`, or `#`, the next character of the text, if any, must not be an ASCII letter, digit or `_`;
+  any other phrase is a plain prefix (`a-` matches `a--b`, `Re:` matches `Re: x`). Both backends
+  read the config in the same YAML subset and check the same settings (D53).
 - Title keys already in `seen.json` stay valid: `normalize_title` uses NFKD, so "Ｌｅａｎ proof
   assistants" has a key, while ASCII-only folding would give it none. A change of rule needs a
   migration of the stored keys.

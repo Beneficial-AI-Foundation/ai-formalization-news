@@ -201,7 +201,7 @@ def test_commit_feeds_skip_merge_and_bump_commits(sid):
     content = fixture_path(sid).read_bytes()
     kept = [i["title"] for i in feed.parse(src, content, NOW)]
     everything = copy.deepcopy(src)
-    del everything.params["exclude_titles"]
+    del everything.params["exclude_title_starts"]
     all_titles = [i["title"] for i in feed.parse(everything, content, NOW)]
     assert any(t.startswith("Merge pull request") for t in all_titles)
     assert kept == [t for t in all_titles if not t.startswith(("Merge pull request", "Merge branch", "Bump "))]

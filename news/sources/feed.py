@@ -18,6 +18,49 @@ from news.util import from_struct_time, make_item, strip_html, truncate
 SOCIAL_TEXT_LIMIT = 300
 SOCIAL_TITLE_LIMIT = 140
 
+_DIGITS = "0123456789"
+_WORD = frozenset("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" + _DIGITS + "_")
+
+
+def _fold(ch: str) -> str:
+    """An ASCII capital in lower case; any other character as it is. str.lower() would also fold
+    other scripts (and the Kelvin sign to k), which a second backend would need tables for."""
+    return chr(ord(ch) + 32) if "A" <= ch <= "Z" else ch
+
+
+def _starts_with(text: str, phrase: str) -> bool:
+    """Whether `text` starts with `phrase` (see title_starts_with). One pass, no backtracking:
+    a # takes every ASCII digit there is, and the config refuses a # followed by a digit or
+    another #, which therefore could never match."""
+    i = 0
+    for ch in phrase:
+        if ch == "#":
+            start = i
+            while i < len(text) and text[i] in _DIGITS:
+                i += 1
+            if i == start:
+                return False
+        elif i < len(text) and _fold(text[i]) == _fold(ch):
+            i += 1
+        else:
+            return False
+    # A phrase ending in a word character, or in #, which matched digits, must not be followed by
+    # a word character ("Bump" skips "Bump lean" and "Bump: lean", not "Bumped"); any other
+    # phrase is a plain prefix ("a-" skips "a--b").
+    ends_in_word = phrase[-1] == "#" or phrase[-1] in _WORD
+    return not (ends_in_word and i < len(text) and text[i] in _WORD)
+
+
+def title_starts_with(text: str, phrases: list[str]) -> bool:
+    """Whether `text` starts with one of `phrases`, the rule of `exclude_title_starts` (Jin's
+    ruling of 10 Dec 2026, in place of a regular expression): matched from the first character
+    of the text as given; ASCII letters match either case, every other character only itself;
+    # stands for one or more ASCII digits; if the phrase's last character is a word character (an
+    ASCII letter, digit or underscore) or #, the next character of the text, if any, must not be a
+    word character, and any other phrase is a plain prefix. Each phrase reads the text once from
+    its start, never going back, so no title or post can make it slow."""
+    return any(_starts_with(text, phrase) for phrase in phrases)
+
 
 def fetch(source: Source, ctx: FetchContext) -> SourceResult:
     resp = ctx.http.get(source.url, conditional=ctx.conditional)
@@ -90,22 +133,21 @@ def parse(source: Source, content: bytes, now: datetime, problems: list[str] | N
     in `problems` when that is given; the rest of the feed still counts."""
     d = parse_feed(content)
     wanted_categories = {c.lower() for c in source.param("categories", []) or []}
-    exclude = source.param("exclude_titles")
-    excluded_title = re.compile(str(exclude), re.IGNORECASE) if exclude else None
+    excluded_starts = source.param("exclude_title_starts", [])
     items = []
     for entry in d.entries:
         link = entry_link(entry)
         if not link:
             continue
-        if excluded_title and excluded_title.search(entry.get("title") or ""):
+        if excluded_starts and title_starts_with(entry.get("title") or "", excluded_starts):
             continue  # for example a merge commit, which repeats the commit before it
         if wanted_categories:
             terms = {t.get("term", "").lower() for t in entry.get("tags") or []}
             if not terms & wanted_categories:
                 continue
         text = entry_text(entry)
-        if excluded_title and source.type == "social" and excluded_title.search(text):
-            continue  # a post has no title, so the pattern is matched against its text
+        if excluded_starts and source.type == "social" and title_starts_with(text, excluded_starts):
+            continue  # a post has no title, so its text is checked instead
         authors = entry_authors(entry)
         if source.type == "social":
             # Posts have no title: show the opening words, keep at most 300 characters,

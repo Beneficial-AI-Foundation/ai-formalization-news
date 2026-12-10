@@ -1,0 +1,363 @@
+[
+ {
+  "yaml": "a: true\n",
+  "value": {
+   "a": true
+  }
+ },
+ {
+  "yaml": "a: false\n",
+  "value": {
+   "a": false
+  }
+ },
+ {
+  "yaml": "a: True\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: FALSE\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: yes\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: Yes\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: YES\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: No\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: on\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: OFF\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: yEs\n",
+  "value": {
+   "a": "yEs"
+  }
+ },
+ {
+  "yaml": "a: oN\n",
+  "value": {
+   "a": "oN"
+  }
+ },
+ {
+  "yaml": "a: tRUE\n",
+  "value": {
+   "a": "tRUE"
+  }
+ },
+ {
+  "yaml": "a: null\n",
+  "value": {
+   "a": null
+  }
+ },
+ {
+  "yaml": "a:\n",
+  "value": {
+   "a": null
+  }
+ },
+ {
+  "yaml": "a: ~\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: Null\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: NULL\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: nULL\n",
+  "value": {
+   "a": "nULL"
+  }
+ },
+ {
+  "yaml": "a: 0\n",
+  "value": {
+   "a": 0
+  }
+ },
+ {
+  "yaml": "a: -3\n",
+  "value": {
+   "a": -3
+  }
+ },
+ {
+  "yaml": "a: 42\n",
+  "value": {
+   "a": 42
+  }
+ },
+ {
+  "yaml": "a: -0\n",
+  "value": {
+   "a": 0
+  }
+ },
+ {
+  "yaml": "a: 123456\n",
+  "value": {
+   "a": 123456
+  }
+ },
+ {
+  "yaml": "a: 1234567\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: -1234567\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 017\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 0x1F\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 0b11\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 1_000\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 1:30\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: +5\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 09\n",
+  "value": {
+   "a": "09"
+  }
+ },
+ {
+  "yaml": "a: 1e3\n",
+  "value": {
+   "a": "1e3"
+  }
+ },
+ {
+  "yaml": "a: 1.0\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: .5\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: .inf\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: .NaN\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 1.5e+3\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 1.5e3\n",
+  "value": {
+   "a": "1.5e3"
+  }
+ },
+ {
+  "yaml": "a: 2026-11-24\n",
+  "value": {
+   "a": "2026-11-24"
+  }
+ },
+ {
+  "yaml": "a: 2026-11-24 10:00:00\n",
+  "value": {
+   "a": "2026-11-24 10:00:00"
+  }
+ },
+ {
+  "yaml": "a: '017'\n",
+  "value": {
+   "a": "017"
+  }
+ },
+ {
+  "yaml": "a: \"yes\"\n",
+  "value": {
+   "a": "yes"
+  }
+ },
+ {
+  "yaml": "a: 'null'\n",
+  "value": {
+   "a": "null"
+  }
+ },
+ {
+  "yaml": "a: \"\\ud800\"\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: \"\\ud83d\\ude80\"\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: \"\\U0001F680\"\n",
+  "value": {
+   "a": "🚀"
+  }
+ },
+ {
+  "yaml": "a: \"🚀\"\n",
+  "value": {
+   "a": "🚀"
+  }
+ },
+ {
+  "yaml": "a: 🚀\n",
+  "value": {
+   "a": "🚀"
+  }
+ },
+ {
+  "yaml": "a: \"\\U00110000\"\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: \"\\x41\\t\"\n",
+  "value": {
+   "a": "A\t"
+  }
+ },
+ {
+  "yaml": "a: {b: [1, c], d: 'e'}\n",
+  "value": {
+   "a": {
+    "b": [
+     1,
+     "c"
+    ],
+    "d": "e"
+   }
+  }
+ },
+ {
+  "yaml": "a:\n  - 1\n  - b\n",
+  "value": {
+   "a": [
+    1,
+    "b"
+   ]
+  }
+ },
+ {
+  "yaml": "a: |\n  x\n  y\n",
+  "value": {
+   "a": "x\ny\n"
+  }
+ },
+ {
+  "yaml": "a: >-\n  x\n  y\n",
+  "value": {
+   "a": "x y"
+  }
+ },
+ {
+  "yaml": "a: b # a comment\n",
+  "value": {
+   "a": "b"
+  }
+ },
+ {
+  "yaml": "a: &x 1\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: *x\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: !!str 1\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: !t 1\n",
+  "refused": true
+ },
+ {
+  "yaml": "<<: {a: 1}\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: =\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 1\na: 2\n",
+  "refused": true
+ },
+ {
+  "yaml": "1: a\n",
+  "refused": true
+ },
+ {
+  "yaml": "true: a\n",
+  "refused": true
+ },
+ {
+  "yaml": "? a\n: 1\n",
+  "refused": true
+ },
+ {
+  "yaml": "{? a : 1}\n",
+  "refused": true
+ },
+ {
+  "yaml": "---\na: 1\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 1\n...\n",
+  "refused": true
+ },
+ {
+  "yaml": "%YAML 1.1\n---\na: 1\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: 1\n---\nb: 2\n",
+  "refused": true
+ },
+ {
+  "yaml": "a: b\u0007\n",
+  "refused": true
+ }
+]

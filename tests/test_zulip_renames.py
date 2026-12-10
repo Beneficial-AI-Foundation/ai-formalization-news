@@ -58,6 +58,18 @@ def test_a_message_keeps_its_id_when_its_topic_is_renamed_or_moved():
     assert zulip_message("https://example.org/#narrow/topic/x/near/1") is None
 
 
+def test_message_ids_follow_the_host_suffix_not_the_rule_for_configured_sites():
+    """make_id keys a message by its host's .zulipchat.com suffix and its near/<n>, whatever source
+    delivered the link: a host the config would refuse as a Zulip site (several labels) still
+    gets message ids, and a Zulip link on another host loses its fragment, so its messages share
+    one u: id (pinned as it is today, D53 and docs/LEAN_BACKEND.md)."""
+    fragment = "/#narrow/channel/7-general/topic/x/near/"
+    assert make_id("https://a.b.zulipchat.com" + fragment + "41") == "zulip:a.b.zulipchat.com/41"
+    assert make_id("https://a.b.zulipchat.com" + fragment + "42") == "zulip:a.b.zulipchat.com/42"
+    other = [make_id("https://chat.example.org" + fragment + n) for n in ("41", "42")]
+    assert other[0] == other[1] == link_id("https://chat.example.org/") and other[0].startswith("u:")
+
+
 def test_a_renamed_topic_is_not_added_again(tmp_path):
     first = _run(tmp_path, FixtureFetcher())
     titles = {i["title"] for i in _news(tmp_path) if i["source_id"] == "lean-zulip"}
