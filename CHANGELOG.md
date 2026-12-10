@@ -7,6 +7,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 ### Added
 
 - `docs/LEAN_BACKEND.md`: what the planned Lean backend must match, how the two backends are tested against each other, and the exact properties to be proved about it (issues #18 and #22) ([#35]).
+- Pull requests run the Python and JavaScript tests automatically, and so does main after each merge ([#40]).
 
 ### Fixed
 
@@ -74,3 +75,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#36]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/36
 [#37]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/37
 [#38]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/38
+[#40]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/40

@@ -135,6 +135,8 @@ Tests run offline from saved responses:
 node --test 'tests/js/*.test.mjs'
 ```
 
+GitHub runs both on every pull request and after each merge to main (`.github/workflows/test.yml`, Python 3.12 and Node 22).
+
 ## Add or remove a source
 
 Edit `config/sources.yaml`. Copy an existing entry, give it a new `id`, and set:
