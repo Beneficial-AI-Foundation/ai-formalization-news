@@ -3,6 +3,60 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:ffa2b1f85ce15f81",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean for machine learning researchers (Video). ~ Sean Welleck. https://youtu.be/kV598ytepMI #LeanProver #LeanLang #AI",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117761868422646876",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-10T11:51:49Z",
+   "fetched": "2026-12-10T12:33:16Z",
+   "source_text": "Lean for machine learning researchers (Video). ~ Sean Welleck. https://youtu.be/kV598ytepMI #LeanProver #LeanLang #AI",
+   "summary": "Sean Welleck shares a video of a talk titled Lean for machine learning researchers.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:355d23b8ec3c2db8",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean for machine learning researchers. ~ Sean Welleck. https://wellecks.com/data/welleck2026_lean_tutorial.pdf #LeanProver #LeanLang #AI",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117761860961849586",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-10T11:49:56Z",
+   "fetched": "2026-12-10T12:33:16Z",
+   "source_text": "Lean for machine learning researchers. ~ Sean Welleck. https://wellecks.com/data/welleck2026_lean_tutorial.pdf #LeanProver #LeanLang #AI",
+   "summary": "Sean Welleck shares a link to a Lean tutorial aimed at machine learning researchers.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/648859418",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "gesetz-lean: German law in Lean 4",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/gesetz-lean.3A.20German.20law.20in.20Lean.204/near/648859418",
+   "authors": [
+    "Karsten Kreh"
+   ],
+   "published": "2026-12-10T11:35:28Z",
+   "fetched": "2026-12-10T12:33:16Z",
+   "source_text": "Hi everyone! I've been formalising bits of German federal law in Lean 4: [gesetz-lean](https://github.com/KarstenKreh/gesetz-lean). Plain Lean, no Mathlib. Every definition quotes the statute it models, and CI checks those quotes against the official text. So far: legal deadlines from the Civil Code, the full seat allocation of the 2025 Bundestag election recomputed from official data, and parts of the basic income support rules. A side result is a list of 75 cross-references in federal law that point to repealed sections, 14 of them in penalty provisions. I built it with a lot of help from…",
+   "summary": "A Lean 4 project formalizes German federal law, with CI checking statute quotes, legal deadlines and the 2025 Bundestag seat allocation.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:da2b12901686db7c",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -230,7 +284,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 229,
+    "hn_points": 230,
     "hn_comments": 199
    },
    "same_as": "u:9e5d683e023b351b"
@@ -521,7 +575,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 763,
+    "hn_points": 764,
     "hn_comments": 212
    },
    "same_as": null,
@@ -731,7 +785,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 227,
-    "hn_comments": 228
+    "hn_comments": 229
    },
    "same_as": null
   },

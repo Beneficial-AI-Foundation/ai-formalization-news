@@ -14,6 +14,42 @@
  ],
  "rows": [
   [
+   "u:ffa2b1f85ce15f81",
+   "social",
+   "#leanprover on Mathstodon",
+   "Lean for machine learning researchers (Video). ~ Sean Welleck. https://youtu.be/kV598ytepMI #LeanProver #LeanLang #AI",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117761868422646876",
+   "2026-12-10T11:51:49Z",
+   "Sean Welleck shares a video of a talk titled Lean for machine learning researchers.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:355d23b8ec3c2db8",
+   "social",
+   "#leanprover on Mathstodon",
+   "Lean for machine learning researchers. ~ Sean Welleck. https://wellecks.com/data/welleck2026_lean_tutorial.pdf #LeanProver #LeanLang #AI",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117761860961849586",
+   "2026-12-10T11:49:56Z",
+   "Sean Welleck shares a link to a Lean tutorial aimed at machine learning researchers.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/648859418",
+   "lean",
+   "Lean Zulip announcements",
+   "gesetz-lean: German law in Lean 4",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/gesetz-lean.3A.20German.20law.20in.20Lean.204/near/648859418",
+   "2026-12-10T11:35:28Z",
+   "A Lean 4 project formalizes German federal law, with CI checking statute quotes, legal deadlines and the 2025 Bundestag seat allocation.",
+   "Karsten Kreh",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:da2b12901686db7c",
    "social",
    "#itp on Mathstodon",

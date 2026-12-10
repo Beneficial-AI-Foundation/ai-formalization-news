@@ -1,7 +1,64 @@
 {
  "version": 1,
- "updated": "2026-12-10T11:25:07Z",
+ "updated": "2026-12-10T12:33:16Z",
  "items": [
+  {
+   "id": "u:ffa2b1f85ce15f81",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean for machine learning researchers (Video). ~ Sean Welleck. https://youtu.be/kV598ytepMI #LeanProver #LeanLang #AI",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117761868422646876",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-10T11:51:49Z",
+   "fetched": "2026-12-10T12:33:16Z",
+   "source_text": "Lean for machine learning researchers (Video). ~ Sean Welleck. https://youtu.be/kV598ytepMI #LeanProver #LeanLang #AI",
+   "summary": "Sean Welleck shares a video of a talk titled Lean for machine learning researchers.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20808.589055
+  },
+  {
+   "id": "u:355d23b8ec3c2db8",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean for machine learning researchers. ~ Sean Welleck. https://wellecks.com/data/welleck2026_lean_tutorial.pdf #LeanProver #LeanLang #AI",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117761860961849586",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-10T11:49:56Z",
+   "fetched": "2026-12-10T12:33:16Z",
+   "source_text": "Lean for machine learning researchers. ~ Sean Welleck. https://wellecks.com/data/welleck2026_lean_tutorial.pdf #LeanProver #LeanLang #AI",
+   "summary": "Sean Welleck shares a link to a Lean tutorial aimed at machine learning researchers.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20808.587747
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/648859418",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "gesetz-lean: German law in Lean 4",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/gesetz-lean.3A.20German.20law.20in.20Lean.204/near/648859418",
+   "authors": [
+    "Karsten Kreh"
+   ],
+   "published": "2026-12-10T11:35:28Z",
+   "fetched": "2026-12-10T12:33:16Z",
+   "source_text": "Hi everyone! I've been formalising bits of German federal law in Lean 4: [gesetz-lean](https://github.com/KarstenKreh/gesetz-lean). Plain Lean, no Mathlib. Every definition quotes the statute it models, and CI checks those quotes against the official text. So far: legal deadlines from the Civil Code, the full seat allocation of the 2025 Bundestag election recomputed from official data, and parts of the basic income support rules. A side result is a list of 75 cross-references in federal law that point to repealed sections, 14 of them in penalty provisions. I built it with a lot of help from…",
+   "summary": "A Lean 4 project formalizes German federal law, with CI checking statute quotes, legal deadlines and the 2025 Bundestag seat allocation.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.482963
+  },
   {
    "id": "u:da2b12901686db7c",
    "type": "social",
@@ -219,7 +276,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 229,
+    "hn_points": 230,
     "hn_comments": 199
    },
    "same_as": "u:9e5d683e023b351b",
@@ -528,7 +585,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 763,
+    "hn_points": 764,
     "hn_comments": 212
    },
    "same_as": null,
@@ -708,7 +765,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 227,
-    "hn_comments": 228
+    "hn_comments": 229
    },
    "same_as": null,
    "group": "u:9e5d683e023b351b",
@@ -7594,65 +7651,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20783.83478
-  },
-  {
-   "id": "arxiv:2611.26754",
-   "type": "paper",
-   "source": "arXiv physics.chem-ph",
-   "source_id": "arxiv-api",
-   "title": "Self-verifiable LLM-driven science and why it needs human researchers",
-   "url": "https://arxiv.org/abs/2611.26754",
-   "authors": [
-    "Michael G. Medvedev",
-    "Nikolai V. Krivoshchapov",
-    "Stepan N. Ostarkov"
-   ],
-   "published": "2026-11-19T19:49:06Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Language models are now used throughout all sciences - for reading literature, extracting numbers from tables and spectra, analyzing data, drafting conclusions - and their answers arrive in the same polished confident tone whether they are right or wrong, so a result has to be re-derived by a human researcher before it can be relied on. The cost of that re-checking, not the ability to generate results, is what currently limits AI-assisted research. In the field of mathematics, this problem is solved by proof assistants like Lean 4 and Coq that let any formal statement and its proof be…",
-   "summary": "Argues that LLM-driven science needs human re-checking and contrasts it with proof assistants like Lean 4 and Coq in mathematics.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20783.825764
-  },
-  {
-   "id": "arxiv:2611.26507",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Hereditary permutations for simple types revisited: A baby case for University Algebra",
-   "url": "https://arxiv.org/abs/2611.26507",
-   "authors": [
-    "Thorsten Altenkirch"
-   ],
-   "published": "2026-11-19T17:55:44Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "It is a classical result that the definable isomorphisms of the simply typed $λ$-calculus with function types are exactly the hereditary permutations, and that they are generated by $A \\to B \\to C \\cong B \\to A \\to C$ and congruence. We give a new proof of this result that stays inside $β$-normal $η$-long typed terms and uses no completeness theorem: an induction that descends through both components of an isomorphism at once. It proceeds by showing that both components are linear terms: relevance follows from one of the inverse equations, and no copying from relevance of the other…",
-   "summary": "New proof that hereditary permutations of simply typed lambda-calculus isomorphisms are definable, staying within normal typed terms.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20787.841775
-  },
-  {
-   "id": "u:c6031e195e7bf55c",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Digitalizing Physics in Lean 4 (An open-source, community project to digitalize results from physics into Lean 4). https://physlib.io/…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117644106361880190",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-19T16:43:23Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Digitalizing Physics in Lean 4 (An open-source, community project to digitalize results from physics into Lean 4). https://physlib.io/ #LeanProver #LeanLang #ITP #Physics",
-   "summary": "PhysLib, a community project digitalizing physics results into Lean 4.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20787.791531
   },
   {
    "id": "arxiv:2611.21299",

@@ -3,12 +3,48 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-10T11:25:07Z</updated>
+ <updated>2026-12-10T12:33:16Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117761868422646876</id>
+  <title>Lean for machine learning researchers (Video). ~ Sean Welleck. https://youtu.be/kV598ytepMI #LeanProver #LeanLang #AI</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117761868422646876" rel="alternate" />
+  <published>2026-12-10T11:51:49Z</published>
+  <updated>2026-12-10T11:51:49Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Sean Welleck shares a video of a talk titled Lean for machine learning researchers. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117761860961849586</id>
+  <title>Lean for machine learning researchers. ~ Sean Welleck. https://wellecks.com/data/welleck2026_lean_tutorial.pdf #LeanProver #LeanLang #AI</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117761860961849586" rel="alternate" />
+  <published>2026-12-10T11:49:56Z</published>
+  <updated>2026-12-10T11:49:56Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Sean Welleck shares a link to a Lean tutorial aimed at machine learning researchers. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/gesetz-lean.3A.20German.20law.20in.20Lean.204/near/648859418</id>
+  <title>gesetz-lean: German law in Lean 4</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/gesetz-lean.3A.20German.20law.20in.20Lean.204/near/648859418" rel="alternate" />
+  <published>2026-12-10T11:35:28Z</published>
+  <updated>2026-12-10T11:35:28Z</updated>
+  <author>
+   <name>Karsten Kreh</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean 4 project formalizes German federal law, with CI checking statute quotes, legal deadlines and the 2025 Bundestag seat allocation. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117761650185166621</id>
   <title>Formalized completeness of Peter B. Andrews’ higher-order logic in Isabelle/HOL. ~ Asta Halkjær Boserup, Jonathan Julián Huerta y Munive…</title>
@@ -641,48 +677,5 @@ Related items:
   </author>
   <category term="blog" />
   <summary type="text">An obituary-style post arguing P-256, a widely used elliptic curve, is being weakened or retired, with a Hacker News discussion linked. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.10971</id>
-  <title>EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories</title>
-  <link href="https://arxiv.org/abs/2612.10971" rel="alternate" />
-  <published>2026-12-07T12:39:07Z</published>
-  <updated>2026-12-07T12:39:07Z</updated>
-  <author>
-   <name>Wenbin Che</name>
-  </author>
-  <author>
-   <name>Hongce Zhang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents EvoSVA, a multi-agent LLM framework that generates SystemVerilog assertions for hardware formal verification. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05743</id>
-  <title>Treesets: Efficient Finite Sets with Unique Representations</title>
-  <link href="https://arxiv.org/abs/2612.05743" rel="alternate" />
-  <published>2026-12-03T14:03:25Z</published>
-  <updated>2026-12-07T12:28:03Z</updated>
-  <author>
-   <name>Grant Jurgensen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps. (arXiv cs.LO, and 1 related item)</summary>
-  <content type="text">Treeset library for ACL2 giving unique representations of finite sets with logarithmic-time operations via hash-ordered treaps. (arXiv cs.LO)
-
-Related items:
-- Treesets: Efficient finite sets with unique representations. ~ Grant Jurgensen. https://arxiv.org/abs/2612.05743 #ACL2 #ITP (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744914342140366</content>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117744908206383287</id>
-  <title>A formal theory of algebraic field extensions. ~ David M. Russinoff. https://arxiv.org/abs/2612.05741 #ACL2 #ITP #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744908206383287" rel="alternate" />
-  <published>2026-12-07T11:58:37Z</published>
-  <updated>2026-12-07T11:58:37Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Arxiv paper by David M. Russinoff presenting a formal theory of algebraic field extensions, tagged for ACL2. (#itp on Mathstodon)</summary>
  </entry>
 </feed>
