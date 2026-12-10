@@ -9,6 +9,10 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - `docs/LEAN_BACKEND.md`: what the planned Lean backend must match, how the two backends are tested against each other, and the exact properties to be proved about it (issues #18 and #22) ([#35]).
 - Pull requests run the Python and JavaScript tests automatically, and so does main after each merge ([#40]).
 
+### Changed
+
+- `docs/LEAN_BACKEND.md` now states the rules the Python changes of phase 0 settled, which the Lean backend must follow: how a row with a bad link or text is skipped and where it is reported, the config rules and the list of title starts (so the Lean backend needs no regular-expression engine), the time limits and retries, and the fixed wording of errors and warnings ([#41]).
+
 ### Fixed
 
 - A character that XML does not allow, such as a control character in a title, no longer makes the Atom feed unreadable. Rare malformed links, such as one with a repeated default port or extra slashes, are now normalised in one pass, and a link with no host is skipped. Top's points are counted as a whole number. A number in an archive file that Python would change on reading, such as a count written as a decimal, now stops the run with a clear error, as does a `stale_after_days` over 3650. These let the Lean backend match the rules exactly ([#34]).
@@ -76,3 +80,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#37]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/37
 [#38]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/38
 [#40]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/40
+[#41]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/41
