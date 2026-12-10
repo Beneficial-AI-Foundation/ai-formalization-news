@@ -56,7 +56,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 213,
-    "hn_comments": 196
+    "hn_comments": 198
    },
    "same_as": "u:9e5d683e023b351b"
   },
@@ -95,6 +95,24 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:c6fc9559d3306599"
+  },
+  {
+   "id": "u:bb48e4735ae95e88",
+   "type": "lean",
+   "source": "Lean community blog",
+   "source_id": "lean-blog",
+   "title": "Modernizing the mathlib cache infrastructure (we need your help!)",
+   "url": "https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure",
+   "authors": [
+    "Marcelo Lynch (Mathlib Initiative)"
+   ],
+   "published": "2026-12-09T12:00:00Z",
+   "fetched": "2026-12-10T03:29:26Z",
+   "source_text": "TL;DR. To reduce pressure on the mathlib caching infrastructure and avoid disruptions as we work on deprecating cache endpoints used by older mathlib versions, we ask that projects depending on mathlib follow these instructions: Starting a new formalization project? Use the most recent Lean and mathlib versions you can! On mathlib v4.34.0 or later: no need to take action, although bumping to recent versions of the toolchain is always recommended. On mathlib v4.27.0 up to v4.34.0-rc2, set MATHLIB_CACHE_GET_URL=https://cache.mathlib.org/mathlib4 wherever you run lake exe cache get. For mathlib…",
+   "summary": "Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "zulip:leanprover.zulipchat.com/648458135",
@@ -255,8 +273,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 751,
-    "hn_comments": 207
+    "hn_points": 752,
+    "hn_comments": 209
    },
    "same_as": null,
    "also_from": [
@@ -298,8 +316,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 495,
-    "hn_comments": 198
+    "hn_points": 496,
+    "hn_comments": 200
    },
    "same_as": null
   },
@@ -397,7 +415,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 227,
-    "hn_comments": 224
+    "hn_comments": 225
    },
    "same_as": null
   },

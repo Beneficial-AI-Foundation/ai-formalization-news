@@ -74,6 +74,18 @@
    "u:c6fc9559d3306599"
   ],
   [
+   "u:bb48e4735ae95e88",
+   "lean",
+   "Lean community blog",
+   "Modernizing the mathlib cache infrastructure (we need your help!)",
+   "https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure",
+   "2026-12-09T12:00:00Z",
+   "Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated.",
+   "Marcelo Lynch (Mathlib Initiative)",
+   "lean-blog",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/648458135",
    "lean",
    "Lean Zulip announcements",
