@@ -910,7 +910,8 @@ def test_the_offline_check_refuses_arguments_it_does_not_know():
         assert e.value.code == 2
     r = subprocess.run([sys.executable, "-B", "-m", "news.config", "config/sources.yaml", "--synonyms", "bad.yaml"],
                        cwd=ROOT, capture_output=True, text=True)
-    assert r.returncode == 2 and "unrecognized arguments: --synonyms bad.yaml" in r.stderr
+    # Python 3.12's argparse reads bad.yaml as the second path and names only --synonyms; 3.10 names both.
+    assert r.returncode == 2 and "unrecognized arguments: --synonyms" in r.stderr
 
 
 def test_the_synonyms_file_is_read_once(tmp_path, monkeypatch):
