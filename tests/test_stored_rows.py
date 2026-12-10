@@ -79,7 +79,7 @@ def test_entry_with_unreadable_link_costs_only_itself(module, source_id, body, k
     src = load_config().source(source_id)
     problems: list[str] = []
     assert [i["url"] for i in module.parse(src, body, NOW, problems)] == [kept]
-    assert len(problems) == 1 and "bad link" in problems[0] and BAD_HOST in problems[0]
+    assert len(problems) == 1 and "bad link" in problems[0] and json.dumps(BAD_HOST)[1:-1] in problems[0]
     assert [i["url"] for i in module.parse(src, body, NOW)] == [kept]  # without a problems list too
     res = module.fetch(src, _ctx(body))
     assert [i["url"] for i in res.items] == [kept]
@@ -142,10 +142,10 @@ def test_incoming_text_that_cannot_be_written_skips_its_row():
     items = hf_papers.parse(load_config().source("hf-daily-papers"), HF_REPLY, NOW)
     good, problems = prepare_items(items, Validator())
     assert [i["url"] for i in good] == ["https://arxiv.org/abs/2611.00002"]
-    assert problems == ["'https://arxiv.org/abs/2611.00001': title cannot be written as UTF-8"]
+    assert problems == ['"https://arxiv.org/abs/2611.00001": title cannot be written as UTF-8']
     # Any text, lists included.
     item = dict(good[0], authors=["B", "\udfff"])
-    assert prepare_items([item], Validator())[1] == ["'https://arxiv.org/abs/2611.00002': authors/1 cannot be written as UTF-8"]
+    assert prepare_items([item], Validator())[1] == ['"https://arxiv.org/abs/2611.00002": authors/1 cannot be written as UTF-8']
 
 
 def test_run_keeps_the_good_row_of_a_reply_with_an_unwritable_text(tmp_path):
@@ -161,7 +161,7 @@ def test_run_keeps_the_good_row_of_a_reply_with_an_unwritable_text(tmp_path):
 def test_unwritable_text_paths():
     assert unwritable_text({"a": ["x", {"b": "ok"}], "c": "fine"}) is None
     assert unwritable_text("\ud800") == "text"
-    assert unwritable_text({"engagement": {"\ud800": 1}}) == "engagement/'\\ud800' (a key)"
+    assert unwritable_text({"engagement": {"\ud800": 1}}) == 'engagement/"\\ud800" (a key)'
     assert unwritable_text({"also_from": ["x", "y\udc80"]}) == "also_from/1"
 
 
@@ -196,7 +196,7 @@ def test_stored_link_that_does_not_normalise_stops_the_run_before_fetching(tmp_p
     _store(tmp_path, [good, _row(url, "A bad link", item_id="u:0000000000000bad")])
     before = _all_files(tmp_path)
     fetcher = FixtureFetcher()
-    with pytest.raises(SchemaError, match=r"item 'u:0000000000000bad' \(number \d\): link .* does not normalise"):
+    with pytest.raises(SchemaError, match=r'item "u:0000000000000bad" \(number \d\): link .* does not normalise'):
         _run(tmp_path, fetcher)
     assert fetcher.calls == {} and _all_files(tmp_path) == before
 
@@ -207,7 +207,7 @@ def test_stored_text_that_cannot_be_written_stops_the_run_before_fetching(tmp_pa
     assert "\\ud800" in (data / "archive" / "2026-11.json").read_text()
     before = _all_files(tmp_path)
     fetcher = FixtureFetcher()
-    with pytest.raises(SchemaError, match=f"item '{bad['id']}' \\(number \\d\\): title cannot be written as UTF-8"):
+    with pytest.raises(SchemaError, match=f'item "{bad["id"]}" \\(number \\d\\): title cannot be written as UTF-8'):
         _run(tmp_path, fetcher)
     assert fetcher.calls == {} and _all_files(tmp_path) == before
 
@@ -249,7 +249,8 @@ def test_output_that_cannot_be_written_leaves_every_file_as_it_was(tmp_path, mon
     assert "feed.xml cannot be written as UTF-8" in str(failed.value) and "no file was written" in str(failed.value)
 
 
-@pytest.mark.parametrize("error,shown", [(RuntimeError, "RuntimeError: broken \\ud800"), (FetchError, "broken \\ud800")])
+@pytest.mark.parametrize("error,shown", [(RuntimeError, "unexpected error while reading the reply"),
+                                         (FetchError, "broken \\ud800")])
 def test_source_error_quoting_a_lone_surrogate_does_not_stop_the_others(tmp_path, capsys, monkeypatch, error, shown):
     """With the real logger: printed raw, the error would fail in the handler and stop the loop.
     Standard output is strict, as on the runner; standard error escapes, as Python's always does
@@ -425,19 +426,19 @@ def test_accept_matches():
     matches, errors = accept_matches(answers, check, sent)
     assert matches == {"a": "b", "d": None}
     assert errors == [
-        "ignored a same-story answer for 'a': not asked, or repeated",
-        "ignored a same-story answer for 'zz': not asked, or repeated",
-        f"ignored a same-story answer for 'b': 'b' is the item itself, not sent, or more than {WINDOW.days} days apart",
-        f"ignored a same-story answer for 'c': 'far' is the item itself, not sent, or more than {WINDOW.days} days apart",
-        f"ignored a same-story answer for 'e': 'nope' is the item itself, not sent, or more than {WINDOW.days} days apart",
+        'ignored a same-story answer for "a": not asked, or repeated',
+        'ignored a same-story answer for "zz": not asked, or repeated',
+        f'ignored a same-story answer for "b": "b" is the item itself, not sent, or more than {WINDOW.days} days apart',
+        f'ignored a same-story answer for "c": "far" is the item itself, not sent, or more than {WINDOW.days} days apart',
+        f'ignored a same-story answer for "e": "nope" is the item itself, not sent, or more than {WINDOW.days} days apart',
         "no same-story answer for 1 item(s): f",
     ]
     assert accept_matches([], [], sent) == ({}, [])
     # The first answer for an id decides, even when it is unusable: a later one is a repeat.
     matches, errors = accept_matches([("a", "a"), ("a", "b")], [sent["a"]], sent)
     assert matches == {} and errors == [
-        f"ignored a same-story answer for 'a': 'a' is the item itself, not sent, or more than {WINDOW.days} days apart",
-        "ignored a same-story answer for 'a': not asked, or repeated",
+        f'ignored a same-story answer for "a": "a" is the item itself, not sent, or more than {WINDOW.days} days apart',
+        'ignored a same-story answer for "a": not asked, or repeated',
     ]
 
 
@@ -486,7 +487,7 @@ def test_link_that_is_not_text_costs_only_its_row(tmp_path):
                      url="https://example.org/good", published=NOW - timedelta(hours=1), fetched=NOW)
     meta = _run(tmp_path, _Rows([bad, good]), cfg=cfg)
     xena = next(s for s in meta["sources"] if s["id"] == "xena")
-    assert xena["status"] == "ok" and xena["fetched"] == 1 and "bad link '17': not text" in xena["warning"]
+    assert xena["status"] == "ok" and xena["fetched"] == 1 and 'bad link "17": not text' in xena["warning"]
 
 
 def test_row_is_checked_before_its_link_is_normalised():
@@ -499,7 +500,7 @@ def test_row_is_checked_before_its_link_is_normalised():
     good, problems = prepare_items([row("https://example.org/tag#\ud800", "First copy"),
                                     row("https://example.org/tag", "Second copy")], Validator())
     assert [i["title"] for i in good] == ["Second copy"]
-    assert problems == ["'https://example.org/tag#\\ud800': url cannot be written as UTF-8"]
+    assert problems == ['"https://example.org/tag#\\ud800": url cannot be written as UTF-8']
 
 
 def test_arxiv_warning_names_the_link_that_failed():
@@ -508,7 +509,7 @@ def test_arxiv_warning_names_the_link_that_failed():
 </feed>""".encode()
     problems: list[str] = []
     assert arxiv.parse(load_config().source("arxiv-api"), body, NOW, problems) == []
-    assert problems[0].startswith(f"bad link 'http://arxiv.org{BAD_HOST}/abs/2611.00001v1'")
+    assert problems[0].startswith(f"bad link {json.dumps('http://arxiv.org' + BAD_HOST + '/abs/2611.00001v1')}")
 
 
 # ---------- a Zulip topic whose name cannot be written ----------
@@ -532,7 +533,7 @@ def test_zulip_topic_with_an_unwritable_name_costs_only_itself(monkeypatch, topi
     http = _FakeZulip({"general": fresh + odd}, firsts={"Fresh topic": fresh[0], topic: odd[0]})
     result = zulip.fetch(load_config().source("lean-zulip-discussions"), FetchContext(http=http, now=NOW, keywords=[]))
     assert [i["title"] for i in result.items] == ["Fresh topic"]
-    assert result.warnings == [f"1 unreadable entry skipped, first: topic {zulip.writable(topic)!r} in #general: "
+    assert result.warnings == [f"1 unreadable entry skipped, first: topic {json.dumps(topic)} in #general: "
                                "a name cannot be written as UTF-8"]
     looked_up = [r["topic"] for r in http.requests if "topic" in r]
     assert looked_up == (["Fresh topic"] if "\ud800" in topic else ["Fresh topic", topic])

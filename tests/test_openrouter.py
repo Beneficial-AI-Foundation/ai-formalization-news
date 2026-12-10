@@ -141,7 +141,7 @@ def test_no_fallback_without_a_second_route(monkeypatch, anthropic_key, openrout
     backup = FakeClaude()
     r = claude.judge(ITEMS, load_config().claude, client=FakeClaude(error=_no_credit()), fallback_client=backup)
     assert not r.judgements and not r.fallback and backup.requests == []
-    assert any(e.startswith("BadRequestError") for e in r.errors)
+    assert f"HTTP 400 invalid_request_error: {CREDIT} (items: " in r.errors[0]
 
 
 def test_fallback_through_the_real_sdk(monkeypatch):

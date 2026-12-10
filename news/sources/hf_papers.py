@@ -26,7 +26,7 @@ def parse(source: Source, content: bytes, now: datetime) -> list[dict[str, Any]]
     try:
         data = json.loads(content, parse_int=bounded_int)
     except ValueError as e:
-        raise FetchError(f"daily papers response is not JSON: {e}") from e
+        raise FetchError("daily papers response is not JSON") from e
     if not isinstance(data, list):
         raise FetchError("daily papers response is not a list")
     items = []

@@ -1,15 +1,20 @@
-"""Shared test helpers. Every test runs offline: opening a socket fails."""
+"""Shared test helpers. Every test runs offline: opening a socket fails. No test waits in real
+time: `time.sleep` fails, and the run's own waits (`news.util.sleep`) return at once."""
 
 from __future__ import annotations
 
 import socket
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from types import SimpleNamespace
 from typing import Any
 
 import pytest
+import requests
+import urllib3
 
+from news import util
 from news.claude import MATCH_PROMPT
 from news.config import load_config
 from news.net import FetchError
@@ -30,6 +35,9 @@ PARSERS = {
 }
 
 
+REAL_CONNECT = socket.socket.connect
+
+
 @pytest.fixture(autouse=True)
 def no_network(monkeypatch):
     def guard(*args, **kwargs):
@@ -37,6 +45,155 @@ def no_network(monkeypatch):
 
     monkeypatch.setattr(socket.socket, "connect", guard)
     monkeypatch.setattr(socket, "create_connection", guard)
+
+
+NO_NETRC = Path(__file__).parent / "no-such-netrc"  # never created
+
+
+@pytest.fixture(autouse=True)
+def no_netrc(monkeypatch):
+    """`requests` looks for credentials in ~/.netrc before sending; tests must not read the
+    developer's."""
+    monkeypatch.setenv("NETRC", str(NO_NETRC))
+
+
+@pytest.fixture
+def loopback(monkeypatch):
+    """Let a test connect to a server of its own on 127.0.0.1, and nowhere else."""
+    def connect(sock, address):
+        if address[0] != "127.0.0.1":
+            raise RuntimeError("tests must not use the network")
+        return REAL_CONNECT(sock, address)
+
+    monkeypatch.setattr(socket.socket, "connect", connect)
+
+
+@pytest.fixture(autouse=True)
+def no_real_sleep(monkeypatch):
+    """A retry wait or arXiv's pause returns at once; anything else that sleeps (such as the SDK's
+    own retries, which the code switches off) fails the test instead of waiting."""
+    def guard(seconds):
+        raise RuntimeError(f"tests must not sleep in real time ({seconds} s)")
+
+    monkeypatch.setattr(time, "sleep", guard)
+    monkeypatch.setattr(util, "sleep", lambda seconds: None)
+
+
+class FakeClock:
+    """Stands in for `news.util.clock`, `sleep`, `wall_clock` and `jitter`: time moves only when a
+    test says so or something waits, and every wait is recorded. `late` makes each wait end that
+    much later than asked (a busy runner); `random` is what `jitter` returns."""
+
+    def __init__(self, start: float = 1000.0, wall: float = 1_800_000_000.0):
+        self.now = start
+        self.start, self.wall_start = start, wall
+        self.waits: list[float] = []
+        self.late = 0.0
+        self.random = 0.5
+
+    def __call__(self) -> float:
+        return self.now
+
+    def wall_clock(self) -> float:
+        return self.wall_start + (self.now - self.start)
+
+    def sleep(self, seconds: float) -> None:
+        self.waits.append(seconds)
+        self.now += seconds + self.late
+
+    def advance(self, seconds: float) -> None:
+        self.now += seconds
+
+
+@pytest.fixture
+def clock(monkeypatch):
+    c = FakeClock()
+    monkeypatch.setattr(util, "clock", c)
+    monkeypatch.setattr(util, "sleep", c.sleep)
+    monkeypatch.setattr(util, "wall_clock", c.wall_clock)
+    monkeypatch.setattr(util, "jitter", lambda: c.random)
+    return c
+
+
+class FakeSock:
+    """Records the timeouts HttpClient sets on the socket before each body read."""
+
+    def __init__(self):
+        self.timeouts: list[float] = []
+
+    def settimeout(self, seconds: float) -> None:
+        self.timeouts.append(seconds)
+
+
+class FakeRaw:
+    """A reply body for ScriptedAdapter, read as `requests` gives it to HttpClient (`read1`). Each
+    read returns the next chunk and moves `clock` on by `per_read` seconds (one number, or one per
+    read, the last repeated); `error` is raised once the chunks are used up. `connection.sock`
+    records the socket timeouts set before each read. Closing takes `close_delay` seconds.
+    `stream` is how `requests` itself reads a body (a redirect's, before following it)."""
+
+    def __init__(self, chunks: list[bytes], clock: FakeClock | None = None, per_read: float | list[float] = 0.0,
+                 error: Exception | None = None, close_delay: float = 0.0):
+        self.chunks, self.clock, self.error, self.close_delay = list(chunks), clock, error, close_delay
+        self.per_read = list(per_read) if isinstance(per_read, list) else [per_read]
+        self.reads = 0
+        self.status, self.reason, self.headers = 200, "OK", {}
+        self.connection = SimpleNamespace(sock=FakeSock())
+
+    def read1(self, amt=None, decode_content=None) -> bytes:
+        self.reads += 1
+        if self.clock is not None:
+            self.clock.advance(self.per_read[min(self.reads, len(self.per_read)) - 1])
+        if self.chunks:
+            return self.chunks.pop(0)
+        if self.error is not None:
+            raise self.error
+        return b""
+
+    def stream(self, amt=None, decode_content=None):
+        while self.chunks:
+            yield self.chunks.pop(0)
+        if self.error is not None:
+            raise self.error
+
+    def close(self) -> None:
+        if self.clock is not None and self.close_delay:
+            self.clock.advance(self.close_delay)
+            self.close_delay = 0.0
+
+
+class ScriptedAdapter(requests.adapters.BaseAdapter):
+    """A `requests` transport that answers from a script, one step per attempt: an exception to
+    raise, (status, headers, body) with the body as bytes or a FakeRaw, or a function of the
+    request that returns one of those. `sent` records each attempt's URL, headers and timeout."""
+
+    def __init__(self, script):
+        super().__init__()
+        self.script = list(script)
+        self.sent: list[dict[str, Any]] = []
+
+    def send(self, request, stream=False, timeout=None, verify=True, cert=None, proxies=None):
+        self.sent.append({"url": request.url, "headers": dict(request.headers), "timeout": timeout, "stream": stream})
+        step = self.script.pop(0)
+        if callable(step):
+            step = step(request)
+        if isinstance(step, BaseException):
+            raise step
+        status, headers, body = step
+        raw = body if isinstance(body, FakeRaw) else FakeRaw([body] if body else [])
+        raw.status, raw.headers = status, urllib3.HTTPHeaderDict(headers)
+        return requests.adapters.HTTPAdapter().build_response(request, raw)
+
+    def close(self):
+        pass
+
+
+def scripted_session(script) -> tuple[requests.Session, ScriptedAdapter]:
+    session, adapter = requests.Session(), ScriptedAdapter(script)
+    session.trust_env = False  # no proxies or ~/.netrc credentials from the developer's machine
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    return session, adapter
 
 
 @pytest.fixture(autouse=True)

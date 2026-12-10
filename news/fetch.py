@@ -7,8 +7,8 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
-import time
 import traceback
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
@@ -21,7 +21,7 @@ from news.keywords import compile_keywords
 from news.net import FetchError, HttpClient
 from news.sources import FetchContext, SourceResult, fetcher_for
 from news.store import Validator, row_problem
-from news.util import iso, parse_iso, unwritable_text, utcnow, writable
+from news.util import LINK_LIMIT, Deadline, clip, iso, parse_iso, quoted, unwritable_text, utcnow, writable
 
 US_EASTERN = ZoneInfo("America/New_York")
 # A little under the nominal interval, because scheduled runs start a few minutes late.
@@ -29,8 +29,10 @@ INTERVALS = {"1h": timedelta(minutes=50), "6h": timedelta(hours=5, minutes=50)}
 # arXiv posts new papers around midnight US Eastern; an hour of margin avoids racing it.
 DAILY_HOUR_EASTERN = 1
 DEFAULT_MAX_AGE_DAYS = 30
-# No new source starts after this many seconds, so the run keeps time to save and deploy.
-FETCH_BUDGET_SECONDS = 150
+PATH_LIMIT = 100  # characters of a field's path in a problem line
+# The fetch stage ends this many seconds after the run starts (D54): no request, retry or wait
+# passes that point, and a source not started by then is fetched on the next run.
+FETCH_SECONDS = 150
 
 
 @dataclass
@@ -109,7 +111,7 @@ def note_last_post(src: Source, st: dict[str, Any], rep: SourceReport, items: li
     else:
         return
     rep.stale = True
-    rep.warning = f"{rep.warning[:300 - len(note) - 2]}; {note}" if rep.warning else note
+    rep.warning = f"{clip(rep.warning, 300 - len(note) - 2)}; {note}" if rep.warning else note
 
 
 def is_due(source: Source, last_fetch: str | None, now: datetime) -> bool:
@@ -137,6 +139,16 @@ def within_age(source: Source, items: list[dict[str, Any]], now: datetime, max_a
     return sorted((i for i in items if i["published"] >= cut), key=lambda i: i["published"], reverse=True)
 
 
+def json_text(value: Any) -> str:
+    """A value as compact JSON (ASCII escapes, an object's keys in sorted order), or `?` for one JSON
+    cannot write (NaN and infinities included): for a problem line that shows a link that is not
+    text. The same value always reads the same, whatever order the reply gave its keys."""
+    try:
+        return json.dumps(value, separators=(",", ":"), sort_keys=True, allow_nan=False)
+    except (TypeError, ValueError):
+        return "?"
+
+
 def prepare_items(items: list[dict[str, Any]], validator: Validator) -> tuple[list[dict[str, Any]], list[str]]:
     """Check that every text of the item as delivered can be written as UTF-8, normalise its
     link, set the id, and check the item against the schema. A malformed item is dropped on its
@@ -145,23 +157,23 @@ def prepare_items(items: list[dict[str, Any]], validator: Validator) -> tuple[li
     for item in items:
         url = item.get("url")
         if not isinstance(url, str):
-            problems.append(f"bad link {str(url)[:80]!r}: not text")
+            problems.append(f"bad link {quoted(json_text(url), LINK_LIMIT)}: not text")
             continue
         # A lone surrogate (a JSON reply's "\ud800") would stop the run when its file is written.
         # The item is checked as delivered: normalising could drop the part that holds one.
         where = unwritable_text(item)
         if where:
-            problems.append(f"{url[:80]!r}: {where} cannot be written as UTF-8")
+            problems.append(f"{quoted(url, LINK_LIMIT)}: {clip(where, PATH_LIMIT)} cannot be written as UTF-8")
             continue
         try:
             item["url"] = normalize_url(url)
             item["id"] = make_id(item["url"])
-        except ValueError as e:
-            problems.append(f"bad link {url[:80]!r}: {e}")
+        except ValueError:  # Python's message (it can quote the host) is not ours to show
+            problems.append(f"bad link {quoted(url, LINK_LIMIT)}: not readable")
             continue
         err = row_problem(item, validator)  # the schema, as the archive's own check reads a row
         if err:
-            problems.append(f"{item.get('url', '')[:80]}: {err}")
+            problems.append(f"{quoted(item['url'], LINK_LIMIT)}: {err}")
             continue
         good.append(item)
     return good, problems
@@ -178,14 +190,24 @@ def fetch_sources(
     only: set[str] | None = None,
     fetcher: Callable[[str], Callable[[Source, FetchContext], SourceResult]] = fetcher_for,
     max_age_days: int = DEFAULT_MAX_AGE_DAYS,
-    budget_seconds: float | None = FETCH_BUDGET_SECONDS,
+    budget_seconds: float | None = FETCH_SECONDS,
     log: Callable[[str], None] = print,
+    deadline: Deadline | None = None,
 ) -> list[SourceReport]:
-    """Fetch due sources. `state["sources"][id]["last_fetch"]` is updated on success."""
+    """Fetch due sources. `state["sources"][id]["last_fetch"]` is updated on success.
+
+    The stage ends at `deadline` (the run passes its fetch end, counted from the run's start),
+    or else `budget_seconds` after this call (no end only for None; 0 leaves no time). A source
+    that cannot start a request by then is skipped, and every request and retry wait is cut to
+    the time left (through `http.deadline`; HttpClient says what a request can still overrun),
+    so a request still running fails its source."""
     keywords = compile_keywords(cfg.keywords)
     validator = Validator()
     source_state = state.setdefault("sources", {})
-    deadline = time.monotonic() + budget_seconds if budget_seconds else None
+    if deadline is None and budget_seconds is not None:
+        deadline = Deadline.after(budget_seconds)
+    if hasattr(http, "deadline"):  # test doubles may not have one
+        http.deadline = deadline
     reports = []
     for src in cfg.enabled_sources:
         if only and src.id not in only:
@@ -197,7 +219,7 @@ def fetch_sources(
             log(f"[skip] {src.id}: not due (every {src.every}, last {st.get('last_fetch')})")
             note_last_post(src, st, rep, [], now)
             continue
-        if deadline is not None and time.monotonic() >= deadline:
+        if deadline is not None and not deadline.allows():
             rep.warning = "time budget used up; fetched on the next run"
             log(f"[skip] {src.id}: {rep.warning}")
             note_last_post(src, st, rep, [], now)
@@ -222,7 +244,7 @@ def fetch_sources(
                 notes.append(f"{len(problems)} malformed item(s) skipped, first: {problems[0]}")
             # A skipped row's problem line can quote its text (Python's URL parser copies the host
             # into its error), so a lone surrogate is escaped: written raw, it would stop the run.
-            rep.warning = writable("; ".join(notes))[:300] or None
+            rep.warning = clip(writable("; ".join(notes)), 300) or None
             note_last_post(src, st, rep, valid, now)
             http.commit()
             st["last_fetch"] = iso(now)
@@ -231,12 +253,14 @@ def fetch_sources(
                 f"{rep.fetched} kept for dedup" + (f" ({rep.warning})" if rep.warning else ""))
         except FetchError as e:
             http.discard()
-            rep.status, rep.error, rep.http_status = "error", writable(str(e))[:300], e.http_status
+            rep.status, rep.error, rep.http_status = "error", clip(writable(str(e)), 300), e.http_status
             log(f"[error] {src.id}: {rep.error}")
             note_last_post(src, st, rep, [], now)
-        except Exception as e:  # a parser bug in one source must not stop the others
+        except Exception:  # a parser bug in one source must not stop the others
             http.discard()
-            rep.status, rep.error = "error", writable(f"{type(e).__name__}: {e}")[:300]
+            # The exception's text is Python's or a library's, so meta.json gets fixed words; the
+            # traceback below keeps the details in the job's log.
+            rep.status, rep.error = "error", "unexpected error while reading the reply"
             log(f"[error] {src.id}: {rep.error}")
             traceback.print_exc(file=sys.stderr)
             note_last_post(src, st, rep, [], now)
