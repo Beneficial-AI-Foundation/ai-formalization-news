@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-10T07:27:20Z</updated>
+ <updated>2026-12-10T09:27:16Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://fosstodon.org/@vpavlyshyn/117761196212461579</id>
+  <title>For an AI agent, that is a policy you can prove it never leaves. For a payment flow, a guarantee instead of a hope. For a protocol, a spec…</title>
+  <link href="https://fosstodon.org/@vpavlyshyn/117761196212461579" rel="alternate" />
+  <published>2026-12-10T09:00:52Z</published>
+  <updated>2026-12-10T09:00:52Z</updated>
+  <author>
+   <name>@vpavlyshyn@fosstodon.org</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Alpha announcement of a tool for proving policies and specs with a Lean model, with the next step being to rebase vertep's Lean model onto it. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://fosstodon.org/@vpavlyshyn/117761194036789772</id>
+  <title>Most software bugs live in the state machine nobody wrote down. Orders. Payments. Devices. Protocols. AI agents that must stay inside a…</title>
+  <link href="https://fosstodon.org/@vpavlyshyn/117761194036789772" rel="alternate" />
+  <published>2026-12-10T09:00:19Z</published>
+  <updated>2026-12-10T09:00:19Z</updated>
+  <author>
+   <name>@vpavlyshyn@fosstodon.org</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Post arguing that long-lived software behaviour such as orders, payments and protocols needs formal state-machine verification, with Lean 4 and statecharts… (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://github.com/google-research/symmetric-q-stability-lean</id>
   <title>Google's 1.78B-line Lean proof of the symmetric q-stability conjecture</title>
@@ -668,29 +692,5 @@ Related items:
 
 Related items:
 - A mechanical proof of Stirling's approximation in ACL2(r). ~ Ruben Gamboa. https://arxiv.org/abs/2612.05731 #ACL2 #ITP #Math (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744881212320253</content>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117744856861931945</id>
-  <title>The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4. ~…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744856861931945" rel="alternate" />
-  <published>2026-12-07T11:45:34Z</published>
-  <updated>2026-12-07T11:45:34Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Preprint by Miltiadis Karazoupis on the limits of machine-certified mathematics with AI, as a constructive adversarial experiment in Lean 4. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117744832104916504</id>
-  <title>Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117744832104916504" rel="alternate" />
-  <published>2026-12-07T11:39:16Z</published>
-  <updated>2026-12-07T11:39:16Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

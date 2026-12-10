@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:6a7ffa244161f698",
+   "social",
+   "#formalverification on Mathstodon",
+   "For an AI agent, that is a policy you can prove it never leaves. For a payment flow, a guarantee instead of a hope. For a protocol, a spec…",
+   "https://fosstodon.org/@vpavlyshyn/117761196212461579",
+   "2026-12-10T09:00:52Z",
+   "Alpha announcement of a tool for proving policies and specs with a Lean model, with the next step being to rebase vertep's Lean model onto it.",
+   "@vpavlyshyn@fosstodon.org",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "u:2352df36ac074d78",
+   "social",
+   "#formalverification on Mathstodon",
+   "Most software bugs live in the state machine nobody wrote down. Orders. Payments. Devices. Protocols. AI agents that must stay inside a…",
+   "https://fosstodon.org/@vpavlyshyn/117761194036789772",
+   "2026-12-10T09:00:19Z",
+   "Post arguing that long-lived software behaviour such as orders, payments and protocols needs formal state-machine verification, with Lean 4 and statecharts…",
+   "@vpavlyshyn@fosstodon.org",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:a4e17a9f9773073e",
    "news",
    "Hacker News",
