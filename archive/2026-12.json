@@ -55,7 +55,7 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 5,
+    "hn_points": 6,
     "hn_comments": 1
    },
    "same_as": null
@@ -194,7 +194,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 225,
+    "hn_points": 227,
     "hn_comments": 199
    },
    "same_as": "u:9e5d683e023b351b"
@@ -485,7 +485,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 761,
+    "hn_points": 763,
     "hn_comments": 212
    },
    "same_as": null,
