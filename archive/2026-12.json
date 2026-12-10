@@ -3,6 +3,46 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:a4e17a9f9773073e",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Google's 1.78B-line Lean proof of the symmetric q-stability conjecture",
+   "url": "https://github.com/google-research/symmetric-q-stability-lean",
+   "authors": [
+    "pelican0"
+   ],
+   "published": "2026-12-10T05:40:33Z",
+   "fetched": "2026-12-10T07:27:20Z",
+   "source_text": "Link: https://github.com/google-research/symmetric-q-stability-lean. Discussed on Hacker News: 5 points, 1 comments. https://news.ycombinator.com/item?id=50833989",
+   "summary": "Link to a Google repository containing a 1.78-billion-line Lean proof of the symmetric q-stability conjecture, discussed on Hacker News.",
+   "score": 5,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/648762364",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Is lean the \"right\" metatheory for modern libraries?",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Is.20lean.20the.20.22right.22.20metatheory.20for.20modern.20libraries.3F/near/648762364",
+   "authors": [
+    "Adam Kurkiewicz"
+   ],
+   "published": "2026-12-10T05:03:29Z",
+   "fetched": "2026-12-10T07:27:20Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 13 messages from 6 people. I've attended Kim Morrison's talk yesterday about Tau Ceti in Mox in San Franscisco. The question I asked was whether dependent types/ Lean were the most ergonomic metatheory for development of libraries such as Tau Ceti. My argument is that Lean/dependent types are slow and complicated. I remember reading Mario Carneiro's PhD thesis on Metamath Zero. It was amazing to read how Metmath zero could compile huge libraries in milliseconds, potentially on each keystroke (!!!). Back then it seemed like it wasn't possible to…",
+   "summary": "Lean Zulip discussion asking whether dependent types and Lean are the most ergonomic metatheory for large libraries, referencing Metamath Zero and Tau Ceti.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.13742",
    "type": "paper",
    "source": "arXiv cs.DB",
@@ -409,7 +449,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 757,
+    "hn_points": 759,
     "hn_comments": 212
    },
    "same_as": null,
@@ -500,7 +540,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 498,
-    "hn_comments": 206
+    "hn_comments": 207
    },
    "same_as": null
   },

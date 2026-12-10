@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-10T06:37:13Z</updated>
+ <updated>2026-12-10T07:27:20Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/google-research/symmetric-q-stability-lean</id>
+  <title>Google's 1.78B-line Lean proof of the symmetric q-stability conjecture</title>
+  <link href="https://github.com/google-research/symmetric-q-stability-lean" rel="alternate" />
+  <published>2026-12-10T05:40:33Z</published>
+  <updated>2026-12-10T05:40:33Z</updated>
+  <author>
+   <name>pelican0</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Link to a Google repository containing a 1.78-billion-line Lean proof of the symmetric q-stability conjecture, discussed on Hacker News. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Is.20lean.20the.20.22right.22.20metatheory.20for.20modern.20libraries.3F/near/648762364</id>
+  <title>Is lean the "right" metatheory for modern libraries?</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Is.20lean.20the.20.22right.22.20metatheory.20for.20modern.20libraries.3F/near/648762364" rel="alternate" />
+  <published>2026-12-10T05:03:29Z</published>
+  <updated>2026-12-10T05:03:29Z</updated>
+  <author>
+   <name>Adam Kurkiewicz</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip discussion asking whether dependent types and Lean are the most ergonomic metatheory for large libraries, referencing Metamath Zero and Tau Ceti. (Lean Zulip discussions)</summary>
+ </entry>
  <entry>
   <id>https://lipn.info/@clementaubert/117759363707082145</id>
   <title>My merge request to add support for the #Rocq (former #coq) language to #KDE's Syntax Highlighting Engine was accepted (…</title>
@@ -668,33 +692,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.05735</id>
-  <title>An Integration of Axiomatic Set Theory with ACL2</title>
-  <link href="https://arxiv.org/abs/2612.05735" rel="alternate" />
-  <published>2026-12-03T14:02:24Z</published>
-  <updated>2026-12-07T12:28:03Z</updated>
-  <author>
-   <name>Matt Kaufmann</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover. (arXiv cs.LO, and 1 related item)</summary>
-  <content type="text">Discusses ACL2(zfc), which integrates first-order axiomatic set theory with the ACL2 prover. (arXiv cs.LO)
-
-Related items:
-- An integration of axiomatic set theory with ACL2. ~ Matt Kaufmann. https://arxiv.org/abs/2612.05735 #ACL2 #ITP #Math (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117744797225440230</content>
- </entry>
- <entry>
-  <id>https://mastodon.social/@h4ckernews/117744536959723814</id>
-  <title>Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with…</title>
-  <link href="https://mastodon.social/@h4ckernews/117744536959723814" rel="alternate" />
-  <published>2026-12-07T10:24:12Z</published>
-  <updated>2026-12-07T10:24:12Z</updated>
-  <author>
-   <name>@h4ckernews@mastodon.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs. (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>

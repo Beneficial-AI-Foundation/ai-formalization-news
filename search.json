@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:a4e17a9f9773073e",
+   "news",
+   "Hacker News",
+   "Google's 1.78B-line Lean proof of the symmetric q-stability conjecture",
+   "https://github.com/google-research/symmetric-q-stability-lean",
+   "2026-12-10T05:40:33Z",
+   "Link to a Google repository containing a 1.78-billion-line Lean proof of the symmetric q-stability conjecture, discussed on Hacker News.",
+   "pelican0",
+   "hackernews",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/648762364",
+   "lean",
+   "Lean Zulip discussions",
+   "Is lean the \"right\" metatheory for modern libraries?",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Is.20lean.20the.20.22right.22.20metatheory.20for.20modern.20libraries.3F/near/648762364",
+   "2026-12-10T05:03:29Z",
+   "Lean Zulip discussion asking whether dependent types and Lean are the most ergonomic metatheory for large libraries, referencing Metamath Zero and Tau Ceti.",
+   "Adam Kurkiewicz",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
    "u:b8cbc998fdfed690",
    "social",
    "#rocq on Mathstodon",
