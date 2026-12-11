@@ -3826,6 +3826,23 @@
    "same_as": null
   },
   {
+   "id": "u:3435f0682ee2cfa0",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/EnumerativeCombinatorics",
+   "url": "https://github.com/AxiomMath/EnumerativeCombinatorics",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-11-19T01:42:37Z",
+   "fetched": "2026-12-11T22:23:41Z",
+   "source_text": "This is a Lean formalization of the numbered results of Richard P. Stanley's *Enumerative Combinatorics*, Volume 1 (second edition, Chapters 1-4) and Volume 2 (Chapters 5-7 and the two appendices to Chapter 7). (GitHub repository, created 19 Nov 2026).",
+   "summary": "An AxiomMath Lean repository formalizing numbered results from Stanley's Enumerative Combinatorics, Volumes 1 and 2, chapters 1 to 7.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "u:4108899a165581dd",
    "type": "news",
    "source": "Lean Zulip announcements",

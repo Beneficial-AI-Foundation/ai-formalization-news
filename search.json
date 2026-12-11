@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:0bf677ad11ee6bb8",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/AnalyticRankExpDecay",
+   "https://github.com/AxiomMath/AnalyticRankExpDecay",
+   "2026-12-11T21:36:16Z",
+   "A Lean formalization repository from AxiomMath of Theorem 1.1 and Corollary 1.2 from Thorner's paper on exponential tails for analytic ranks of quadratic…",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
    "u:0f73bd84bc5b3670",
    "social",
    "#formalverification on Mathstodon",
@@ -4883,6 +4895,18 @@
    "Introduces Tether, a verified stateful policy engine for system-level monitoring of AI agents' shell commands and side effects.",
    "Meghana Aparna Sistla, Alaia Solko-Breslin, Somesh Jha, Aditya Kanade, Krishnamurthy Dj Dvijotham",
    "arxiv-api",
+   ""
+  ],
+  [
+   "u:3435f0682ee2cfa0",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/EnumerativeCombinatorics",
+   "https://github.com/AxiomMath/EnumerativeCombinatorics",
+   "2026-11-19T01:42:37Z",
+   "An AxiomMath Lean repository formalizing numbered results from Stanley's Enumerative Combinatorics, Volumes 1 and 2, chapters 1 to 7.",
+   "AxiomMath",
+   "lab-lean-repos",
    ""
   ],
   [

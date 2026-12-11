@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-11T21:22:11Z</updated>
+ <updated>2026-12-11T22:23:41Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/AnalyticRankExpDecay</id>
+  <title>AxiomMath/AnalyticRankExpDecay</title>
+  <link href="https://github.com/AxiomMath/AnalyticRankExpDecay" rel="alternate" />
+  <published>2026-12-11T21:36:16Z</published>
+  <updated>2026-12-11T21:36:16Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean formalization repository from AxiomMath of Theorem 1.1 and Corollary 1.2 from Thorner's paper on exponential tails for analytic ranks of quadratic… (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</id>
   <title>Lean is cool, but have you heard of Dafny?</title>
@@ -676,17 +688,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Presents gap-lean4-port, a machine-checked Lean 4 and Mathlib formalization of permutation group algorithms including Schreier-Sims stabilizer chains and… (Hugging Face Daily Papers)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.13640</id>
-  <title>Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables</title>
-  <link href="https://arxiv.org/abs/2612.13640" rel="alternate" />
-  <published>2026-12-08T18:25:52Z</published>
-  <updated>2026-12-08T18:25:52Z</updated>
-  <author>
-   <name>Shu Chi</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proves polynomial simulation results between DBC, DSR and DRAT clausal proof systems without new variables, relevant to SAT proof certification. (arXiv cs.LO)</summary>
  </entry>
 </feed>
