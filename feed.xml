@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-11T06:36:39Z</updated>
+ <updated>2026-12-11T09:26:15Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -557,6 +557,27 @@ Related items:
   <summary type="text">Proves that satisfiability of word equations with length constraints is undecidable over the binary alphabet, with a mechanized check of the reduction. (arXiv cs.LO)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2609.38492</id>
+  <title>Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions</title>
+  <link href="https://arxiv.org/abs/2609.38492" rel="alternate" />
+  <published>2026-12-08T19:00:00Z</published>
+  <updated>2026-12-08T19:00:00Z</updated>
+  <author>
+   <name>Volkan Dagli</name>
+  </author>
+  <author>
+   <name>Zerrin Dagli</name>
+  </author>
+  <author>
+   <name>Daghan Dagli</name>
+  </author>
+  <author>
+   <name>Volkan Dağlı</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents gap-lean4-port, a machine-checked Lean 4 and Mathlib formalization of permutation group algorithms including Schreier-Sims stabilizer chains and… (Hugging Face Daily Papers)</summary>
+ </entry>
+ <entry>
   <id>https://arxiv.org/abs/2612.13640</id>
   <title>Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables</title>
   <link href="https://arxiv.org/abs/2612.13640" rel="alternate" />
@@ -666,17 +687,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Describes formalize-paper, an open-source tool for formalizing research papers in Lean that runs on an ordinary computer. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://fosstodon.org/@vpavlyshyn/117749578439001229</id>
-  <title>Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust…</title>
-  <link href="https://fosstodon.org/@vpavlyshyn/117749578439001229" rel="alternate" />
-  <published>2026-12-08T07:46:19Z</published>
-  <updated>2026-12-08T07:46:19Z</updated>
-  <author>
-   <name>@vpavlyshyn@fosstodon.org</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A book on checking agent-written Rust against a small Lean 4 specification using differential tests, certificates and proofs. (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>

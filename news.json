@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T06:36:39Z",
+ "updated": "2026-12-11T09:26:15Z",
  "items": [
   {
    "id": "arxiv:2612.16166",
@@ -913,6 +913,31 @@
    ],
    "same_as": null,
    "rank": 20806.90255
+  },
+  {
+   "id": "arxiv:2609.38492",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+   "url": "https://arxiv.org/abs/2609.38492",
+   "authors": [
+    "Volkan Dagli",
+    "Zerrin Dagli",
+    "Daghan Dagli",
+    "Volkan Dağlı"
+   ],
+   "published": "2026-12-08T19:00:00Z",
+   "fetched": "2026-12-11T09:26:15Z",
+   "source_text": "1 upvotes on Hugging Face. We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms used in computer algebra systems, including Charles Sims' Schreier-Sims stabilizer chains, inverse transversal lookup tables, and partition-backtrack cell refinement, remain largely unformalized in dependent type theory. We formalize the operational core of six GAP…",
+   "summary": "Presents gap-lean4-port, a machine-checked Lean 4 and Mathlib formalization of permutation group algorithms including Schreier-Sims stabilizer chains and…",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hf_upvotes": 1
+   },
+   "same_as": null,
+   "rank": 20809.854588
   },
   {
    "id": "arxiv:2612.13640",
@@ -7640,26 +7665,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20794.26595
-  },
-  {
-   "id": "arxiv:2611.28430",
-   "type": "paper",
-   "source": "arXiv cs.LG",
-   "source_id": "arxiv-api",
-   "title": "Lean Census: A Distributional Analysis of AI-Generated Lean Code",
-   "url": "https://arxiv.org/abs/2611.28430",
-   "authors": [
-    "Justin Asher",
-    "Pietro Pellegrino"
-   ],
-   "published": "2026-11-21T00:02:25Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "We compare two human-written and four AI-generated Lean libraries with Mathlib through the distributions of simple statistics of their code. For each library we measure inline claims in proofs, proof length, how often each declaration is used, and design choices such as instances and private declarations, and we read each against the variation among Mathlib's own areas. The AI-generated libraries have more inline claims per theorem, longer proofs, fewer instances, and more private declarations than the human-written ones. We release the code for the analysis as a package, lean-census, at…",
-   "summary": "Statistical comparison of two human-written and four AI-generated Lean libraries against Mathlib, with released analysis package.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.096416
   },
   {
    "id": "arxiv:2611.21299",

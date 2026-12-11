@@ -530,6 +530,18 @@
    ""
   ],
   [
+   "arxiv:2609.38492",
+   "paper",
+   "Hugging Face Daily Papers",
+   "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+   "https://arxiv.org/abs/2609.38492",
+   "2026-12-08T19:00:00Z",
+   "Presents gap-lean4-port, a machine-checked Lean 4 and Mathlib formalization of permutation group algorithms including Schreier-Sims stabilizer chains and…",
+   "Volkan Dagli, Zerrin Dagli, Daghan Dagli, Volkan Dağlı",
+   "hf-daily-papers",
+   ""
+  ],
+  [
    "arxiv:2612.13640",
    "paper",
    "arXiv cs.LO",

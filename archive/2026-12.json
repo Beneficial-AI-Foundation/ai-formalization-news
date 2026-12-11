@@ -962,6 +962,30 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2609.38492",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+   "url": "https://arxiv.org/abs/2609.38492",
+   "authors": [
+    "Volkan Dagli",
+    "Zerrin Dagli",
+    "Daghan Dagli",
+    "Volkan Dağlı"
+   ],
+   "published": "2026-12-08T19:00:00Z",
+   "fetched": "2026-12-11T09:26:15Z",
+   "source_text": "1 upvotes on Hugging Face. We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms used in computer algebra systems, including Charles Sims' Schreier-Sims stabilizer chains, inverse transversal lookup tables, and partition-backtrack cell refinement, remain largely unformalized in dependent type theory. We formalize the operational core of six GAP…",
+   "summary": "Presents gap-lean4-port, a machine-checked Lean 4 and Mathlib formalization of permutation group algorithms including Schreier-Sims stabilizer chains and…",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hf_upvotes": 1
+   },
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.13660",
    "type": "paper",
    "source": "arXiv cs.LG",
