@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/649295539",
+   "lean",
+   "Lean Zulip announcements",
+   "Torus Physics v2.4 (4,950 Lean 4 thms, 97 modules, 0 sorry)",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Torus.20Physics.20v2.2E4.20.284.2C950.20Lean.204.20thms.2C.2097.20modules.2C.200.20sorry.29/near/649295539",
+   "2026-12-11T15:23:13Z",
+   "Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint.",
+   "Szymon Fiedorowicz",
+   "lean-zulip",
+   ""
+  ],
+  [
    "arxiv:2612.16166",
    "paper",
    "arXiv q-fin.CP",
@@ -3465,6 +3477,18 @@
    "https://isa-afp.org/entries/Brownian_Motion.html",
    "2026-11-26T00:00:00Z",
    "An Archive of Formal Proofs entry formalizing Brownian motion, a mechanised proof development in Isabelle.",
+   "",
+   "afp",
+   ""
+  ],
+  [
+   "u:a59e8cbd381aecdb",
+   "paper",
+   "Archive of Formal Proofs",
+   "Abstract Argumentation",
+   "https://isa-afp.org/entries/Abstract_Argumentation.html",
+   "2026-11-26T00:00:00Z",
+   "Abstract Argumentation entry in the Archive of Formal Proofs; the text is too short to say more than the title.",
    "",
    "afp",
    ""

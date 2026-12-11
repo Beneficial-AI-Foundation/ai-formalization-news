@@ -1525,6 +1525,22 @@
    "same_as": null
   },
   {
+   "id": "u:a59e8cbd381aecdb",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Abstract Argumentation",
+   "url": "https://isa-afp.org/entries/Abstract_Argumentation.html",
+   "authors": [],
+   "published": "2026-11-26T00:00:00Z",
+   "fetched": "2026-12-11T15:25:10Z",
+   "source_text": "Abstract Argumentation in the AFP",
+   "summary": "Abstract Argumentation entry in the Archive of Formal Proofs; the text is too short to say more than the title.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:f63f4cad14680799",
    "type": "news",
    "source": "Hacker News (200+ points)",

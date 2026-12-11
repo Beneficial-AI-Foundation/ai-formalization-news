@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-11T09:26:15Z</updated>
+ <updated>2026-12-11T15:25:10Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Torus.20Physics.20v2.2E4.20.284.2C950.20Lean.204.20thms.2C.2097.20modules.2C.200.20sorry.29/near/649295539</id>
+  <title>Torus Physics v2.4 (4,950 Lean 4 thms, 97 modules, 0 sorry)</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Torus.20Physics.20v2.2E4.20.284.2C950.20Lean.204.20thms.2C.2097.20modules.2C.200.20sorry.29/near/649295539" rel="alternate" />
+  <published>2026-12-11T15:23:13Z</published>
+  <updated>2026-12-11T15:23:13Z</updated>
+  <author>
+   <name>Szymon Fiedorowicz</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.16166</id>
   <title>Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost</title>
@@ -675,17 +687,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Thesis applying parameterized complexity to program analysis, formal verification and compiler optimization over control-flow and call graphs. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117749685036383475</id>
-  <title>formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer. ~ Runtian Zhou, Xichen Tang…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117749685036383475" rel="alternate" />
-  <published>2026-12-08T08:13:26Z</published>
-  <updated>2026-12-08T08:13:26Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Describes formalize-paper, an open-source tool for formalizing research papers in Lean that runs on an ordinary computer. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

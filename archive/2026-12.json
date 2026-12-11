@@ -3,6 +3,23 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/649295539",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Torus Physics v2.4 (4,950 Lean 4 thms, 97 modules, 0 sorry)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Torus.20Physics.20v2.2E4.20.284.2C950.20Lean.204.20thms.2C.2097.20modules.2C.200.20sorry.29/near/649295539",
+   "authors": [
+    "Szymon Fiedorowicz"
+   ],
+   "published": "2026-12-11T15:23:13Z",
+   "fetched": "2026-12-11T15:25:10Z",
+   "source_text": "Hi everyone! We just shipped **Torus Physics v2.4-audited** (`v4.37.0-rc1` + Mathlib, Apache-2.0) — an open-source formalization, 79-node / 149-edge causal transition graph, **4 standalone PDFs (`Paper 0–3`)**, and a live Remote MCP endpoint verified independently by **two kernels**: - **C++ `SafeVerify` (`./verify.sh`):** audits **4,950 theorems across 97 modules (`0 sorryAx`, `0` custom axioms, `0` custom `structure`/`inductive` types)**, enforces Safeguard A across **335 theorems**, replays **1,937 constants** against clean Mathlib, and checks 28 frozen `Spec.Goal_*` boundaries + 9…",
+   "summary": "Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint.",
+   "score": 4,
+   "relevant": true
+  },
+  {
    "id": "arxiv:2612.16166",
    "type": "paper",
    "source": "arXiv q-fin.CP",

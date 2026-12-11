@@ -1,7 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-11T09:26:15Z",
+ "updated": "2026-12-11T15:25:10Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/649295539",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Torus Physics v2.4 (4,950 Lean 4 thms, 97 modules, 0 sorry)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Torus.20Physics.20v2.2E4.20.284.2C950.20Lean.204.20thms.2C.2097.20modules.2C.200.20sorry.29/near/649295539",
+   "authors": [
+    "Szymon Fiedorowicz"
+   ],
+   "published": "2026-12-11T15:23:13Z",
+   "fetched": "2026-12-11T15:25:10Z",
+   "source_text": "Hi everyone! We just shipped **Torus Physics v2.4-audited** (`v4.37.0-rc1` + Mathlib, Apache-2.0) — an open-source formalization, 79-node / 149-edge causal transition graph, **4 standalone PDFs (`Paper 0–3`)**, and a live Remote MCP endpoint verified independently by **two kernels**: - **C++ `SafeVerify` (`./verify.sh`):** audits **4,950 theorems across 97 modules (`0 sorryAx`, `0` custom axioms, `0` custom `structure`/`inductive` types)**, enforces Safeguard A across **335 theorems**, replays **1,937 constants** against clean Mathlib, and checks 28 frozen `Spec.Goal_*` boundaries + 9…",
+   "summary": "Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint.",
+   "score": 4,
+   "relevant": true,
+   "rank": 20812.641123
+  },
   {
    "id": "arxiv:2612.16166",
    "type": "paper",
@@ -5924,6 +5942,23 @@
    "rank": 20794.094738
   },
   {
+   "id": "u:a59e8cbd381aecdb",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Abstract Argumentation",
+   "url": "https://isa-afp.org/entries/Abstract_Argumentation.html",
+   "authors": [],
+   "published": "2026-11-26T00:00:00Z",
+   "fetched": "2026-12-11T15:25:10Z",
+   "source_text": "Abstract Argumentation in the AFP",
+   "summary": "Abstract Argumentation entry in the Archive of Formal Proofs; the text is too short to say more than the title.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20794.094738
+  },
+  {
    "id": "u:f63f4cad14680799",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -7627,44 +7662,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20789.62902
-  },
-  {
-   "id": "arxiv:2611.28704",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Zero-Trust Formal Methods: AI Agents Build Verified Checkers for Untrusted Solvers",
-   "url": "https://arxiv.org/abs/2611.28704",
-   "authors": [
-    "Tobias Philipp"
-   ],
-   "published": "2026-11-21T09:58:05Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "AI coding agents now generate code faster than humans can review it. Security analyses rely on solver answers such as \"unsatisfiable\" (for example, no attack path exists) or \"optimal.\" Unlike satisfying models, they cannot be checked by looking at them. Formal verification moves trust from code to specifications, but verifiers still place large SAT, SMT, and answer-set solvers, and the translation into solver queries, in their trusted computing base, and these have had soundness bugs. Unlike agent-based pipelines that trust their verifier and solver, our farm trusts no component by default…",
-   "summary": "Proposes verified checkers that do not trust SAT, SMT or answer-set solvers, so solver unsat answers can be checked in formal verification.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.510073
-  },
-  {
-   "id": "arxiv:2611.28436",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "SafeJIT: A Speculating JIT Engine Verified Down to the Machine Code",
-   "url": "https://arxiv.org/abs/2611.28436",
-   "authors": [
-    "Gabriel Ebner"
-   ],
-   "published": "2026-11-21T00:17:56Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "JIT compilers are among the most attacked components of modern software. They compile attacker-chosen programs, speculate on attacker-influenced type feedback, and run the result at full native privilege. A single wrongly eliminated guard or a missing deoptimization becomes memory corruption. We present SafeJIT, a small JavaScript engine with a speculating baseline JIT, together with a machine-checked proof in Lean 4 that its statically linked RISC-V and x86-64 executables never crash, on any input, in a model of a Linux user process. The theorem is about the shipped binaries, executed…",
-   "summary": "SafeJIT, a JavaScript engine with a speculating JIT, has a machine-checked Lean 4 proof that its RISC-V and x86-64 binaries never crash.",
-   "score": 5,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20794.26595
   },
   {
    "id": "arxiv:2611.21299",
