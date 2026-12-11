@@ -1,7 +1,87 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:37:13Z",
+ "updated": "2026-12-11T06:36:39Z",
  "items": [
+  {
+   "id": "arxiv:2612.17207",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
+   "url": "https://arxiv.org/abs/2612.17207",
+   "authors": [
+    "Adhiraj Banerjee"
+   ],
+   "published": "2026-12-10T17:59:18Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "We introduce \\emph{Algebraic Velocity Fields} (AVF), structured neural predictors that replace direct velocity prediction with explicit additive and multiplicative interactions in flow matching. We develop learned and gated affine residuals (LearnedAffine, GatedAffine), observation- and state-mediated affine predictors (ObsAffine, StateAffine, DualAffine), and an endpoint-safe path-derived predictor (PathAffine). AVF retains the probability path and aggregate regression objective while exposing velocity allocation and numerical integration. We derive sharp conditional-risk and transport…",
+   "summary": "Introduces structured neural velocity-field parameterizations for flow matching, a generative modelling method with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20797.749514
+  },
+  {
+   "id": "arxiv:2612.16741",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry",
+   "url": "https://arxiv.org/abs/2612.16741",
+   "authors": [
+    "Fernando Zhapa-Camacho",
+    "Robert Hoehndorf"
+   ],
+   "published": "2026-12-10T13:19:06Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "We study neuro-symbolic learning with a neural perceptor, a fixed symbolic program, and task labels as the only training supervision. Sampled concept assignments approximate label-likelihood gradients when summing over all assignments is intractable. When relabeling concept values leaves the symbolic program's answer unchanged, we can reuse that answer across the relabelings. These relabelings connect concept assignments into an orbit. OrbitA averages their scores, the gradients of their log probabilities, with model-probability weights. Exact averaging is a Rao--Blackwellization…",
+   "summary": "Studies orbit-averaged gradients for neuro-symbolic learning under reward symmetry, a machine-learning method with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20797.554931
+  },
+  {
+   "id": "arxiv:2612.16509",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
+   "url": "https://arxiv.org/abs/2612.16509",
+   "authors": [
+    "Kudakwashe Dube"
+   ],
+   "published": "2026-12-10T10:33:48Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty…",
+   "summary": "Presents a theory of privacy and decoupling for observation-rooted digital twins; the text shows no formal-methods proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20797.440139
+  },
+  {
+   "id": "arxiv:2612.16502",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+   "url": "https://arxiv.org/abs/2612.16502",
+   "authors": [
+    "Kudakwashe Dube"
+   ],
+   "published": "2026-12-10T10:28:16Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty…",
+   "summary": "Proposes a cognitive architecture for sovereign digital twins with faculty derivation; no formal verification content is evident in the text.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true,
+   "rank": 20797.436296
+  },
   {
    "id": "arxiv:2612.13742",
    "type": "paper",

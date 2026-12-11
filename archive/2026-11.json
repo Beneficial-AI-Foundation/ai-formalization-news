@@ -4538,6 +4538,29 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.15577",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-api",
+   "title": "Classification of Five-Dimensional Reflexive Polytopes Arising from Single Weight Systems",
+   "url": "https://arxiv.org/abs/2612.15577",
+   "authors": [
+    "Andreas Hatziiliou",
+    "Eldar Sultanow",
+    "Malik Amir"
+   ],
+   "published": "2026-11-14T23:28:23Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "We present a computational pipeline, along with two layers of formal verification, for the complete $\\mathrm{GL}(5,\\mathbb{Z})$-classification of the Newton polytopes of single weight systems in dimension five. This is one of the two input layers of the Kreuzer-Skarke reduction in dimension five; the combined-weight-system (CWS) census and the subsequent reflexive-subpolytope search lie outside the scope of this work, so the catalogues reported here are complete for the single-weight-system sector and are not a classification of all five-dimensional reflexive polytopes. Starting from the…",
+   "summary": "Describes a pipeline with formal verification layers for classifying Newton polytopes of single weight systems in five dimensions.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "arxiv:2611.19618",
    "type": "paper",
    "source": "arXiv quant-ph",

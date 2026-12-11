@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "arxiv:2612.16166",
+   "paper",
+   "arXiv q-fin.CP",
+   "Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost",
+   "https://arxiv.org/abs/2612.16166",
+   "2026-12-11T05:00:00Z",
+   "Reports machine-checked Lean proof companions for quantitative-finance pricing engine changes, with AI agents producing proofs and tests.",
+   "Ye Yang",
+   "arxiv-rss",
+   ""
+  ],
+  [
    "u:f8c50c096605a627",
    "news",
    "Hacker News",
@@ -26,6 +38,18 @@
    ""
   ],
   [
+   "arxiv:2612.17291",
+   "paper",
+   "arXiv cs.DM",
+   "Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11",
+   "https://arxiv.org/abs/2612.17291",
+   "2026-12-10T18:49:39Z",
+   "Gives a Lean 4 formalization of forbidden bands for Conway-Guy sum-distinct sets and a machine-checked classification for n = 11.",
+   "Le Shen",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:e992028b4542dd7e",
    "lean",
    "Rocq Discourse",
@@ -35,6 +59,30 @@
    "Two older Coq projects, prooftext for generating text from proofs and Cyp for adding structure to proofs, have been ported to Rocq with live browser demos.",
    "lthery",
    "rocq-discourse",
+   ""
+  ],
+  [
+   "arxiv:2612.17067",
+   "paper",
+   "arXiv cs.AI",
+   "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+   "https://arxiv.org/abs/2612.17067",
+   "2026-12-10T16:43:56Z",
+   "Multi-agent LLM protocol for mathematical discovery with verification-disciplined auditing and a certified ledger for open conjectures.",
+   "Matteo Fischetti",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.16993",
+   "paper",
+   "arXiv cs.AI",
+   "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+   "https://arxiv.org/abs/2612.16993",
+   "2026-12-10T16:03:00Z",
+   "Case study of AI-drafted proofs, human audit and composition theorem used to verify MoE inference support in nano-vLLM.",
+   "Jun Yang, Wei Zhang, Kexin Pei, Shyam Ramji",
+   "arxiv-api",
    ""
   ],
   [
@@ -179,6 +227,18 @@
    "A Mastodon post announces that a merge request adding Rocq (formerly Coq) syntax highlighting to KDE's Syntax Highlighting Engine was accepted.",
    "@clementaubert@lipn.info",
    "mathstodon-rocq",
+   ""
+  ],
+  [
+   "arxiv:2612.15867",
+   "paper",
+   "arXiv cs.PL",
+   "Normalization By Evaluation of Higher-Order Rows",
+   "https://arxiv.org/abs/2612.15867",
+   "2026-12-09T22:32:12Z",
+   "Presents a sound and complete equational theory for higher-order row types, with normalization by evaluation mechanised in Agda.",
+   "Alex Hubers, J. Garrett Morris",
+   "arxiv-api",
    ""
   ],
   [
@@ -5086,6 +5146,18 @@
    "2026-11-15T08:09:09Z",
    "Reuses a formal Lean 4 relativistic Vlasov-Maxwell library to produce proofs and numerical bounds certifying particle-in-cell plasma simulation references.",
    "Bowen Zhu, Jian Wu",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.15577",
+   "paper",
+   "arXiv cs.DC",
+   "Classification of Five-Dimensional Reflexive Polytopes Arising from Single Weight Systems",
+   "https://arxiv.org/abs/2612.15577",
+   "2026-11-14T23:28:23Z",
+   "Describes a pipeline with formal verification layers for classifying Newton polytopes of single weight systems in five dimensions.",
+   "Andreas Hatziiliou, Eldar Sultanow, Malik Amir",
    "arxiv-api",
    ""
   ],

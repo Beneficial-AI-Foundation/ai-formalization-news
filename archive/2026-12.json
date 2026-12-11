@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "arxiv:2612.16166",
+   "type": "paper",
+   "source": "arXiv q-fin.CP",
+   "source_id": "arxiv-rss",
+   "title": "Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost",
+   "url": "https://arxiv.org/abs/2612.16166",
+   "authors": [
+    "Ye Yang"
+   ],
+   "published": "2026-12-11T05:00:00Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "When a quantitative-finance library changes a pricing engine, what guarantees the change meets its claimed value? We report on a practice in which an engine change ships with a proof companion: a machine-checked Lean theorem that states, under named hypotheses, the value, limit or bound the change claims to meet, kept separate from the code. Nine items ran end to end against QuantLib (two defect fixes, six gap fills, one instrument extension), eight with a companion. AI coding agents produced the engines, proofs and tests under the author's direction. In no item was the theorem written…",
+   "summary": "Reports machine-checked Lean proof companions for quantitative-finance pricing engine changes, with AI agents producing proofs and tests.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:f8c50c096605a627",
    "type": "news",
    "source": "Hacker News",
@@ -25,6 +43,45 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.17291",
+   "type": "paper",
+   "source": "arXiv cs.DM",
+   "source_id": "arxiv-api",
+   "title": "Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11",
+   "url": "https://arxiv.org/abs/2612.17291",
+   "authors": [
+    "Le Shen"
+   ],
+   "published": "2026-12-10T18:49:39Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "A finite set of positive integers is sum-distinct if all of its subset sums are pairwise distinct. For the Conway-Guy sequence $u_0 = 0$, $u_1 = 1$, $u_n = 2u_{n-1} - u_{p(n)}$ with $p(n) = n - 1 - \\operatorname{round}(\\sqrt{2(n-1)})$ ($n \\ge 2$), let $S_n = \\{a_0(n) < \\dots < a_{n-1}(n) = u_n\\}$ ($a_i(n) = u_n - u_{n-1-i}$) and $C_{n-2} = S_n \\setminus \\{a_0(n), a_1(n)\\}$. Building on the signed subset-sum interval bounds of Lunnon (1988, Theorem 3.9), we give a self-contained Lean 4 formalization of the two contiguous forbidden bands $[1, a_1(n)-a_0(n)-1]$ and $[a_1(n)+1, a_0(n)+a_1(n)-1]$…",
+   "summary": "Gives a Lean 4 formalization of forbidden bands for Conway-Guy sum-distinct sets and a machine-checked classification for n = 11.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.17207",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
+   "url": "https://arxiv.org/abs/2612.17207",
+   "authors": [
+    "Adhiraj Banerjee"
+   ],
+   "published": "2026-12-10T17:59:18Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "We introduce \\emph{Algebraic Velocity Fields} (AVF), structured neural predictors that replace direct velocity prediction with explicit additive and multiplicative interactions in flow matching. We develop learned and gated affine residuals (LearnedAffine, GatedAffine), observation- and state-mediated affine predictors (ObsAffine, StateAffine, DualAffine), and an endpoint-safe path-derived predictor (PathAffine). AVF retains the probability path and aggregate regression objective while exposing velocity allocation and numerical integration. We derive sharp conditional-risk and transport…",
+   "summary": "Introduces structured neural velocity-field parameterizations for flow matching, a generative modelling method with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:e992028b4542dd7e",
    "type": "lean",
    "source": "Rocq Discourse",
@@ -39,6 +96,45 @@
    "source_text": "We are happy to announce two old Coq contributions revitalized for Rocq in GitHub - thery/rocq-text: Generating text for Rocq · GitHub Prooftext corresponds to generating text from proof : Y. Coscoy, G. Kahn, L. Théry, “Extracting Text from Proofs”, TLCA 1995 (LNCS 902). and Cyp to adding proof structure to text: L. Théry “Colouring proofs: a lightweight approach to adding formal structure to proofs”, UITP 2003 There are live demos: for prooftext rocq-web: the Rocq prover in the browser and for cyp rocq-web: the Rocq prover in the browser 1 post - 1 participant Read full topic",
    "summary": "Two older Coq projects, prooftext for generating text from proofs and Cyp for adding structure to proofs, have been ported to Rocq with live browser demos.",
    "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.17067",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+   "url": "https://arxiv.org/abs/2612.17067",
+   "authors": [
+    "Matteo Fischetti"
+   ],
+   "published": "2026-12-10T16:43:56Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar \"idea basins.\" We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i) verification-disciplined orchestration combining parallel waves, counterexample-only auditing, hard answer quarantine vs. conditional framing tabu memory, and--for open conjectures--a cumulative certified ledger with parallel cross-family dual auditing; and (ii) stall-gated de Bono Provocation Operations (PO). Deployed on publicly…",
+   "summary": "Multi-agent LLM protocol for mathematical discovery with verification-disciplined auditing and a certified ledger for open conjectures.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.16993",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+   "url": "https://arxiv.org/abs/2612.16993",
+   "authors": [
+    "Jun Yang",
+    "Wei Zhang",
+    "Kexin Pei",
+    "Shyam Ramji"
+   ],
+   "published": "2026-12-10T16:03:00Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified components end-to-end. We instantiate this workflow in a brown-field case study of adding Qwen3-30B-A3B Mixture-of-Experts (MoE) inference to nano-vLLM, a pedagogical vLLM fork, which…",
+   "summary": "Case study of AI-drafted proofs, human audit and composition theorem used to verify MoE inference support in nano-vLLM.",
+   "score": 4,
    "relevant": true,
    "same_as": null
   },
@@ -59,6 +155,25 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:bb48e4735ae95e88"
+  },
+  {
+   "id": "arxiv:2612.16741",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Orbit-Averaged Gradients for Neuro-Symbolic Learning under Reward Symmetry",
+   "url": "https://arxiv.org/abs/2612.16741",
+   "authors": [
+    "Fernando Zhapa-Camacho",
+    "Robert Hoehndorf"
+   ],
+   "published": "2026-12-10T13:19:06Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "We study neuro-symbolic learning with a neural perceptor, a fixed symbolic program, and task labels as the only training supervision. Sampled concept assignments approximate label-likelihood gradients when summing over all assignments is intractable. When relabeling concept values leaves the symbolic program's answer unchanged, we can reuse that answer across the relabelings. These relabelings connect concept assignments into an orbit. OrbitA averages their scores, the gradients of their log probabilities, with model-probability weights. Exact averaging is a Rao--Blackwellization…",
+   "summary": "Studies orbit-averaged gradients for neuro-symbolic learning under reward symmetry, a machine-learning method with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:ffa2b1f85ce15f81",
@@ -149,6 +264,45 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.16509",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
+   "url": "https://arxiv.org/abs/2612.16509",
+   "authors": [
+    "Kudakwashe Dube"
+   ],
+   "published": "2026-12-10T10:33:48Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty…",
+   "summary": "Presents a theory of privacy and decoupling for observation-rooted digital twins; the text shows no formal-methods proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.16502",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+   "url": "https://arxiv.org/abs/2612.16502",
+   "authors": [
+    "Kudakwashe Dube"
+   ],
+   "published": "2026-12-10T10:28:16Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty…",
+   "summary": "Proposes a cognitive architecture for sovereign digital twins with faculty derivation; no formal verification content is evident in the text.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
   },
   {
    "id": "u:7a80a241f5a89ad8",
@@ -282,6 +436,27 @@
    "score": 2,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.15867",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Normalization By Evaluation of Higher-Order Rows",
+   "url": "https://arxiv.org/abs/2612.15867",
+   "authors": [
+    "Alex Hubers",
+    "J. Garrett Morris"
+   ],
+   "published": "2026-12-09T22:32:12Z",
+   "fetched": "2026-12-11T06:36:39Z",
+   "source_text": "Row types map labels to types, and are used to structurally type records and variants. The presence of higher-order rows, in which labels map to types of higher kind, introduces nontrivial forms of type computation. This paper presents a sound and complete equational theory for types in R$ωμ$ (pronounced ``Rome''), a higher-order row type theory. We normalize R$ωμ$ types by evaluation in the interactive proof assistant Agda. Moreover, we contribute extensions to logical relation techniques for intrinsic mechanization to prove this procedure is stable, sound, and complete. As a result, we…",
+   "summary": "Presents a sound and complete equational theory for higher-order row types, with normalization by evaluation mechanised in Agda.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ]
   },
   {
    "id": "zulip:leanprover.zulipchat.com/648671813",
