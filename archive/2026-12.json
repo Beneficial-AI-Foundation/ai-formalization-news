@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:cbb27d6414326962",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Sets in grounded arithmetic. ~ Bryan Ford. https://arxiv.org/abs/2612.10728 #IsabelleHOL #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117768467636367209",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-11T15:50:05Z",
+   "fetched": "2026-12-11T16:26:47Z",
+   "source_text": "Sets in grounded arithmetic. ~ Bryan Ford. https://arxiv.org/abs/2612.10728 #IsabelleHOL #ITP #Math",
+   "summary": "Mastodon post in the ITP community linking an arXiv paper by Bryan Ford titled \"Sets in grounded arithmetic\", tagged IsabelleHOL.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/649295539",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -17,7 +35,8 @@
    "source_text": "Hi everyone! We just shipped **Torus Physics v2.4-audited** (`v4.37.0-rc1` + Mathlib, Apache-2.0) — an open-source formalization, 79-node / 149-edge causal transition graph, **4 standalone PDFs (`Paper 0–3`)**, and a live Remote MCP endpoint verified independently by **two kernels**: - **C++ `SafeVerify` (`./verify.sh`):** audits **4,950 theorems across 97 modules (`0 sorryAx`, `0` custom axioms, `0` custom `structure`/`inductive` types)**, enforces Safeguard A across **335 theorems**, replays **1,937 constants** against clean Mathlib, and checks 28 frozen `Spec.Goal_*` boundaries + 9…",
    "summary": "Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint.",
    "score": 4,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.16166",

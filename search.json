@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:cbb27d6414326962",
+   "social",
+   "#itp on Mathstodon",
+   "Sets in grounded arithmetic. ~ Bryan Ford. https://arxiv.org/abs/2612.10728 #IsabelleHOL #ITP #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117768467636367209",
+   "2026-12-11T15:50:05Z",
+   "Mastodon post in the ITP community linking an arXiv paper by Bryan Ford titled \"Sets in grounded arithmetic\", tagged IsabelleHOL.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/649295539",
    "lean",
    "Lean Zulip announcements",

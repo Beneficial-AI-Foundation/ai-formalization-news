@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-11T15:25:10Z",
+ "updated": "2026-12-11T16:26:47Z",
  "items": [
+  {
+   "id": "u:cbb27d6414326962",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Sets in grounded arithmetic. ~ Bryan Ford. https://arxiv.org/abs/2612.10728 #IsabelleHOL #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117768467636367209",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-11T15:50:05Z",
+   "fetched": "2026-12-11T16:26:47Z",
+   "source_text": "Sets in grounded arithmetic. ~ Bryan Ford. https://arxiv.org/abs/2612.10728 #IsabelleHOL #ITP #Math",
+   "summary": "Mastodon post in the ITP community linking an arXiv paper by Bryan Ford titled \"Sets in grounded arithmetic\", tagged IsabelleHOL.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20805.65978
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/649295539",
    "type": "lean",
@@ -18,6 +37,7 @@
    "summary": "Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint.",
    "score": 4,
    "relevant": true,
+   "same_as": null,
    "rank": 20812.641123
   },
   {
@@ -7643,25 +7663,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20789.632249
-  },
-  {
-   "id": "u:ad70c7b93318521d",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "A formally verified convergence theorem for the tug-of-war scheme of the normalized p-Laplacian. ~ Juan J. Manfredi, Behrooz Moosavi…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117654510800623861",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-21T12:49:22Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "A formally verified convergence theorem for the tug-of-war scheme of the normalized p-Laplacian. ~ Juan J. Manfredi, Behrooz Moosavi. https://arxiv.org/abs/2611.20169v #LeanProver #LeanLang #ITP #AI4Math",
-   "summary": "Formally verified convergence theorem for the tug-of-war scheme of the normalized p-Laplacian, by Manfredi and Moosavi.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.62902
   },
   {
    "id": "arxiv:2611.21299",
