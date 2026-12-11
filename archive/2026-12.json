@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:0f73bd84bc5b3670",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Lean is cool, but have you heard of Dafny? https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117769580713205627",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-11T20:33:10Z",
+   "fetched": "2026-12-11T21:22:11Z",
+   "source_text": "Lean is cool, but have you heard of Dafny? https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments: https://news.ycombinator.com/item?id=50856392 #HackerNews #Dafny #Lean #FormalVerification #ProgrammingLanguages #HackerNews",
+   "summary": "A Mastodon post links to a blog comparing Dafny with Lean, with a Hacker News discussion thread.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:e0d9baa5f0590c36"
+  },
+  {
    "id": "u:e0d9baa5f0590c36",
    "type": "blog",
    "source": "Hacker News",
@@ -19,8 +37,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 48,
-    "hn_comments": 13
+    "hn_points": 73,
+    "hn_comments": 21
    },
    "same_as": null
   },
@@ -99,8 +117,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 208,
-    "hn_comments": 157
+    "hn_points": 215,
+    "hn_comments": 166
    },
    "same_as": null
   },
@@ -121,8 +139,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 231,
-    "hn_comments": 56
+    "hn_points": 252,
+    "hn_comments": 65
    },
    "same_as": null
   },
@@ -140,6 +158,38 @@
    "fetched": "2026-12-11T06:36:39Z",
    "source_text": "When a quantitative-finance library changes a pricing engine, what guarantees the change meets its claimed value? We report on a practice in which an engine change ships with a proof companion: a machine-checked Lean theorem that states, under named hypotheses, the value, limit or bound the change claims to meet, kept separate from the code. Nine items ran end to end against QuantLib (two defect fixes, six gap fills, one instrument extension), eight with a companion. AI coding agents produced the engines, proofs and tests under the author's direction. In no item was the theorem written…",
    "summary": "Reports machine-checked Lean proof companions for quantitative-finance pricing engine changes, with AI agents producing proofs and tests.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:e9e709dd7903baff",
+   "type": "news",
+   "source": "OpenAI news",
+   "source_id": "openai-news",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "authors": [],
+   "published": "2026-12-11T00:00:00Z",
+   "fetched": "2026-12-11T21:22:11Z",
+   "source_text": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "summary": "Mozilla reports using GPT-6 Cyber to find 146 Firefox bugs in about three weeks of testing, with engineers reviewing the findings and fixes.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:e7c2c3fa89b1c3c6",
+   "type": "blog",
+   "source": "Lawrence Paulson, Machine Logic",
+   "source_id": "paulson-blog",
+   "title": "On conducting brain surgery",
+   "url": "https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html",
+   "authors": [],
+   "published": "2026-12-11T00:00:00Z",
+   "fetched": "2026-12-11T21:22:11Z",
+   "source_text": "When I posted about the recent resolution of the Collatz conjecture in Lean, confirmed by bugs in two Lean kernels, I was careful not to gloat. People had already found soundness bugs in Isabelle, and there would surely be more. But due to our low public profile compared with Lean’s, no one came after us. The call came from inside the house! How it happened Language models had been finding bugs in all kinds of critical software for months when Fabian Huch made a bet with Kevin Kappelmann that the higher-order resolution engine at the heart of Isabelle contained bugs. I have to commend Fabian…",
+   "summary": "Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite…",
    "score": 4,
    "relevant": true,
    "same_as": null
@@ -1105,7 +1155,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hf_upvotes": 1
+    "hf_upvotes": 2
    },
    "same_as": null
   },

@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-11T19:22:25Z</updated>
+ <updated>2026-12-11T21:22:11Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -14,12 +14,16 @@
   <title>Lean is cool, but have you heard of Dafny?</title>
   <link href="https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny" rel="alternate" />
   <published>2026-12-11T17:42:32Z</published>
-  <updated>2026-12-11T17:42:32Z</updated>
+  <updated>2026-12-11T21:22:11Z</updated>
   <author>
    <name>gavinray</name>
   </author>
   <category term="blog" />
-  <summary type="text">Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News. (Hacker News)</summary>
+  <summary type="text">Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News. (Hacker News, and 1 related item)</summary>
+  <content type="text">Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News. (Hacker News)
+
+Related items:
+- Lean is cool, but have you heard of Dafny? https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117769580713205627</content>
  </entry>
  <entry>
   <id>https://github.com/lexifina/lean-us-law</id>
@@ -92,6 +96,30 @@
   </author>
   <category term="paper" />
   <summary type="text">Reports machine-checked Lean proof companions for quantitative-finance pricing engine changes, with AI agents producing proofs and tests. (arXiv q-fin.CP)</summary>
+ </entry>
+ <entry>
+  <id>https://openai.com/business/customer-stories/mozilla-firefox-security</id>
+  <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
+  <link href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="alternate" />
+  <published>2026-12-11T00:00:00Z</published>
+  <updated>2026-12-11T00:00:00Z</updated>
+  <author>
+   <name>OpenAI news</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Mozilla reports using GPT-6 Cyber to find 146 Firefox bugs in about three weeks of testing, with engineers reviewing the findings and fixes. (OpenAI news)</summary>
+ </entry>
+ <entry>
+  <id>https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html</id>
+  <title>On conducting brain surgery</title>
+  <link href="https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html" rel="alternate" />
+  <published>2026-12-11T00:00:00Z</published>
+  <updated>2026-12-11T00:00:00Z</updated>
+  <author>
+   <name>Lawrence Paulson, Machine Logic</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite… (Lawrence Paulson, Machine Logic)</summary>
  </entry>
  <entry>
   <id>https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs</id>
@@ -660,29 +688,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proves polynomial simulation results between DBC, DSR and DRAT clausal proof systems without new variables, relevant to SAT proof certification. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://openai.com/index/vulnerability-response-with-ai</id>
-  <title>Scaling a coordinated response to critical vulnerabilities</title>
-  <link href="https://openai.com/index/vulnerability-response-with-ai" rel="alternate" />
-  <published>2026-12-08T18:00:00Z</published>
-  <updated>2026-12-08T18:00:00Z</updated>
-  <author>
-   <name>OpenAI news</name>
-  </author>
-  <category term="news" />
-  <summary type="text">OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist. (OpenAI news)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.13519</id>
-  <title>Proteus: A WebAssembly Analyzer Proved Sound Against Its Own Control-Flow Graph</title>
-  <link href="https://arxiv.org/abs/2612.13519" rel="alternate" />
-  <published>2026-12-08T17:08:32Z</published>
-  <updated>2026-12-08T17:08:32Z</updated>
-  <author>
-   <name>Ryan Williams</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proteus, a WebAssembly interval analyzer in Lean 4, proved sound relative to a control-flow graph linked to an executable interpreter. (arXiv cs.PL)</summary>
  </entry>
 </feed>

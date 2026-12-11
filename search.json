@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:0f73bd84bc5b3670",
+   "social",
+   "#formalverification on Mathstodon",
+   "Lean is cool, but have you heard of Dafny? https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments…",
+   "https://mastodon.social/@h4ckernews/117769580713205627",
+   "2026-12-11T20:33:10Z",
+   "A Mastodon post links to a blog comparing Dafny with Lean, with a Hacker News discussion thread.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification",
+   "u:e0d9baa5f0590c36"
+  ],
+  [
    "u:e0d9baa5f0590c36",
    "blog",
    "Hacker News",
@@ -23,7 +35,7 @@
    "Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News.",
    "gavinray",
    "hackernews",
-   ""
+   "u:e0d9baa5f0590c36"
   ],
   [
    "u:7e49bdcca9b3d499",
@@ -95,6 +107,30 @@
    "Reports machine-checked Lean proof companions for quantitative-finance pricing engine changes, with AI agents producing proofs and tests.",
    "Ye Yang",
    "arxiv-rss",
+   ""
+  ],
+  [
+   "u:e9e709dd7903baff",
+   "news",
+   "OpenAI news",
+   "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "2026-12-11T00:00:00Z",
+   "Mozilla reports using GPT-6 Cyber to find 146 Firefox bugs in about three weeks of testing, with engineers reviewing the findings and fixes.",
+   "",
+   "openai-news",
+   ""
+  ],
+  [
+   "u:e7c2c3fa89b1c3c6",
+   "blog",
+   "Lawrence Paulson, Machine Logic",
+   "On conducting brain surgery",
+   "https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html",
+   "2026-12-11T00:00:00Z",
+   "Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite…",
+   "",
+   "paulson-blog",
    ""
   ],
   [
