@@ -3,6 +3,28 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:7e49bdcca9b3d499",
+   "type": "lean",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "US federal and state law, in Lean 4",
+   "url": "https://github.com/lexifina/lean-us-law",
+   "authors": [
+    "ptrhvns"
+   ],
+   "published": "2026-12-11T17:16:47Z",
+   "fetched": "2026-12-11T18:27:54Z",
+   "source_text": "Link: https://github.com/lexifina/lean-us-law. Discussed on Hacker News: 15 points, 1 comments. https://news.ycombinator.com/item?id=50856026",
+   "summary": "A GitHub project encoding US federal and state law in Lean 4, shared on Hacker News with little discussion.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 15,
+    "hn_comments": 1
+   },
+   "same_as": null
+  },
+  {
    "id": "u:cbb27d6414326962",
    "type": "social",
    "source": "#itp on Mathstodon",

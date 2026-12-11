@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-11T16:26:47Z",
+ "updated": "2026-12-11T18:27:54Z",
  "items": [
+  {
+   "id": "u:7e49bdcca9b3d499",
+   "type": "lean",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "US federal and state law, in Lean 4",
+   "url": "https://github.com/lexifina/lean-us-law",
+   "authors": [
+    "ptrhvns"
+   ],
+   "published": "2026-12-11T17:16:47Z",
+   "fetched": "2026-12-11T18:27:54Z",
+   "source_text": "Link: https://github.com/lexifina/lean-us-law. Discussed on Hacker News: 15 points, 1 comments. https://news.ycombinator.com/item?id=50856026",
+   "summary": "A GitHub project encoding US federal and state law in Lean 4, shared on Hacker News with little discussion.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 15,
+    "hn_comments": 1
+   },
+   "same_as": null,
+   "rank": 20809.940179
+  },
   {
    "id": "u:cbb27d6414326962",
    "type": "social",
@@ -7644,25 +7667,6 @@
    "same_as": "arxiv:2611.21299",
    "group": "arxiv:2611.21299",
    "rank": 20789.92198
-  },
-  {
-   "id": "u:14594582fd53b35d",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Domain theory in Lean 4. ~ Lars Warren Ericson†, Dana S. Scott, Vijay D’Silva, Brian Milnes…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117654529060787249",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-21T12:54:01Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Domain theory in Lean 4. ~ Lars Warren Ericson†, Dana S. Scott, Vijay D’Silva, Brian Milnes. http://reports-archive.adm.cs.cmu.edu/anon/2026/CMU-CS-26-138.pdf #LeanProver #LeanLang #ITP #AI4Math",
-   "summary": "Shares a CMU report on domain theory formalized in Lean 4 by Ericson, Scott, D'Silva and Milnes.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.632249
   },
   {
    "id": "arxiv:2611.21299",

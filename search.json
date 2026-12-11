@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:7e49bdcca9b3d499",
+   "lean",
+   "Hacker News",
+   "US federal and state law, in Lean 4",
+   "https://github.com/lexifina/lean-us-law",
+   "2026-12-11T17:16:47Z",
+   "A GitHub project encoding US federal and state law in Lean 4, shared on Hacker News with little discussion.",
+   "ptrhvns",
+   "hackernews",
+   ""
+  ],
+  [
    "u:cbb27d6414326962",
    "social",
    "#itp on Mathstodon",

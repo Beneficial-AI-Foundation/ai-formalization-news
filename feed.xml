@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-11T16:26:47Z</updated>
+ <updated>2026-12-11T18:27:54Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/lexifina/lean-us-law</id>
+  <title>US federal and state law, in Lean 4</title>
+  <link href="https://github.com/lexifina/lean-us-law" rel="alternate" />
+  <published>2026-12-11T17:16:47Z</published>
+  <updated>2026-12-11T17:16:47Z</updated>
+  <author>
+   <name>ptrhvns</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A GitHub project encoding US federal and state law in Lean 4, shared on Hacker News with little discussion. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117768467636367209</id>
   <title>Sets in grounded arithmetic. ~ Bryan Ford. https://arxiv.org/abs/2612.10728 #IsabelleHOL #ITP #Math</title>
@@ -675,17 +687,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Mastodon post by Joseph Tooby-Smith presenting Physlib, a community-run library of formalized physics in Lean. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860</id>
-  <title>Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860" rel="alternate" />
-  <published>2026-12-08T08:17:44Z</published>
-  <updated>2026-12-08T08:17:44Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving. (#itp on Mathstodon)</summary>
  </entry>
 </feed>
