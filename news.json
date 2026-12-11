@@ -19,11 +19,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 14,
-    "hn_comments": 1
+    "hn_points": 48,
+    "hn_comments": 13
    },
    "same_as": null,
-   "rank": 20809.949746
+   "rank": 20810.228693
   },
   {
    "id": "u:7e49bdcca9b3d499",
@@ -42,11 +42,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 18,
+    "hn_points": 21,
     "hn_comments": 3
    },
    "same_as": null,
-   "rank": 20809.965084
+   "rank": 20809.989927
   },
   {
    "id": "u:cbb27d6414326962",
@@ -103,8 +103,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 201,
-    "hn_comments": 147
+    "hn_points": 208,
+    "hn_comments": 157
    },
    "same_as": null,
    "rank": 20807.876737
@@ -126,8 +126,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 208,
-    "hn_comments": 47
+    "hn_points": 231,
+    "hn_comments": 56
    },
    "same_as": null,
    "rank": 20811.202572
