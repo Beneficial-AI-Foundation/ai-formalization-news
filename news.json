@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-11T18:27:54Z",
+ "updated": "2026-12-11T19:22:25Z",
  "items": [
+  {
+   "id": "u:e0d9baa5f0590c36",
+   "type": "blog",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Lean is cool, but have you heard of Dafny?",
+   "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+   "authors": [
+    "gavinray"
+   ],
+   "published": "2026-12-11T17:42:32Z",
+   "fetched": "2026-12-11T19:22:25Z",
+   "source_text": "Link: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny. Discussed on Hacker News: 14 points, 1 comments. https://news.ycombinator.com/item?id=50856392",
+   "summary": "Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 14,
+    "hn_comments": 1
+   },
+   "same_as": null,
+   "rank": 20809.949746
+  },
   {
    "id": "u:7e49bdcca9b3d499",
    "type": "lean",
@@ -19,11 +42,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 15,
-    "hn_comments": 1
+    "hn_points": 18,
+    "hn_comments": 3
    },
    "same_as": null,
-   "rank": 20809.940179
+   "rank": 20809.965084
   },
   {
    "id": "u:cbb27d6414326962",
@@ -62,6 +85,52 @@
    "relevant": true,
    "same_as": null,
    "rank": 20812.641123
+  },
+  {
+   "id": "u:fe45bdcb06191391",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Radius",
+   "url": "https://earendil.com/posts/radius",
+   "authors": [
+    "soheilpro"
+   ],
+   "published": "2026-12-11T14:57:28Z",
+   "fetched": "2026-12-11T19:22:25Z",
+   "source_text": "Link: https://earendil.com/posts/radius/. Discussed on Hacker News: 201 points, 147 comments. https://news.ycombinator.com/item?id=50853931",
+   "summary": "Blog post titled Radius on earendil.com, shared on Hacker News; the item text gives no detail on its content.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 201,
+    "hn_comments": 147
+   },
+   "same_as": null,
+   "rank": 20807.876737
+  },
+  {
+   "id": "u:63e9e78e86313579",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai/",
+   "authors": [
+    "johnwards"
+   ],
+   "published": "2026-12-11T13:13:34Z",
+   "fetched": "2026-12-11T19:22:25Z",
+   "source_text": "Link: https://cryptography-letter.ai. Discussed on Hacker News: 208 points, 47 comments. https://news.ycombinator.com/item?id=50852427",
+   "summary": "Statement from cryptography researchers at cryptography-letter.ai, discussed on Hacker News; the item text gives no further detail.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 208,
+    "hn_comments": 47
+   },
+   "same_as": null,
+   "rank": 20811.202572
   },
   {
    "id": "arxiv:2612.16166",
@@ -7609,99 +7678,6 @@
    "same_as": "u:9c836c18b69ca883",
    "group": "u:18d9f9bc59b30c8a",
    "rank": 20798.231346
-  },
-  {
-   "id": "u:b0b14f1bf3f84607",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "From pen-and-paper to machine-checked proofs: Lean for system identification. ~ Manas Mejari, Dario Piga, Marco Forgione…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117654599466127738",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-21T13:11:55Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "From pen-and-paper to machine-checked proofs: Lean for system identification. ~ Manas Mejari, Dario Piga, Marco Forgione. https://arxiv.org/abs/2611.18220 #LeanProver #LeanLang #ITP #Math",
-   "summary": "Paper on using Lean to move system identification proofs from pen-and-paper to machine-checked form.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.64468
-  },
-  {
-   "id": "u:ba4bc0e3f651c8d8",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "From sorry to QED: Refining LLM math proofs via angelic execution. ~ Yanju Chen et al. https://arxiv.org/abs/2611.22103 #AI4Math…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117654579215139102",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-21T13:06:46Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "From sorry to QED: Refining LLM math proofs via angelic execution. ~ Yanju Chen et al. https://arxiv.org/abs/2611.22103 #AI4Math #LeanProver #LeanLang #ITP",
-   "summary": "Paper on refining LLM math proofs from sorry placeholders to complete proofs via angelic execution, with Lean.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20792.546366
-  },
-  {
-   "id": "u:898fcec95b056c4f",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Turing agent: Agentic formal verification for mathematical research. ~ Yang Chen et al. https://arxiv.org/abs/2611.21299 #AI4Math…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117654563714639101",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-21T13:02:49Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Turing agent: Agentic formal verification for mathematical research. ~ Yang Chen et al. https://arxiv.org/abs/2611.21299 #AI4Math #LeanProver #LeanLang #ITP",
-   "summary": "Turing agent paper on agentic formal verification for mathematical research, by Yang Chen et al.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "arxiv:2611.21299",
-   "group": "arxiv:2611.21299",
-   "rank": 20789.92198
-  },
-  {
-   "id": "arxiv:2611.21299",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Turing Agent: Agentic Formal Verification for Mathematical Research",
-   "url": "https://arxiv.org/abs/2611.21299",
-   "authors": [
-    "Yang Chen",
-    "Qianyi Wang",
-    "Ronghui Yang",
-    "Zhanhao Li",
-    "Yu Cong",
-    "Chen Zhang",
-    "Hangfan Zhang",
-    "Shao Zhang",
-    "Shuai Li",
-    "Toru Takisaka",
-    "Chao Xu",
-    "Yi Zhou",
-    "Zhihao Tang",
-    "Xiao Wang",
-    "Bo Zhang",
-    "Shuyue Hu"
-   ],
-   "published": "2026-11-16T16:02:37Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Large language models (LLMs) are rapidly advancing mathematical discovery, moving beyond benchmark-level problem solving to tackle frontier research problems. This progress is ushering mathematics into an era of proof abundance, raising a fundamental challenge: how can we ensure the correctness of the ever-growing volume of AI-generated proofs and transform them into trustworthy, machine-verified mathematical knowledge? We introduce Turing Agent, an agent harness designed to orchestrate end-to-end formal verification of research-level mathematics. Its wo-scale architecture integrates theorem…",
-   "summary": "Turing Agent orchestrates end-to-end formal verification of research-level mathematics, integrating theorem proving to check AI-generated proofs.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:898fcec95b056c4f",
-   "group": "arxiv:2611.21299",
-   "rank": 20789.92198
   }
  ]
 }

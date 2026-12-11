@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-11T18:27:54Z</updated>
+ <updated>2026-12-11T19:22:25Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</id>
+  <title>Lean is cool, but have you heard of Dafny?</title>
+  <link href="https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny" rel="alternate" />
+  <published>2026-12-11T17:42:32Z</published>
+  <updated>2026-12-11T17:42:32Z</updated>
+  <author>
+   <name>gavinray</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://github.com/lexifina/lean-us-law</id>
   <title>US federal and state law, in Lean 4</title>
@@ -44,6 +56,30 @@
   </author>
   <category term="lean" />
   <summary type="text">Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://earendil.com/posts/radius</id>
+  <title>Radius</title>
+  <link href="https://earendil.com/posts/radius" rel="alternate" />
+  <published>2026-12-11T14:57:28Z</published>
+  <updated>2026-12-11T14:57:28Z</updated>
+  <author>
+   <name>soheilpro</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Blog post titled Radius on earendil.com, shared on Hacker News; the item text gives no detail on its content. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://cryptography-letter.ai/</id>
+  <title>A Statement from Cryptography Researchers</title>
+  <link href="https://cryptography-letter.ai/" rel="alternate" />
+  <published>2026-12-11T13:13:34Z</published>
+  <updated>2026-12-11T13:13:34Z</updated>
+  <author>
+   <name>johnwards</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Statement from cryptography researchers at cryptography-letter.ai, discussed on Hacker News; the item text gives no further detail. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.16166</id>
@@ -648,44 +684,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proteus, a WebAssembly interval analyzer in Lean 4, proved sound relative to a control-flow graph linked to an executable interpreter. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.13307</id>
-  <title>Global Convergence of Weakly Reversible Deficiency Zero Mass Action Systems</title>
-  <link href="https://arxiv.org/abs/2612.13307" rel="alternate" />
-  <published>2026-12-08T14:50:35Z</published>
-  <updated>2026-12-08T14:50:35Z</updated>
-  <author>
-   <name>Jiangtao Liu</name>
-  </author>
-  <author>
-   <name>Pengtao Huang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proof of global convergence for weakly reversible deficiency zero mass-action systems, together with a Lean 4 formalization of the statements. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/types-2027-call-for-contributions/3304</id>
-  <title>TYPES 2027 Call for Contributions</title>
-  <link href="https://discourse.rocq-prover.org/t/types-2027-call-for-contributions/3304" rel="alternate" />
-  <published>2026-12-08T13:04:12Z</published>
-  <updated>2026-12-08T13:04:12Z</updated>
-  <author>
-   <name>hoheinzollern</name>
-  </author>
-  <category term="event" />
-  <summary type="text">Call for contributions to TYPES 2027, a conference on type theory and its applications in formalised reasoning, held 7–11 June 2027 in Udine, Italy, with… (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117750371255156094</id>
-  <title>Physlib: A community-run library of formalized physics. ~ Joseph Tooby-Smith. https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.p…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117750371255156094" rel="alternate" />
-  <published>2026-12-08T11:07:57Z</published>
-  <updated>2026-12-08T11:07:57Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Mastodon post by Joseph Tooby-Smith presenting Physlib, a community-run library of formalized physics in Lean. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

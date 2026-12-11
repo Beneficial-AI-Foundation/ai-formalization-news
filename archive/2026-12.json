@@ -3,6 +3,28 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:e0d9baa5f0590c36",
+   "type": "blog",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Lean is cool, but have you heard of Dafny?",
+   "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+   "authors": [
+    "gavinray"
+   ],
+   "published": "2026-12-11T17:42:32Z",
+   "fetched": "2026-12-11T19:22:25Z",
+   "source_text": "Link: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny. Discussed on Hacker News: 14 points, 1 comments. https://news.ycombinator.com/item?id=50856392",
+   "summary": "Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 14,
+    "hn_comments": 1
+   },
+   "same_as": null
+  },
+  {
    "id": "u:7e49bdcca9b3d499",
    "type": "lean",
    "source": "Hacker News",
@@ -19,8 +41,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 15,
-    "hn_comments": 1
+    "hn_points": 18,
+    "hn_comments": 3
    },
    "same_as": null
   },
@@ -58,6 +80,50 @@
    "summary": "Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint.",
    "score": 4,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:fe45bdcb06191391",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Radius",
+   "url": "https://earendil.com/posts/radius",
+   "authors": [
+    "soheilpro"
+   ],
+   "published": "2026-12-11T14:57:28Z",
+   "fetched": "2026-12-11T19:22:25Z",
+   "source_text": "Link: https://earendil.com/posts/radius/. Discussed on Hacker News: 201 points, 147 comments. https://news.ycombinator.com/item?id=50853931",
+   "summary": "Blog post titled Radius on earendil.com, shared on Hacker News; the item text gives no detail on its content.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 201,
+    "hn_comments": 147
+   },
+   "same_as": null
+  },
+  {
+   "id": "u:63e9e78e86313579",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai/",
+   "authors": [
+    "johnwards"
+   ],
+   "published": "2026-12-11T13:13:34Z",
+   "fetched": "2026-12-11T19:22:25Z",
+   "source_text": "Link: https://cryptography-letter.ai. Discussed on Hacker News: 208 points, 47 comments. https://news.ycombinator.com/item?id=50852427",
+   "summary": "Statement from cryptography researchers at cryptography-letter.ai, discussed on Hacker News; the item text gives no further detail.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 208,
+    "hn_comments": 47
+   },
    "same_as": null
   },
   {

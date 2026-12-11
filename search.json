@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:e0d9baa5f0590c36",
+   "blog",
+   "Hacker News",
+   "Lean is cool, but have you heard of Dafny?",
+   "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+   "2026-12-11T17:42:32Z",
+   "Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News.",
+   "gavinray",
+   "hackernews",
+   ""
+  ],
+  [
    "u:7e49bdcca9b3d499",
    "lean",
    "Hacker News",
@@ -47,6 +59,30 @@
    "Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint.",
    "Szymon Fiedorowicz",
    "lean-zulip",
+   ""
+  ],
+  [
+   "u:fe45bdcb06191391",
+   "blog",
+   "Hacker News (200+ points)",
+   "Radius",
+   "https://earendil.com/posts/radius",
+   "2026-12-11T14:57:28Z",
+   "Blog post titled Radius on earendil.com, shared on Hacker News; the item text gives no detail on its content.",
+   "soheilpro",
+   "hackernews-top",
+   ""
+  ],
+  [
+   "u:63e9e78e86313579",
+   "news",
+   "Hacker News (200+ points)",
+   "A Statement from Cryptography Researchers",
+   "https://cryptography-letter.ai/",
+   "2026-12-11T13:13:34Z",
+   "Statement from cryptography researchers at cryptography-letter.ai, discussed on Hacker News; the item text gives no further detail.",
+   "johnwards",
+   "hackernews-top",
    ""
   ],
   [
