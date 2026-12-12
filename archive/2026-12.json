@@ -3,6 +3,46 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/649593465",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "New openAI results",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20openAI.20results/near/649593465",
+   "authors": [
+    "Junyan Xu"
+   ],
+   "published": "2026-12-12T18:11:15Z",
+   "fetched": "2026-12-12T19:21:32Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 34 messages from 12 people. OpenAI just released Lean for [ERH, Artin](https://github.com/openai/math/blob/main/lean/docs/384.md), [abc, Vojta, Bombieri--Lang, Zilber--Pink](https://github.com/openai/math/blob/main/lean/docs/383.md) and [Schanuel, odd zeta value algebraic independence, Leopoldt, ...](https://github.com/openai/math/blob/main/lean/docs/382.md)!",
+   "summary": "OpenAI released Lean formalizations of results on ERH, abc, Schanuel and related conjectures, discussed in the Lean Zulip general channel.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:672f85fba0411bbb",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "authors": [
+    "asdfologist"
+   ],
+   "published": "2026-12-12T18:11:14Z",
+   "fetched": "2026-12-12T19:21:32Z",
+   "source_text": "Link: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf. Discussed on Hacker News: 200 points, 165 comments. https://news.ycombinator.com/item?id=50867875",
+   "summary": "A preprint from OpenAI claims a proof of the abc conjecture, linked as a PDF and widely discussed on Hacker News.",
+   "score": 5,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 165
+   },
+   "same_as": null
+  },
+  {
    "id": "u:09be1a31884633e7",
    "type": "lean",
    "source": "OpenAI math (GitHub)",
@@ -18,6 +58,28 @@
    "summary": "Adds December 12 mathematics manuscripts and their Lean formalizations to an OpenAI math GitHub repository.",
    "score": 3,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:41df5b359fdf577a",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "A Reference of Formal Verification Tools",
+   "url": "https://quint.sh/guides/formal-verification-tools",
+   "authors": [
+    "rramadass"
+   ],
+   "published": "2026-12-12T14:30:18Z",
+   "fetched": "2026-12-12T19:21:32Z",
+   "source_text": "Link: https://quint.sh/guides/formal-verification-tools. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50865847",
+   "summary": "A reference guide listing formal verification tools, shared on Hacker News with few points and no comments.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
    "same_as": null
   },
   {
@@ -190,7 +252,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 248,
+    "hn_points": 251,
     "hn_comments": 65
    },
    "same_as": null,
@@ -273,7 +335,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 310,
+    "hn_points": 311,
     "hn_comments": 218
    },
    "same_as": null
@@ -313,8 +375,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 523,
-    "hn_comments": 157
+    "hn_points": 531,
+    "hn_comments": 160
    },
    "same_as": null
   },

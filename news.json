@@ -1,7 +1,49 @@
 {
  "version": 1,
- "updated": "2026-12-12T18:26:25Z",
+ "updated": "2026-12-12T19:21:32Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/649593465",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "New openAI results",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20openAI.20results/near/649593465",
+   "authors": [
+    "Junyan Xu"
+   ],
+   "published": "2026-12-12T18:11:15Z",
+   "fetched": "2026-12-12T19:21:32Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 34 messages from 12 people. OpenAI just released Lean for [ERH, Artin](https://github.com/openai/math/blob/main/lean/docs/384.md), [abc, Vojta, Bombieri--Lang, Zilber--Pink](https://github.com/openai/math/blob/main/lean/docs/383.md) and [Schanuel, odd zeta value algebraic independence, Leopoldt, ...](https://github.com/openai/math/blob/main/lean/docs/382.md)!",
+   "summary": "OpenAI released Lean formalizations of results on ERH, abc, Schanuel and related conjectures, discussed in the Lean Zulip general channel.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.757812
+  },
+  {
+   "id": "u:672f85fba0411bbb",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "authors": [
+    "asdfologist"
+   ],
+   "published": "2026-12-12T18:11:14Z",
+   "fetched": "2026-12-12T19:21:32Z",
+   "source_text": "Link: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf. Discussed on Hacker News: 200 points, 165 comments. https://news.ycombinator.com/item?id=50867875",
+   "summary": "A preprint from OpenAI claims a proof of the abc conjecture, linked as a PDF and widely discussed on Hacker News.",
+   "score": 5,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 165
+   },
+   "same_as": null,
+   "rank": 20816.973822
+  },
   {
    "id": "u:09be1a31884633e7",
    "type": "lean",
@@ -20,6 +62,29 @@
    "relevant": true,
    "same_as": null,
    "rank": 20810.802446
+  },
+  {
+   "id": "u:41df5b359fdf577a",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "A Reference of Formal Verification Tools",
+   "url": "https://quint.sh/guides/formal-verification-tools",
+   "authors": [
+    "rramadass"
+   ],
+   "published": "2026-12-12T14:30:18Z",
+   "fetched": "2026-12-12T19:21:32Z",
+   "source_text": "Link: https://quint.sh/guides/formal-verification-tools. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50865847",
+   "summary": "A reference guide listing formal verification tools, shared on Hacker News with few points and no comments.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null,
+   "rank": 20806.667296
   },
   {
    "id": "u:2ed3145b42c810fb",
@@ -201,7 +266,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 248,
+    "hn_points": 251,
     "hn_comments": 65
    },
    "same_as": null,
@@ -289,7 +354,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 310,
+    "hn_points": 311,
     "hn_comments": 218
    },
    "same_as": null,
@@ -331,8 +396,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 523,
-    "hn_comments": 157
+    "hn_points": 531,
+    "hn_comments": 160
    },
    "same_as": null,
    "rank": 20811.202572
@@ -7580,66 +7645,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20793.811389
-  },
-  {
-   "id": "u:4333f1d3c2e0802a",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "RH AI-proof: danger of reversing the human–tool relationship",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.20AI-proof.3A.20danger.20of.20reversing.20the.20human.E2.80.93tool.20relationship/near/642696350",
-   "authors": [
-    "Shirin Shafaie"
-   ],
-   "published": "2026-11-22T19:18:04Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 39 messages from 19 people. I'm bringing a few questions from the \"Alpoge Proves the Riemann Hypothesis\" discussion here because that thread needs to stay focused on the technical aspects of the proof. First I wanted to express a few disclaimers: 1) I'm not questioning the correctness or significance of the formally verified RH Lean proof 2) I'm absolutely not against AI in mathematics or other STEM fields (I've been using LLMs for research myself since late 2021) 3) I'm relatively new to Lean and mathlib so I'm not pretending to speak as an expert…",
-   "summary": "Lean Zulip discussion on the role of AI and human-tool relationships after a formally verified Riemann hypothesis proof in Lean.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20790.89895
-  },
-  {
-   "id": "u:cdc30122f86829d6",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "RH: conserving original proof",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20conserving.20original.20proof/near/642695513",
-   "authors": [
-    "Hang Lu Su"
-   ],
-   "published": "2026-11-22T19:10:59Z",
-   "fetched": "2026-11-24T12:28:07Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 11 messages from 5 people. As discussed in #**general>RH: cleaning up the proof** and RH#56 I'm hosting a repo freezing the original proof while providing an easy way for people to compile the cache: https://github.com/homeowmorphism/riemann-hypothesis-original, with the idea that this could be transferred to a community repo later if there's interest. ```spoiler James Chang's original comment I think this should be split into 2 repos. There are 2 conflicting objectives for everyone: * ***Publicly verify Levant Apogee's proof*** of the Riemann…",
-   "summary": "Lean Zulip thread on hosting a repo that freezes the original Riemann Hypothesis proof attempt so it can be compiled and publicly verified.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20790.894031
-  },
-  {
-   "id": "arxiv:2611.29603",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems",
-   "url": "https://arxiv.org/abs/2611.29603",
-   "authors": [
-    "Samuel Leßmann",
-    "Simon Henniger",
-    "Gabriel Poesia",
-    "Nada Amin"
-   ],
-   "published": "2026-11-22T16:52:44Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Like all code, Lean libraries accumulate technical debt and structural deficiencies over the course of their development. A particular concern is duplicate theorems: different parts of a big library can unwittingly contain and prove the same theorem, duplicating maintenance efforts. Tools can help detect redundancy and clean up. For instance, Mathlib's duplicate-declarations linter compares theorem types syntactically after sorting top-level binders and erasing binder information and universe levels. If detecting an equivalence requires unfolding, reorientation, or logical transformations…",
-   "summary": "Hashing-based equivalence search that finds duplicate theorems across about 200k Mathlib theorems, beyond the syntactic duplicate linter.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20793.703287
   }
  ]
 }

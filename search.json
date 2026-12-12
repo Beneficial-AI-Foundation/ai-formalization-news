@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/649593465",
+   "lean",
+   "Lean Zulip discussions",
+   "New openAI results",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20openAI.20results/near/649593465",
+   "2026-12-12T18:11:15Z",
+   "OpenAI released Lean formalizations of results on ERH, abc, Schanuel and related conjectures, discussed in the Lean Zulip general channel.",
+   "Junyan Xu",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
+   "u:672f85fba0411bbb",
+   "news",
+   "Hacker News (200+ points)",
+   "OpenAI proves the abc conjecture [pdf]",
+   "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "2026-12-12T18:11:14Z",
+   "A preprint from OpenAI claims a proof of the abc conjecture, linked as a PDF and widely discussed on Hacker News.",
+   "asdfologist",
+   "hackernews-top",
+   ""
+  ],
+  [
    "u:09be1a31884633e7",
    "lean",
    "OpenAI math (GitHub)",
@@ -23,6 +47,18 @@
    "Adds December 12 mathematics manuscripts and their Lean formalizations to an OpenAI math GitHub repository.",
    "dr-openai",
    "openai-math",
+   ""
+  ],
+  [
+   "u:41df5b359fdf577a",
+   "news",
+   "Hacker News",
+   "A Reference of Formal Verification Tools",
+   "https://quint.sh/guides/formal-verification-tools",
+   "2026-12-12T14:30:18Z",
+   "A reference guide listing formal verification tools, shared on Hacker News with few points and no comments.",
+   "rramadass",
+   "hackernews",
    ""
   ],
   [
