@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:09be1a31884633e7",
+   "type": "lean",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add December 12 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-12T16:59:06Z",
+   "fetched": "2026-12-12T18:26:25Z",
+   "source_text": "Add December 12 mathematics manuscripts and Lean formalizations",
+   "summary": "Adds December 12 mathematics manuscripts and their Lean formalizations to an OpenAI math GitHub repository.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:2ed3145b42c810fb",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -255,7 +273,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 309,
+    "hn_points": 310,
     "hn_comments": 218
    },
    "same_as": null
@@ -295,8 +313,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 508,
-    "hn_comments": 156
+    "hn_points": 523,
+    "hn_comments": 157
    },
    "same_as": null
   },

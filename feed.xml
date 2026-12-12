@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-12T14:23:13Z</updated>
+ <updated>2026-12-12T18:26:25Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c</id>
+  <title>Add December 12 mathematics manuscripts and Lean formalizations</title>
+  <link href="https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c" rel="alternate" />
+  <published>2026-12-12T16:59:06Z</published>
+  <updated>2026-12-12T16:59:06Z</updated>
+  <author>
+   <name>dr-openai</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Adds December 12 mathematics manuscripts and their Lean formalizations to an OpenAI math GitHub repository. (OpenAI math (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117773593793921435</id>
   <title>The future of mathematical discovery, verification and proof in the age of AI. ~ Ken Ono. https://youtu.be/7xzu-YHGjUA #AI4Math #AI #Math…</title>
@@ -659,17 +671,5 @@ Related items:
   </author>
   <category term="blog" />
   <summary type="text">Peter Krantz argues that new internet protocols should be published with a formal model, linking to a post on formal verification of protocols. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.13498</id>
-  <title>Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries</title>
-  <link href="https://arxiv.org/abs/2612.13498" rel="alternate" />
-  <published>2026-12-09T05:00:00Z</published>
-  <updated>2026-12-09T05:00:00Z</updated>
-  <author>
-   <name>Ryan Williams</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">LiquidWasm compiles refinement contracts into WebAssembly component monitors at interface boundaries, with Lean proofs covering predicate lowering. (arXiv cs.PL)</summary>
  </entry>
 </feed>
