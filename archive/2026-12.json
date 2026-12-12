@@ -3,6 +3,48 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:fffb822db91073f3",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Mathematics degree in Lean 4. https://github.com/AItoBit/mathematics #LeanProver #LeanLang #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773063746903301",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T11:18:56Z",
+   "fetched": "2026-12-12T11:22:02Z",
+   "source_text": "Mathematics degree in Lean 4. https://github.com/AItoBit/mathematics #LeanProver #LeanLang #ITP #Math",
+   "summary": "A GitHub project formalizing a mathematics degree in Lean 4.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "u:4e8b1be84d1a7e0e",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "HumanLean: Faithful Lean formalization for human proof review. ~ Yuhao Mao, Chenhao Sun, Yani Zhang, Martin Vechev…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773025990498261",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T11:09:20Z",
+   "fetched": "2026-12-12T11:22:02Z",
+   "source_text": "HumanLean: Faithful Lean formalization for human proof review. ~ Yuhao Mao, Chenhao Sun, Yani Zhang, Martin Vechev. https://www.sri.inf.ethz.ch/publications/yuhao26humanlean #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "HumanLean is a paper on faithful Lean formalization designed to support human review of proofs.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:0bf677ad11ee6bb8",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -73,8 +115,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 217,
-    "hn_comments": 61
+    "hn_points": 221,
+    "hn_comments": 62
    },
    "same_as": null,
    "also_from": [
@@ -156,7 +198,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 294,
+    "hn_points": 296,
     "hn_comments": 203
    },
    "same_as": null
@@ -178,8 +220,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 450,
-    "hn_comments": 132
+    "hn_points": 455,
+    "hn_comments": 137
    },
    "same_as": null
   },

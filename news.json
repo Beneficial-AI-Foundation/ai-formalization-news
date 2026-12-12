@@ -1,7 +1,51 @@
 {
  "version": 1,
- "updated": "2026-12-12T10:22:55Z",
+ "updated": "2026-12-12T11:22:02Z",
  "items": [
+  {
+   "id": "u:fffb822db91073f3",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Mathematics degree in Lean 4. https://github.com/AItoBit/mathematics #LeanProver #LeanLang #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773063746903301",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T11:18:56Z",
+   "fetched": "2026-12-12T11:22:02Z",
+   "source_text": "Mathematics degree in Lean 4. https://github.com/AItoBit/mathematics #LeanProver #LeanLang #ITP #Math",
+   "summary": "A GitHub project formalizing a mathematics degree in Lean 4.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null,
+   "rank": 20810.566219
+  },
+  {
+   "id": "u:4e8b1be84d1a7e0e",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "HumanLean: Faithful Lean formalization for human proof review. ~ Yuhao Mao, Chenhao Sun, Yani Zhang, Martin Vechev…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773025990498261",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T11:09:20Z",
+   "fetched": "2026-12-12T11:22:02Z",
+   "source_text": "HumanLean: Faithful Lean formalization for human proof review. ~ Yuhao Mao, Chenhao Sun, Yani Zhang, Martin Vechev. https://www.sri.inf.ethz.ch/publications/yuhao26humanlean #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
+   "summary": "HumanLean is a paper on faithful Lean formalization designed to support human review of proofs.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null,
+   "rank": 20813.464815
+  },
   {
    "id": "u:0bf677ad11ee6bb8",
    "type": "lean",
@@ -77,8 +121,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 217,
-    "hn_comments": 61
+    "hn_points": 221,
+    "hn_comments": 62
    },
    "same_as": null,
    "also_from": [
@@ -165,7 +209,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 294,
+    "hn_points": 296,
     "hn_comments": 203
    },
    "same_as": null,
@@ -188,8 +232,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 450,
-    "hn_comments": 132
+    "hn_points": 455,
+    "hn_comments": 137
    },
    "same_as": null,
    "rank": 20811.202572
@@ -7572,126 +7616,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20790.446011
-  },
-  {
-   "id": "u:d70b47a7896f1646",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Lean for the working mathematician. ~ Mitchell Taylor. https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117659127890929529",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-22T08:23:33Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Lean for the working mathematician. ~ Mitchell Taylor. https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/ #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Mitchell Taylor's post Lean for the working mathematician, shared on Mathstodon.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:08638e800f91cf17",
-   "group": "u:08638e800f91cf17",
-   "rank": 20792.719873
-  },
-  {
-   "id": "u:befaa0b537b99747",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Nov. 21, 2026 — The Lean and Mathlib communities confirm Levent Alpöge’s 17-million-line Lean proof of the Riemann Hypothesis passed…",
-   "url": "https://manganiello.tech/@nemo/117658037494589749",
-   "authors": [
-    "@nemo@manganiello.tech"
-   ],
-   "published": "2026-11-22T03:46:15Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Nov. 21, 2026 — The Lean and Mathlib communities confirm Levent Alpöge’s 17-million-line Lean proof of the Riemann Hypothesis passed independent checks, including Lean’s kernel. A landmark for formal mathematics. ✅📐 #LeanProver #Math leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-   "summary": "Lean and Mathlib communities confirm Alpöge's 17-million-line Riemann Hypothesis proof passed independent checks including the kernel.",
-   "score": 5,
-   "relevant": true,
-   "same_as": "u:9c836c18b69ca883",
-   "group": "u:18d9f9bc59b30c8a",
-   "rank": 20798.231346
-  },
-  {
-   "id": "u:08638e800f91cf17",
-   "type": "blog",
-   "source": "Xena (Kevin Buzzard)",
-   "source_id": "xena",
-   "title": "Lean for the working mathematician",
-   "url": "https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician",
-   "authors": [
-    "xenaproject"
-   ],
-   "published": "2026-11-21T17:16:37Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "[(Kevin Buzzard says) This is a guest post by Mitchell Taylor, a mathematician who gave a talk at Imperial’s PDE seminar a few weeks ago on the topic below. If you had shown me this blog post in 2024 and … Continue reading →",
-   "summary": "Guest post by Mitchell Taylor on using Lean for working mathematicians, adapted from a talk at Imperial's PDE seminar.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:d70b47a7896f1646",
-   "group": "u:08638e800f91cf17",
-   "rank": 20792.719873
-  },
-  {
-   "id": "u:7285cad39d74b239",
-   "type": "social",
-   "source": "Lean FRO on Bluesky",
-   "source_id": "lean-fro-bluesky",
-   "title": "The Lean and Mathlib communities have released a joint statement certifying Levent Alpöge’s Lean proof of the Riemann Hypothesis as…",
-   "url": "https://bsky.app/profile/lean-lang.org/post/3n2tjrtzpfc2v",
-   "authors": [
-    "Lean FRO"
-   ],
-   "published": "2026-11-21T16:34:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The Lean and Mathlib communities have released a joint statement certifying Levent Alpöge’s Lean proof of the Riemann Hypothesis as correct. Congratulations to Levent on this achievement. Full statement: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-   "summary": "Lean and Mathlib communities certify Levent Alpöge's Lean proof of the Riemann Hypothesis as correct.",
-   "score": 5,
-   "relevant": true,
-   "same_as": "u:9c836c18b69ca883",
-   "group": "u:18d9f9bc59b30c8a",
-   "rank": 20798.231346
-  },
-  {
-   "id": "u:9c836c18b69ca883",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "The Lean and Mathlib communities have released a joint statement on the Lean verification of the Riemann Hypothesis, endorsed by the Lean…",
-   "url": "https://functional.cafe/@leanprover/117655086500590301",
-   "authors": [
-    "@leanprover@functional.cafe"
-   ],
-   "published": "2026-11-21T15:15:47Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "The Lean and Mathlib communities have released a joint statement on the Lean verification of the Riemann Hypothesis, endorsed by the Lean FRO and the Mathlib Initiative. On November 20, Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library of 17 million lines of code. Over the…",
-   "summary": "Joint Lean and Mathlib statement endorsed by Lean FRO and Mathlib Initiative on the Lean verification of the Riemann Hypothesis.",
-   "score": 5,
-   "relevant": true,
-   "same_as": "u:7285cad39d74b239",
-   "group": "u:18d9f9bc59b30c8a",
-   "rank": 20798.231346
-  },
-  {
-   "id": "u:18d9f9bc59b30c8a",
-   "type": "lean",
-   "source": "Lean community blog",
-   "source_id": "lean-blog",
-   "title": "Lean verification of the Riemann Hypothesis",
-   "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
-   "authors": [
-    "Lean and Mathlib communities"
-   ],
-   "published": "2026-11-21T13:55:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Lean verification of the Riemann Hypothesis Joint statement by the Lean and Mathlib communities, endorsed by the Lean FRO and the Mathlib Initiative. On November 20, 2026, Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library comprising 17 million lines of code. We have full confidence that Alpöge's proof of the Riemann Hypothesis is correct, and we congratulate him on this achievement. Our rationale is outlined below. The codebase depends directly only on Mathlib. Over the past day, the Lean and Mathlib communities have rallied to verify the proof's correctness. We…",
-   "summary": "Lean and Mathlib communities endorse Levent Alpöge's 17-million-line Lean proof of the Riemann Hypothesis after verifying it.",
-   "score": 5,
-   "relevant": true,
-   "same_as": "u:9c836c18b69ca883",
-   "group": "u:18d9f9bc59b30c8a",
-   "rank": 20798.231346
   }
  ]
 }
