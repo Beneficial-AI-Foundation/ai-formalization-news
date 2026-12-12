@@ -38,6 +38,18 @@
    "u:e0d9baa5f0590c36"
   ],
   [
+   "zulip:leanprover.zulipchat.com/649397796",
+   "lean",
+   "Lean Zulip discussions",
+   "Beamer slides with a live Lean editor?",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Beamer.20slides.20with.20a.20live.20Lean.20editor.3F/near/649397796",
+   "2026-12-11T20:17:35Z",
+   "A Lean Zulip user asks for a way to write live Lean code with editor feedback inside Beamer presentation slides, noting existing tools fall short.",
+   "Elif Uskuplu",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
    "u:e0d9baa5f0590c36",
    "blog",
    "Hacker News",

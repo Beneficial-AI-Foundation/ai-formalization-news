@@ -39,6 +39,24 @@
    "same_as": "u:e0d9baa5f0590c36"
   },
   {
+   "id": "zulip:leanprover.zulipchat.com/649397796",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Beamer slides with a live Lean editor?",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Beamer.20slides.20with.20a.20live.20Lean.20editor.3F/near/649397796",
+   "authors": [
+    "Elif Uskuplu"
+   ],
+   "published": "2026-12-11T20:17:35Z",
+   "fetched": "2026-12-12T10:22:55Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. Hi! I'm preparing a talk, and I had an idea for how I'd like to give it. I want to use my Beamer slides as usual, but on some slides I'd like to write Lean code live and get feedback (errors, goals, infoview) like in VS Code. All in one screen, without switching windows or tabs. I found a few related tools (lean-slides, VersoSlides, lean4web), but none of them is quite what I'm looking for. lean-slides is the closest in terms of look and feel, but I'm wondering if there could be something more practical that fits the usual…",
+   "summary": "A Lean Zulip user asks for a way to write live Lean code with editor feedback inside Beamer presentation slides, noting existing tools fall short.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:e0d9baa5f0590c36",
    "type": "blog",
    "source": "Hacker News",
@@ -55,7 +73,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 211,
+    "hn_points": 217,
     "hn_comments": 61
    },
    "same_as": null,
@@ -138,8 +156,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 285,
-    "hn_comments": 196
+    "hn_points": 294,
+    "hn_comments": 203
    },
    "same_as": null
   },
@@ -160,8 +178,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 435,
-    "hn_comments": 129
+    "hn_points": 450,
+    "hn_comments": 132
    },
    "same_as": null
   },

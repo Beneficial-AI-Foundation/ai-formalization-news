@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-11T22:23:41Z</updated>
+ <updated>2026-12-12T10:22:55Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -36,6 +36,18 @@
 
 Related items:
 - Lean is cool, but have you heard of Dafny? https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117769580713205627</content>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Beamer.20slides.20with.20a.20live.20Lean.20editor.3F/near/649397796</id>
+  <title>Beamer slides with a live Lean editor?</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Beamer.20slides.20with.20a.20live.20Lean.20editor.3F/near/649397796" rel="alternate" />
+  <published>2026-12-11T20:17:35Z</published>
+  <updated>2026-12-11T20:17:35Z</updated>
+  <author>
+   <name>Elif Uskuplu</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean Zulip user asks for a way to write live Lean code with editor feedback inside Beamer presentation slides, noting existing tools fall short. (Lean Zulip discussions)</summary>
  </entry>
  <entry>
   <id>https://github.com/lexifina/lean-us-law</id>
@@ -667,26 +679,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proves that satisfiability of word equations with length constraints is undecidable over the binary alphabet, with a mechanized check of the reduction. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2609.38492</id>
-  <title>Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions</title>
-  <link href="https://arxiv.org/abs/2609.38492" rel="alternate" />
-  <published>2026-12-08T19:00:00Z</published>
-  <updated>2026-12-08T19:00:00Z</updated>
-  <author>
-   <name>Volkan Dagli</name>
-  </author>
-  <author>
-   <name>Zerrin Dagli</name>
-  </author>
-  <author>
-   <name>Daghan Dagli</name>
-  </author>
-  <author>
-   <name>Volkan Dağlı</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents gap-lean4-port, a machine-checked Lean 4 and Mathlib formalization of permutation group algorithms including Schreier-Sims stabilizer chains and… (Hugging Face Daily Papers)</summary>
  </entry>
 </feed>
