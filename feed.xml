@@ -3,12 +3,40 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-12T11:22:02Z</updated>
+ <updated>2026-12-12T13:22:37Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html</id>
+  <title>On conducting brain surgery</title>
+  <link href="https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html" rel="alternate" />
+  <published>2026-12-11T00:00:00Z</published>
+  <updated>2026-12-12T13:22:37Z</updated>
+  <author>
+   <name>Lawrence Paulson, Machine Logic</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite… (Lawrence Paulson, Machine Logic, and 1 related item)</summary>
+  <content type="text">Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite… (Lawrence Paulson, Machine Logic)
+
+Related items:
+- On conducting brain surgery. ~ Lawrence Paulson. https://lawrencecpaulson.github.io/2026/12/11/Brain_Surgery.html #IsabelleHOL #ITP (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117773463274183283</content>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117773419667633467</id>
+  <title>Scaling Lean for mathematics and software verification. ~ Leonardo de Moura. https://leodemoura.github.io/static/vericodegen-2026/…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117773419667633467" rel="alternate" />
+  <published>2026-12-12T12:49:27Z</published>
+  <updated>2026-12-12T12:49:27Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Leonardo de Moura's talk slides on scaling Lean for mathematics and software verification, linked from a VeriCodeGen 2026 page. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117773063746903301</id>
   <title>Mathematics degree in Lean 4. https://github.com/AItoBit/mathematics #LeanProver #LeanLang #ITP #Math</title>
@@ -122,6 +150,18 @@ Related items:
   <summary type="text">Blog post titled Radius on earendil.com, shared on Hacker News; the item text gives no detail on its content. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Formalist.20agenda.20in.20mathematics/near/649280562</id>
+  <title>Formalist agenda in mathematics</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Formalist.20agenda.20in.20mathematics/near/649280562" rel="alternate" />
+  <published>2026-12-11T14:45:52Z</published>
+  <updated>2026-12-11T14:45:52Z</updated>
+  <author>
+   <name>Shreyas Srinivas</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip discussion of a preprint criticising the formalist agenda, where some mathematicians argue Lean proofs are not valid as proofs. (Lean Zulip discussions)</summary>
+ </entry>
+ <entry>
   <id>https://cryptography-letter.ai/</id>
   <title>A Statement from Cryptography Researchers</title>
   <link href="https://cryptography-letter.ai/" rel="alternate" />
@@ -156,18 +196,6 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Mozilla reports using GPT-6 Cyber to find 146 Firefox bugs in about three weeks of testing, with engineers reviewing the findings and fixes. (OpenAI news)</summary>
- </entry>
- <entry>
-  <id>https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html</id>
-  <title>On conducting brain surgery</title>
-  <link href="https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html" rel="alternate" />
-  <published>2026-12-11T00:00:00Z</published>
-  <updated>2026-12-11T00:00:00Z</updated>
-  <author>
-   <name>Lawrence Paulson, Machine Logic</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite… (Lawrence Paulson, Machine Logic)</summary>
  </entry>
  <entry>
   <id>https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs</id>
@@ -655,29 +683,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">LePallas is a Lean 4 framework that formally verifies TPU Pallas kernels against tiling, DMA synchronization and JAX reference defects. (arXiv cs.LG)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.14040</id>
-  <title>Verified Automation of Input/Output Logics with Constraints and Norm Preferences</title>
-  <link href="https://arxiv.org/abs/2612.14040" rel="alternate" />
-  <published>2026-12-08T22:14:24Z</published>
-  <updated>2026-12-08T22:14:24Z</updated>
-  <author>
-   <name>Alexander Steen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">An Isabelle/HOL formalization of four propositional Input/Output logic operators with a verified executable procedure and exposed flaws in prior proofs. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@gotrevor/117752460232230761</id>
-  <title>Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm…</title>
-  <link href="https://mathstodon.xyz/@gotrevor/117752460232230761" rel="alternate" />
-  <published>2026-12-08T19:59:12Z</published>
-  <updated>2026-12-08T19:59:12Z</updated>
-  <author>
-   <name>@gotrevor@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Claude reportedly proved a conjecture by Harrington, Klein, Lowrance and Trifonov on covering systems in Lean, with the proof kernel-checked. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

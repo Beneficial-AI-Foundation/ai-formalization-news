@@ -1,7 +1,49 @@
 {
  "version": 1,
- "updated": "2026-12-12T11:22:02Z",
+ "updated": "2026-12-12T13:22:37Z",
  "items": [
+  {
+   "id": "u:467b02f3fa873400",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "On conducting brain surgery. ~ Lawrence Paulson. https://lawrencecpaulson.github.io/2026/12/11/Brain_Surgery.html #IsabelleHOL #ITP",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773463274183283",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T13:00:33Z",
+   "fetched": "2026-12-12T13:22:37Z",
+   "source_text": "On conducting brain surgery. ~ Lawrence Paulson. https://lawrencecpaulson.github.io/2026/12/11/Brain_Surgery.html #IsabelleHOL #ITP",
+   "summary": "Lawrence Paulson's blog post on conducting brain surgery, tagged for Isabelle and interactive theorem proving; the text is only a title and link, so the…",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:e7c2c3fa89b1c3c6",
+   "group": "u:e7c2c3fa89b1c3c6",
+   "rank": 20814.253497
+  },
+  {
+   "id": "u:f108a7a11f039871",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Scaling Lean for mathematics and software verification. ~ Leonardo de Moura. https://leodemoura.github.io/static/vericodegen-2026/…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773419667633467",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T12:49:27Z",
+   "fetched": "2026-12-12T13:22:37Z",
+   "source_text": "Scaling Lean for mathematics and software verification. ~ Leonardo de Moura. https://leodemoura.github.io/static/vericodegen-2026/ #LeanProver #LeanLang #ITP #Math",
+   "summary": "Leonardo de Moura's talk slides on scaling Lean for mathematics and software verification, linked from a VeriCodeGen 2026 page.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null,
+   "rank": 20810.629078
+  },
   {
    "id": "u:fffb822db91073f3",
    "type": "social",
@@ -121,7 +163,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 230,
+    "hn_points": 233,
     "hn_comments": 63
    },
    "same_as": null,
@@ -209,11 +251,30 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 298,
-    "hn_comments": 204
+    "hn_points": 299,
+    "hn_comments": 208
    },
    "same_as": null,
    "rank": 20807.876737
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/649280562",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Formalist agenda in mathematics",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Formalist.20agenda.20in.20mathematics/near/649280562",
+   "authors": [
+    "Shreyas Srinivas"
+   ],
+   "published": "2026-12-11T14:45:52Z",
+   "fetched": "2026-12-12T13:22:37Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 31 messages from 13 people. I am not sure about this. Richard Lipton (an AHM member) posted this preprint : https://arxiv.org/pdf/2611.31286 which I read as a rant against the \"formalist agenda\". While much of the preprint would have you believe that all the authors want is a well-understood and illuminating proof, there are enough quotes in the article such as the below which suggest that some mathematicians' response to recent developments is to claim that a lean proof is fundamentally invalid as a form of proof, even as a certificate of correctness…",
+   "summary": "Lean Zulip discussion of a preprint criticising the formalist agenda, where some mathematicians argue Lean proofs are not valid as proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20809.709923
   },
   {
    "id": "u:63e9e78e86313579",
@@ -232,8 +293,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 463,
-    "hn_comments": 138
+    "hn_points": 468,
+    "hn_comments": 140
    },
    "same_as": null,
    "rank": 20811.202572
@@ -289,7 +350,8 @@
    "score": 4,
    "relevant": true,
    "same_as": null,
-   "rank": 20812.0
+   "group": "u:e7c2c3fa89b1c3c6",
+   "rank": 20814.253497
   },
   {
    "id": "u:f8c50c096605a627",
@@ -7578,44 +7640,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20790.550536
-  },
-  {
-   "id": "u:e97da3b0e0d370d2",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Autoformalize your Math. ~ David Muñoz-Lahoz. https://lean.functionalanalysismadrid.com/ #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117659706513468093",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-22T10:50:42Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Autoformalize your Math. ~ David Muñoz-Lahoz. https://lean.functionalanalysismadrid.com/ #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Site offering tools to autoformalize mathematics in Lean by David Muñoz-Lahoz.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20786.451875
-  },
-  {
-   "id": "u:73966443581772ee",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "A beginner’s guide on how to autoformalize mathematics in Lean. ~ Lukas Liehr, David Muñoz-Lahoz, Mitchell A. Taylor…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117659136821091498",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-22T08:25:50Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "A beginner’s guide on how to autoformalize mathematics in Lean. ~ Lukas Liehr, David Muñoz-Lahoz, Mitchell A. Taylor. https://functionalanalysismadrid.com/lean_guide.pdf #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Beginner's guide to autoformalizing mathematics in Lean by Liehr, Muñoz-Lahoz and Taylor.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20790.446011
   }
  ]
 }

@@ -3,6 +3,45 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:467b02f3fa873400",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "On conducting brain surgery. ~ Lawrence Paulson. https://lawrencecpaulson.github.io/2026/12/11/Brain_Surgery.html #IsabelleHOL #ITP",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773463274183283",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T13:00:33Z",
+   "fetched": "2026-12-12T13:22:37Z",
+   "source_text": "On conducting brain surgery. ~ Lawrence Paulson. https://lawrencecpaulson.github.io/2026/12/11/Brain_Surgery.html #IsabelleHOL #ITP",
+   "summary": "Lawrence Paulson's blog post on conducting brain surgery, tagged for Isabelle and interactive theorem proving; the text is only a title and link, so the…",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:e7c2c3fa89b1c3c6"
+  },
+  {
+   "id": "u:f108a7a11f039871",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Scaling Lean for mathematics and software verification. ~ Leonardo de Moura. https://leodemoura.github.io/static/vericodegen-2026/…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773419667633467",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T12:49:27Z",
+   "fetched": "2026-12-12T13:22:37Z",
+   "source_text": "Scaling Lean for mathematics and software verification. ~ Leonardo de Moura. https://leodemoura.github.io/static/vericodegen-2026/ #LeanProver #LeanLang #ITP #Math",
+   "summary": "Leonardo de Moura's talk slides on scaling Lean for mathematics and software verification, linked from a VeriCodeGen 2026 page.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:fffb822db91073f3",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -115,7 +154,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 230,
+    "hn_points": 233,
     "hn_comments": 63
    },
    "same_as": null,
@@ -198,9 +237,27 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 298,
-    "hn_comments": 204
+    "hn_points": 299,
+    "hn_comments": 208
    },
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/649280562",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Formalist agenda in mathematics",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Formalist.20agenda.20in.20mathematics/near/649280562",
+   "authors": [
+    "Shreyas Srinivas"
+   ],
+   "published": "2026-12-11T14:45:52Z",
+   "fetched": "2026-12-12T13:22:37Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 31 messages from 13 people. I am not sure about this. Richard Lipton (an AHM member) posted this preprint : https://arxiv.org/pdf/2611.31286 which I read as a rant against the \"formalist agenda\". While much of the preprint would have you believe that all the authors want is a well-understood and illuminating proof, there are enough quotes in the article such as the below which suggest that some mathematicians' response to recent developments is to claim that a lean proof is fundamentally invalid as a form of proof, even as a certificate of correctness…",
+   "summary": "Lean Zulip discussion of a preprint criticising the formalist agenda, where some mathematicians argue Lean proofs are not valid as proofs.",
+   "score": 3,
+   "relevant": true,
    "same_as": null
   },
   {
@@ -220,8 +277,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 463,
-    "hn_comments": 138
+    "hn_points": 468,
+    "hn_comments": 140
    },
    "same_as": null
   },
