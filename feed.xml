@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-12T13:22:37Z</updated>
+ <updated>2026-12-12T14:23:13Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117773593793921435</id>
+  <title>The future of mathematical discovery, verification and proof in the age of AI. ~ Ken Ono. https://youtu.be/7xzu-YHGjUA #AI4Math #AI #Math…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117773593793921435" rel="alternate" />
+  <published>2026-12-12T13:33:44Z</published>
+  <updated>2026-12-12T13:33:44Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post from the Lean prover account links a talk by Ken Ono on mathematical discovery, verification and proof in the age of AI. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html</id>
   <title>On conducting brain surgery</title>
@@ -659,29 +671,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">LiquidWasm compiles refinement contracts into WebAssembly component monitors at interface boundaries, with Lean proofs covering predicate lowering. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.14168</id>
-  <title>LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels</title>
-  <link href="https://arxiv.org/abs/2612.14168" rel="alternate" />
-  <published>2026-12-09T01:52:53Z</published>
-  <updated>2026-12-09T01:52:53Z</updated>
-  <author>
-   <name>Tianle Liu</name>
-  </author>
-  <author>
-   <name>Zeyu Wang</name>
-  </author>
-  <author>
-   <name>Sihan Liu</name>
-  </author>
-  <author>
-   <name>Yiheng Duan</name>
-  </author>
-  <author>
-   <name>Chuan He</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">LePallas is a Lean 4 framework that formally verifies TPU Pallas kernels against tiling, DMA synchronization and JAX reference defects. (arXiv cs.LG)</summary>
  </entry>
 </feed>

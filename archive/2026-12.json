@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:2ed3145b42c810fb",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The future of mathematical discovery, verification and proof in the age of AI. ~ Ken Ono. https://youtu.be/7xzu-YHGjUA #AI4Math #AI #Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117773593793921435",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-12T13:33:44Z",
+   "fetched": "2026-12-12T14:23:13Z",
+   "source_text": "The future of mathematical discovery, verification and proof in the age of AI. ~ Ken Ono. https://youtu.be/7xzu-YHGjUA #AI4Math #AI #Math #LeanProver #LeanLang",
+   "summary": "A Mastodon post from the Lean prover account links a talk by Ken Ono on mathematical discovery, verification and proof in the age of AI.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:467b02f3fa873400",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -154,8 +172,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 233,
-    "hn_comments": 63
+    "hn_points": 238,
+    "hn_comments": 65
    },
    "same_as": null,
    "also_from": [
@@ -237,7 +255,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 299,
+    "hn_points": 301,
     "hn_comments": 208
    },
    "same_as": null
@@ -277,8 +295,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 468,
-    "hn_comments": 140
+    "hn_points": 478,
+    "hn_comments": 143
    },
    "same_as": null
   },
