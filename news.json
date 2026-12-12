@@ -39,7 +39,7 @@
    "relevant": true,
    "same_as": "u:e0d9baa5f0590c36",
    "group": "u:e0d9baa5f0590c36",
-   "rank": 20813.882361
+   "rank": 20813.927345
   },
   {
    "id": "u:e0d9baa5f0590c36",
@@ -58,12 +58,15 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 192,
+    "hn_points": 201,
     "hn_comments": 59
    },
    "same_as": null,
+   "also_from": [
+    "hackernews-top"
+   ],
    "group": "u:e0d9baa5f0590c36",
-   "rank": 20813.882361
+   "rank": 20813.927345
   },
   {
    "id": "u:7e49bdcca9b3d499",
@@ -143,8 +146,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 267,
-    "hn_comments": 189
+    "hn_points": 271,
+    "hn_comments": 193
    },
    "same_as": null,
    "rank": 20807.876737
@@ -166,8 +169,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 394,
-    "hn_comments": 114
+    "hn_points": 407,
+    "hn_comments": 119
    },
    "same_as": null,
    "rank": 20811.202572
