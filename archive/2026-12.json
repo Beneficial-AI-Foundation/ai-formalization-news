@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:dd0380373804662e",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "The CertiRocq Verified Compiler https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/ Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117778612719436474",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-13T10:50:07Z",
+   "fetched": "2026-12-13T11:22:10Z",
+   "source_text": "The CertiRocq Verified Compiler https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/ Comments: https://news.ycombinator.com/item?id=50805616 #HackerNews #CertiRocq #VerifiedCompiler #FormalVerification #Coq #ProgrammingLanguages",
+   "summary": "Mastodon post linking to a blog article on the CertiRocq verified compiler, a Coq-based project, with a Hacker News discussion link.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/649683208",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -55,8 +73,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 374,
-    "hn_comments": 194
+    "hn_points": 382,
+    "hn_comments": 206
    },
    "same_as": "u:09be1a31884633e7"
   },
@@ -117,8 +135,8 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 558,
-    "hn_comments": 524
+    "hn_points": 566,
+    "hn_comments": 525
    },
    "same_as": null
   },
@@ -455,7 +473,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 555,
+    "hn_points": 556,
     "hn_comments": 167
    },
    "same_as": null

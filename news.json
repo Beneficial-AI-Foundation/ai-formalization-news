@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-13T08:27:54Z",
+ "updated": "2026-12-13T11:22:10Z",
  "items": [
+  {
+   "id": "u:dd0380373804662e",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "The CertiRocq Verified Compiler https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/ Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117778612719436474",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-13T10:50:07Z",
+   "fetched": "2026-12-13T11:22:10Z",
+   "source_text": "The CertiRocq Verified Compiler https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/ Comments: https://news.ycombinator.com/item?id=50805616 #HackerNews #CertiRocq #VerifiedCompiler #FormalVerification #Coq #ProgrammingLanguages",
+   "summary": "Mastodon post linking to a blog article on the CertiRocq verified compiler, a Coq-based project, with a Hacker News discussion link.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.546207
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/649683208",
    "type": "lean",
@@ -58,8 +77,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 374,
-    "hn_comments": 194
+    "hn_points": 382,
+    "hn_comments": 206
    },
    "same_as": "u:09be1a31884633e7",
    "group": "u:09be1a31884633e7",
@@ -124,8 +143,8 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 558,
-    "hn_comments": 524
+    "hn_points": 566,
+    "hn_comments": 525
    },
    "same_as": null,
    "rank": 20816.973822
@@ -483,7 +502,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 555,
+    "hn_points": 556,
     "hn_comments": 167
    },
    "same_as": null,
@@ -7674,25 +7693,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20791.06152
-  },
-  {
-   "id": "u:9d290273e9d2442b",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "Solved a 20-year-old problem: max balanced nl(9) is 240",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Solved.20a.2020-year-old.20problem.3A.20max.20balanced.20nl.289.29.20is.20240/near/642708002",
-   "authors": [
-    "Daniel Shittu"
-   ],
-   "published": "2026-11-22T20:57:56Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on the Lean Zulip in #AI authored projects: 10 messages from 5 people. Solved a 20-year-old problem: the maximum nonlinearity of a balanced 9-variable Boolean function is exactly 240, making n=9 the first odd dimension where balance forces a strict drop below the covering radius (lean verified 0 Mathlib and reproducible results) GitHub: https://github.com/LizzoLizard/nl242 Zenodo: https://doi.org/10.5281/zenodo.24447815",
-   "summary": "Claims a Lean-verified result that the maximum nonlinearity of a balanced 9-variable Boolean function is 240.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20790.968302
   }
  ]
 }

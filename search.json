@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:dd0380373804662e",
+   "social",
+   "#formalverification on Mathstodon",
+   "The CertiRocq Verified Compiler https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/ Comments…",
+   "https://mastodon.social/@h4ckernews/117778612719436474",
+   "2026-12-13T10:50:07Z",
+   "Mastodon post linking to a blog article on the CertiRocq verified compiler, a Coq-based project, with a Hacker News discussion link.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/649683208",
    "lean",
    "Lean Zulip announcements",

@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-13T08:27:54Z</updated>
+ <updated>2026-12-13T11:22:10Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117778612719436474</id>
+  <title>The CertiRocq Verified Compiler https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/ Comments…</title>
+  <link href="https://mastodon.social/@h4ckernews/117778612719436474" rel="alternate" />
+  <published>2026-12-13T10:50:07Z</published>
+  <updated>2026-12-13T10:50:07Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Mastodon post linking to a blog article on the CertiRocq verified compiler, a Coq-based project, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208</id>
   <title>Zeta24: a grammar of prime transitions in Lean 4</title>
@@ -654,17 +666,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Ghost is a formal DSL and web system that represents, verifies and renders secondary school geometric proofs. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135</id>
-  <title>Atlas of Spheres</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Atlas.20of.20Spheres/near/648458135" rel="alternate" />
-  <published>2026-12-09T10:43:21Z</published>
-  <updated>2026-12-09T10:43:21Z</updated>
-  <author>
-   <name>Konrad Voelkel</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean community member announces a weekend project, an online atlas of spheres in homotopy theory, relevant to autoformalization efforts. (Lean Zulip announcements)</summary>
  </entry>
 </feed>
