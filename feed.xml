@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-13T05:23:57Z</updated>
+ <updated>2026-12-13T08:27:54Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208</id>
+  <title>Zeta24: a grammar of prime transitions in Lean 4</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208" rel="alternate" />
+  <published>2026-12-13T07:44:02Z</published>
+  <updated>2026-12-13T07:44:02Z</updated>
+  <author>
+   <name>Charles Similia</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Zeta24, a Lean 4 formalisation of a prime transition grammar; its main theorem is conditional on a statement shown equivalent to RH, with some parts… (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://github.com/facebookresearch/ProvenChance</id>
   <title>facebookresearch/ProvenChance: ProvenChance is a Lean 4 library for randomized algorithms. It proves what those algorithms are supposed to do and it ties those proofs to the code that actually runs. You write an algorithm as a Lean and use the library to prove which probability distribution it produces, how large its numerical error can be, and which statistical guarantees hold.</title>
@@ -654,17 +666,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A Lean community member announces a weekend project, an online atlas of spheres in homotopy theory, relevant to autoformalization efforts. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117755356791773560</id>
-  <title>Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant. ~ Adrien Lemercier…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117755356791773560" rel="alternate" />
-  <published>2026-12-09T08:15:50Z</published>
-  <updated>2026-12-09T08:15:50Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A resource introducing Lean as a programming language and proof assistant for mathematicians, by Adrien Lemercier. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

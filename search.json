@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/649683208",
+   "lean",
+   "Lean Zulip announcements",
+   "Zeta24: a grammar of prime transitions in Lean 4",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208",
+   "2026-12-13T07:44:02Z",
+   "Zeta24, a Lean 4 formalisation of a prime transition grammar; its main theorem is conditional on a statement shown equivalent to RH, with some parts…",
+   "Charles Similia",
+   "lean-zulip",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/649664828",
    "lean",
    "Lean Zulip announcements",

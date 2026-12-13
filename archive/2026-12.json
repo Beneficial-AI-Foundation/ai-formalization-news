@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/649683208",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Zeta24: a grammar of prime transitions in Lean 4",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208",
+   "authors": [
+    "Charles Similia"
+   ],
+   "published": "2026-12-13T07:44:02Z",
+   "fetched": "2026-12-13T08:27:54Z",
+   "source_text": "A grammar of prime transitions, formalised in Lean 4 (Zeta24). This does not prove RH: the terminal theorem is conditional on ExpectedFrequencyRises, proved equivalent to RH. Unconditional parts: mod-6 transition grammar with weighted orientation identity, gap words and Towers equivalences, and an exact chord-defect identity at the shared prime. Q475, an arithmetic constraint at the shared prime, remains open. Repo: https://github.com/csim-cognitive-labs/zeta24-lean-public Article: https://github.com/csim-cognitive-labs/zeta24-grammar-biology-public/blob/main/docs/prime_grammar_article_en.md…",
+   "summary": "Zeta24, a Lean 4 formalisation of a prime transition grammar; its main theorem is conditional on a statement shown equivalent to RH, with some parts…",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/649664828",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -37,8 +55,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 319,
-    "hn_comments": 171
+    "hn_points": 345,
+    "hn_comments": 178
    },
    "same_as": "u:09be1a31884633e7"
   },
@@ -99,8 +117,8 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 538,
-    "hn_comments": 500
+    "hn_points": 546,
+    "hn_comments": 515
    },
    "same_as": null
   },
