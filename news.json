@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T12:29:53Z",
+ "updated": "2026-12-13T22:22:15Z",
  "items": [
   {
    "id": "u:088847a9b42007e9",
@@ -118,8 +118,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 321,
-    "hn_comments": 225
+    "hn_points": 327,
+    "hn_comments": 233
    },
    "same_as": null,
    "rank": 20812.874945
@@ -161,12 +161,35 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 463,
-    "hn_comments": 273
+    "hn_points": 466,
+    "hn_comments": 277
    },
    "same_as": "u:09be1a31884633e7",
    "group": "u:09be1a31884633e7",
    "rank": 20814.897183
+  },
+  {
+   "id": "u:ed455fa4563c1beb",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+   "authors": [
+    "xnx"
+   ],
+   "published": "2026-12-12T21:18:38Z",
+   "fetched": "2026-12-13T22:22:15Z",
+   "source_text": "Link: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/. Discussed on Hacker News: 239 points, 62 comments. https://news.ycombinator.com/item?id=50869724",
+   "summary": "Reports that an AI agent broke HDCP 2.x HDMI encryption using private keys extracted from 303 monitor models, an AI-assisted cryptanalysis finding.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 239,
+    "hn_comments": 62
+   },
+   "same_as": null,
+   "rank": 20815.077415
   },
   {
    "id": "u:8585300d18b69925",
@@ -227,8 +250,8 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 612,
-    "hn_comments": 571
+    "hn_points": 613,
+    "hn_comments": 572
    },
    "same_as": null,
    "rank": 20816.973822
@@ -7701,25 +7724,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20791.285675
-  },
-  {
-   "id": "u:b0da3d1e88e0981a",
-   "type": "social",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "Treemap of the Riemann Hypothesis Lean Proof",
-   "url": "https://pengowray.github.io/riemann-zeta-proof-visualizer",
-   "authors": [
-    "pengowray"
-   ],
-   "published": "2026-11-23T01:50:23Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on Hacker News: 190 points, 76 comments. https://news.ycombinator.com/item?id=50606499",
-   "summary": "Hacker News item linking to a treemap visualization of the Riemann Hypothesis Lean proof.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.171393
   }
  ]
 }

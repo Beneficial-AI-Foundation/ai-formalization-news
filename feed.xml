@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-13T12:29:53Z</updated>
+ <updated>2026-12-13T22:22:15Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -117,6 +117,18 @@ Related items:
 
 Related items:
 - OpenAI's proof of the Extended Riemann Hypothesis passes lean checks (Hacker News (200+ points)): https://math.mit.edu/~drew/erh</content>
+ </entry>
+ <entry>
+  <id>https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models</id>
+  <title>AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors</title>
+  <link href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models" rel="alternate" />
+  <published>2026-12-12T21:18:38Z</published>
+  <updated>2026-12-12T21:18:38Z</updated>
+  <author>
+   <name>xnx</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Reports that an AI agent broke HDCP 2.x HDMI encryption using private keys extracted from 303 monitor models, an AI-assisted cryptanalysis finding. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://github.com/QED-it/keal</id>
@@ -633,23 +645,5 @@ Related items:
 
 Related items:
 - Anthropic tries to block Claude from being used to crack security systems (Hacker News (200+ points)): https://www.bbc.com/news/articles/cmg46px4gee7o</content>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.15219</id>
-  <title>Diffo: Differential Auditing of Formalizations of Code</title>
-  <link href="https://arxiv.org/abs/2612.15219" rel="alternate" />
-  <published>2026-12-09T16:06:50Z</published>
-  <updated>2026-12-09T16:06:50Z</updated>
-  <author>
-   <name>Yifeng He</name>
-  </author>
-  <author>
-   <name>Yinzhe Zhao</name>
-  </author>
-  <author>
-   <name>Hao Chen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Diffo audits whether Lean theorems about a model transfer to the original program, addressing the gap between verified models and correct code. (arXiv cs.SE)</summary>
  </entry>
 </feed>
