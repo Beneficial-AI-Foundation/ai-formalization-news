@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:9bb58167b7f28530",
+   "news",
+   "Hacker News (200+ points)",
+   "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "https://math.mit.edu/~drew/erh",
+   "2026-12-12T22:48:46Z",
+   "A Hacker News item links to a claimed proof of the Extended Riemann Hypothesis, reported to pass Lean checks, with 209 points and 127 comments.",
+   "pelican0",
+   "hackernews-top",
+   "u:09be1a31884633e7"
+  ],
+  [
    "u:8585300d18b69925",
    "news",
    "Hacker News",
@@ -59,7 +71,7 @@
    "Adds December 12 mathematics manuscripts and their Lean formalizations to an OpenAI math GitHub repository.",
    "dr-openai",
    "openai-math",
-   ""
+   "u:09be1a31884633e7"
   ],
   [
    "u:41df5b359fdf577a",

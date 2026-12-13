@@ -1,7 +1,31 @@
 {
  "version": 1,
- "updated": "2026-12-13T00:50:41Z",
+ "updated": "2026-12-13T03:29:00Z",
  "items": [
+  {
+   "id": "u:9bb58167b7f28530",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "url": "https://math.mit.edu/~drew/erh",
+   "authors": [
+    "pelican0"
+   ],
+   "published": "2026-12-12T22:48:46Z",
+   "fetched": "2026-12-13T03:29:00Z",
+   "source_text": "Link: https://math.mit.edu/~drew/erh/. Discussed on Hacker News: 209 points, 127 comments. https://news.ycombinator.com/item?id=50870672",
+   "summary": "A Hacker News item links to a claimed proof of the Extended Riemann Hypothesis, reported to pass Lean checks, with 209 points and 127 comments.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 209,
+    "hn_comments": 127
+   },
+   "same_as": "u:09be1a31884633e7",
+   "group": "u:09be1a31884633e7",
+   "rank": 20814.897183
+  },
   {
    "id": "u:8585300d18b69925",
    "type": "news",
@@ -61,8 +85,8 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 491,
-    "hn_comments": 474
+    "hn_points": 502,
+    "hn_comments": 481
    },
    "same_as": null,
    "rank": 20816.973822
@@ -84,7 +108,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "rank": 20810.802446
+   "group": "u:09be1a31884633e7",
+   "rank": 20814.897183
   },
   {
    "id": "u:41df5b359fdf577a",
@@ -377,7 +402,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 316,
+    "hn_points": 317,
     "hn_comments": 218
    },
    "same_as": null,
@@ -419,7 +444,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 547,
+    "hn_points": 549,
     "hn_comments": 164
    },
    "same_as": null,
