@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/649664828",
+   "lean",
+   "Lean Zulip announcements",
+   "ProvenChance- Randomized Algo in Lean 4",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ProvenChance-.20Randomized.20Algo.20in.20Lean.204/near/649664828",
+   "2026-12-13T04:40:39Z",
+   "ProvenChance is a Lean 4 library for randomized algorithms that proves their intended behaviour and links those proofs to the code that runs.",
+   "Subrata Ashe",
+   "lean-zulip",
+   "u:6cd5c664d0de3d7c"
+  ],
+  [
    "u:9bb58167b7f28530",
    "news",
    "Hacker News (200+ points)",
@@ -539,7 +551,7 @@
    "ProvenChance is a Lean 4 library for proving properties of randomized algorithms, including output distributions, numerical error and statistical guarantees…",
    "facebookresearch",
    "lab-lean-repos",
-   ""
+   "u:6cd5c664d0de3d7c"
   ],
   [
    "arxiv:2612.15368",

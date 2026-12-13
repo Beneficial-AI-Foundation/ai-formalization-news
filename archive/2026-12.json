@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/649664828",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "ProvenChance- Randomized Algo in Lean 4",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ProvenChance-.20Randomized.20Algo.20in.20Lean.204/near/649664828",
+   "authors": [
+    "Subrata Ashe"
+   ],
+   "published": "2026-12-13T04:40:39Z",
+   "fetched": "2026-12-13T05:23:57Z",
+   "source_text": "https://github.com/facebookresearch/ProvenChance ProvenChance is a library for randomized algorithms, written in Lean 4, a programming language that can also check mathematical proofs. It proves what those algorithms are supposed to do, and it ties those proofs to the code that actually runs. Randomness is everywhere in computing. Sketches summarize huge data streams in a few kilobytes. Stochastic rounding keeps low-precision arithmetic unbiased on average. Gumbel sampling and speculative decoding shape how language models write, and watermark detectors try to spot machine-written text. Each…",
+   "summary": "ProvenChance is a Lean 4 library for randomized algorithms that proves their intended behaviour and links those proofs to the code that runs.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:6cd5c664d0de3d7c"
+  },
+  {
    "id": "u:9bb58167b7f28530",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -19,8 +37,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 244,
-    "hn_comments": 139
+    "hn_points": 273,
+    "hn_comments": 144
    },
    "same_as": "u:09be1a31884633e7"
   },
@@ -81,8 +99,8 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 511,
-    "hn_comments": 490
+    "hn_points": 520,
+    "hn_comments": 494
    },
    "same_as": null
   },
@@ -419,7 +437,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 550,
+    "hn_points": 551,
     "hn_comments": 164
    },
    "same_as": null
