@@ -1,7 +1,68 @@
 {
  "version": 1,
- "updated": "2026-12-13T11:22:10Z",
+ "updated": "2026-12-13T12:29:53Z",
  "items": [
+  {
+   "id": "u:088847a9b42007e9",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "“Lean Is Cool, But Have You Heard Of Dafny?”, Gavin Ray (https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny). Via…",
+   "url": "https://mastodon.social/@rmathew/117778965021086613",
+   "authors": [
+    "@rmathew@mastodon.social"
+   ],
+   "published": "2026-12-13T12:19:43Z",
+   "fetched": "2026-12-13T12:29:53Z",
+   "source_text": "“Lean Is Cool, But Have You Heard Of Dafny?”, Gavin Ray (https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny). Via HN: https://news.ycombinator.com/item?id=50856392 #Dafny #Lean #FormalVerification #DesignByContract #Z3 #SMT #Programming #AIAssistedCoding #LLMs",
+   "summary": "Blog post comparing Lean and Dafny as verification tools, discussed on Hacker News, with tags on SMT and AI-assisted coding.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:0f73bd84bc5b3670",
+   "group": "u:e0d9baa5f0590c36",
+   "rank": 20813.927345
+  },
+  {
+   "id": "u:31932aaf491e6ec3",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Primes between consecutive cubes in Lean. ~ Dian Chen. https://arxiv.org/abs/2612.13952 #LeanProver #LeanLang #ITP #AI4Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117778913767388767",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-13T12:06:41Z",
+   "fetched": "2026-12-13T12:29:53Z",
+   "source_text": "Primes between consecutive cubes in Lean. ~ Dian Chen. https://arxiv.org/abs/2612.13952 #LeanProver #LeanLang #ITP #AI4Math",
+   "summary": "arXiv preprint by Dian Chen on primes between consecutive cubes, formalized in Lean.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null,
+   "rank": 20811.599379
+  },
+  {
+   "id": "u:d2515fae79d045a8",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Día mundial de la lógica en la US: Lógica, razonamiento automático e IA generativa. https://logica.vramosus.com/ #Logic #Math #LeanProver…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117778894022389242",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-13T12:01:39Z",
+   "fetched": "2026-12-13T12:29:53Z",
+   "source_text": "Día mundial de la lógica en la US: Lógica, razonamiento automático e IA generativa. https://logica.vramosus.com/ #Logic #Math #LeanProver #AI",
+   "summary": "Announcement of a World Logic Day event in the US covering logic, automated reasoning and generative AI, tagged with Lean.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20807.501146
+  },
   {
    "id": "u:dd0380373804662e",
    "type": "social",
@@ -41,6 +102,29 @@
    "rank": 20807.322245
   },
   {
+   "id": "u:b934ff30cfa4308c",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "authors": [
+    "rurban"
+   ],
+   "published": "2026-12-13T05:21:47Z",
+   "fetched": "2026-12-13T12:29:53Z",
+   "source_text": "Link: https://safe-c-project.github.io/. Discussed on Hacker News: 200 points, 108 comments. https://news.ycombinator.com/item?id=50873078",
+   "summary": "Project page for a memory-safe C and C++ approach checked at compile time, discussed on Hacker News.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 108
+   },
+   "same_as": null,
+   "rank": 20812.874945
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/649664828",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -77,8 +161,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 382,
-    "hn_comments": 206
+    "hn_points": 391,
+    "hn_comments": 220
    },
    "same_as": "u:09be1a31884633e7",
    "group": "u:09be1a31884633e7",
@@ -143,8 +227,8 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 566,
-    "hn_comments": 525
+    "hn_points": 574,
+    "hn_comments": 532
    },
    "same_as": null,
    "rank": 20816.973822
@@ -461,7 +545,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 319,
-    "hn_comments": 218
+    "hn_comments": 224
    },
    "same_as": null,
    "rank": 20807.876737
@@ -7636,63 +7720,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20791.171393
-  },
-  {
-   "id": "u:be95130e07f461d2",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "This post aptly captures the \"limitations\" of formal verification and how they apply to the recent proof of RH. I wish everyone chiming…",
-   "url": "https://mastodon.social/@orderwithchaos/117662656557828227",
-   "authors": [
-    "@orderwithchaos@mastodon.social"
-   ],
-   "published": "2026-11-22T23:20:56Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "This post aptly captures the \"limitations\" of formal verification and how they apply to the recent proof of RH. I wish everyone chiming into the LEAN proof of RH discussion consider these limitations. https://tagide.com/blog/research/formal-verification-is-not-the-silver-bullet/ via @crista…",
-   "summary": "Post on the limitations of formal verification, applied to the recent Lean proof of the Riemann Hypothesis.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.067608
-  },
-  {
-   "id": "u:494cdeeb76e81318",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "Message by the Lean FRO and the Mathlib Initiative",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Message.20by.20the.20Lean.20FRO.20and.20the.20Mathlib.20Initiative/near/642724618",
-   "authors": [
-    "Antoine Chambert-Loir"
-   ],
-   "published": "2026-11-22T23:16:14Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 25 messages from 11 people. I just post it here and will make it silent afterwards, there's no need to comment unless you wish to make your voice too, but I wish to make clear that I do not feel belonging to the “mathlib community” that might have signed the congratulations message posted yesterday. #NotInMyName",
-   "summary": "Lean Zulip post from the Lean FRO and Mathlib Initiative about community statements, with a dissenting comment.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20786.969606
-  },
-  {
-   "id": "u:ae6e6a35191d1707",
-   "type": "social",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
-   "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
-   "authors": [
-    "Qision"
-   ],
-   "published": "2026-11-22T23:12:10Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on Hacker News: 257 points, 200 comments. https://news.ycombinator.com/item?id=50605045",
-   "summary": "Hacker News item linking to a progress map for a Lean formalization of Alessandro Masullo's manuscript.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.06152
   }
  ]
 }

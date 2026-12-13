@@ -3,6 +3,63 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:088847a9b42007e9",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "“Lean Is Cool, But Have You Heard Of Dafny?”, Gavin Ray (https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny). Via…",
+   "url": "https://mastodon.social/@rmathew/117778965021086613",
+   "authors": [
+    "@rmathew@mastodon.social"
+   ],
+   "published": "2026-12-13T12:19:43Z",
+   "fetched": "2026-12-13T12:29:53Z",
+   "source_text": "“Lean Is Cool, But Have You Heard Of Dafny?”, Gavin Ray (https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny). Via HN: https://news.ycombinator.com/item?id=50856392 #Dafny #Lean #FormalVerification #DesignByContract #Z3 #SMT #Programming #AIAssistedCoding #LLMs",
+   "summary": "Blog post comparing Lean and Dafny as verification tools, discussed on Hacker News, with tags on SMT and AI-assisted coding.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:0f73bd84bc5b3670"
+  },
+  {
+   "id": "u:31932aaf491e6ec3",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Primes between consecutive cubes in Lean. ~ Dian Chen. https://arxiv.org/abs/2612.13952 #LeanProver #LeanLang #ITP #AI4Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117778913767388767",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-13T12:06:41Z",
+   "fetched": "2026-12-13T12:29:53Z",
+   "source_text": "Primes between consecutive cubes in Lean. ~ Dian Chen. https://arxiv.org/abs/2612.13952 #LeanProver #LeanLang #ITP #AI4Math",
+   "summary": "arXiv preprint by Dian Chen on primes between consecutive cubes, formalized in Lean.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "u:d2515fae79d045a8",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Día mundial de la lógica en la US: Lógica, razonamiento automático e IA generativa. https://logica.vramosus.com/ #Logic #Math #LeanProver…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117778894022389242",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-13T12:01:39Z",
+   "fetched": "2026-12-13T12:29:53Z",
+   "source_text": "Día mundial de la lógica en la US: Lógica, razonamiento automático e IA generativa. https://logica.vramosus.com/ #Logic #Math #LeanProver #AI",
+   "summary": "Announcement of a World Logic Day event in the US covering logic, automated reasoning and generative AI, tagged with Lean.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:dd0380373804662e",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -36,6 +93,28 @@
    "summary": "Zeta24, a Lean 4 formalisation of a prime transition grammar; its main theorem is conditional on a statement shown equivalent to RH, with some parts…",
    "score": 2,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:b934ff30cfa4308c",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "authors": [
+    "rurban"
+   ],
+   "published": "2026-12-13T05:21:47Z",
+   "fetched": "2026-12-13T12:29:53Z",
+   "source_text": "Link: https://safe-c-project.github.io/. Discussed on Hacker News: 200 points, 108 comments. https://news.ycombinator.com/item?id=50873078",
+   "summary": "Project page for a memory-safe C and C++ approach checked at compile time, discussed on Hacker News.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 108
+   },
    "same_as": null
   },
   {
@@ -73,8 +152,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 382,
-    "hn_comments": 206
+    "hn_points": 391,
+    "hn_comments": 220
    },
    "same_as": "u:09be1a31884633e7"
   },
@@ -135,8 +214,8 @@
    "score": 5,
    "relevant": true,
    "engagement": {
-    "hn_points": 566,
-    "hn_comments": 525
+    "hn_points": 574,
+    "hn_comments": 532
    },
    "same_as": null
   },
@@ -434,7 +513,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 319,
-    "hn_comments": 218
+    "hn_comments": 224
    },
    "same_as": null
   },

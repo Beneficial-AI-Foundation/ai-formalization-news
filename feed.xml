@@ -3,12 +3,53 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-13T11:22:10Z</updated>
+ <updated>2026-12-13T12:29:53Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</id>
+  <title>Lean is cool, but have you heard of Dafny?</title>
+  <link href="https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny" rel="alternate" />
+  <published>2026-12-11T17:42:32Z</published>
+  <updated>2026-12-13T12:29:53Z</updated>
+  <author>
+   <name>gavinray</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News. (Hacker News, and 2 related items)</summary>
+  <content type="text">Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News. (Hacker News)
+
+Related items:
+- “Lean Is Cool, But Have You Heard Of Dafny?”, Gavin Ray (https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny). Via… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117778965021086613
+- Lean is cool, but have you heard of Dafny? https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117769580713205627</content>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117778913767388767</id>
+  <title>Primes between consecutive cubes in Lean. ~ Dian Chen. https://arxiv.org/abs/2612.13952 #LeanProver #LeanLang #ITP #AI4Math</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117778913767388767" rel="alternate" />
+  <published>2026-12-13T12:06:41Z</published>
+  <updated>2026-12-13T12:06:41Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">arXiv preprint by Dian Chen on primes between consecutive cubes, formalized in Lean. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117778894022389242</id>
+  <title>Día mundial de la lógica en la US: Lógica, razonamiento automático e IA generativa. https://logica.vramosus.com/ #Logic #Math #LeanProver…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117778894022389242" rel="alternate" />
+  <published>2026-12-13T12:01:39Z</published>
+  <updated>2026-12-13T12:01:39Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Announcement of a World Logic Day event in the US covering logic, automated reasoning and generative AI, tagged with Lean. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mastodon.social/@h4ckernews/117778612719436474</id>
   <title>The CertiRocq Verified Compiler https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/ Comments…</title>
@@ -32,6 +73,18 @@
   </author>
   <category term="lean" />
   <summary type="text">Zeta24, a Lean 4 formalisation of a prime transition grammar; its main theorem is conditional on a statement shown equivalent to RH, with some parts… (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://safe-c-project.github.io/</id>
+  <title>Memory safe C and C++, checked at compile time</title>
+  <link href="https://safe-c-project.github.io/" rel="alternate" />
+  <published>2026-12-13T05:21:47Z</published>
+  <updated>2026-12-13T05:21:47Z</updated>
+  <author>
+   <name>rurban</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Project page for a memory-safe C and C++ approach checked at compile time, discussed on Hacker News. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://github.com/facebookresearch/ProvenChance</id>
@@ -188,22 +241,6 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A Lean formalization repository from AxiomMath of Theorem 1.1 and Corollary 1.2 from Thorner's paper on exponential tails for analytic ranks of quadratic… (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</id>
-  <title>Lean is cool, but have you heard of Dafny?</title>
-  <link href="https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny" rel="alternate" />
-  <published>2026-12-11T17:42:32Z</published>
-  <updated>2026-12-11T21:22:11Z</updated>
-  <author>
-   <name>gavinray</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News. (Hacker News, and 1 related item)</summary>
-  <content type="text">Blog post comparing the Lean proof assistant with Dafny, a verification-oriented language, shared on Hacker News. (Hacker News)
-
-Related items:
-- Lean is cool, but have you heard of Dafny? https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117769580713205627</content>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Beamer.20slides.20with.20a.20live.20Lean.20editor.3F/near/649397796</id>
@@ -614,57 +651,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Diffo audits whether Lean theorems about a model transfer to the original program, addressing the gap between verified models and correct code. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/escaping-the-error-monad-of-compcert-using-an-anonymous-function-or-something-else/3306</id>
-  <title>Escaping the Error monad of CompCert using an anonymous function or something else</title>
-  <link href="https://discourse.rocq-prover.org/t/escaping-the-error-monad-of-compcert-using-an-anonymous-function-or-something-else/3306" rel="alternate" />
-  <published>2026-12-09T15:06:49Z</published>
-  <updated>2026-12-09T15:06:49Z</updated>
-  <author>
-   <name>cl1nical</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Rocq forum question on extracting a value from CompCert's error monad, where the attempted anonymous-function definition fails to type check. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://github.com/google/anneal</id>
-  <title>Anneal – Formal verification for Rust programs in Lean 4</title>
-  <link href="https://github.com/google/anneal" rel="alternate" />
-  <published>2026-12-09T03:30:24Z</published>
-  <updated>2026-12-09T13:25:33Z</updated>
-  <author>
-   <name>droidjj</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News. (Hacker News, and 1 related item)</summary>
-  <content type="text">Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News. (Hacker News)
-
-Related items:
-- Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal &amp; https://anneal.rs/). On… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117756521733491739</content>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.14757</id>
-  <title>Ghost: A Formal DSL for Secondary School Geometric Proof</title>
-  <link href="https://arxiv.org/abs/2612.14757" rel="alternate" />
-  <published>2026-12-09T10:45:34Z</published>
-  <updated>2026-12-09T10:45:34Z</updated>
-  <author>
-   <name>Hwei-Shin Harriman</name>
-  </author>
-  <author>
-   <name>Quyen Tran</name>
-  </author>
-  <author>
-   <name>Sam Estep</name>
-  </author>
-  <author>
-   <name>Sally Lee</name>
-  </author>
-  <author>
-   <name>Dominik Moritz</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Ghost is a formal DSL and web system that represents, verifies and renders secondary school geometric proofs. (arXiv cs.PL)</summary>
  </entry>
 </feed>

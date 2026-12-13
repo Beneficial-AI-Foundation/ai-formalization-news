@@ -14,6 +14,42 @@
  ],
  "rows": [
   [
+   "u:088847a9b42007e9",
+   "social",
+   "#formalverification on Mathstodon",
+   "“Lean Is Cool, But Have You Heard Of Dafny?”, Gavin Ray (https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny). Via…",
+   "https://mastodon.social/@rmathew/117778965021086613",
+   "2026-12-13T12:19:43Z",
+   "Blog post comparing Lean and Dafny as verification tools, discussed on Hacker News, with tags on SMT and AI-assisted coding.",
+   "@rmathew@mastodon.social",
+   "mathstodon-formalverification",
+   "u:e0d9baa5f0590c36"
+  ],
+  [
+   "u:31932aaf491e6ec3",
+   "social",
+   "#leanprover on Mathstodon",
+   "Primes between consecutive cubes in Lean. ~ Dian Chen. https://arxiv.org/abs/2612.13952 #LeanProver #LeanLang #ITP #AI4Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117778913767388767",
+   "2026-12-13T12:06:41Z",
+   "arXiv preprint by Dian Chen on primes between consecutive cubes, formalized in Lean.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:d2515fae79d045a8",
+   "social",
+   "#leanprover on Mathstodon",
+   "Día mundial de la lógica en la US: Lógica, razonamiento automático e IA generativa. https://logica.vramosus.com/ #Logic #Math #LeanProver…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117778894022389242",
+   "2026-12-13T12:01:39Z",
+   "Announcement of a World Logic Day event in the US covering logic, automated reasoning and generative AI, tagged with Lean.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "u:dd0380373804662e",
    "social",
    "#formalverification on Mathstodon",
@@ -35,6 +71,18 @@
    "Zeta24, a Lean 4 formalisation of a prime transition grammar; its main theorem is conditional on a statement shown equivalent to RH, with some parts…",
    "Charles Similia",
    "lean-zulip",
+   ""
+  ],
+  [
+   "u:b934ff30cfa4308c",
+   "news",
+   "Hacker News (200+ points)",
+   "Memory safe C and C++, checked at compile time",
+   "https://safe-c-project.github.io/",
+   "2026-12-13T05:21:47Z",
+   "Project page for a memory-safe C and C++ approach checked at compile time, discussed on Hacker News.",
+   "rurban",
+   "hackernews-top",
    ""
   ],
   [
