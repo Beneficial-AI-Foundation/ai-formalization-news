@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:8585300d18b69925",
+   "news",
+   "Hacker News",
+   "Keal – formal verification of Rust in Lean 4",
+   "https://github.com/QED-it/keal",
+   "2026-12-12T18:31:32Z",
+   "Keal is a GitHub project for formal verification of Rust code using the Lean 4 proof assistant, shared on Hacker News with few comments.",
+   "antoinerondelet",
+   "hackernews",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/649593465",
    "lean",
    "Lean Zulip discussions",

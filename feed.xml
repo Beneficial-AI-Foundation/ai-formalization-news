@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-12T19:21:32Z</updated>
+ <updated>2026-12-13T00:50:41Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/QED-it/keal</id>
+  <title>Keal – formal verification of Rust in Lean 4</title>
+  <link href="https://github.com/QED-it/keal" rel="alternate" />
+  <published>2026-12-12T18:31:32Z</published>
+  <updated>2026-12-12T18:31:32Z</updated>
+  <author>
+   <name>antoinerondelet</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Keal is a GitHub project for formal verification of Rust code using the Lean 4 proof assistant, shared on Hacker News with few comments. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20openAI.20results/near/649593465</id>
   <title>New openAI results</title>
@@ -646,17 +658,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A resource introducing Lean as a programming language and proof assistant for mathematicians, by Adrien Lemercier. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117755331532135096</id>
-  <title>When can we trust a proof the computer has checked?. ~ Jeremy Avigad. https://youtu.be/phJuX__-a5Q #LeanProver #LeanLang #ITP</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117755331532135096" rel="alternate" />
-  <published>2026-12-09T08:09:24Z</published>
-  <updated>2026-12-09T08:09:24Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A talk by Jeremy Avigad asking when a proof checked by a computer can be trusted, shared via a video link. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>
