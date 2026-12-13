@@ -1,6 +1,6 @@
 {
  "version": 1,
- "last_run": "2026-12-13T16:24:14Z",
+ "last_run": "2026-12-13T17:21:54Z",
  "duration_seconds": 17.3,
  "counts": {
   "items_in_news": 377,
@@ -72,7 +72,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-02T16:48:34Z",
    "stale": false
   },
@@ -83,12 +83,12 @@
    "enabled": true,
    "status": "ok",
    "http_status": 200,
-   "fetched": 4,
+   "fetched": 3,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-12T18:31:32Z",
    "stale": false
   },
@@ -99,12 +99,12 @@
    "enabled": true,
    "status": "ok",
    "http_status": 200,
-   "fetched": 37,
+   "fetched": 35,
    "new": 1,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-13T13:10:05Z",
    "stale": false
   },
@@ -120,7 +120,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-13T07:44:02Z",
    "stale": false
   },
@@ -136,7 +136,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-12T18:11:15Z",
    "stale": false
   },
@@ -184,7 +184,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-11-21T16:34:00Z",
    "stale": false
   },
@@ -328,7 +328,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-13T12:06:41Z",
    "stale": false
   },
@@ -344,7 +344,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-13T12:19:43Z",
    "stale": false
   },
@@ -360,7 +360,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-13T12:06:41Z",
    "stale": false
   },
@@ -376,7 +376,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-09T08:05:55Z",
    "stale": false
   },
@@ -392,7 +392,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-10T01:14:50Z",
    "stale": false
   },
@@ -408,7 +408,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-11-27T10:46:05Z",
    "stale": false
   },
@@ -456,7 +456,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-02T18:08:15Z",
    "stale": false
   },
@@ -472,7 +472,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-12T16:59:06Z",
    "stale": false
   },
@@ -584,7 +584,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-13T16:24:14Z",
+   "last_fetch": "2026-12-13T17:21:54Z",
    "last_post": "2026-12-11T21:36:16Z",
    "stale": false
   }
@@ -595,7 +595,7 @@
   "model": "claude-haiku-5-5",
   "route": "anthropic",
   "fallback": false,
-  "input_tokens": 2167,
+  "input_tokens": 2159,
   "output_tokens": 92,
   "requests": 1,
   "items_sent": 1,
@@ -608,6 +608,6 @@
   "errors": [],
   "same_story_checked": 0,
   "same_story_found": 0,
-  "seconds": 1.1
+  "seconds": 1.7
  }
 }
