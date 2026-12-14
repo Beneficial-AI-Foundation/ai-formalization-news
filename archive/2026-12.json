@@ -3,6 +3,85 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "arxiv:2612.18742",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-rss",
+   "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+   "url": "https://arxiv.org/abs/2612.18742",
+   "authors": [
+    "Faith Sang",
+    "Mina Gabriel",
+    "Pei Wang"
+   ],
+   "published": "2026-12-14T05:00:00Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such as surface similarity and prover accuracy, effectively measure translation quality. We evaluate eight open-weight LLMs on 203 FOLIO problems using Prover9. Our results show that BLEU-2 similarity…",
+   "summary": "Evaluates eight open-weight LLMs translating FOLIO problems into first-order logic, comparing BLEU similarity and Prover9 accuracy as quality measures.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.18682",
+   "type": "paper",
+   "source": "arXiv cs.DB",
+   "source_id": "arxiv-rss",
+   "title": "Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines",
+   "url": "https://arxiv.org/abs/2612.18682",
+   "authors": [
+    "Pierre Senellart",
+    "Anton Gnatenko"
+   ],
+   "published": "2026-12-14T05:00:00Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Hardness and completeness results are among the most common contributions of database theory papers, and their proofs are almost never machine-checked. We report an experimental study of these foundations of the field: whether such results can be machine-checked, and at what cost, for every result of two years of PODS and ICDT stated for a class that both libraries of the study define, 134 results from 36 papers. A language model formalizes each result in Lean from the published text, on its own, with no statement assumed and no human help with the proofs, in two settings: one based on…",
+   "summary": "Study using a language model to formalize 134 database theory complexity results from PODS and ICDT in Lean and machine-check them.",
+   "score": 5,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.17460",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-rss",
+   "title": "Towards Verified RCU Reclamation in Asterinas under Relaxed Memory",
+   "url": "https://arxiv.org/abs/2612.17460",
+   "authors": [
+    "Haobin Hiroki Chen",
+    "Xinyi Wan",
+    "Yuwei Liu",
+    "Sean Anderson",
+    "Lin Huang"
+   ],
+   "published": "2026-12-14T05:00:00Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Conventional formal verification of operating systems often relies on the assumption that the underlying memory model is sequentially consistent (SC), under which memory operations appear to execute in a single global order consistent with each core's program order. While this abstraction can simplify reasoning, it is inadequate for low-level kernel code that makes intensive use of atomic operations and cross-core synchronization primitives, such as barriers and fences. Such mechanisms form the basis of synchronization constructs including read-copy-update (RCU) and atomic exchanges…",
+   "summary": "Towards verifying RCU reclamation in the Asterinas OS kernel under a relaxed memory model rather than sequential consistency.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.17398",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-rss",
+   "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+   "url": "https://arxiv.org/abs/2612.17398",
+   "authors": [
+    "Jim Woodcock"
+   ],
+   "published": "2026-12-14T05:00:00Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity. All 45 cases in…",
+   "summary": "Semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem, checking whether formal objects capture the…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:088847a9b42007e9",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -112,8 +191,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 342,
-    "hn_comments": 245
+    "hn_points": 343,
+    "hn_comments": 250
    },
    "same_as": null
   },
@@ -153,7 +232,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 476,
-    "hn_comments": 286
+    "hn_comments": 288
    },
    "same_as": "u:09be1a31884633e7"
   },
@@ -174,8 +253,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 511,
-    "hn_comments": 177
+    "hn_points": 535,
+    "hn_comments": 180
    },
    "same_as": null
   },
@@ -237,7 +316,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 620,
-    "hn_comments": 582
+    "hn_comments": 583
    },
    "same_as": null
   },
@@ -482,6 +561,30 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.18795",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+   "url": "https://arxiv.org/abs/2612.18795",
+   "authors": [
+    "Aananth Venkatesh",
+    "Saurabh Agarwal",
+    "Yoga Sri Varshan Varadharajan",
+    "Aditya Akella"
+   ],
+   "published": "2026-12-11T16:32:14Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in…",
+   "summary": "KCert, a verified MLIR-to-MLIR GPU compiler where passes are proved in Rocq against a formal GPU execution model, with untrusted agents searching kernels.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:cbb27d6414326962",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -497,6 +600,29 @@
    "summary": "Mastodon post in the ITP community linking an arXiv paper by Bryan Ford titled \"Sets in grounded arithmetic\", tagged IsabelleHOL.",
    "score": 2,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.18722",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Mutual Recursion on Values in a First-Order Probabilistic Language",
+   "url": "https://arxiv.org/abs/2612.18722",
+   "authors": [
+    "Guillaume Baudart",
+    "Louis Mandel",
+    "Christine Tasson"
+   ],
+   "published": "2026-12-11T15:49:42Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "In this paper we extend a first-order probabilistic language with mutually recursive definitions. Our goal is to define the semantics of this new construct with a call-by-value evaluation strategy. We propose a new recursion operator that naturally extends the s-finite kernel semantics of Staton (2017). The key idea is that the fixpoint is computed under nested integrals and random variables are thus only sampled once. We prove that a block of mutually recursive equations is equivalent to a sequence of dynamically scheduled let-bindings. We formalize our semantics in Rocq as a conservative…",
+   "summary": "Extends a first-order probabilistic language with mutual recursion and formalizes the semantics in Rocq as a conservative extension.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
    "same_as": null
   },
   {
@@ -558,6 +684,30 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.18575",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira",
+   "url": "https://arxiv.org/abs/2612.18575",
+   "authors": [
+    "Elaine Pimentel",
+    "Carlos Olarte",
+    "Joaquim Waddington",
+    "Victor Barroso-Nascimento"
+   ],
+   "published": "2026-12-11T14:25:12Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "This paper develops an ecumenical proof-theoretic framework unifying classical and intuitionistic logics within a single system. Building on Prawitz's 2015 seminal work, we consolidate a decade of work on natural deduction, sequent calculi, pure and harmonic systems, semantics, and Glivenko-type results. A key contribution is the recovery and formalisation of unpublished work by Krauss, which anticipates modern ecumenical ideas by distinguishing constructive from non-constructive reasoning. We present a unified library including Prawitz-style systems, polarity-based calculi ensuring…",
+   "summary": "Ecumenical proof-theoretic framework unifying classical and intuitionistic logic, with a formalised library and tribute to Luiz Carlos Pereira.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:63e9e78e86313579",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -578,6 +728,50 @@
     "hn_comments": 167
    },
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.18470",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Formalising Computability and Complexity Theory in Interactive Theorem Provers: Models, Methods, and Emerging Directions",
+   "url": "https://arxiv.org/abs/2612.18470",
+   "authors": [
+    "Setareh Harfi",
+    "Hadi Shafei"
+   ],
+   "published": "2026-12-11T13:09:53Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Interactive theorem provers are now mature tools for high-assurance reasoning, but their application to computability and complexity theory raises distinctive challenges: the choice of how to represent computation affects both the structure of mechanised proofs and the treatment of resource bounds. This survey analyses mechanisations of computability and complexity theory along three structural dimensions: operational fidelity, compositionality and cost semantics. We cover universal machines, undecidability, reductions, Kolmogorov complexity, the Cook--Levin theorem, resource-bounded…",
+   "summary": "Survey of mechanised computability and complexity theory in interactive theorem provers, covering universal machines, undecidability and Cook-Levin.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.18321",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+   "url": "https://arxiv.org/abs/2612.18321",
+   "authors": [
+    "Yannis Tzitzikas",
+    "Grigorios Tsagkatakis"
+   ],
+   "published": "2026-12-11T10:49:31Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights. We call the approach TAME (Tamper-resistant, Auditable, Model-independent Enforcement of agent contracts). We propose (i) the Agent Contract Ontology (ACO)…",
+   "summary": "Proposes TAME, a contract-based ontology and enforcement approach for governing LLM agents, without a formal-methods proof component.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
   },
   {
    "id": "arxiv:2612.16166",
@@ -625,6 +819,76 @@
    "fetched": "2026-12-11T21:22:11Z",
    "source_text": "When I posted about the recent resolution of the Collatz conjecture in Lean, confirmed by bugs in two Lean kernels, I was careful not to gloat. People had already found soundness bugs in Isabelle, and there would surely be more. But due to our low public profile compared with Lean’s, no one came after us. The call came from inside the house! How it happened Language models had been finding bugs in all kinds of critical software for months when Fabian Huch made a bet with Kevin Kappelmann that the higher-order resolution engine at the heart of Isabelle contained bugs. I have to commend Fabian…",
    "summary": "Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.17783",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Re-checking the Lean Formalization of the Riemann Hypothesis - QED_LEAF: a Release Gate for Lean 4 with a Proved Decision Policy",
+   "url": "https://arxiv.org/abs/2612.17783",
+   "authors": [
+    "Vaibhav Bajpai",
+    "Oliver Rheinbach"
+   ],
+   "published": "2026-12-10T23:46:20Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "The Lean 4 kernel checks the proof of a theorem, given definitions and axioms. It does not ensure that the theorem states what was originally intended, nor does it check further verification requirements. Since building a candidate proof may run arbitrary code, a malicious candidate can even alter the statement it is checked against. Recently, Lean 4.35.0 added an outer validation layer (lake check, lake comparator). We present QED_LEAF, a tool that adds further checks on top. It protects the theorem statements, uses fixed tool versions, and allows only approved logical axioms as well as…",
+   "summary": "QED_LEAF, a release gate for Lean 4 that checks theorem statements, fixed tool versions and approved axioms, applied to re-checking the Riemann Hypothesis…",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.17678",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "A Formal Embedding for Assessing the Complexity of Model Consistency",
+   "url": "https://arxiv.org/abs/2612.17678",
+   "authors": [
+    "Romain Pascual",
+    "Arne Lange",
+    "Michael Kirsten",
+    "Terru Stübinger",
+    "Lars König",
+    "Thomas Weber"
+   ],
+   "published": "2026-12-10T21:11:24Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Modeling and model-driven processes offer abstraction to cope with the increasing complexity of systems. Since federated models describe overlapping aspects of the same system, some information is shared, introducing redundancy. Maintaining consistency of such information is crucial to ensure a coherent system representation. In safety-critical domains, such consistency requirements often require formal verification to ensure strong correctness guarantees. However, the verification effort is influenced not only by the models themselves, but also by the structure and expressiveness of the…",
+   "summary": "Formal embedding for assessing the complexity of consistency between federated models, with verification effort as a motivation.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.17672",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-api",
+   "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+   "url": "https://arxiv.org/abs/2612.17672",
+   "authors": [
+    "Zihao Zhang",
+    "Zeyu Yang",
+    "Omar Chowdhury",
+    "Tianyin Xu",
+    "Shuai Mu"
+   ],
+   "published": "2026-12-10T21:08:09Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "State machine refinement is a classic approach to formally verifying distributed systems. Existing refinement-based verification techniques typically require implementations under verification to closely mirror the structure of their specifications. Real-world systems, however, routinely break this correspondence: performance optimizations such as batching, pipelining, and asynchronous I/O can spread one specification action across multiple steps in the code or combine multiple actions into one step, making refinement difficult to establish. We present ReFlex, a verification framework for…",
+   "summary": "ReFlex, a refinement-based framework for verifying real-world distributed systems in Rust where code structure differs from specifications.",
    "score": 4,
    "relevant": true,
    "same_as": null

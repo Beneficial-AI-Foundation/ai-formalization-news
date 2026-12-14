@@ -14,6 +14,54 @@
  ],
  "rows": [
   [
+   "arxiv:2612.18742",
+   "paper",
+   "arXiv cs.AI",
+   "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+   "https://arxiv.org/abs/2612.18742",
+   "2026-12-14T05:00:00Z",
+   "Evaluates eight open-weight LLMs translating FOLIO problems into first-order logic, comparing BLEU similarity and Prover9 accuracy as quality measures.",
+   "Faith Sang, Mina Gabriel, Pei Wang",
+   "arxiv-rss",
+   ""
+  ],
+  [
+   "arxiv:2612.18682",
+   "paper",
+   "arXiv cs.DB",
+   "Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines",
+   "https://arxiv.org/abs/2612.18682",
+   "2026-12-14T05:00:00Z",
+   "Study using a language model to formalize 134 database theory complexity results from PODS and ICDT in Lean and machine-check them.",
+   "Pierre Senellart, Anton Gnatenko",
+   "arxiv-rss",
+   ""
+  ],
+  [
+   "arxiv:2612.17460",
+   "paper",
+   "arXiv cs.DC",
+   "Towards Verified RCU Reclamation in Asterinas under Relaxed Memory",
+   "https://arxiv.org/abs/2612.17460",
+   "2026-12-14T05:00:00Z",
+   "Towards verifying RCU reclamation in the Asterinas OS kernel under a relaxed memory model rather than sequential consistency.",
+   "Haobin Hiroki Chen, Xinyi Wan, Yuwei Liu, Sean Anderson, Lin Huang",
+   "arxiv-rss",
+   ""
+  ],
+  [
+   "arxiv:2612.17398",
+   "paper",
+   "arXiv cs.AI",
+   "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+   "https://arxiv.org/abs/2612.17398",
+   "2026-12-14T05:00:00Z",
+   "Semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem, checking whether formal objects capture the…",
+   "Jim Woodcock",
+   "arxiv-rss",
+   ""
+  ],
+  [
    "u:088847a9b42007e9",
    "social",
    "#formalverification on Mathstodon",
@@ -302,6 +350,18 @@
    ""
   ],
   [
+   "arxiv:2612.18795",
+   "paper",
+   "arXiv cs.PL",
+   "KCert: A Verified Optimizing Compiler for GPU Kernels",
+   "https://arxiv.org/abs/2612.18795",
+   "2026-12-11T16:32:14Z",
+   "KCert, a verified MLIR-to-MLIR GPU compiler where passes are proved in Rocq against a formal GPU execution model, with untrusted agents searching kernels.",
+   "Aananth Venkatesh, Saurabh Agarwal, Yoga Sri Varshan Varadharajan, Aditya Akella",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:cbb27d6414326962",
    "social",
    "#itp on Mathstodon",
@@ -311,6 +371,18 @@
    "Mastodon post in the ITP community linking an arXiv paper by Bryan Ford titled \"Sets in grounded arithmetic\", tagged IsabelleHOL.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
+   ""
+  ],
+  [
+   "arxiv:2612.18722",
+   "paper",
+   "arXiv cs.PL",
+   "Mutual Recursion on Values in a First-Order Probabilistic Language",
+   "https://arxiv.org/abs/2612.18722",
+   "2026-12-11T15:49:42Z",
+   "Extends a first-order probabilistic language with mutual recursion and formalizes the semantics in Rocq as a conservative extension.",
+   "Guillaume Baudart, Louis Mandel, Christine Tasson",
+   "arxiv-api",
    ""
   ],
   [
@@ -350,6 +422,18 @@
    ""
   ],
   [
+   "arxiv:2612.18575",
+   "paper",
+   "arXiv cs.LO",
+   "From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira",
+   "https://arxiv.org/abs/2612.18575",
+   "2026-12-11T14:25:12Z",
+   "Ecumenical proof-theoretic framework unifying classical and intuitionistic logic, with a formalised library and tribute to Luiz Carlos Pereira.",
+   "Elaine Pimentel, Carlos Olarte, Joaquim Waddington, Victor Barroso-Nascimento",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:63e9e78e86313579",
    "news",
    "Hacker News (200+ points)",
@@ -359,6 +443,18 @@
    "Statement from cryptography researchers at cryptography-letter.ai, discussed on Hacker News; the item text gives no further detail.",
    "johnwards",
    "hackernews-top",
+   ""
+  ],
+  [
+   "arxiv:2612.18470",
+   "paper",
+   "arXiv cs.LO",
+   "Formalising Computability and Complexity Theory in Interactive Theorem Provers: Models, Methods, and Emerging Directions",
+   "https://arxiv.org/abs/2612.18470",
+   "2026-12-11T13:09:53Z",
+   "Survey of mechanised computability and complexity theory in interactive theorem provers, covering universal machines, undecidability and Cook-Levin.",
+   "Setareh Harfi, Hadi Shafei",
+   "arxiv-api",
    ""
   ],
   [
@@ -396,6 +492,30 @@
    "",
    "paulson-blog",
    "u:e7c2c3fa89b1c3c6"
+  ],
+  [
+   "arxiv:2612.17783",
+   "paper",
+   "arXiv cs.LO",
+   "Re-checking the Lean Formalization of the Riemann Hypothesis - QED_LEAF: a Release Gate for Lean 4 with a Proved Decision Policy",
+   "https://arxiv.org/abs/2612.17783",
+   "2026-12-10T23:46:20Z",
+   "QED_LEAF, a release gate for Lean 4 that checks theorem statements, fixed tool versions and approved axioms, applied to re-checking the Riemann Hypothesis…",
+   "Vaibhav Bajpai, Oliver Rheinbach",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.17672",
+   "paper",
+   "arXiv cs.DC",
+   "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+   "https://arxiv.org/abs/2612.17672",
+   "2026-12-10T21:08:09Z",
+   "ReFlex, a refinement-based framework for verifying real-world distributed systems in Rust where code structure differs from specifications.",
+   "Zihao Zhang, Zeyu Yang, Omar Chowdhury, Tianyin Xu, Shuai Mu",
+   "arxiv-api",
+   ""
   ],
   [
    "u:f8c50c096605a627",

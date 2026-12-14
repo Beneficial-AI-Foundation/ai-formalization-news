@@ -1,7 +1,90 @@
 {
  "version": 1,
- "updated": "2026-12-13T22:22:15Z",
+ "updated": "2026-12-14T06:47:03Z",
  "items": [
+  {
+   "id": "arxiv:2612.18742",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-rss",
+   "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+   "url": "https://arxiv.org/abs/2612.18742",
+   "authors": [
+    "Faith Sang",
+    "Mina Gabriel",
+    "Pei Wang"
+   ],
+   "published": "2026-12-14T05:00:00Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such as surface similarity and prover accuracy, effectively measure translation quality. We evaluate eight open-weight LLMs on 203 FOLIO problems using Prover9. Our results show that BLEU-2 similarity…",
+   "summary": "Evaluates eight open-weight LLMs translating FOLIO problems into first-order logic, comparing BLEU similarity and Prover9 accuracy as quality measures.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20812.303071
+  },
+  {
+   "id": "arxiv:2612.18682",
+   "type": "paper",
+   "source": "arXiv cs.DB",
+   "source_id": "arxiv-rss",
+   "title": "Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines",
+   "url": "https://arxiv.org/abs/2612.18682",
+   "authors": [
+    "Pierre Senellart",
+    "Anton Gnatenko"
+   ],
+   "published": "2026-12-14T05:00:00Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Hardness and completeness results are among the most common contributions of database theory papers, and their proofs are almost never machine-checked. We report an experimental study of these foundations of the field: whether such results can be machine-checked, and at what cost, for every result of two years of PODS and ICDT stated for a class that both libraries of the study define, 134 results from 36 papers. A language model formalizes each result in Lean from the published text, on its own, with no statement assumed and no human help with the proofs, in two settings: one based on…",
+   "summary": "Study using a language model to formalize 134 database theory complexity results from PODS and ICDT in Lean and machine-check them.",
+   "score": 5,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.46183
+  },
+  {
+   "id": "arxiv:2612.17460",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-rss",
+   "title": "Towards Verified RCU Reclamation in Asterinas under Relaxed Memory",
+   "url": "https://arxiv.org/abs/2612.17460",
+   "authors": [
+    "Haobin Hiroki Chen",
+    "Xinyi Wan",
+    "Yuwei Liu",
+    "Sean Anderson",
+    "Lin Huang"
+   ],
+   "published": "2026-12-14T05:00:00Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Conventional formal verification of operating systems often relies on the assumption that the underlying memory model is sequentially consistent (SC), under which memory operations appear to execute in a single global order consistent with each core's program order. While this abstraction can simplify reasoning, it is inadequate for low-level kernel code that makes intensive use of atomic operations and cross-core synchronization primitives, such as barriers and fences. Such mechanisms form the basis of synchronization constructs including read-copy-update (RCU) and atomic exchanges…",
+   "summary": "Towards verifying RCU reclamation in the Asterinas OS kernel under a relaxed memory model rather than sequential consistency.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20812.303071
+  },
+  {
+   "id": "arxiv:2612.17398",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-rss",
+   "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+   "url": "https://arxiv.org/abs/2612.17398",
+   "authors": [
+    "Jim Woodcock"
+   ],
+   "published": "2026-12-14T05:00:00Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity. All 45 cases in…",
+   "summary": "Semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem, checking whether formal objects capture the…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.208333
+  },
   {
    "id": "u:088847a9b42007e9",
    "type": "social",
@@ -118,8 +201,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 342,
-    "hn_comments": 245
+    "hn_points": 343,
+    "hn_comments": 250
    },
    "same_as": null,
    "rank": 20812.874945
@@ -162,7 +245,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 476,
-    "hn_comments": 286
+    "hn_comments": 288
    },
    "same_as": "u:09be1a31884633e7",
    "group": "u:09be1a31884633e7",
@@ -185,8 +268,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 511,
-    "hn_comments": 177
+    "hn_points": 535,
+    "hn_comments": 180
    },
    "same_as": null,
    "rank": 20815.077415
@@ -251,7 +334,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 620,
-    "hn_comments": 582
+    "hn_comments": 583
    },
    "same_as": null,
    "rank": 20816.973822
@@ -513,6 +596,31 @@
    "rank": 20810.022957
   },
   {
+   "id": "arxiv:2612.18795",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+   "url": "https://arxiv.org/abs/2612.18795",
+   "authors": [
+    "Aananth Venkatesh",
+    "Saurabh Agarwal",
+    "Yoga Sri Varshan Varadharajan",
+    "Aditya Akella"
+   ],
+   "published": "2026-12-11T16:32:14Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in…",
+   "summary": "KCert, a verified MLIR-to-MLIR GPU compiler where passes are proved in Rocq against a formal GPU execution model, with untrusted agents searching kernels.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20812.689051
+  },
+  {
    "id": "u:cbb27d6414326962",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -530,6 +638,30 @@
    "relevant": true,
    "same_as": null,
    "rank": 20805.65978
+  },
+  {
+   "id": "arxiv:2612.18722",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Mutual Recursion on Values in a First-Order Probabilistic Language",
+   "url": "https://arxiv.org/abs/2612.18722",
+   "authors": [
+    "Guillaume Baudart",
+    "Louis Mandel",
+    "Christine Tasson"
+   ],
+   "published": "2026-12-11T15:49:42Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "In this paper we extend a first-order probabilistic language with mutually recursive definitions. Our goal is to define the semantics of this new construct with a call-by-value evaluation strategy. We propose a new recursion operator that naturally extends the s-finite kernel semantics of Staton (2017). The key idea is that the fixpoint is computed under nested integrals and random variables are thus only sampled once. We prove that a block of mutually recursive equations is equivalent to a sequence of dynamically scheduled let-bindings. We formalize our semantics in Rocq as a conservative…",
+   "summary": "Extends a first-order probabilistic language with mutual recursion and formalizes the semantics in Rocq as a conservative extension.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20809.754251
   },
   {
    "id": "zulip:leanprover.zulipchat.com/649295539",
@@ -593,6 +725,31 @@
    "rank": 20809.709923
   },
   {
+   "id": "arxiv:2612.18575",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira",
+   "url": "https://arxiv.org/abs/2612.18575",
+   "authors": [
+    "Elaine Pimentel",
+    "Carlos Olarte",
+    "Joaquim Waddington",
+    "Victor Barroso-Nascimento"
+   ],
+   "published": "2026-12-11T14:25:12Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "This paper develops an ecumenical proof-theoretic framework unifying classical and intuitionistic logics within a single system. Building on Prawitz's 2015 seminal work, we consolidate a decade of work on natural deduction, sequent calculi, pure and harmonic systems, semantics, and Glivenko-type results. A key contribution is the recovery and formalisation of unpublished work by Krauss, which anticipates modern ecumenical ideas by distinguishing constructive from non-constructive reasoning. We present a unified library including Prawitz-style systems, polarity-based calculi ensuring…",
+   "summary": "Ecumenical proof-theoretic framework unifying classical and intuitionistic logic, with a formalised library and tribute to Luiz Carlos Pereira.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20809.695571
+  },
+  {
    "id": "u:63e9e78e86313579",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -614,6 +771,29 @@
    },
    "same_as": null,
    "rank": 20811.202572
+  },
+  {
+   "id": "arxiv:2612.18470",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Formalising Computability and Complexity Theory in Interactive Theorem Provers: Models, Methods, and Emerging Directions",
+   "url": "https://arxiv.org/abs/2612.18470",
+   "authors": [
+    "Setareh Harfi",
+    "Hadi Shafei"
+   ],
+   "published": "2026-12-11T13:09:53Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Interactive theorem provers are now mature tools for high-assurance reasoning, but their application to computability and complexity theory raises distinctive challenges: the choice of how to represent computation affects both the structure of mechanised proofs and the treatment of resource bounds. This survey analyses mechanisations of computability and complexity theory along three structural dimensions: operational fidelity, compositionality and cost semantics. We cover universal machines, undecidability, reductions, Kolmogorov complexity, the Cook--Levin theorem, resource-bounded…",
+   "summary": "Survey of mechanised computability and complexity theory in interactive theorem provers, covering universal machines, undecidability and Cook-Levin.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20812.54853
   },
   {
    "id": "arxiv:2612.16166",
@@ -668,6 +848,52 @@
    "same_as": null,
    "group": "u:e7c2c3fa89b1c3c6",
    "rank": 20814.253497
+  },
+  {
+   "id": "arxiv:2612.17783",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Re-checking the Lean Formalization of the Riemann Hypothesis - QED_LEAF: a Release Gate for Lean 4 with a Proved Decision Policy",
+   "url": "https://arxiv.org/abs/2612.17783",
+   "authors": [
+    "Vaibhav Bajpai",
+    "Oliver Rheinbach"
+   ],
+   "published": "2026-12-10T23:46:20Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "The Lean 4 kernel checks the proof of a theorem, given definitions and axioms. It does not ensure that the theorem states what was originally intended, nor does it check further verification requirements. Since building a candidate proof may run arbitrary code, a malicious candidate can even alter the statement it is checked against. Recently, Lean 4.35.0 added an outer validation layer (lake check, lake comparator). We present QED_LEAF, a tool that adds further checks on top. It protects the theorem statements, uses fixed tool versions, and allows only approved logical axioms as well as…",
+   "summary": "QED_LEAF, a release gate for Lean 4 that checks theorem statements, fixed tool versions and approved axioms, applied to re-checking the Riemann Hypothesis…",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20811.990509
+  },
+  {
+   "id": "arxiv:2612.17672",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-api",
+   "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+   "url": "https://arxiv.org/abs/2612.17672",
+   "authors": [
+    "Zihao Zhang",
+    "Zeyu Yang",
+    "Omar Chowdhury",
+    "Tianyin Xu",
+    "Shuai Mu"
+   ],
+   "published": "2026-12-10T21:08:09Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "State machine refinement is a classic approach to formally verifying distributed systems. Existing refinement-based verification techniques typically require implementations under verification to closely mirror the structure of their specifications. Real-world systems, however, routinely break this correspondence: performance optimizations such as batching, pipelining, and asynchronous I/O can spread one specification action across multiple steps in the code or combine multiple actions into one step, making refinement difficult to establish. We present ReFlex, a verification framework for…",
+   "summary": "ReFlex, a refinement-based framework for verifying real-world distributed systems in Rust where code structure differs from specifications.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.88066
   },
   {
    "id": "u:f8c50c096605a627",
@@ -7508,222 +7734,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20791.588406
-  },
-  {
-   "id": "u:fc55ee4efb9bd311",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Lean for mathematics. ~ Peter Selinger. https://www.mathstat.dal.ca/~selinger/4680/ #LeanProver #LeanLang #ITP #Math",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117665589777466053",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-23T11:46:54Z",
-   "fetched": "2026-11-23T12:27:46Z",
-   "source_text": "Lean for mathematics. ~ Peter Selinger. https://www.mathstat.dal.ca/~selinger/4680/ #LeanProver #LeanLang #ITP #Math",
-   "summary": "Post linking to Peter Selinger's course page on using Lean for mathematics.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.58564
-  },
-  {
-   "id": "u:75aa9643fd43477d",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "The fundamental theorem of statistical learning in three weeks. ~ Dhruv Gupta. https://openreview.net/pdf?id=Q12q9GTGKY #LeanProver…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117665485834063897",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-23T11:20:28Z",
-   "fetched": "2026-11-23T11:21:07Z",
-   "source_text": "The fundamental theorem of statistical learning in three weeks. ~ Dhruv Gupta. https://openreview.net/pdf?id=Q12q9GTGKY #LeanProver #LeanLang #ITP #LLMs",
-   "summary": "A post by Dhruv Gupta says he formalized the fundamental theorem of statistical learning in Lean in three weeks, linking an OpenReview paper.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.567284
-  },
-  {
-   "id": "u:e96a58f2056fe94b",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Interval-based verification of neural networks: formally verified!. ~ Achim D. Brucker, Amy Stell…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117665325741464147",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-23T10:39:45Z",
-   "fetched": "2026-11-24T04:23:37Z",
-   "source_text": "Interval-based verification of neural networks: formally verified!. ~ Achim D. Brucker, Amy Stell. https://ore.exeter.ac.uk/articles/conference_contribution/Interval-Based_Verification_of_Neural_Networks_Formally_Verified_/35060146/1/files/71644105.pdf #IsabelleHOL #ITP",
-   "summary": "Paper on interval-based verification of neural networks, presented as formally verified in Isabelle/HOL.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.539008
-  },
-  {
-   "id": "u:a0961ac118cfb251",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Weekly reads: Nov 16 – Nov 22, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/11/23-weekly_reads #AI #AI4Math #Autoformalization…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117664793026717250",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-23T08:24:16Z",
-   "fetched": "2026-11-23T09:26:59Z",
-   "source_text": "Weekly reads: Nov 16 – Nov 22, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/11/23-weekly_reads #AI #AI4Math #Autoformalization #CoqProver #Emacs #Haskell #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math",
-   "summary": "English version of the weekly reading list covering AI for math, autoformalization, and interactive theorem provers including Lean, Coq and Isabelle.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:61a6efb4d54ffc9b",
-   "group": "u:61a6efb4d54ffc9b",
-   "rank": 20791.444263
-  },
-  {
-   "id": "u:61a6efb4d54ffc9b",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Lecturas de la semana: 16 nov – 22 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/23-weekly_reads #AI #AI4Math…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117664789281639086",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-23T08:23:19Z",
-   "fetched": "2026-11-23T09:26:59Z",
-   "source_text": "Lecturas de la semana: 16 nov – 22 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/23-weekly_reads #AI #AI4Math #Autoformalization #CoqProver #Emacs #Haskell #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math",
-   "summary": "Weekly reading list from José A. Alonso covering AI for math, autoformalization, and proof assistants such as Lean, Coq, Isabelle and HOL Light.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:a0961ac118cfb251",
-   "group": "u:61a6efb4d54ffc9b",
-   "rank": 20791.444263
-  },
-  {
-   "id": "u:cd311e7d91784d10",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "a correct Lean proof containing a misleading definition",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/a.20correct.20Lean.20proof.20containing.20a.20misleading.20definition/near/642805328",
-   "authors": [
-    "Bulhwi Cha"
-   ],
-   "published": "2026-11-23T08:00:36Z",
-   "fetched": "2026-11-24T09:23:22Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 11 messages from 5 people. Please take a look at the following post first: *[Can someone explain to non-mathematician why Nielsen arguments are incorrect?](https://www.reddit.com/r/math/s/3oRadUkg7i)* Many Koreans and others seem to think the correctness of the AI-generated proof of the Riemann hypothesis remains uncertain because some parts of its proof are AI slop. I'm trying to explain to them that the proof is correct and the verification process has been completed. In this post, I'll explain how a formal proof can be correct even if useless…",
-   "summary": "A Lean Zulip discussion on whether a formally verified Lean proof with a misleading definition establishes a claimed result, framed around an AI-generated…",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20787.33375
-  },
-  {
-   "id": "u:610f4df395ff3d12",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "The war against slop and an emerging weapon to fight it: formal verification. ~ Richard MacManus…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117664694629190941",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-23T07:59:15Z",
-   "fetched": "2026-11-23T09:26:59Z",
-   "source_text": "The war against slop and an emerging weapon to fight it: formal verification. ~ Richard MacManus. https://latent.space/p/formal-verification/ #LeanProver #FormalVerification",
-   "summary": "Richard MacManus argues that formal verification is an emerging way to fight low-quality AI-generated content, linking to a Latent Space essay.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "also_from": [
-    "mathstodon-formalverification"
-   ],
-   "rank": 20791.42755
-  },
-  {
-   "id": "u:76af61a66b4b6ea1",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "RH: why clean up the proof",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20why.20clean.20up.20the.20proof/near/642793712",
-   "authors": [
-    "Kevin Buzzard"
-   ],
-   "published": "2026-11-23T07:16:20Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 90 messages from 27 people. Interested bystander here. Is the main point of cleaning up the proof * To understand better what the workflow is like when cleaning up multimillion line slop proofs * Because there's a belief that this will make the lean proof \"better\" in some way (note that if I want a term of type RH I can just download the oleans from the original version) * Because there's a belief that doing this will make the informalisation process easier somehow * Other reason",
-   "summary": "Lean Zulip discussion on why to clean up the multimillion-line Riemann hypothesis proof and what it would achieve.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.397747
-  },
-  {
-   "id": "u:ca09765b33ea4531",
-   "type": "blog",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "Yes, 17M lines of Lean is a lot",
-   "url": "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot",
-   "authors": [
-    "seizethecheese"
-   ],
-   "published": "2026-11-23T05:00:49Z",
-   "fetched": "2026-11-24T06:57:35Z",
-   "source_text": "Link: https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot/. Discussed on Hacker News: 263 points, 339 comments. https://news.ycombinator.com/item?id=50607668",
-   "summary": "Blog post discussing the scale of a 17-million-line Lean codebase.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.303638
-  },
-  {
-   "id": "arxiv:2611.26906",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-rss",
-   "title": "Budget-Aware Predict-and-Verify Theorem Proving with Heterogeneous LLM Solvers",
-   "url": "https://arxiv.org/abs/2611.26906",
-   "authors": [
-    "Wei Jiang",
-    "Ziran Liu",
-    "Wei Wang"
-   ],
-   "published": "2026-11-23T05:00:00Z",
-   "fetched": "2026-11-23T06:45:41Z",
-   "source_text": "Large language model (LLM) theorem solvers differ in both proving capability and inference cost. Applying an expensive solver to every subgoal wastes computation when cheaper models are sufficient, while always starting from the cheapest solver wastes attempts on subgoals that require stronger models. We present BudgetPV, an agentic budget-aware predict-and-verify system that allocates computation across unresolved subgoals and heterogeneous LLM solvers. BudgetPV uses a cross-solver predictor to guide solver selection for each subgoal and revises the allocation as verification feedback…",
-   "summary": "Presents BudgetPV, a budget-aware predict-and-verify system allocating heterogeneous LLM solvers across subgoals in theorem proving.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.303071
-  },
-  {
-   "id": "u:ea6aea79862d0c1c",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "lean4lean, ZFC, equiconsistency",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/lean4lean.2C.20ZFC.2C.20equiconsistency/near/642764902",
-   "authors": [
-    "Timothy Chow"
-   ],
-   "published": "2026-11-23T04:34:57Z",
-   "fetched": "2026-11-24T15:21:33Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 62 messages from 11 people. Mirek Olšák [said](https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20why.20can.20I.20trust.20Lean.3F/near/642740132): ````quote I wrote something there. Hopefully, representative enough. ```` Excellent. I have a question about the equiconsistency claim. I thought that this is technically still not quite proved? Mario's thesis turned out to have a gap, and was focused on Lean 3 anyway. There isn't even yet a completely agreed-upon definition of what Lean 4 \"is\", let alone a proof about its…",
-   "summary": "Lean Zulip discussion on whether Lean 4 is equiconsistent with ZFC, noting a gap in an earlier thesis and the lack of an agreed definition of Lean 4.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.285675
   }
  ]
 }

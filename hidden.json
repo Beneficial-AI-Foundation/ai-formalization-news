@@ -1,7 +1,57 @@
 {
  "version": 1,
- "updated": "2026-12-11T06:36:39Z",
+ "updated": "2026-12-14T06:47:03Z",
  "items": [
+  {
+   "id": "arxiv:2612.18321",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+   "url": "https://arxiv.org/abs/2612.18321",
+   "authors": [
+    "Yannis Tzitzikas",
+    "Grigorios Tsagkatakis"
+   ],
+   "published": "2026-12-11T10:49:31Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights. We call the approach TAME (Tamper-resistant, Auditable, Model-independent Enforcement of agent contracts). We propose (i) the Agent Contract Ontology (ACO)…",
+   "summary": "Proposes TAME, a contract-based ontology and enforcement approach for governing LLM agents, without a formal-methods proof component.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true,
+   "rank": 20798.451053
+  },
+  {
+   "id": "arxiv:2612.17678",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "A Formal Embedding for Assessing the Complexity of Model Consistency",
+   "url": "https://arxiv.org/abs/2612.17678",
+   "authors": [
+    "Romain Pascual",
+    "Arne Lange",
+    "Michael Kirsten",
+    "Terru Stübinger",
+    "Lars König",
+    "Thomas Weber"
+   ],
+   "published": "2026-12-10T21:11:24Z",
+   "fetched": "2026-12-14T06:47:03Z",
+   "source_text": "Modeling and model-driven processes offer abstraction to cope with the increasing complexity of systems. Since federated models describe overlapping aspects of the same system, some information is shared, introducing redundancy. Maintaining consistency of such information is crucial to ensure a coherent system representation. In safety-critical domains, such consistency requirements often require formal verification to ensure strong correctness guarantees. However, the verification effort is influenced not only by the models themselves, but also by the structure and expressiveness of the…",
+   "summary": "Formal embedding for assessing the complexity of consistency between federated models, with verification effort as a motivation.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true,
+   "rank": 20797.882917
+  },
   {
    "id": "arxiv:2612.17207",
    "type": "paper",

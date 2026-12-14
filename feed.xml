@@ -3,12 +3,81 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-13T22:22:15Z</updated>
+ <updated>2026-12-14T06:47:03Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.18742</id>
+  <title>Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy</title>
+  <link href="https://arxiv.org/abs/2612.18742" rel="alternate" />
+  <published>2026-12-14T05:00:00Z</published>
+  <updated>2026-12-14T05:00:00Z</updated>
+  <author>
+   <name>Faith Sang</name>
+  </author>
+  <author>
+   <name>Mina Gabriel</name>
+  </author>
+  <author>
+   <name>Pei Wang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Evaluates eight open-weight LLMs translating FOLIO problems into first-order logic, comparing BLEU similarity and Prover9 accuracy as quality measures. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.18682</id>
+  <title>Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines</title>
+  <link href="https://arxiv.org/abs/2612.18682" rel="alternate" />
+  <published>2026-12-14T05:00:00Z</published>
+  <updated>2026-12-14T05:00:00Z</updated>
+  <author>
+   <name>Pierre Senellart</name>
+  </author>
+  <author>
+   <name>Anton Gnatenko</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Study using a language model to formalize 134 database theory complexity results from PODS and ICDT in Lean and machine-check them. (arXiv cs.DB)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.17460</id>
+  <title>Towards Verified RCU Reclamation in Asterinas under Relaxed Memory</title>
+  <link href="https://arxiv.org/abs/2612.17460" rel="alternate" />
+  <published>2026-12-14T05:00:00Z</published>
+  <updated>2026-12-14T05:00:00Z</updated>
+  <author>
+   <name>Haobin Hiroki Chen</name>
+  </author>
+  <author>
+   <name>Xinyi Wan</name>
+  </author>
+  <author>
+   <name>Yuwei Liu</name>
+  </author>
+  <author>
+   <name>Sean Anderson</name>
+  </author>
+  <author>
+   <name>Lin Huang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Towards verifying RCU reclamation in the Asterinas OS kernel under a relaxed memory model rather than sequential consistency. (arXiv cs.DC)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.17398</id>
+  <title>Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem</title>
+  <link href="https://arxiv.org/abs/2612.17398" rel="alternate" />
+  <published>2026-12-14T05:00:00Z</published>
+  <updated>2026-12-14T05:00:00Z</updated>
+  <author>
+   <name>Jim Woodcock</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem, checking whether formal objects capture the… (arXiv cs.AI)</summary>
+ </entry>
  <entry>
   <id>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</id>
   <title>Lean is cool, but have you heard of Dafny?</title>
@@ -279,6 +348,27 @@ Related items:
   <summary type="text">A GitHub project encoding US federal and state law in Lean 4, shared on Hacker News with little discussion. (Hacker News)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.18795</id>
+  <title>KCert: A Verified Optimizing Compiler for GPU Kernels</title>
+  <link href="https://arxiv.org/abs/2612.18795" rel="alternate" />
+  <published>2026-12-11T16:32:14Z</published>
+  <updated>2026-12-11T16:32:14Z</updated>
+  <author>
+   <name>Aananth Venkatesh</name>
+  </author>
+  <author>
+   <name>Saurabh Agarwal</name>
+  </author>
+  <author>
+   <name>Yoga Sri Varshan Varadharajan</name>
+  </author>
+  <author>
+   <name>Aditya Akella</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">KCert, a verified MLIR-to-MLIR GPU compiler where passes are proved in Rocq against a formal GPU execution model, with untrusted agents searching kernels. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117768467636367209</id>
   <title>Sets in grounded arithmetic. ~ Bryan Ford. https://arxiv.org/abs/2612.10728 #IsabelleHOL #ITP #Math</title>
   <link href="https://mathstodon.xyz/@Jose_A_Alonso/117768467636367209" rel="alternate" />
@@ -289,6 +379,24 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Mastodon post in the ITP community linking an arXiv paper by Bryan Ford titled "Sets in grounded arithmetic", tagged IsabelleHOL. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.18722</id>
+  <title>Mutual Recursion on Values in a First-Order Probabilistic Language</title>
+  <link href="https://arxiv.org/abs/2612.18722" rel="alternate" />
+  <published>2026-12-11T15:49:42Z</published>
+  <updated>2026-12-11T15:49:42Z</updated>
+  <author>
+   <name>Guillaume Baudart</name>
+  </author>
+  <author>
+   <name>Louis Mandel</name>
+  </author>
+  <author>
+   <name>Christine Tasson</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Extends a first-order probabilistic language with mutual recursion and formalizes the semantics in Rocq as a conservative extension. (arXiv cs.PL)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Torus.20Physics.20v2.2E4.20.284.2C950.20Lean.204.20thms.2C.2097.20modules.2C.200.20sorry.29/near/649295539</id>
@@ -327,6 +435,27 @@ Related items:
   <summary type="text">Lean Zulip discussion of a preprint criticising the formalist agenda, where some mathematicians argue Lean proofs are not valid as proofs. (Lean Zulip discussions)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.18575</id>
+  <title>From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira</title>
+  <link href="https://arxiv.org/abs/2612.18575" rel="alternate" />
+  <published>2026-12-11T14:25:12Z</published>
+  <updated>2026-12-11T14:25:12Z</updated>
+  <author>
+   <name>Elaine Pimentel</name>
+  </author>
+  <author>
+   <name>Carlos Olarte</name>
+  </author>
+  <author>
+   <name>Joaquim Waddington</name>
+  </author>
+  <author>
+   <name>Victor Barroso-Nascimento</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Ecumenical proof-theoretic framework unifying classical and intuitionistic logic, with a formalised library and tribute to Luiz Carlos Pereira. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://cryptography-letter.ai/</id>
   <title>A Statement from Cryptography Researchers</title>
   <link href="https://cryptography-letter.ai/" rel="alternate" />
@@ -337,6 +466,21 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Statement from cryptography researchers at cryptography-letter.ai, discussed on Hacker News; the item text gives no further detail. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.18470</id>
+  <title>Formalising Computability and Complexity Theory in Interactive Theorem Provers: Models, Methods, and Emerging Directions</title>
+  <link href="https://arxiv.org/abs/2612.18470" rel="alternate" />
+  <published>2026-12-11T13:09:53Z</published>
+  <updated>2026-12-11T13:09:53Z</updated>
+  <author>
+   <name>Setareh Harfi</name>
+  </author>
+  <author>
+   <name>Hadi Shafei</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Survey of mechanised computability and complexity theory in interactive theorem provers, covering universal machines, undecidability and Cook-Levin. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.16166</id>
@@ -361,6 +505,45 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Mozilla reports using GPT-6 Cyber to find 146 Firefox bugs in about three weeks of testing, with engineers reviewing the findings and fixes. (OpenAI news)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.17783</id>
+  <title>Re-checking the Lean Formalization of the Riemann Hypothesis - QED_LEAF: a Release Gate for Lean 4 with a Proved Decision Policy</title>
+  <link href="https://arxiv.org/abs/2612.17783" rel="alternate" />
+  <published>2026-12-10T23:46:20Z</published>
+  <updated>2026-12-10T23:46:20Z</updated>
+  <author>
+   <name>Vaibhav Bajpai</name>
+  </author>
+  <author>
+   <name>Oliver Rheinbach</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">QED_LEAF, a release gate for Lean 4 that checks theorem statements, fixed tool versions and approved axioms, applied to re-checking the Riemann Hypothesis… (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.17672</id>
+  <title>ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement</title>
+  <link href="https://arxiv.org/abs/2612.17672" rel="alternate" />
+  <published>2026-12-10T21:08:09Z</published>
+  <updated>2026-12-10T21:08:09Z</updated>
+  <author>
+   <name>Zihao Zhang</name>
+  </author>
+  <author>
+   <name>Zeyu Yang</name>
+  </author>
+  <author>
+   <name>Omar Chowdhury</name>
+  </author>
+  <author>
+   <name>Tianyin Xu</name>
+  </author>
+  <author>
+   <name>Shuai Mu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">ReFlex, a refinement-based framework for verifying real-world distributed systems in Rust where code structure differs from specifications. (arXiv cs.DC)</summary>
  </entry>
  <entry>
   <id>https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs</id>
@@ -518,132 +701,5 @@ Related items:
   </author>
   <category term="event" />
   <summary type="text">Dec 14 hybrid seminar at ENS de Lyon on proof assistants, with a talk on functional correctness of an optimized modular inversion algorithm. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://fosstodon.org/@vpavlyshyn/117761196212461579</id>
-  <title>For an AI agent, that is a policy you can prove it never leaves. For a payment flow, a guarantee instead of a hope. For a protocol, a spec…</title>
-  <link href="https://fosstodon.org/@vpavlyshyn/117761196212461579" rel="alternate" />
-  <published>2026-12-10T09:00:52Z</published>
-  <updated>2026-12-10T09:00:52Z</updated>
-  <author>
-   <name>@vpavlyshyn@fosstodon.org</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Alpha announcement of a tool for proving policies and specs with a Lean model, with the next step being to rebase vertep's Lean model onto it. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://fosstodon.org/@vpavlyshyn/117761194036789772</id>
-  <title>Most software bugs live in the state machine nobody wrote down. Orders. Payments. Devices. Protocols. AI agents that must stay inside a…</title>
-  <link href="https://fosstodon.org/@vpavlyshyn/117761194036789772" rel="alternate" />
-  <published>2026-12-10T09:00:19Z</published>
-  <updated>2026-12-10T09:00:19Z</updated>
-  <author>
-   <name>@vpavlyshyn@fosstodon.org</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Post arguing that long-lived software behaviour such as orders, payments and protocols needs formal state-machine verification, with Lean 4 and statecharts… (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://github.com/google-research/symmetric-q-stability-lean</id>
-  <title>Google's 1.78B-line Lean proof of the symmetric q-stability conjecture</title>
-  <link href="https://github.com/google-research/symmetric-q-stability-lean" rel="alternate" />
-  <published>2026-12-10T05:40:33Z</published>
-  <updated>2026-12-10T05:40:33Z</updated>
-  <author>
-   <name>pelican0</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Link to a Google repository containing a 1.78-billion-line Lean proof of the symmetric q-stability conjecture, discussed on Hacker News. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Is.20lean.20the.20.22right.22.20metatheory.20for.20modern.20libraries.3F/near/648762364</id>
-  <title>Is lean the "right" metatheory for modern libraries?</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Is.20lean.20the.20.22right.22.20metatheory.20for.20modern.20libraries.3F/near/648762364" rel="alternate" />
-  <published>2026-12-10T05:03:29Z</published>
-  <updated>2026-12-10T05:03:29Z</updated>
-  <author>
-   <name>Adam Kurkiewicz</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip discussion asking whether dependent types and Lean are the most ergonomic metatheory for large libraries, referencing Metamath Zero and Tau Ceti. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://lipn.info/@clementaubert/117759363707082145</id>
-  <title>My merge request to add support for the #Rocq (former #coq) language to #KDE's Syntax Highlighting Engine was accepted (…</title>
-  <link href="https://lipn.info/@clementaubert/117759363707082145" rel="alternate" />
-  <published>2026-12-10T01:14:50Z</published>
-  <updated>2026-12-10T01:14:50Z</updated>
-  <author>
-   <name>@clementaubert@lipn.info</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post announces that a merge request adding Rocq (formerly Coq) syntax highlighting to KDE's Syntax Highlighting Engine was accepted. (#rocq on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.15867</id>
-  <title>Normalization By Evaluation of Higher-Order Rows</title>
-  <link href="https://arxiv.org/abs/2612.15867" rel="alternate" />
-  <published>2026-12-09T22:32:12Z</published>
-  <updated>2026-12-09T22:32:12Z</updated>
-  <author>
-   <name>Alex Hubers</name>
-  </author>
-  <author>
-   <name>J. Garrett Morris</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a sound and complete equational theory for higher-order row types, with normalization by evaluation mechanised in Agda. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Pure-core.20Lean.204.20.28zero.20Mathlib.29.20verified.20MCP.20.26.20DB.20suite/near/648671813</id>
-  <title>Pure-core Lean 4 (zero Mathlib) verified MCP &amp; DB suite</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Pure-core.20Lean.204.20.28zero.20Mathlib.29.20verified.20MCP.20.26.20DB.20suite/near/648671813" rel="alternate" />
-  <published>2026-12-09T21:36:48Z</published>
-  <updated>2026-12-09T21:36:48Z</updated>
-  <author>
-   <name>Goutham Reddy Aenugu</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Announces a suite of MCP and database repositories built in pure core Lean 4 with Lean proofs and parity binaries, including PostgreSQL governance guard… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.15368</id>
-  <title>HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs</title>
-  <link href="https://arxiv.org/abs/2612.15368" rel="alternate" />
-  <published>2026-12-09T17:46:31Z</published>
-  <updated>2026-12-09T17:46:31Z</updated>
-  <author>
-   <name>Lin Yao</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">HyperLean builds a multi-corpus Lean 4 proof hypergraph and dataset from research-level formalizations for training neural theorem provers. (arXiv cs.CL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.15324</id>
-  <title>LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4</title>
-  <link href="https://arxiv.org/abs/2612.15324" rel="alternate" />
-  <published>2026-12-09T17:14:21Z</published>
-  <updated>2026-12-09T17:14:21Z</updated>
-  <author>
-   <name>Nelson Higuera Ruiz</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">LeanASP formalises stable-model semantics of Answer Set Programming in Lean 4 with no sorry, proving agreement across several semantics and a splitting theorem. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://claude.com/changelog/cyber-safeguards-cryptanalysis</id>
-  <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
-  <link href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" rel="alternate" />
-  <published>2026-12-08T17:19:39Z</published>
-  <updated>2026-12-10T00:46:43Z</updated>
-  <author>
-   <name>meetpateltech</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points. (Hacker News (200+ points), and 1 related item)</summary>
-  <content type="text">Anthropic changelog on usage policy and cyber safeguards for cryptanalysis, discussed on Hacker News with 202 points. (Hacker News (200+ points))
-
-Related items:
-- Anthropic tries to block Claude from being used to crack security systems (Hacker News (200+ points)): https://www.bbc.com/news/articles/cmg46px4gee7o</content>
  </entry>
 </feed>
