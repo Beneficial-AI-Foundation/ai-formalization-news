@@ -261,9 +261,14 @@ def without_sdk_retries(client: Any) -> Any:
 def make_client(route: str | None, **kwargs: Any) -> anthropic.Anthropic:
     """An SDK client for the route. Passing the OpenRouter key as `auth_token`
     stops the SDK from reading ANTHROPIC_API_KEY from the environment. The SDK makes no retries
-    of its own: `_Call` retries, and keeps every wait within the step's end."""
+    of its own: `_Call` retries, and keeps every wait within the step's end. While a run is
+    recorded or replayed, its HTTP client comes from the session (news.record, D55): a recording
+    writes down each exchange, a replay serves the recorded ones and sends nothing."""
     kwargs.setdefault("timeout", CALL_TIMEOUT_SECONDS)
     kwargs.setdefault("max_retries", 0)
+    session = util.session()
+    if session is not None and "http_client" not in kwargs:
+        kwargs["http_client"] = session.claude_http_client()
     if route == "openrouter":
         return anthropic.Anthropic(base_url=OPENROUTER_BASE_URL, auth_token=os.environ["OPENROUTER_API_KEY"].strip(), **kwargs)
     return anthropic.Anthropic(**kwargs)
@@ -376,8 +381,9 @@ class _Call:
 
     def __init__(self, client: Any, model: str, settings: ClaudeSettings, result: StepResult,
                  system: str, schema: dict[str, Any], reply: type[BaseModel], deadline: Deadline | None = None,
-                 on_start: Callable[[], None] | None = None):
+                 on_start: Callable[[], None] | None = None, step: str = "judge"):
         self.client = client
+        self.step = step  # "judge" or "match", for the names of its time decisions
         self.model = model
         self.settings = settings
         self.result = result
@@ -403,7 +409,7 @@ class _Call:
         for attempt in range(1 + CALL_RETRIES):
             timeout = CALL_TIMEOUT_SECONDS
             if self.deadline is not None:
-                left = self.deadline.left()
+                left = self.deadline.left(check="claude.attempt", attrs={"step": self.step})
                 if left < MIN_ATTEMPT_SECONDS:
                     raise CallFailed(OUT_OF_TIME)
                 timeout = min(timeout, left)
@@ -423,7 +429,8 @@ class _Call:
                 wait = retry_wait(e, attempt)
                 if wait is None:
                     raise CallFailed(call_wording(e)) from e
-                if wait > MAX_RETRY_AFTER_SECONDS or (self.deadline is not None and not self.deadline.allows(wait)):
+                if wait > MAX_RETRY_AFTER_SECONDS or (self.deadline is not None and not self.deadline.allows(
+                        wait, check="claude.wait", attrs={"step": self.step, "wait": wait})):
                     raise CallFailed(OUT_OF_TIME) from e
                 util.sleep(wait)
             except ValueError as e:  # a reply that does not decode as JSON or as the SDK's types
@@ -473,8 +480,9 @@ class _Requests:
 
     def __init__(self, result: StepResult, settings: ClaudeSettings, base: str, client: Any | None,
                  fallback_client: Any | None, system: str, schema: dict[str, Any], reply: type[BaseModel],
-                 on_openrouter: bool = False, deadline: Deadline | None = None):
+                 on_openrouter: bool = False, deadline: Deadline | None = None, step: str = "judge"):
         self.result, self.settings, self.base = result, settings, base
+        self.step = step
         self.fallback_client = fallback_client
         self.ask = (system, schema, reply)
         self.deadline = deadline
@@ -489,7 +497,8 @@ class _Requests:
                                    result.model)
 
     def _make(self, client: Any, model: str, on_start: Callable[[], None] | None = None) -> _Call:
-        return _Call(client, model, self.settings, self.result, *self.ask, deadline=self.deadline, on_start=on_start)
+        return _Call(client, model, self.settings, self.result, *self.ask, deadline=self.deadline, on_start=on_start,
+                     step=self.step)
 
     def _fallback_client(self) -> Any:
         return without_sdk_retries(self.fallback_client) if self.fallback_client is not None else make_client("openrouter")
@@ -502,7 +511,8 @@ class _Requests:
         """Switch the rest of the step to OpenRouter, once, if a request can still start. True if
         it switched. The Anthropic error is recorded now; the use of OpenRouter when its first
         attempt starts."""
-        if not self.can_fall_back or self.switched or (self.deadline is not None and not self.deadline.allows()):
+        if not self.can_fall_back or self.switched or (self.deadline is not None and not self.deadline.allows(
+                check="claude.fallback", attrs={"step": self.step})):
             return False
         self.switched = True
         self.result.errors.append(f"Anthropic failed ({error.wording})")
@@ -542,7 +552,7 @@ def judge(
     if deadline is None:
         deadline = Deadline.after(budget_seconds)
     requests = _Requests(result, settings, base, client, fallback_client, SYSTEM_PROMPT, JUDGEMENTS_SCHEMA, Judgements,
-                         deadline=deadline)
+                         deadline=deadline, step="judge")
 
     def ids(chunk: list[dict[str, Any]]) -> str:
         shown = ", ".join(i["id"] for i in chunk[:5])
@@ -563,7 +573,7 @@ def judge(
             result.errors.append(f"no judgement returned for {len(missing)} item(s): {', '.join(sorted(missing)[:5])}")
 
     def run(chunk: list[dict[str, Any]], allow_split: bool) -> None:
-        if not deadline.allows():
+        if not deadline.allows(check="judge.chunk", attrs={"items": len(chunk)}):
             result.errors.append(f"time budget used up; {len(chunk)} item(s) wait for the next run: {ids(chunk)}")
             return
         try:
@@ -705,7 +715,7 @@ def match(
         return result
 
     def late() -> bool:
-        if deadline is not None and not deadline.allows():
+        if deadline is not None and not deadline.allows(check="match.check"):
             result.errors.append(f"time budget used up; {len(check)} item(s) wait for the same-story check on the next run")
             return True
         return False
@@ -715,7 +725,7 @@ def match(
     sent = {i["id"]: i for i in pool + check}
     schema = matches_schema([i["id"] for i in check], sorted(sent))
     requests = _Requests(result, settings, base, client, fallback_client, MATCH_PROMPT, schema, Matches,
-                         on_openrouter=on_openrouter, deadline=deadline)
+                         on_openrouter=on_openrouter, deadline=deadline, step="match")
     content = render_match(check, pool)
 
     def ask() -> tuple[str | None, Any, Any] | None:

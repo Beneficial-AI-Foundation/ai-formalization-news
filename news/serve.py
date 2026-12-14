@@ -28,7 +28,10 @@ class UnsafeOutput(ValueError):
     """The output directory could hold something other than a previous build."""
 
 
-def _check_output(out: Path, root: Path, protected: list[Path]) -> None:
+def check_overlap(out: Path, root: Path, protected: list[Path]) -> Path:
+    """Raise UnsafeOutput when `out` is a symbolic link, is or contains `root`, or is, contains
+    or lies inside one of `protected` (resolved paths, both directions); else return `out`
+    resolved. The site builder and recordings (news/record.py) both use it."""
     if out.is_symlink():
         raise UnsafeOutput(f"{out} is a symbolic link")
     target = out.resolve()
@@ -39,6 +42,11 @@ def _check_output(out: Path, root: Path, protected: list[Path]) -> None:
         p = p.resolve()
         if target == p or target in p.parents or p in target.parents:
             raise UnsafeOutput(f"{out} overlaps {p}")
+    return target
+
+
+def _check_output(out: Path, root: Path, protected: list[Path]) -> None:
+    target = check_overlap(out, root, protected)
     if target.exists() and not (target / MARKER).exists() and any(target.iterdir()):
         raise UnsafeOutput(f"{out} exists, is not empty, and was not built by this tool")
 

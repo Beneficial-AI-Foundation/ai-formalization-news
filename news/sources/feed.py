@@ -2,13 +2,18 @@
 
 from __future__ import annotations
 
+import calendar
 import io
 import re
+import threading
+import time
+from contextlib import contextmanager
 from datetime import datetime
-from typing import Any
+from typing import Any, Iterator
 from urllib.parse import urlparse
 
 import feedparser
+from feedparser.datetimes import iso8601 as _feedparser_iso8601
 
 from news.config import Source
 from news.net import FetchError
@@ -71,12 +76,54 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
     return SourceResult(items=items, http_status=resp.status, warnings=entry_warnings(problems))
 
 
-def parse_feed(content: bytes) -> Any:
+class _FrozenTime:
+    """The `time` module, except that `gmtime()` without an argument gives the moment `at`."""
+
+    def __init__(self, at: float):
+        self.at = at
+
+    def gmtime(self, secs: float | None = None) -> time.struct_time:
+        return time.gmtime(self.at if secs is None else secs)
+
+    def __getattr__(self, name: str) -> Any:
+        return getattr(time, name)
+
+
+# Every feedparser call of ours holds this lock, so no two parses overlap while one of them has
+# feedparser's clock fixed: the fix is a module global of feedparser's, which a second parse
+# would otherwise save and put back in the wrong order (D55).
+_PARSE_LOCK = threading.RLock()
+
+
+@contextmanager
+def dates_at(now: datetime) -> Iterator[None]:
+    """While inside, feedparser fills the parts a date leaves out from `now` (the run's start)
+    instead of the clock: the year of a date without one (`--11-05`), the century of a two-digit
+    year, and the month and day where those are missing too. Its ISO 8601 reader reads them from
+    `time.gmtime()`, so the same reply could give another date on another day, and a replay
+    another result (D55). Holds `_PARSE_LOCK` throughout."""
+    with _PARSE_LOCK:
+        real = _feedparser_iso8601.time
+        _feedparser_iso8601.time = _FrozenTime(calendar.timegm(now.utctimetuple()))
+        try:
+            yield
+        finally:
+            _feedparser_iso8601.time = real
+
+
+def parse_feed(content: bytes, now: datetime | None = None) -> Any:
     """Parse bytes with feedparser; raise FetchError if nothing usable came back. The body goes
     in as a byte stream: given bytes or text, feedparser first tries them as the name of a file
     to open (or an address to fetch), so a reply that happens to name one would be read from it.
-    The error is in our own words; feedparser's exception is left out."""
-    d = feedparser.parse(io.BytesIO(content))
+    The error is in our own words; feedparser's exception is left out. The parts a date leaves
+    out are taken from `now` (`dates_at`); every source passes the run's start, and only a direct
+    call without it reads the clock."""
+    with _PARSE_LOCK:
+        if now is None:
+            d = feedparser.parse(io.BytesIO(content))
+        else:
+            with dates_at(now):
+                d = feedparser.parse(io.BytesIO(content))
     if d.bozo and not d.entries:
         raise FetchError("not a valid feed")
     if not d.entries and not d.get("feed", {}).get("title"):
@@ -131,7 +178,7 @@ def mastodon_author(link: str) -> str | None:
 def parse(source: Source, content: bytes, now: datetime, problems: list[str] | None = None) -> list[dict[str, Any]]:
     """The feed's items. An entry whose link Python's URL parser refuses is skipped, with a line
     in `problems` when that is given; the rest of the feed still counts."""
-    d = parse_feed(content)
+    d = parse_feed(content, now)
     wanted_categories = {c.lower() for c in source.param("categories", []) or []}
     excluded_starts = source.param("exclude_title_starts", [])
     items = []

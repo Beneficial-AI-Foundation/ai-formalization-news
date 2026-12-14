@@ -4,12 +4,15 @@
     python -m news.run --data-dir DIR     # what the workflow runs, on the data branch checkout
     python -m news.run --no-claude        # keyword filter only
     python -m news.run --ignore-schedule  # fetch every enabled source now
+    python -m news.run --record DIR       # also write a recording of the run to DIR, a new folder
+    python -m news.run --replay DIR       # run DIR's recording again, offline, and compare the files
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import sys
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Callable
@@ -84,15 +87,40 @@ def run(
     synonyms: list[list[str]] | None = None,
     fetcher: Any | None = None,
     log: Callable[[str], None] = print,
+    synonyms_path: Path | None = None,
 ) -> dict[str, Any]:
-    start = util.clock()
+    """One run. One run per process: a second, started in another thread while one (or a
+    recording or replay) is in progress, is refused before it starts (D55). `synonyms_path` reads
+    the synonyms from that file instead of config/search_synonyms.yaml, still after the start."""
+    with util.exclusive_run("run"):
+        return _run(cfg, data_dir=data_dir, http=http, now=now, use_claude=use_claude, claude_client=claude_client,
+                    ignore_schedule=ignore_schedule, synonyms=synonyms, fetcher=fetcher, log=log,
+                    synonyms_path=synonyms_path)
+
+
+def _run(
+    cfg: Config,
+    *,
+    data_dir: Path,
+    http: HttpClient | None,
+    now: datetime | None,
+    use_claude: bool | None,
+    claude_client: Any | None,
+    ignore_schedule: bool,
+    synonyms: list[list[str]] | None,
+    fetcher: Any | None,
+    log: Callable[[str], None],
+    synonyms_path: Path | None,
+) -> dict[str, Any]:
+    start = util.checkpoint("run.start")  # elapsed time in a recording counts from here (D55)
     fetch_end = Deadline(start + FETCH_SECONDS)
     claude_end = Deadline(start + RUN_SECONDS - PUBLISH_RESERVE_SECONDS)
     now = now or utcnow()
     cache_path = data_dir / "http_cache.json"
     cache = load_json(cache_path, {"version": 1, "validators": {}, "sources": {}})
     http = http or HttpClient(cache.setdefault("validators", {}))
-    synonyms = load_synonyms() if synonyms is None else synonyms
+    if synonyms is None:
+        synonyms = load_synonyms(synonyms_path) if synonyms_path is not None else load_synonyms()
     use_claude = claude.enabled() if use_claude is None else use_claude
     # The archive first: a month file broken by a hand edit stops the run before any source is
     # fetched or Claude is asked, and before anything could be written.
@@ -409,12 +437,43 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--no-claude", action="store_true", help="skip the Claude step even when a key exists")
     ap.add_argument("--ignore-schedule", action="store_true", help="fetch every enabled source, due or not")
     ap.add_argument("--config", default=None)
-    ap.add_argument("--data-dir", default=str(DATA_DIR), help="where the data files live (default: data/)")
+    ap.add_argument("--data-dir", default=None, help="where the data files live (default: data/)")
+    ap.add_argument("--record", metavar="DIR", default=None,
+                    help="also write a recording of the run (its inputs, requests, replies and time decisions) "
+                         "to DIR, a new folder outside the data and the site")
+    ap.add_argument("--replay", metavar="DIR", default=None,
+                    help="run the recording in DIR again into a new folder DIR/replay (or replay-2, ...), with "
+                         "Python's sockets and name lookups blocked in this process, and compare the files it "
+                         "writes with the recorded ones; takes its flags and data from the recording, and shows "
+                         "only counts of the run's own output")
+    ap.add_argument("--diagnostics", action="store_true",
+                    help="with --replay: also show the replayed run's log and tracebacks, which can quote "
+                         "server text from the recorded replies")
     args = ap.parse_args(argv)
+    if args.diagnostics and args.replay is None:
+        ap.error("--diagnostics goes with --replay")
+    if args.replay is not None:
+        others = args.record is not None or args.no_claude or args.ignore_schedule or args.config
+        if others or args.data_dir is not None:
+            ap.error("--replay takes its flags, config and data from the recording; give it alone")
+        from news import record
+
+        return record.replay_command(Path(args.replay), diagnostics=args.diagnostics)
+    data_dir = Path(args.data_dir) if args.data_dir is not None else DATA_DIR
+    if args.record is not None:
+        from news import record
+
+        try:  # the recording reads the config from its own copy, so the run and the bundle agree
+            record.record_run(Path(args.record), data_dir=data_dir, config_path=args.config or None,
+                              no_claude=args.no_claude, ignore_schedule=args.ignore_schedule)
+        except (record.BundleError, record.RecordingFailed) as e:
+            print(f"[record] {writable(str(e))}", file=sys.stderr)
+            return 2
+        return 0
     cfg = load_config(args.config) if args.config else load_config()
     run(
         cfg,
-        data_dir=Path(args.data_dir),
+        data_dir=data_dir,
         use_claude=False if args.no_claude else None,
         ignore_schedule=args.ignore_schedule,
     )

@@ -204,6 +204,10 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
   on to the age filter, so a row older than `max_age_days` with a bad link is still reported.
 - A reply the parser cannot read, or a row it cannot read (such as a `null` in the Hugging Face or
   releases list), loses that source for the run. A source that fails does not stop the others.
+- Dates in feeds are read as `feedparser` reads them. Its ISO 8601 reader fills some parts a date
+  leaves out (such as the year of `--11-05`, or the century of a two-digit year) from the clock;
+  they come from the run's start (`now`) instead, so the same reply gives the same date on any day
+  (D55).
 - Where a bad link is reported depends on whether the parser reads the link with Python's URL
   parser before `prepare_items` does. Both backends must report the same warnings, in the same
   order:
@@ -414,10 +418,11 @@ The words below appear in `meta.json` (a source's `error` and `warning`, the `er
   and so is an empty synonyms file, while a missing one means no synonyms; `needs_claude: true`
   cannot go with `filter: keywords`; a Zulip source's `min_messages` and `min_people` must each be
   at most its `messages`; and source ids must differ.
-- A source's `url` must pass `check_link`: no white space; `http://` or `https://`; a host that is
-  an IPv6 address in brackets, or else dot-separated, non-empty labels of ASCII letters, digits and
-  hyphens (an international name is written in punycode, `xn--`); and a port, if one is named, a
-  number up to 65535.
+- A source's `url` must pass `check_link`: no white space; `http://` or `https://`; no user name or
+  password before the host (D55); a host that is an IPv6 address in brackets, or else
+  dot-separated, non-empty labels of ASCII letters, digits and hyphens (an international name is
+  written in punycode, `xn--`); and a port, if one is named, a number up to 65535. The `site`
+  section's `url`, when given, must not hold a user name or password either (D55).
 - Zulip sources in the config: the config admits a Zulip source only on
   `https://<name>.zulipchat.com`, with one label before `.zulipchat.com`, port 443 or none, and no
   user part, path (other than `/`), query or fragment, written in printable ASCII without spaces,
@@ -492,6 +497,167 @@ they fell; time read by dependencies (such as `feedparser`'s year for a date wri
 frozen at the recorded start; and a retry's sleep counts once. A bundle restored in a clean folder
 and replayed through Python must reproduce the run's files exactly, with nothing missing and nothing
 extra.
+
+The bundle (D55) is a folder, which `python -m news.run --record DIR` writes beside a normal run and
+`python -m news.run --replay DIR` replays:
+
+- `bundle.json`: `format` (1); `run_finished`; `start`, the run's `now` (the wall clock in ISO 8601
+  UTC to the second, read just before the run starts, and the value the run itself uses);
+  `start_wall`, the wall clock in seconds since the epoch, read together with `run.start`'s
+  monotonic reading; `flags` (`no_claude`, `ignore_schedule`, `config`, the path given or null);
+  `claude` (`enabled`, the `routes` that had a key, and the `model`); `zulip_credentials` (both
+  set); `github_auth` (`token` or `none`); `credentials`, each of `ANTHROPIC_API_KEY`,
+  `ANTHROPIC_AUTH_TOKEN`, `OPENROUTER_API_KEY`, `ZULIP_EMAIL`, `ZULIP_API_KEY` and `GITHUB_TOKEN`
+  as `absent`, `empty`, `blank` (only white space) or `set`; `settings`, `ANTHROPIC_BASE_URL`
+  (trimmed) and `CLAUDE_MODEL` as they were, or null; `code_revision` and `code_changed`
+  (uncommitted changes to tracked files); `data_revision`, when the data folder is a git checkout
+  of its own; `versions` of Python and the libraries; and `before`: `absent`, the managed files
+  (and the synonyms file) that did not exist; `files`, each managed file that did, with its `size`
+  and `sha256`; and `inputs`, the same for `config/sources.yaml`, `config/search_synonyms.yaml`
+  (when there was one) and `schema/news.schema.json`. `absent` and `files` together name each
+  fixed managed file exactly once.
+- `before/data/`: the bytes of every file the run manages that existed (`archive/*.json`,
+  `seen.json`, `http_cache.json`, `news.json`, `hidden.json`, `search.json`, `meta.json`,
+  `feed.xml`); `before/config/sources.yaml` and `before/config/search_synonyms.yaml`, and
+  `before/schema/news.schema.json`, the copies the run itself read. Nothing else, and no links.
+- `events.jsonl`: the events, one JSON object per line, in the order they happened; only `\n` ends
+  a line, and the file ends with one.
+- `bodies/<sha256>`: each body once, as exact bytes, named by its sha256 in lower-case hex.
+- `produced.json`: `{"format": 1, "files": {...}}`, each managed file after the run by path, with
+  its `size` and `sha256`, or null when absent. The bytes of `meta.json` are kept in `bodies/` too.
+- `complete.json`: `{"format": 1, "files": {...}}`, the sha256 of `bundle.json`, `events.jsonl`
+  and `produced.json`. A bundle without it did not finish and is not replayed.
+
+Writing a bundle: the folder must not exist, and must not be, contain or lie inside the code
+checkout (which holds `data/`, `data-branch/`, `site/` and `_site/`) or the data folder. A second
+run, recording or replay in the same process is refused before anything changes (one run per
+process). `ANTHROPIC_BASE_URL` is trimmed and parsed once, and one with a user name, password,
+query or fragment is refused, as is a config whose `site.url` has a user part. The folder is
+reserved at once (an exclusive `mkdir`, mode 0700). Everything is written into a private staging
+folder beside it, which is searched for credentials, gets `complete.json` last, and is renamed into
+place in one step; a failure or a find removes only what that recording made. The search reads
+each file as it is and once percent-decoded, for every credential value in the environment, of any
+length, as it is, URL-encoded and JSON-escaped; the Zulip pair as Basic authentication writes it;
+and every cookie value of at least 8 characters that any reply set, each redirect hop included
+(shorter cookie values, such as `no`, would match ordinary text). A request carrying
+authentication the code did not supply (from `~/.netrc`) stops the recording before it is sent. A
+failure of the recorder itself (a body that cannot be written) stops the run at once and keeps no
+bundle. The run reads its config, synonyms (after `run.start`, as an unrecorded run does) and schema
+(for every validator) from the copies in the staging folder. The data folder is the run's own:
+nothing else may write it until the run ends (the single-writer rule, which the hourly job's
+concurrency group keeps); if something does, the bundle no longer matches what the run read, and
+its replay reports the difference. The recorder's own time (describing requests, hashing, writing)
+is left out of the run's monotonic and wall clocks, so a recorded run decides as an unrecorded one
+would.
+
+Checkpoints. Each time decision reads the clock once, under a name and with attributes that tell it
+apart from the others of its name. A replay gives back the recorded elapsed time, and stops if the
+name, the attributes or the order differ.
+
+- `run.start` (no attributes): the origin of elapsed time, t = 0.
+- `fetch.source` (`source`, its id): the fetch loop letting a source start; only for a source that
+  is due (or every enabled source with `--ignore-schedule`).
+- `http.wait` (`url`, `wait` in seconds): before the wait for a source's second and third attempt.
+- `http.attempt` (`url`): each source attempt's start, after any wait, which sets its limit.
+- `arxiv.second_page` (`source`): whether arXiv's pause and second page fit; only when the first
+  page is full and recent.
+- `hackernews.keyword` (`source`, `phrase`): before each keyword search of a Hacker News source that
+  searches by keyword (not one with `match: any`).
+- `judge.chunk` (`items`, the number of items in the chunk): before each judge chunk: the first;
+  each smaller chunk or single item a refused or cut-off reply is retried in; and the same chunk
+  again after a switch to OpenRouter.
+- `claude.attempt` (`step`, `judge` or `match`): before each Claude attempt, the first and the
+  retry, which sets its timeout.
+- `claude.wait` (`step`, `wait`): before a Claude retry's wait; only when the failed attempt is
+  retried and its wait is at most 60 s (a longer one ends the call without this check).
+- `claude.fallback` (`step`): whether the switch to OpenRouter can still start a request; only when
+  a request on Anthropic failed, OpenRouter's key is set, and the step has not switched yet.
+- `match.check` (no attributes): before the same-story request is built, before it is sent, and
+  again before it is sent through OpenRouter after a switch.
+
+A checkpoint's `url` is the address the source asked for, before the parameters the code adds,
+without a user name or password; it is compared by the address rule below. Clock readings that only
+measure (`duration_seconds`, Claude's `seconds`) are not checkpoints; in a replay they read the time
+of the last event. Readings inside a source attempt (its headers, body and end against its limit)
+belong to the attempt: their outcome is recorded with it, and a replay serves that outcome. While a
+run is recorded, its own clock reads elapsed time too (less the recorder's own time), so a replay,
+given the same numbers, makes the same decisions to the last bit.
+
+Events. Each has `event`, its kind. The times `t`, `t0` and `t1` are elapsed seconds since
+`run.start`, written so that they read back exactly, with `t0` at most `t1`. A number in an
+attribute that is not finite is written as the string `NaN`, `Infinity` or `-Infinity`.
+
+- `check`: `name`, `attrs`, `t`.
+- `http`, a source attempt (redirect hops are not events): `request`, described from the very
+  object `requests` sends (its first hop), with `prepared` (false when the request could not be
+  prepared and the attempt failed before sending; it is then described from what the client was
+  given, and never has a reply); `method`; `url`, the address as sent, its query included, without
+  a user name or password; `headers`, those sent of `accept`, `content-type`, `if-modified-since`,
+  `if-none-match`, `user-agent` and `x-github-api-version`, names in lower case; `auth`, the kinds
+  of authentication, sorted (`basic`, `bearer`, `api_key` for an X-Api-Key header, `other`);
+  `cookie`, whether a cookie went with it; and `timeout`, the attempt's limit in seconds. Then
+  `outcome`: either `reply`, with `status` (100 to 999), `url` (the final address), `headers` (all
+  of them, names in lower case, repeated headers joined with `, `, a Set-Cookie value replaced by
+  `<removed>`) and `body` (always given: the sha256 of the body as the code read it, decoded; null
+  exactly for a status of 400 or more, whose body the code does not read and which fails the
+  attempt as `HTTP {status} from {url}`); or `failure`, with `kind` (`connect`, `timeout`, `broken`,
+  `redirects`, `address`, `out_of_time`, or `unexpected` for a fault in the attempt itself) and
+  `status` (null). Then `cookies`, only when the attempt changed the session's cookies: all of them
+  after it, each with `name`, `domain`, `path`, `secure` and `expires` (seconds since the epoch, or
+  null), never a value; `cookie_clock`, for a prepared request, the second the cookie jar judged
+  expiry by when the request was prepared; then `t0`, the `http.attempt` time, and `t1`.
+- `claude`, one Claude attempt: the SDK's HTTP client's `send`, which follows redirects inside it
+  (redirect hops are not events). `request`, as the SDK built it, with `method`, `url`, `headers`
+  (those sent of `accept`, `anthropic-beta`, `anthropic-version` and `content-type`), `auth`,
+  `cookie`, `timeout` (the read timeout) and `body` (the sha256 of the JSON sent). Then `outcome`:
+  `reply`, with `status`, `url` (the final address), `headers` (as for a source) and `body`
+  (decoded); or `failure`, with `kind`: `timeout`, `connect`, `redirects` (too many), or `protocol`
+  for any other failure. Then `cookies` (as for a source, for that client's jar), `cookie_clock`,
+  `t0` and `t1`.
+- `wait`: `seconds`, and `t`, when it began. A replay does not wait; its time then reads `t` plus
+  `seconds`.
+- `value`: `which` (`wall_clock`, less the recorder's own time, or `jitter`) and `value`.
+
+Matching. A request matches the recorded one when both were prepared, or neither; the method, the
+address before `?`, the fragment, the headers kept, the kinds of authentication and the cookie flag
+are equal; the query parameters are equal as decoded name-value pairs in any order (a `+` reads as
+a space; an octet that is not UTF-8 stays apart from every other); the timeout is the same number
+(20 and 20.0 are equal); and, for Claude, the bodies are equal as JSON with exact numbers (key order
+and spacing ignored; an integer and a decimal differ; two decimals are equal when their exact values
+are), or else byte for byte: a body that is not standard JSON, repeats a key, or holds a number past
+what the comparer can hold (an integer of more than 4,300 digits, or an exponent `Decimal` cannot
+represent). A checkpoint's attributes match by the same address rule for `url`, as numbers for
+numbers, and exactly for texts.
+
+Replaying a bundle: refused at once when another run, recording or replay is in progress in the
+process. The whole bundle is checked first, before anything changes, reading each file once without
+following a link and keeping the bytes it checked (`complete.json` and the files it seals; the shape
+of every file and event, by the same outcome rule the writer follows; the recorded `meta.json`, as
+the run writes it; every body referenced: 64 hex digits, a regular file with that size and sha256;
+`before/`: exactly the declared files and inputs, with their size and sha256), and its schema must
+be the code's. A bundle that fails, or one that cannot be read or in which no replay folder can be
+made, exits with 2, naming the file and the event's line. The replay then restores the checked bytes
+into a fresh folder (`DIR/replay`, or `replay-2`, ... ; an existing one is never reused or removed),
+and runs there with the recorded flags and start, the checked config, synonyms and schema; each
+credential unset, empty, blank (`" "`) or a dummy value as it was recorded; `NETRC` naming no file,
+so no credentials come from `~/.netrc`; and the cookies recorded for each jar, with dummy values,
+less those expired at the second each recorded request's jar judged expiry by (`cookie_clock`). It
+serves the recorded reply only to a request that was prepared, or raises the recorded failure
+(rebuilt with the code's own wording), and stops at the first mismatch, at a call past the end of
+the recording, or at the end of the run with events left (exit 1), showing the event's number, what
+was expected and what came, by endpoint, parameter names, JSON paths, kinds, lengths, sha256 and the
+first differing offset, never a value from a query, a header or a body, nor a checkpoint's free
+text. The replay command counts the replayed run's own log lines and error output (which can quote
+a server's words) without showing them, and shows only the type of an error that stops the replayed
+run (exit 1), unless `--diagnostics` is given. The CLI's guard, in the
+replaying process, stops socket `connect`, `connect_ex`, `sendto` and `sendmsg`,
+`create_connection`, and the name lookups `getaddrinfo`, `gethostbyname`, `gethostbyname_ex` and
+`gethostbyaddr`; it does not reach other processes or code that bypasses Python's socket module, for
+which a replay runs where the operating system denies the network (the live gate uses `docker run
+--network none`). Last, the files written are compared with `produced.json`: each by size and
+sha256, except `meta.json`, which must be strict JSON (no repeated key) written as the run writes
+it, with `duration_seconds` and `claude.seconds` numbers in both or absent from both, and equal byte
+for byte once the recorded elapsed values are put in; a file missing or extra counts.
 
 On every pull request:
 

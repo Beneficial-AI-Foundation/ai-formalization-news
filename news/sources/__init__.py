@@ -21,11 +21,12 @@ class FetchContext:
     conditional: bool = True  # send If-None-Match and If-Modified-Since
     deadline: Deadline | None = None  # the end of the fetch stage; `http` keeps to it too
 
-    def out_of_time(self, wait: float = 0.0) -> bool:
+    def out_of_time(self, wait: float = 0.0, *, check: str, attrs: dict[str, Any] | None = None) -> bool:
         """Whether a request started after waiting `wait` seconds would have too little time
         before the end of the fetch stage (the client would refuse it). A source that can do
-        without the request (more Hacker News keywords, arXiv's second page) skips it."""
-        return self.deadline is not None and not self.deadline.allows(wait)
+        without the request (more Hacker News keywords, arXiv's second page) skips it. `check`
+        and `attrs` name the time decision (`util.checkpoint`)."""
+        return self.deadline is not None and not self.deadline.allows(wait, check=check, attrs=attrs)
 
 
 @dataclass

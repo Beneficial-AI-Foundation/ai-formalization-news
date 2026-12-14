@@ -62,10 +62,11 @@ def _fails(http, **kw) -> FetchError:
 # ---------- the clock ----------
 
 def test_deadline_counts_on_the_replaceable_clock(clock):
-    d = Deadline.after(10)
-    assert d.at == clock.now + 10 and d.left() == 10 and not d.passed() and d.allows(9) and not d.allows(9.5)
+    d, c = Deadline.after(10), {"check": "test"}  # every reading names its time decision (D55)
+    assert d.at == clock.now + 10 and d.left(**c) == 10 and not d.passed(**c) and d.allows(9, **c)
+    assert not d.allows(9.5, **c)
     clock.advance(10)
-    assert d.left() == 0 and d.passed() and not d.allows()
+    assert d.left(**c) == 0 and d.passed(**c) and not d.allows(**c)
 
 
 # ---------- source retries (choice 3a) ----------

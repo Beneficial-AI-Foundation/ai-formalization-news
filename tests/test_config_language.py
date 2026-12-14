@@ -524,12 +524,32 @@ def test_a_host_outside_the_portable_rule_is_refused(tmp_path, url):
 
 
 @pytest.mark.parametrize("url", ["https://e.org/feed", "http://e.org:8080/a?b=c#d", "https://[::1]/feed",
-                                 "HTTPS://E.org/feed", "https://user:pw@e.org/feed", "https://xn--80ak6aa92e.com/feed",
+                                 "HTTPS://E.org/feed", "https://xn--80ak6aa92e.com/feed",
                                  "https://192.0.2.7/feed", "https://my-site.example.org/feed"])
 def test_a_link_the_http_client_can_request_is_accepted(tmp_path, url):
     check_link(url)
     _load(tmp_path, _json({"sources": [_source(url=url)]}))
     requests.Request("GET", url).prepare()
+
+
+@pytest.mark.parametrize("url", ["https://user:pw@e.org/feed", "https://user@e.org/feed", "https://:pw@e.org/feed",
+                                 "http://u@192.0.2.7:8080/feed"])
+def test_a_link_with_a_user_part_is_refused(tmp_path, url):
+    """A user name or password before the host would be copied into the config a recording keeps
+    and sent as Basic authentication (D55): refused, without showing the link."""
+    e = _refused(tmp_path, _json({"sources": [_source(url=url)]}),
+                 r"source s: url must not hold a user name or password \(user@\)$")
+    assert url not in str(e) and _netloc(url) not in str(e) and "pw" not in str(e)
+
+
+@pytest.mark.parametrize("url", ["https://user:pw@news.example.org/", " https://pw@news.example.org/"])
+def test_a_site_url_with_a_user_part_is_refused(tmp_path, url):
+    """The site's address is published in feed.xml and copied into recordings: a user part is
+    refused, without showing it (D55). Left out, it is still empty."""
+    e = _refused(tmp_path, _json({"site": {"url": url}, "sources": [_source()]}),
+                 r"site: url must not hold a user name or password \(user@\)$")
+    assert "pw" not in str(e) and "news.example.org" not in str(e)
+    assert _load(tmp_path, _json({"sources": [_source()]})).site.get("url", "") == ""
 
 
 SECRET = "https://MARKERUSER:MARKERPASS@example.org/feed?token=MARKERQUERY"
@@ -833,7 +853,7 @@ def test_dataclass_defaults_agree_with_the_table():
 ABSENT = {"id", "name", "kind", "type", "url", "repo", "repository", "note", "platform", "stale_after_days", "author",
           "timeout", "label", "language", "watch_start", "match", "channels", "lookback_hours"}
 TYPE_OF = {"bool": bool, "whole": int, "list": list, "title_starts": list, "text": str, "date": str, "link": str,
-           "zulip_site": str}
+           "zulip_site": str, "site_url": str}
 
 
 @pytest.mark.parametrize("s", SETTINGS, ids=lambda s: f"{s.kinds[0]}.{s.key}")

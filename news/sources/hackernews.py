@@ -32,7 +32,7 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
     errors = []
     skipped = 0
     for kw in ctx.keywords:
-        if ctx.out_of_time():
+        if ctx.out_of_time(check="hackernews.keyword", attrs={"source": source.id, "phrase": kw.phrase}):
             skipped += 1
             continue
         params = {

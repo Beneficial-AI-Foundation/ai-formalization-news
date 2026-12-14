@@ -219,7 +219,7 @@ def fetch_sources(
             log(f"[skip] {src.id}: not due (every {src.every}, last {st.get('last_fetch')})")
             note_last_post(src, st, rep, [], now)
             continue
-        if deadline is not None and not deadline.allows():
+        if deadline is not None and not deadline.allows(check="fetch.source", attrs={"source": src.id}):
             rep.warning = "time budget used up; fetched on the next run"
             log(f"[skip] {src.id}: {rep.warning}")
             note_last_post(src, st, rep, [], now)
