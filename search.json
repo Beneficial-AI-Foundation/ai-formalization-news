@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/649903025",
+   "lean",
+   "Lean Zulip announcements",
+   "LeanCAD: BRep kernel in lean",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanCAD.3A.20BRep.20kernel.20in.20lean/near/649903025",
+   "2026-12-14T09:39:06Z",
+   "A founder describes an experimental B-rep CAD kernel written in Lean, aimed at more compact code and better validation of output correctness.",
+   "Rouan van der Ende",
+   "lean-zulip",
+   ""
+  ],
+  [
    "arxiv:2612.18742",
    "paper",
    "arXiv cs.AI",

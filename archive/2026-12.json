@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/649903025",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "LeanCAD: BRep kernel in lean",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanCAD.3A.20BRep.20kernel.20in.20lean/near/649903025",
+   "authors": [
+    "Rouan van der Ende"
+   ],
+   "published": "2026-12-14T09:39:06Z",
+   "fetched": "2026-12-14T10:25:02Z",
+   "source_text": "Hi, I'm the founder of https://cadrs.net/ which is 100% rust, but as part of this project I've been pushing my brep kernel to the limits against some very challenging problems and been growing more sceptical of its robustness and the growing size of the codebase. So as an experiment I started with a lean kernel to see what it can do and possibly provide a more condensed codebase that provides a better way of validating output for correctness. It is still rapidly evolving but it is already impressive for me atleast that it can successfully complete so many of the brep-bench challenges with so…",
+   "summary": "A founder describes an experimental B-rep CAD kernel written in Lean, aimed at more compact code and better validation of output correctness.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.18742",
    "type": "paper",
    "source": "arXiv cs.AI",
@@ -191,7 +209,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 344,
+    "hn_points": 346,
     "hn_comments": 254
    },
    "same_as": null
@@ -232,7 +250,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 478,
-    "hn_comments": 291
+    "hn_comments": 294
    },
    "same_as": "u:09be1a31884633e7"
   },
@@ -253,8 +271,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 593,
-    "hn_comments": 188
+    "hn_points": 611,
+    "hn_comments": 196
    },
    "same_as": null
   },
@@ -316,7 +334,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 624,
-    "hn_comments": 584
+    "hn_comments": 585
    },
    "same_as": null
   },

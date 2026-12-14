@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-14T06:47:03Z",
+ "updated": "2026-12-14T10:25:02Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/649903025",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "LeanCAD: BRep kernel in lean",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanCAD.3A.20BRep.20kernel.20in.20lean/near/649903025",
+   "authors": [
+    "Rouan van der Ende"
+   ],
+   "published": "2026-12-14T09:39:06Z",
+   "fetched": "2026-12-14T10:25:02Z",
+   "source_text": "Hi, I'm the founder of https://cadrs.net/ which is 100% rust, but as part of this project I've been pushing my brep kernel to the limits against some very challenging problems and been growing more sceptical of its robustness and the growing size of the codebase. So as an experiment I started with a lean kernel to see what it can do and possibly provide a more condensed codebase that provides a better way of validating output for correctness. It is still rapidly evolving but it is already impressive for me atleast that it can successfully complete so many of the brep-bench challenges with so…",
+   "summary": "A founder describes an experimental B-rep CAD kernel written in Lean, aimed at more compact code and better validation of output correctness.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20812.49689
+  },
   {
    "id": "arxiv:2612.18742",
    "type": "paper",
@@ -201,7 +220,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 344,
+    "hn_points": 346,
     "hn_comments": 254
    },
    "same_as": null,
@@ -245,7 +264,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 478,
-    "hn_comments": 291
+    "hn_comments": 294
    },
    "same_as": "u:09be1a31884633e7",
    "group": "u:09be1a31884633e7",
@@ -268,8 +287,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 593,
-    "hn_comments": 188
+    "hn_points": 611,
+    "hn_comments": 196
    },
    "same_as": null,
    "rank": 20815.077415
@@ -334,7 +353,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 624,
-    "hn_comments": 584
+    "hn_comments": 585
    },
    "same_as": null,
    "rank": 20816.973822
@@ -7715,25 +7734,6 @@
    "same_as": "u:379edcc2ec0682c5",
    "group": "u:8653215793e071f4",
    "rank": 20791.606462
-  },
-  {
-   "id": "u:d3573e18bce86ec3",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Validating a Lean proof. https://lean-lang.org/doc/reference/latest/ValidatingProofs #LeanProver #LeanLang #ITP",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117665605444478191",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-23T11:50:53Z",
-   "fetched": "2026-11-23T12:27:46Z",
-   "source_text": "Validating a Lean proof. https://lean-lang.org/doc/reference/latest/ValidatingProofs #LeanProver #LeanLang #ITP",
-   "summary": "Post linking to the Lean reference documentation page on validating Lean proofs.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.588406
   }
  ]
 }

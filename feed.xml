@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-14T06:47:03Z</updated>
+ <updated>2026-12-14T10:25:02Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanCAD.3A.20BRep.20kernel.20in.20lean/near/649903025</id>
+  <title>LeanCAD: BRep kernel in lean</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanCAD.3A.20BRep.20kernel.20in.20lean/near/649903025" rel="alternate" />
+  <published>2026-12-14T09:39:06Z</published>
+  <updated>2026-12-14T09:39:06Z</updated>
+  <author>
+   <name>Rouan van der Ende</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A founder describes an experimental B-rep CAD kernel written in Lean, aimed at more compact code and better validation of output correctness. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.18742</id>
   <title>Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy</title>
@@ -689,17 +701,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/dec-14-10-proof-assistant-seminar-at-ens-de-lyon-amphi-l/3309</id>
-  <title>Dec 14, 10:30: Proof Assistant Seminar at ENS de Lyon (Amphi L)</title>
-  <link href="https://discourse.rocq-prover.org/t/dec-14-10-proof-assistant-seminar-at-ens-de-lyon-amphi-l/3309" rel="alternate" />
-  <published>2026-12-10T10:20:45Z</published>
-  <updated>2026-12-10T10:20:45Z</updated>
-  <author>
-   <name>CohenCyril</name>
-  </author>
-  <category term="event" />
-  <summary type="text">Dec 14 hybrid seminar at ENS de Lyon on proof assistants, with a talk on functional correctness of an optimized modular inversion algorithm. (Rocq Discourse)</summary>
  </entry>
 </feed>
