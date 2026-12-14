@@ -14,6 +14,78 @@
  ],
  "rows": [
   [
+   "u:fb65d8650da287a4",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/StableAdams: Lean formalization of the p-local stable Adams conjecture (Kitchloo, Theorem 5.12)",
+   "https://github.com/AxiomMath/StableAdams",
+   "2026-12-14T22:23:25Z",
+   "A GitHub repository with a Lean formalization of the p-local stable Adams conjecture, following Kitchloo's Theorem 5.12.",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "u:e5a3fc725a4fd837",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C",
+   "https://github.com/facebookresearch/code-proof",
+   "2026-12-14T22:23:25Z",
+   "A GitHub repository for an agentic skill that finds bugs in real code using Lean 4 and proves their absence in C.",
+   "facebookresearch",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "u:e3098b26515f8fff",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "facebookresearch/lean-compcert: A Lean 4 port of CompCert 3.17",
+   "https://github.com/facebookresearch/lean-compcert",
+   "2026-12-14T22:23:25Z",
+   "A GitHub repository containing a Lean 4 port of the CompCert 3.17 verified C compiler.",
+   "facebookresearch",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "u:d4b69dd6c4776948",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "facebookresearch/proofcert: ProofCert proves in Lean 4 that a C program has no undefined behaviour and meets its functional specification",
+   "https://github.com/facebookresearch/proofcert",
+   "2026-12-14T22:23:25Z",
+   "A GitHub repository in which Lean 4 proofs show that a C program has no undefined behaviour and meets its functional specification.",
+   "facebookresearch",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "u:6c7c849ff5beb9d1",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "facebookresearch/leanified-hoare-logic: LHL is a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, an evaluation protocol for LLM provers and benchmarks",
+   "https://github.com/facebookresearch/leanified-hoare-logic",
+   "2026-12-14T22:23:25Z",
+   "A GitHub repository with a small imperative language, its formal semantics and verification-condition generator in Lean 4, plus an evaluation protocol for LLM…",
+   "facebookresearch",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "u:5406f162ccd2523d",
+   "lean",
+   "Lean 4 releases",
+   "Lean 4 v4.37.0",
+   "https://github.com/leanprover/lean4/releases/tag/v4.37.0",
+   "2026-12-14T21:29:22Z",
+   "Release announcement for Lean 4 version 4.37.0; the text is empty, so only the title is known.",
+   "github-actions[bot]",
+   "lean4-releases",
+   ""
+  ],
+  [
    "u:d1f8de2d41e6558f",
    "news",
    "Hacker News",

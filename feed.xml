@@ -3,12 +3,84 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-14T21:22:20Z</updated>
+ <updated>2026-12-14T22:23:25Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/StableAdams</id>
+  <title>AxiomMath/StableAdams: Lean formalization of the p-local stable Adams conjecture (Kitchloo, Theorem 5.12)</title>
+  <link href="https://github.com/AxiomMath/StableAdams" rel="alternate" />
+  <published>2026-12-14T22:23:25Z</published>
+  <updated>2026-12-14T22:23:25Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A GitHub repository with a Lean formalization of the p-local stable Adams conjecture, following Kitchloo's Theorem 5.12. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/facebookresearch/code-proof</id>
+  <title>facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C</title>
+  <link href="https://github.com/facebookresearch/code-proof" rel="alternate" />
+  <published>2026-12-14T22:23:25Z</published>
+  <updated>2026-12-14T22:23:25Z</updated>
+  <author>
+   <name>facebookresearch</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A GitHub repository for an agentic skill that finds bugs in real code using Lean 4 and proves their absence in C. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/facebookresearch/lean-compcert</id>
+  <title>facebookresearch/lean-compcert: A Lean 4 port of CompCert 3.17</title>
+  <link href="https://github.com/facebookresearch/lean-compcert" rel="alternate" />
+  <published>2026-12-14T22:23:25Z</published>
+  <updated>2026-12-14T22:23:25Z</updated>
+  <author>
+   <name>facebookresearch</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A GitHub repository containing a Lean 4 port of the CompCert 3.17 verified C compiler. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/facebookresearch/proofcert</id>
+  <title>facebookresearch/proofcert: ProofCert proves in Lean 4 that a C program has no undefined behaviour and meets its functional specification</title>
+  <link href="https://github.com/facebookresearch/proofcert" rel="alternate" />
+  <published>2026-12-14T22:23:25Z</published>
+  <updated>2026-12-14T22:23:25Z</updated>
+  <author>
+   <name>facebookresearch</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A GitHub repository in which Lean 4 proofs show that a C program has no undefined behaviour and meets its functional specification. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/facebookresearch/leanified-hoare-logic</id>
+  <title>facebookresearch/leanified-hoare-logic: LHL is a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, an evaluation protocol for LLM provers and benchmarks</title>
+  <link href="https://github.com/facebookresearch/leanified-hoare-logic" rel="alternate" />
+  <published>2026-12-14T22:23:25Z</published>
+  <updated>2026-12-14T22:23:25Z</updated>
+  <author>
+   <name>facebookresearch</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A GitHub repository with a small imperative language, its formal semantics and verification-condition generator in Lean 4, plus an evaluation protocol for LLM… (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/leanprover/lean4/releases/tag/v4.37.0</id>
+  <title>Lean 4 v4.37.0</title>
+  <link href="https://github.com/leanprover/lean4/releases/tag/v4.37.0" rel="alternate" />
+  <published>2026-12-14T21:29:22Z</published>
+  <updated>2026-12-14T21:29:22Z</updated>
+  <author>
+   <name>github-actions[bot]</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Release announcement for Lean 4 version 4.37.0; the text is empty, so only the title is known. (Lean 4 releases)</summary>
+ </entry>
  <entry>
   <id>https://math.mit.edu/~drew/alpoge-anon-claude</id>
   <title>Anthropic releases intentionally obfuscated Lean proofs for claimed statements</title>
@@ -608,98 +680,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">QED_LEAF, a release gate for Lean 4 that checks theorem statements, fixed tool versions and approved axioms, applied to re-checking the Riemann Hypothesis… (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.17672</id>
-  <title>ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement</title>
-  <link href="https://arxiv.org/abs/2612.17672" rel="alternate" />
-  <published>2026-12-10T21:08:09Z</published>
-  <updated>2026-12-10T21:08:09Z</updated>
-  <author>
-   <name>Zihao Zhang</name>
-  </author>
-  <author>
-   <name>Zeyu Yang</name>
-  </author>
-  <author>
-   <name>Omar Chowdhury</name>
-  </author>
-  <author>
-   <name>Tianyin Xu</name>
-  </author>
-  <author>
-   <name>Shuai Mu</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">ReFlex, a refinement-based framework for verifying real-world distributed systems in Rust where code structure differs from specifications. (arXiv cs.DC)</summary>
- </entry>
- <entry>
-  <id>https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs</id>
-  <title>AI can now do your taxes with readable Lean proofs</title>
-  <link href="https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs" rel="alternate" />
-  <published>2026-12-10T19:57:01Z</published>
-  <updated>2026-12-10T19:57:01Z</updated>
-  <author>
-   <name>porridgeraisin</name>
-  </author>
-  <category term="news" />
-  <summary type="text">A blog post from Pramaana Labs says AI can prepare tax returns with readable Lean proofs, discussed on Hacker News with few comments. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.17291</id>
-  <title>Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11</title>
-  <link href="https://arxiv.org/abs/2612.17291" rel="alternate" />
-  <published>2026-12-10T18:49:39Z</published>
-  <updated>2026-12-10T18:49:39Z</updated>
-  <author>
-   <name>Le Shen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Gives a Lean 4 formalization of forbidden bands for Conway-Guy sum-distinct sets and a machine-checked classification for n = 11. (arXiv cs.DM)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/vintage-rocq-prooftext-and-cyp/3311</id>
-  <title>Vintage Rocq : prooftext and cyp</title>
-  <link href="https://discourse.rocq-prover.org/t/vintage-rocq-prooftext-and-cyp/3311" rel="alternate" />
-  <published>2026-12-10T17:19:32Z</published>
-  <updated>2026-12-10T17:19:32Z</updated>
-  <author>
-   <name>lthery</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Two older Coq projects, prooftext for generating text from proofs and Cyp for adding structure to proofs, have been ported to Rocq with live browser demos. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.17067</id>
-  <title>Consensus-Gated Lateral Prompting for Mathematical Discovery</title>
-  <link href="https://arxiv.org/abs/2612.17067" rel="alternate" />
-  <published>2026-12-10T16:43:56Z</published>
-  <updated>2026-12-10T16:43:56Z</updated>
-  <author>
-   <name>Matteo Fischetti</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Multi-agent LLM protocol for mathematical discovery with verification-disciplined auditing and a certified ledger for open conjectures. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.16993</id>
-  <title>From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM</title>
-  <link href="https://arxiv.org/abs/2612.16993" rel="alternate" />
-  <published>2026-12-10T16:03:00Z</published>
-  <updated>2026-12-10T16:03:00Z</updated>
-  <author>
-   <name>Jun Yang</name>
-  </author>
-  <author>
-   <name>Wei Zhang</name>
-  </author>
-  <author>
-   <name>Kexin Pei</name>
-  </author>
-  <author>
-   <name>Shyam Ramji</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Case study of AI-drafted proofs, human audit and composition theorem used to verify MoE inference support in nano-vLLM. (arXiv cs.AI)</summary>
  </entry>
 </feed>

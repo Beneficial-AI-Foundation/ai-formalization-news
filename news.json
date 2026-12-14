@@ -1,7 +1,121 @@
 {
  "version": 1,
- "updated": "2026-12-14T21:22:20Z",
+ "updated": "2026-12-14T22:23:25Z",
  "items": [
+  {
+   "id": "u:fb65d8650da287a4",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/StableAdams: Lean formalization of the p-local stable Adams conjecture (Kitchloo, Theorem 5.12)",
+   "url": "https://github.com/AxiomMath/StableAdams",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-14T22:23:25Z",
+   "fetched": "2026-12-14T22:23:25Z",
+   "source_text": "Lean formalization of the p-local stable Adams conjecture (Kitchloo, Theorem 5.12) (GitHub repository, created 28 Nov 2026).",
+   "summary": "A GitHub repository with a Lean formalization of the p-local stable Adams conjecture, following Kitchloo's Theorem 5.12.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.027666
+  },
+  {
+   "id": "u:e5a3fc725a4fd837",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C",
+   "url": "https://github.com/facebookresearch/code-proof",
+   "authors": [
+    "facebookresearch"
+   ],
+   "published": "2026-12-14T22:23:25Z",
+   "fetched": "2026-12-14T22:23:25Z",
+   "source_text": "Agentic skill that find bugs in real code with Lean 4, and prove their absence in C (GitHub repository, created 09 Dec 2026).",
+   "summary": "A GitHub repository for an agentic skill that finds bugs in real code using Lean 4 and proves their absence in C.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.932928
+  },
+  {
+   "id": "u:e3098b26515f8fff",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "facebookresearch/lean-compcert: A Lean 4 port of CompCert 3.17",
+   "url": "https://github.com/facebookresearch/lean-compcert",
+   "authors": [
+    "facebookresearch"
+   ],
+   "published": "2026-12-14T22:23:25Z",
+   "fetched": "2026-12-14T22:23:25Z",
+   "source_text": "A Lean 4 port of CompCert 3.17 (GitHub repository, created 09 Dec 2026).",
+   "summary": "A GitHub repository containing a Lean 4 port of the CompCert 3.17 verified C compiler.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.027666
+  },
+  {
+   "id": "u:d4b69dd6c4776948",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "facebookresearch/proofcert: ProofCert proves in Lean 4 that a C program has no undefined behaviour and meets its functional specification",
+   "url": "https://github.com/facebookresearch/proofcert",
+   "authors": [
+    "facebookresearch"
+   ],
+   "published": "2026-12-14T22:23:25Z",
+   "fetched": "2026-12-14T22:23:25Z",
+   "source_text": "ProofCert proves in Lean 4 that a C program has no undefined behaviour and meets its functional specification (GitHub repository, created 09 Dec 2026).",
+   "summary": "A GitHub repository in which Lean 4 proofs show that a C program has no undefined behaviour and meets its functional specification.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.932928
+  },
+  {
+   "id": "u:6c7c849ff5beb9d1",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "facebookresearch/leanified-hoare-logic: LHL is a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, an evaluation protocol for LLM provers and benchmarks",
+   "url": "https://github.com/facebookresearch/leanified-hoare-logic",
+   "authors": [
+    "facebookresearch"
+   ],
+   "published": "2026-12-14T22:23:25Z",
+   "fetched": "2026-12-14T22:23:25Z",
+   "source_text": "LHL is a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, an evaluation protocol for LLM provers and benchmarks (GitHub repository, created 09 Dec 2026).",
+   "summary": "A GitHub repository with a small imperative language, its formal semantics and verification-condition generator in Lean 4, plus an evaluation protocol for LLM…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.932928
+  },
+  {
+   "id": "u:5406f162ccd2523d",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.37.0",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-12-14T21:29:22Z",
+   "fetched": "2026-12-14T22:23:25Z",
+   "source_text": "",
+   "summary": "Release announcement for Lean 4 version 4.37.0; the text is empty, so only the title is known.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20812.990131
+  },
   {
    "id": "u:d1f8de2d41e6558f",
    "type": "news",
@@ -19,11 +133,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 6,
-    "hn_comments": 2
+    "hn_points": 12,
+    "hn_comments": 12
    },
    "same_as": null,
-   "rank": 20815.911666
+   "rank": 20815.949325
   },
   {
    "id": "u:db9099694a6d295a",
@@ -372,7 +486,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 350,
-    "hn_comments": 275
+    "hn_comments": 277
    },
    "same_as": null,
    "rank": 20812.874945
@@ -7630,120 +7744,6 @@
    "same_as": "u:117b43a505c0195e",
    "group": "u:3bb089a1d8c6c38f",
    "rank": 20798.931358
-  },
-  {
-   "id": "arxiv:2611.31449",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "CrossCheck II: A Compiler Plugin for Certified Cost Bounds of Real-Time C and C++ Code, and its Evaluation",
-   "url": "https://arxiv.org/abs/2611.31449",
-   "authors": [
-    "Luca Dall'Olio"
-   ],
-   "published": "2026-11-23T19:25:05Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "We describe a plugin for the Clang compiler that bounds the cost of C and C++ functions intended for real-time use, and rejects at compile time the functions that allocate, throw, call through pointers, or contain a loop or a recursion for which no bound is found. Loops are bounded by affine ranking potentials synthesized with an SMT solver through Farkas' Lemma, or by logarithmic ones, recursion by depth and size potentials, and callees are analyzed in the calling context in which they are used. For functions in a linear fragment, the plugin emits a cost certificate that a checker, compiled…",
-   "summary": "A Clang plugin that certifies cost bounds for real-time C and C++ functions, using SMT-synthesized ranking potentials and emitting checkable certificates.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.903823
-  },
-  {
-   "id": "arxiv:2611.31430",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "CrossCheck I: Cost Bounds of Imperative Programs as Constrained Optimization, with a Sound Cost Logic and a Verified Certificate Checker",
-   "url": "https://arxiv.org/abs/2611.31430",
-   "authors": [
-    "Luca Dall'Olio"
-   ],
-   "published": "2026-11-23T19:15:57Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "Static analysis of imperative programs often relies on iterative fixed-point approximations or concrete path exploration. We show that structured imperative control flow---while loops, linear recursion and branching recursion---can be mapped into constrained optimization problems over the free monoid of execution traces and the free algebra of computation trees. Ordering traces and trees by an intensional \\textit{order-by-composition} ($\\sqsubseteq$), halting is characterized as finding the minimal trace or tree that satisfies the exit condition, and we prove that this characterization…",
-   "summary": "Maps imperative program cost bounds to constrained optimization and presents a sound cost logic with a verified certificate checker.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.897481
-  },
-  {
-   "id": "arxiv:2611.31127",
-   "type": "paper",
-   "source": "arXiv eess.SY",
-   "source_id": "arxiv-api",
-   "title": "Data-Driven Identification of Uncertainty Sets with Conformance Guarantees",
-   "url": "https://arxiv.org/abs/2611.31127",
-   "authors": [
-    "Laura Lützow",
-    "Mykel J. Kochenderfer",
-    "Matthias Althoff"
-   ],
-   "published": "2026-11-23T18:00:06Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "Formal verification and controller synthesis require accurate models. Conformance relations specify the required accuracy of a model such that properties established for the model carry over to the target system. Existing methods for establishing them from measured data are typically restricted to a single relation, a specific model class, or a downstream verification algorithm. We present ConfID, a unified framework that establishes reachset, trace, and simulation conformance with respect to measured traces by identifying uncertainty sets for a given, possibly nonlinear nominal model…",
-   "summary": "ConfID, a framework for identifying uncertainty sets from measured traces that give reachset, trace and simulation conformance guarantees for formal…",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.844807
-  },
-  {
-   "id": "u:9016d6da961860c1",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "Discussion : Navier-Stokes lost in translation",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/583336-Autoformalization/topic/Discussion.20.3A.20Navier-Stokes.20lost.20in.20translation/near/642986557",
-   "authors": [
-    "Nx"
-   ],
-   "published": "2026-11-23T17:28:47Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on the Lean Zulip in #Autoformalization: 10 messages from 5 people. hi , i'm a student interested in math, ai and a lot of stuffs i recently started to have a look at Lean after the announcement of OpenAI's Navier Stokes equations and i came across this paper [arxiv#2610.08144](https://arxiv.org/abs/2610.08144) which discusses autoformalization and why the fact that a lean code compiles doesn't always mean that a proof is correct so i wanted to know more about this and ask if there are some ways of preventing this ensuring that the autoformalized code stays faithful to the original…",
-   "summary": "Student asks how autoformalized Navier-Stokes code can stay faithful to the original informal statement, citing arXiv 2610.08144.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.823059
-  },
-  {
-   "id": "u:61dcf1169479ac82",
-   "type": "news",
-   "source": "Google DeepMind blog",
-   "source_id": "deepmind-blog",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-   "authors": [],
-   "published": "2026-11-23T16:59:40Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "summary": "DeepMind blog on using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20794.708102
-  },
-  {
-   "id": "u:9f25ad42f11c6720",
-   "type": "event",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "ITP 2027: Call for Papers",
-   "url": "https://discourse.rocq-prover.org/t/itp-2027-call-for-papers/3207",
-   "authors": [
-    "traytel"
-   ],
-   "published": "2026-11-23T16:33:45Z",
-   "fetched": "2026-11-23T19:21:01Z",
-   "source_text": "itp-conference-2027.github.io ITP 2027 The eighteenth conference on Interactive Theorem Proving to be held in 2027 at the University of Strathclyde The International Conference on Interactive Theorem Proving (ITP 2027) will take place on August 3–6, 2027 in Glasgow, Scotland. ITP 2027 is part of the ITP conference series whose history goes back to 1988. The ITP conference series is concerned with all aspects of interactive theorem proving, ranging from theoretical foundations to implementation aspects and applications in program verification, security, and the formalization of mathematics…",
-   "summary": "Call for papers for ITP 2027, the eighteenth Interactive Theorem Proving conference, held August 3–6, 2027 in Glasgow.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20794.690104
   }
  ]
 }
