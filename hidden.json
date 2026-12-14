@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-14T06:47:03Z",
+ "updated": "2026-12-14T16:26:28Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/649912159",
+   "type": "news",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "lean-pool is down?",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/lean-pool.20is.20down.3F/near/649912159",
+   "authors": [
+    "Michel Hua"
+   ],
+   "published": "2026-12-14T10:10:28Z",
+   "fetched": "2026-12-14T16:26:28Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 11 messages from 6 people. Hi lean-pool has been down for several hours https://github.com/LeanPool/lean-pool Anyone noticed the same problem? I know US is still sleeping. Have they migrating the organization to somewhere else? I noticed the same problem at root URL https://github.com/LeanPool",
+   "summary": "Lean Zulip thread asking whether the lean-pool GitHub organization is down; it is a question about an outage, not a formal methods topic.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20801.423935
+  },
   {
    "id": "arxiv:2612.18321",
    "type": "paper",
