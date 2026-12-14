@@ -21,6 +21,28 @@
    "same_as": null
   },
   {
+   "id": "u:4aa8f293c312f390",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: Formal – Counterexamples and Lean 4 proofs of any code, for agents",
+   "url": "https://github.com/yamafaktory/formal",
+   "authors": [
+    "yamafaktory"
+   ],
+   "published": "2026-12-14T14:55:17Z",
+   "fetched": "2026-12-14T18:26:49Z",
+   "source_text": "Link: https://github.com/yamafaktory/formal. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50890822",
+   "summary": "Show HN post for a tool called Formal that produces counterexamples and Lean 4 proofs of code for AI agents, shared with 5 points and no comments.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null
+  },
+  {
    "id": "u:4780fe93778edb2a",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -290,7 +312,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 349,
-    "hn_comments": 268
+    "hn_comments": 269
    },
    "same_as": null
   },
@@ -329,7 +351,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 481,
+    "hn_points": 483,
     "hn_comments": 300
    },
    "same_as": "u:09be1a31884633e7"
@@ -351,8 +373,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 682,
-    "hn_comments": 229
+    "hn_points": 684,
+    "hn_comments": 234
    },
    "same_as": null
   },

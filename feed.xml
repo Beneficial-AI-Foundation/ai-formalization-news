@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-14T16:26:28Z</updated>
+ <updated>2026-12-14T18:26:49Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -20,6 +20,18 @@
   </author>
   <category term="social" />
   <summary type="text">A repository of algorithms implemented in Lean 4, shared on Mastodon by the Lean community account. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/yamafaktory/formal</id>
+  <title>Show HN: Formal – Counterexamples and Lean 4 proofs of any code, for agents</title>
+  <link href="https://github.com/yamafaktory/formal" rel="alternate" />
+  <published>2026-12-14T14:55:17Z</published>
+  <updated>2026-12-14T14:55:17Z</updated>
+  <author>
+   <name>yamafaktory</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Show HN post for a tool called Formal that produces counterexamples and Lean 4 proofs of code for AI agents, shared with 5 points and no comments. (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117784780840665415</id>
@@ -693,17 +705,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Sean Welleck shares a link to a Lean tutorial aimed at machine learning researchers. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/gesetz-lean.3A.20German.20law.20in.20Lean.204/near/648859418</id>
-  <title>gesetz-lean: German law in Lean 4</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/gesetz-lean.3A.20German.20law.20in.20Lean.204/near/648859418" rel="alternate" />
-  <published>2026-12-10T11:35:28Z</published>
-  <updated>2026-12-10T11:35:28Z</updated>
-  <author>
-   <name>Karsten Kreh</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean 4 project formalizes German federal law, with CI checking statute quotes, legal deadlines and the 2025 Bundestag seat allocation. (Lean Zulip announcements)</summary>
  </entry>
 </feed>
