@@ -3,6 +3,64 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:d1f8de2d41e6558f",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude",
+   "authors": [
+    "spootydooty"
+   ],
+   "published": "2026-12-14T20:58:22Z",
+   "fetched": "2026-12-14T21:22:20Z",
+   "source_text": "Link: https://math.mit.edu/~drew/alpoge-anon-claude/. Discussed on Hacker News: 6 points, 2 comments. https://news.ycombinator.com/item?id=50897003",
+   "summary": "Anthropic released intentionally obfuscated Lean proofs for claimed statements, linked from an MIT math page, with a Hacker News discussion.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 6,
+    "hn_comments": 2
+   },
+   "same_as": null
+  },
+  {
+   "id": "u:db9099694a6d295a",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/EulerianModularity: Lean formalization of Ken Ono's On the Modularity of Eulerian Series",
+   "url": "https://github.com/AxiomMath/EulerianModularity",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-14T20:31:07Z",
+   "fetched": "2026-12-14T21:22:20Z",
+   "source_text": "Lean formalization of Ken Ono's On the Modularity of Eulerian Series (GitHub repository, created 14 Dec 2026).",
+   "summary": "AxiomMath GitHub repository containing a Lean formalization of Ken Ono's paper On the Modularity of Eulerian Series.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/650077421",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Minimal quality to be expected of formalisations",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Minimal.20quality.20to.20be.20expected.20of.20formalisations/near/650077421",
+   "authors": [
+    "Adam Topaz"
+   ],
+   "published": "2026-12-14T18:53:40Z",
+   "fetched": "2026-12-14T21:22:20Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 18 messages from 11 people. This is an exciting time: big conjectures are falling, Lean is at the center of it all, and there is a lot of value in verifying these drops and working with them to make them more understandable and useful. However, at some point we should seriously consider whether we should keep doing what we're doing, especially when it's clear that the people creating these artifacts aren't interested in following norms and might even hold us in contempt. Not using the latest version of Mathlib and not making a cache easily available…",
+   "summary": "Lean Zulip discussion on the minimum quality expected of formalisations of recent conjectures, including Mathlib versions and caches.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:d6dc14fd5f954306",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -311,8 +369,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 349,
-    "hn_comments": 273
+    "hn_points": 350,
+    "hn_comments": 275
    },
    "same_as": null
   },
@@ -352,7 +410,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 485,
-    "hn_comments": 301
+    "hn_comments": 302
    },
    "same_as": "u:09be1a31884633e7"
   },

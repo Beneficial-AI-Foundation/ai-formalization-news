@@ -3,12 +3,48 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-14T18:26:49Z</updated>
+ <updated>2026-12-14T21:22:20Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://math.mit.edu/~drew/alpoge-anon-claude</id>
+  <title>Anthropic releases intentionally obfuscated Lean proofs for claimed statements</title>
+  <link href="https://math.mit.edu/~drew/alpoge-anon-claude" rel="alternate" />
+  <published>2026-12-14T20:58:22Z</published>
+  <updated>2026-12-14T20:58:22Z</updated>
+  <author>
+   <name>spootydooty</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Anthropic released intentionally obfuscated Lean proofs for claimed statements, linked from an MIT math page, with a Hacker News discussion. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/AxiomMath/EulerianModularity</id>
+  <title>AxiomMath/EulerianModularity: Lean formalization of Ken Ono's On the Modularity of Eulerian Series</title>
+  <link href="https://github.com/AxiomMath/EulerianModularity" rel="alternate" />
+  <published>2026-12-14T20:31:07Z</published>
+  <updated>2026-12-14T20:31:07Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">AxiomMath GitHub repository containing a Lean formalization of Ken Ono's paper On the Modularity of Eulerian Series. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Minimal.20quality.20to.20be.20expected.20of.20formalisations/near/650077421</id>
+  <title>Minimal quality to be expected of formalisations</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Minimal.20quality.20to.20be.20expected.20of.20formalisations/near/650077421" rel="alternate" />
+  <published>2026-12-14T18:53:40Z</published>
+  <updated>2026-12-14T18:53:40Z</updated>
+  <author>
+   <name>Adam Topaz</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip discussion on the minimum quality expected of formalisations of recent conjectures, including Mathlib versions and caches. (Lean Zulip discussions)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117785591916365850</id>
   <title>Algorithms in Lean 4. https://github.com/AItoBit/algorithms-in-lean4 #LeanProver #LeanLang #CompSci #Algorithms</title>
@@ -665,45 +701,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Case study of AI-drafted proofs, human audit and composition theorem used to verify MoE inference support in nano-vLLM. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure</id>
-  <title>Modernizing the mathlib cache infrastructure (we need your help!)</title>
-  <link href="https://leanprover-community.github.io/blog/posts/modernizing-the-mathlib-cache-infrastructure" rel="alternate" />
-  <published>2026-12-09T12:00:00Z</published>
-  <updated>2026-12-10T15:23:21Z</updated>
-  <author>
-   <name>Marcelo Lynch (Mathlib Initiative)</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated. (Lean community blog, and 1 related item)</summary>
-  <content type="text">Lean community asks projects depending on mathlib to set a new cache URL and update versions while mathlib cache endpoints for older versions are deprecated. (Lean community blog)
-
-Related items:
-- Modernizing mathlib's cache (action required!) (Lean Zulip announcements): https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Modernizing.20mathlib.27s.20cache.20.28action.20required.21.29/near/648917628</content>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117761868422646876</id>
-  <title>Lean for machine learning researchers (Video). ~ Sean Welleck. https://youtu.be/kV598ytepMI #LeanProver #LeanLang #AI</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117761868422646876" rel="alternate" />
-  <published>2026-12-10T11:51:49Z</published>
-  <updated>2026-12-10T11:51:49Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Sean Welleck shares a video of a talk titled Lean for machine learning researchers. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117761860961849586</id>
-  <title>Lean for machine learning researchers. ~ Sean Welleck. https://wellecks.com/data/welleck2026_lean_tutorial.pdf #LeanProver #LeanLang #AI</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117761860961849586" rel="alternate" />
-  <published>2026-12-10T11:49:56Z</published>
-  <updated>2026-12-10T11:49:56Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Sean Welleck shares a link to a Lean tutorial aimed at machine learning researchers. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

@@ -14,6 +14,42 @@
  ],
  "rows": [
   [
+   "u:d1f8de2d41e6558f",
+   "news",
+   "Hacker News",
+   "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+   "https://math.mit.edu/~drew/alpoge-anon-claude",
+   "2026-12-14T20:58:22Z",
+   "Anthropic released intentionally obfuscated Lean proofs for claimed statements, linked from an MIT math page, with a Hacker News discussion.",
+   "spootydooty",
+   "hackernews",
+   ""
+  ],
+  [
+   "u:db9099694a6d295a",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/EulerianModularity: Lean formalization of Ken Ono's On the Modularity of Eulerian Series",
+   "https://github.com/AxiomMath/EulerianModularity",
+   "2026-12-14T20:31:07Z",
+   "AxiomMath GitHub repository containing a Lean formalization of Ken Ono's paper On the Modularity of Eulerian Series.",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/650077421",
+   "lean",
+   "Lean Zulip discussions",
+   "Minimal quality to be expected of formalisations",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Minimal.20quality.20to.20be.20expected.20of.20formalisations/near/650077421",
+   "2026-12-14T18:53:40Z",
+   "Lean Zulip discussion on the minimum quality expected of formalisations of recent conjectures, including Mathlib versions and caches.",
+   "Adam Topaz",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
    "u:d6dc14fd5f954306",
    "social",
    "#leanprover on Mathstodon",
