@@ -32,7 +32,7 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
     timeout = source.param("timeout")
     resp = ctx.http.get(API_URL, params=params, conditional=False, timeout=timeout)
     problems: list[str] = []
-    d = parse_feed(resp.content)
+    d = parse_feed(resp.content, ctx.now)
     items = parse_entries(source, d, ctx.now, problems)
     warnings = []
     # `published` is the submission time, not when a paper became visible, so it
@@ -54,7 +54,7 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
     # with a warning. Any other failure of the second page fails the source, as before.
     if full_and_recent(d):
         resp2 = None
-        if not ctx.out_of_time(PAUSE_SECONDS):
+        if not ctx.out_of_time(PAUSE_SECONDS, check="arxiv.second_page", attrs={"source": source.id}):
             util.sleep(PAUSE_SECONDS)
             try:
                 resp2 = ctx.http.get(API_URL, params={**params, "start": PAGE_SIZE}, conditional=False, timeout=timeout)
@@ -64,7 +64,7 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
         if resp2 is None:
             warnings.append(SECOND_PAGE_SKIPPED)
         else:
-            d2 = parse_feed(resp2.content)
+            d2 = parse_feed(resp2.content, ctx.now)
             items += parse_entries(source, d2, ctx.now, problems)
             if full_and_recent(d2):
                 warnings.append("both pages full and recent; older papers may have been missed")
@@ -74,7 +74,7 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
 def parse(source: Source, content: bytes, now: datetime, problems: list[str] | None = None) -> list[dict[str, Any]]:
     """The papers in one page of results. An entry whose link Python's URL parser refuses is
     skipped, with a line in `problems` when that is given."""
-    return parse_entries(source, parse_feed(content), now, problems)
+    return parse_entries(source, parse_feed(content, now), now, problems)
 
 
 def parse_entries(source: Source, d: Any, now: datetime, problems: list[str] | None = None) -> list[dict[str, Any]]:

@@ -7,10 +7,12 @@ import html
 import json
 import random
 import re
+import threading
 import time
+from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime, timezone
-from typing import Any
+from typing import Any, Iterator
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
@@ -27,7 +29,7 @@ MIN_ATTEMPT_SECONDS = 1.0
 
 def clock() -> float:
     """Seconds on a monotonic clock, for the run's deadlines. Read through the module (`util.clock()`),
-    so tests can replace it, as phase 0b's replay will."""
+    so tests can replace it, and a recording or replay can route it (`start_session`)."""
     return time.monotonic()
 
 
@@ -44,15 +46,72 @@ def wall_clock() -> float:
 
 def jitter() -> float:
     """A number from 0 up to 1, for the random part of a Claude retry's wait. Replaceable like
-    `clock`, so a test (and phase 0b's replay) can fix the wait before it is checked against
-    the deadline."""
+    `clock`, so a test (and a replay) can fix the wait before it is checked against the
+    deadline."""
     return random.random()
+
+
+# The recording or replay of the current run (news.record), or None (D55).
+_session: Any = None
+_replaced: tuple[Any, ...] | None = None
+# One run per process (D55): `run`, a recording and a replay each hold this lock throughout, so no
+# two of them share the session above, the replay's environment or its network guard.
+_RUN_LOCK = threading.RLock()
+
+
+@contextmanager
+def exclusive_run(what: str, error: type[Exception] = RuntimeError) -> Iterator[None]:
+    """Hold the process's run lock, or raise `error` at once, before anything changes, when another
+    thread holds it. The same thread may enter again (a recording runs `run` inside it)."""
+    if not _RUN_LOCK.acquire(blocking=False):
+        raise error(f"{what}: another run, recording or replay is already in progress in this process")
+    try:
+        yield
+    finally:
+        _RUN_LOCK.release()
+
+
+def session() -> Any:
+    """The recording or replay of the current run, or None: `HttpClient` and `claude.make_client`
+    ask it to record or serve their requests."""
+    return _session
+
+
+def start_session(new: Any) -> None:
+    """Route `clock`, `sleep`, `wall_clock` and `jitter` through `new` (a `news.record` Recorder or
+    Replayer) until `end_session`. `new.bind` receives the four functions as they are now, which
+    a recording reads (a test's fake clock included); `checkpoint` goes to `new.check`."""
+    global _session, _replaced, clock, sleep, wall_clock, jitter
+    if _session is not None:
+        raise RuntimeError("a recording or replay is already running")
+    _replaced = (clock, sleep, wall_clock, jitter)
+    new.bind(*_replaced)
+    _session = new
+    clock, sleep, wall_clock, jitter = new.clock, new.sleep, new.wall_clock, new.jitter
+
+
+def end_session() -> None:
+    """Put back the four functions `start_session` replaced."""
+    global _session, _replaced, clock, sleep, wall_clock, jitter
+    if _replaced is not None:
+        clock, sleep, wall_clock, jitter = _replaced
+    _session = _replaced = None
+
+
+def checkpoint(check: str, attrs: dict[str, Any] | None = None) -> float:
+    """The clock at a time decision named `check`, which `attrs` (JSON values) tell apart from the
+    others of its name (docs/LEAN_BACKEND.md, "Recordings", lists them). It is `clock()`, except
+    that a recording also writes it down and a replay gives the recorded time instead (D55)."""
+    if _session is not None:
+        return _session.check(check, dict(attrs or {}))
+    return clock()
 
 
 @dataclass(frozen=True)
 class Deadline:
     """A point on `clock()` by which a phase of the run must end. Every request, retry and wait
-    in that phase takes the time left, so none of them outlasts it."""
+    in that phase takes the time left, so none of them outlasts it. Each reading of the time
+    left is a time decision with a name and attributes (`checkpoint`)."""
 
     at: float
 
@@ -60,15 +119,15 @@ class Deadline:
     def after(cls, seconds: float) -> Deadline:
         return cls(clock() + seconds)
 
-    def left(self) -> float:
-        return max(0.0, self.at - clock())
+    def left(self, *, check: str, attrs: dict[str, Any] | None = None) -> float:
+        return max(0.0, self.at - checkpoint(check, attrs))
 
-    def passed(self) -> bool:
-        return clock() >= self.at
+    def passed(self, *, check: str, attrs: dict[str, Any] | None = None) -> bool:
+        return checkpoint(check, attrs) >= self.at
 
-    def allows(self, wait: float = 0.0) -> bool:
+    def allows(self, wait: float = 0.0, *, check: str, attrs: dict[str, Any] | None = None) -> bool:
         """Whether a request that starts after waiting `wait` seconds still has MIN_ATTEMPT_SECONDS."""
-        return self.at - clock() - wait >= MIN_ATTEMPT_SECONDS
+        return self.at - checkpoint(check, attrs) - wait >= MIN_ATTEMPT_SECONDS
 
 
 def utcnow() -> datetime:

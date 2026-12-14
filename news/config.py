@@ -292,7 +292,7 @@ class Setting:
 
     key: str
     kinds: tuple[str, ...]
-    type: str  # "text", "bool", "whole", "list", "date", "link", "title_starts" or "zulip_site"
+    type: str  # "text", "bool", "whole", "list", "date", "link", "site_url", "title_starts" or "zulip_site"
     default: Any = None
     low: int | None = None
     high: int | None = None
@@ -311,7 +311,7 @@ DEFAULT_SITE_TITLE = "AI and formalization news"  # what feed_xml.build_atom put
 # overflow and leave room above every live value (Jin's ruling of 9 Dec 2026).
 SETTINGS: tuple[Setting, ...] = (
     Setting("title", ("site",), "text", DEFAULT_SITE_TITLE),
-    Setting("url", ("site",), "text", ""),  # left out: no address, as feed_xml.build_atom reads it
+    Setting("url", ("site",), "site_url", ""),  # left out: no address, as feed_xml.build_atom reads it
     Setting("repository", ("site",), "text"),
     Setting("keywords", ("top",), "list", [], 1, 200, longest=100),
     Setting("model", ("claude",), "text", "claude-haiku-5-5"),
@@ -433,6 +433,9 @@ def _check_value(s: Setting, value: Any, where: str) -> None:
                 date.fromisoformat(value)
             except ValueError as e:  # such as 2026-02-30, which has the form of a date
                 raise ConfigError(f"{name} must be {_DATE[1]}, not {value!r} ({e})") from e
+        elif s.type == "site_url" and _USER_PART.match(value.strip()):
+            # published in feed.xml and copied into recordings (D55); the value is not shown
+            raise ConfigError(f"{name} must not hold a user name or password (user@)")
         elif s.type in ("link", "zulip_site"):
             check = check_link if s.type == "link" else check_zulip_site
             try:
@@ -558,11 +561,12 @@ _HOST = re.compile(r"[a-z0-9-]+(\.[a-z0-9-]+)*")  # urlsplit gives the host in l
 
 def check_link(text: str) -> None:
     """Raise ConfigError unless `text` is a link the HTTP client can request: http:// or
-    https://; a host that is an IPv6 address in brackets, or else an IPv4 address or name made of
-    dot-separated, non-empty labels of ASCII letters, digits and hyphens (an international name
-    is written in punycode, xn--...); and a port that is a number from 0 to 65535 if one is
-    given. A rule of our own rather than a call into requests, so the Lean backend can follow it.
-    The error says which rule failed, never the link."""
+    https://; no user name or password before the host (a credential would be copied into the
+    config, the error messages and a recording; D55); a host that is an IPv6 address in brackets,
+    or else an IPv4 address or name made of dot-separated, non-empty labels of ASCII letters,
+    digits and hyphens (an international name is written in punycode, xn--...); and a port that
+    is a number from 0 to 65535 if one is given. A rule of our own rather than a call into
+    requests, so the Lean backend can follow it. The error says which rule failed, never the link."""
     if re.search(r"\s", text):
         raise ConfigError("must be a link without spaces")
     try:
@@ -572,6 +576,8 @@ def check_link(text: str) -> None:
         raise ConfigError("must be a link with a valid host and port") from None
     if parts.scheme not in ("http", "https") or not text.lower().startswith(f"{parts.scheme}://"):
         raise ConfigError("must start with http:// or https://")
+    if "@" in parts.netloc:
+        raise ConfigError("must not hold a user name or password (user@)")
     if not host:
         raise ConfigError("must name a host")
     if "[" in parts.netloc:  # Python's own check of the address in brackets differs by version
@@ -584,6 +590,8 @@ def check_link(text: str) -> None:
                           "(write an international name in punycode, xn--...)")
 
 
+# A user name or password before the host: everything up to an @ between // and the next /, ? or #.
+_USER_PART = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]*://[^/?#]*@")
 _ZULIP_HOST = re.compile(r"[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.zulipchat\.com")
 
 

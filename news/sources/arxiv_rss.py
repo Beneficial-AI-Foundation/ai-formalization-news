@@ -29,7 +29,7 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
 def parse(source: Source, content: bytes, now: datetime, problems: list[str] | None = None) -> list[dict[str, Any]]:
     """The new and cross-listed papers. An entry whose link Python's URL parser refuses is
     skipped, with a line in `problems` when that is given."""
-    d = parse_feed(content)
+    d = parse_feed(content, now)
     items = []
     for e in d.entries:
         announce = (e.get("arxiv_announce_type") or "new").strip().lower()

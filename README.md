@@ -137,12 +137,28 @@ node --test 'tests/js/*.test.mjs'
 
 GitHub runs both on every pull request and after each merge to main (`.github/workflows/test.yml`, Python 3.12 and Node 22).
 
+### Record and replay a run
+
+A run can write a recording of everything it depended on, and the recording can be run again offline. This is how the planned Lean backend will be tested against Python (issue #18). Keep both folders outside the code checkout, for example beside it:
+
+```
+.venv/bin/python -m news.run --no-claude --data-dir ../news-data-copy --record ../news-recording   # a normal run on the copy, recorded
+.venv/bin/python -m news.run --replay ../news-recording                                            # the same run again, into ../news-recording/replay
+```
+
+- `--record DIR` needs a new folder outside the code checkout (which holds `data/`, `data-branch/`, `site/` and `_site/`) and outside the data folder, in both directions. The run itself writes the same files as without it. The folder gets the run's flags and start, every file the run manages as it was before (`before/`), every request, reply and time decision in order (`events.jsonl`, with the bodies in `bodies/`), the size and sha256 of every file afterwards (`produced.json`), and `complete.json`. It is private (mode 0700). The folder is made at once, empty, to reserve the name; its contents are written beside it, searched, and moved in with one rename only when complete, and a recording that fails removes what it made and nothing else. A run that fails with an error of its own still leaves its recording, without `complete.json`, for inspection; a process killed outright can leave a `.staging` folder beside it. docs/LEAN_BACKEND.md ("Recordings") describes the format.
+- One rule while recording: nothing else may write the data folder until the run ends (the hourly job's concurrency group already guarantees one run at a time). If something does, the recording no longer matches what the run read, and its replay reports the difference. In one Python process only one run, recording or replay may be in progress; another is refused before it starts.
+- Credentials are recorded only by kind (set or not, Basic or Bearer), never by value, and a reply's Set-Cookie values are removed. A request that would carry credentials the code did not supply itself (from `~/.netrc`) stops the recording before it is sent, since no clean replay could match it. `ANTHROPIC_BASE_URL` must not hold a user name, password, query or fragment, and the config's `site.url`, like every source `url`, no user name or password. Before the recording appears, it is searched, as it is and percent-decoded, for every credential in the environment and every cookie value of 8 or more characters that any reply set, redirects included (shorter cookie values, such as `no`, would match ordinary text, so they are not searched), and it is not kept if one is found. It still holds whole replies, Zulip messages included: do not commit or share one.
+- `--replay DIR` takes everything from the recording. It checks the whole recording first, reading each file once and using the bytes it checked, then restores `before/` into a new folder (`DIR/replay`, or `DIR/replay-2` and on if that exists; nothing is ever removed), runs there with dummy credentials and no credentials from `~/.netrc`, and stops at the first request, time decision or wait that differs from the recording. Its messages name the event, the endpoint and parameter names, and kinds, lengths and hashes, never a value from a request or reply. The replayed run's own log and error output, which can quote a server's words, are counted, not shown, and an error that stops the replayed run shows only its type; `--diagnostics` shows them all. At the end it compares the files with `produced.json` (`meta.json` without its two elapsed times). It exits with 0 when everything matches, 1 when the run differs from a valid recording, and 2 when the recording cannot be replayed (unfinished, damaged, unreadable, or made with another schema). Replay with the code the recording was made with.
+- The replay's network guard covers this Python process only: its socket connections and datagram sends and its host-name lookups. To be sure nothing reaches the network, replay where the operating system denies it, for example in `docker run --network none`.
+- A run with Claude costs as much as any other.
+
 ## Add or remove a source
 
 Edit `config/sources.yaml`. Copy an existing entry, give it a new `id`, and set:
 
 - `kind`: `feed` for any RSS or Atom link; the other kinds are for arXiv, GitHub releases, new GitHub repositories, Hacker News, Hugging Face Daily Papers and Lean Zulip.
-- `url`: the feed's address. Never put a password or key in it: an error message in `meta.json`, which the site publishes, shows the address (without a user name and password before the host, but with its query). Credentials go in repository secrets, as for Zulip and GitHub.
+- `url`: the feed's address. Never put a password or key in it: a user name or password before the host is refused, and an error message in `meta.json`, which the site publishes, shows the address with its query. Credentials go in repository secrets, as for Zulip and GitHub.
 - `type`: the tag on the page (`paper`, `lean`, `news`, `blog`, `social`).
 - `filter`: `none` keeps every item; `keywords` keeps only items that match the `keywords` list. Use `keywords` for broad feeds.
 - `every`: `1h`, `6h` or `daily`.
@@ -171,7 +187,7 @@ Both config files are read in a small part of YAML and checked against one table
   | `id` | lower-case letters, digits and hyphens; each id once |
   | `kind`, `type`, `filter`, `every`, `match` | one of the values in the header of `config/sources.yaml` (`match`: `any`) |
   | `enabled`, `trusted`, `needs_claude`, `stable_only` | `true` or `false` |
-  | `url` | an `http://` or `https://` link whose host is an IPv6 address in brackets or ASCII letters, digits and hyphens between dots (an international name in punycode, `xn--`), with a valid port if it names one; needed by `feed`, `arxiv_rss` and `hf_papers`, and not a setting of the other kinds |
+  | `url` | an `http://` or `https://` link with no user name or password, whose host is an IPv6 address in brackets or ASCII letters, digits and hyphens between dots (an international name in punycode, `xn--`), with a valid port if it names one; needed by `feed`, `arxiv_rss` and `hf_papers`, and not a setting of the other kinds |
   | `repo` | `owner/name`; needed by `github_releases` |
   | `orgs` | 1 to 100 names; needed by `github_repos` |
   | `channels`, `categories` | 1 to 100 names |

@@ -113,8 +113,10 @@ def encode_outputs(outputs: list[tuple[str, str]]) -> list[tuple[str, bytes]]:
 
 
 class Validator:
-    def __init__(self, schema_path: Path = SCHEMA_PATH):
-        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    def __init__(self, schema_path: Path | None = None):
+        # SCHEMA_PATH is read at each call, so a recording or replay can point every validator of
+        # its run at the schema copy in its bundle (news/record.py, D55).
+        schema = json.loads((schema_path or SCHEMA_PATH).read_text(encoding="utf-8"))
         self._v = jsonschema.Draft202012Validator(schema)
         item_schema = {"$schema": schema["$schema"], "$defs": schema["$defs"], "$ref": "#/$defs/item"}
         self._item = jsonschema.Draft202012Validator(item_schema)

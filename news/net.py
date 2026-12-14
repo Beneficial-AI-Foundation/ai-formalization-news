@@ -5,7 +5,7 @@ from __future__ import annotations
 import os
 import re
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, Callable
 
 import requests
 import urllib3.exceptions
@@ -48,6 +48,9 @@ class FetchError(RuntimeError):
         super().__init__(message)
         self.http_status = http_status
         self.kind = kind
+        # For a status of 400 or more, the reply's final address and headers, which a recording
+        # keeps (D55); the code itself reads neither.
+        self.reply: tuple[str, dict[str, str]] | None = None
 
 
 _USERINFO = re.compile(r"^([A-Za-z][A-Za-z0-9+.-]*://)[^/?#]*@")
@@ -57,13 +60,18 @@ _USERINFO = re.compile(r"^([A-Za-z][A-Za-z0-9+.-]*://)[^/?#]*@")
 ERROR_LIMIT = 300
 
 
+def without_userinfo(url: str) -> str:
+    """`url` without a user name or password before the host: everything up to the last @
+    between // and the next /, ? or # is dropped."""
+    return _USERINFO.sub(r"\1", url)
+
+
 def shown_url(url: str, room: int = ERROR_LIMIT) -> str:
     """`url` for an error that `meta.json` publishes: trimmed of white space at either end (as
     `requests` trims it before sending), then without a user name or password before the host
-    (everything up to the last @ between // and the next /, ? or #), then cut to `room`
-    characters, so the error keeps its reason. The query is kept, so a source's address must not
-    carry a key there (README)."""
-    return clip(_USERINFO.sub(r"\1", url.strip()), room)
+    (`without_userinfo`), then cut to `room` characters, so the error keeps its reason. The query
+    is kept, so a source's address must not carry a key there (README)."""
+    return clip(without_userinfo(url.strip()), room)
 
 
 def request_failed(url: str, kind: str, http_status: int | None = None) -> FetchError:
@@ -98,6 +106,11 @@ def failure_kind(error: BaseException) -> str:
     if isinstance(error, requests.exceptions.SSLError):
         return "connect"
     return "broken"  # a reply cut short or not decodable, or any other failure on the way
+
+
+def attempt_limit(timeout: float, left: float | None) -> float:
+    """An attempt's limit: `timeout`, or the time `left` before the deadline when that is shorter."""
+    return left if left is not None and left < timeout else timeout
 
 
 def body_socket(raw: Any) -> Any:
@@ -195,17 +208,24 @@ class HttpClient:
         for attempt in range(ATTEMPTS):
             if attempt:
                 wait = RETRY_WAITS[attempt - 1]
-                if self.deadline is not None and not self.deadline.allows(wait):
+                if self.deadline is not None and not self.deadline.allows(
+                        wait, check="http.wait", attrs={"url": without_userinfo(url), "wait": wait}):
                     raise request_failed(url, "out_of_time", last_status)
                 util.sleep(wait)
             # One reading of the clock, after any wait, decides both whether the attempt may
             # start and its limit (a wait can end late).
-            started = util.clock()
+            started = util.checkpoint("http.attempt", {"url": without_userinfo(url)})
             left = self.deadline.at - started if self.deadline is not None else None
             if left is not None and left < MIN_ATTEMPT_SECONDS:
                 raise request_failed(url, "out_of_time", last_status)
             try:
-                resp = self._attempt(url, params, hdrs, auth, timeout, started, left)
+                # While a run is recorded the attempt is written down; in a replay the recorded
+                # outcome is served instead, and nothing is sent (news.record, D55).
+                session = util.session()
+                if session is None:
+                    resp = self._attempt(url, params, hdrs, auth, timeout, started, left)
+                else:
+                    resp = session.http_attempt(self, url, params, hdrs, auth, timeout, started, left)
             except FetchError as e:
                 retried = e.kind in RETRIED_KINDS or (e.kind == "http" and e.http_status in RETRY_STATUSES)
                 if not retried or attempt == ATTEMPTS - 1:
@@ -218,8 +238,17 @@ class HttpClient:
             return resp
         raise AssertionError("unreachable")
 
+    def prepare(self, url: str, params: dict[str, Any] | None, headers: dict[str, str],
+                auth: tuple[str, str] | None) -> requests.PreparedRequest:
+        """An attempt's first hop as `requests.Session.get` would prepare it: the session's headers,
+        cookies and authentication merged in. `_attempt` sends this very object, and a recording
+        or replay describes it (news/record.py, D55)."""
+        return self.session.prepare_request(requests.Request("GET", url, headers=headers, data={}, params=params or {},
+                                                             auth=auth))
+
     def _attempt(self, url: str, params: dict[str, Any] | None, headers: dict[str, str],
-                 auth: tuple[str, str] | None, timeout: float, started: float, left: float | None) -> Response:
+                 auth: tuple[str, str] | None, timeout: float, started: float, left: float | None,
+                 observe: Callable[[requests.PreparedRequest], None] | None = None) -> Response:
         """One attempt, limited as a whole to `timeout` or to the time `left` before the
         deadline, whichever is shorter, counted from `started`. A timeout while the time left
         set the limit reads `time budget used up`, otherwise `timed out`.
@@ -230,13 +259,20 @@ class HttpClient:
         set to what is left of the limit (a read that must take several packets before it can
         decode anything gives each of them that time). The clock is checked when the headers
         are in, before a status is read, and again after the response is closed, before it is
-        accepted: a reply past the limit fails like a late body, whatever its status."""
+        accepted: a reply past the limit fails like a late body, whatever its status.
+
+        The request is prepared (`prepare`) and sent with the session's own settings, as
+        `session.get` does; `observe`, when given, sees the prepared request just before it is sent."""
         capped = left is not None and left < timeout
-        limit = left if capped else timeout
+        limit = attempt_limit(timeout, left)
         timed_out = "out_of_time" if capped else "timeout"
         end = started + limit
         try:
-            r = self.session.get(url, params=params, headers=headers, timeout=limit, auth=auth, stream=True)
+            prepared = self.prepare(url, params, headers, auth)
+            if observe is not None:
+                observe(prepared)
+            settings = self.session.merge_environment_settings(prepared.url, {}, True, None, None)
+            r = self.session.send(prepared, timeout=limit, allow_redirects=True, **settings)
         except requests.RequestException as e:
             kind = failure_kind(e)
             raise request_failed(url, timed_out if kind == "timeout" else kind) from e
@@ -244,7 +280,9 @@ class HttpClient:
             if util.clock() >= end:  # the headers came too late: no status counts
                 raise request_failed(url, timed_out)
             if r.status_code >= 400:
-                raise status_failed(url, r.status_code)
+                error = status_failed(url, r.status_code)
+                error.reply = (r.url, {k.lower(): v for k, v in r.headers.items()})
+                raise error
             chunks = []
             while True:
                 remaining = end - util.clock()
