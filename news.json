@@ -1,7 +1,55 @@
 {
  "version": 1,
- "updated": "2026-12-14T10:25:02Z",
+ "updated": "2026-12-14T13:26:38Z",
  "items": [
+  {
+   "id": "u:4780fe93778edb2a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Weekly reads: Dic 7 – Dic 13, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117784784342631199",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-14T12:59:39Z",
+   "fetched": "2026-12-14T13:26:38Z",
+   "source_text": "Weekly reads: Dic 7 – Dic 13, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver",
+   "summary": "English weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda",
+    "mathstodon-itp"
+   ],
+   "same_as": "u:4128f11fc3dcd932",
+   "group": "u:4128f11fc3dcd932",
+   "rank": 20808.540799
+  },
+  {
+   "id": "u:4128f11fc3dcd932",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 7 dic – 13 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117784780840665415",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-14T12:58:45Z",
+   "fetched": "2026-12-14T13:26:38Z",
+   "source_text": "Lecturas de la semana: 7 dic – 13 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver",
+   "summary": "Spanish weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda",
+    "mathstodon-itp"
+   ],
+   "same_as": "u:4780fe93778edb2a",
+   "group": "u:4128f11fc3dcd932",
+   "rank": 20808.540799
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/649903025",
    "type": "lean",
@@ -221,7 +269,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 346,
-    "hn_comments": 261
+    "hn_comments": 263
    },
    "same_as": null,
    "rank": 20812.874945
@@ -264,7 +312,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 480,
-    "hn_comments": 298
+    "hn_comments": 299
    },
    "same_as": "u:09be1a31884633e7",
    "group": "u:09be1a31884633e7",
@@ -287,8 +335,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 635,
-    "hn_comments": 207
+    "hn_points": 653,
+    "hn_comments": 214
    },
    "same_as": null,
    "rank": 20815.077415
@@ -353,7 +401,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 626,
-    "hn_comments": 585
+    "hn_comments": 587
    },
    "same_as": null,
    "rank": 20816.973822
@@ -7694,46 +7742,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20794.55603
-  },
-  {
-   "id": "u:379edcc2ec0682c5",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "Discussion: Extensible Auto-Formatter for Lean",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Discussion.3A.20Extensible.20Auto-Formatter.20for.20Lean/near/642879444",
-   "authors": [
-    "Marc Huisinga"
-   ],
-   "published": "2026-11-23T12:18:31Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 12 messages from 8 people. This is the discussion thread for #**General announcements>Extensible Auto-Formatter for Lean@642879013**. If you run into any bugs with the formatter or if you have comments about the style, please send them to me in a DM :-) I promise to take all opinions into account (though I will probably not be able to reply to everything).",
-   "summary": "Lean Zulip discussion thread for the new extensible auto-formatter announcement.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:8653215793e071f4",
-   "group": "u:8653215793e071f4",
-   "rank": 20791.606462
-  },
-  {
-   "id": "u:8653215793e071f4",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Extensible Auto-Formatter for Lean",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Extensible.20Auto-Formatter.20for.20Lean/near/642879013",
-   "authors": [
-    "Marc Huisinga"
-   ],
-   "published": "2026-11-23T12:16:53Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "We have just merged a new extensible auto-formatter into Lean that will be released in v4.38.0-rc1 (lean4#15218). It has built-in support for all stable syntax defined in core and can easily be extended for new syntax. The auto-formatter is currently only integrated with the language server (e.g. using the 'Format Document' command in VS Code) and there is no Lake support yet. This is deliberate; the formatting rules are still to be considered unstable and are still likely to change in the near future. We recommend against reformatting entire projects using the auto-formatter at this point…",
-   "summary": "Announcement that an extensible auto-formatter for Lean has been merged, to be released in v4.38.0-rc1.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:379edcc2ec0682c5",
-   "group": "u:8653215793e071f4",
-   "rank": 20791.606462
   }
  ]
 }

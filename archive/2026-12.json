@@ -3,6 +3,50 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:4780fe93778edb2a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Weekly reads: Dic 7 – Dic 13, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117784784342631199",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-14T12:59:39Z",
+   "fetched": "2026-12-14T13:26:38Z",
+   "source_text": "Weekly reads: Dic 7 – Dic 13, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver",
+   "summary": "English weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda",
+    "mathstodon-itp"
+   ],
+   "same_as": "u:4128f11fc3dcd932"
+  },
+  {
+   "id": "u:4128f11fc3dcd932",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 7 dic – 13 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117784780840665415",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-14T12:58:45Z",
+   "fetched": "2026-12-14T13:26:38Z",
+   "source_text": "Lecturas de la semana: 7 dic – 13 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver",
+   "summary": "Spanish weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda",
+    "mathstodon-itp"
+   ],
+   "same_as": "u:4780fe93778edb2a"
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/649903025",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -210,7 +254,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 346,
-    "hn_comments": 261
+    "hn_comments": 263
    },
    "same_as": null
   },
@@ -250,7 +294,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 480,
-    "hn_comments": 298
+    "hn_comments": 299
    },
    "same_as": "u:09be1a31884633e7"
   },
@@ -271,8 +315,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 635,
-    "hn_comments": 207
+    "hn_points": 653,
+    "hn_comments": 214
    },
    "same_as": null
   },
@@ -334,7 +378,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 626,
-    "hn_comments": 585
+    "hn_comments": 587
    },
    "same_as": null
   },

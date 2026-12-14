@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:4780fe93778edb2a",
+   "social",
+   "#leanprover on Mathstodon",
+   "Weekly reads: Dic 7 – Dic 13, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117784784342631199",
+   "2026-12-14T12:59:39Z",
+   "English weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "u:4128f11fc3dcd932"
+  ],
+  [
+   "u:4128f11fc3dcd932",
+   "social",
+   "#leanprover on Mathstodon",
+   "Lecturas de la semana: 7 dic – 13 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117784780840665415",
+   "2026-12-14T12:58:45Z",
+   "Spanish weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "u:4128f11fc3dcd932"
+  ],
+  [
    "zulip:leanprover.zulipchat.com/649903025",
    "lean",
    "Lean Zulip announcements",

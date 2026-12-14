@@ -3,12 +3,28 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-14T10:25:02Z</updated>
+ <updated>2026-12-14T13:26:38Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117784780840665415</id>
+  <title>Lecturas de la semana: 7 dic – 13 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117784780840665415" rel="alternate" />
+  <published>2026-12-14T12:58:45Z</published>
+  <updated>2026-12-14T13:26:38Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Spanish weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics. (#leanprover on Mathstodon, and 1 related item)</summary>
+  <content type="text">Spanish weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics. (#leanprover on Mathstodon)
+
+Related items:
+- Weekly reads: Dic 7 – Dic 13, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117784784342631199</content>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanCAD.3A.20BRep.20kernel.20in.20lean/near/649903025</id>
   <title>LeanCAD: BRep kernel in lean</title>
@@ -689,17 +705,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A formalization of completeness for Peter Andrews' higher-order logic in Isabelle/HOL, by Boserup, Huerta y Munive and Schlichtkrull. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117761609224374578</id>
-  <title>Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence. ~…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117761609224374578" rel="alternate" />
-  <published>2026-12-10T10:45:54Z</published>
-  <updated>2026-12-10T10:45:54Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A scoping review of automated theorem provers and proof assistants used in mathematics teaching and learning, covering tools, contexts and evidence. (#itp on Mathstodon)</summary>
  </entry>
 </feed>
