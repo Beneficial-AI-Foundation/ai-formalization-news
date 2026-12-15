@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-15T08:30:15Z</updated>
+ <updated>2026-12-15T18:28:50Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117791601943572837</id>
+  <title>Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques). ~ Joaquim Puig…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117791601943572837" rel="alternate" />
+  <published>2026-12-15T17:53:27Z</published>
+  <updated>2026-12-15T17:53:27Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Catalan-language blog post listing reference resources for learning Lean 4 for mathematics. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117791537442400852</id>
+  <title>Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4. ~ Josh Bald…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117791537442400852" rel="alternate" />
+  <published>2026-12-15T17:37:03Z</published>
+  <updated>2026-12-15T17:37:03Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Preprint on classical plane geometry theorems (Desargues, Monge, Simson, Napoleon, Lami) proved with coordinate certificates formalized in Lean 4. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db</id>
   <title>Add December 14 mathematics manuscripts and Lean formalizations</title>
@@ -687,29 +711,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Formalizes the core of the Knowledge Recognition Algorithm in Rocq, showing it is sound and polynomial but incomplete on Tseitin contradictions. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.19369</id>
-  <title>How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries, Ecosystem Audit, and Certificate-Checking Costs</title>
-  <link href="https://arxiv.org/abs/2612.19369" rel="alternate" />
-  <published>2026-12-11T20:48:24Z</published>
-  <updated>2026-12-11T20:48:24Z</updated>
-  <author>
-   <name>Yasir Mahmud</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Examines what a successful Lean 4 build proves for hardware designs, surveying 32 Lean 4 hardware works and auditing trust boundaries and axioms. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Beamer.20slides.20with.20a.20live.20Lean.20editor.3F/near/649397796</id>
-  <title>Beamer slides with a live Lean editor?</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Beamer.20slides.20with.20a.20live.20Lean.20editor.3F/near/649397796" rel="alternate" />
-  <published>2026-12-11T20:17:35Z</published>
-  <updated>2026-12-11T20:17:35Z</updated>
-  <author>
-   <name>Elif Uskuplu</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean Zulip user asks for a way to write live Lean code with editor feedback inside Beamer presentation slides, noting existing tools fall short. (Lean Zulip discussions)</summary>
  </entry>
 </feed>

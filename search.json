@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:e68bfa4eb7f20215",
+   "social",
+   "#leanprover on Mathstodon",
+   "Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques). ~ Joaquim Puig…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117791601943572837",
+   "2026-12-15T17:53:27Z",
+   "Catalan-language blog post listing reference resources for learning Lean 4 for mathematics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:75ac348817e1488f",
+   "social",
+   "#leanprover on Mathstodon",
+   "Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4. ~ Josh Bald…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117791537442400852",
+   "2026-12-15T17:37:03Z",
+   "Preprint on classical plane geometry theorems (Desargues, Monge, Simson, Napoleon, Lami) proved with coordinate certificates formalized in Lean 4.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "u:1c70db8728d9c556",
    "lean",
    "OpenAI math (GitHub)",

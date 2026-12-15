@@ -3,6 +3,42 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:e68bfa4eb7f20215",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques). ~ Joaquim Puig…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117791601943572837",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-15T17:53:27Z",
+   "fetched": "2026-12-15T18:28:50Z",
+   "source_text": "Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques). ~ Joaquim Puig. https://web.mat.upc.edu/joaquim.puig/posts/algunes_referencies_en_lean/ #LeanProver #LeanLang #Math",
+   "summary": "Catalan-language blog post listing reference resources for learning Lean 4 for mathematics.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:75ac348817e1488f",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4. ~ Josh Bald…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117791537442400852",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-15T17:37:03Z",
+   "fetched": "2026-12-15T18:28:50Z",
+   "source_text": "Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4. ~ Josh Bald. https://certxiv.org/pdf/zenodo:23653175.pdf #LeanProver #LeanLang #Math",
+   "summary": "Preprint on classical plane geometry theorems (Desargues, Monge, Simson, Napoleon, Lami) proved with coordinate certificates formalized in Lean 4.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:1c70db8728d9c556",
    "type": "lean",
    "source": "OpenAI math (GitHub)",
@@ -56,7 +92,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 142,
-    "hn_comments": 130
+    "hn_comments": 133
    },
    "same_as": null
   },
@@ -186,7 +222,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 36,
-    "hn_comments": 24
+    "hn_comments": 25
    },
    "same_as": null
   },

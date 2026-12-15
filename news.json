@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updated": "2026-12-15T08:30:15Z",
+ "updated": "2026-12-15T18:28:50Z",
  "items": [
+  {
+   "id": "u:e68bfa4eb7f20215",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques). ~ Joaquim Puig…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117791601943572837",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-15T17:53:27Z",
+   "fetched": "2026-12-15T18:28:50Z",
+   "source_text": "Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques). ~ Joaquim Puig. https://web.mat.upc.edu/joaquim.puig/posts/algunes_referencies_en_lean/ #LeanProver #LeanLang #Math",
+   "summary": "Catalan-language blog post listing reference resources for learning Lean 4 for mathematics.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.840189
+  },
+  {
+   "id": "u:75ac348817e1488f",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4. ~ Josh Bald…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117791537442400852",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-15T17:37:03Z",
+   "fetched": "2026-12-15T18:28:50Z",
+   "source_text": "Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4. ~ Josh Bald. https://certxiv.org/pdf/zenodo:23653175.pdf #LeanProver #LeanLang #Math",
+   "summary": "Preprint on classical plane geometry theorems (Desargues, Monge, Simson, Napoleon, Lami) proved with coordinate certificates formalized in Lean 4.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.8288
+  },
   {
    "id": "u:1c70db8728d9c556",
    "type": "lean",
@@ -58,7 +96,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 142,
-    "hn_comments": 130
+    "hn_comments": 133
    },
    "same_as": null,
    "rank": 20816.862505
@@ -196,7 +234,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 36,
-    "hn_comments": 24
+    "hn_comments": 25
    },
    "same_as": null,
    "rank": 20816.098572
@@ -7656,47 +7694,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20789.167789
-  },
-  {
-   "id": "arxiv:2611.33676",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
-   "url": "https://arxiv.org/abs/2611.33676",
-   "authors": [
-    "Yankai Shu",
-    "Xingyu Zhao",
-    "Chuan Mao",
-    "Congchi Yin"
-   ],
-   "published": "2026-11-25T02:42:59Z",
-   "fetched": "2026-11-26T06:31:27Z",
-   "source_text": "Recent advances in LLM-assisted theorem proving and program verification have attracted widespread attention. Beyond determining whether a proposition is true, LLM agents must produce evidence that can be independently checked by humans or formal verification tools. To evaluate the underlying, protocol-agnostic ability of LLM agents to construct verifiable proofs-rather than their proficiency with any particular proof language or verification tool, we introduce Merlin-Bench. Drawing on interactive proof systems from computational complexity theory, we cast an LLM agent as the prover: under a…",
-   "summary": "Merlin-Bench evaluates LLM agents on producing proofs that formal verification tools or humans can independently check, using interactive proof systems.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20793.20792
-  },
-  {
-   "id": "u:eeae32f6d664109e",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "RH: managing citations",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20managing.20citations/near/643428879",
-   "authors": [
-    "Rohan Arun"
-   ],
-   "published": "2026-11-25T00:39:29Z",
-   "fetched": "2026-11-25T03:24:45Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 90 messages from 9 people. Citations lend itself well to formalizing into a graph. Google Scholar seems to have a graph like this already. Could we crawl citations first with code to create a strictly correct but limited graph, then have humans link them to root Lean formalizations so it starts correct and prevents errors? Then Lean could loop through the library to gather citations automatically by matching equivalences(but it would still be limited until the full graph is built).",
-   "summary": "Lean Zulip thread discussing how to manage citations as a graph linked to Lean formalizations, including crawling citations and matching them to library…",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.027419
   }
  ]
 }
