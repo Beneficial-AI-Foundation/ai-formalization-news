@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-15T20:24:44Z",
+ "updated": "2026-12-15T21:23:21Z",
  "items": [
+  {
+   "id": "u:4474ad40f1555cd4",
+   "type": "news",
+   "source": "OpenAI news",
+   "source_id": "openai-news",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "authors": [],
+   "published": "2026-12-15T18:00:00Z",
+   "fetched": "2026-12-15T21:23:21Z",
+   "source_text": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "summary": "OpenAI reports using GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability and its exploitability.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20816.75
+  },
   {
    "id": "u:e68bfa4eb7f20215",
    "type": "social",
@@ -95,11 +112,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 143,
-    "hn_comments": 134
+    "hn_points": 145,
+    "hn_comments": 135
    },
    "same_as": null,
-   "rank": 20816.868301
+   "rank": 20816.879882
   },
   {
    "id": "u:fb65d8650da287a4",
@@ -7666,34 +7683,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20793.563302
-  },
-  {
-   "id": "arxiv:2611.33817",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "SentryWard: Formal Verification of Warp-Specialized GPU Kernels",
-   "url": "https://arxiv.org/abs/2611.33817",
-   "authors": [
-    "Mengdi Wu",
-    "Sreeram Vennam",
-    "Stephen Mell",
-    "Ziwei Zhou",
-    "Advay Kadam",
-    "Xinhao Cheng",
-    "Francois Costa",
-    "Alex Aiken",
-    "Oded Padon",
-    "Zhihao Jia"
-   ],
-   "published": "2026-11-25T05:47:19Z",
-   "fetched": "2026-11-26T06:31:27Z",
-   "source_text": "Modern GPU kernels overlap asynchronous data movement, computation on general-purpose cores (e.g., CUDA cores), and computation on specialized cores (e.g., tensor cores) using warp specialization. These asynchronous-overlap optimizations introduce complex synchronization requirements, where incorrect ordering of asynchronous operations can lead to data races, premature resource reuse, and incorrect results. Testing alone cannot guarantee correctness because such errors are nondeterministic and may only manifest in rare execution schedules, and existing GPU formal verification techniques have…",
-   "summary": "SentryWard applies formal verification to warp-specialized GPU kernels to check synchronization ordering that testing alone cannot guarantee.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20793.33593
   }
  ]
 }

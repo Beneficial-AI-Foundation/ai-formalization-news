@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-15T20:24:44Z</updated>
+ <updated>2026-12-15T21:23:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://openai.com/index/dynamic-weird-machine-programming</id>
+  <title>Dynamic Weird Machine Programming</title>
+  <link href="https://openai.com/index/dynamic-weird-machine-programming" rel="alternate" />
+  <published>2026-12-15T18:00:00Z</published>
+  <updated>2026-12-15T18:00:00Z</updated>
+  <author>
+   <name>OpenAI news</name>
+  </author>
+  <category term="news" />
+  <summary type="text">OpenAI reports using GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability and its exploitability. (OpenAI news)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117791601943572837</id>
   <title>Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques). ~ Joaquim Puig…</title>
@@ -699,17 +711,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proof pearl giving a machine-checked resolution width lower bound by computing a width-capped closure fixpoint and proving it lacks the empty clause. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/AnalyticRankExpDecay</id>
-  <title>AxiomMath/AnalyticRankExpDecay</title>
-  <link href="https://github.com/AxiomMath/AnalyticRankExpDecay" rel="alternate" />
-  <published>2026-12-11T21:36:16Z</published>
-  <updated>2026-12-11T21:36:16Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean formalization repository from AxiomMath of Theorem 1.1 and Corollary 1.2 from Thorner's paper on exponential tails for analytic ranks of quadratic… (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

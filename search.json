@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:4474ad40f1555cd4",
+   "news",
+   "OpenAI news",
+   "Dynamic Weird Machine Programming",
+   "https://openai.com/index/dynamic-weird-machine-programming",
+   "2026-12-15T18:00:00Z",
+   "OpenAI reports using GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability and its exploitability.",
+   "",
+   "openai-news",
+   ""
+  ],
+  [
    "u:e68bfa4eb7f20215",
    "social",
    "#leanprover on Mathstodon",
