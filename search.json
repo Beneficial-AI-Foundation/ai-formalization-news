@@ -242,6 +242,18 @@
    ""
   ],
   [
+   "u:a25d72dd5c4abc4d",
+   "news",
+   "Hacker News",
+   "SphereLUT – Zero-multiply K(4) lattice LLM runtime (C++20, CUDA/AVX-512, Lean 4)",
+   "https://jordanendres.com/spherelut",
+   "2026-12-14T04:02:28Z",
+   "Hacker News link to SphereLUT, a C++20 LLM runtime with CUDA/AVX-512 kernels that is described as using Lean 4; the text is too thin to confirm how much Lean…",
+   "Seas0n",
+   "hackernews",
+   ""
+  ],
+  [
    "u:088847a9b42007e9",
    "social",
    "#formalverification on Mathstodon",

@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-15T00:46:35Z</updated>
+ <updated>2026-12-15T05:26:37Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -249,6 +249,18 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem, checking whether formal objects capture the… (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://jordanendres.com/spherelut</id>
+  <title>SphereLUT – Zero-multiply K(4) lattice LLM runtime (C++20, CUDA/AVX-512, Lean 4)</title>
+  <link href="https://jordanendres.com/spherelut" rel="alternate" />
+  <published>2026-12-14T04:02:28Z</published>
+  <updated>2026-12-14T04:02:28Z</updated>
+  <author>
+   <name>Seas0n</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Hacker News link to SphereLUT, a C++20 LLM runtime with CUDA/AVX-512 kernels that is described as using Lean 4; the text is too thin to confirm how much Lean… (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</id>
@@ -665,17 +677,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Reports machine-checked Lean proof companions for quantitative-finance pricing engine changes, with AI agents producing proofs and tests. (arXiv q-fin.CP)</summary>
- </entry>
- <entry>
-  <id>https://openai.com/business/customer-stories/mozilla-firefox-security</id>
-  <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
-  <link href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="alternate" />
-  <published>2026-12-11T00:00:00Z</published>
-  <updated>2026-12-11T00:00:00Z</updated>
-  <author>
-   <name>OpenAI news</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Mozilla reports using GPT-6 Cyber to find 146 Firefox bugs in about three weeks of testing, with engineers reviewing the findings and fixes. (OpenAI news)</summary>
  </entry>
 </feed>

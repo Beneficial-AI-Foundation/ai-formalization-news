@@ -19,8 +19,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 52,
-    "hn_comments": 47
+    "hn_points": 67,
+    "hn_comments": 59
    },
    "same_as": null
   },
@@ -387,6 +387,28 @@
    "summary": "Semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem, checking whether formal objects capture the…",
    "score": 4,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:a25d72dd5c4abc4d",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "SphereLUT – Zero-multiply K(4) lattice LLM runtime (C++20, CUDA/AVX-512, Lean 4)",
+   "url": "https://jordanendres.com/spherelut",
+   "authors": [
+    "Seas0n"
+   ],
+   "published": "2026-12-14T04:02:28Z",
+   "fetched": "2026-12-15T05:26:37Z",
+   "source_text": "Link: https://jordanendres.com/spherelut. Discussed on Hacker News: 5 points, 3 comments. https://news.ycombinator.com/item?id=50885023",
+   "summary": "Hacker News link to SphereLUT, a C++20 LLM runtime with CUDA/AVX-512 kernels that is described as using Lean 4; the text is too thin to confirm how much Lean…",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 3
+   },
    "same_as": null
   },
   {
