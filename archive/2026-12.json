@@ -3,6 +3,28 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:1135b00329c4d01f",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "authors": [
+    "slopinthebag"
+   ],
+   "published": "2026-12-15T00:05:28Z",
+   "fetched": "2026-12-15T00:46:35Z",
+   "source_text": "Link: https://math.mit.edu/~drew/alpoge-anon-claude/index.html. Discussed on Hacker News: 11 points, 4 comments. https://news.ycombinator.com/item?id=50899093",
+   "summary": "Hacker News discussion linking to a page verifying Lean proofs associated with Alpöge, Anonymous and Claude.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 11,
+    "hn_comments": 4
+   },
+   "same_as": null
+  },
+  {
    "id": "u:fb65d8650da287a4",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -127,8 +149,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 17,
-    "hn_comments": 13
+    "hn_points": 22,
+    "hn_comments": 19
    },
    "same_as": null
   },
@@ -478,7 +500,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 352,
-    "hn_comments": 278
+    "hn_comments": 280
    },
    "same_as": null
   },

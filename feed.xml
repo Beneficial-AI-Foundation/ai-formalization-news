@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-14T22:23:25Z</updated>
+ <updated>2026-12-15T00:46:35Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</id>
+  <title>Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
+  <link href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html" rel="alternate" />
+  <published>2026-12-15T00:05:28Z</published>
+  <updated>2026-12-15T00:05:28Z</updated>
+  <author>
+   <name>slopinthebag</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Hacker News discussion linking to a page verifying Lean proofs associated with Alpöge, Anonymous and Claude. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://github.com/AxiomMath/StableAdams</id>
   <title>AxiomMath/StableAdams: Lean formalization of the p-local stable Adams conjecture (Kitchloo, Theorem 5.12)</title>
@@ -665,20 +677,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Mozilla reports using GPT-6 Cyber to find 146 Firefox bugs in about three weeks of testing, with engineers reviewing the findings and fixes. (OpenAI news)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.17783</id>
-  <title>Re-checking the Lean Formalization of the Riemann Hypothesis - QED_LEAF: a Release Gate for Lean 4 with a Proved Decision Policy</title>
-  <link href="https://arxiv.org/abs/2612.17783" rel="alternate" />
-  <published>2026-12-10T23:46:20Z</published>
-  <updated>2026-12-10T23:46:20Z</updated>
-  <author>
-   <name>Vaibhav Bajpai</name>
-  </author>
-  <author>
-   <name>Oliver Rheinbach</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">QED_LEAF, a release gate for Lean 4 that checks theorem statements, fixed tool versions and approved axioms, applied to re-checking the Riemann Hypothesis… (arXiv cs.LO)</summary>
  </entry>
 </feed>

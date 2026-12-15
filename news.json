@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-14T22:23:25Z",
+ "updated": "2026-12-15T00:46:35Z",
  "items": [
+  {
+   "id": "u:1135b00329c4d01f",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "authors": [
+    "slopinthebag"
+   ],
+   "published": "2026-12-15T00:05:28Z",
+   "fetched": "2026-12-15T00:46:35Z",
+   "source_text": "Link: https://math.mit.edu/~drew/alpoge-anon-claude/index.html. Discussed on Hacker News: 11 points, 4 comments. https://news.ycombinator.com/item?id=50899093",
+   "summary": "Hacker News discussion linking to a page verifying Lean proofs associated with Alpöge, Anonymous and Claude.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 11,
+    "hn_comments": 4
+   },
+   "same_as": null,
+   "rank": 20816.072988
+  },
   {
    "id": "u:fb65d8650da287a4",
    "type": "lean",
@@ -133,11 +156,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 17,
-    "hn_comments": 13
+    "hn_points": 22,
+    "hn_comments": 19
    },
    "same_as": null,
-   "rank": 20815.9806
+   "rank": 20816.011779
   },
   {
    "id": "u:db9099694a6d295a",
@@ -486,7 +509,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 352,
-    "hn_comments": 278
+    "hn_comments": 280
    },
    "same_as": null,
    "rank": 20812.874945
@@ -7704,26 +7727,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20791.995744
-  },
-  {
-   "id": "arxiv:2611.31571",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Safe Autoformalization: Sufficiency and Necessity with Entailment Graphs",
-   "url": "https://arxiv.org/abs/2611.31571",
-   "authors": [
-    "Umut A. Acar",
-    "Eli Goldweber"
-   ],
-   "published": "2026-11-23T21:13:39Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "Autoformalization translates a natural-language statement into a formula that captures its intent, which depends on the statement's context: the background that disambiguates it. LLMs make autoformalization practical, but their probabilistic output carries no formal guarantees. We propose techniques for safe autoformalization that certify one-sided logical adequacy: a formula sufficient for the intent is safe to enforce, and a formula necessary for it is safe to rely on. We use LLMs to generate candidate formulas and order them by logical strength in an Entailment Graph (EG), an ordering a…",
-   "summary": "Uses LLMs to generate candidate formulas for autoformalization and certifies one-sided logical adequacy via entailment graphs.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20791.979217
   },
   {
    "id": "u:3bb089a1d8c6c38f",
