@@ -9,6 +9,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - `docs/LEAN_BACKEND.md`: what the planned Lean backend must match, how the two backends are tested against each other, and the exact properties to be proved about it (issues #18 and #22) ([#35]).
 - Pull requests run the Python and JavaScript tests automatically, and so does main after each merge ([#40]).
 - `python -m news.run --record DIR` writes a recording of a run (the data before it, every request, reply and time decision, and the files it wrote), with credentials kept only by kind, and `--replay DIR` runs the recording again offline and checks that it writes the same files: the groundwork for testing the planned Lean backend against Python (issue #18). A feed date written without a year now takes its year from the run's start rather than from the moment it is read, and the config refuses a source address with a user name or password ([#42]).
+- `python -m news.build --data-dir DIR --out NEW` builds `news.json`, `hidden.json`, `search.json` and `feed.xml` from a stored archive with the hourly run's own code, and `python -m news.eval` answers calls to single functions, one JSON line each, on hand-written cases, on calls generated from a fixed seed, or on every stored item: the next tools for testing the planned Lean backend against Python (issue #18) ([#43]).
 
 ### Changed
 
@@ -83,3 +84,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#40]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/40
 [#41]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/41
 [#42]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/42
+[#43]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/43

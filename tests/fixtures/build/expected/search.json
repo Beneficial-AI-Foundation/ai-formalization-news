@@ -1,0 +1,280 @@
+{
+ "version": 1,
+ "fields": [
+  "id",
+  "type",
+  "source",
+  "title",
+  "url",
+  "published",
+  "text",
+  "authors",
+  "source_id",
+  "group"
+ ],
+ "rows": [
+  [
+   "u:bbdf57a93bc35975",
+   "social",
+   "#leanprover",
+   "Late post",
+   "https://mathstodon.xyz/@lean/1004",
+   "2026-12-20T10:00:00Z",
+   "Old news: https://github.com/deepmind/formal-papers",
+   "",
+   "masto",
+   ""
+  ],
+  [
+   "u:806a00d931e3ffda",
+   "social",
+   "#leanprover",
+   "Cut post",
+   "https://mathstodon.xyz/@lean/1003",
+   "2026-12-09T10:00:00Z",
+   "See https://github.com/acme/sha-256 and more…",
+   "",
+   "masto",
+   ""
+  ],
+  [
+   "u:43e8210eda2f370f",
+   "social",
+   "#leanprover",
+   "Round-up",
+   "https://mathstodon.xyz/@lean/1002",
+   "2026-12-09T09:00:00Z",
+   "https://arxiv.org/abs/2412.00001 and https://github.com/acme/sha-1",
+   "",
+   "masto",
+   ""
+  ],
+  [
+   "u:30eb766c4716c05a",
+   "social",
+   "#leanprover",
+   "Nice paper",
+   "https://mathstodon.xyz/@lean/1001",
+   "2026-12-09T08:00:00Z",
+   "Read this: https://arxiv.org/abs/2412.00001.",
+   "",
+   "masto",
+   "arxiv:2412.00001"
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/777",
+   "news",
+   "Lean Zulip",
+   "Paper",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Paper/near/777",
+   "2026-12-08T20:00:00Z",
+   "Discussing https://arxiv.org/abs/2412.00001",
+   "",
+   "zulip",
+   "arxiv:2412.00001"
+  ],
+  [
+   "arxiv:2412.00001",
+   "paper",
+   "arXiv",
+   "A paper on autoformalization",
+   "https://arxiv.org/abs/2412.00001",
+   "2026-12-08T10:00:00Z",
+   "Summary of the paper.",
+   "A. Author, B. Author",
+   "arxiv-api",
+   "arxiv:2412.00001"
+  ],
+  [
+   "u:80d1a9fab8eddaf4",
+   "news",
+   "Hacker News",
+   "The same story, told twice",
+   "https://example.org/blog/two",
+   "2026-12-07T12:00:00Z",
+   "",
+   "",
+   "hackernews",
+   "u:df690d622fc74480"
+  ],
+  [
+   "u:df690d622fc74480",
+   "blog",
+   "A blog",
+   "The same story, told once",
+   "https://example.org/blog/one",
+   "2026-12-06T12:00:00Z",
+   "One telling.",
+   "",
+   "blog",
+   "u:df690d622fc74480"
+  ],
+  [
+   "u:1efc369117210175",
+   "blog",
+   "A blog",
+   "Pointing at a hidden item",
+   "https://example.org/blog/five",
+   "2026-12-05T06:00:00Z",
+   "",
+   "",
+   "blog",
+   ""
+  ],
+  [
+   "u:f48f648e0cf772bb",
+   "lean",
+   "GitHub",
+   "deepmind/formal-papers-1990s",
+   "https://github.com/deepmind/formal-papers-1990s",
+   "2026-12-05T00:00:00Z",
+   "",
+   "",
+   "lab-repos",
+   "u:fbccfe9a95a4bae0"
+  ],
+  [
+   "u:701e8e039ff11910",
+   "blog",
+   "A blog",
+   "Pointing at no item",
+   "https://example.org/blog/three",
+   "2026-12-04T00:00:00Z",
+   "",
+   "",
+   "blog",
+   ""
+  ],
+  [
+   "u:06006f72343c0520",
+   "blog",
+   "A blog",
+   "Pointing at itself",
+   "https://example.org/blog/four",
+   "2026-12-04T00:00:00Z",
+   "",
+   "",
+   "blog",
+   ""
+  ],
+  [
+   "u:a495c0e3bfb9f670",
+   "paper",
+   "Hugging Face",
+   "Tie A",
+   "https://example.org/tie/a",
+   "2026-12-03T12:00:00Z",
+   "",
+   "",
+   "hf-papers",
+   ""
+  ],
+  [
+   "u:08ce5fa984656690",
+   "blog",
+   "A blog",
+   "Tie B",
+   "https://example.org/tie/b",
+   "2026-12-03T12:00:00Z",
+   "",
+   "",
+   "blog",
+   ""
+  ],
+  [
+   "u:dae70f9159e93cbe",
+   "lean",
+   "GitHub",
+   "deepmind/formal-papers-2026",
+   "https://github.com/deepmind/formal-papers-2026",
+   "2026-12-03T00:00:00Z",
+   "",
+   "",
+   "lab-repos",
+   "u:fbccfe9a95a4bae0"
+  ],
+  [
+   "u:6be6f76418a8b1b3",
+   "lean",
+   "GitHub",
+   "acme/sha-256",
+   "https://github.com/acme/sha-256",
+   "2026-12-02T01:00:00Z",
+   "",
+   "",
+   "lab-repos",
+   ""
+  ],
+  [
+   "u:095dcf723c9a5b03",
+   "lean",
+   "GitHub",
+   "acme/sha-1",
+   "https://github.com/acme/sha-1",
+   "2026-12-02T00:00:00Z",
+   "",
+   "",
+   "lab-repos",
+   ""
+  ],
+  [
+   "u:fbccfe9a95a4bae0",
+   "lean",
+   "GitHub",
+   "deepmind/formal-papers",
+   "https://github.com/deepmind/formal-papers",
+   "2026-12-01T00:00:00Z",
+   "Formal papers.",
+   "",
+   "lab-repos",
+   "u:fbccfe9a95a4bae0"
+  ],
+  [
+   "u:ef6bd4c4ad9bf237",
+   "blog",
+   "A blog",
+   "Unreadable, with an earlier date",
+   "https://example.org/early",
+   "2026-11-31T12:00:00Z",
+   "",
+   "",
+   "blog",
+   ""
+  ],
+  [
+   "u:fb2e7cce820b0074",
+   "blog",
+   "A blog",
+   "An unreadable date",
+   "https://example.org/bad-date",
+   "2026-11-31T00:00:00Z",
+   "",
+   "",
+   "blog",
+   ""
+  ],
+  [
+   "u:b8674f129b6d83d0",
+   "blog",
+   "A blog",
+   "A score without a verdict",
+   "https://example.org/no-verdict",
+   "2026-11-28T00:00:00Z",
+   "",
+   "",
+   "blog",
+   ""
+  ]
+ ],
+ "synonyms": [
+  [
+   "lean",
+   "lean4",
+   "lean 4"
+  ],
+  [
+   "coq",
+   "rocq"
+  ]
+ ]
+}

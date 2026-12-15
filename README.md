@@ -153,6 +153,40 @@ A run can write a recording of everything it depended on, and the recording can 
 - The replay's network guard covers this Python process only: its socket connections and datagram sends and its host-name lookups. To be sure nothing reaches the network, replay where the operating system denies it, for example in `docker run --network none`.
 - A run with Claude costs as much as any other.
 
+### Build the published files, and test single functions
+
+Two more tools for testing the planned Lean backend against Python (issue #18; docs/LEAN_BACKEND.md, "Build mode" and "The single-function driver"):
+
+```
+.venv/bin/python -m news.build --data-dir ../news-data-copy --out ../news-built \
+    --config config/sources.yaml --synonyms config/search_synonyms.yaml               # news.json, hidden.json, search.json, feed.xml
+.venv/bin/python -m news.eval_inputs --seed 1 --size 100 > ../calls.jsonl            # 100 generated calls of each function
+.venv/bin/python -m news.eval_inputs --data-dir ../news-data-copy > ../stored.jsonl  # calls on every stored item
+.venv/bin/python -m news.eval < ../calls.jsonl > ../answers.jsonl                    # one answer per call
+```
+
+- `news.build` reads the archive with the run's checks, the config and the synonyms, and writes the four published files with the same code the hourly run uses. On the archive a run left, and with the config, synonyms, schema and code that run had, it writes the files that run published, byte for byte: the data branch holds the archive, the code checkout the rest, so name both revisions when you compare. The output folder must not exist yet (an empty one is refused too), and must lie outside the code checkout and the data folder; the files are written in a folder beside it and moved in with one rename. When the data folder has a `meta.json`, its count of stored items must match the archive. It exits with 0 when the files are written, 2 when an input or the folder is refused (nothing is written then), and 1 for any other error.
+- One rule while it runs, as for a recording: nothing else may change the data folder, or rename the folders above the output folder, until the build ends. It checks those paths once, then reads and writes by them.
+- `news.eval` reads one call per line, such as `{"fn": "normalize_url", "args": ["HTTPS://Example.org/a/"]}`, and writes one answer per line, `{"ok": ...}` or `{"error": KIND}`, where KIND is `bad_line`, `unknown_function`, `bad_arguments` or `bad_link`. The hand-written cases and their answers are in `tests/fixtures/eval/`. After a deliberate change to a function, write the answers to a new file beside the old ones, and move it over them only when the driver exited with 0 and wrote one answer per case; then review the diff:
+
+  ```
+  tmp=$(mktemp tests/fixtures/eval/expected.jsonl.XXXXXX) &&
+    { .venv/bin/python -m news.eval < tests/fixtures/eval/cases.jsonl > "$tmp" &&
+      [ "$(wc -l < "$tmp")" = "$(wc -l < tests/fixtures/eval/cases.jsonl)" ] &&
+      chmod 644 "$tmp" && mv "$tmp" tests/fixtures/eval/expected.jsonl || { rm -f "$tmp"; false; }; }
+  ```
+
+- To compare two backends, use the calls only when `news.eval_inputs` exited with 0 and wrote the number of calls expected: 20 times `--size` for `--seed`, and at least 8 (the calls on the whole archive) for `--data-dir`. Then compare the answers only when both drivers exited with 0 and wrote one answer per call. A failed `news.eval_inputs` leaves an empty file, and two drivers given no calls agree on nothing:
+
+  ```
+  .venv/bin/python -m news.eval_inputs --seed 1 --size 100 > ../calls.jsonl &&
+    [ "$(wc -l < ../calls.jsonl)" = 2000 ] &&
+    .venv/bin/python -m news.eval < ../calls.jsonl > ../answers.jsonl &&
+    [ "$(wc -l < ../answers.jsonl)" = 2000 ]
+  ```
+
+- `news.eval_inputs --data-dir` writes the whole corpus, every stored text included, to standard output (`--size` goes with `--seed` only): send it to a file outside the repository, like the copy it comes from.
+
 ## Add or remove a source
 
 Edit `config/sources.yaml`. Copy an existing entry, give it a new `id`, and set:

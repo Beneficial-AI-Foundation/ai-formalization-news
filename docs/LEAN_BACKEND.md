@@ -677,19 +677,22 @@ On every pull request:
   written as UTF-8, stops the run before any request or write; every output is encoded before the
   first file is replaced (D52).
 - Single functions: a small Lean command (`news-lean eval`) reads JSON lines, each naming a pure
-  function and its arguments, and writes one line per call with the result or the error; a Python
-  test sends the same lines to the Python functions. Each function has an adapter for its
-  signature: a function that changes a document returns the changed document (`rank_document`
-  returns it with the ids it left unranked), the platform map is passed as data, keywords as the
-  phrases to compile, and the same-story answer check is its own function in both backends
-  (`accept_matches`, D52). Inputs are generated from fixed seeds (links, including bad percent
-  escapes, `+`, blank and repeated parameters, Unicode spaces, control characters and full-width
-  colons; titles in many scripts; HTML references such as `&notit;`, `&#x80;` and `&#0;`; archives
-  with groups, ties, unreadable dates and every state of `same_as`), plus every stored item. Pull
-  requests run a sample; a weekly job runs millions of links.
+  function and its arguments, and writes one line per call with the result or the error; Python's
+  driver (`python -m news.eval`) answers the same lines, and the two outputs must be equal byte for
+  byte. Each function has an adapter for its signature: a function that changes a document returns
+  the changed document (`rank_document` returns it with the ids it left unranked), the platform map
+  is passed as data, keywords as the phrases to compile, and the same-story answer check is its own
+  function in both backends (`accept_matches`, D52). Inputs are hand-written cases with their
+  expected results (`tests/fixtures/eval/`), calls generated from fixed seeds (links, including bad
+  percent escapes, `+`, blank and repeated parameters, Unicode spaces, control characters and
+  full-width colons; titles in many scripts; HTML references such as `&notit;`, `&#x80;` and `&#0;`;
+  archives with groups, ties, unreadable dates and every state of `same_as`), and calls on every
+  stored item. Pull requests run a sample; a weekly job runs millions of links. "The single-function
+  driver" below gives the line format, the functions and the error kinds (D56).
 - The stored archive: each backend builds `news.json`, `hidden.json`, `search.json` and `feed.xml`
   from one pinned input (an archive and its config) into an empty folder, and the files must be
-  identical; the inputs are the latest data-branch archive and a snapshot kept in the tests.
+  identical; the inputs are the latest data-branch archive and a snapshot kept in the tests
+  (`tests/fixtures/build/`). Python's build mode is `python -m news.build` (below).
 - The `curl` adapter against a local test server: redirects (a change of host, of port on the same
   host, and a downgrade to HTTP, each dropping credentials), a cookie set by one reply and sent with
   the next, compressed replies, conditional requests, final headers, timeouts, exhausted retries and
@@ -723,6 +726,204 @@ Alongside the live job:
 Parity of a run ends where its files are written. Committing and pushing them
 (`.github/scripts/data_branch.sh`) has its own tests, and the Lean backend does not change it. The
 site build is compared on its own (see "The switch").
+
+### Build mode
+
+`python -m news.build --data-dir IN --out DIR [--config PATH] [--synonyms PATH]` reads IN's archive
+with the run's checks (`Archive(IN, Validator())`), the config (default `config/sources.yaml`), the
+synonyms (default `config/search_synonyms.yaml`, where a missing file means none, as in a run; a file
+named with `--synonyms` must exist when it is opened) and the schema, and writes `news.json`,
+`hidden.json`, `search.json` and `feed.xml` into DIR. The hourly run builds the same four files with
+the same function, `build_outputs` in `news/build.py` (D56): groups, both documents and their ranks,
+the schema checks (both documents, then every archive month), `search.json` and the feed. So build
+mode on the archive a run left gives the files that run published, byte for byte, when it also has
+that run's config, synonyms, schema and code: the data branch holds the archive and the published
+files, and the code checkout the rest. A comparison names both revisions.
+
+The data folder is checked before anything is read, the same way for build mode and for the calls on
+stored items (`archive_months`): IN must be a folder; `archive` must be a real folder, not a link,
+listed once, with any error refused (rather than read as empty); each month file in it must be a
+regular file, not a link, and UTF-8 text. When IN has a `meta.json`, it is read once as a regular
+file, not a link, as JSON with no key twice, and its `counts.archive_total` must be a whole number
+equal to the rows loaded, so a copy whose month files went missing is refused rather than read as a
+smaller archive; with no `archive` folder that number must be 0, as after a first run that stored
+nothing. An archive kept without a `meta.json` (such as the tests' snapshot) is taken as it is, but
+then a folder with no `archive` is refused. A month nested deeper than Python's JSON reader goes is
+refused too.
+
+DIR must not exist (Jin's ruling of 15 Dec 2026: build mode makes a new folder; an existing empty one
+is refused too); it must not be a link, nor be, contain or lie inside the code checkout (which holds
+`data/`, `data-branch/`, `site/` and `_site/`), IN or IN's archive, in both directions (the rule of a
+recording, D55); and no parent of it may be a file. Every input is read and every file built and
+encoded first. Then the four files are written into a private staging folder beside DIR (mode 0700);
+just before the rename it is given the mode an ordinary new folder gets (0o777 less the umask), and
+it is renamed to DIR's name. If something holds that name by then (another build, a file or a link),
+the build is refused, nothing is written, and only the staging folder is removed, owner access given
+back to it first; if removing it fails, standard error names it. Any other error while publishing
+keeps its own diagnostic and exits 1, with the staging folder removed the same way. Exit status: 0
+when the four files are written; 2, with `[build] refused: ...` on standard error and nothing
+written, when DIR or an input is refused (a data folder, archive, `meta.json`, config or synonyms
+file that fails its check, is missing or cannot be read, a schema error in an output, or DIR's name
+taken during the build); 1 for any other error.
+
+One rule, as for a recording (D55): while a build runs, nothing else may change IN (its archive,
+months and `meta.json`) or rename DIR's parent folders. Build mode checks its inputs and its output
+path once, then reads and writes by those paths; something that changed them meanwhile could make
+it read another archive, or write elsewhere. A build that keeps to the rule writes only DIR.
+
+### The single-function driver
+
+`python -m news.eval` reads calls from standard input and writes answers to standard output.
+
+- Lines: the input is split at `\n` only (a U+2028 or a `\r` is part of its line); a final `\n` ends
+  the last line rather than starting an empty one. Each line is one call, `{"fn": NAME, "args":
+  [...]}`, optionally with `"note"`, a text that is ignored. Each call gives exactly one output line,
+  in order: `{"ok": RESULT}` or `{"error": KIND}`.
+- Output: each line is written as `events.jsonl` lines are (D55): Python's `json.dumps` with
+  `ensure_ascii=True`, so keys keep their order, every character outside ASCII is a `\uXXXX` escape
+  in lower-case hex (a pair of them outside the BMP), `", "` and `": "` separate items, and a float is
+  Python's shortest form that reads back the same (only `rank` is a float). Then `\n`. The output is
+  pure ASCII.
+- Each answer is flushed as it is written, so a client may send one call and wait for its answer.
+- Exit status: 0 when every line got its answer. A call that fails in a way no kind names is a fault
+  of the driver or the function: the driver writes no line for it, writes its line number and the
+  error's type on standard error, and stops with status 1. The tests check that no hand-written,
+  generated or stored call does this.
+- Comparing two backends: the calls are made first, and used only when `news.eval_inputs` exited
+  with 0 and wrote the calls expected (20 × K for `--seed N --size K`; for `--data-dir`, at least the
+  8 calls on the whole archive, whatever the items); then each driver answers them, and the two
+  outputs are compared only when both drivers exited with 0 and wrote one answer per call. An empty
+  file of calls, as a failed `news.eval_inputs` leaves, would otherwise pass as two equal, empty
+  outputs.
+
+Error kinds, each decided by a rule on the input, in this order:
+
+- `bad_line`: the line is not UTF-8, or not one JSON value (white space around it is allowed), or the
+  value is not an object; or it has a key twice in one object, a number with a fraction or an
+  exponent, `NaN` or an infinity, or a whole number of more than 18 digits (the archive's number
+  rule, D51), with one exception: the `rank` of an item in `rank_document`'s document
+  (`args[0].items[*].rank`) may be any number a float holds, written in any form (as
+  `1000000000000000000`, `1e18` or `1000000000000000000.0`), as `news.json` and `hidden.json` write
+  it, since the function leaves it out and works it out again (a rank past a float's range, such as
+  `1e400`, is still a bad line); or a text with a lone surrogate (an unpaired `\ud800` escape); or objects and arrays
+  nested more than 20 deep, the line's own object included; or the object has a key other than `fn`,
+  `args` and `note`, lacks `fn` or `args`, or `fn` is not a text, `args` not an array, or `note` not a
+  text.
+- `unknown_function`: `fn` is not one of the 20 names below, compared exactly.
+- `bad_arguments`: `args` does not fit the function: the wrong number, a value of the wrong JSON
+  type, or a value outside the function's domain (the terms below, and two limits of Python's own:
+  a date `parse_iso` reads whose offset takes it outside years 1 to 9999 in UTC, such as
+  `0001-01-01T00:00:00+01:00`, where `parse_iso` raises `OverflowError`; and a text given to
+  `strip_html` or `clean_line` that holds, as `html.unescape` gets it (for `strip_html`, once its line
+  breaks and tags are taken out), `&#` followed by more than 4,300 decimal digits, which CPython by
+  default refuses to convert; a hex reference has no such limit). The second is decided by that rule
+  on the text, before the call, which then runs with no limit on converting digits, so the answer
+  does not depend on the interpreter's own setting. The driver goes on with the next call. Both
+  limits are follow-ups in `docs/IMPLEMENTATION_NOTES.md` (D56).
+- `bad_link`: `normalize_url` refuses the link (the rule below), for `normalize_url`, `make_id` and
+  `link_id` alike. Only that call decides it: `make_id` and `link_id` then run on the link outside
+  it, so a failure after the link normalised is a fault, not a `bad_link`.
+
+Terms for the arguments:
+
+- A **row**: an object the archive's row check accepts (`row_problem` finds nothing, D52): the item
+  schema, as the only row of a month file (so no `group` or `rank`), a link that normalises, and
+  texts that can be written as UTF-8. **Items**: an array of rows with no id twice.
+- **Platforms**: an object from source id to a non-empty text, the platform map as data; a source id
+  not in it is its own platform, as `platform_of` reads a source with no `platform` setting or one no
+  longer in the config.
+- **Groups**: an object from item id to the lead's item id, or null for none; both by the schema's
+  rule for an item id, as Python's schema check applies it (`re.search`, where `$` also matches before
+  a final line break).
+- A **document**: an object that passes the schema of `news.json` and `hidden.json` (no `month`),
+  whose items are rows once `group` and `rank` are left out, with no id twice.
+
+The functions, their arguments and their results:
+
+| `fn` | `args` | `ok` |
+| --- | --- | --- |
+| `normalize_url` | link (text) | the link normalised; or `bad_link` |
+| `make_id` | link (text) | the item id; or `bad_link` |
+| `link_id` | link (text) | `u:` and the hash of the normalised link; or `bad_link` |
+| `normalize_title` | title (text) | text |
+| `title_key` | title (text) | text, or null for a title too short to compare |
+| `strip_html` | text or null | text |
+| `clean_line` | text or null | text |
+| `truncate` | text, limit (whole number, at least 1) | text |
+| `item_matches` | phrases (array of texts), item (a row) | whether the item matches the phrases compiled by `compile_keywords` |
+| `title_starts_with` | text, phrases (array of non-empty texts) | true or false |
+| `parse_iso` | text or null | the time in UTC as `YYYY-MM-DDTHH:MM:SS.ffffffZ` (always six digits of microseconds), or null |
+| `sort_newest_first` | items | the items, newest first |
+| `with_coverage` | target (a row), incoming (a row) | the changed row, or null for no change |
+| `group_ids` | items | an object from each grouped id to its lead, keys in code-point order |
+| `point_units` | lead (a row), members (items, at least one), platforms | a whole number |
+| `rank_document` | a document, platforms | `{"document": ..., "unranked": [ids]}`: the document with its items replaced by ranked copies, and the ids left unranked, in order |
+| `news_document` | items, groups | the document |
+| `hidden_document` | items | the document |
+| `search_document` | items, synonyms (array of arrays of texts), groups | the document |
+| `accept_matches` | answers (array of `[id, same_as]` text pairs), check (items), sent (an object from each row's own id to that row; each checked row is the row sent under its id, equal as JSON, keys in any order) | `{"matches": ..., "errors": [texts]}`: matches as an object from id to an id or null, keys in code-point order; the error lines in order |
+
+Maps whose order nothing reads (the result of `group_ids`, the matches of `accept_matches`) are
+written with their keys in code-point order, so neither backend has to copy the other's order of
+insertion. Items and documents keep their keys and items in the order the function gives them.
+
+A link is refused (`bad_link`) by the checks of Python 3.12's `urlsplit` and by one rule of our own.
+`normalize_url` first trims the link (`str.strip`, every Unicode white space); `urlsplit` then drops
+C0 controls and spaces at its start and every tab, `\r` and `\n`. When what follows the scheme (if
+any) starts with `//`, the network location runs to the next `/`, `?` or `#`, and is refused when:
+
+- it holds a `[` without a `]`, or a `]` without a `[`;
+- it holds both (anywhere in it), and in the part after its last `@`: there is text before a `[`; or
+  the host, from the first `[` to the next `]` (or to the end when there is none), is followed by
+  something that does not start with `:`; or that host is neither an IPv6 address (an IPv4 one is
+  refused) nor an IPvFuture form (`v`, one or more hex digits, `.`, and at least one more character);
+  when that part has no `[`, its text up to the first `:` must be an IPvFuture form. So
+  `https://u]@[::1/` passes, with `::1` as the host;
+- it is not ASCII, and its NFKC form, with `@`, `:`, `#` and `?` taken out first, differs and holds
+  one of `/`, `?`, `#`, `@` and `:` (a full-width colon becomes `:`).
+
+Our own rule: the link has no host, that is the network location is empty once lower-cased and
+stripped of its scheme's default port (`:80` for http, `:443` for https, however often repeated), as
+for `/blog/post`, `https:example.org` and `https://:443/`.
+
+Last, the link is written out again from its parts (the network location lower-cased and without the
+default port, the query re-encoded, the fragment kept only for a Zulip message) and that text goes
+through the same `urlsplit` checks once more, as `normalize_url` looks again for an arXiv link. Taking
+off the port can change the brackets: `https://u]@[::443/` passes the first checks (its host is
+`::443`) but is written again as `https://u]@[:/`, whose host `:` is no IPv6 address, so it is
+refused; `https://u]@[::1:443/` becomes `https://u]@[::1/`, which passes. `make_id` and `link_id`
+refuse the same links, as both normalise first.
+
+Inputs:
+
+- Hand-written cases, `tests/fixtures/eval/cases.jsonl`, with Python's answers in
+  `expected.jsonl`, line for line: each function's cases and refusals, and every error kind. They are
+  synthetic, and use only characters both Python 3.10 and 3.12 read the same way.
+- Python 3.12's answers where 3.10 differs: `tests/fixtures/eval/cases-3.12.jsonl` and
+  `expected-3.12.jsonl` (dates in the basic form, week dates, a fraction of one digit, a comma or seven
+  digits, an offset without a colon, and bracketed hosts), checked only on Python 3.12, which CI's test
+  job runs; written with 3.12.16.
+- Generated calls: `python -m news.eval_inputs --seed N --size K` writes K calls of each function from
+  the seed (100 by default), the same bytes on Python 3.10 and 3.12; the Lean side reads the file
+  rather than reproducing Python's random source.
+- Calls on stored items: `python -m news.eval_inputs --data-dir DIR` writes, for every item of DIR's
+  archive (with the config and synonyms), calls the hourly run makes: the item's link and dates; then
+  the archive's order (on the rows as loaded: month files in name order, rows in file order),
+  groups, documents, ranks and search rows. It also writes synthetic probes over stored items, which
+  the run does not make with these arguments: the title starts of the item's own source on its stored
+  title (none for a source without them or no longer in the config; for a social feed, on its stored
+  text as well), where the run checks the title and text as delivered, before they are cleaned (two
+  spaces in `Merge  pull request 9` become one, which changes the answer); the title and text
+  functions on its title and text; its keyword match; its coverage by itself; its points alone; and
+  the stored `same_as` answers checked against every visible item. Each call's `note` names its item
+  and argument, and a probe's ends `(probe)`. The whole corpus goes to standard output (`--size` is
+  refused); it holds the archive's text, so it stays outside the repository.
+
+Python 3.10 and 3.12 read some dates differently: `parse_iso` uses `datetime.fromisoformat`, which
+from Python 3.11 also reads forms such as `20261123T031700Z`, a fraction of one digit or a comma
+(`.5`, `,5`), week dates and an offset without a colon. Their Unicode tables differ too (13.0 and
+15.0), which changes `normalize_title`, lower-casing and white space for characters assigned since.
+The hourly job runs Python 3.12, which the Lean backend follows.
 
 ### The switch
 

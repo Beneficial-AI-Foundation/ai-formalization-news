@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "month": "2026-11",
+ "items": [
+  {
+   "id": "u:ef6bd4c4ad9bf237",
+   "type": "blog",
+   "source": "A blog",
+   "source_id": "blog",
+   "title": "Unreadable, with an earlier date",
+   "url": "https://example.org/early",
+   "authors": [],
+   "published": "2026-11-31T12:00:00Z",
+   "fetched": "2026-11-30T10:00:00Z",
+   "source_text": "",
+   "summary": null,
+   "score": 3,
+   "relevant": true,
+   "earliest_published": "2026-11-29T00:00:00Z"
+  },
+  {
+   "id": "u:fb2e7cce820b0074",
+   "type": "blog",
+   "source": "A blog",
+   "source_id": "blog",
+   "title": "An unreadable date",
+   "url": "https://example.org/bad-date",
+   "authors": [],
+   "published": "2026-11-31T00:00:00Z",
+   "fetched": "2026-11-30T09:00:00Z",
+   "source_text": "",
+   "summary": null,
+   "score": 3,
+   "relevant": true
+  },
+  {
+   "id": "u:b8674f129b6d83d0",
+   "type": "blog",
+   "source": "A blog",
+   "source_id": "blog",
+   "title": "A score without a verdict",
+   "url": "https://example.org/no-verdict",
+   "authors": [],
+   "published": "2026-11-28T00:00:00Z",
+   "fetched": "2026-11-28T01:00:00Z",
+   "source_text": "",
+   "summary": null,
+   "score": 5,
+   "relevant": null
+  },
+  {
+   "id": "u:5be26b1eed8ad525",
+   "type": "blog",
+   "source": "A blog",
+   "source_id": "blog",
+   "title": "Also off topic",
+   "url": "https://example.org/blog/hidden-two",
+   "authors": [],
+   "published": "2026-11-20T00:00:00Z",
+   "fetched": "2026-11-21T00:00:00Z",
+   "source_text": "",
+   "summary": null,
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  }
+ ]
+}

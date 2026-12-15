@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+ <id>https://example.org/snapshot/</id>
+ <title>Snapshot news (Beneficial AI Foundation)</title>
+ <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
+ <updated>2026-12-20T10:00:00Z</updated>
+ <link href="https://example.org/snapshot/" rel="alternate" type="text/html" />
+ <link href="https://example.org/snapshot/feed.xml" rel="self" type="application/atom+xml" />
+ <author>
+  <name>Beneficial AI Foundation</name>
+ </author>
+ <entry>
+  <id>https://mathstodon.xyz/@lean/1004</id>
+  <title>Late post</title>
+  <link href="https://mathstodon.xyz/@lean/1004" rel="alternate" />
+  <published>2026-12-20T10:00:00Z</published>
+  <updated>2026-12-20T10:00:00Z</updated>
+  <author>
+   <name>#leanprover</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Old news: https://github.com/deepmind/formal-papers (#leanprover)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@lean/1003</id>
+  <title>Cut post</title>
+  <link href="https://mathstodon.xyz/@lean/1003" rel="alternate" />
+  <published>2026-12-09T10:00:00Z</published>
+  <updated>2026-12-09T10:00:00Z</updated>
+  <author>
+   <name>#leanprover</name>
+  </author>
+  <category term="social" />
+  <summary type="text">See https://github.com/acme/sha-256 and more… (#leanprover)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@lean/1002</id>
+  <title>Round-up</title>
+  <link href="https://mathstodon.xyz/@lean/1002" rel="alternate" />
+  <published>2026-12-09T09:00:00Z</published>
+  <updated>2026-12-09T09:00:00Z</updated>
+  <author>
+   <name>#leanprover</name>
+  </author>
+  <category term="social" />
+  <summary type="text">https://arxiv.org/abs/2412.00001 and https://github.com/acme/sha-1 (#leanprover)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2412.00001</id>
+  <title>A paper on autoformalization</title>
+  <link href="https://arxiv.org/abs/2412.00001" rel="alternate" />
+  <published>2026-12-08T10:00:00Z</published>
+  <updated>2026-12-09T08:00:00Z</updated>
+  <author>
+   <name>A. Author</name>
+  </author>
+  <author>
+   <name>B. Author</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Summary of the paper. (arXiv, and 2 related items)</summary>
+  <content type="text">Summary of the paper. (arXiv)
+
+Related items:
+- Nice paper (#leanprover): https://mathstodon.xyz/@lean/1001
+- Paper (Lean Zulip): https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Paper/near/777</content>
+ </entry>
+ <entry>
+  <id>https://example.org/blog/one</id>
+  <title>The same story, told once</title>
+  <link href="https://example.org/blog/one" rel="alternate" />
+  <published>2026-12-06T12:00:00Z</published>
+  <updated>2026-12-07T12:00:00Z</updated>
+  <author>
+   <name>A blog</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">One telling. (A blog, and 1 related item)</summary>
+  <content type="text">One telling. (A blog)
+
+Related items:
+- The same story, told twice (Hacker News): https://example.org/blog/two</content>
+ </entry>
+ <entry>
+  <id>https://example.org/blog/five</id>
+  <title>Pointing at a hidden item</title>
+  <link href="https://example.org/blog/five" rel="alternate" />
+  <published>2026-12-05T06:00:00Z</published>
+  <updated>2026-12-05T06:00:00Z</updated>
+  <author>
+   <name>A blog</name>
+  </author>
+  <category term="blog" />
+ </entry>
+ <entry>
+  <id>https://github.com/deepmind/formal-papers</id>
+  <title>deepmind/formal-papers</title>
+  <link href="https://github.com/deepmind/formal-papers" rel="alternate" />
+  <published>2026-12-01T00:00:00Z</published>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author>
+   <name>GitHub</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Formal papers. (GitHub, and 2 related items)</summary>
+  <content type="text">Formal papers. (GitHub)
+
+Related items:
+- deepmind/formal-papers-1990s (GitHub): https://github.com/deepmind/formal-papers-1990s
+- deepmind/formal-papers-2026 (GitHub): https://github.com/deepmind/formal-papers-2026</content>
+ </entry>
+ <entry>
+  <id>https://example.org/blog/three</id>
+  <title>Pointing at no item</title>
+  <link href="https://example.org/blog/three" rel="alternate" />
+  <published>2026-12-04T00:00:00Z</published>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <author>
+   <name>A blog</name>
+  </author>
+  <category term="blog" />
+ </entry>
+ <entry>
+  <id>https://example.org/blog/four</id>
+  <title>Pointing at itself</title>
+  <link href="https://example.org/blog/four" rel="alternate" />
+  <published>2026-12-04T00:00:00Z</published>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <author>
+   <name>A blog</name>
+  </author>
+  <category term="blog" />
+ </entry>
+ <entry>
+  <id>https://example.org/tie/a</id>
+  <title>Tie A</title>
+  <link href="https://example.org/tie/a" rel="alternate" />
+  <published>2026-12-03T12:00:00Z</published>
+  <updated>2026-12-03T12:00:00Z</updated>
+  <author>
+   <name>Hugging Face</name>
+  </author>
+  <category term="paper" />
+ </entry>
+ <entry>
+  <id>https://example.org/tie/b</id>
+  <title>Tie B</title>
+  <link href="https://example.org/tie/b" rel="alternate" />
+  <published>2026-12-03T12:00:00Z</published>
+  <updated>2026-12-03T12:00:00Z</updated>
+  <author>
+   <name>A blog</name>
+  </author>
+  <category term="blog" />
+ </entry>
+ <entry>
+  <id>https://github.com/acme/sha-256</id>
+  <title>acme/sha-256</title>
+  <link href="https://github.com/acme/sha-256" rel="alternate" />
+  <published>2026-12-02T01:00:00Z</published>
+  <updated>2026-12-02T01:00:00Z</updated>
+  <author>
+   <name>GitHub</name>
+  </author>
+  <category term="lean" />
+ </entry>
+ <entry>
+  <id>https://github.com/acme/sha-1</id>
+  <title>acme/sha-1</title>
+  <link href="https://github.com/acme/sha-1" rel="alternate" />
+  <published>2026-12-02T00:00:00Z</published>
+  <updated>2026-12-02T00:00:00Z</updated>
+  <author>
+   <name>GitHub</name>
+  </author>
+  <category term="lean" />
+ </entry>
+ <entry>
+  <id>https://example.org/early</id>
+  <title>Unreadable, with an earlier date</title>
+  <link href="https://example.org/early" rel="alternate" />
+  <published>2026-11-31T12:00:00Z</published>
+  <updated>2026-11-31T12:00:00Z</updated>
+  <author>
+   <name>A blog</name>
+  </author>
+  <category term="blog" />
+ </entry>
+ <entry>
+  <id>https://example.org/bad-date</id>
+  <title>An unreadable date</title>
+  <link href="https://example.org/bad-date" rel="alternate" />
+  <published>2026-11-31T00:00:00Z</published>
+  <updated>2026-11-31T00:00:00Z</updated>
+  <author>
+   <name>A blog</name>
+  </author>
+  <category term="blog" />
+ </entry>
+ <entry>
+  <id>https://example.org/no-verdict</id>
+  <title>A score without a verdict</title>
+  <link href="https://example.org/no-verdict" rel="alternate" />
+  <published>2026-11-28T00:00:00Z</published>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <author>
+   <name>A blog</name>
+  </author>
+  <category term="blog" />
+ </entry>
+</feed>

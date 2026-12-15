@@ -1,0 +1,57 @@
+# The config of the build snapshot (tests/test_build_eval.py): synthetic sources, pinned here so
+# that a change to config/sources.yaml does not change the snapshot's files.
+
+site:
+  title: Snapshot news
+  url: https://example.org/snapshot/
+
+keywords:
+  - Lean 4
+  - formal verification
+
+sources:
+  - id: arxiv-api
+    name: arXiv
+    kind: arxiv
+    type: paper
+    platform: arxiv
+
+  - id: hf-papers
+    name: Hugging Face
+    kind: hf_papers
+    type: paper
+    platform: arxiv
+    url: https://example.org/hf.json
+
+  - id: hackernews
+    name: Hacker News
+    kind: hackernews
+    type: news
+
+  - id: masto
+    name: "#leanprover"
+    kind: feed
+    type: social
+    platform: mastodon
+    url: https://example.org/masto.rss
+    exclude_title_starts: ["Round-up", "RT #"]
+
+  - id: lab-repos
+    name: GitHub
+    kind: github_repos
+    type: lean
+    platform: github
+    orgs: [deepmind, acme]
+
+  - id: blog
+    name: A blog
+    kind: feed
+    type: blog
+    url: https://example.org/blog.rss
+    filter: keywords
+    exclude_title_starts: ["Merge pull request", "Bump"]
+
+  - id: zulip
+    name: Lean Zulip
+    kind: zulip
+    type: news

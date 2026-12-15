@@ -19,7 +19,7 @@ from news.config import load_config
 from news.dedup import SeenStore, link_id, make_id, normalize_url
 from news.fetch import prepare_items
 from news.net import FetchError
-from news import run as run_module
+from news import build as build_module
 from news.run import run
 from news.sources import FetchContext, SourceResult, arxiv, arxiv_rss, feed, hf_papers
 from news.store import Archive, SchemaError, Validator, dump_json, write_if_changed
@@ -242,7 +242,7 @@ def test_output_that_cannot_be_written_leaves_every_file_as_it_was(tmp_path, mon
     before = _all_files(tmp_path)
     # The second run has a new item, so the archive, news.json and the rest would change, and a
     # feed.xml that cannot be written (it comes after them in the order of writing).
-    monkeypatch.setattr(run_module, "build_atom", lambda items, site: "<feed>\ud800</feed>")
+    monkeypatch.setattr(build_module, "build_atom", lambda items, site: "<feed>\ud800</feed>")
     with pytest.raises(ValueError) as failed:
         _run(tmp_path, FixtureFetcher({"xena": NEW_POST}), now=NOW + timedelta(hours=7), ignore_schedule=True)
     assert _all_files(tmp_path) == before
