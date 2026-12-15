@@ -57,11 +57,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 134,
-    "hn_comments": 122
+    "hn_points": 141,
+    "hn_comments": 127
    },
    "same_as": null,
-   "rank": 20816.81602
+   "rank": 20816.856706
   },
   {
    "id": "u:fb65d8650da287a4",
@@ -196,7 +196,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 36,
-    "hn_comments": 23
+    "hn_comments": 24
    },
    "same_as": null,
    "rank": 20816.098572
