@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-14T16:26:28Z",
+ "updated": "2026-12-15T06:37:00Z",
  "items": [
+  {
+   "id": "arxiv:2612.22225",
+   "type": "paper",
+   "source": "arXiv cs.FL",
+   "source_id": "arxiv-api",
+   "title": "Positivity Is Undecidable for Polynomial Maps",
+   "url": "https://arxiv.org/abs/2612.22225",
+   "authors": [
+    "Marcel Moosbrugger"
+   ],
+   "published": "2026-12-14T13:19:18Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "We show that the Positivity problem is undecidable for polynomial maps, or equivalently for polynomial recursive sequences, even over the integers. The proof is a reduction from the halting problem of two-counter machines: from a machine and a configuration we construct a polynomial map and an initial point such that the machine halts if and only if one coordinate of the orbit ever exceeds another. As a consequence, the halting problem is undecidable for loops that iterate a polynomial map under a linear guard. The proof rests on an elementary observation: on the lengths of positive…",
+   "summary": "Shows the Positivity problem is undecidable for polynomial maps by reduction from the two-counter machine halting problem.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20801.555069
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/649912159",
    "type": "news",
@@ -20,6 +39,123 @@
    "relevant": false,
    "hidden": true,
    "rank": 20801.423935
+  },
+  {
+   "id": "arxiv:2612.21405",
+   "type": "paper",
+   "source": "arXiv cs.FL",
+   "source_id": "arxiv-api",
+   "title": "Two Directions of FSM Stepping: Deriving KMP, Boyer-Moore, Character-Class, and $\\varepsilon$-Free Regular-Expression Matchers via Path-Sensitive Binding-Time Analysis",
+   "url": "https://arxiv.org/abs/2612.21405",
+   "authors": [
+    "Christopher Dutchyn"
+   ],
+   "published": "2026-12-14T03:14:50Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Multiple derivations of settled theorems matter because a structural proof supplies a transferable lens across neighboring problems. Starting from a naive all-matches runner sliding a length-$N$ single-window finite-state machine across a buffer $B$, we parameterize stepping direction (forward $\\rightarrow$ vs. retrograde $\\leftarrow$) and specialize restarts via path-sensitive information propagation over the powerset lattice $\\mathcal{K} = (\\mathcal{P}(Σ), \\subseteq)$. Over literal strings, forward specialization derives Weak KMP ($π$) and Strong KMP ($\\mathrm{next}$), while retrograde…",
+   "summary": "Derives KMP, Boyer-Moore and regex matchers by path-sensitive binding-time analysis of finite-state machine stepping directions.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20801.135301
+  },
+  {
+   "id": "arxiv:2612.21318",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Quadratic lower bounds for recursive teaching, no-clash teaching and stable sample compression",
+   "url": "https://arxiv.org/abs/2612.21318",
+   "authors": [
+    "Fabricio Benevides",
+    "Arthur da Cunha",
+    "Allen Ibiapina",
+    "Rafael Fernandes Moura"
+   ],
+   "published": "2026-12-14T01:42:32Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "For every sufficiently large integer $d$ we construct a finite binary concept class of VC dimension $d$ in which every concept has the same teaching dimension $r$, where $c\\,d^2 \\le r \\le C\\,d^2$ for absolute constants $c, C > 0$, and whose recursive and no-clash teaching dimensions are also equal to $r$. This gives a negative answer to the question of Simon and Zilles on the linearity of recursive teaching dimension in the VC dimension, and to the question of Kirkpatrick, Simon and Zilles whether the no-clash teaching dimension is bounded by the VC dimension. Together with the quadratic…",
+   "summary": "Constructs binary concept classes with quadratic lower bounds on recursive, no-clash and stable sample compression teaching dimensions.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20801.071204
+  },
+  {
+   "id": "arxiv:2612.20278",
+   "type": "paper",
+   "source": "arXiv stat.ML",
+   "source_id": "arxiv-api",
+   "title": "A Matrix Gordon Inequality for Non-Convex Min-Max Problems via Nested Gibbs Measures",
+   "url": "https://arxiv.org/abs/2612.20278",
+   "authors": [
+    "David Bosch"
+   ],
+   "published": "2026-12-12T22:26:19Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Gordon's Gaussian min-max theorem compares $\\min_R\\max_L[\\operatorname{tr}(L^\\top XR)+f(L,R)]$, with $X$ a Gaussian matrix, to an auxiliary problem driven by independent Gaussian vectors. One direction holds on arbitrary compact sets; the other (CGMT) needs convexity. We study the matrix version, in which $L\\in\\mathbb{R}^{n\\times k}$ and $R\\in\\mathbb{R}^{p\\times k}$ are coupled through a full $k\\times k$ Gram matrix, as in multi-index models and time-discretised training trajectories. We assume neither convexity nor anything about the optimisers. Our main tool is a two-level nested Gibbs…",
+   "summary": "Establishes a matrix version of Gordon's Gaussian min-max inequality for non-convex problems using nested Gibbs measures.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20799.934942
+  },
+  {
+   "id": "arxiv:2612.20275",
+   "type": "paper",
+   "source": "arXiv stat.ML",
+   "source_id": "arxiv-api",
+   "title": "A Frozen Gaussian Comparison for High-Dimensional Training Dynamics",
+   "url": "https://arxiv.org/abs/2612.20275",
+   "authors": [
+    "David Bosch"
+   ],
+   "published": "2026-12-12T22:22:28Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Gradient-based training on a Gaussian design is described, in the proportional limit, by dynamical mean-field theory (DMFT). We prove DMFT, with rates, by a single Gaussian comparison applied to the whole trajectory. Gradient flow or descent is the saddle point of one variational problem in time, $Ω(L,R)=\\operatorname{tr}(L^\\top XR)+f(L,R)$, where the data $X$ enters only bilinearly and $f$ is row-separable. For convex losses this is the Brezis-Ekeland-Nayroles principle; for smooth losses it is the causal Martin-Siggia-Rose action. We interpolate between this problem and a decoupled one…",
+   "summary": "Proves dynamical mean-field theory for gradient training on Gaussian designs using a Gaussian comparison argument.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20799.932269
+  },
+  {
+   "id": "arxiv:2612.20162",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "The Harder-Narasimhan Filtration of Training Dynamics",
+   "url": "https://arxiv.org/abs/2612.20162",
+   "authors": [
+    "Akramjit Singh Sandhu"
+   ],
+   "published": "2026-12-12T18:14:56Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "A training run learns the spectral modes of its target in order. We focus on the order defined by the Harder-Narasimhan filtration of a stability function built from the modes' weights and decay rates, where modes with larger rates are learned first, and modes with equal rates are learned as one group. We also find an alternative order in which lighter modes are learned first, depending on the optimizer. For differentiable architectures, Fenchel-Young losses of finite condition number and mirror flows, the residual obeys a linear law whose generator at initialization supplies the modes and…",
+   "summary": "Studies the order in which spectral modes are learned during training, via Harder-Narasimhan filtration and related stability functions.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20799.76037
+  },
+  {
+   "id": "arxiv:2612.19381",
+   "type": "paper",
+   "source": "arXiv cond-mat.mes-hall",
+   "source_id": "arxiv-api",
+   "title": "Supersonic fracture proved from the interatomic potential",
+   "url": "https://arxiv.org/abs/2612.19381",
+   "authors": [
+    "Markus J. Buehler"
+   ],
+   "published": "2026-12-11T20:57:24Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "When the bonds near a crack tip are stiffer than the stretched material around it, the crack outruns the sound speed of that material, as atomistic simulations have shown. Here we prove that this supersonic fracture follows from the interatomic potential alone. For a chain of atoms bonded to a substrate and governed by undamped Newtonian dynamics, with a bilinear potential that makes the bonds at the tip stiffer than the prestretched material behind it, we prove that a steady crack exists that moves faster than the sound speed of the stretched material behind the tip, and that its speed is…",
+   "summary": "Proves that supersonic crack propagation follows from the interatomic potential alone, in a chain-on-substrate model.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20798.873194
   },
   {
    "id": "arxiv:2612.18321",

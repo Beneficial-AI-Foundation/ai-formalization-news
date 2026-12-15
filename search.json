@@ -83,7 +83,7 @@
    "A GitHub repository with a small imperative language, its formal semantics and verification-condition generator in Lean 4, plus an evaluation protocol for LLM…",
    "facebookresearch",
    "lab-lean-repos",
-   ""
+   "arxiv:2612.19763"
   ],
   [
    "u:5406f162ccd2523d",
@@ -254,6 +254,18 @@
    ""
   ],
   [
+   "arxiv:2612.21096",
+   "paper",
+   "arXiv cs.LG",
+   "Neural Certificate Distillation",
+   "https://arxiv.org/abs/2612.21096",
+   "2026-12-13T19:32:12Z",
+   "Proposes decoupling learning from verification for barrier and ranking certificates, distilling neural certificates into forms that are cheaper to verify.",
+   "William Bailkoski, Filip Cano, Mirco Giacobbe, Thomas Henzinger, Konstantin Kueffner",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:088847a9b42007e9",
    "social",
    "#formalverification on Mathstodon",
@@ -302,6 +314,18 @@
    ""
   ],
   [
+   "arxiv:2612.20562",
+   "paper",
+   "arXiv cs.DC",
+   "Continuous Formal Verification of Control Planes in Reinforcement Learning Systems",
+   "https://arxiv.org/abs/2612.20562",
+   "2026-12-13T09:04:53Z",
+   "Presents a framework that derives concurrency constraints from a declarative specification to formally verify control planes in RL systems.",
+   "Zhenyuan Zhou, Ao Zhou, Tong Qiao, Lingkun Long, Yang Su",
+   "arxiv-api",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/649683208",
    "lean",
    "Lean Zulip announcements",
@@ -336,6 +360,18 @@
    "Subrata Ashe",
    "lean-zulip",
    "u:6cd5c664d0de3d7c"
+  ],
+  [
+   "arxiv:2612.20362",
+   "paper",
+   "arXiv cs.LO",
+   "Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems",
+   "https://arxiv.org/abs/2612.20362",
+   "2026-12-13T02:17:05Z",
+   "Introduces Kurt, a proof language where proofs are readable, structured and checked line by line, and lists ten open problems.",
+   "Stefan Harmeling",
+   "arxiv-api",
+   ""
   ],
   [
    "u:9bb58167b7f28530",
@@ -458,6 +494,18 @@
    ""
   ],
   [
+   "arxiv:2612.19882",
+   "paper",
+   "arXiv cs.AI",
+   "AI Agent Governance with Formal Verification",
+   "https://arxiv.org/abs/2612.19882",
+   "2026-12-12T11:43:30Z",
+   "Argues formal verification of the deterministic harness around LLM agents can enforce governance rules for every input, even though model behavior cannot be…",
+   "Jie-Jing Shao, Xiao-Wen Yang, Tao Han, Lan-Zhe Guo, Haiyan Yin",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:fffb822db91073f3",
    "social",
    "#leanprover on Mathstodon",
@@ -482,6 +530,42 @@
    ""
   ],
   [
+   "arxiv:2612.19763",
+   "paper",
+   "arXiv cs.PL",
+   "Leanified Hoare Logic",
+   "https://arxiv.org/abs/2612.19763",
+   "2026-12-12T08:44:58Z",
+   "Describes Leanified Hoare Logic, an embedding of Hoare logic into Lean where the kernel checks proofs against the language's operational semantics, with…",
+   "David Pichardie, Azalea Raad, Sacha-Élie Ayoun, Maya Bechler-Speicher, Akos Hajdu",
+   "arxiv-api",
+   "arxiv:2612.19763"
+  ],
+  [
+   "arxiv:2612.19713",
+   "paper",
+   "arXiv cs.PL",
+   "No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement",
+   "https://arxiv.org/abs/2612.19713",
+   "2026-12-12T06:59:44Z",
+   "Presents VessaCC, a certified C compiler built on a Lean port of CompCert 3.17 with a typed SSA intermediate representation aiming at competitive performance.",
+   "Feiyang Chen, Cong Wang, Fan Long, Haibo Chen",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.19438",
+   "paper",
+   "arXiv cs.LO",
+   "Resolution Width Lower Bounds by Computable Fixpoints (Proof Pearl)",
+   "https://arxiv.org/abs/2612.19438",
+   "2026-12-11T22:02:40Z",
+   "Proof pearl giving a machine-checked resolution width lower bound by computing a width-capped closure fixpoint and proving it lacks the empty clause.",
+   "Dmitry V. Alexandrov",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:0bf677ad11ee6bb8",
    "lean",
    "New Lean repositories of AI labs (GitHub)",
@@ -491,6 +575,30 @@
    "A Lean formalization repository from AxiomMath of Theorem 1.1 and Corollary 1.2 from Thorner's paper on exponential tails for analytic ranks of quadratic…",
    "AxiomMath",
    "lab-lean-repos",
+   ""
+  ],
+  [
+   "arxiv:2612.19420",
+   "paper",
+   "arXiv cs.LO",
+   "The Knowledge Recognition Algorithm as a Width-Bounded Resolution System",
+   "https://arxiv.org/abs/2612.19420",
+   "2026-12-11T21:34:43Z",
+   "Formalizes the core of the Knowledge Recognition Algorithm in Rocq, showing it is sound and polynomial but incomplete on Tseitin contradictions.",
+   "Dmitry V. Alexandrov",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.19369",
+   "paper",
+   "arXiv cs.LO",
+   "How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries, Ecosystem Audit, and Certificate-Checking Costs",
+   "https://arxiv.org/abs/2612.19369",
+   "2026-12-11T20:48:24Z",
+   "Examines what a successful Lean 4 build proves for hardware designs, surveying 32 Lean 4 hardware works and auditing trust boundaries and axioms.",
+   "Yasir Mahmud",
+   "arxiv-api",
    ""
   ],
   [

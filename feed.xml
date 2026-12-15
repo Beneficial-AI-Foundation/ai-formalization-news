@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-15T05:26:37Z</updated>
+ <updated>2026-12-15T06:37:00Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -70,16 +70,32 @@
   <summary type="text">A GitHub repository in which Lean 4 proofs show that a C program has no undefined behaviour and meets its functional specification. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
  <entry>
-  <id>https://github.com/facebookresearch/leanified-hoare-logic</id>
-  <title>facebookresearch/leanified-hoare-logic: LHL is a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, an evaluation protocol for LLM provers and benchmarks</title>
-  <link href="https://github.com/facebookresearch/leanified-hoare-logic" rel="alternate" />
-  <published>2026-12-14T22:23:25Z</published>
-  <updated>2026-12-14T22:23:25Z</updated>
+  <id>https://arxiv.org/abs/2612.19763</id>
+  <title>Leanified Hoare Logic</title>
+  <link href="https://arxiv.org/abs/2612.19763" rel="alternate" />
+  <published>2026-12-12T08:44:58Z</published>
+  <updated>2026-12-15T06:37:00Z</updated>
   <author>
-   <name>facebookresearch</name>
+   <name>David Pichardie</name>
   </author>
-  <category term="lean" />
-  <summary type="text">A GitHub repository with a small imperative language, its formal semantics and verification-condition generator in Lean 4, plus an evaluation protocol for LLM… (New Lean repositories of AI labs (GitHub))</summary>
+  <author>
+   <name>Azalea Raad</name>
+  </author>
+  <author>
+   <name>Sacha-Élie Ayoun</name>
+  </author>
+  <author>
+   <name>Maya Bechler-Speicher</name>
+  </author>
+  <author>
+   <name>Akos Hajdu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes Leanified Hoare Logic, an embedding of Hoare logic into Lean where the kernel checks proofs against the language's operational semantics, with… (arXiv cs.PL, and 1 related item)</summary>
+  <content type="text">Describes Leanified Hoare Logic, an embedding of Hoare logic into Lean where the kernel checks proofs against the language's operational semantics, with… (arXiv cs.PL)
+
+Related items:
+- facebookresearch/leanified-hoare-logic: LHL is a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, an evaluation protocol for LLM provers and benchmarks (New Lean repositories of AI labs (GitHub)): https://github.com/facebookresearch/leanified-hoare-logic</content>
  </entry>
  <entry>
   <id>https://github.com/leanprover/lean4/releases/tag/v4.37.0</id>
@@ -263,6 +279,30 @@ Related items:
   <summary type="text">Hacker News link to SphereLUT, a C++20 LLM runtime with CUDA/AVX-512 kernels that is described as using Lean 4; the text is too thin to confirm how much Lean… (Hacker News)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.21096</id>
+  <title>Neural Certificate Distillation</title>
+  <link href="https://arxiv.org/abs/2612.21096" rel="alternate" />
+  <published>2026-12-13T19:32:12Z</published>
+  <updated>2026-12-13T19:32:12Z</updated>
+  <author>
+   <name>William Bailkoski</name>
+  </author>
+  <author>
+   <name>Filip Cano</name>
+  </author>
+  <author>
+   <name>Mirco Giacobbe</name>
+  </author>
+  <author>
+   <name>Thomas Henzinger</name>
+  </author>
+  <author>
+   <name>Konstantin Kueffner</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes decoupling learning from verification for barrier and ranking certificates, distilling neural certificates into forms that are cheaper to verify. (arXiv cs.LG)</summary>
+ </entry>
+ <entry>
   <id>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</id>
   <title>Lean is cool, but have you heard of Dafny?</title>
   <link href="https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny" rel="alternate" />
@@ -316,6 +356,30 @@ Related items:
   <summary type="text">Mastodon post linking to a blog article on the CertiRocq verified compiler, a Coq-based project, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.20562</id>
+  <title>Continuous Formal Verification of Control Planes in Reinforcement Learning Systems</title>
+  <link href="https://arxiv.org/abs/2612.20562" rel="alternate" />
+  <published>2026-12-13T09:04:53Z</published>
+  <updated>2026-12-13T09:04:53Z</updated>
+  <author>
+   <name>Zhenyuan Zhou</name>
+  </author>
+  <author>
+   <name>Ao Zhou</name>
+  </author>
+  <author>
+   <name>Tong Qiao</name>
+  </author>
+  <author>
+   <name>Lingkun Long</name>
+  </author>
+  <author>
+   <name>Yang Su</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents a framework that derives concurrency constraints from a declarative specification to formally verify control planes in RL systems. (arXiv cs.DC)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208</id>
   <title>Zeta24: a grammar of prime transitions in Lean 4</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208" rel="alternate" />
@@ -354,6 +418,18 @@ Related items:
 
 Related items:
 - ProvenChance- Randomized Algo in Lean 4 (Lean Zulip announcements): https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ProvenChance-.20Randomized.20Algo.20in.20Lean.204/near/649664828</content>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.20362</id>
+  <title>Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems</title>
+  <link href="https://arxiv.org/abs/2612.20362" rel="alternate" />
+  <published>2026-12-13T02:17:05Z</published>
+  <updated>2026-12-13T02:17:05Z</updated>
+  <author>
+   <name>Stefan Harmeling</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Introduces Kurt, a proof language where proofs are readable, structured and checked line by line, and lists ten open problems. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c</id>
@@ -472,6 +548,30 @@ Related items:
   <summary type="text">Leonardo de Moura's talk slides on scaling Lean for mathematics and software verification, linked from a VeriCodeGen 2026 page. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.19882</id>
+  <title>AI Agent Governance with Formal Verification</title>
+  <link href="https://arxiv.org/abs/2612.19882" rel="alternate" />
+  <published>2026-12-12T11:43:30Z</published>
+  <updated>2026-12-12T11:43:30Z</updated>
+  <author>
+   <name>Jie-Jing Shao</name>
+  </author>
+  <author>
+   <name>Xiao-Wen Yang</name>
+  </author>
+  <author>
+   <name>Tao Han</name>
+  </author>
+  <author>
+   <name>Lan-Zhe Guo</name>
+  </author>
+  <author>
+   <name>Haiyan Yin</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Argues formal verification of the deterministic harness around LLM agents can enforce governance rules for every input, even though model behavior cannot be… (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117773063746903301</id>
   <title>Mathematics degree in Lean 4. https://github.com/AItoBit/mathematics #LeanProver #LeanLang #ITP #Math</title>
   <link href="https://mathstodon.xyz/@Jose_A_Alonso/117773063746903301" rel="alternate" />
@@ -496,6 +596,39 @@ Related items:
   <summary type="text">HumanLean is a paper on faithful Lean formalization designed to support human review of proofs. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.19713</id>
+  <title>No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement</title>
+  <link href="https://arxiv.org/abs/2612.19713" rel="alternate" />
+  <published>2026-12-12T06:59:44Z</published>
+  <updated>2026-12-12T06:59:44Z</updated>
+  <author>
+   <name>Feiyang Chen</name>
+  </author>
+  <author>
+   <name>Cong Wang</name>
+  </author>
+  <author>
+   <name>Fan Long</name>
+  </author>
+  <author>
+   <name>Haibo Chen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents VessaCC, a certified C compiler built on a Lean port of CompCert 3.17 with a typed SSA intermediate representation aiming at competitive performance. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.19438</id>
+  <title>Resolution Width Lower Bounds by Computable Fixpoints (Proof Pearl)</title>
+  <link href="https://arxiv.org/abs/2612.19438" rel="alternate" />
+  <published>2026-12-11T22:02:40Z</published>
+  <updated>2026-12-11T22:02:40Z</updated>
+  <author>
+   <name>Dmitry V. Alexandrov</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proof pearl giving a machine-checked resolution width lower bound by computing a width-capped closure fixpoint and proving it lacks the empty clause. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://github.com/AxiomMath/AnalyticRankExpDecay</id>
   <title>AxiomMath/AnalyticRankExpDecay</title>
   <link href="https://github.com/AxiomMath/AnalyticRankExpDecay" rel="alternate" />
@@ -506,6 +639,30 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A Lean formalization repository from AxiomMath of Theorem 1.1 and Corollary 1.2 from Thorner's paper on exponential tails for analytic ranks of quadratic… (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.19420</id>
+  <title>The Knowledge Recognition Algorithm as a Width-Bounded Resolution System</title>
+  <link href="https://arxiv.org/abs/2612.19420" rel="alternate" />
+  <published>2026-12-11T21:34:43Z</published>
+  <updated>2026-12-11T21:34:43Z</updated>
+  <author>
+   <name>Dmitry V. Alexandrov</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Formalizes the core of the Knowledge Recognition Algorithm in Rocq, showing it is sound and polynomial but incomplete on Tseitin contradictions. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.19369</id>
+  <title>How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries, Ecosystem Audit, and Certificate-Checking Costs</title>
+  <link href="https://arxiv.org/abs/2612.19369" rel="alternate" />
+  <published>2026-12-11T20:48:24Z</published>
+  <updated>2026-12-11T20:48:24Z</updated>
+  <author>
+   <name>Yasir Mahmud</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Examines what a successful Lean 4 build proves for hardware designs, surveying 32 Lean 4 hardware works and auditing trust boundaries and axioms. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Beamer.20slides.20with.20a.20live.20Lean.20editor.3F/near/649397796</id>
@@ -563,119 +720,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Mastodon post in the ITP community linking an arXiv paper by Bryan Ford titled "Sets in grounded arithmetic", tagged IsabelleHOL. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.18722</id>
-  <title>Mutual Recursion on Values in a First-Order Probabilistic Language</title>
-  <link href="https://arxiv.org/abs/2612.18722" rel="alternate" />
-  <published>2026-12-11T15:49:42Z</published>
-  <updated>2026-12-11T15:49:42Z</updated>
-  <author>
-   <name>Guillaume Baudart</name>
-  </author>
-  <author>
-   <name>Louis Mandel</name>
-  </author>
-  <author>
-   <name>Christine Tasson</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Extends a first-order probabilistic language with mutual recursion and formalizes the semantics in Rocq as a conservative extension. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Torus.20Physics.20v2.2E4.20.284.2C950.20Lean.204.20thms.2C.2097.20modules.2C.200.20sorry.29/near/649295539</id>
-  <title>Torus Physics v2.4 (4,950 Lean 4 thms, 97 modules, 0 sorry)</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Torus.20Physics.20v2.2E4.20.284.2C950.20Lean.204.20thms.2C.2097.20modules.2C.200.20sorry.29/near/649295539" rel="alternate" />
-  <published>2026-12-11T15:23:13Z</published>
-  <updated>2026-12-11T15:23:13Z</updated>
-  <author>
-   <name>Szymon Fiedorowicz</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Torus Physics v2.4 release: a Lean 4 and Mathlib formalization with 4,950 theorems, audited by two kernels, plus PDFs and an MCP endpoint. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://earendil.com/posts/radius</id>
-  <title>Radius</title>
-  <link href="https://earendil.com/posts/radius" rel="alternate" />
-  <published>2026-12-11T14:57:28Z</published>
-  <updated>2026-12-11T14:57:28Z</updated>
-  <author>
-   <name>soheilpro</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">Blog post titled Radius on earendil.com, shared on Hacker News; the item text gives no detail on its content. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Formalist.20agenda.20in.20mathematics/near/649280562</id>
-  <title>Formalist agenda in mathematics</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Formalist.20agenda.20in.20mathematics/near/649280562" rel="alternate" />
-  <published>2026-12-11T14:45:52Z</published>
-  <updated>2026-12-11T14:45:52Z</updated>
-  <author>
-   <name>Shreyas Srinivas</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip discussion of a preprint criticising the formalist agenda, where some mathematicians argue Lean proofs are not valid as proofs. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.18575</id>
-  <title>From Ecumenical Proof Theory to Automation: A Tribute to Luiz Carlos Pereira</title>
-  <link href="https://arxiv.org/abs/2612.18575" rel="alternate" />
-  <published>2026-12-11T14:25:12Z</published>
-  <updated>2026-12-11T14:25:12Z</updated>
-  <author>
-   <name>Elaine Pimentel</name>
-  </author>
-  <author>
-   <name>Carlos Olarte</name>
-  </author>
-  <author>
-   <name>Joaquim Waddington</name>
-  </author>
-  <author>
-   <name>Victor Barroso-Nascimento</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Ecumenical proof-theoretic framework unifying classical and intuitionistic logic, with a formalised library and tribute to Luiz Carlos Pereira. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://cryptography-letter.ai/</id>
-  <title>A Statement from Cryptography Researchers</title>
-  <link href="https://cryptography-letter.ai/" rel="alternate" />
-  <published>2026-12-11T13:13:34Z</published>
-  <updated>2026-12-11T13:13:34Z</updated>
-  <author>
-   <name>johnwards</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Statement from cryptography researchers at cryptography-letter.ai, discussed on Hacker News; the item text gives no further detail. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.18470</id>
-  <title>Formalising Computability and Complexity Theory in Interactive Theorem Provers: Models, Methods, and Emerging Directions</title>
-  <link href="https://arxiv.org/abs/2612.18470" rel="alternate" />
-  <published>2026-12-11T13:09:53Z</published>
-  <updated>2026-12-11T13:09:53Z</updated>
-  <author>
-   <name>Setareh Harfi</name>
-  </author>
-  <author>
-   <name>Hadi Shafei</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Survey of mechanised computability and complexity theory in interactive theorem provers, covering universal machines, undecidability and Cook-Levin. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.16166</id>
-  <title>Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost</title>
-  <link href="https://arxiv.org/abs/2612.16166" rel="alternate" />
-  <published>2026-12-11T05:00:00Z</published>
-  <updated>2026-12-11T05:00:00Z</updated>
-  <author>
-   <name>Ye Yang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Reports machine-checked Lean proof companions for quantitative-finance pricing engine changes, with AI agents producing proofs and tests. (arXiv q-fin.CP)</summary>
  </entry>
 </feed>

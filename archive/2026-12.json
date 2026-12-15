@@ -19,8 +19,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 67,
-    "hn_comments": 59
+    "hn_points": 84,
+    "hn_comments": 64
    },
    "same_as": null
   },
@@ -149,8 +149,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 26,
-    "hn_comments": 20
+    "hn_points": 28,
+    "hn_comments": 22
    },
    "same_as": null
   },
@@ -229,6 +229,24 @@
     "hn_comments": 0
    },
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.22225",
+   "type": "paper",
+   "source": "arXiv cs.FL",
+   "source_id": "arxiv-api",
+   "title": "Positivity Is Undecidable for Polynomial Maps",
+   "url": "https://arxiv.org/abs/2612.22225",
+   "authors": [
+    "Marcel Moosbrugger"
+   ],
+   "published": "2026-12-14T13:19:18Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "We show that the Positivity problem is undecidable for polynomial maps, or equivalently for polynomial recursive sequences, even over the integers. The proof is a reduction from the halting problem of two-counter machines: from a machine and a configuration we construct a polynomial map and an initial point such that the machine halts if and only if one coordinate of the orbit ever exceeds another. As a consequence, the halting problem is undecidable for loops that iterate a polynomial map under a linear guard. The proof rests on an elementary observation: on the lengths of positive…",
+   "summary": "Shows the Positivity problem is undecidable for polynomial maps by reduction from the two-counter machine halting problem.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:4780fe93778edb2a",
@@ -412,6 +430,67 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.21405",
+   "type": "paper",
+   "source": "arXiv cs.FL",
+   "source_id": "arxiv-api",
+   "title": "Two Directions of FSM Stepping: Deriving KMP, Boyer-Moore, Character-Class, and $\\varepsilon$-Free Regular-Expression Matchers via Path-Sensitive Binding-Time Analysis",
+   "url": "https://arxiv.org/abs/2612.21405",
+   "authors": [
+    "Christopher Dutchyn"
+   ],
+   "published": "2026-12-14T03:14:50Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Multiple derivations of settled theorems matter because a structural proof supplies a transferable lens across neighboring problems. Starting from a naive all-matches runner sliding a length-$N$ single-window finite-state machine across a buffer $B$, we parameterize stepping direction (forward $\\rightarrow$ vs. retrograde $\\leftarrow$) and specialize restarts via path-sensitive information propagation over the powerset lattice $\\mathcal{K} = (\\mathcal{P}(Σ), \\subseteq)$. Over literal strings, forward specialization derives Weak KMP ($π$) and Strong KMP ($\\mathrm{next}$), while retrograde…",
+   "summary": "Derives KMP, Boyer-Moore and regex matchers by path-sensitive binding-time analysis of finite-state machine stepping directions.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.21318",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Quadratic lower bounds for recursive teaching, no-clash teaching and stable sample compression",
+   "url": "https://arxiv.org/abs/2612.21318",
+   "authors": [
+    "Fabricio Benevides",
+    "Arthur da Cunha",
+    "Allen Ibiapina",
+    "Rafael Fernandes Moura"
+   ],
+   "published": "2026-12-14T01:42:32Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "For every sufficiently large integer $d$ we construct a finite binary concept class of VC dimension $d$ in which every concept has the same teaching dimension $r$, where $c\\,d^2 \\le r \\le C\\,d^2$ for absolute constants $c, C > 0$, and whose recursive and no-clash teaching dimensions are also equal to $r$. This gives a negative answer to the question of Simon and Zilles on the linearity of recursive teaching dimension in the VC dimension, and to the question of Kirkpatrick, Simon and Zilles whether the no-clash teaching dimension is bounded by the VC dimension. Together with the quadratic…",
+   "summary": "Constructs binary concept classes with quadratic lower bounds on recursive, no-clash and stable sample compression teaching dimensions.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.21096",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Neural Certificate Distillation",
+   "url": "https://arxiv.org/abs/2612.21096",
+   "authors": [
+    "William Bailkoski",
+    "Filip Cano",
+    "Mirco Giacobbe",
+    "Thomas Henzinger",
+    "Konstantin Kueffner"
+   ],
+   "published": "2026-12-13T19:32:12Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Certificates reduce the formal verification of global temporal properties of dynamical systems to local conditions on single functions: barrier certificates prove safety properties; ranking certificates prove liveness properties. Barrier and ranking certificates are learned using function templates, such as neural networks. The richer the template, the greater its capacity to discover a candidate certificate, but this expressivity trades learnability for verifiability, making formal verification expensive. In this paper, we resolve this tension by decoupling learning from verification…",
+   "summary": "Proposes decoupling learning from verification for barrier and ranking certificates, distilling neural certificates into forms that are cheaper to verify.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:088847a9b42007e9",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -487,6 +566,34 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.20562",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-api",
+   "title": "Continuous Formal Verification of Control Planes in Reinforcement Learning Systems",
+   "url": "https://arxiv.org/abs/2612.20562",
+   "authors": [
+    "Zhenyuan Zhou",
+    "Ao Zhou",
+    "Tong Qiao",
+    "Lingkun Long",
+    "Yang Su",
+    "Yunuo Xia",
+    "Maocheng Zuo",
+    "Hao Lin",
+    "Chao Yu",
+    "Chunming Hu",
+    "Jianlei Yang"
+   ],
+   "published": "2026-12-13T09:04:53Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Reinforcement learning (RL) systems coordinate training, inference, and environment workers through a control plane, while the data plane executes backend operations such as computation and communication. However, mainstream RL systems couple control-plane logic tightly with the data plane, so rapid feature additions and coding agent edits easily introduce bugs that are difficult to verify. In this paper, we present a framework for building verifiable control planes in evolving RL systems. From one declarative specification, our framework derives concurrency constraints and translates it…",
+   "summary": "Presents a framework that derives concurrency constraints from a declarative specification to formally verify control planes in RL systems.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/649683208",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -545,6 +652,24 @@
    "same_as": "u:6cd5c664d0de3d7c"
   },
   {
+   "id": "arxiv:2612.20362",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems",
+   "url": "https://arxiv.org/abs/2612.20362",
+   "authors": [
+    "Stefan Harmeling"
+   ],
+   "published": "2026-12-13T02:17:05Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "People who write proofs, or learn to write them, rarely get feedback on each step. Proof assistants give it, but the proofs they check are often hard to read. Kurt is a proof language in which a proof is readable, structured and checked at the same time. Each line states one claim. Blocks for assumptions, cases, arbitrary objects and witnesses are indented, so the structure of the argument is visible on the page. Kurt checks every line and reports why it holds. The author of the proof does not have to write these reasons, but may add them as comments. When a line does not follow, Kurt says…",
+   "summary": "Introduces Kurt, a proof language where proofs are readable, structured and checked line by line, and lists ten open problems.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:9bb58167b7f28530",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -565,6 +690,42 @@
     "hn_comments": 302
    },
    "same_as": "u:09be1a31884633e7"
+  },
+  {
+   "id": "arxiv:2612.20278",
+   "type": "paper",
+   "source": "arXiv stat.ML",
+   "source_id": "arxiv-api",
+   "title": "A Matrix Gordon Inequality for Non-Convex Min-Max Problems via Nested Gibbs Measures",
+   "url": "https://arxiv.org/abs/2612.20278",
+   "authors": [
+    "David Bosch"
+   ],
+   "published": "2026-12-12T22:26:19Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Gordon's Gaussian min-max theorem compares $\\min_R\\max_L[\\operatorname{tr}(L^\\top XR)+f(L,R)]$, with $X$ a Gaussian matrix, to an auxiliary problem driven by independent Gaussian vectors. One direction holds on arbitrary compact sets; the other (CGMT) needs convexity. We study the matrix version, in which $L\\in\\mathbb{R}^{n\\times k}$ and $R\\in\\mathbb{R}^{p\\times k}$ are coupled through a full $k\\times k$ Gram matrix, as in multi-index models and time-discretised training trajectories. We assume neither convexity nor anything about the optimisers. Our main tool is a two-level nested Gibbs…",
+   "summary": "Establishes a matrix version of Gordon's Gaussian min-max inequality for non-convex problems using nested Gibbs measures.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.20275",
+   "type": "paper",
+   "source": "arXiv stat.ML",
+   "source_id": "arxiv-api",
+   "title": "A Frozen Gaussian Comparison for High-Dimensional Training Dynamics",
+   "url": "https://arxiv.org/abs/2612.20275",
+   "authors": [
+    "David Bosch"
+   ],
+   "published": "2026-12-12T22:22:28Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Gradient-based training on a Gaussian design is described, in the proportional limit, by dynamical mean-field theory (DMFT). We prove DMFT, with rates, by a single Gaussian comparison applied to the whole trajectory. Gradient flow or descent is the saddle point of one variational problem in time, $Ω(L,R)=\\operatorname{tr}(L^\\top XR)+f(L,R)$, where the data $X$ enters only bilinearly and $f$ is row-separable. For convex losses this is the Brezis-Ekeland-Nayroles principle; for smooth losses it is the causal Martin-Siggia-Rose action. We interpolate between this problem and a decoupled one…",
+   "summary": "Proves dynamical mean-field theory for gradient training on Gaussian designs using a Gaussian comparison argument.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:ed455fa4563c1beb",
@@ -609,6 +770,24 @@
     "hn_comments": 0
    },
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.20162",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "The Harder-Narasimhan Filtration of Training Dynamics",
+   "url": "https://arxiv.org/abs/2612.20162",
+   "authors": [
+    "Akramjit Singh Sandhu"
+   ],
+   "published": "2026-12-12T18:14:56Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "A training run learns the spectral modes of its target in order. We focus on the order defined by the Harder-Narasimhan filtration of a stability function built from the modes' weights and decay rates, where modes with larger rates are learned first, and modes with equal rates are learned as one group. We also find an alternative order in which lighter modes are learned first, depending on the optimizer. For differentiable architectures, Fenchel-Young losses of finite condition number and mirror flows, the residual obeys a linear law whose generator at initialization supplies the modes and…",
+   "summary": "Studies the order in which spectral modes are learned during training, via Harder-Narasimhan filtration and related stability functions.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "zulip:leanprover.zulipchat.com/649593465",
@@ -748,6 +927,28 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.19882",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "AI Agent Governance with Formal Verification",
+   "url": "https://arxiv.org/abs/2612.19882",
+   "authors": [
+    "Jie-Jing Shao",
+    "Xiao-Wen Yang",
+    "Tao Han",
+    "Lan-Zhe Guo",
+    "Haiyan Yin"
+   ],
+   "published": "2026-12-12T11:43:30Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification can serve as the foundation of agent governance. The model's behavior cannot be proved, but the agent harness around it is deterministic software whose decisions can be verified for every possible input; with the rules enforced there, compliance can be…",
+   "summary": "Argues formal verification of the deterministic harness around LLM agents can enforce governance rules for every input, even though model behavior cannot be…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:fffb822db91073f3",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -790,6 +991,75 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.19763",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Leanified Hoare Logic",
+   "url": "https://arxiv.org/abs/2612.19763",
+   "authors": [
+    "David Pichardie",
+    "Azalea Raad",
+    "Sacha-Élie Ayoun",
+    "Maya Bechler-Speicher",
+    "Akos Hajdu",
+    "Mark Harman",
+    "Pascal Kesseli",
+    "Yong Lin",
+    "Robert Rusch",
+    "Opale Sjöstedt",
+    "Martin Trojer",
+    "Zheng Zhao",
+    "Peter O'Hearn"
+   ],
+   "published": "2026-12-12T08:44:58Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "AI agents are increasingly able to reason about code, and in particular to find logical proofs. Such proofs can establish that a program meets its specification for every input, which is stronger than any amount of testing. We describe Leanified Hoare Logic (LHL), a minimal embedding of the most fundamental theory of code proof into the Lean proof assistant, where the kernel checks every proof against the operational semantics of the language, and the agent is an untrusted helper. We ask which deductive proof method makes the agent's job easiest, and report initial experiments on four…",
+   "summary": "Describes Leanified Hoare Logic, an embedding of Hoare logic into Lean where the kernel checks proofs against the language's operational semantics, with…",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:6c7c849ff5beb9d1"
+  },
+  {
+   "id": "arxiv:2612.19713",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement",
+   "url": "https://arxiv.org/abs/2612.19713",
+   "authors": [
+    "Feiyang Chen",
+    "Cong Wang",
+    "Fan Long",
+    "Haibo Chen"
+   ],
+   "published": "2026-12-12T06:59:44Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Certified compilers have long traded performance for soundness, lagging behind mainstream unverified optimizers such as Clang/LLVM. As agentic coding and theorem-proving workflows lower verification costs, we revisit whether this gap is inherent to formal verification or a byproduct of engineering effort and compiler architecture. We present VessaCC, a certified C compiler built on a Lean port of CompCert~3.17 around VESSA (Verified Explicit SSA), a typed SSA intermediate representation replacing CompCert's CminorSel and RTLgen stages and lowering directly to physical RTL. Developed through…",
+   "summary": "Presents VessaCC, a certified C compiler built on a Lean port of CompCert 3.17 with a typed SSA intermediate representation aiming at competitive performance.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.19438",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Resolution Width Lower Bounds by Computable Fixpoints (Proof Pearl)",
+   "url": "https://arxiv.org/abs/2612.19438",
+   "authors": [
+    "Dmitry V. Alexandrov"
+   ],
+   "published": "2026-12-11T22:02:40Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Classical lower bounds on resolution width rest on substantial theory: Tseitin contradictions, size-width trade-offs, non-automatizability. This pearl shows how to obtain such a bound by direct computation instead. The recipe is short: compute the fixpoint of a width-capped resolution closure at minimal fuel; prove that this fixpoint contains no empty clause; and prove that every refutation within the cap must land inside it, using monotonicity and a sweep-composition property rather than more computation. The absence of the empty clause in the fixpoint is then a machine-checked width lower…",
+   "summary": "Proof pearl giving a machine-checked resolution width lower bound by computing a width-capped closure fixpoint and proving it lacks the empty clause.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:0bf677ad11ee6bb8",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -803,6 +1073,60 @@
    "fetched": "2026-12-11T22:23:41Z",
    "source_text": "This is a Lean formalization of Theorem 1.1 and Corollary 1.2 of *Exponential tails for analytic ranks of quadratic twists* by Jesse Thorner. (GitHub repository, created 11 Dec 2026).",
    "summary": "A Lean formalization repository from AxiomMath of Theorem 1.1 and Corollary 1.2 from Thorner's paper on exponential tails for analytic ranks of quadratic…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.19420",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The Knowledge Recognition Algorithm as a Width-Bounded Resolution System",
+   "url": "https://arxiv.org/abs/2612.19420",
+   "authors": [
+    "Dmitry V. Alexandrov"
+   ],
+   "published": "2026-12-11T21:34:43Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "The Knowledge Recognition Algorithm (KRA) claims a polynomial-time decision procedure for 3-SAT. We formalize its mathematical core in the Rocq prover. Our analysis yields three findings. First, the nine \"rejection rules\" are exactly resolution over clauses of width <= 4, plus weakening. Second, the procedure is sound and polynomial: every Unsat answer certifies unsatisfiability, and the runtime is polynomial in the input size. Third, the procedure is incomplete: on the Tseitin contradiction over K(3,3) it answers Sat. The formula's resolution width exceeds the cap, so no amount of extra…",
+   "summary": "Formalizes the core of the Knowledge Recognition Algorithm in Rocq, showing it is sound and polynomial but incomplete on Tseitin contradictions.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.19381",
+   "type": "paper",
+   "source": "arXiv cond-mat.mes-hall",
+   "source_id": "arxiv-api",
+   "title": "Supersonic fracture proved from the interatomic potential",
+   "url": "https://arxiv.org/abs/2612.19381",
+   "authors": [
+    "Markus J. Buehler"
+   ],
+   "published": "2026-12-11T20:57:24Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "When the bonds near a crack tip are stiffer than the stretched material around it, the crack outruns the sound speed of that material, as atomistic simulations have shown. Here we prove that this supersonic fracture follows from the interatomic potential alone. For a chain of atoms bonded to a substrate and governed by undamped Newtonian dynamics, with a bilinear potential that makes the bonds at the tip stiffer than the prestretched material behind it, we prove that a steady crack exists that moves faster than the sound speed of the stretched material behind the tip, and that its speed is…",
+   "summary": "Proves that supersonic crack propagation follows from the interatomic potential alone, in a chain-on-substrate model.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.19369",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries, Ecosystem Audit, and Certificate-Checking Costs",
+   "url": "https://arxiv.org/abs/2612.19369",
+   "authors": [
+    "Yasir Mahmud"
+   ],
+   "published": "2026-12-11T20:48:24Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Lean 4 is increasingly used to verify hardware, and a successful build is often taken as evidence that a design is correct. However, the Lean kernel guarantees only that each proof establishes its stated theorem. It does not show whether the proof rests on unproved axioms or on compiled code the kernel never inspects, nor whether the theorem concerns the hardware artifact or only a Lean model of it. We make both gaps explicit with the Lean Proof Trust Profile, which records how a result was checked and how far it reaches toward the artifact. We survey the 32 Lean 4 hardware works and audit…",
+   "summary": "Examines what a successful Lean 4 build proves for hardware designs, surveying 32 Lean 4 hardware works and auditing trust boundaries and axioms.",
    "score": 4,
    "relevant": true,
    "same_as": null

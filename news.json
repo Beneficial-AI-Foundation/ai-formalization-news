@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T05:26:37Z",
+ "updated": "2026-12-15T06:37:00Z",
  "items": [
   {
    "id": "u:1135b00329c4d01f",
@@ -19,11 +19,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 67,
-    "hn_comments": 59
+    "hn_points": 84,
+    "hn_comments": 64
    },
    "same_as": null,
-   "rank": 20816.418072
+   "rank": 20816.520538
   },
   {
    "id": "u:fb65d8650da287a4",
@@ -118,7 +118,8 @@
    "score": 4,
    "relevant": true,
    "same_as": null,
-   "rank": 20815.932928
+   "group": "arxiv:2612.19763",
+   "rank": 20815.618057
   },
   {
    "id": "u:5406f162ccd2523d",
@@ -156,11 +157,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 26,
-    "hn_comments": 20
+    "hn_points": 28,
+    "hn_comments": 22
    },
    "same_as": null,
-   "rank": 20816.036653
+   "rank": 20816.049067
   },
   {
    "id": "u:db9099694a6d295a",
@@ -416,6 +417,29 @@
    "rank": 20808.231301
   },
   {
+   "id": "arxiv:2612.21096",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Neural Certificate Distillation",
+   "url": "https://arxiv.org/abs/2612.21096",
+   "authors": [
+    "William Bailkoski",
+    "Filip Cano",
+    "Mirco Giacobbe",
+    "Thomas Henzinger",
+    "Konstantin Kueffner"
+   ],
+   "published": "2026-12-13T19:32:12Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Certificates reduce the formal verification of global temporal properties of dynamical systems to local conditions on single functions: barrier certificates prove safety properties; ranking certificates prove liveness properties. Barrier and ranking certificates are learned using function templates, such as neural networks. The richer the template, the greater its capacity to discover a candidate certificate, but this expressivity trades learnability for verifiability, making formal verification expensive. In this paper, we resolve this tension by decoupling learning from verification…",
+   "summary": "Proposes decoupling learning from verification for barrier and ranking certificates, distilling neural certificates into forms that are cheaper to verify.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.908765
+  },
+  {
    "id": "u:088847a9b42007e9",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -496,6 +520,35 @@
    "rank": 20811.546207
   },
   {
+   "id": "arxiv:2612.20562",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-api",
+   "title": "Continuous Formal Verification of Control Planes in Reinforcement Learning Systems",
+   "url": "https://arxiv.org/abs/2612.20562",
+   "authors": [
+    "Zhenyuan Zhou",
+    "Ao Zhou",
+    "Tong Qiao",
+    "Lingkun Long",
+    "Yang Su",
+    "Yunuo Xia",
+    "Maocheng Zuo",
+    "Hao Lin",
+    "Chao Yu",
+    "Chunming Hu",
+    "Jianlei Yang"
+   ],
+   "published": "2026-12-13T09:04:53Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Reinforcement learning (RL) systems coordinate training, inference, and environment workers through a control plane, while the data plane executes backend operations such as computation and communication. However, mainstream RL systems couple control-plane logic tightly with the data plane, so rapid feature additions and coding agent edits easily introduce bugs that are difficult to verify. In this paper, we present a framework for building verifiable control planes in evolving RL systems. From one declarative specification, our framework derives concurrency constraints and translates it…",
+   "summary": "Presents a framework that derives concurrency constraints from a declarative specification to formally verify control planes in RL systems.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.473129
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/649683208",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -556,6 +609,25 @@
    "same_as": "u:6cd5c664d0de3d7c",
    "group": "u:6cd5c664d0de3d7c",
    "rank": 20813.128774
+  },
+  {
+   "id": "arxiv:2612.20362",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems",
+   "url": "https://arxiv.org/abs/2612.20362",
+   "authors": [
+    "Stefan Harmeling"
+   ],
+   "published": "2026-12-13T02:17:05Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "People who write proofs, or learn to write them, rarely get feedback on each step. Proof assistants give it, but the proofs they check are often hard to read. Kurt is a proof language in which a proof is readable, structured and checked at the same time. Each line states one claim. Blocks for assumptions, cases, arbitrary objects and witnesses are indented, so the structure of the argument is visible on the page. Kurt checks every line and reports why it holds. The author of the proof does not have to write these reasons, but may add them as comments. When a line does not follow, Kurt says…",
+   "summary": "Introduces Kurt, a proof language where proofs are readable, structured and checked line by line, and lists ten open problems.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.189934
   },
   {
    "id": "u:9bb58167b7f28530",
@@ -774,6 +846,29 @@
    "rank": 20810.629078
   },
   {
+   "id": "arxiv:2612.19882",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "AI Agent Governance with Formal Verification",
+   "url": "https://arxiv.org/abs/2612.19882",
+   "authors": [
+    "Jie-Jing Shao",
+    "Xiao-Wen Yang",
+    "Tao Han",
+    "Lan-Zhe Guo",
+    "Haiyan Yin"
+   ],
+   "published": "2026-12-12T11:43:30Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification can serve as the foundation of agent governance. The model's behavior cannot be proved, but the agent harness around it is deterministic software whose decisions can be verified for every possible input; with the rules enforced there, compliance can be…",
+   "summary": "Argues formal verification of the deterministic harness around LLM agents can enforce governance rules for every input, even though model behavior cannot be…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20810.583279
+  },
+  {
    "id": "u:fffb822db91073f3",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -818,6 +913,79 @@
    "rank": 20813.464815
   },
   {
+   "id": "arxiv:2612.19763",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Leanified Hoare Logic",
+   "url": "https://arxiv.org/abs/2612.19763",
+   "authors": [
+    "David Pichardie",
+    "Azalea Raad",
+    "Sacha-Élie Ayoun",
+    "Maya Bechler-Speicher",
+    "Akos Hajdu",
+    "Mark Harman",
+    "Pascal Kesseli",
+    "Yong Lin",
+    "Robert Rusch",
+    "Opale Sjöstedt",
+    "Martin Trojer",
+    "Zheng Zhao",
+    "Peter O'Hearn"
+   ],
+   "published": "2026-12-12T08:44:58Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "AI agents are increasingly able to reason about code, and in particular to find logical proofs. Such proofs can establish that a program meets its specification for every input, which is stronger than any amount of testing. We describe Leanified Hoare Logic (LHL), a minimal embedding of the most fundamental theory of code proof into the Lean proof assistant, where the kernel checks every proof against the operational semantics of the language, and the agent is an untrusted helper. We ask which deductive proof method makes the agent's job easiest, and report initial experiments on four…",
+   "summary": "Describes Leanified Hoare Logic, an embedding of Hoare logic into Lean where the kernel checks proofs against the language's operational semantics, with…",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:6c7c849ff5beb9d1",
+   "group": "arxiv:2612.19763",
+   "rank": 20815.618057
+  },
+  {
+   "id": "arxiv:2612.19713",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement",
+   "url": "https://arxiv.org/abs/2612.19713",
+   "authors": [
+    "Feiyang Chen",
+    "Cong Wang",
+    "Fan Long",
+    "Haibo Chen"
+   ],
+   "published": "2026-12-12T06:59:44Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Certified compilers have long traded performance for soundness, lagging behind mainstream unverified optimizers such as Clang/LLVM. As agentic coding and theorem-proving workflows lower verification costs, we revisit whether this gap is inherent to formal verification or a byproduct of engineering effort and compiler architecture. We present VessaCC, a certified C compiler built on a Lean port of CompCert~3.17 around VESSA (Verified Explicit SSA), a typed SSA intermediate representation replacing CompCert's CminorSel and RTLgen stages and lowering directly to physical RTL. Developed through…",
+   "summary": "Presents VessaCC, a certified C compiler built on a Lean port of CompCert 3.17 with a typed SSA intermediate representation aiming at competitive performance.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.291481
+  },
+  {
+   "id": "arxiv:2612.19438",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Resolution Width Lower Bounds by Computable Fixpoints (Proof Pearl)",
+   "url": "https://arxiv.org/abs/2612.19438",
+   "authors": [
+    "Dmitry V. Alexandrov"
+   ],
+   "published": "2026-12-11T22:02:40Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Classical lower bounds on resolution width rest on substantial theory: Tseitin contradictions, size-width trade-offs, non-automatizability. This pearl shows how to obtain such a bound by direct computation instead. The recipe is short: compute the fixpoint of a width-capped resolution closure at minimal fuel; prove that this fixpoint contains no empty clause; and prove that every refutation within the cap must land inside it, using monotonicity and a sweep-composition property rather than more computation. The absence of the empty clause in the fixpoint is then a machine-checked width lower…",
+   "summary": "Proof pearl giving a machine-checked resolution width lower bound by computing a width-capped closure fixpoint and proving it lacks the empty clause.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20810.013256
+  },
+  {
    "id": "u:0bf677ad11ee6bb8",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -835,6 +1003,44 @@
    "relevant": true,
    "same_as": null,
    "rank": 20812.900185
+  },
+  {
+   "id": "arxiv:2612.19420",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The Knowledge Recognition Algorithm as a Width-Bounded Resolution System",
+   "url": "https://arxiv.org/abs/2612.19420",
+   "authors": [
+    "Dmitry V. Alexandrov"
+   ],
+   "published": "2026-12-11T21:34:43Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "The Knowledge Recognition Algorithm (KRA) claims a polynomial-time decision procedure for 3-SAT. We formalize its mathematical core in the Rocq prover. Our analysis yields three findings. First, the nine \"rejection rules\" are exactly resolution over clauses of width <= 4, plus weakening. Second, the procedure is sound and polynomial: every Unsat answer certifies unsatisfiability, and the runtime is polynomial in the input size. Third, the procedure is incomplete: on the Tseitin contradiction over K(3,3) it answers Sat. The formula's resolution width exceeds the cap, so no amount of extra…",
+   "summary": "Formalizes the core of the Knowledge Recognition Algorithm in Rocq, showing it is sound and polynomial but incomplete on Tseitin contradictions.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20812.899109
+  },
+  {
+   "id": "arxiv:2612.19369",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries, Ecosystem Audit, and Certificate-Checking Costs",
+   "url": "https://arxiv.org/abs/2612.19369",
+   "authors": [
+    "Yasir Mahmud"
+   ],
+   "published": "2026-12-11T20:48:24Z",
+   "fetched": "2026-12-15T06:37:00Z",
+   "source_text": "Lean 4 is increasingly used to verify hardware, and a successful build is often taken as evidence that a design is correct. However, the Lean kernel guarantees only that each proof establishes its stated theorem. It does not show whether the proof rests on unproved axioms or on compiled code the kernel never inspects, nor whether the theorem concerns the hardware artifact or only a Lean model of it. We make both gaps explicit with the Lean Proof Trust Profile, which records how a result was checked and how far it reaches toward the artifact. We survey the 32 Lean 4 hardware works and audit…",
+   "summary": "Examines what a successful Lean 4 build proves for hardware designs, surveying 32 Lean 4 hardware works and auditing trust boundaries and axioms.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20812.866944
   },
   {
    "id": "u:0f73bd84bc5b3670",
@@ -7491,266 +7697,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20795.601655
-  },
-  {
-   "id": "u:f96dd7c4d2354d51",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Interactive theorem proving in Lean. ~ Florent Schaffhauser. https://matematiflo.github.io/LeanCompactCourse2026/ #LeanProver #LeanLang…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117670863586977826",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-24T10:08:06Z",
-   "fetched": "2026-11-24T10:20:54Z",
-   "source_text": "Interactive theorem proving in Lean. ~ Florent Schaffhauser. https://matematiflo.github.io/LeanCompactCourse2026/ #LeanProver #LeanLang #Math",
-   "summary": "Florent Schaffhauser's compact course on interactive theorem proving in Lean, published as a 2026 online course page.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20792.517029
-  },
-  {
-   "id": "u:895750397c9318dd",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Does P = NP? (A coordinated AI agent fleet is attacking the most famous open problem in computer science, live). https://pequalnp.com…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117670781209510693",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-24T09:47:09Z",
-   "fetched": "2026-11-24T10:20:54Z",
-   "source_text": "Does P = NP? (A coordinated AI agent fleet is attacking the most famous open problem in computer science, live). https://pequalnp.com #AI4Math #LeanProver",
-   "summary": "A Mastodon post announcing a site where a coordinated AI agent fleet attacks whether P = NP, tagged for AI for math and Lean.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20788.407743
-  },
-  {
-   "id": "arxiv:2611.32123",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Verifying Type Soundness for Nontransitive Information Flow Security",
-   "url": "https://arxiv.org/abs/2611.32123",
-   "authors": [
-    "Chenyi Zhang"
-   ],
-   "published": "2026-11-24T07:40:10Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "We present a machine-checked soundness proof of a type system for the nontransitive noninterference (NTNI) information flow security property in an imperative programming language using Dafny. The original formulation of NTNI was developed for a functional programming language augmented with memory access operators, where security policies are expressed as coarse-grained information flow constraints over component-based software systems. Although subsequent research has extended NTNI type systems in various directions, to the best of our knowledge, no prior work has established a…",
-   "summary": "A machine-checked soundness proof in Dafny of a type system for nontransitive noninterference information flow security.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20795.31956
-  },
-  {
-   "id": "u:e4163c7a33d62c86",
-   "type": "news",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "Anthropic proved VP \\neq NVP for every field [pdf]",
-   "url": "https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf",
-   "authors": [
-    "mhabera"
-   ],
-   "published": "2026-11-24T05:55:21Z",
-   "fetched": "2026-11-24T11:21:18Z",
-   "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf. Discussed on Hacker News: 5 points, 3 comments. https://news.ycombinator.com/item?id=50624296",
-   "summary": "A linked Anthropic formal-math repository contains a PDF claiming a proof that VP is not equal to VNP over every field, discussed on Hacker News.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:3bb089a1d8c6c38f",
-   "group": "u:3bb089a1d8c6c38f",
-   "rank": 20798.931358
-  },
-  {
-   "id": "arxiv:2611.31811",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "How Far Apart Are Two Proofs? Measuring Proof Dissimilarity in a Proof Kernel and in Lean/Mathlib",
-   "url": "https://arxiv.org/abs/2611.31811",
-   "authors": [
-    "Nikolaos Nikolaou"
-   ],
-   "published": "2026-11-24T02:02:33Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "We now live in the age of machine-generated mathematics: AI systems produce research-level proofs faster than the human mathematical community can read them. Verification is only part of the challenge. We also need to know whether a \"new proof\" is indeed new, whether a thousand generated proofs contain one idea or many, and where each sits relative to human mathematics. All of these require measuring distances between proofs. Following Hilbert's 24th problem and the identity-of-proofs problem, we ask how far apart two proofs of one theorem are, and what shape the proof space they inhabit…",
-   "summary": "Measures distances between proofs in a proof kernel and in Lean/Mathlib, motivated by machine-generated mathematical proofs.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20795.085104
-  },
-  {
-   "id": "u:d13658d18a086f0b",
-   "type": "lean",
-   "source": "OpenAI math (GitHub)",
-   "source_id": "openai-math",
-   "title": "Add VP != VNP manuscript and Lean.",
-   "url": "https://github.com/openai/math/commit/e07100d36b22bcf8bb759f2f1abc7976ba472e47",
-   "authors": [
-    "dr-openai"
-   ],
-   "published": "2026-11-24T01:20:59Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Add VP != VNP manuscript and Lean.",
-   "summary": "Commit adding a VP != VNP manuscript and Lean files.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:e4163c7a33d62c86",
-   "group": "u:3bb089a1d8c6c38f",
-   "rank": 20798.931358
-  },
-  {
-   "id": "arxiv:2611.31762",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Verified Proof Refactoring with Codex and Qwen",
-   "url": "https://arxiv.org/abs/2611.31762",
-   "authors": [
-    "Lazar Milikic",
-    "Gordan Đurić",
-    "Viktor Kunčak"
-   ],
-   "published": "2026-11-24T01:06:35Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "We refactor existing Lean 4 proofs to reduce source length and checking cost while preserving theorem statements and compatibility across Lean versions. A locally served Qwen model uses the open-source Codex CLI to inspect source, retrieve declarations, and test proof replacements. The host keeps a replacement only if it improves the objective and Lean accepts it on every required version. A deterministic CPU pass then refines the verified proofs. On the 60 problems in Lean Refactor Arena, model search achieves a local mean combined score of 82.07, and cleanup raises it to 82.18. The final…",
-   "summary": "Uses a local Qwen model with Codex CLI to refactor Lean 4 proofs while keeping theorem statements and checking across Lean versions.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20795.046238
-  },
-  {
-   "id": "arxiv:2611.31751",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "Density elimination for weakly commutative pseudo-uninorm logic:a correction and an explicit theory-level completeness proof",
-   "url": "https://arxiv.org/abs/2611.31751",
-   "authors": [
-    "SanMin Wang"
-   ],
-   "published": "2026-11-24T01:00:06Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "We correct the density-elimination argument for weakly commutative pseudo-uninorm logic in Wang, \\emph{Symmetry} 11 (2019), 368, retaining its basic ideas and overall strategy. The published definition of a labelled copy permits independent renamings of antecedent and succedent labels. Under the syntactic splicing interpretation used in that argument, a contraction-free derivable hypersequent and a four-element residuated chain refute the claimed compatibility of the resulting contraction with ordered density elimination. We require a single renaming on both sides of each closed block and…",
-   "summary": "Corrects a density-elimination argument for weakly commutative pseudo-uninorm logic and gives an explicit completeness proof.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20788.041736
-  },
-  {
-   "id": "arxiv:2611.31692",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Compositional Symbolic Execution à la Carte (Extended Version)",
-   "url": "https://arxiv.org/abs/2611.31692",
-   "authors": [
-    "Sacha-Élie Ayoun",
-    "Andreas Lööw",
-    "Seung Hoon Park",
-    "Opale Sjöstedt",
-    "Petar Maksimović",
-    "Philippa Gardner"
-   ],
-   "published": "2026-11-23T23:27:53Z",
-   "fetched": "2026-11-25T06:31:39Z",
-   "source_text": "We introduce compositional symbolic execution à la carte, a modular approach for building compositional symbolic execution (CSE) tools, powered by combinator-based design of key components, including memory models, management and automation of user-defined predicates, and bi-abductive analysis. Our approach is grounded on meta-theory mechanised in the Rocq proof assistant and allows tool developers to easily build correct-by-construction CSE tools for symbolic analysis of their programming languages of choice, with minimal implementation and proof effort. We show how our approach scales to…",
-   "summary": "Presents compositional symbolic execution tooling built from combinators, with meta-theory mechanised in the Rocq proof assistant.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20792.072434
-  },
-  {
-   "id": "u:b84001c676297b44",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "VNP != VP in Lean",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/VNP.20.21.3D.20VP.20in.20Lean/near/643069715",
-   "authors": [
-    "Simon DeDeo"
-   ],
-   "published": "2026-11-23T22:28:11Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 19 messages from 10 people. Anthropic appears to have released a Lean proof that VP != VNP. https://github.com/anthropics/formal-math/blob/vp-vnp/vp-vnp/paper.pdf",
-   "summary": "Lean Zulip thread reporting an Anthropic Lean proof that VP != VNP, with a link to the paper.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:3bb089a1d8c6c38f",
-   "group": "u:3bb089a1d8c6c38f",
-   "rank": 20798.931358
-  },
-  {
-   "id": "u:117b43a505c0195e",
-   "type": "paper",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "VP != VNP over Every Field [pdf]",
-   "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/paper.pdf",
-   "authors": [
-    "behrlich"
-   ],
-   "published": "2026-11-23T22:23:04Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Discussed on Hacker News: 26 points, 2 comments. https://news.ycombinator.com/item?id=50620252",
-   "summary": "Hacker News link to a PDF titled VP != VNP over every field, with no further detail in the item.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:3bb089a1d8c6c38f",
-   "group": "u:3bb089a1d8c6c38f",
-   "rank": 20798.931358
-  },
-  {
-   "id": "u:7e689a2455fd0b6d",
-   "type": "social",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "VP ≠ VNP over Every Field",
-   "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-   "authors": [
-    "mikeryan52"
-   ],
-   "published": "2026-11-23T22:09:10Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "Paper: https://github.com/anthropics/formal-math/blob/11b6c7e3c927d...",
-   "summary": "Hacker News item linking to a GitHub Anthropic formal-math paper on VP != VNP over every field.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:117b43a505c0195e",
-   "group": "u:3bb089a1d8c6c38f",
-   "rank": 20798.931358
-  },
-  {
-   "id": "u:3bb089a1d8c6c38f",
-   "type": "lean",
-   "source": "Anthropic formal-math (GitHub)",
-   "source_id": "anthropic-formal-math",
-   "title": "vp-vnp: VP != VNP, paper and Lean proof",
-   "url": "https://github.com/anthropics/formal-math/commit/918c8e2778aee18b0283dc5a33ed39ab3cd63a96",
-   "authors": [
-    "steinke-ant"
-   ],
-   "published": "2026-11-23T20:04:44Z",
-   "fetched": "2026-11-24T06:31:20Z",
-   "source_text": "vp-vnp: VP != VNP, paper and Lean proof",
-   "summary": "Anthropic repository with a paper and Lean proof of VP != VNP.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:117b43a505c0195e",
-   "group": "u:3bb089a1d8c6c38f",
-   "rank": 20798.931358
   }
  ]
 }
