@@ -1,0 +1,4 @@
+# The synonyms of the build snapshot (tests/test_build_eval.py).
+synonyms:
+  - [lean, lean4, lean 4]
+  - [coq, rocq]

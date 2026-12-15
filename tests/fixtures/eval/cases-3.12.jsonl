@@ -1,0 +1,14 @@
+{"note": "the basic form, without separators", "fn": "parse_iso", "args": ["20261123T031700Z"]}
+{"note": "a week date", "fn": "parse_iso", "args": ["2026-W48-1T00:00:00Z"]}
+{"note": "a fraction of one digit", "fn": "parse_iso", "args": ["2026-11-23T03:17:00.5Z"]}
+{"note": "a comma before the fraction", "fn": "parse_iso", "args": ["2026-11-23T03:17:00,5Z"]}
+{"note": "a fraction of seven digits", "fn": "parse_iso", "args": ["2026-11-23T03:17:00.1234567Z"]}
+{"note": "an offset without a colon", "fn": "parse_iso", "args": ["2026-11-23T03:17:00+0530"]}
+{"note": "a ] before the last @, and a [ after it with no ]", "fn": "normalize_url", "args": ["https://u]@[::1/"]}
+{"note": "an IPv4 address in brackets", "fn": "normalize_url", "args": ["https://[127.0.0.1]/"]}
+{"note": "an IPvFuture host", "fn": "normalize_url", "args": ["https://[v1.x]/"]}
+{"note": "brackets only before the @: the host must then be an IPvFuture form", "fn": "normalize_url", "args": ["https://[x]@host/"]}
+{"note": "brackets only before the @, and an IPvFuture host", "fn": "normalize_url", "args": ["https://[x]@v1.a/"]}
+{"note": "text after the ]", "fn": "normalize_url", "args": ["https://[::1]x/"]}
+{"note": "text before the [", "fn": "normalize_url", "args": ["https://a[::1]/"]}
+{"note": "a port that is not a number, after the ]", "fn": "normalize_url", "args": ["https://[::1]:x/"]}

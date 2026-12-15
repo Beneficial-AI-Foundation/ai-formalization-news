@@ -38,4 +38,16 @@ Saved on 23 Nov 2026 with the bot's User-Agent, except:
   reader of both backends (D53). The expected values were written by hand, not read back from the
   loader.
 
+- `eval/cases.jsonl` holds hand-written calls for the single-function driver (`python -m news.eval`,
+  D56), one per line, each with a `note`, and `eval/expected.jsonl` Python's answer to each, line for
+  line. Every value is synthetic. Only characters that Python 3.10 and 3.12 read the same way are
+  used, so the answers hold on both. `eval/cases-3.12.jsonl` and `eval/expected-3.12.jsonl` hold the
+  inputs the two read differently (dates, bracketed hosts) with Python 3.12's answers (3.12.16); the
+  test checks them only on 3.12.
+- `build/` is the snapshot for build mode (`python -m news.build`, D56): `snapshot/archive/` (23
+  synthetic rows in two months, with groups, ties, unreadable dates, hidden items and every state of
+  `same_as`), its own `config.yaml` and `synonyms.yaml` (with title starts for two sources, which the
+  calls on stored items use), and `expected/`, the four files they give.
+  The folder is not named `data`, which `.gitignore` leaves out at any depth.
+
 To refresh a fixture, download the source's URL again and run `pytest`.
