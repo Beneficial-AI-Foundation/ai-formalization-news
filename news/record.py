@@ -27,8 +27,11 @@ nothing else may write the data folder while a run is recorded (the single-write
 
 from __future__ import annotations
 
+import argparse
 import base64
 import contextlib
+import dataclasses
+import errno
 import hashlib
 import http.cookiejar
 import io
@@ -51,7 +54,7 @@ from decimal import Decimal
 from importlib import metadata
 from pathlib import Path
 from typing import Any, Callable, Iterator, Mapping, NoReturn
-from urllib.parse import parse_qsl, quote, quote_plus, unquote_to_bytes, urlencode, urlsplit
+from urllib.parse import parse_qsl, quote, quote_plus, unquote_plus, unquote_to_bytes, urlencode, urlsplit
 
 import anthropic
 import httpx2
@@ -59,7 +62,8 @@ import requests
 
 from news import claude, net, serve, store, util
 from news import run as run_module
-from news.config import CONFIG_PATH, ROOT, SYNONYMS_PATH, Config, ConfigError, load_config
+from news.config import CONFIG_PATH, ROOT, SYNONYMS_PATH, Config, ConfigError, Source, load_config
+from news.sources.github_repos import SEARCH_URL as GITHUB_SEARCH_URL
 from news.store import _no_repeated_keys, dump_json
 from news.util import iso, parse_iso, path_segment, utcnow, writable
 
@@ -113,15 +117,29 @@ _HEX64 = re.compile(r"[0-9a-f]{64}")
 
 class BundleError(RuntimeError):
     """A bundle that cannot be written (its folder exists or overlaps the data or the checkout, a
-    credential would be in it) or read (missing, damaged or of another shape; another schema). The
-    CLI exits with 2."""
+    credential would be in it) or read (missing, damaged or of another shape; another schema). A
+    replay or an export exits with 2; a recording exits as `record_command` says."""
+
+
+class InputRefused(BundleError):
+    """The run's own inputs, refused before it starts: a config that cannot be read or does not
+    load, or a managed file or the archive folder that is a link or not a regular file. A plain
+    run could not or should not start on them either, so `record_command` exits with 2, and the
+    hourly job does not run again without recording (D57)."""
+
+
+class CredentialInOutput(BundleError):
+    """A credential or a cookie value the run saw is in a file the run wrote for publication, or
+    those files could not be searched: `record_command` exits with 1, so the hourly job commits,
+    caches and deploys nothing (D57)."""
 
 
 class RecordingFailed(BaseException):
     """The recorder itself failed (a body could not be written), or a request carried
     authentication the code did not supply. A BaseException, so that neither a source's `except
-    Exception` nor the SDK's retry handling takes it for a failed request: the run stops, and no
-    bundle is published."""
+    Exception` nor the SDK's retry handling takes it for a failed request. Inside the recorder it
+    stops the recording, never the run (`Recorder.stop`, D57); out of `record_run`, after the run,
+    it says the bundle was not kept."""
 
 
 class ReplayFailure(BaseException):
@@ -208,18 +226,42 @@ def _real_dir(path: Path, label: str) -> None:
         raise BundleError(f"{label} is not a folder (a link or a file)")
 
 
+# A recording's bodies may take at most BODY_LIMIT bytes, and no file of a recording (its snapshot
+# of the data and inputs, or a body) is written if it would leave less than FREE_SPACE bytes free
+# on its disk, so a recording never takes the space the run's own files need (D57). A refusal
+# before the run starts refuses the recording; during the run, it stops the recording.
+BODY_LIMIT = 512 * 2**20
+FREE_SPACE = 2**30
+
+
+def _free_space(folder: Path) -> int:
+    return shutil.disk_usage(folder).free
+
+
+def _write_within_floor(path: Path, data: bytes) -> None:
+    """Write `data` to `path`, unless that would leave less than FREE_SPACE bytes free."""
+    if _free_space(path.parent) - len(data) < FREE_SPACE:
+        raise OSError(errno.ENOSPC, f"writing {len(data)} bytes would leave less than {FREE_SPACE} bytes free")
+    path.write_bytes(data)
+
+
 class _Bodies:
-    """Bodies stored once each under their sha256 (`bodies/<sha256>`)."""
+    """Bodies stored once each under their sha256 (`bodies/<sha256>`), within BODY_LIMIT and
+    FREE_SPACE."""
 
     def __init__(self, folder: Path):
         self.folder = folder
+        self.size = 0
 
     def put(self, data: bytes) -> str:
         ref = _sha256(data)
         path = self.folder / ref
         if not path.exists():
+            if self.size + len(data) > BODY_LIMIT:
+                raise OSError(errno.EFBIG, f"the bodies would pass {BODY_LIMIT} bytes")
             self.folder.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(data)
+            _write_within_floor(path, data)
+            self.size += len(data)
         return ref
 
     def get(self, ref: Any) -> bytes:
@@ -262,8 +304,8 @@ def _capture_files(data_dir: Path) -> dict[str, bytes]:
     the archive folder that is a link, or not a regular file or folder, is refused: the bundle
     keeps only the data's own bytes."""
     def refused(name: str) -> BundleError:
-        return BundleError(f"the data folder's {writable(name)} is a link or not a regular file; a recording "
-                           "copies only regular files")
+        return InputRefused(f"the data folder's {writable(name)} is a link or not a regular file; a recording "
+                            "copies only regular files, and the run should not write through it")
 
     found: dict[str, bytes] = {}
     for name in FIXED_FILES:
@@ -781,38 +823,46 @@ class _RecordingClient(anthropic.DefaultHttpxClient):  # type: ignore[misc, vali
     """The SDK's own HTTP client (its redirects, limits and proxies). Each `send`, which follows
     redirects inside it, is one Claude attempt and one event: the request as the SDK built it, and
     the final reply (status, final address, headers, decoded body) or the failure. Every reply on
-    the way, each redirect hop included, gives its cookie values to the final search."""
+    the way, each redirect hop included, gives its cookie values to the final search. Once the
+    recording has stopped, it sends as the SDK's own client would and records nothing (D57)."""
 
     def __init__(self, recorder: Recorder, **kwargs: Any):
         super().__init__(event_hooks={"response": [self._each_hop]}, **kwargs)
         self._recorder = recorder
 
     def _each_hop(self, response: httpx2.Response) -> None:
-        with self._recorder.bookkeeping():
-            self._recorder.cookie_values |= _cookie_values(None, response.headers.get_list("set-cookie"))
+        rec = self._recorder
+        if not rec.stopped:
+            with rec.recording():
+                rec.cookie_values |= _cookie_values(None, response.headers.get_list("set-cookie"))
 
     def send(self, request: httpx2.Request, **kwargs: Any) -> httpx2.Response:
         rec = self._recorder
-        with rec.bookkeeping():
-            described, body = claude_request(request)
-            rec.bodies.put(body)
-            before = _cookies(self.cookies.jar)
-            second = _cookie_clock()
+        if not rec.stopped:
+            with rec.recording():
+                described, body = claude_request(request)
+                rec.bodies.put(body)
+                before = _cookies(self.cookies.jar)
+                second = _cookie_clock()
+        if rec.stopped:
+            return super().send(request, **kwargs)
         t0 = rec.clock()
         try:
             response = super().send(request, **kwargs)
             content = response.read()
         except Exception as e:
             t1 = rec.clock()
-            with rec.bookkeeping():
-                rec.add_exchange("claude", described, {"failure": {"kind": _claude_failure(e)}}, before,
-                                 self.cookies.jar, t0, t1, second)
+            if not rec.stopped:
+                with rec.recording():
+                    rec.add_exchange("claude", described, {"failure": {"kind": _claude_failure(e)}}, before,
+                                     self.cookies.jar, t0, t1, second)
             raise
         t1 = rec.clock()
-        with rec.bookkeeping():
-            reply = {"status": response.status_code, "url": net.without_userinfo(str(response.url)),
-                     "headers": _reply_headers(response.headers), "body": rec.bodies.put(content)}
-            rec.add_exchange("claude", described, {"reply": reply}, before, self.cookies.jar, t0, t1, second)
+        if not rec.stopped:
+            with rec.recording():
+                reply = {"status": response.status_code, "url": net.without_userinfo(str(response.url)),
+                         "headers": _reply_headers(response.headers), "body": rec.bodies.put(content)}
+                rec.add_exchange("claude", described, {"reply": reply}, before, self.cookies.jar, t0, t1, second)
         return response
 
 
@@ -823,7 +873,8 @@ class Recorder:
     whose monotonic and wall-clock readings are taken together. While recording, the run's clocks
     (monotonic and wall) read that time less the time spent in the recorder's own work (describing,
     hashing, writing: `bookkeeping`), so the run decides as an unrecorded one would, and a replay,
-    given the same numbers, makes the same decisions to the last bit."""
+    given the same numbers, makes the same decisions to the last bit. A failure of that work stops
+    the recording, never the run (`stop`, D57)."""
 
     def __init__(self, folder: Path, claude_transport: httpx2.BaseTransport | None = None):
         self.folder = folder
@@ -835,6 +886,7 @@ class Recorder:
         self.overhead = 0.0
         self.cookie_values: set[str] = set()
         self.failure: BaseException | None = None
+        self.stopped = False
         self._depth = 0
         self._clock: Callable[[], float] = util.clock
         self._sleep: Callable[[float], None] = util.sleep
@@ -848,7 +900,7 @@ class Recorder:
     @contextmanager
     def bookkeeping(self) -> Iterator[None]:
         """The recorder's own work: its time is left out of the run's clocks, and any error in it
-        stops the run (RecordingFailed) instead of passing for a failed request."""
+        stops the recording (`stop`) and is raised as RecordingFailed, never as a failed request."""
         if self._depth:
             yield
             return
@@ -856,22 +908,40 @@ class Recorder:
         start = self._clock()
         try:
             yield
-        except RecordingFailed:
+        except RecordingFailed as e:  # a call no clean replay could match
+            self.stop(e)
             raise
         except Exception as e:
-            if self.failure is None:
-                self.failure = e
-            raise RecordingFailed(f"the recording failed and the run was stopped ({type(e).__name__})") from e
+            self.stop(e)
+            raise RecordingFailed(f"the recording failed and was stopped ({type(e).__name__})") from e
         finally:
             self._depth = 0
             if self.origin is not None:
                 self.overhead += self._clock() - start
 
-    def refuse(self, message: str) -> NoReturn:
-        error = RecordingFailed(message)
+    @contextmanager
+    def recording(self) -> Iterator[None]:
+        """`bookkeeping` for a hook's own work, which a hook enters only while the recording runs:
+        a failure stops the recording and goes no further, and the hook then makes the run's call as
+        an unrecorded run would (`stopped` tells it)."""
+        try:
+            with self.bookkeeping():
+                yield
+        except RecordingFailed:
+            pass
+
+    def stop(self, error: BaseException) -> None:
+        """Stop the recording for good (D57): every hook passes its call through from now on, the
+        clocks keep their origin and the recorder's time so far, so no deadline moves, nothing more
+        is written, and bodies/ and the snapshot of the data (before/data) are removed at once to
+        free their space; before/config and before/schema stay, as the run reads its synonyms and
+        schema there. The run finishes; no bundle is kept."""
         if self.failure is None:
             self.failure = error
-        raise error
+        self.stopped = True
+        self.events.clear()
+        shutil.rmtree(self.bodies.folder, ignore_errors=True)
+        shutil.rmtree(self.folder / "before" / "data", ignore_errors=True)
 
     def clock(self) -> float:
         now = self._clock()
@@ -880,28 +950,33 @@ class Recorder:
             self.start_wall = self._wall_clock()  # read together with run.start's monotonic reading
         return now - self.origin - self.overhead
 
-    def _add(self, event: dict[str, Any]) -> None:
-        with self.bookkeeping():
-            self.events.append(event)
-
     def check(self, name: str, attrs: dict[str, Any]) -> float:
         t = self.clock()
-        self._add({"event": "check", "name": name, "attrs": _json_value(attrs), "t": t})
+        if not self.stopped:
+            with self.recording():
+                self.events.append({"event": "check", "name": name, "attrs": _json_value(attrs), "t": t})
         return t
 
     def sleep(self, seconds: float) -> None:
-        self._add({"event": "wait", "seconds": _json_value(seconds), "t": self.clock()})
+        if not self.stopped:
+            t = self.clock()
+            with self.recording():
+                self.events.append({"event": "wait", "seconds": _json_value(seconds), "t": t})
         self._sleep(seconds)
 
     def wall_clock(self) -> float:
         """The wall clock less the recorder's own time, as the run's monotonic clock reads it."""
         value = self._wall_clock() - self.overhead
-        self._add({"event": "value", "which": "wall_clock", "value": value})
+        if not self.stopped:
+            with self.recording():
+                self.events.append({"event": "value", "which": "wall_clock", "value": value})
         return value
 
     def jitter(self) -> float:
         value = self._jitter()
-        self._add({"event": "value", "which": "jitter", "value": value})
+        if not self.stopped:
+            with self.recording():
+                self.events.append({"event": "value", "which": "jitter", "value": value})
         return value
 
     def add_exchange(self, kind: str, request: dict[str, Any], outcome: dict[str, Any], before: list[dict[str, Any]],
@@ -925,23 +1000,30 @@ class Recorder:
         and the body, or null for a status of 400 or more, whose body the code does not read) or
         the failure that came instead, the cookies it left when it changed them, and the elapsed
         time at its start and end. A request carrying authentication the code did not supply (from
-        ~/.netrc) stops the recording before it is sent: no clean replay could match it."""
-        limit = net.attempt_limit(timeout, left)
-        with self.bookkeeping():
-            before = _cookies(client.session.cookies)
+        ~/.netrc) stops the recording, since no clean replay could match it, and is sent as in an
+        unrecorded run."""
+        if not self.stopped:
+            with self.recording():
+                limit = net.attempt_limit(timeout, left)
+                before = _cookies(client.session.cookies)
+        if self.stopped:
+            return client._attempt(url, params, headers, auth, timeout, started, left)
         seen: list[tuple[dict[str, Any], int]] = []
 
         def each_hop(response: requests.Response, *args: Any, **kwargs: Any) -> None:
-            with self.bookkeeping():
-                self.cookie_values |= _cookie_values(response.cookies, [response.headers.get("set-cookie")])
+            if not self.stopped:
+                with self.recording():
+                    self.cookie_values |= _cookie_values(response.cookies, [response.headers.get("set-cookie")])
 
         def observe(prepared: requests.PreparedRequest) -> None:
+            if self.stopped:
+                return
             supplied = auth is not None or any(k.lower() == "authorization" for k in headers)
-            if "Authorization" in prepared.headers and not supplied:
-                self.refuse(f"a request to {_endpoint(prepared.url or '')} carried authentication the code did not "
-                            "supply (such as from ~/.netrc); a recording of it could not replay, so the run was "
-                            "stopped before sending it")
-            with self.bookkeeping():
+            with self.recording():
+                if "Authorization" in prepared.headers and not supplied:
+                    raise RecordingFailed(f"a request to {_endpoint(prepared.url or '')} carried authentication the "
+                                          "code did not supply (such as from ~/.netrc), which no clean replay could "
+                                          "match")
                 seen.append((describe_prepared(prepared, limit), _cookie_clock()))
                 prepared.hooks.setdefault("response", []).append(each_hop)  # every hop, redirects included
 
@@ -954,9 +1036,9 @@ class Recorder:
             error = e
             raise
         finally:
-            if error is None or isinstance(error, Exception):
+            if not self.stopped and (error is None or isinstance(error, Exception)):
                 t1 = self.clock()
-                with self.bookkeeping():
+                with self.recording():
                     request, second = seen[0] if seen else (
                         describe_unprepared(client.session, url, params, headers, auth, limit), None)
                     if error is None:
@@ -1069,6 +1151,20 @@ def find_secrets(folder: Path, cookie_values: set[str] | frozenset[str] = frozen
     forms (`_forms`); the Zulip pair as Basic authentication writes it; and every cookie value the
     run saw, on any hop, of at least COOKIE_SECRET_MIN characters. Returns the variable's name (or
     "a cookie value") and the file, never the value."""
+    return _search(_files_under(folder), _needles(cookie_values))
+
+
+def _files_under(folder: Path) -> dict[str, Path]:
+    return {p.relative_to(folder).as_posix(): p for p in sorted(folder.rglob("*")) if p.is_file() and not p.is_symlink()}
+
+
+def published_secrets(data_dir: Path, cookie_values: set[str] | frozenset[str] = frozenset()) -> list[str]:
+    """`find_secrets` over the files the run manages in `data_dir`: what the hourly job commits,
+    caches and publishes."""
+    return _search(managed_files(data_dir), _needles(cookie_values))
+
+
+def _needles(cookie_values: set[str] | frozenset[str]) -> list[tuple[str, bytes]]:
     needles: list[tuple[str, bytes]] = []
     for name in CREDENTIALS:
         raw = os.environ.get(name)
@@ -1086,44 +1182,49 @@ def find_secrets(folder: Path, cookie_values: set[str] | frozenset[str] = frozen
     for value in cookie_values:
         if len(value) >= COOKIE_SECRET_MIN:
             needles += [("a cookie value", f) for f in _forms(value)]
+    return needles
+
+
+def _search(files: dict[str, Path], needles: list[tuple[str, bytes]]) -> list[str]:
     found = set()
-    for path in sorted(folder.rglob("*")):
-        if path.is_file() and not path.is_symlink():
-            data = path.read_bytes()
-            renderings = (data, unquote_to_bytes(data)) if b"%" in data else (data,)
-            name = path.relative_to(folder).as_posix()
-            found.update(f"{label} in {name}" for label, needle in needles if any(needle in r for r in renderings))
+    for name, path in files.items():
+        data = path.read_bytes()
+        renderings = (data, unquote_to_bytes(data)) if b"%" in data else (data,)
+        found.update(f"{label} in {name}" for label, needle in needles if any(needle in r for r in renderings))
     return sorted(found)
 
 
-def _capture_inputs(stage: Path, data_dir: Path, config_path: Path) -> dict[str, Any]:
-    """Copy every managed file in `data_dir`, the config, the synonyms and the schema into
-    stage/before, each read once; return bundle.json's `before` (the managed files and the inputs,
-    each with its size and sha256, and what was absent). The run reads its config, synonyms and
-    schema from these copies."""
+def _capture_inputs(stage: Path, captured: dict[str, bytes], config_path: Path) -> dict[str, Any]:
+    """Copy the managed files as `_capture_files` read them, the config, the synonyms and the
+    schema into stage/before, each within the free-space floor; return bundle.json's `before` (the
+    managed files and the inputs, each with its size and sha256, and what was absent). The run
+    reads its config, synonyms and schema from these copies."""
     before = stage / "before"
     files: dict[str, Any] = {}
-    for name, data in _capture_files(data_dir).items():
+    for name, data in captured.items():
         dest = before / "data" / name
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_bytes(data)
+        _write_within_floor(dest, data)
         files[name] = _entry(data)
     absent = [name for name in FIXED_FILES if name not in files]
     inputs = {}
     (before / "config").mkdir(parents=True)
-    config = Path(config_path).read_bytes()
-    (before / "config" / "sources.yaml").write_bytes(config)
+    try:
+        config = Path(config_path).read_bytes()
+    except OSError as e:
+        raise InputRefused(f"the config cannot be read ({type(e).__name__}): {writable(str(config_path))}") from None
+    _write_within_floor(before / "config" / "sources.yaml", config)
     inputs["config/sources.yaml"] = _entry(config)
     try:
         synonyms = SYNONYMS_PATH.read_bytes()
     except FileNotFoundError:
         absent.append(SYNONYMS_ENTRY)
     else:
-        (before / "config" / "search_synonyms.yaml").write_bytes(synonyms)
+        _write_within_floor(before / "config" / "search_synonyms.yaml", synonyms)
         inputs[SYNONYMS_ENTRY] = _entry(synonyms)
     schema = store.SCHEMA_PATH.read_bytes()
     (before / "schema").mkdir(parents=True)
-    (before / "schema" / "news.schema.json").write_bytes(schema)
+    _write_within_floor(before / "schema" / "news.schema.json", schema)
     inputs["schema/news.schema.json"] = _entry(schema)
     return {"absent": absent, "files": files, "inputs": inputs}
 
@@ -1161,9 +1262,36 @@ def _schema_from(path: Path) -> Iterator[None]:
         store.SCHEMA_PATH = real
 
 
+def _check_outputs(data_dir: Path, cookie_values: set[str]) -> None:
+    """After a recorded run that finished, search the files it manages (what the hourly job
+    commits, caches and publishes) for every credential in the environment and every cookie value
+    the run saw (`published_secrets`). A find, or a search that cannot finish, is
+    CredentialInOutput: the files must not be published (D57)."""
+    try:
+        leaked = published_secrets(data_dir, cookie_values)
+    except Exception as e:
+        raise CredentialInOutput(f"the run's files could not be searched for credentials ({_failure_text(e)}), so "
+                                 "they must not be published") from None
+    if leaked:
+        raise CredentialInOutput("a credential or a cookie value is in the run's files, which must not be "
+                                 "published: " + "; ".join(leaked))
+
+
+@dataclass
+class Progress:
+    """How far a recording got, for the command line (`record_command`). `run` is "not started"
+    until the run begins, "running" while it runs, "finished" once it has written its files, and
+    "failed" when it stopped with an error of its own, kept in `error`. A recorder failure stops
+    only the recording (D57), so a run that did not start wrote nothing; one still "running" when
+    an error came out of `record_run` was stopped by something that escaped a recorder hook, after
+    live work (a Claude request) may have been done, and whether it wrote its files is unknown."""
+    run: str = "not started"
+    error: BaseException | None = None
+
+
 def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None = None, no_claude: bool = False,
                ignore_schedule: bool = False, now: Any = None, claude_transport: httpx2.BaseTransport | None = None,
-               log: Callable[[str], None] = print) -> dict[str, Any] | None:
+               log: Callable[[str], None] = print, progress: Progress | None = None) -> dict[str, Any] | None:
     """A normal run (`news.run.run`) that also writes a bundle to `folder`, a new folder outside
     the code checkout and the data (`_check_paths`). Refused at once, before anything changes,
     when another run, recording or replay is in progress in this process. The folder is reserved
@@ -1172,9 +1300,12 @@ def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None =
     in one step. Nothing this call did not create is ever removed. The run reads its config,
     synonyms and schema from the copies in the bundle, and writes the same files as without the
     recording; nothing else may write the data folder meanwhile (the single-writer rule). Returns
-    the run's meta. `claude_transport` stands in for the network for Claude (tests)."""
+    the run's meta. `claude_transport` stands in for the network for Claude (tests). `progress`,
+    when given, tells how far the run got (`Progress`)."""
+    progress = progress if progress is not None else Progress()
     with util.exclusive_run("record", BundleError):
         folder, data_dir = Path(folder), Path(data_dir)
+        captured = _capture_files(data_dir)  # first: a link in the data refuses the run's inputs, not the recording
         target = _check_paths(folder, data_dir)
         settings = environment_settings()
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -1188,11 +1319,11 @@ def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None =
             stage = Path(tempfile.mkdtemp(prefix=f".{target.name}.", suffix=".staging", dir=target.parent))
             recorder = Recorder(stage, claude_transport)
             info: dict[str, Any] = {}
-            before = _capture_inputs(stage, data_dir, Path(config_path) if config_path else CONFIG_PATH)
+            before = _capture_inputs(stage, captured, Path(config_path) if config_path else CONFIG_PATH)
             try:
                 cfg = load_config(stage / "before" / "config" / "sources.yaml")
             except ConfigError as e:
-                raise BundleError(f"the config does not load: {e}") from None
+                raise InputRefused(f"the config does not load: {e}") from None
             use_claude = False if no_claude else claude.enabled()
             info = describe(cfg, use_claude=use_claude, no_claude=no_claude, ignore_schedule=ignore_schedule,
                             config_path=str(config_path) if config_path else None, data_dir=data_dir, settings=settings)
@@ -1201,16 +1332,21 @@ def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None =
             meta, run_error = None, None
             with _schema_from(stage / "before" / "schema" / "news.schema.json"):
                 util.start_session(recorder)
+                progress.run = "running"
                 try:
                     meta = run_module.run(cfg, data_dir=data_dir, now=now, use_claude=use_claude,
                                           ignore_schedule=ignore_schedule, log=log,
                                           synonyms_path=stage / "before" / "config" / "search_synonyms.yaml")
+                    progress.run = "finished"
                 except Exception as e:  # the run failed: its bundle is kept for inspection, never replayed
                     run_error = e
+                    progress.run, progress.error = "failed", e
                 finally:
                     util.end_session()
+            if run_error is None:  # the run wrote its files: check them, whatever becomes of the bundle
+                _check_outputs(data_dir, recorder.cookie_values)
             if recorder.failure is not None:
-                raise RecordingFailed("the recording failed during the run") from recorder.failure
+                raise RecordingFailed(f"the recording stopped during the run: {_failure_text(recorder.failure)}")
             info.update(start=iso(now), start_wall=recorder.start_wall, run_finished=run_error is None)
             _write_bundle(stage, recorder, info, data_dir if run_error is None else None)
             found = find_secrets(stage, recorder.cookie_values)
@@ -1231,6 +1367,69 @@ def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None =
                     os.rmdir(target)  # reserved by this call; left alone if anything was put in it
                 except OSError:
                     pass
+
+
+# Exit statuses of `--record` besides 0 (recorded), 1 (the run's own error, a credential in its
+# files, or an unknown end) and 2 (a usage error, or refused inputs). The hourly job's step runs
+# again without recording on the first and goes on without a bundle on the second
+# (.github/scripts/recording.sh, D57).
+RERUN_WITHOUT_RECORDING = 3  # the recording was refused before the run started
+WRITTEN_WITHOUT_RECORDING = 4  # the run wrote its files, as without a recording; the bundle was not kept
+
+
+def _failure_text(error: BaseException) -> str:
+    """A recording failure for a message: the recording's own words, an OSError's reason and file,
+    or else only the error's type."""
+    if isinstance(error, (BundleError, RecordingFailed)):
+        return writable(str(error))
+    if isinstance(error, OSError):
+        where = f" ({error.filename})" if error.filename else ""
+        return writable(f"{type(error).__name__}: {error.strerror or 'no reason given'}{where}")
+    return f"the recording failed ({type(error).__name__})"
+
+
+def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_claude: bool,
+                   ignore_schedule: bool) -> int:
+    """`python -m news.run --record DIR`: 0 when the run finished and its bundle was published. A
+    failure of the recording, whatever raised it, never ends as the run's own error would: 3
+    (RERUN_WITHOUT_RECORDING) only when the recording was refused before the run started (the
+    folder refused or taken, a credential in ANTHROPIC_BASE_URL, no staging folder, too little free
+    space for the snapshot), so it wrote nothing; 4 (WRITTEN_WITHOUT_RECORDING) when the run
+    finished and wrote its files as without a recording (the recorder stopped during it, a
+    credential found in the bundle only, a bundle file not written). 2 when the run's inputs are
+    refused (`InputRefused`); 1 when the run's files hold a credential or a cookie value, or could
+    not be searched (`CredentialInOutput`), and when an error escaped while the run was running,
+    so whether it wrote its files is unknown; and the run's own error is raised as without a
+    recording (exit 1), even when its unfinished bundle could not be kept either. Messages are the
+    recording's own words, or an error's type (and an OSError's reason), never text from a reply."""
+    progress = Progress()
+    try:
+        record_run(folder, data_dir=data_dir, config_path=config_path, no_claude=no_claude,
+                   ignore_schedule=ignore_schedule, progress=progress)
+        return 0
+    except InputRefused as e:
+        print(f"[record] {writable(str(e))}", file=sys.stderr)
+        return 2
+    except CredentialInOutput as e:
+        print(f"[record] {writable(str(e))}", file=sys.stderr)
+        return 1
+    except (Exception, RecordingFailed) as e:
+        if progress.run == "failed":
+            if e is progress.error:
+                raise
+            print(f"[record] the run stopped with an error, and its unfinished recording was not kept either: "
+                  f"{_failure_text(e)}", file=sys.stderr)
+            raise progress.error from None
+        print(f"[record] {_failure_text(e)}", file=sys.stderr)
+        if progress.run == "finished":
+            print("[record] the run finished and wrote its files; only its recording was not kept", file=sys.stderr)
+            return WRITTEN_WITHOUT_RECORDING
+        if progress.run == "running":  # escaped a recorder hook: live work may be done, no second run
+            print("[record] the run was stopped while running; whether it wrote its files is unknown (completion "
+                  "unknown)", file=sys.stderr)
+            return 1
+        print("[record] the run did not start, so it wrote no file", file=sys.stderr)
+        return RERUN_WITHOUT_RECORDING
 
 
 # ---------- reading and checking a bundle ----------
@@ -1841,3 +2040,292 @@ def replay_command(folder: Path, diagnostics: bool = False) -> int:
     print(f"[replay] all {matched} files match the recording "
           f"(meta.json without its elapsed times), and every recorded event was used; written to {writable(str(out))}")
     return 0
+
+
+# ---------- test fixtures from a recording (D57) ----------
+
+# The source kinds whose replies may become test fixtures, each with the extension tests/fixtures
+# gives its replies (`fixture_path` in tests/conftest.py): public sources only. Zulip is never
+# exported: its replies hold people's messages, and its fixtures stay synthetic.
+EXPORT_KINDS = {"feed": "xml", "arxiv": "xml", "arxiv_rss": "xml", "github_releases": "json",
+                "github_repos": "json", "hackernews": "json", "hf_papers": "json"}
+NEVER_EXPORTED = ("zulip",)
+EXPORT_MANIFEST = "manifest.json"
+# A query parameter whose name holds one of these, in any case, keeps its name in the manifest but
+# not its value.
+CREDENTIAL_PARAMS = ("key", "token", "secret", "pass", "auth", "sig", "session", "cookie", "cred")
+REMOVED = "<removed>"
+
+
+def _scrubbed_url(url: str) -> str:
+    """An attempt's address for the export manifest: as recorded (no user name or password), with
+    the value of each query parameter whose name suggests a credential (CREDENTIAL_PARAMS)
+    replaced by <removed>, and no fragment. Everything else is kept as it was sent, in order."""
+    base, mark, query = url.partition("#")[0].partition("?")
+
+    def secret(text: str) -> bool:
+        return any(word in unquote_plus(text).lower() for word in CREDENTIAL_PARAMS)
+
+    pairs = [f"{pair.partition('=')[0]}={REMOVED}" if secret(pair.partition("=")[0]) else pair
+             for pair in query.split("&")] if mark else []
+    return base + mark + "&".join(pairs)
+
+
+def _source_attempts(events: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
+    """Each source's attempts (`http` events), in order. The fetch loop runs one source at a time
+    and only sources send `http` events, so an attempt belongs to the source named by the last
+    `fetch.source` checkpoint before it."""
+    found: dict[str, list[dict[str, Any]]] = {}
+    current: str | None = None
+    for event in events:
+        if event["event"] == "check" and event["name"] == "fetch.source":
+            source = event["attrs"].get("source")
+            current = source if isinstance(source, str) else None
+        elif event["event"] == "http" and current is not None:
+            found.setdefault(current, []).append(event)
+    return found
+
+
+def _sources_from(data: bytes, label: str) -> tuple[dict[str, Source], list[str]]:
+    """The sources of a config given as bytes, by id in config order, and its keywords."""
+    private = Path(tempfile.mkdtemp(prefix="news-export-config-"))
+    try:
+        path = private / "sources.yaml"
+        path.write_bytes(data)
+        try:
+            cfg = load_config(path)
+        except ConfigError as e:
+            raise BundleError(f"{label} does not load: {e}") from None
+    finally:
+        shutil.rmtree(private, ignore_errors=True)  # made by this call
+    return {s.id: s for s in cfg.sources}, list(cfg.keywords)
+
+
+def _committed_config() -> bytes:
+    """config/sources.yaml as committed in the code checkout (git's HEAD), not as it may have been
+    edited since: the reviewed sources an export binds to. The checkout must be a git checkout of
+    its own, not a folder inside another repository; one without .git exports nothing."""
+    try:
+        top = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--show-toplevel"], capture_output=True,
+                             text=True, timeout=30, check=True).stdout.strip()
+        if not top or Path(top).resolve() != ROOT.resolve():
+            raise BundleError(f"the code in {writable(str(ROOT))} is not a git checkout of its own, so its committed "
+                              "config/sources.yaml cannot be read")
+        done = subprocess.run(["git", "-C", str(ROOT), "show", "HEAD:config/sources.yaml"], capture_output=True,
+                              timeout=30, check=True)
+    except (OSError, subprocess.SubprocessError):
+        raise BundleError("the committed config/sources.yaml cannot be read (git show HEAD:config/sources.yaml)") \
+            from None
+    return done.stdout
+
+
+def _source_reports(bundle: Bundle) -> dict[str, str]:
+    """Each source's status in the run's meta.json as recorded (`ok`, `not_modified`, `skipped` or
+    `error`), by id; a list of reports of another shape is refused."""
+    reports = _strict_json(bundle.meta).get("sources")
+    _need(isinstance(reports, list) and all(isinstance(r, dict) and isinstance(r.get("id"), str)
+                                            and isinstance(r.get("status"), str) for r in reports),
+          "the recorded meta.json: its source reports are malformed")
+    return {r["id"]: r["status"] for r in reports}
+
+
+def _authenticated(recorded: dict[str, Source], attempts: dict[str, list[dict[str, Any]]]) -> list[str]:
+    """The sources other than Zulip's with a request that carried authentication. Every source
+    shares one session, so a cookie an authenticated reply set could go with a later request of
+    another source; the recording shows authentication on each first hop only."""
+    return [sid for sid, events in attempts.items()
+            if getattr(recorded.get(sid), "kind", None) not in NEVER_EXPORTED and any(e["request"]["auth"] for e in events)]
+
+
+def _same_settings(recorded: Source, committed: Source | None, keywords: bool) -> bool:
+    """Whether a source is as committed: every setting but `enabled` (which drives no request),
+    and for a Hacker News source that searches by keyword, the keywords too (`keywords`)."""
+    if committed is None or dataclasses.replace(recorded, enabled=committed.enabled) != committed:
+        return False
+    return keywords or recorded.kind != "hackernews" or recorded.param("match") == "any"
+
+
+def _first_reply(bundle: Bundle, source_id: str, recorded: Source | None, bound: bool, status: Any,
+                 attempts: list[dict[str, Any]]) -> tuple[int, bytes] | str:
+    """The position (from 1) and body of a source's first attempt answered 200 with a body, or why
+    the source cannot be exported: its name is the manifest's; it is not in the recording's
+    config; its kind is Zulip or off the allowlist; it is not as committed (`bound`,
+    `_same_settings`); the run did not report it `ok` (its parser may have refused the reply); or
+    that reply came after a redirect (its final address is not the one asked), since a hop's
+    authentication and a new address (such as a signed one) are not recorded. For a `github_repos`
+    source, only a reply of GitHub's repository search counts, never a README lookup. A cookie is
+    allowed: a run starts with an empty jar, so any cookie it sent was set by a server earlier in
+    the same run, never by the person recording (D57). The first reply, not the last: a source
+    that asks more than once asks its main request first (arXiv's first page, Hacker News's first
+    keyword, GitHub's first repository search) and then others (arXiv's second page, the other
+    keywords, README lookups), which a parser for the source may not read. A fixture that joins
+    several replies, such as `lab-lean-repos.json` (both repository searches), still needs the
+    others joined by hand."""
+    if f"{source_id}.json" == EXPORT_MANIFEST:
+        return "has the name of the export's manifest"
+    if recorded is None:
+        return "is not in the recording's config"
+    kind = recorded.kind
+    if kind in NEVER_EXPORTED:
+        return "is a Zulip source, and Zulip fixtures stay synthetic"
+    if kind not in EXPORT_KINDS:
+        return f"is of kind {writable(kind)}, which is not on the export allowlist"
+    if not bound:
+        return "is not in the committed config/sources.yaml with the same settings (and keywords, for a search)"
+    if status != "ok":
+        return f"was not read in the run (its report says {writable(str(status))})"
+    for n, event in enumerate(attempts, 1):
+        reply = event["outcome"].get("reply")
+        if reply is None or reply["status"] != 200 or reply["body"] is None:
+            continue
+        if kind == "github_repos" and event["request"]["url"].partition("?")[0] != GITHUB_SEARCH_URL:
+            continue
+        data = bundle.bodies.get(reply["body"])
+        if not data:
+            continue
+        if reply["url"] != event["request"]["url"]:
+            return "came after a redirect: its first reply of 200 is from another address than the one asked"
+        return n, data
+    return "has no reply of 200 with a body in the recording" + (
+        " from GitHub's repository search" if kind == "github_repos" else "")
+
+
+def export_fixtures(folder: Path, out: Path, sources: list[str] | None = None,
+                    log: Callable[[str], None] = print) -> list[dict[str, Any]]:
+    """Write test fixtures from the complete bundle in `folder` (checked whole by `load_bundle`; an
+    unfinished one is refused) into `out`, a new folder outside the code checkout (so never inside
+    tests/fixtures: a developer inspects the files locally and copies in the ones to keep, before
+    pushing), outside the bundle, and not inside a data folder (one holding seen.json or
+    meta.json). Refused at once while another run, recording or replay is in progress in this
+    process (`util.exclusive_run`), whose environment could hide a credential from the search. The
+    whole bundle is refused when a request of a source other than Zulip's carried authentication
+    (`_authenticated`). For each source named in `sources`, or each source with an attempt when
+    None, that `_first_reply` accepts: the body of its first attempt answered 200 with a body, as
+    `<source-id>.xml` or `.json` (the name tests/fixtures uses), and an entry in manifest.json: the
+    source, its kind, the file, the attempt's address (`_scrubbed_url`), which of its attempts it
+    was, the status, the content type, the size and the sha256. Request headers, other reply
+    headers, cookies and credentials are never written; a body is copied as it came, so a cookie
+    value shorter than COOKIE_SECRET_MIN that a server echoed in it is not found by the search. A
+    source named in `sources` that cannot be exported is refused, before anything is written; with
+    `sources` None, it is left out and logged. The folder's name is reserved at once (an empty
+    folder); the files are written into a private staging folder beside it, searched for every
+    credential in the environment as it was when the export began (`find_secrets`), and renamed
+    into place in one step, so the folder is ready when this returns (the command's exit 0); a
+    find keeps nothing. A process killed meanwhile can leave the empty folder and a `.staging`
+    folder beside it. Every refusal, a folder that cannot be made or written included, is a
+    BundleError. Returns the manifest's entries."""
+    with util.exclusive_run("export", BundleError):
+        needles = _needles(frozenset())  # the credentials as they are now, under the lock
+        folder, out = Path(folder), Path(out)
+        target = _check_paths(out, folder)
+        data_root = next((p for p in target.parents if (p / "seen.json").exists() or (p / "meta.json").exists()),
+                         None)
+        if data_root is not None:
+            raise BundleError(f"refused: {out} is inside a data folder ({data_root} holds seen.json or meta.json)")
+        bundle = load_bundle(folder)
+        recorded, recorded_keywords = _sources_from(bundle.inputs["config/sources.yaml"], "the recorded config")
+        committed, committed_keywords = _sources_from(_committed_config(), "the committed config/sources.yaml")
+        reports = _source_reports(bundle)
+        attempts = _source_attempts(bundle.events)
+        authenticated = _authenticated(recorded, attempts)
+        if authenticated:
+            raise BundleError("refused: requests of " + ", ".join(writable(s) for s in authenticated) + " carried "
+                              "authentication, and all sources share one session, so nothing in this recording is "
+                              "exported; record without credentials (such as GITHUB_TOKEN) to export")
+        wanted = list(dict.fromkeys(sources)) if sources else [sid for sid in recorded if sid in attempts]
+        picked: list[tuple[str, str, int, bytes]] = []
+        for source_id in wanted:
+            source = recorded.get(source_id)
+            bound = source is not None and _same_settings(source, committed.get(source_id),
+                                                          recorded_keywords == committed_keywords)
+            found = _first_reply(bundle, source_id, source, bound, reports.get(source_id),
+                                 attempts.get(source_id, []))
+            if isinstance(found, str):
+                if sources:
+                    raise BundleError(f"refused: {writable(source_id)} {found}")
+                log(f"[export] left out: {source_id} {found}")
+                continue
+            picked.append((source_id, recorded[source_id].kind, *found))
+        if not picked:
+            raise BundleError("no source in the recording can be exported")
+        try:
+            target.parent.mkdir(parents=True, exist_ok=True)
+        except OSError as e:
+            raise BundleError(f"refused: {out} cannot be made ({_failure_text(e)})") from None
+        try:
+            os.mkdir(target, 0o700)
+        except FileExistsError:
+            raise BundleError(f"{out} already exists; an export needs a new folder") from None
+        except OSError as e:
+            raise BundleError(f"refused: {out} cannot be made ({_failure_text(e)})") from None
+        stage: Path | None = None
+        published = False
+        try:
+            stage = Path(tempfile.mkdtemp(prefix=f".{target.name}.", suffix=".staging", dir=target.parent))
+            entries = []
+            for source_id, kind, n, data in picked:
+                event = attempts[source_id][n - 1]
+                reply = event["outcome"]["reply"]
+                name = f"{source_id}.{EXPORT_KINDS[kind]}"
+                (stage / name).write_bytes(data)
+                entries.append({"source": source_id, "kind": kind, "file": name,
+                                "url": _scrubbed_url(event["request"]["url"]),
+                                "attempt": n, "attempts": len(attempts[source_id]), "status": reply["status"],
+                                "content_type": reply["headers"].get("content-type"), "size": len(data),
+                                "sha256": _sha256(data)})
+                log(f"[export] {name}: {len(data)} bytes (sha256 {_sha256(data)[:12]}), attempt {n} of "
+                    f"{len(attempts[source_id])}")
+            manifest = {"format": FORMAT, "recorded": bundle.info["start"],
+                        "code_revision": bundle.info.get("code_revision"), "files": entries}
+            (stage / EXPORT_MANIFEST).write_text(json.dumps(manifest, indent=1, ensure_ascii=True) + "\n",
+                                                 encoding="utf-8")
+            found_secrets = _search(_files_under(stage), needles)
+            if found_secrets:
+                raise BundleError("the export held a credential and was not kept: " + "; ".join(found_secrets))
+            os.replace(stage, target)  # publish, in one step: the reserved, empty folder is replaced
+            published = True
+            return entries
+        except OSError as e:
+            raise BundleError(f"the export could not be written ({_failure_text(e)})") from None
+        finally:
+            if not published:
+                if stage is not None:
+                    shutil.rmtree(stage, ignore_errors=True)  # made by this call
+                try:
+                    os.rmdir(target)  # reserved by this call; left alone if anything was put in it
+                except OSError:
+                    pass
+
+
+def main(argv: list[str] | None = None) -> int:
+    """`python -m news.record export BUNDLE --out DIR [--source ID ...]`: 0 when written, 2 when
+    refused."""
+    ap = argparse.ArgumentParser(prog="python -m news.record",
+                                 description="Make test fixtures from a recording (D57). Recording and replay "
+                                             "themselves are `python -m news.run --record` and `--replay`.")
+    commands = ap.add_subparsers(dest="command", required=True)
+    export = commands.add_parser("export", help="write the first reply of each public source in a recording as a "
+                                                "fixture, into a new folder outside the code checkout")
+    export.add_argument("bundle", metavar="BUNDLE", help="a complete recording, made on your own machine")
+    export.add_argument("--out", metavar="DIR", required=True,
+                        help="a new folder outside the code checkout; review its files before copying any "
+                             "into tests/fixtures")
+    export.add_argument("--source", metavar="ID", action="append", default=None,
+                        help="export only this source (repeat for more); refused if it cannot be exported")
+    args = ap.parse_args(argv)
+    try:
+        entries = export_fixtures(Path(args.bundle), Path(args.out), args.source)
+    except BundleError as e:
+        print(f"[export] {writable(str(e))}", file=sys.stderr)
+        return 2
+    print(f"[export] {len(entries)} fixtures and {EXPORT_MANIFEST} written to {writable(str(args.out))}; review "
+          "them before copying any into tests/fixtures")
+    return 0
+
+
+if __name__ == "__main__":
+    # The command runs from news.record itself, not from this __main__ copy of the module, so the
+    # errors it raises are the classes everyone else catches.
+    from news.record import main as _main
+
+    raise SystemExit(_main())

@@ -472,8 +472,8 @@ def test_a_blank_credential_replays_as_blank(tmp_path, monkeypatch, network, clo
 
 def test_a_request_with_authentication_from_netrc_is_not_recorded(tmp_path, monkeypatch, network, capsys):
     """~/.netrc names a source's host, so requests would add Basic authentication the code did not
-    supply: no clean replay could match it, so the recording stops before sending it, and keeps
-    no bundle (C2-F-9, through the CLI)."""
+    supply: no clean replay could match it, so the recording stops and keeps no bundle (C2-F-9,
+    through the CLI). The request goes out as in an unrecorded run (D57)."""
     home = tmp_path / "home"
     home.mkdir()
     (home / ".netrc").write_text("machine xenaproject.wordpress.com login reader password planted-netrc-pass-0123\n")
@@ -482,10 +482,11 @@ def test_a_request_with_authentication_from_netrc_is_not_recorded(tmp_path, monk
     network.answer = Sources(xena_failures=0)
     config = write_config(tmp_path, "xena")
     assert run_module.main(["--record", str(tmp_path / "b"), "--no-claude", "--config", str(config),
-                            "--data-dir", str(tmp_path / "data")]) == 2
+                            "--data-dir", str(tmp_path / "data")]) == 4  # the run went on unrecorded (D57)
     err = capsys.readouterr().err
     assert "carried authentication the code did not supply" in err and "planted-netrc-pass" not in err
-    assert network.sent == [] and not (tmp_path / "b").exists() and no_staging(tmp_path)
+    assert [r.headers["Authorization"].split()[0] for r in network.sent] == ["Basic"]
+    assert (tmp_path / "data" / "news.json").exists() and not (tmp_path / "b").exists() and no_staging(tmp_path)
 
 
 def test_a_replay_takes_no_credentials_from_netrc(tmp_path, monkeypatch, network, small):
@@ -1037,9 +1038,10 @@ def test_a_bundle_without_its_completion_marker_is_not_replayed(tmp_path, monkey
     assert "complete.json is missing" in capsys.readouterr().err
 
 
-def test_a_recorder_failure_stops_the_run_without_a_second_claude_call(tmp_path, monkeypatch, network, clock):
-    """Storing Claude's answer fails once: the run stops at once (no retry of the call the
-    provider already answered), and no bundle is kept (F-4)."""
+def test_a_recorder_failure_never_sends_a_claude_call_twice(tmp_path, monkeypatch, network, clock):
+    """Storing Claude's answer fails once: the recording stops, the call the provider already
+    answered is not sent again, the run goes on with its answer, and no bundle is kept (F-4,
+    D57)."""
     monkeypatch.setenv("ANTHROPIC_API_KEY", PLANTED["ANTHROPIC_API_KEY"])
     network.answer = Sources(xena_failures=0)
     real_put = record._Bodies.put
@@ -1053,15 +1055,17 @@ def test_a_recorder_failure_stops_the_run_without_a_second_claude_call(tmp_path,
 
     monkeypatch.setattr(record._Bodies, "put", faulty)
     api = ClaudeApi()
-    with pytest.raises(record.RecordingFailed):
-        record_run(tmp_path, write_config(tmp_path, "xena"), api, name="failed")
-    assert failed and len(api.sent) == 1
+    with pytest.raises(record.RecordingFailed, match="the recording stopped during the run: OSError"):
+        record_run(tmp_path, write_config(tmp_path, "xena"), api, name="failed", data=tmp_path / "data")
+    judging = [r for r in api.sent if json.loads(r.content)["system"] != claude.MATCH_PROMPT]
+    assert failed and len(judging) == 1
+    assert json.loads((tmp_path / "data" / "meta.json").read_text())["claude"]["judged"] > 0
     assert not (tmp_path / "failed").exists() and no_staging(tmp_path)
 
 
 def test_a_recorder_failure_is_not_a_source_error(tmp_path, monkeypatch, network, clock):
-    """Storing Xena's body fails: the run stops there, so Tao's blog, next in the config, is never
-    asked (a source error would have let the run go on), and no bundle is kept (F-4)."""
+    """Storing Xena's body fails: the recording stops, Xena's reply still counts (`ok`, not a
+    source error), the run goes on to Tao's blog, and no bundle is kept (F-4, D57)."""
     network.answer = Sources(xena_failures=0)
     real_put = record._Bodies.put
 
@@ -1072,8 +1076,12 @@ def test_a_recorder_failure_is_not_a_source_error(tmp_path, monkeypatch, network
 
     monkeypatch.setattr(record._Bodies, "put", faulty)
     with pytest.raises(record.RecordingFailed):
-        record_run(tmp_path, write_config(tmp_path, "xena", "tao-blog"), no_claude=True, name="failed")
-    assert [urlsplit(r.url).hostname for r in network.sent] == ["xenaproject.wordpress.com"]
+        record_run(tmp_path, write_config(tmp_path, "xena", "tao-blog"), no_claude=True, name="failed",
+                   data=tmp_path / "data")
+    assert [urlsplit(r.url).hostname for r in network.sent][:2] == ["xenaproject.wordpress.com",
+                                                                     "terrytao.wordpress.com"]
+    statuses = {s["id"]: s["status"] for s in json.loads((tmp_path / "data" / "meta.json").read_text())["sources"]}
+    assert statuses == {"xena": "ok", "tao-blog": "error"}
     assert not (tmp_path / "failed").exists() and no_staging(tmp_path)
 
 
@@ -1611,7 +1619,8 @@ def test_command_line_records_and_replays(tmp_path, monkeypatch, network, capsys
     bundle, data = tmp_path / "bundle", tmp_path / "data"
     assert run_module.main(["--record", str(bundle), "--no-claude", "--config", str(config), "--data-dir", str(data)]) == 0
     assert (data / "news.json").exists() and (bundle / record.COMPLETE).exists()
-    assert run_module.main(["--record", str(bundle), "--no-claude", "--config", str(config), "--data-dir", str(data)]) == 2
+    # A recording that cannot be made exits with 3: the run did not start (D57).
+    assert run_module.main(["--record", str(bundle), "--no-claude", "--config", str(config), "--data-dir", str(data)]) == 3
     assert "already exists" in capsys.readouterr().err
     clean = tmp_path / "clean"
     shutil.copytree(bundle, clean)
@@ -1977,8 +1986,8 @@ def test_the_comparison_checks_sizes_too(tmp_path, monkeypatch, network, small):
 
 
 def test_one_run_per_process(tmp_path, monkeypatch, network, clock, small):
-    """While a recording runs, an ordinary run and a replay in another thread are refused before
-    they change anything: no environment, no network guard, no events added (C2-F-14)."""
+    """While a recording runs, an ordinary run, a replay and an export in another thread are refused
+    before they change anything: no environment, no network guard, no events added (C2-F-14)."""
     sources = Sources(xena_failures=0)
     inside, release, outcome = threading.Event(), threading.Event(), {}
 
@@ -2000,7 +2009,10 @@ def test_one_run_per_process(tmp_path, monkeypatch, network, clock, small):
                            log=lambda s: None)
         with pytest.raises(record.BundleError, match="another run, recording or replay is already in progress"):
             record.replay(clean_copy(tmp_path, small), log=lambda s: None)
+        with pytest.raises(record.BundleError, match="another run, recording or replay is already in progress"):
+            record.export_fixtures(small, tmp_path / "exported", log=lambda s: None)  # D57, C2-F-11
         assert dict(os.environ) == env and socket.socket.connect is connect and not (tmp_path / "other").exists()
+        assert not (tmp_path / "exported").exists()
     finally:
         release.set()
         worker.join(10)

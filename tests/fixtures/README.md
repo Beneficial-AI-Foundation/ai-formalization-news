@@ -38,4 +38,6 @@ Saved on 23 Nov 2026 with the bot's User-Agent, except:
   reader of both backends (D53). The expected values were written by hand, not read back from the
   loader.
 
-To refresh a fixture, download the source's URL again and run `pytest`.
+To refresh a fixture, download the source's URL again and run `pytest`. A fixture can also be exported
+from a recording made on your own machine (`python -m news.record export`, see the README); review it
+and remove what the tests' fixed time rules out, as above, before copying it here.

@@ -463,13 +463,11 @@ def main(argv: list[str] | None = None) -> int:
     if args.record is not None:
         from news import record
 
-        try:  # the recording reads the config from its own copy, so the run and the bundle agree
-            record.record_run(Path(args.record), data_dir=data_dir, config_path=args.config or None,
-                              no_claude=args.no_claude, ignore_schedule=args.ignore_schedule)
-        except (record.BundleError, record.RecordingFailed) as e:
-            print(f"[record] {writable(str(e))}", file=sys.stderr)
-            return 2
-        return 0
+        # The recording reads the config from its own copy, so the run and the bundle agree. A
+        # recording that fails exits with 3 when the run wrote nothing and 4 when it wrote its
+        # files (record.record_command, D57); the run's own error exits as without --record.
+        return record.record_command(Path(args.record), data_dir=data_dir, config_path=args.config or None,
+                                     no_claude=args.no_claude, ignore_schedule=args.ignore_schedule)
     cfg = load_config(args.config) if args.config else load_config()
     run(
         cfg,
