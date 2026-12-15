@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/650536253",
+   "lean",
+   "Lean Zulip announcements",
+   "OMathGeo: zero-SMT Euclidean geometry & interactive Blueprin",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/OMathGeo.3A.20zero-SMT.20Euclidean.20geometry.20.26.20interactive.20Blueprin/near/650536253",
+   "2026-12-15T22:17:23Z",
+   "Announces OMathGeo, a zero-SMT Euclidean geometry proof framework aimed at step-by-step secondary-school proofs, built with interactive visual feedback in mind.",
+   "Charles Bao",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:4474ad40f1555cd4",
    "news",
    "OpenAI news",

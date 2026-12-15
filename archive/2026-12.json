@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/650536253",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "OMathGeo: zero-SMT Euclidean geometry & interactive Blueprin",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/OMathGeo.3A.20zero-SMT.20Euclidean.20geometry.20.26.20interactive.20Blueprin/near/650536253",
+   "authors": [
+    "Charles Bao"
+   ],
+   "published": "2026-12-15T22:17:23Z",
+   "fetched": "2026-12-15T22:24:49Z",
+   "source_text": "Hi everyone, I'm building https://omath.fun — a DSL-driven visual learning agent for learning math through interactive visualizations and creating mathematical digital art. While extending it to support step-by-step proofs for secondary-school Euclidean geometry, I kept running into a tension: existing geometry formalizations either rely on SMT solvers (like cvc5) or search tactics that silently fill in skipped steps—which breaks step-level visual feedback—or work at a low-level Tarskian foundation that's hard to map back to textbook two-column proofs and interactive diagrams. So we built…",
+   "summary": "Announces OMathGeo, a zero-SMT Euclidean geometry proof framework aimed at step-by-step secondary-school proofs, built with interactive visual feedback in mind.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:4474ad40f1555cd4",
    "type": "news",
    "source": "OpenAI news",
@@ -107,8 +125,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 145,
-    "hn_comments": 135
+    "hn_points": 146,
+    "hn_comments": 137
    },
    "same_as": null
   },
@@ -238,7 +256,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 37,
-    "hn_comments": 27
+    "hn_comments": 28
    },
    "same_as": null
   },

@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-15T21:23:21Z</updated>
+ <updated>2026-12-15T22:24:49Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/OMathGeo.3A.20zero-SMT.20Euclidean.20geometry.20.26.20interactive.20Blueprin/near/650536253</id>
+  <title>OMathGeo: zero-SMT Euclidean geometry &amp; interactive Blueprin</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/OMathGeo.3A.20zero-SMT.20Euclidean.20geometry.20.26.20interactive.20Blueprin/near/650536253" rel="alternate" />
+  <published>2026-12-15T22:17:23Z</published>
+  <updated>2026-12-15T22:17:23Z</updated>
+  <author>
+   <name>Charles Bao</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces OMathGeo, a zero-SMT Euclidean geometry proof framework aimed at step-by-step secondary-school proofs, built with interactive visual feedback in mind. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://openai.com/index/dynamic-weird-machine-programming</id>
   <title>Dynamic Weird Machine Programming</title>
@@ -699,17 +711,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Presents VessaCC, a certified C compiler built on a Lean port of CompCert 3.17 with a typed SSA intermediate representation aiming at competitive performance. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.19438</id>
-  <title>Resolution Width Lower Bounds by Computable Fixpoints (Proof Pearl)</title>
-  <link href="https://arxiv.org/abs/2612.19438" rel="alternate" />
-  <published>2026-12-11T22:02:40Z</published>
-  <updated>2026-12-11T22:02:40Z</updated>
-  <author>
-   <name>Dmitry V. Alexandrov</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proof pearl giving a machine-checked resolution width lower bound by computing a width-capped closure fixpoint and proving it lacks the empty clause. (arXiv cs.LO)</summary>
  </entry>
 </feed>

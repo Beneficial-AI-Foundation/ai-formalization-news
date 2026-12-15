@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-15T21:23:21Z",
+ "updated": "2026-12-15T22:24:49Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/650536253",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "OMathGeo: zero-SMT Euclidean geometry & interactive Blueprin",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/OMathGeo.3A.20zero-SMT.20Euclidean.20geometry.20.26.20interactive.20Blueprin/near/650536253",
+   "authors": [
+    "Charles Bao"
+   ],
+   "published": "2026-12-15T22:17:23Z",
+   "fetched": "2026-12-15T22:24:49Z",
+   "source_text": "Hi everyone, I'm building https://omath.fun — a DSL-driven visual learning agent for learning math through interactive visualizations and creating mathematical digital art. While extending it to support step-by-step proofs for secondary-school Euclidean geometry, I kept running into a tension: existing geometry formalizations either rely on SMT solvers (like cvc5) or search tactics that silently fill in skipped steps—which breaks step-level visual feedback—or work at a low-level Tarskian foundation that's hard to map back to textbook two-column proofs and interactive diagrams. So we built…",
+   "summary": "Announces OMathGeo, a zero-SMT Euclidean geometry proof framework aimed at step-by-step secondary-school proofs, built with interactive visual feedback in mind.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20814.023476
+  },
   {
    "id": "u:4474ad40f1555cd4",
    "type": "news",
@@ -112,11 +131,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 145,
-    "hn_comments": 135
+    "hn_points": 146,
+    "hn_comments": 137
    },
    "same_as": null,
-   "rank": 20816.879882
+   "rank": 20816.885668
   },
   {
    "id": "u:fb65d8650da287a4",
@@ -251,7 +270,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 37,
-    "hn_comments": 27
+    "hn_comments": 28
    },
    "same_as": null,
    "rank": 20816.104743
@@ -7664,25 +7683,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20793.59821
-  },
-  {
-   "id": "u:8b94c66e8a517a89",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "garry-ultimate-oss v4.0.0: 3D Navier-Stokes verification",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/garry-ultimate-oss.20v4.2E0.2E0.3A.203D.20Navier-Stokes.20verification/near/643545153",
-   "authors": [
-    "Nhat Nam Nguyen"
-   ],
-   "published": "2026-11-25T11:14:44Z",
-   "fetched": "2026-11-25T11:21:54Z",
-   "source_text": "Hi everyone, I'm Nam. I've been working solo on a formal verification project for the 3D incompressible Navier-Stokes equations on T³ and R³, and just put out v4.0.0 of `garry-ultimate-oss`. It combines a zero-dependency pure-Rust checker (128-bit interval/Riccati checks emitting Z3 SMT-LIB 2.6 and Lean 4 certificates) with a Lean 4 / Mathlib4 library of 463 declarations audited with `#print axioms` (0 `sorryAx`, standard axioms only). To be clear right away, I'm not claiming to have solved the Millennium problem. The unconditional results and certified supercritical trajectory checks are in…",
-   "summary": "Release of garry-ultimate-oss v4.0.0, a Rust checker and Lean 4/Mathlib library for verifying 3D Navier-Stokes results, with 463 declarations audited for…",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20793.563302
   }
  ]
 }
