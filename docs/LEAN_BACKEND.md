@@ -540,9 +540,9 @@ each file as it is and once percent-decoded, for every credential value in the e
 length, as it is, URL-encoded and JSON-escaped; the Zulip pair as Basic authentication writes it;
 and every cookie value of at least 8 characters that any reply set, each redirect hop included
 (shorter cookie values, such as `no`, would match ordinary text). A request carrying
-authentication the code did not supply (from `~/.netrc`) stops the recording before it is sent. A
-failure of the recorder itself (a body that cannot be written) stops the run at once and keeps no
-bundle. The run reads its config, synonyms (after `run.start`, as an unrecorded run does) and schema
+authentication the code did not supply (from `~/.netrc`), or a failure of the recorder itself (a
+body that cannot be written, too little disk space), stops the recording and keeps no bundle; the
+run goes on as an unrecorded one would, with its clocks as they were (D57). The run reads its config, synonyms (after `run.start`, as an unrecorded run does) and schema
 (for every validator) from the copies in the staging folder. The data folder is the run's own:
 nothing else may write it until the run ends (the single-writer rule, which the hourly job's
 concurrency group keeps); if something does, the bundle no longer matches what the run read, and
@@ -712,8 +712,11 @@ Alongside the live job:
   outside the data and Pages folders. After the deploy step, in the same job, the Lean backend
   replays that recording on a copy of the data as it stood before the run, with its own time limit
   and without affecting the publication, and its files are compared with the producer's manifest;
-  only a summary of differences (file, item id and field, never a body) is logged. A recording
-  becomes a fixture only through an allowlist with scrubbing, and Zulip fixtures stay synthetic.
+  only a summary of differences (file, item id and field, never a body) is logged. Until the Lean
+  backend exists, Python replays a copy of the recording in that place (D57): after the
+  publication, with its own time limit, logging only the replay's summary. A recording becomes a
+  fixture only through an allowlist with scrubbing (`python -m news.record export`, D57), and
+  Zulip fixtures stay synthetic.
 - Live canary: before the switch, the Lean backend fetches every source kind for real, on copied
   data, with Claude off, fresh scheduling state and unconditional requests, and nothing is
   published; both parsers read the bodies it received. A canary that times out or skips a source is
