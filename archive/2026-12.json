@@ -92,7 +92,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 143,
-    "hn_comments": 133
+    "hn_comments": 134
    },
    "same_as": null
   },
@@ -221,8 +221,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 36,
-    "hn_comments": 26
+    "hn_points": 37,
+    "hn_comments": 27
    },
    "same_as": null
   },
@@ -277,6 +277,24 @@
    "source_text": "Algorithms in Lean 4. https://github.com/AItoBit/algorithms-in-lean4 #LeanProver #LeanLang #CompSci #Algorithms",
    "summary": "A repository of algorithms implemented in Lean 4, shared on Mastodon by the Lean community account.",
    "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:33aba5c3aefcd21b",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/kpz-jt-gravity: Lean 4 formalization of Correspondence between open KPZ equation and JT gravity",
+   "url": "https://github.com/AxiomMath/kpz-jt-gravity",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-14T15:16:19Z",
+   "fetched": "2026-12-15T20:24:44Z",
+   "source_text": "Lean 4 formalization of Correspondence between open KPZ equation and JT gravity (GitHub repository, created 14 Dec 2026).",
+   "summary": "A GitHub repository containing a Lean 4 formalization of a correspondence between the open KPZ equation and JT gravity.",
+   "score": 3,
    "relevant": true,
    "same_as": null
   },

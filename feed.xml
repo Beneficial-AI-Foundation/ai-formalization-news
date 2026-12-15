@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-15T18:28:50Z</updated>
+ <updated>2026-12-15T20:24:44Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -204,6 +204,18 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A repository of algorithms implemented in Lean 4, shared on Mastodon by the Lean community account. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/AxiomMath/kpz-jt-gravity</id>
+  <title>AxiomMath/kpz-jt-gravity: Lean 4 formalization of Correspondence between open KPZ equation and JT gravity</title>
+  <link href="https://github.com/AxiomMath/kpz-jt-gravity" rel="alternate" />
+  <published>2026-12-14T15:16:19Z</published>
+  <updated>2026-12-14T15:16:19Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A GitHub repository containing a Lean 4 formalization of a correspondence between the open KPZ equation and JT gravity. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
  <entry>
   <id>https://github.com/yamafaktory/formal</id>
@@ -699,17 +711,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A Lean formalization repository from AxiomMath of Theorem 1.1 and Corollary 1.2 from Thorner's paper on exponential tails for analytic ranks of quadratic… (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.19420</id>
-  <title>The Knowledge Recognition Algorithm as a Width-Bounded Resolution System</title>
-  <link href="https://arxiv.org/abs/2612.19420" rel="alternate" />
-  <published>2026-12-11T21:34:43Z</published>
-  <updated>2026-12-11T21:34:43Z</updated>
-  <author>
-   <name>Dmitry V. Alexandrov</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Formalizes the core of the Knowledge Recognition Algorithm in Rocq, showing it is sound and polynomial but incomplete on Tseitin contradictions. (arXiv cs.LO)</summary>
  </entry>
 </feed>

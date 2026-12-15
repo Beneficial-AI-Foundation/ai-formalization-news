@@ -194,6 +194,18 @@
    ""
   ],
   [
+   "u:33aba5c3aefcd21b",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/kpz-jt-gravity: Lean 4 formalization of Correspondence between open KPZ equation and JT gravity",
+   "https://github.com/AxiomMath/kpz-jt-gravity",
+   "2026-12-14T15:16:19Z",
+   "A GitHub repository containing a Lean 4 formalization of a correspondence between the open KPZ equation and JT gravity.",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
    "u:4aa8f293c312f390",
    "news",
    "Hacker News",
