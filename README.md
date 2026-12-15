@@ -166,6 +166,40 @@ To make test fixtures from a recording made on your own machine:
 
 It writes, for each public source in the recording, the body of its first reply of 200 as `<source-id>.xml` or `.json` (when a source sends several requests, such as arXiv's two pages or one Hacker News search per keyword, the first is its main one; a fixture that joins several replies, such as `lab-lean-repos.json`, needs the others joined by hand), and `manifest.json` (the address without its fragment, which of the source's requests it was, the status, the content type, the size and the sha256). A source is exported only if its settings are those of `config/sources.yaml` as committed in this checkout, all of them but `enabled`, and for a Hacker News keyword search the keywords too (read from git: the checkout must be a git checkout of its own, so one without `.git` exports nothing), the run read it without error, and its reply came with no redirect. A recording in which any source but Zulip was asked with credentials, such as GitHub with a token, exports nothing. A cookie is allowed: each run starts with an empty cookie jar, so any cookie a request sent was set by a server earlier in the same run, never by you. Zulip is never exported (its fixtures stay synthetic). No request header, cookie or credential is written, and the folder is searched for every credential in your environment before its files appear. A body is copied as it came, so a cookie value of fewer than 8 characters echoed in it would not be found: inspect the files on your own machine before you push anything, since a pushed branch is public. The folder must be new, outside the code checkout, and not inside a data folder (one holding `seen.json` or `meta.json`). Its name is taken at once, as an empty folder, and the files appear in it in one step; exit 0 means it is ready. An interrupted export can leave that empty folder and a `.staging` folder beside it. Review the files, trim them to the tests' fixed time (23 Nov 2026) where needed, and copy the ones you keep into `tests/fixtures` yourself.
 
+### Build the published files, and test single functions
+
+Two more tools for testing the planned Lean backend against Python (issue #18; docs/LEAN_BACKEND.md, "Build mode" and "The single-function driver"):
+
+```
+.venv/bin/python -m news.build --data-dir ../news-data-copy --out ../news-built \
+    --config config/sources.yaml --synonyms config/search_synonyms.yaml               # news.json, hidden.json, search.json, feed.xml
+.venv/bin/python -m news.eval_inputs --seed 1 --size 100 > ../calls.jsonl            # 100 generated calls of each function
+.venv/bin/python -m news.eval_inputs --data-dir ../news-data-copy > ../stored.jsonl  # calls on every stored item
+.venv/bin/python -m news.eval < ../calls.jsonl > ../answers.jsonl                    # one answer per call
+```
+
+- `news.build` reads the archive with the run's checks, the config and the synonyms, and writes the four published files with the same code the hourly run uses. On the archive a run left, and with the config, synonyms, schema and code that run had, it writes the files that run published, byte for byte: the data branch holds the archive, the code checkout the rest, so name both revisions when you compare. The output folder must not exist yet (an empty one is refused too), and must lie outside the code checkout and the data folder; the files are written in a folder beside it and moved in with one rename. When the data folder has a `meta.json`, its count of stored items must match the archive. It exits with 0 when the files are written, 2 when an input or the folder is refused (nothing is written then), and 1 for any other error.
+- One rule while it runs, as for a recording: nothing else may change the data folder, or rename the folders above the output folder, until the build ends. It checks those paths once, then reads and writes by them.
+- `news.eval` reads one call per line, such as `{"fn": "normalize_url", "args": ["HTTPS://Example.org/a/"]}`, and writes one answer per line, `{"ok": ...}` or `{"error": KIND}`, where KIND is `bad_line`, `unknown_function`, `bad_arguments` or `bad_link`. The hand-written cases and their answers are in `tests/fixtures/eval/`. After a deliberate change to a function, write the answers to a new file beside the old ones, and move it over them only when the driver exited with 0 and wrote one answer per case; then review the diff:
+
+  ```
+  tmp=$(mktemp tests/fixtures/eval/expected.jsonl.XXXXXX) &&
+    { .venv/bin/python -m news.eval < tests/fixtures/eval/cases.jsonl > "$tmp" &&
+      [ "$(wc -l < "$tmp")" = "$(wc -l < tests/fixtures/eval/cases.jsonl)" ] &&
+      chmod 644 "$tmp" && mv "$tmp" tests/fixtures/eval/expected.jsonl || { rm -f "$tmp"; false; }; }
+  ```
+
+- To compare two backends, use the calls only when `news.eval_inputs` exited with 0 and wrote the number of calls expected: 20 times `--size` for `--seed`, and at least 8 (the calls on the whole archive) for `--data-dir`. Then compare the answers only when both drivers exited with 0 and wrote one answer per call. A failed `news.eval_inputs` leaves an empty file, and two drivers given no calls agree on nothing:
+
+  ```
+  .venv/bin/python -m news.eval_inputs --seed 1 --size 100 > ../calls.jsonl &&
+    [ "$(wc -l < ../calls.jsonl)" = 2000 ] &&
+    .venv/bin/python -m news.eval < ../calls.jsonl > ../answers.jsonl &&
+    [ "$(wc -l < ../answers.jsonl)" = 2000 ]
+  ```
+
+- `news.eval_inputs --data-dir` writes the whole corpus, every stored text included, to standard output (`--size` goes with `--seed` only): send it to a file outside the repository, like the copy it comes from.
+
 ## Add or remove a source
 
 Edit `config/sources.yaml`. Copy an existing entry, give it a new `id`, and set:

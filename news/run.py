@@ -17,28 +17,15 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Callable
 
-from news import claude, util
+from news import build, claude, util
 from news.config import ROOT, Config, load_config, load_synonyms
 from news.dedup import SeenStore, make_id, title_key
-from news.feed_xml import build_atom
 from news.fetch import DEFAULT_MAX_AGE_DAYS, FETCH_SECONDS, fetch_sources
-from news.groups import CHECK_LIMIT, group_ids, plan_check, unchecked
+from news.groups import CHECK_LIMIT, plan_check, unchecked
 from news.keywords import compile_keywords, item_matches
 from news.net import HttpClient
-from news.rank import platform_of, rank_document, with_coverage
-from news.store import (
-    Archive,
-    Validator,
-    dump_json,
-    encode_outputs,
-    hidden_document,
-    is_hidden,
-    load_json,
-    news_document,
-    row_problem,
-    search_document,
-    write_if_changed,
-)
+from news.rank import with_coverage
+from news.store import Archive, Validator, dump_json, encode_outputs, is_hidden, load_json, row_problem, write_if_changed
 from news.util import NAME_LIMIT, Deadline, clip, iso, quoted, unwritable_text, utcnow, writable
 
 DATA_DIR = ROOT / "data"
@@ -370,23 +357,10 @@ def _run(
     for rep in reports:
         rep.kept = sum(1 for i, s in origin.items() if s == rep.id and (archive.get(i) or {"hidden": True}).get("hidden") is not True)
 
-    # 4. Build every output, check the schema, then write.
-    all_items = archive.all_items()
-    groups = group_ids([i for i in all_items if not is_hidden(i)])
-    news_doc = news_document(all_items, groups)
-    hidden_doc = hidden_document(all_items)
-    # The Top order, for the entries actually published; hidden items stand alone.
-    platform = platform_of(cfg)
-    unranked = rank_document(news_doc, platform) + rank_document(hidden_doc, platform)
-    if unranked:
-        log(f"[rank] no readable date, left without a rank: {', '.join(unranked[:10])}")
-    validator.check(news_doc, "news.json")
-    validator.check(hidden_doc, "hidden.json")
-    # Every month again, as the run may have changed them (each file was checked as read).
-    archive_docs = archive.documents()
-    for month, doc in archive_docs.items():
-        validator.check(doc, f"archive/{month}.json")
-    search_doc = search_document(all_items, synonyms, groups)
+    # 4. Build every output and check the schema (every month again, as the run may have changed
+    # them; each file was checked as read), then write. Build mode (news/build.py) builds the
+    # published files with the same function (D56).
+    built = build.build_outputs(archive, validator, cfg, synonyms, log)
     # Held-back copies are kept while their item still waits for Claude, with Claude on or off:
     # a run without Claude must not lose the copies a later rejection would release.
     seen.prune(now, waiting_ids={i['id'] for i in waiting()} if seen.alts else set())
@@ -399,9 +373,9 @@ def _run(
         "last_run": iso(now),
         "duration_seconds": round(util.clock() - start, 1),
         "counts": {
-            "items_in_news": len(news_doc["items"]),
-            "items_in_hidden": len(hidden_doc["items"]),
-            "archive_total": len(all_items),
+            "items_in_news": len(built.news["items"]),
+            "items_in_hidden": len(built.hidden["items"]),
+            "archive_total": len(built.items),
             "new_kept": sum(r.kept for r in reports),
             "new_rejected": rejected,
             "new_hidden": claude_meta["hidden"],
@@ -415,11 +389,11 @@ def _run(
     # Every output is encoded before the first file is replaced, so one with a text that cannot be
     # written as UTF-8 leaves every file as it was. meta.json and http_cache.json change every run and are not
     # reported as changed.
-    outputs = [(f"archive/{month}.json", dump_json(archive_docs[month])) for month in sorted(archive.dirty)]
-    outputs += [(name, dump_json(doc)) for name, doc in (("news.json", news_doc), ("hidden.json", hidden_doc),
-                                                         ("search.json", search_doc), ("seen.json", seen.to_json()))]
-    outputs += [("feed.xml", build_atom(news_doc["items"], cfg.site)), ("meta.json", dump_json(meta)),
-                ("http_cache.json", json.dumps(cache, indent=1, sort_keys=True) + "\n")]
+    published = built.published()
+    outputs = [(f"archive/{month}.json", dump_json(built.months[month])) for month in sorted(archive.dirty)]
+    outputs += [(name, published[name]) for name in ("news.json", "hidden.json", "search.json")]
+    outputs += [("seen.json", dump_json(seen.to_json())), ("feed.xml", published["feed.xml"]),
+                ("meta.json", dump_json(meta)), ("http_cache.json", json.dumps(cache, indent=1, sort_keys=True) + "\n")]
     changed = []
     for name, data in encode_outputs(outputs):
         if write_if_changed(data_dir / name, data) and name not in ("meta.json", "http_cache.json"):

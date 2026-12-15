@@ -1,0 +1,40 @@
+{
+ "version": 1,
+ "updated": "2026-12-05T00:00:00Z",
+ "items": [
+  {
+   "id": "u:5f0f224e48231d48",
+   "type": "blog",
+   "source": "A blog",
+   "source_id": "blog",
+   "title": "Off topic",
+   "url": "https://example.org/blog/hidden",
+   "authors": [],
+   "published": "2026-12-05T00:00:00Z",
+   "fetched": "2026-12-05T00:00:00Z",
+   "source_text": "",
+   "summary": "Not about proofs.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20792.0
+  },
+  {
+   "id": "u:5be26b1eed8ad525",
+   "type": "blog",
+   "source": "A blog",
+   "source_id": "blog",
+   "title": "Also off topic",
+   "url": "https://example.org/blog/hidden-two",
+   "authors": [],
+   "published": "2026-11-20T00:00:00Z",
+   "fetched": "2026-11-21T00:00:00Z",
+   "source_text": "",
+   "summary": null,
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20777.0
+  }
+ ]
+}

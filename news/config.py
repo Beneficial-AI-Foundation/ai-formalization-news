@@ -683,11 +683,15 @@ def resolved_settings(cfg: Config) -> dict[str, Any]:
     }
 
 
-def load_synonyms(path: Path | str = SYNONYMS_PATH) -> list[list[str]]:
+def load_synonyms(path: Path | str = SYNONYMS_PATH, required: bool = False) -> list[list[str]]:
+    """The synonym groups in `path`. A missing file means no synonyms, unless `required` (a file
+    named on a command line, D56), when FileNotFoundError is raised."""
     p = Path(path)
     try:  # read once: a file deleted between a check and the read would otherwise stop the run
         data = _read_yaml(p)
     except FileNotFoundError:  # the search box then has no synonyms, as before
+        if required:
+            raise
         return []
     try:
         return _parse_synonyms(data)
