@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-15T07:27:21Z",
+ "updated": "2026-12-15T08:30:15Z",
  "items": [
+  {
+   "id": "u:1c70db8728d9c556",
+   "type": "lean",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add December 14 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-15T07:37:17Z",
+   "fetched": "2026-12-15T08:30:15Z",
+   "source_text": "Add December 14 mathematics manuscripts and Lean formalizations",
+   "summary": "Adds December 14 mathematics manuscripts together with Lean formalizations to an OpenAI math repository on GitHub.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.412295
+  },
   {
    "id": "u:b3b1a532231724b2",
    "type": "social",
@@ -38,11 +57,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 90,
-    "hn_comments": 66
+    "hn_points": 99,
+    "hn_comments": 71
    },
    "same_as": null,
-   "rank": 20816.556456
+   "rank": 20816.610094
   },
   {
    "id": "u:fb65d8650da287a4",
@@ -176,11 +195,11 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 29,
+    "hn_points": 31,
     "hn_comments": 22
    },
    "same_as": null,
-   "rank": 20816.055269
+   "rank": 20816.06766
   },
   {
    "id": "u:db9099694a6d295a",
@@ -457,6 +476,25 @@
    "relevant": true,
    "same_as": null,
    "rank": 20811.908765
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/649762189",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "con-leche's set theory assumptions",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-leche.27s.20set.20theory.20assumptions/near/649762189",
+   "authors": [
+    "Timothy Chow"
+   ],
+   "published": "2026-12-13T19:10:33Z",
+   "fetched": "2026-12-15T08:30:15Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 37 messages from 7 people. On [math.SE](https://math.stackexchange.com/q/5158370), someone asked if the existence of a Lean proof of RH automatically gives us a ZFC+ proof of RH. I think the con-leche consistency proof lets us argue inside ZFC+ as follows: \"Suppose RH is false. Then because RH is (equivalent to) a $$\\Pi^0_1$$ statement, con-leche disproves RH. But con-leche accepts a proof of RH. Thus con-leche is inconsistent, but this contradicts the consistency proof. Therefore RH.\" But this argument relies on RH being $$\\Pi^0_1$$. Does the…",
+   "summary": "Lean Zulip discussion of whether a Lean proof of the Riemann hypothesis implies a ZFC-based proof, using the con-leche consistency argument.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.893731
   },
   {
    "id": "u:088847a9b42007e9",
@@ -7659,44 +7697,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20789.027419
-  },
-  {
-   "id": "u:88f828918873667e",
-   "type": "lean",
-   "source": "OpenAI math (GitHub)",
-   "source_id": "openai-math",
-   "title": "Add November 24 mathematics manuscripts and Lean formalizations",
-   "url": "https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f",
-   "authors": [
-    "dr-openai"
-   ],
-   "published": "2026-11-25T00:04:41Z",
-   "fetched": "2026-11-25T00:41:33Z",
-   "source_text": "Add November 24 mathematics manuscripts and Lean formalizations",
-   "summary": "A GitHub commit adding November 24 mathematics manuscripts together with their Lean formalizations.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20793.09799
-  },
-  {
-   "id": "u:d7b4da5585693ea1",
-   "type": "social",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "RH: nonconstructive axioms in Alpöge's proof",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/RH.3A.20nonconstructive.20axioms.20in.20Alp.C3.B6ge.27s.20proof/near/643404362",
-   "authors": [
-    "Ian Shillito"
-   ],
-   "published": "2026-11-24T22:13:24Z",
-   "fetched": "2026-11-25T00:41:33Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 27 messages from 8 people. I apologise in advance if this has already been explicitly said in this chat, but do we know what non-constructive principles are used in the current Lean proof of GRH? AC, I guess?",
-   "summary": "Lean Zulip thread asks which non-constructive principles, such as the axiom of choice, are used in the Lean proof of GRH in Alpöge's work.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20793.02071
   }
  ]
 }

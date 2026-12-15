@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:1c70db8728d9c556",
+   "lean",
+   "OpenAI math (GitHub)",
+   "Add December 14 mathematics manuscripts and Lean formalizations",
+   "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
+   "2026-12-15T07:37:17Z",
+   "Adds December 14 mathematics manuscripts together with Lean formalizations to an OpenAI math repository on GitHub.",
+   "dr-openai",
+   "openai-math",
+   ""
+  ],
+  [
    "u:b3b1a532231724b2",
    "social",
    "#formalverification on Mathstodon",
@@ -275,6 +287,18 @@
    "Proposes decoupling learning from verification for barrier and ranking certificates, distilling neural certificates into forms that are cheaper to verify.",
    "William Bailkoski, Filip Cano, Mirco Giacobbe, Thomas Henzinger, Konstantin Kueffner",
    "arxiv-api",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/649762189",
+   "lean",
+   "Lean Zulip discussions",
+   "con-leche's set theory assumptions",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-leche.27s.20set.20theory.20assumptions/near/649762189",
+   "2026-12-13T19:10:33Z",
+   "Lean Zulip discussion of whether a Lean proof of the Riemann hypothesis implies a ZFC-based proof, using the con-leche consistency argument.",
+   "Timothy Chow",
+   "lean-zulip-discussions",
    ""
   ],
   [

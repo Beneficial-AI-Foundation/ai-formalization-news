@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:1c70db8728d9c556",
+   "type": "lean",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add December 14 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-15T07:37:17Z",
+   "fetched": "2026-12-15T08:30:15Z",
+   "source_text": "Add December 14 mathematics manuscripts and Lean formalizations",
+   "summary": "Adds December 14 mathematics manuscripts together with Lean formalizations to an OpenAI math repository on GitHub.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:b3b1a532231724b2",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -37,8 +55,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 90,
-    "hn_comments": 66
+    "hn_points": 99,
+    "hn_comments": 71
    },
    "same_as": null
   },
@@ -167,7 +185,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 29,
+    "hn_points": 31,
     "hn_comments": 22
    },
    "same_as": null
@@ -504,6 +522,24 @@
    "fetched": "2026-12-15T06:37:00Z",
    "source_text": "Certificates reduce the formal verification of global temporal properties of dynamical systems to local conditions on single functions: barrier certificates prove safety properties; ranking certificates prove liveness properties. Barrier and ranking certificates are learned using function templates, such as neural networks. The richer the template, the greater its capacity to discover a candidate certificate, but this expressivity trades learnability for verifiability, making formal verification expensive. In this paper, we resolve this tension by decoupling learning from verification…",
    "summary": "Proposes decoupling learning from verification for barrier and ranking certificates, distilling neural certificates into forms that are cheaper to verify.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/649762189",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "con-leche's set theory assumptions",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/con-leche.27s.20set.20theory.20assumptions/near/649762189",
+   "authors": [
+    "Timothy Chow"
+   ],
+   "published": "2026-12-13T19:10:33Z",
+   "fetched": "2026-12-15T08:30:15Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 37 messages from 7 people. On [math.SE](https://math.stackexchange.com/q/5158370), someone asked if the existence of a Lean proof of RH automatically gives us a ZFC+ proof of RH. I think the con-leche consistency proof lets us argue inside ZFC+ as follows: \"Suppose RH is false. Then because RH is (equivalent to) a $$\\Pi^0_1$$ statement, con-leche disproves RH. But con-leche accepts a proof of RH. Thus con-leche is inconsistent, but this contradicts the consistency proof. Therefore RH.\" But this argument relies on RH being $$\\Pi^0_1$$. Does the…",
+   "summary": "Lean Zulip discussion of whether a Lean proof of the Riemann hypothesis implies a ZFC-based proof, using the con-leche consistency argument.",
    "score": 3,
    "relevant": true,
    "same_as": null
