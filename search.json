@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:b3b1a532231724b2",
+   "social",
+   "#formalverification on Mathstodon",
+   "The Hitchhiker's Guide to Logical Verification, 2026 edition: a free 213-page Lean 4 book that three universities teach from. It goes from…",
+   "https://mastodon.social/@embedsys/117789127919117809",
+   "2026-12-15T07:24:16Z",
+   "A 2026 edition of a free 213-page Lean 4 book on logical verification, used in courses at several universities, covering proofs through Hoare logic.",
+   "@embedsys@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:1135b00329c4d01f",
    "news",
    "Hacker News",

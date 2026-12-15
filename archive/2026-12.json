@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:b3b1a532231724b2",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "The Hitchhiker's Guide to Logical Verification, 2026 edition: a free 213-page Lean 4 book that three universities teach from. It goes from…",
+   "url": "https://mastodon.social/@embedsys/117789127919117809",
+   "authors": [
+    "@embedsys@mastodon.social"
+   ],
+   "published": "2026-12-15T07:24:16Z",
+   "fetched": "2026-12-15T07:27:21Z",
+   "source_text": "The Hitchhiker's Guide to Logical Verification, 2026 edition: a free 213-page Lean 4 book that three universities teach from. It goes from your first proof to Hoare logic. It started at VU Amsterdam in 2018–19 and is used at Brown and LMU Munich; a UChicago seminar plans to work through it. By…",
+   "summary": "A 2026 edition of a free 213-page Lean 4 book on logical verification, used in courses at several universities, covering proofs through Hoare logic.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:1135b00329c4d01f",
    "type": "news",
    "source": "Hacker News",
@@ -19,8 +37,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 84,
-    "hn_comments": 64
+    "hn_points": 90,
+    "hn_comments": 66
    },
    "same_as": null
   },
@@ -149,7 +167,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 28,
+    "hn_points": 29,
     "hn_comments": 22
    },
    "same_as": null

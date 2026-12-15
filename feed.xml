@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-15T06:37:00Z</updated>
+ <updated>2026-12-15T07:27:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@embedsys/117789127919117809</id>
+  <title>The Hitchhiker's Guide to Logical Verification, 2026 edition: a free 213-page Lean 4 book that three universities teach from. It goes from…</title>
+  <link href="https://mastodon.social/@embedsys/117789127919117809" rel="alternate" />
+  <published>2026-12-15T07:24:16Z</published>
+  <updated>2026-12-15T07:24:16Z</updated>
+  <author>
+   <name>@embedsys@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A 2026 edition of a free 213-page Lean 4 book on logical verification, used in courses at several universities, covering proofs through Hoare logic. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</id>
   <title>Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
@@ -708,17 +720,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">KCert, a verified MLIR-to-MLIR GPU compiler where passes are proved in Rocq against a formal GPU execution model, with untrusted agents searching kernels. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117768467636367209</id>
-  <title>Sets in grounded arithmetic. ~ Bryan Ford. https://arxiv.org/abs/2612.10728 #IsabelleHOL #ITP #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117768467636367209" rel="alternate" />
-  <published>2026-12-11T15:50:05Z</published>
-  <updated>2026-12-11T15:50:05Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Mastodon post in the ITP community linking an arXiv paper by Bryan Ford titled "Sets in grounded arithmetic", tagged IsabelleHOL. (#itp on Mathstodon)</summary>
  </entry>
 </feed>
