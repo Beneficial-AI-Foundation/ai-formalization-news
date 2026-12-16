@@ -62,6 +62,18 @@
    "u:5a96cf191505a06d"
   ],
   [
+   "zulip:leanprover.zulipchat.com/650555799",
+   "lean",
+   "Lean Zulip discussions",
+   "@[asm_extern]",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/.40.5Basm_extern.5D/near/650555799",
+   "2026-12-16T00:00:16Z",
+   "Announces an experimental Lean attribute @[asm_extern] that links Lean functions to assembly code backed by proofs in the Kraken semantic model.",
+   "Kim Morrison",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/650536253",
    "lean",
    "Lean Zulip announcements",

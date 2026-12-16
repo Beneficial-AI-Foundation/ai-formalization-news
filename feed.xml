@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-16T06:26:53Z</updated>
+ <updated>2026-12-16T13:20:42Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -51,6 +51,18 @@
 
 Related items:
 - Lean 4.37.0 is out, bringing 376 changes. Some highlights: • vcgen +jp checks code after an if or match once rather than once per branch •… (#leanprover on Mathstodon): https://functional.cafe/@leanprover/117793103316147441</content>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/.40.5Basm_extern.5D/near/650555799</id>
+  <title>@[asm_extern]</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/.40.5Basm_extern.5D/near/650555799" rel="alternate" />
+  <published>2026-12-16T00:00:16Z</published>
+  <updated>2026-12-16T00:00:16Z</updated>
+  <author>
+   <name>Kim Morrison</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces an experimental Lean attribute @[asm_extern] that links Lean functions to assembly code backed by proofs in the Kraken semantic model. (Lean Zulip discussions)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/OMathGeo.3A.20zero-SMT.20Euclidean.20geometry.20.26.20interactive.20Blueprin/near/650536253</id>
@@ -732,17 +744,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Keal is a GitHub project for formal verification of Rust code using the Lean 4 proof assistant, shared on Hacker News with few comments. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20openAI.20results/near/649593465</id>
-  <title>New openAI results</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20openAI.20results/near/649593465" rel="alternate" />
-  <published>2026-12-12T18:11:15Z</published>
-  <updated>2026-12-12T18:11:15Z</updated>
-  <author>
-   <name>Junyan Xu</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">OpenAI released Lean formalizations of results on ERH, abc, Schanuel and related conjectures, discussed in the Lean Zulip general channel. (Lean Zulip discussions)</summary>
  </entry>
 </feed>

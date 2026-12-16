@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T06:26:53Z",
+ "updated": "2026-12-16T13:20:42Z",
  "items": [
   {
    "id": "arxiv:2612.23025",
@@ -86,6 +86,25 @@
    "same_as": "u:b724249a72808d2c",
    "group": "u:5a96cf191505a06d",
    "rank": 20819.263913
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/650555799",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "@[asm_extern]",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/.40.5Basm_extern.5D/near/650555799",
+   "authors": [
+    "Kim Morrison"
+   ],
+   "published": "2026-12-16T00:00:16Z",
+   "fetched": "2026-12-16T13:20:42Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. I've just released a very experimental project that provides [`@[asm_extern]`](https://github.com/kim-em/asm_extern). It's just like `@[extern]`, in that you can replace the runtime of a Lean function with some external code, but this time the code is in assembly (rather than C) **and** you have to provide a proof that the assmebly code does what it is meant to do (in the [Kraken](https://github.com/AeneasVerif/kraken) semantic model). I've got a blog post up about it at [\"Programming languages are dead! Long live Lean and…",
+   "summary": "Announces an experimental Lean attribute @[asm_extern] that links Lean functions to assembly code backed by proofs in the Kraken semantic model.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20814.094923
   },
   {
    "id": "zulip:leanprover.zulipchat.com/650536253",
@@ -7714,23 +7733,6 @@
    "fetched": "2026-11-29T01:21:02Z",
    "source_text": "Brownian Motion in the AFP",
    "summary": "An Archive of Formal Proofs entry formalizing Brownian motion, a mechanised proof development in Isabelle.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20794.094738
-  },
-  {
-   "id": "u:a59e8cbd381aecdb",
-   "type": "paper",
-   "source": "Archive of Formal Proofs",
-   "source_id": "afp",
-   "title": "Abstract Argumentation",
-   "url": "https://isa-afp.org/entries/Abstract_Argumentation.html",
-   "authors": [],
-   "published": "2026-11-26T00:00:00Z",
-   "fetched": "2026-12-11T15:25:10Z",
-   "source_text": "Abstract Argumentation in the AFP",
-   "summary": "Abstract Argumentation entry in the Archive of Formal Proofs; the text is too short to say more than the title.",
    "score": 3,
    "relevant": true,
    "same_as": null,

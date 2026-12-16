@@ -82,6 +82,24 @@
    "same_as": "u:b724249a72808d2c"
   },
   {
+   "id": "zulip:leanprover.zulipchat.com/650555799",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "@[asm_extern]",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/.40.5Basm_extern.5D/near/650555799",
+   "authors": [
+    "Kim Morrison"
+   ],
+   "published": "2026-12-16T00:00:16Z",
+   "fetched": "2026-12-16T13:20:42Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. I've just released a very experimental project that provides [`@[asm_extern]`](https://github.com/kim-em/asm_extern). It's just like `@[extern]`, in that you can replace the runtime of a Lean function with some external code, but this time the code is in assembly (rather than C) **and** you have to provide a proof that the assmebly code does what it is meant to do (in the [Kraken](https://github.com/AeneasVerif/kraken) semantic model). I've got a blog post up about it at [\"Programming languages are dead! Long live Lean and…",
+   "summary": "Announces an experimental Lean attribute @[asm_extern] that links Lean functions to assembly code backed by proofs in the Kraken semantic model.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/650536253",
    "type": "lean",
    "source": "Lean Zulip announcements",
