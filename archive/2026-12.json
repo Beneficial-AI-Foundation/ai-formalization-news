@@ -3,6 +3,45 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:b724249a72808d2c",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean 4.37.0 is out, bringing 376 changes. Some highlights: • vcgen +jp checks code after an if or match once rather than once per branch •…",
+   "url": "https://functional.cafe/@leanprover/117793103316147441",
+   "authors": [
+    "@leanprover@functional.cafe"
+   ],
+   "published": "2026-12-16T00:15:16Z",
+   "fetched": "2026-12-16T00:39:11Z",
+   "source_text": "Lean 4.37.0 is out, bringing 376 changes. Some highlights: • vcgen +jp checks code after an if or match once rather than once per branch • grind's new branches option bounds total case splitting, and its failure messages are shorter and list the thresholds reached • A new epr tactic adds a basic…",
+   "summary": "Mastodon post announcing Lean 4.37.0 with 376 changes, highlighting vcgen join points, grind's branches option and a new epr tactic.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-formalverification"
+   ],
+   "same_as": "u:5a96cf191505a06d"
+  },
+  {
+   "id": "u:5a96cf191505a06d",
+   "type": "social",
+   "source": "Lean FRO on Bluesky",
+   "source_id": "lean-fro-bluesky",
+   "title": "Lean 4.37.0 is out with 376 changes. vcgen join points avoid per-branch blowup after if and match, grind gets a branches option and…",
+   "url": "https://bsky.app/profile/lean-lang.org/post/3n4qopkspas2d",
+   "authors": [
+    "Lean FRO"
+   ],
+   "published": "2026-12-16T00:15:00Z",
+   "fetched": "2026-12-16T00:39:11Z",
+   "source_text": "Lean 4.37.0 is out with 376 changes. vcgen join points avoid per-branch blowup after if and match, grind gets a branches option and clearer failure messages, and a new epr tactic solves EPR problems. Release notes: https://lean-lang.org/doc/reference/latest/releases/v4.37.0/",
+   "summary": "Lean 4.37.0 release notes cover 376 changes, including vcgen join points, grind branches option, clearer failure messages and a new epr tactic.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:b724249a72808d2c"
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/650536253",
    "type": "lean",
    "source": "Lean Zulip announcements",

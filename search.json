@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:b724249a72808d2c",
+   "social",
+   "#leanprover on Mathstodon",
+   "Lean 4.37.0 is out, bringing 376 changes. Some highlights: • vcgen +jp checks code after an if or match once rather than once per branch •…",
+   "https://functional.cafe/@leanprover/117793103316147441",
+   "2026-12-16T00:15:16Z",
+   "Mastodon post announcing Lean 4.37.0 with 376 changes, highlighting vcgen join points, grind's branches option and a new epr tactic.",
+   "@leanprover@functional.cafe",
+   "mathstodon-leanprover",
+   "u:5a96cf191505a06d"
+  ],
+  [
+   "u:5a96cf191505a06d",
+   "social",
+   "Lean FRO on Bluesky",
+   "Lean 4.37.0 is out with 376 changes. vcgen join points avoid per-branch blowup after if and match, grind gets a branches option and…",
+   "https://bsky.app/profile/lean-lang.org/post/3n4qopkspas2d",
+   "2026-12-16T00:15:00Z",
+   "Lean 4.37.0 release notes cover 376 changes, including vcgen join points, grind branches option, clearer failure messages and a new epr tactic.",
+   "Lean FRO",
+   "lean-fro-bluesky",
+   "u:5a96cf191505a06d"
+  ],
+  [
    "zulip:leanprover.zulipchat.com/650536253",
    "lean",
    "Lean Zulip announcements",
