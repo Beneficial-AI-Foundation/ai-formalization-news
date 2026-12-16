@@ -5519,7 +5519,14 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "rank": 20801.294981
+   "also_from": [
+    "hf-daily-papers"
+   ],
+   "engagement": {
+    "hf_upvotes": 1
+   },
+   "earliest_published": "2026-12-02T19:00:00Z",
+   "rank": 20803.854588
   },
   {
    "id": "arxiv:2612.04726",

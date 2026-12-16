@@ -5707,7 +5707,14 @@
    "summary": "Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels.",
    "score": 3,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "hf-daily-papers"
+   ],
+   "engagement": {
+    "hf_upvotes": 1
+   },
+   "earliest_published": "2026-12-02T19:00:00Z"
   },
   {
    "id": "arxiv:2612.04726",
