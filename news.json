@@ -1,7 +1,46 @@
 {
  "version": 1,
- "updated": "2026-12-16T17:20:16Z",
+ "updated": "2026-12-16T18:21:03Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/650824847",
+   "type": "news",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "OpenSSL",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/OpenSSL/near/650824847",
+   "authors": [
+    "Vasily Ilin"
+   ],
+   "published": "2026-12-16T18:06:29Z",
+   "fetched": "2026-12-16T18:21:03Z",
+   "source_text": "We at Axiom Math joint with the OpenSSL Foundation are pleased to announce a formal proof of functional correctness for the OpenSSL TLS 1.3 client. We used the same technology that allowed us to formalize CFSG and the Stacks Project. The verification is low-level, in WebAssembly. We prove program equivalence to a reference implementation in Lean. We also extended our proof architecture to cover cryptographic security guarantees. For instance, we proved that for OpenSSL's RSA-PSS signature implementation, forging signatures without the private key is as hard as breaking the underlying…",
+   "summary": "Axiom Math and the OpenSSL Foundation announce a Lean proof of functional correctness for the OpenSSL TLS 1.3 client, including cryptographic security…",
+   "score": 5,
+   "relevant": true,
+   "same_as": "u:04b40ca3a7d75e0e",
+   "group": "u:04b40ca3a7d75e0e",
+   "rank": 20817.722407
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/650819900",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "A new SOTA for Local Premise Selection",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/A.20new.20SOTA.20for.20Local.20Premise.20Selection/near/650819900",
+   "authors": [
+    "Chase Norman"
+   ],
+   "published": "2026-12-16T17:50:29Z",
+   "fetched": "2026-12-16T18:21:03Z",
+   "source_text": "# PremiseSelection Do you wish `grind +suggestions` was a little more powerful? I am excited to announce [PremiseSelection](https://github.com/chasenorman/PremiseSelection), a new premise selector that runs locally on modest hardware. On the [Sphere Packing](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean) repository, `grind +suggestions` was able to close **26% more goals** with our selector, and almost twice as many goals as `grind` without a selector. Building on the work of Josh Clune and Thomas Zhu , we have trained a small embedding model to retrieve relevant premises for…",
+   "summary": "Announces PremiseSelection, a locally run premise selector for Lean's grind +suggestions that closes 26% more goals on the Sphere Packing repository.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.743391
+  },
   {
    "id": "u:04b40ca3a7d75e0e",
    "type": "paper",
@@ -19,7 +58,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "rank": 20814.817145
+   "group": "u:04b40ca3a7d75e0e",
+   "rank": 20817.722407
   },
   {
    "id": "u:9e7155a4934654f3",
@@ -7741,25 +7781,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20797.208333
-  },
-  {
-   "id": "u:e78d2ef884e8ada4",
-   "type": "social",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "Can the Rocq Prover run on a small mini PC for a beginner's learning setup?",
-   "url": "https://discourse.rocq-prover.org/t/can-the-rocq-prover-run-on-a-small-mini-pc-for-a-beginners-learning-setup/3211",
-   "authors": [
-    "michaelwilson"
-   ],
-   "published": "2026-11-26T00:56:06Z",
-   "fetched": "2026-11-26T01:21:28Z",
-   "source_text": "I’m a beginner working through the Rocq Prover on my own in Omaha, and I’m deciding what hardware to use for a dedicated learning machine. I’ve been reading about the GMKtec G3 Pro Mini PC with a Core i3, primarily from a hardware review I found online (not something I wrote or tested myself). It seems affordable and compact, which appeals to me since I’m just starting out and don’t want to overinvest. My main concern is whether the Core i3 and whatever RAM these small desktops ship with are enough to handle Rocq comfortably, or if the build and compilation steps will feel sluggish. I’m not…",
-   "summary": "A beginner asks whether a GMKtec G3 Pro mini PC with a Core i3 is sufficient for running the Rocq Prover comfortably.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20790.038958
   }
  ]
 }
