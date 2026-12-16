@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-16T19:20:18Z</updated>
+ <updated>2026-12-16T21:20:27Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -76,6 +76,18 @@ Related items:
 
 Related items:
 - Thematic index of Calculemus: proof exercises in Lean 4 and Isabelle/HOL, organized by subject… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117797064618325973</content>
+ </entry>
+ <entry>
+  <id>https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315</id>
+  <title>Rocq4All: a verified type checker for the type theories of Lean and Rocq</title>
+  <link href="https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315" rel="alternate" />
+  <published>2026-12-16T16:59:42Z</published>
+  <updated>2026-12-16T16:59:42Z</updated>
+  <author>
+   <name>mattam82</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq. (Rocq Discourse)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.23025</id>
@@ -732,17 +744,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Zeta24, a Lean 4 formalisation of a prime transition grammar; its main theorem is conditional on a statement shown equivalent to RH, with some parts… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://safe-c-project.github.io/</id>
-  <title>Memory safe C and C++, checked at compile time</title>
-  <link href="https://safe-c-project.github.io/" rel="alternate" />
-  <published>2026-12-13T05:21:47Z</published>
-  <updated>2026-12-13T05:21:47Z</updated>
-  <author>
-   <name>rurban</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Project page for a memory-safe C and C++ approach checked at compile time, discussed on Hacker News. (Hacker News (200+ points))</summary>
  </entry>
 </feed>

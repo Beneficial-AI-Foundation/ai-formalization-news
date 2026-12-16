@@ -98,6 +98,18 @@
    "u:92ead51f70315546"
   ],
   [
+   "u:ca4f8c5912a70940",
+   "lean",
+   "Rocq Discourse",
+   "Rocq4All: a verified type checker for the type theories of Lean and Rocq",
+   "https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315",
+   "2026-12-16T16:59:42Z",
+   "Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq.",
+   "mattam82",
+   "rocq-discourse",
+   ""
+  ],
+  [
    "arxiv:2612.23025",
    "paper",
    "arXiv cs.PL",

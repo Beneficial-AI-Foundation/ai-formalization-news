@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T19:20:18Z",
+ "updated": "2026-12-16T21:20:27Z",
  "items": [
   {
    "id": "u:b79e2cca0b009297",
@@ -138,6 +138,25 @@
    "same_as": "u:9e7155a4934654f3",
    "group": "u:92ead51f70315546",
    "rank": 20810.709433
+  },
+  {
+   "id": "u:ca4f8c5912a70940",
+   "type": "lean",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Rocq4All: a verified type checker for the type theories of Lean and Rocq",
+   "url": "https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315",
+   "authors": [
+    "mattam82"
+   ],
+   "published": "2026-12-16T16:59:42Z",
+   "fetched": "2026-12-16T21:20:27Z",
+   "source_text": "metarocq.github.io Rocq4All Rocq4All: a verified type checker for the type theories of Lean and Rocq. We are happy to announce the release of Rocq4All, a verified type checker for the type theories of Lean and Rocq, developed in Rocq on top of a fork of MetaRocq. The homepage provides an overview of the project and technical details. The project is coordinated by Nicolas Tabareau and its scientific contributors are Arthur Adjedj, Thiago Felicissimo, Yannick Forster, Thomas Lamiaux, Meven Lennon-Bertrand, Yann Leray, Kenji Maillard, Matthieu Sozeau, Nicolas Tabareau, Éric Tanter and Théo…",
+   "summary": "Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq.",
+   "score": 5,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20819.961622
   },
   {
    "id": "arxiv:2612.23025",
@@ -7759,26 +7778,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20783.680822
-  },
-  {
-   "id": "arxiv:2611.35799",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\\mathbb{R}^3$",
-   "url": "https://arxiv.org/abs/2611.35799",
-   "authors": [
-    "Zhengyu Li",
-    "Vijay Ganesh"
-   ],
-   "published": "2026-11-26T09:19:52Z",
-   "fetched": "2026-11-30T06:40:53Z",
-   "source_text": "Can an AI agent find new techniques for a search problem that experts already optimised? Can we trust a \"no\" answer that the agent's own code produced? We introduce SkyLadder, a protocol for agent-driven research on exact search problems. The agent climbs the problem one size at a time. It develops techniques motivated by measured bottlenecks and records both improvements and dead ends. Certification requires complete coverage by certificate checkers that Lean 4 proves sound. We apply SkyLadder to the minimum Kochen-Specker (KS) problem in $\\mathbb{R}^3$, a question from the foundations of…",
-   "summary": "Agent-driven search for Kochen-Specker sets in R^3 with certificate checkers proven sound in Lean 4, giving a certified lower bound of 25.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20797.388796
   }
  ]
 }
