@@ -1,7 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-16T00:39:11Z",
+ "updated": "2026-12-16T02:22:10Z",
  "items": [
+  {
+   "id": "u:5614e8566083e065",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "A 2001 conjecture on independent sets, now proved for every regular graph and checked by computer 🧵 Kahn's conjecture: among d-regular…",
+   "url": "https://mastodon.social/@pj_is_your_boi/117793300292211122",
+   "authors": [
+    "@pj_is_your_boi@mastodon.social"
+   ],
+   "published": "2026-12-16T01:05:22Z",
+   "fetched": "2026-12-16T02:22:10Z",
+   "source_text": "A 2001 conjecture on independent sets, now proved for every regular graph and checked by computer 🧵 Kahn's conjecture: among d-regular graphs on 2dr vertices, r disjoint copies of K_{d,d} have the most independent sets of every size k. It was known only for large graphs. Sidhartha Mani and I…",
+   "summary": "Mastodon thread from the Lean community on a proof of Kahn's independent-sets conjecture for all regular graphs, checked by computer.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-formalverification"
+   ],
+   "same_as": null,
+   "rank": 20817.045394
+  },
   {
    "id": "u:b724249a72808d2c",
    "type": "social",
@@ -7688,25 +7710,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20789.564664
-  },
-  {
-   "id": "u:06c11231112b85cd",
-   "type": "event",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "ITP 2027: Call for Workshops",
-   "url": "https://discourse.rocq-prover.org/t/itp-2027-call-for-workshops/3209",
-   "authors": [
-    "gallais"
-   ],
-   "published": "2026-11-25T13:03:26Z",
-   "fetched": "2026-11-25T13:22:23Z",
-   "source_text": "18th International Conference on Interactive Theorem Proving - ITP’27 University of Strathclyde, Glasgow, Scotland, 2-7 August 2027 https://itp-conference-2027.github.io/ Call for Workshop and Tutorial Proposals The ITP conference organisers are soliciting proposals for affiliated workshops and tutorials. Members of the community are invited to submit proposals on any topic related to interactive theorem proving. Workshops typically feature presentations of ongoing research that is not ready yet for formal publication, and tutorials may e.g. present extended demos of particular software. The…",
-   "summary": "Call for workshop and tutorial proposals for ITP 2027, the 18th Interactive Theorem Proving conference, held 2-7 August 2027 at Strathclyde, Glasgow.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20796.544051
   }
  ]
 }

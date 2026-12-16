@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-16T00:39:11Z</updated>
+ <updated>2026-12-16T02:22:10Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@pj_is_your_boi/117793300292211122</id>
+  <title>A 2001 conjecture on independent sets, now proved for every regular graph and checked by computer 🧵 Kahn's conjecture: among d-regular…</title>
+  <link href="https://mastodon.social/@pj_is_your_boi/117793300292211122" rel="alternate" />
+  <published>2026-12-16T01:05:22Z</published>
+  <updated>2026-12-16T01:05:22Z</updated>
+  <author>
+   <name>@pj_is_your_boi@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Mastodon thread from the Lean community on a proof of Kahn's independent-sets conjecture for all regular graphs, checked by computer. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://bsky.app/profile/lean-lang.org/post/3n4qopkspas2d</id>
   <title>Lean 4.37.0 is out with 376 changes. vcgen join points avoid per-branch blowup after if and match, grind gets a branches option and…</title>
@@ -694,17 +706,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A GitHub project formalizing a mathematics degree in Lean 4. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117773025990498261</id>
-  <title>HumanLean: Faithful Lean formalization for human proof review. ~ Yuhao Mao, Chenhao Sun, Yani Zhang, Martin Vechev…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117773025990498261" rel="alternate" />
-  <published>2026-12-12T11:09:20Z</published>
-  <updated>2026-12-12T11:09:20Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">HumanLean is a paper on faithful Lean formalization designed to support human review of proofs. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

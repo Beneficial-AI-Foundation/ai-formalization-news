@@ -3,6 +3,27 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:5614e8566083e065",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "A 2001 conjecture on independent sets, now proved for every regular graph and checked by computer 🧵 Kahn's conjecture: among d-regular…",
+   "url": "https://mastodon.social/@pj_is_your_boi/117793300292211122",
+   "authors": [
+    "@pj_is_your_boi@mastodon.social"
+   ],
+   "published": "2026-12-16T01:05:22Z",
+   "fetched": "2026-12-16T02:22:10Z",
+   "source_text": "A 2001 conjecture on independent sets, now proved for every regular graph and checked by computer 🧵 Kahn's conjecture: among d-regular graphs on 2dr vertices, r disjoint copies of K_{d,d} have the most independent sets of every size k. It was known only for large graphs. Sidhartha Mani and I…",
+   "summary": "Mastodon thread from the Lean community on a proof of Kahn's independent-sets conjecture for all regular graphs, checked by computer.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-formalverification"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:b724249a72808d2c",
    "type": "social",
    "source": "#leanprover on Mathstodon",
