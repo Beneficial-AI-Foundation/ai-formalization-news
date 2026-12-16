@@ -3,12 +3,27 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-16T02:22:10Z</updated>
+ <updated>2026-12-16T06:26:53Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.23025</id>
+  <title>Totally Correct Local Solvers for (Side-Effecting) Constraint Systems</title>
+  <link href="https://arxiv.org/abs/2612.23025" rel="alternate" />
+  <published>2026-12-16T05:00:00Z</published>
+  <updated>2026-12-16T05:00:00Z</updated>
+  <author>
+   <name>Kalmer Apinis</name>
+  </author>
+  <author>
+   <name>Simmo Saan</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents local solvers for static analysis verified in Rocq, extractable to OCaml, with proofs of total correctness. (arXiv cs.PL)</summary>
+ </entry>
  <entry>
   <id>https://mastodon.social/@pj_is_your_boi/117793300292211122</id>
   <title>A 2001 conjecture on independent sets, now proved for every regular graph and checked by computer 🧵 Kahn's conjecture: among d-regular…</title>
@@ -86,6 +101,54 @@ Related items:
   <summary type="text">Preprint on classical plane geometry theorems (Desargues, Monge, Simson, Napoleon, Lami) proved with coordinate certificates formalized in Lean 4. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.24774</id>
+  <title>ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4</title>
+  <link href="https://arxiv.org/abs/2612.24774" rel="alternate" />
+  <published>2026-12-15T16:12:14Z</published>
+  <updated>2026-12-15T16:12:14Z</updated>
+  <author>
+   <name>Junyi Gong</name>
+  </author>
+  <author>
+   <name>Zijie Qiu</name>
+  </author>
+  <author>
+   <name>Shuquan Ye</name>
+  </author>
+  <author>
+   <name>Ben Fei</name>
+  </author>
+  <author>
+   <name>Zhihui Wang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">ChemLean platform where AI agents formalise chemical theories in Lean 4 and build machine-checked relations between accepted formalisations. (arXiv physics.chem-ph)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.24169</id>
+  <title>PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?</title>
+  <link href="https://arxiv.org/abs/2612.24169" rel="alternate" />
+  <published>2026-12-15T10:25:47Z</published>
+  <updated>2026-12-15T10:25:47Z</updated>
+  <author>
+   <name>Zihao Zhang</name>
+  </author>
+  <author>
+   <name>Yi Fang</name>
+  </author>
+  <author>
+   <name>Siyuan He</name>
+  </author>
+  <author>
+   <name>Songlin Jia</name>
+  </author>
+  <author>
+   <name>Qianchuan Ye</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">PL-Bench, a benchmark of 100 tasks testing whether LLM agents can construct mechanized Rocq proofs of type system metatheory. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
   <id>https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db</id>
   <title>Add December 14 mathematics manuscripts and Lean formalizations</title>
   <link href="https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db" rel="alternate" />
@@ -110,6 +173,54 @@ Related items:
   <summary type="text">A 2026 edition of a free 213-page Lean 4 book on logical verification, used in courses at several universities, covering proofs through Hoare logic. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.23724</id>
+  <title>VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents</title>
+  <link href="https://arxiv.org/abs/2612.23724" rel="alternate" />
+  <published>2026-12-15T04:51:07Z</published>
+  <updated>2026-12-15T04:51:07Z</updated>
+  <author>
+   <name>Zenan Li</name>
+  </author>
+  <author>
+   <name>Ziran Yang</name>
+  </author>
+  <author>
+   <name>Mike He</name>
+  </author>
+  <author>
+   <name>Zhaoyu Li</name>
+  </author>
+  <author>
+   <name>Aarti Gupta</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Introduces VeriTile, a framework using LLM agents and the Lean proof assistant to machine-check correctness of Triton GPU kernels. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.23709</id>
+  <title>FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory</title>
+  <link href="https://arxiv.org/abs/2612.23709" rel="alternate" />
+  <published>2026-12-15T04:26:20Z</published>
+  <updated>2026-12-15T04:26:20Z</updated>
+  <author>
+   <name>Ruibo Song</name>
+  </author>
+  <author>
+   <name>Ce Li</name>
+  </author>
+  <author>
+   <name>Ethan X. Fang</name>
+  </author>
+  <author>
+   <name>Junwei Lu</name>
+  </author>
+  <author>
+   <name>Zhuoran Yang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes FormalEcon, a multi-agent AI system built around Lean for verifying economic theory and solving open-ended theoretical problems. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
   <id>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</id>
   <title>Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
   <link href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html" rel="alternate" />
@@ -120,6 +231,18 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Hacker News discussion linking to a page verifying Lean proofs associated with Alpöge, Anonymous and Claude. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.23453</id>
+  <title>Machine-checked lower bounds for regular determinantal representations of the permanents of size 5, 6 and 7</title>
+  <link href="https://arxiv.org/abs/2612.23453" rel="alternate" />
+  <published>2026-12-14T23:36:06Z</published>
+  <updated>2026-12-14T23:36:06Z</updated>
+  <author>
+   <name>Maritn Hofmann</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Machine-checked Lean 4 and Mathlib proofs of lower bounds on regular determinantal representations of permanents for sizes 5, 6 and 7. (arXiv cs.CC)</summary>
  </entry>
  <entry>
   <id>https://github.com/AxiomMath/StableAdams</id>
@@ -244,6 +367,21 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Lean Zulip discussion on the minimum quality expected of formalisations of recent conjectures, including Mathlib versions and caches. (Lean Zulip discussions)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.22633</id>
+  <title>Towards the Formal Correctness of {log}'s Constraint Rewriting System in COQ</title>
+  <link href="https://arxiv.org/abs/2612.22633" rel="alternate" />
+  <published>2026-12-14T16:31:07Z</published>
+  <updated>2026-12-14T16:31:07Z</updated>
+  <author>
+   <name>Ricardo D. Katz</name>
+  </author>
+  <author>
+   <name>Maximiliano Cristiá</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents a Coq mechanized formalization of the constraint rewriting system of {log} and proves its soundness and partial correctness. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117785591916365850</id>
@@ -606,105 +744,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">OpenAI released Lean formalizations of results on ERH, abc, Schanuel and related conjectures, discussed in the Lean Zulip general channel. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</id>
-  <title>OpenAI proves the abc conjecture [pdf]</title>
-  <link href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" rel="alternate" />
-  <published>2026-12-12T18:11:14Z</published>
-  <updated>2026-12-12T18:11:14Z</updated>
-  <author>
-   <name>asdfologist</name>
-  </author>
-  <category term="news" />
-  <summary type="text">A preprint from OpenAI claims a proof of the abc conjecture, linked as a PDF and widely discussed on Hacker News. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://quint.sh/guides/formal-verification-tools</id>
-  <title>A Reference of Formal Verification Tools</title>
-  <link href="https://quint.sh/guides/formal-verification-tools" rel="alternate" />
-  <published>2026-12-12T14:30:18Z</published>
-  <updated>2026-12-12T14:30:18Z</updated>
-  <author>
-   <name>rramadass</name>
-  </author>
-  <category term="news" />
-  <summary type="text">A reference guide listing formal verification tools, shared on Hacker News with few points and no comments. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117773593793921435</id>
-  <title>The future of mathematical discovery, verification and proof in the age of AI. ~ Ken Ono. https://youtu.be/7xzu-YHGjUA #AI4Math #AI #Math…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117773593793921435" rel="alternate" />
-  <published>2026-12-12T13:33:44Z</published>
-  <updated>2026-12-12T13:33:44Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post from the Lean prover account links a talk by Ken Ono on mathematical discovery, verification and proof in the age of AI. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html</id>
-  <title>On conducting brain surgery</title>
-  <link href="https://lawrencecpaulson.github.io//2026/12/11/Brain_Surgery.html" rel="alternate" />
-  <published>2026-12-11T00:00:00Z</published>
-  <updated>2026-12-12T13:22:37Z</updated>
-  <author>
-   <name>Lawrence Paulson, Machine Logic</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite… (Lawrence Paulson, Machine Logic, and 1 related item)</summary>
-  <content type="text">Paulson describes language models finding soundness bugs in Isabelle's higher-order resolution engine and notes a Collatz proof confirmed in Lean despite… (Lawrence Paulson, Machine Logic)
-
-Related items:
-- On conducting brain surgery. ~ Lawrence Paulson. https://lawrencecpaulson.github.io/2026/12/11/Brain_Surgery.html #IsabelleHOL #ITP (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117773463274183283</content>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117773419667633467</id>
-  <title>Scaling Lean for mathematics and software verification. ~ Leonardo de Moura. https://leodemoura.github.io/static/vericodegen-2026/…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117773419667633467" rel="alternate" />
-  <published>2026-12-12T12:49:27Z</published>
-  <updated>2026-12-12T12:49:27Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Leonardo de Moura's talk slides on scaling Lean for mathematics and software verification, linked from a VeriCodeGen 2026 page. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.19882</id>
-  <title>AI Agent Governance with Formal Verification</title>
-  <link href="https://arxiv.org/abs/2612.19882" rel="alternate" />
-  <published>2026-12-12T11:43:30Z</published>
-  <updated>2026-12-12T11:43:30Z</updated>
-  <author>
-   <name>Jie-Jing Shao</name>
-  </author>
-  <author>
-   <name>Xiao-Wen Yang</name>
-  </author>
-  <author>
-   <name>Tao Han</name>
-  </author>
-  <author>
-   <name>Lan-Zhe Guo</name>
-  </author>
-  <author>
-   <name>Haiyan Yin</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Argues formal verification of the deterministic harness around LLM agents can enforce governance rules for every input, even though model behavior cannot be… (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117773063746903301</id>
-  <title>Mathematics degree in Lean 4. https://github.com/AItoBit/mathematics #LeanProver #LeanLang #ITP #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117773063746903301" rel="alternate" />
-  <published>2026-12-12T11:18:56Z</published>
-  <updated>2026-12-12T11:18:56Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A GitHub project formalizing a mathematics degree in Lean 4. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

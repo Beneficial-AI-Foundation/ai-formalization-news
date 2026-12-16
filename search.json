@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "arxiv:2612.23025",
+   "paper",
+   "arXiv cs.PL",
+   "Totally Correct Local Solvers for (Side-Effecting) Constraint Systems",
+   "https://arxiv.org/abs/2612.23025",
+   "2026-12-16T05:00:00Z",
+   "Presents local solvers for static analysis verified in Rocq, extractable to OCaml, with proofs of total correctness.",
+   "Kalmer Apinis, Simmo Saan",
+   "arxiv-rss",
+   ""
+  ],
+  [
    "u:5614e8566083e065",
    "social",
    "#leanprover on Mathstodon",
@@ -98,6 +110,30 @@
    ""
   ],
   [
+   "arxiv:2612.24774",
+   "paper",
+   "arXiv physics.chem-ph",
+   "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
+   "https://arxiv.org/abs/2612.24774",
+   "2026-12-15T16:12:14Z",
+   "ChemLean platform where AI agents formalise chemical theories in Lean 4 and build machine-checked relations between accepted formalisations.",
+   "Junyi Gong, Zijie Qiu, Shuquan Ye, Ben Fei, Zhihui Wang",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.24169",
+   "paper",
+   "arXiv cs.PL",
+   "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
+   "https://arxiv.org/abs/2612.24169",
+   "2026-12-15T10:25:47Z",
+   "PL-Bench, a benchmark of 100 tasks testing whether LLM agents can construct mechanized Rocq proofs of type system metatheory.",
+   "Zihao Zhang, Yi Fang, Siyuan He, Songlin Jia, Qianchuan Ye",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:1c70db8728d9c556",
    "lean",
    "OpenAI math (GitHub)",
@@ -122,6 +158,30 @@
    ""
   ],
   [
+   "arxiv:2612.23724",
+   "paper",
+   "arXiv cs.AI",
+   "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+   "https://arxiv.org/abs/2612.23724",
+   "2026-12-15T04:51:07Z",
+   "Introduces VeriTile, a framework using LLM agents and the Lean proof assistant to machine-check correctness of Triton GPU kernels.",
+   "Zenan Li, Ziran Yang, Mike He, Zhaoyu Li, Aarti Gupta",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.23709",
+   "paper",
+   "arXiv cs.AI",
+   "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
+   "https://arxiv.org/abs/2612.23709",
+   "2026-12-15T04:26:20Z",
+   "Describes FormalEcon, a multi-agent AI system built around Lean for verifying economic theory and solving open-ended theoretical problems.",
+   "Ruibo Song, Ce Li, Ethan X. Fang, Junwei Lu, Zhuoran Yang",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:1135b00329c4d01f",
    "news",
    "Hacker News",
@@ -131,6 +191,18 @@
    "Hacker News discussion linking to a page verifying Lean proofs associated with Alpöge, Anonymous and Claude.",
    "slopinthebag",
    "hackernews",
+   ""
+  ],
+  [
+   "arxiv:2612.23453",
+   "paper",
+   "arXiv cs.CC",
+   "Machine-checked lower bounds for regular determinantal representations of the permanents of size 5, 6 and 7",
+   "https://arxiv.org/abs/2612.23453",
+   "2026-12-14T23:36:06Z",
+   "Machine-checked Lean 4 and Mathlib proofs of lower bounds on regular determinantal representations of permanents for sizes 5, 6 and 7.",
+   "Maritn Hofmann",
+   "arxiv-api",
    ""
   ],
   [
@@ -239,6 +311,18 @@
    "Lean Zulip discussion on the minimum quality expected of formalisations of recent conjectures, including Mathlib versions and caches.",
    "Adam Topaz",
    "lean-zulip-discussions",
+   ""
+  ],
+  [
+   "arxiv:2612.22633",
+   "paper",
+   "arXiv cs.LO",
+   "Towards the Formal Correctness of {log}'s Constraint Rewriting System in COQ",
+   "https://arxiv.org/abs/2612.22633",
+   "2026-12-14T16:31:07Z",
+   "Presents a Coq mechanized formalization of the constraint rewriting system of {log} and proves its soundness and partial correctness.",
+   "Ricardo D. Katz, Maximiliano Cristiá",
+   "arxiv-api",
    ""
   ],
   [

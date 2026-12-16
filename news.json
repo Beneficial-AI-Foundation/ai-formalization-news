@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-16T02:22:10Z",
+ "updated": "2026-12-16T06:26:53Z",
  "items": [
+  {
+   "id": "arxiv:2612.23025",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-rss",
+   "title": "Totally Correct Local Solvers for (Side-Effecting) Constraint Systems",
+   "url": "https://arxiv.org/abs/2612.23025",
+   "authors": [
+    "Kalmer Apinis",
+    "Simmo Saan"
+   ],
+   "published": "2026-12-16T05:00:00Z",
+   "fetched": "2026-12-16T06:26:53Z",
+   "source_text": "Local solvers let static analyzers compute information on demand, but ensuring that they terminate with correct results becomes difficult when dependencies emerge during computation and evaluating one constraint can update another unknown. Widening and narrowing further complicate this interaction: the solver must force convergence while allowing earlier approximations to be refined. We present six executable local solvers verified in Rocq and extractable to OCaml, and prove total correctness without requiring monotonicity, but assuming finitely many unknowns are queried, and right-hand-side…",
+   "summary": "Presents local solvers for static analysis verified in Rocq, extractable to OCaml, with proofs of total correctness.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.208333
+  },
   {
    "id": "u:5614e8566083e065",
    "type": "social",
@@ -142,6 +162,59 @@
    "rank": 20813.8288
   },
   {
+   "id": "arxiv:2612.24774",
+   "type": "paper",
+   "source": "arXiv physics.chem-ph",
+   "source_id": "arxiv-api",
+   "title": "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
+   "url": "https://arxiv.org/abs/2612.24774",
+   "authors": [
+    "Junyi Gong",
+    "Zijie Qiu",
+    "Shuquan Ye",
+    "Ben Fei",
+    "Zhihui Wang",
+    "Ben Zhong Tang"
+   ],
+   "published": "2026-12-15T16:12:14Z",
+   "fetched": "2026-12-16T06:26:53Z",
+   "source_text": "Chemical theories are often stated with implicit premises and relations. We present ChemLean, a distributed platform in which human-directed AI agents formalise chemical theories in Lean 4 and construct machine-checked relations between accepted formalisations. A versioned submission protocol checks package structure, compilation, forbidden constructs and axiom dependencies; relation tasks additionally require an explicit candidate space, symbol mapping and bridge premises. We analyse the protocol and a frozen public-corpus snapshot containing 125 accepted theory formalisations and 41…",
+   "summary": "ChemLean platform where AI agents formalise chemical theories in Lean 4 and build machine-checked relations between accepted formalisations.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20816.675162
+  },
+  {
+   "id": "arxiv:2612.24169",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
+   "url": "https://arxiv.org/abs/2612.24169",
+   "authors": [
+    "Zihao Zhang",
+    "Yi Fang",
+    "Siyuan He",
+    "Songlin Jia",
+    "Qianchuan Ye",
+    "Yuan Yao",
+    "Zhe Zhou",
+    "Tao Xie"
+   ],
+   "published": "2026-12-15T10:25:47Z",
+   "fetched": "2026-12-16T06:26:53Z",
+   "source_text": "Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood. Mathematics competitions and well-known open problems provide common benchmarks for evaluating agents. Type-system research lacks a similarly established collection of proof problems. We introduce PL-Bench, a benchmark of 100 tasks covering 145 theorems drawn from the Rocq artifacts of type-system papers published over the past decade. Each task supplies the authors' definitions and theorem statements and requires mechanized…",
+   "summary": "PL-Bench, a benchmark of 100 tasks testing whether LLM agents can construct mechanized Rocq proofs of type system metatheory.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20816.434572
+  },
+  {
    "id": "u:1c70db8728d9c556",
    "type": "lean",
    "source": "OpenAI math (GitHub)",
@@ -180,6 +253,54 @@
    "rank": 20816.308519
   },
   {
+   "id": "arxiv:2612.23724",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+   "url": "https://arxiv.org/abs/2612.23724",
+   "authors": [
+    "Zenan Li",
+    "Ziran Yang",
+    "Mike He",
+    "Zhaoyu Li",
+    "Aarti Gupta",
+    "Kaiyu Yang"
+   ],
+   "published": "2026-12-15T04:51:07Z",
+   "fetched": "2026-12-16T06:26:53Z",
+   "source_text": "GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kernels is challenging: it requires a faithful formal model of the kernel, a way to handle floating-point arithmetic, and substantial manual proof effort. This paper introduces VeriTile, a framework for verifying kernels written in Triton, a popular Python-based GPU programming language, using the Lean proof assistant…",
+   "summary": "Introduces VeriTile, a framework using LLM agents and the Lean proof assistant to machine-check correctness of Triton GPU kernels.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20816.202164
+  },
+  {
+   "id": "arxiv:2612.23709",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
+   "url": "https://arxiv.org/abs/2612.23709",
+   "authors": [
+    "Ruibo Song",
+    "Ce Li",
+    "Ethan X. Fang",
+    "Junwei Lu",
+    "Zhuoran Yang",
+    "Dirk Bergemann"
+   ],
+   "published": "2026-12-15T04:26:20Z",
+   "fetched": "2026-12-16T06:26:53Z",
+   "source_text": "We propose $\\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys. Unlike Lean provers designed for fixed-statement mathematics with canonical definitions, economic theory relies on prose conventions that shape the underlying model, adapts definitions across papers, and routinely poses open-ended questions. Guided by a strict separation of roles, $\\mathtt{FormalEcon}$ divides statement writing, proving, and independent Lean-backed auditing across specialized…",
+   "summary": "Describes FormalEcon, a multi-agent AI system built around Lean for verifying economic theory and solving open-ended theoretical problems.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20816.184954
+  },
+  {
    "id": "u:1135b00329c4d01f",
    "type": "news",
    "source": "Hacker News",
@@ -201,6 +322,28 @@
    },
    "same_as": null,
    "rank": 20816.89145
+  },
+  {
+   "id": "arxiv:2612.23453",
+   "type": "paper",
+   "source": "arXiv cs.CC",
+   "source_id": "arxiv-api",
+   "title": "Machine-checked lower bounds for regular determinantal representations of the permanents of size 5, 6 and 7",
+   "url": "https://arxiv.org/abs/2612.23453",
+   "authors": [
+    "Maritn Hofmann"
+   ],
+   "published": "2026-12-14T23:36:06Z",
+   "fetched": "2026-12-16T06:26:53Z",
+   "source_text": "Let $\\mathbb{F}$ be an infinite field of characteristic different from $2$. We prove that each regular determinantal representation of the $n \\times n$ permanent over $\\mathbb{F}$ has size at least $20$ for $n = 5$, at least $23$ for $n = 6$, and at least $26$ for $n = 7$. The proofs are formalized in Lean 4 with the Mathlib library. They use no axioms other than the three standard axioms of Lean. Four kernel implementations accept the proofs. Over $\\mathbb{C}$, each determinantal representation of the permanent is regular. This fact is known but is not part of the formalization. Together…",
+   "summary": "Machine-checked Lean 4 and Mathlib proofs of lower bounds on regular determinantal representations of permanents for sizes 5, 6 and 7.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20815.983403
   },
   {
    "id": "u:fb65d8650da287a4",
@@ -377,6 +520,26 @@
    "relevant": true,
    "same_as": null,
    "rank": 20812.882006
+  },
+  {
+   "id": "arxiv:2612.22633",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Towards the Formal Correctness of {log}'s Constraint Rewriting System in COQ",
+   "url": "https://arxiv.org/abs/2612.22633",
+   "authors": [
+    "Ricardo D. Katz",
+    "Maximiliano Cristiá"
+   ],
+   "published": "2026-12-14T16:31:07Z",
+   "fetched": "2026-12-16T06:26:53Z",
+   "source_text": "Automated decision procedures and constraint solvers are critical components in formal verification pipelines, making the mathematical guarantee of their own correctness essential. In this paper, we present a mechanized formalization in COQ of the base constraint rewriting system of {log} (pronounced setlog), a Constraint Logic Programming language and solver where sets are first-class entities. Building upon and refining prior formalization efforts to more faithfully reflect the operational semantics of the actual solver, we formally prove the soundness and partial correctness of {log}'s…",
+   "summary": "Presents a Coq mechanized formalization of the constraint rewriting system of {log} and proves its soundness and partial correctness.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.688275
   },
   {
    "id": "u:d6dc14fd5f954306",
@@ -7572,151 +7735,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20794.094738
-  },
-  {
-   "id": "u:f63f4cad14680799",
-   "type": "news",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "Much shorter version of GRH Lean verification from Anthropic",
-   "url": "https://github.com/lsernau/grh-lean",
-   "authors": [
-    "nb-t"
-   ],
-   "published": "2026-11-25T21:48:10Z",
-   "fetched": "2026-11-26T00:40:04Z",
-   "source_text": "Link: https://github.com/lsernau/grh-lean. Discussed on Hacker News: 224 points, 99 comments. https://news.ycombinator.com/item?id=50648050",
-   "summary": "A shorter Lean verification of the generalized Riemann hypothesis (GRH) attributed to Anthropic, linked to a GitHub repository with a Hacker News discussion.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20794.003187
-  },
-  {
-   "id": "arxiv:2611.35233",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-   "url": "https://arxiv.org/abs/2611.35233",
-   "authors": [
-    "Zijian Ding",
-    "Yunsheng Bai",
-    "Ghaith Bany Hamad",
-    "Chenhui Deng",
-    "Cunxi Yu",
-    "Jason Cong",
-    "Brucek Khailany"
-   ],
-   "published": "2026-11-25T21:16:39Z",
-   "fetched": "2026-11-30T06:40:53Z",
-   "source_text": "Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with high depth and dense connectivity. We further…",
-   "summary": "Uses agentic LLM methods with behavioral modeling and spurious-loop search to construct helper assertions for unbounded formal verification of RTL proofs.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20796.886562
-  },
-  {
-   "id": "u:c31465abe4a576c3",
-   "type": "blog",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "Holy Shit Holy Shit Holy Shit Holy Shit [Algorithmic Complexity Lower Bounds]",
-   "url": "https://scottaaronson.blog/?p=10379",
-   "authors": [
-    "Kotlopou"
-   ],
-   "published": "2026-11-25T19:11:27Z",
-   "fetched": "2026-11-25T20:20:54Z",
-   "source_text": "Link: https://scottaaronson.blog/?p=10379. Discussed on Hacker News: 226 points, 144 comments. https://news.ycombinator.com/item?id=50646108",
-   "summary": "Scott Aaronson's blog post on algorithmic complexity lower bounds, shared on Hacker News; the text is too thin to confirm any formal-methods content.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.799618
-  },
-  {
-   "id": "u:db1eefc7606d9ab4",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Paralever: Proving parallel Sequential Programs equivalent",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Paralever.3A.20Proving.20parallel.20Sequential.20Programs.20equivalent/near/643672366",
-   "authors": [
-    "Anirudh Gupta"
-   ],
-   "published": "2026-11-25T19:09:27Z",
-   "fetched": "2026-11-25T19:21:08Z",
-   "source_text": "Hi all, I would like to share a project I am working on called Paralever, meaning (true) parallel program lean verification. As parallel programs are becoming more prominent for AI workloads, a need to verify correctness that the parallel programs (for example) written in CUDA, torch etc. are in fact equivalent to the sequential run and No Race conditions can occur. Hence, the goal is to prove sequential and parallel programs are equivalent(output wise) i.e. `ParSeqEq`. This project is done under Professor Siddhartha Gadgil, as part of my Semester Project at Indian Institute of Science…",
-   "summary": "A Lean Zulip post presents Paralever, a project to prove that parallel programs such as CUDA code are equivalent to their sequential runs and race-free.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20793.892967
-  },
-  {
-   "id": "arxiv:2611.36564",
-   "type": "paper",
-   "source": "Hugging Face Daily Papers",
-   "source_id": "hf-daily-papers",
-   "title": "LEAP: Lean as Policy for Verifiable Robot Control",
-   "url": "https://arxiv.org/abs/2611.36564",
-   "authors": [
-    "Weichen Fan",
-    "Kairui Hu",
-    "Haiwen Diao",
-    "Siyuan Hu",
-    "Ziyi Wang",
-    "Ziqi Huang",
-    "Ziwei Liu"
-   ],
-   "published": "2026-11-25T19:00:00Z",
-   "fetched": "2026-11-30T07:27:21Z",
-   "source_text": "19 upvotes on Hugging Face. A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws…",
-   "summary": "LEAP uses a language-model agent to write the set of feasible robot actions as a Lean 4 action family over a shared library of physical laws, so actions are…",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20796.791667
-  },
-  {
-   "id": "u:f13df2f7366e7faa",
-   "type": "blog",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "I checked Clojure's core with Lean and found unreported bugs",
-   "url": "https://s.conao3.com/blog/2026/e4f733",
-   "authors": [
-    "encyclopedism"
-   ],
-   "published": "2026-11-25T14:56:52Z",
-   "fetched": "2026-11-26T04:23:42Z",
-   "source_text": "Link: https://s.conao3.com/blog/2026/e4f733. Discussed on Hacker News: 200 points, 70 comments. https://news.ycombinator.com/item?id=50642939",
-   "summary": "A blog post reports checking Clojure's core library with Lean and finding previously unreported bugs; a Hacker News discussion is linked.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20796.622824
-  },
-  {
-   "id": "u:abef7dcffe0c6e9b",
-   "type": "news",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "Google Releases Cogentic Papers on Integer Factorization, Discrete Logs and More",
-   "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-   "authors": [
-    "rgwohlbold"
-   ],
-   "published": "2026-11-25T13:33:07Z",
-   "fetched": "2026-11-25T16:25:20Z",
-   "source_text": "Link: https://github.com/google-research/google-research/tree/master/cogentic_research_papers. Discussed on Hacker News: 227 points, 183 comments. https://news.ycombinator.com/item?id=50642086",
-   "summary": "Google research repository releasing Cogentic papers on integer factorization and discrete logarithms; the text is only a link and a discussion count, so the…",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20789.564664
   }
  ]
 }
