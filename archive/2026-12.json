@@ -3,6 +3,42 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:b79e2cca0b009297",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The continuous functional calculus in Lean. ~ Anatole Dedecker, Jireh Loreaux. https://afm.episciences.org/20508 #LeanProver #LeanLang #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-16T19:14:20Z",
+   "fetched": "2026-12-16T19:20:18Z",
+   "source_text": "The continuous functional calculus in Lean. ~ Anatole Dedecker, Jireh Loreaux. https://afm.episciences.org/20508 #LeanProver #LeanLang #Math",
+   "summary": "A paper by Anatole Dedecker and Jireh Loreaux on formalizing the continuous functional calculus in Lean, published in Archives of Formalized Mathematics.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:fa9273282fbb59f3",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Synthetic differential geometry in Lean. ~ Riccardo Brasca, Gabriella Clemente. https://afm.episciences.org/20432 #LeanProver #LeanLang…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117797574450428033",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-16T19:12:20Z",
+   "fetched": "2026-12-16T19:20:18Z",
+   "source_text": "Synthetic differential geometry in Lean. ~ Riccardo Brasca, Gabriella Clemente. https://afm.episciences.org/20432 #LeanProver #LeanLang #Math",
+   "summary": "A paper by Riccardo Brasca and Gabriella Clemente on synthetic differential geometry formalized in Lean, published in Archives of Formalized Mathematics.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/650824847",
    "type": "news",
    "source": "Lean Zulip announcements",

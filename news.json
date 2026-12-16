@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updated": "2026-12-16T18:21:03Z",
+ "updated": "2026-12-16T19:20:18Z",
  "items": [
+  {
+   "id": "u:b79e2cca0b009297",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The continuous functional calculus in Lean. ~ Anatole Dedecker, Jireh Loreaux. https://afm.episciences.org/20508 #LeanProver #LeanLang #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-16T19:14:20Z",
+   "fetched": "2026-12-16T19:20:18Z",
+   "source_text": "The continuous functional calculus in Lean. ~ Anatole Dedecker, Jireh Loreaux. https://afm.episciences.org/20508 #LeanProver #LeanLang #Math",
+   "summary": "A paper by Anatole Dedecker and Jireh Loreaux on formalizing the continuous functional calculus in Lean, published in Archives of Formalized Mathematics.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.80162
+  },
+  {
+   "id": "u:fa9273282fbb59f3",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Synthetic differential geometry in Lean. ~ Riccardo Brasca, Gabriella Clemente. https://afm.episciences.org/20432 #LeanProver #LeanLang…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117797574450428033",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-16T19:12:20Z",
+   "fetched": "2026-12-16T19:20:18Z",
+   "source_text": "Synthetic differential geometry in Lean. ~ Riccardo Brasca, Gabriella Clemente. https://afm.episciences.org/20432 #LeanProver #LeanLang #Math",
+   "summary": "A paper by Riccardo Brasca and Gabriella Clemente on synthetic differential geometry formalized in Lean, published in Archives of Formalized Mathematics.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.800231
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/650824847",
    "type": "news",
@@ -7741,46 +7779,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20797.388796
-  },
-  {
-   "id": "u:f63b444c28a023e4",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "🧩 A practical guide to the Reusable layer of my formalizations: 56 machine-checked Lean 4 theorems from my papers, ready to import into…",
-   "url": "https://mathstodon.xyz/@karlesmarin/117681113451491662",
-   "authors": [
-    "@karlesmarin@mathstodon.xyz"
-   ],
-   "published": "2026-11-26T05:34:46Z",
-   "fetched": "2026-11-26T06:31:27Z",
-   "source_text": "🧩 A practical guide to the Reusable layer of my formalizations: 56 machine-checked Lean 4 theorems from my papers, ready to import into your own proofs. One line, for instance: example : Nat.choose 13 6 ≡ 1 [MOD 7 ^ 3] := (wolstenholme_choose_modEq 7 (by norm_num) (by norm_num)).1 Also: counting…",
-   "summary": "Guide to a reusable layer of 56 machine-checked Lean 4 theorems from formalization papers, with an example importing a Wolstenholme congruence.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20794.327214
-  },
-  {
-   "id": "arxiv:2611.33181",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-rss",
-   "title": "SeQLean: Verifying SQL queries using Lean",
-   "url": "https://arxiv.org/abs/2611.33181",
-   "authors": [
-    "Siddhartha Gadgil",
-    "Anirudh Gupta",
-    "Ajay Kumar Nair"
-   ],
-   "published": "2026-11-26T05:00:00Z",
-   "fetched": "2026-11-26T06:31:27Z",
-   "source_text": "We present SeQLean, a system that uses formal verification in Lean to increase the accuracy of translation from natural language to SQL. This is based on modelling SQL in Lean via relational algebras. Since we do not have a translation known to be correct, we cannot directly prove correctness. Instead, we use proof challenges: tests of internal consistency that are unlikely to be satisfied by an incorrect translation. The simplest proof challenge is based on generating two translations of the same natural language query into SQL, ideally with one being optimized for performance and the other…",
-   "summary": "SeQLean uses Lean formal verification, with SQL modelled via relational algebra, to check natural-language-to-SQL translations using internal consistency…",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20797.208333
   }
  ]
 }

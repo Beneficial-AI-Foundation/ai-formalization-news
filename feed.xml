@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-16T18:21:03Z</updated>
+ <updated>2026-12-16T19:20:18Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521</id>
+  <title>The continuous functional calculus in Lean. ~ Anatole Dedecker, Jireh Loreaux. https://afm.episciences.org/20508 #LeanProver #LeanLang #Math</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521" rel="alternate" />
+  <published>2026-12-16T19:14:20Z</published>
+  <updated>2026-12-16T19:14:20Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A paper by Anatole Dedecker and Jireh Loreaux on formalizing the continuous functional calculus in Lean, published in Archives of Formalized Mathematics. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117797574450428033</id>
+  <title>Synthetic differential geometry in Lean. ~ Riccardo Brasca, Gabriella Clemente. https://afm.episciences.org/20432 #LeanProver #LeanLang…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117797574450428033" rel="alternate" />
+  <published>2026-12-16T19:12:20Z</published>
+  <updated>2026-12-16T19:12:20Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A paper by Riccardo Brasca and Gabriella Clemente on synthetic differential geometry formalized in Lean, published in Archives of Formalized Mathematics. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://github.com/AxiomMath/lean-openssl</id>
   <title>AxiomMath/lean-openssl: A Lean 4 specification of the TLS 1.3 client in OpenSSL 4.1.0 and the cryptography it uses</title>
@@ -720,33 +744,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Project page for a memory-safe C and C++ approach checked at compile time, discussed on Hacker News. (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://github.com/facebookresearch/ProvenChance</id>
-  <title>facebookresearch/ProvenChance: ProvenChance is a Lean 4 library for randomized algorithms. It proves what those algorithms are supposed to do and it ties those proofs to the code that actually runs. You write an algorithm as a Lean and use the library to prove which probability distribution it produces, how large its numerical error can be, and which statistical guarantees hold.</title>
-  <link href="https://github.com/facebookresearch/ProvenChance" rel="alternate" />
-  <published>2026-12-09T21:00:24Z</published>
-  <updated>2026-12-13T05:23:57Z</updated>
-  <author>
-   <name>facebookresearch</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">ProvenChance is a Lean 4 library for proving properties of randomized algorithms, including output distributions, numerical error and statistical guarantees… (New Lean repositories of AI labs (GitHub), and 1 related item)</summary>
-  <content type="text">ProvenChance is a Lean 4 library for proving properties of randomized algorithms, including output distributions, numerical error and statistical guarantees… (New Lean repositories of AI labs (GitHub))
-
-Related items:
-- ProvenChance- Randomized Algo in Lean 4 (Lean Zulip announcements): https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ProvenChance-.20Randomized.20Algo.20in.20Lean.204/near/649664828</content>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.20362</id>
-  <title>Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems</title>
-  <link href="https://arxiv.org/abs/2612.20362" rel="alternate" />
-  <published>2026-12-13T02:17:05Z</published>
-  <updated>2026-12-13T02:17:05Z</updated>
-  <author>
-   <name>Stefan Harmeling</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Introduces Kurt, a proof language where proofs are readable, structured and checked line by line, and lists ten open problems. (arXiv cs.LO)</summary>
  </entry>
 </feed>

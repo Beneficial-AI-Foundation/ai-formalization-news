@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:b79e2cca0b009297",
+   "social",
+   "#leanprover on Mathstodon",
+   "The continuous functional calculus in Lean. ~ Anatole Dedecker, Jireh Loreaux. https://afm.episciences.org/20508 #LeanProver #LeanLang #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521",
+   "2026-12-16T19:14:20Z",
+   "A paper by Anatole Dedecker and Jireh Loreaux on formalizing the continuous functional calculus in Lean, published in Archives of Formalized Mathematics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:fa9273282fbb59f3",
+   "social",
+   "#leanprover on Mathstodon",
+   "Synthetic differential geometry in Lean. ~ Riccardo Brasca, Gabriella Clemente. https://afm.episciences.org/20432 #LeanProver #LeanLang…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117797574450428033",
+   "2026-12-16T19:12:20Z",
+   "A paper by Riccardo Brasca and Gabriella Clemente on synthetic differential geometry formalized in Lean, published in Archives of Formalized Mathematics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/650824847",
    "news",
    "Lean Zulip announcements",
