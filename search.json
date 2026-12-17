@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/651024487",
+   "lean",
+   "Lean Zulip announcements",
+   "SciLean revived",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SciLean.20revived/near/651024487",
+   "2026-12-17T09:39:58Z",
+   "Announcement reviving SciLean, a Lean library for scientific computing, with split-out libraries including NumLean for multidimensional arrays.",
+   "Tomas Skrivan",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:c0c6a768336802f1",
    "blog",
    "Hacker News (200+ points)",

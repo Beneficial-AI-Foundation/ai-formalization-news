@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-17T09:20:58Z",
+ "updated": "2026-12-17T10:20:20Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/651024487",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "SciLean revived",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SciLean.20revived/near/651024487",
+   "authors": [
+    "Tomas Skrivan"
+   ],
+   "published": "2026-12-17T09:39:58Z",
+   "fetched": "2026-12-17T10:20:20Z",
+   "source_text": "With the recent advancement of AI I'm reviving SciLean, a library for scientific computing in Lean, on which I have been working for many years and more or less gave up on in the summer 2025. Over the past few months, I have been feeding AI all the half broken experiments I had and tested out many ideas I had never the time to try out. I believe that it is finally in a shape that makes sense to share with other. The project is split into couple of libraries: - [NumLean](https://github.com/scilean/NumLean) - library for multi dimensional arrays…",
+   "summary": "Announcement reviving SciLean, a Lean library for scientific computing, with split-out libraries including NumLean for multidimensional arrays.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.497492
+  },
   {
    "id": "u:c0c6a768336802f1",
    "type": "blog",
@@ -19,8 +38,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 262,
-    "hn_comments": 240
+    "hn_points": 270,
+    "hn_comments": 254
    },
    "same_as": null,
    "rank": 20813.434619
@@ -7763,25 +7782,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20795.576103
-  },
-  {
-   "id": "u:f8ff7915aa72f1b8",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Countable infinite version of Dilworth’s theorem. ~ Fabián Fernando Serrano Suárez, Thaynara Arielly de Lima, Mauricio Ayala-Rincón…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117688009211453855",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-27T10:48:27Z",
-   "fetched": "2026-11-27T11:21:13Z",
-   "source_text": "Countable infinite version of Dilworth’s theorem. ~ Fabián Fernando Serrano Suárez, Thaynara Arielly de Lima, Mauricio Ayala-Rincón. https://isa-afp.org/browser_info/current/AFP/Dilworth_Countable/document.pdf #IsabelleHOL #ITP #Math",
-   "summary": "A countable infinite version of Dilworth's theorem, presented as an Isabelle/HOL Archive of Formal Proofs entry.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20795.54505
   },
   {
    "id": "u:46cd86bf0efb5023",
