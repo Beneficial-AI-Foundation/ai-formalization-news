@@ -74,6 +74,18 @@
    ""
   ],
   [
+   "zulip:leanprover.zulipchat.com/650825181",
+   "lean",
+   "Lean Zulip discussions",
+   "OpenSSL discussion",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenSSL.20discussion/near/650825181",
+   "2026-12-16T18:07:20Z",
+   "Lean Zulip discussion of 11 messages from 5 people in the project announcements thread about OpenSSL.",
+   "Vasily Ilin",
+   "lean-zulip-discussions",
+   "u:04b40ca3a7d75e0e"
+  ],
+  [
    "zulip:leanprover.zulipchat.com/650824847",
    "news",
    "Lean Zulip announcements",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T07:21:32Z",
+ "updated": "2026-12-17T09:20:58Z",
  "items": [
   {
    "id": "u:c0c6a768336802f1",
@@ -19,8 +19,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 255,
-    "hn_comments": 226
+    "hn_points": 262,
+    "hn_comments": 240
    },
    "same_as": null,
    "rank": 20813.434619
@@ -100,6 +100,26 @@
    "relevant": true,
    "same_as": null,
    "rank": 20817.800231
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/650825181",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "OpenSSL discussion",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenSSL.20discussion/near/650825181",
+   "authors": [
+    "Vasily Ilin"
+   ],
+   "published": "2026-12-16T18:07:20Z",
+   "fetched": "2026-12-17T09:20:58Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 11 messages from 5 people. Discussion for #**Project announcements>OpenSSL**",
+   "summary": "Lean Zulip discussion of 11 messages from 5 people in the project announcements thread about OpenSSL.",
+   "score": 2,
+   "relevant": true,
+   "same_as": "zulip:leanprover.zulipchat.com/650824847",
+   "group": "u:04b40ca3a7d75e0e",
+   "rank": 20817.722407
   },
   {
    "id": "zulip:leanprover.zulipchat.com/650824847",
