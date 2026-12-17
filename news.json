@@ -1,7 +1,49 @@
 {
  "version": 1,
- "updated": "2026-12-17T06:28:12Z",
+ "updated": "2026-12-17T07:21:32Z",
  "items": [
+  {
+   "id": "u:c0c6a768336802f1",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+   "authors": [
+    "sega_sai"
+   ],
+   "published": "2026-12-17T04:20:49Z",
+   "fetched": "2026-12-17T07:21:32Z",
+   "source_text": "Link: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/. Discussed on Hacker News: 215 points, 174 comments. https://news.ycombinator.com/item?id=50930674",
+   "summary": "A blog post criticising Alpöge and Anthropic over a disputed mathematical claim; the text is too thin to say more, and its link to formal proof is unclear.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 215,
+    "hn_comments": 174
+   },
+   "same_as": null,
+   "rank": 20813.434619
+  },
+  {
+   "id": "u:bf1f53e29c163477",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "facebookresearch/proofevolve: ProofEvolve Neuro-Symbolic Evolution for Formal Automated Theorem Proving (AAAI 2027)",
+   "url": "https://github.com/facebookresearch/proofevolve",
+   "authors": [
+    "facebookresearch"
+   ],
+   "published": "2026-12-17T02:46:29Z",
+   "fetched": "2026-12-17T07:21:32Z",
+   "source_text": "ProofEvolve Neuro-Symbolic Evolution for Formal Automated Theorem Proving (AAAI 2027) (GitHub repository, created 17 Dec 2026).",
+   "summary": "A GitHub repository for ProofEvolve, a neuro-symbolic evolution method for formal automated theorem proving, listed as an AAAI 2027 project.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.210351
+  },
   {
    "id": "u:653b864666b4aa3c",
    "type": "lean",
@@ -7720,48 +7762,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20795.54505
-  },
-  {
-   "id": "u:820feee778b0b131",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Mechanizations of Gödel’s incompleteness theorems. ~ Andrea Vestrucci. https://www.researchgate.net/publication/418153755_Mechanizations_of…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117687999900104780",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-27T10:46:05Z",
-   "fetched": "2026-11-27T11:21:13Z",
-   "source_text": "Mechanizations of Gödel’s incompleteness theorems. ~ Andrea Vestrucci. https://www.researchgate.net/publication/418153755_Mechanizations_of_Godel's_Incompleteness_Theorems #Nqthm #HOL_Light #Rocq #Isabelle/HOL #ITP #Logic #Math",
-   "summary": "Andrea Vestrucci's work on machine-checked mechanizations of Gödel's incompleteness theorems in systems such as Nqthm, HOL Light, Rocq and Isabelle/HOL.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "also_from": [
-    "mathstodon-isabelle",
-    "mathstodon-rocq"
-   ],
-   "rank": 20798.448669
-  },
-  {
-   "id": "u:98c3c19a86436942",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Moonshine conjecture formalized. ~ Jin-Cheng Guu. https://arxiv.org/abs/2611.27001 #LeanProver #LeanLang #ITP #Math",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117687957657283935",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-27T10:35:21Z",
-   "fetched": "2026-11-27T11:21:13Z",
-   "source_text": "Moonshine conjecture formalized. ~ Jin-Cheng Guu. https://arxiv.org/abs/2611.27001 #LeanProver #LeanLang #ITP #Math",
-   "summary": "Jin-Cheng Guu's paper formalizing the Moonshine conjecture in Lean.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.441215
   },
   {
    "id": "u:46cd86bf0efb5023",

@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-17T06:28:12Z</updated>
+ <updated>2026-12-17T07:21:32Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior</id>
+  <title>Condemn Alpöge and Anthropic's anti-scientific behavior</title>
+  <link href="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior" rel="alternate" />
+  <published>2026-12-17T04:20:49Z</published>
+  <updated>2026-12-17T04:20:49Z</updated>
+  <author>
+   <name>sega_sai</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">A blog post criticising Alpöge and Anthropic over a disputed mathematical claim; the text is too thin to say more, and its link to formal proof is unclear. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/facebookresearch/proofevolve</id>
+  <title>facebookresearch/proofevolve: ProofEvolve Neuro-Symbolic Evolution for Formal Automated Theorem Proving (AAAI 2027)</title>
+  <link href="https://github.com/facebookresearch/proofevolve" rel="alternate" />
+  <published>2026-12-17T02:46:29Z</published>
+  <updated>2026-12-17T02:46:29Z</updated>
+  <author>
+   <name>facebookresearch</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A GitHub repository for ProofEvolve, a neuro-symbolic evolution method for formal automated theorem proving, listed as an AAAI 2027 project. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc1</id>
   <title>Lean 4 v4.38.0-rc1 (pre-release)</title>
@@ -727,44 +751,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Evaluates eight open-weight LLMs translating FOLIO problems into first-order logic, comparing BLEU similarity and Prover9 accuracy as quality measures. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.18682</id>
-  <title>Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines</title>
-  <link href="https://arxiv.org/abs/2612.18682" rel="alternate" />
-  <published>2026-12-14T05:00:00Z</published>
-  <updated>2026-12-14T05:00:00Z</updated>
-  <author>
-   <name>Pierre Senellart</name>
-  </author>
-  <author>
-   <name>Anton Gnatenko</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Study using a language model to formalize 134 database theory complexity results from PODS and ICDT in Lean and machine-check them. (arXiv cs.DB)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.17460</id>
-  <title>Towards Verified RCU Reclamation in Asterinas under Relaxed Memory</title>
-  <link href="https://arxiv.org/abs/2612.17460" rel="alternate" />
-  <published>2026-12-14T05:00:00Z</published>
-  <updated>2026-12-14T05:00:00Z</updated>
-  <author>
-   <name>Haobin Hiroki Chen</name>
-  </author>
-  <author>
-   <name>Xinyi Wan</name>
-  </author>
-  <author>
-   <name>Yuwei Liu</name>
-  </author>
-  <author>
-   <name>Sean Anderson</name>
-  </author>
-  <author>
-   <name>Lin Huang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Towards verifying RCU reclamation in the Asterinas OS kernel under a relaxed memory model rather than sequential consistency. (arXiv cs.DC)</summary>
  </entry>
 </feed>

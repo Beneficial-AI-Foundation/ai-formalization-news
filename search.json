@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:c0c6a768336802f1",
+   "blog",
+   "Hacker News (200+ points)",
+   "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+   "2026-12-17T04:20:49Z",
+   "A blog post criticising Alpöge and Anthropic over a disputed mathematical claim; the text is too thin to say more, and its link to formal proof is unclear.",
+   "sega_sai",
+   "hackernews-top",
+   ""
+  ],
+  [
+   "u:bf1f53e29c163477",
+   "paper",
+   "New Lean repositories of AI labs (GitHub)",
+   "facebookresearch/proofevolve: ProofEvolve Neuro-Symbolic Evolution for Formal Automated Theorem Proving (AAAI 2027)",
+   "https://github.com/facebookresearch/proofevolve",
+   "2026-12-17T02:46:29Z",
+   "A GitHub repository for ProofEvolve, a neuro-symbolic evolution method for formal automated theorem proving, listed as an AAAI 2027 project.",
+   "facebookresearch",
+   "lab-lean-repos",
+   ""
+  ],
+  [
    "u:653b864666b4aa3c",
    "lean",
    "Lean 4 releases",

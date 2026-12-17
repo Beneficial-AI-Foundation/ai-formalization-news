@@ -3,6 +3,46 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:c0c6a768336802f1",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+   "authors": [
+    "sega_sai"
+   ],
+   "published": "2026-12-17T04:20:49Z",
+   "fetched": "2026-12-17T07:21:32Z",
+   "source_text": "Link: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/. Discussed on Hacker News: 215 points, 174 comments. https://news.ycombinator.com/item?id=50930674",
+   "summary": "A blog post criticising Alpöge and Anthropic over a disputed mathematical claim; the text is too thin to say more, and its link to formal proof is unclear.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 215,
+    "hn_comments": 174
+   },
+   "same_as": null
+  },
+  {
+   "id": "u:bf1f53e29c163477",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "facebookresearch/proofevolve: ProofEvolve Neuro-Symbolic Evolution for Formal Automated Theorem Proving (AAAI 2027)",
+   "url": "https://github.com/facebookresearch/proofevolve",
+   "authors": [
+    "facebookresearch"
+   ],
+   "published": "2026-12-17T02:46:29Z",
+   "fetched": "2026-12-17T07:21:32Z",
+   "source_text": "ProofEvolve Neuro-Symbolic Evolution for Formal Automated Theorem Proving (AAAI 2027) (GitHub repository, created 17 Dec 2026).",
+   "summary": "A GitHub repository for ProofEvolve, a neuro-symbolic evolution method for formal automated theorem proving, listed as an AAAI 2027 project.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:653b864666b4aa3c",
    "type": "lean",
    "source": "Lean 4 releases",
