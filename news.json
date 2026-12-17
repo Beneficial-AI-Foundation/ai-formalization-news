@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-16T21:20:27Z",
+ "updated": "2026-12-17T02:23:15Z",
  "items": [
+  {
+   "id": "u:653b864666b4aa3c",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.38.0-rc1 (pre-release)",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc1",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-12-17T01:47:50Z",
+   "fetched": "2026-12-17T02:23:15Z",
+   "source_text": "",
+   "summary": "Release candidate announcement for Lean 4 v4.38.0-rc1, a pre-release of the Lean theorem prover.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.169622
+  },
   {
    "id": "u:b79e2cca0b009297",
    "type": "social",
@@ -7759,25 +7778,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20790.680822
-  },
-  {
-   "id": "u:2b486b30a6ceff4e",
-   "type": "lean",
-   "source": "Anthropic formal-math (GitHub)",
-   "source_id": "anthropic-formal-math",
-   "title": "README: drop review note from vp-vnp row",
-   "url": "https://github.com/anthropics/formal-math/commit/d817c088ead81eb68dc1632eee84f7b176185ecd",
-   "authors": [
-    "juliwind"
-   ],
-   "published": "2026-11-26T16:20:23Z",
-   "fetched": "2026-11-27T14:21:42Z",
-   "source_text": "README: drop review note from vp-vnp row",
-   "summary": "A README edit removing a review note from the vp-vnp row of a formal-math project table.",
-   "score": 1,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20783.680822
   }
  ]
 }

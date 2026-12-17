@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:653b864666b4aa3c",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.38.0-rc1 (pre-release)",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc1",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-12-17T01:47:50Z",
+   "fetched": "2026-12-17T02:23:15Z",
+   "source_text": "",
+   "summary": "Release candidate announcement for Lean 4 v4.38.0-rc1, a pre-release of the Lean theorem prover.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:b79e2cca0b009297",
    "type": "social",
    "source": "#leanprover on Mathstodon",

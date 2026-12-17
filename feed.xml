@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-16T21:20:27Z</updated>
+ <updated>2026-12-17T02:23:15Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc1</id>
+  <title>Lean 4 v4.38.0-rc1 (pre-release)</title>
+  <link href="https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc1" rel="alternate" />
+  <published>2026-12-17T01:47:50Z</published>
+  <updated>2026-12-17T01:47:50Z</updated>
+  <author>
+   <name>github-actions[bot]</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Release candidate announcement for Lean 4 v4.38.0-rc1, a pre-release of the Lean theorem prover. (Lean 4 releases)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521</id>
   <title>The continuous functional calculus in Lean. ~ Anatole Dedecker, Jireh Loreaux. https://afm.episciences.org/20508 #LeanProver #LeanLang #Math</title>
@@ -732,17 +744,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Presents a framework that derives concurrency constraints from a declarative specification to formally verify control planes in RL systems. (arXiv cs.DC)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208</id>
-  <title>Zeta24: a grammar of prime transitions in Lean 4</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Zeta24.3A.20a.20grammar.20of.20prime.20transitions.20in.20Lean.204/near/649683208" rel="alternate" />
-  <published>2026-12-13T07:44:02Z</published>
-  <updated>2026-12-13T07:44:02Z</updated>
-  <author>
-   <name>Charles Similia</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Zeta24, a Lean 4 formalisation of a prime transition grammar; its main theorem is conditional on a statement shown equivalent to RH, with some parts… (Lean Zulip announcements)</summary>
  </entry>
 </feed>
