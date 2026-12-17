@@ -57,6 +57,28 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.27180",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Quasisymmetry Rigidity Theorem: From strong quasisymmetry to axisymmetry in toroidal magnetohydrostatic equilibria",
+   "url": "https://arxiv.org/abs/2612.27180",
+   "authors": [
+    "Li Hengyu",
+    "The University of Tokyo"
+   ],
+   "published": "2026-12-16T18:48:27Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "In its geometric form, the Garren-Boozer conjecture asks whether exact quasisymmetry forces a toroidal plasma equilibrium to be axisymmetric. We prove this implication for strong quasisymmetry in smooth magnetohydrostatic equilibria on a solid torus. The field is nowhere zero and the isotropic pressure is constant on flux surfaces. The global flux function is constant on the boundary and its critical set consists of a single interior curve with definite normal Hessian. We show that the magnetic axis is a circle and that the same equilibrium admits a Euclidean rotation as a quasisymmetry…",
+   "summary": "Plasma physics result proving that strong quasisymmetry forces axisymmetry in toroidal magnetohydrostatic equilibria; the arXiv category is misleading and…",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/650824847",
    "type": "news",
    "source": "Lean Zulip announcements",
@@ -93,6 +115,24 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.27020",
+   "type": "paper",
+   "source": "arXiv math.RA",
+   "source_id": "arxiv-api",
+   "title": "A Proof of the Flexible Atom Conjecture",
+   "url": "https://arxiv.org/abs/2612.27020",
+   "authors": [
+    "Paul Winkler"
+   ],
+   "published": "2026-12-16T17:33:15Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "We prove Maddux's conjecture (1994) that every finite integral relation algebra with a flexible atom has a representation on a finite set. If the algebra has $n$ diversity atoms, we explicitly construct a square representation on a set of size $\\mathcal O(n^{14})$. The proof is elementary and self-contained apart from standard facts about groups and relation algebras. We adapt a construction of finite $k$-existentially complete triangle-free graphs found by GPT-6.2 Sol and simplified by Carter (arXiv:2611.38718). ChatGPT 6.3 Astra found an initial proof, which the author subsequently…",
+   "summary": "Proves Maddux's flexible atom conjecture on relation algebras, with the proof credited in part to AI systems; the item does not describe formal…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:04b40ca3a7d75e0e",
    "type": "paper",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -109,6 +149,24 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.26987",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
+   "url": "https://arxiv.org/abs/2612.26987",
+   "authors": [
+    "Tianhao Chen"
+   ],
+   "published": "2026-12-16T17:15:54Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "Does predicting a learned representation preserve the information needed to predict the next observation? We construct a stationary process and a fixed task on which the input permits 99% accuracy, while every globally optimal code permits only 1%. The two objectives are white scalar self-prediction with an unrestricted predictor and two-view LeJEPA with the expected per-view SIGReg penalty at a fixed batch size. Both attain their minima and exclude constant optima. At any sufficiently small positive excess, identical loss values permit 990,001 distinct accuracies, including both extremes…",
+   "summary": "Mathematical impossibility result for JEPA and LeJEPA predictive representation learning objectives, with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:9e7155a4934654f3",
@@ -162,6 +220,178 @@
    "summary": "Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq.",
    "score": 5,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.26869",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "The Exponent of Sequential Calibration Against Adaptive and Oblivious Adversaries",
+   "url": "https://arxiv.org/abs/2612.26869",
+   "authors": [
+    "Zhen Zou"
+   ],
+   "published": "2026-12-16T16:11:28Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "Adaptive and oblivious adversaries give the same minimax exponent for exact binary calibration. It is $E = \\max_{a \\ge 0} (1 + b(a)) / (2 + a)$, where $b(a)$ is the growth exponent of sign preservation with reuse on $n$ cells with $\\lfloor n^a \\rfloor$ requests. At the same horizon $T$, the ratio of the two values is $O((1 + \\log T)^8)$. We prove $0.5711468219 < E \\le 3000/4703$ and give a polynomial-bit forecaster with exponent $500/779$. Between consecutive logarithmic scales $(\\log n)^k$ and $(\\log n)^{k+1}$, the fraction of signs preserved tends to $2^{-k}$. Adaptation strictly increases…",
+   "summary": "Studies the minimax exponent of sequential binary calibration against adaptive and oblivious adversaries, with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.26776",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Methods for Machine-Checked Time Complexity Applied to a Bisimulation Algorithm",
+   "url": "https://arxiv.org/abs/2612.26776",
+   "authors": [
+    "Emilia Huynen",
+    "Herman Geuvers",
+    "Jeroen J. A. Keiren"
+   ],
+   "published": "2026-12-16T15:23:37Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "Proof assistants like Rocq are increasingly used to prove time complexity of algorithms, in addition to their functional correctness. Most machine-checked time complexity proofs have been written for small fundamental algorithms like sorting and search tree operations. With few exceptions, these do not involve applied algorithms that depend on dozens of subroutines or data structures, where we need to automate and compose complexity lemmas. In the present paper we formalize asymptotic complexity (big-O) in Rocq for algorithms that depend on several parameters, and develop tactic-based…",
+   "summary": "Formalizes asymptotic big-O complexity in Rocq and develops tactics to machine-check time complexity of a bisimulation algorithm.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.26449",
+   "type": "paper",
+   "source": "arXiv math.NT",
+   "source_id": "arxiv-api",
+   "title": "A Lean Proof of the Brocard-Ramanujan Conjecture",
+   "url": "https://arxiv.org/abs/2612.26449",
+   "authors": [
+    "Florent Tariolle"
+   ],
+   "published": "2026-12-16T12:12:19Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "We give an unconditional, machine-checked proof in Lean 4 resolving the Brocard-Ramanujan problem (Erdős problem #398): for $n\\in\\mathbb{N}$, the integer $n!+1$ is a square if and only if $n\\in\\{4,5,7\\}$. For any solution $n!+1=m^2$ with $n\\ge 15$ and $m>0$, the proof applies a recently formalized degree-six cyclic spectral height inequality twice, in opposite orientations, to the consecutive coprime factors $(m-1)/2$ and $(m+1)/2$ of $n!/4$. Summing both orientations removes any dependence on how prime powers distribute between the two factors and, without factoring $m$, forces $n<10^6$ via…",
+   "summary": "Presents a machine-checked Lean 4 proof resolving the Brocard-Ramanujan problem (Erdős problem #398) for n!+1 being a square.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.26424",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+   "url": "https://arxiv.org/abs/2612.26424",
+   "authors": [
+    "Swarat Chaudhuri",
+    "Andrew Ferraiuolo",
+    "Anton Kovsharov",
+    "Tej Chajed",
+    "Sam Schlesinger",
+    "Karn Seth",
+    "Jonathan Katz",
+    "Charles Sutton",
+    "Pushmeet Kohli"
+   ],
+   "published": "2026-12-16T11:51:54Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key…",
+   "summary": "Introduces AlphaProof Code, where humans and AI agents write Lean specifications and agents write machine-checked proofs, used to verify key properties of…",
+   "score": 5,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.26284",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Testing the Isabelle Ecosystem: An Empirical Study",
+   "url": "https://arxiv.org/abs/2612.26284",
+   "authors": [
+    "Mohammad Abdulaziz",
+    "Enzo Bestetti",
+    "Karine Even-Mendoza",
+    "Bartosz Głowacki",
+    "Aravinth Kaneshalingam",
+    "Jiangjing Xu"
+   ],
+   "published": "2026-12-16T10:12:52Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "We present a study of testing approaches for the Isabelle theorem prover, a widely used proof assistant, and its components. Our methodology decomposes the Isabelle system into subsystems, each centred on the interaction between two components. We investigate 5 interaction points: 1. the kernel's higher-order unifier, which is in the trusted core, 2. Sledgehammer's interface to external provers, 3. Isabelle/jEdit and the PIDE layer, 4. the Poly/ML compiler frontend and runtime on ARM64, and 5. the lexer of Poly/ML, as a standalone component on x86-64. We have investigated 11 testing…",
+   "summary": "Empirical study of testing approaches for the Isabelle proof assistant, covering its kernel, Sledgehammer interface, PIDE layer and Poly/ML components.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.26171",
+   "type": "paper",
+   "source": "arXiv cs.IT",
+   "source_id": "arxiv-api",
+   "title": "Prompt length and computability in Solomonoff prediction over a finite horizon",
+   "url": "https://arxiv.org/abs/2612.26171",
+   "authors": [
+    "Fengqi Hou"
+   ],
+   "published": "2026-12-16T08:54:42Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "How many bits must we append to a history to bring the normalized Solomonoff forecast for the next $H$ bits within total variation distance $δ$ of a target? Can one program find such a prompt for every finite history? Fix a universal monotone machine $U$. First let the target be the distribution of the first $H$ bits of a computable stationary binary process $μ$. For each history of at most $n$ bits, take the length of its shortest successful prompt. Write $R^δ_{U,μ}(n,H)$ for the largest of these lengths. We prove matching upper and lower bounds. For $0<δ<1/2$, all sufficiently large $n$…",
+   "summary": "Studies prompt length and computability in Solomonoff prediction over a finite horizon, with no formal verification or proof-checking content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/650628579",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "OpenAI's proof of Beal conjecture and FLT constant",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenAI.27s.20proof.20of.20Beal.20conjecture.20and.20FLT.20constant/near/650628579",
+   "authors": [
+    "Adam Kurkiewicz"
+   ],
+   "published": "2026-12-16T07:31:49Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 5 people. It appears that the [new proof of the Beal](https://github.com/openai/math/tree/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026) conjecture establishes a bound of $$z^n < 2^{42}$$, reducing Fermat's Last Theorem for $$n \\geq 4$$ to a finite search",
+   "summary": "Lean Zulip discussion of an OpenAI preprint claiming a bound on solutions to Beal's conjecture that reduces Fermat's Last Theorem for n at least 4 to a finite…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.25922",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "AFTD: An Open Programme for Auto-Formalizing Theoretical Domains",
+   "url": "https://arxiv.org/abs/2612.25922",
+   "authors": [
+    "Xinrun Wang",
+    "Chang Yang",
+    "Shiji Xing",
+    "Runsheng Yu",
+    "Bo Li"
+   ],
+   "published": "2026-12-16T05:21:09Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "AFTD (Auto-Formalizing Theoretical Domains) is an autonomous agent that does mathematics continuously and in public. Each day it reads new papers, mainly in theoretical computer science and economics, lists the open problems they pose, raises questions of its own, states them in Lean 4, proves what it can, and publishes everything Lean accepts. It is built around one rule: no model's report decides what a proof assistant can decide. Lean rules on whether a statement is proved or false, on whether a long proof campaign is advancing, and on whether a change that the system makes to its own…",
+   "summary": "AFTD is an autonomous agent that auto-formalizes open problems from theoretical CS and economics papers in Lean 4 and publishes the proofs Lean accepts.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
    "same_as": null
   },
   {
@@ -244,6 +474,26 @@
    "same_as": "u:b724249a72808d2c"
   },
   {
+   "id": "arxiv:2612.25653",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Length-Sensitive Sample Compression for Finite VC Classes",
+   "url": "https://arxiv.org/abs/2612.25653",
+   "authors": [
+    "Jianghong Zhou",
+    "Hao Rong",
+    "Chen Lin"
+   ],
+   "published": "2026-12-16T00:02:18Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "Let $\\mathcal H$ be a binary class of VC dimension $d\\ge 1$ on a domain of $n$ points. We construct one deterministic sample compression scheme that works for all sample lengths. It sends an unordered subset of the labeled sample with no side information. The reconstructor may predict outside the class. The worst-case size is $O(d\\ln(2+\\ln(n/d)))$. This bound is subquadratic in $d$ when $\\ln\\ln(en/d)=o(d)$. For a realizable sample of $m\\ge 1$ distinct points, the size is at most $O(\\min\\{m, d[1+\\ln(\\ln(en/d)/(1+\\max\\{0,\\ln(m/d)\\}))]\\})$. In particular, the size is $O_γ(d)$ when $m\\ge…",
+   "summary": "Combinatorial learning theory paper on deterministic sample compression schemes for VC classes, with no formal-methods or proof-assistant content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/650555799",
    "type": "lean",
    "source": "Lean Zulip discussions",
@@ -258,6 +508,24 @@
    "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. I've just released a very experimental project that provides [`@[asm_extern]`](https://github.com/kim-em/asm_extern). It's just like `@[extern]`, in that you can replace the runtime of a Lean function with some external code, but this time the code is in assembly (rather than C) **and** you have to provide a proof that the assmebly code does what it is meant to do (in the [Kraken](https://github.com/AeneasVerif/kraken) semantic model). I've got a blog post up about it at [\"Programming languages are dead! Long live Lean and…",
    "summary": "Announces an experimental Lean attribute @[asm_extern] that links Lean functions to assembly code backed by proofs in the Kraken semantic model.",
    "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.25641",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
+   "url": "https://arxiv.org/abs/2612.25641",
+   "authors": [
+    "Wissam Kontar"
+   ],
+   "published": "2026-12-15T23:51:27Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "Traffic flow theory is a cumulative effort of scientific discovery, in which past theory is the fundamental building block of what follows it. Scientific discovery as a whole is moving from open-ended reasoning to formal mathematical reasoning, with proofs checked by machines. A theory-driven science can take part in this change, and expand with it, only if its scientific blocks are stated in a form that a machine can check. It is thus the intention of this work to transform the fundamentals of traffic flow theory into such a form. FormalTraffic is a library written in the Lean~4 proof…",
+   "summary": "FormalTraffic is a Lean 4 library formalizing the fundamentals of traffic flow theory so that its results can be machine-checked.",
+   "score": 4,
    "relevant": true,
    "same_as": null
   },
@@ -277,6 +545,30 @@
    "summary": "Announces OMathGeo, a zero-SMT Euclidean geometry proof framework aimed at step-by-step secondary-school proofs, built with interactive visual feedback in mind.",
    "score": 3,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.25449",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Learning Latent Specifications from Structural Peers",
+   "url": "https://arxiv.org/abs/2612.25449",
+   "authors": [
+    "Leyi Cui",
+    "Saikat Chakraborty",
+    "Madanlal Musuvathi",
+    "Sarah Fakhoury"
+   ],
+   "published": "2026-12-15T20:32:32Z",
+   "fetched": "2026-12-17T06:28:12Z",
+   "source_text": "Evaluating software correctness, from testing to formal verification, requires validating a program against a complete set of specifications, yet many codebases lack complete descriptions of their intended behavior. General properties such as memory safety rule out important classes of errors without application-specific knowledge, but functional errors can only be detected against application-specific constraints. Inferring those constraints from code alone risks enshrining existing bugs, while documentation often leaves functional contracts underspecified. We propose a neuro-symbolic…",
+   "summary": "Proposes a neuro-symbolic approach to learning latent application-specific specifications from structural peers to support software verification where…",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
    "same_as": null
   },
   {

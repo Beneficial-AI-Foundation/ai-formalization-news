@@ -74,6 +74,18 @@
    ""
   ],
   [
+   "arxiv:2612.27020",
+   "paper",
+   "arXiv math.RA",
+   "A Proof of the Flexible Atom Conjecture",
+   "https://arxiv.org/abs/2612.27020",
+   "2026-12-16T17:33:15Z",
+   "Proves Maddux's flexible atom conjecture on relation algebras, with the proof credited in part to AI systems; the item does not describe formal…",
+   "Paul Winkler",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:04b40ca3a7d75e0e",
    "paper",
    "New Lean repositories of AI labs (GitHub)",
@@ -119,6 +131,78 @@
    "Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq.",
    "mattam82",
    "rocq-discourse",
+   ""
+  ],
+  [
+   "arxiv:2612.26776",
+   "paper",
+   "arXiv cs.LO",
+   "Methods for Machine-Checked Time Complexity Applied to a Bisimulation Algorithm",
+   "https://arxiv.org/abs/2612.26776",
+   "2026-12-16T15:23:37Z",
+   "Formalizes asymptotic big-O complexity in Rocq and develops tactics to machine-check time complexity of a bisimulation algorithm.",
+   "Emilia Huynen, Herman Geuvers, Jeroen J. A. Keiren",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.26449",
+   "paper",
+   "arXiv math.NT",
+   "A Lean Proof of the Brocard-Ramanujan Conjecture",
+   "https://arxiv.org/abs/2612.26449",
+   "2026-12-16T12:12:19Z",
+   "Presents a machine-checked Lean 4 proof resolving the Brocard-Ramanujan problem (Erdős problem #398) for n!+1 being a square.",
+   "Florent Tariolle",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.26424",
+   "paper",
+   "arXiv cs.AI",
+   "Formally Verifying Signal's Security at the Machine-Code Level",
+   "https://arxiv.org/abs/2612.26424",
+   "2026-12-16T11:51:54Z",
+   "Introduces AlphaProof Code, where humans and AI agents write Lean specifications and agents write machine-checked proofs, used to verify key properties of…",
+   "Swarat Chaudhuri, Andrew Ferraiuolo, Anton Kovsharov, Tej Chajed, Sam Schlesinger",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.26284",
+   "paper",
+   "arXiv cs.SE",
+   "Testing the Isabelle Ecosystem: An Empirical Study",
+   "https://arxiv.org/abs/2612.26284",
+   "2026-12-16T10:12:52Z",
+   "Empirical study of testing approaches for the Isabelle proof assistant, covering its kernel, Sledgehammer interface, PIDE layer and Poly/ML components.",
+   "Mohammad Abdulaziz, Enzo Bestetti, Karine Even-Mendoza, Bartosz Głowacki, Aravinth Kaneshalingam",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/650628579",
+   "lean",
+   "Lean Zulip discussions",
+   "OpenAI's proof of Beal conjecture and FLT constant",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenAI.27s.20proof.20of.20Beal.20conjecture.20and.20FLT.20constant/near/650628579",
+   "2026-12-16T07:31:49Z",
+   "Lean Zulip discussion of an OpenAI preprint claiming a bound on solutions to Beal's conjecture that reduces Fermat's Last Theorem for n at least 4 to a finite…",
+   "Adam Kurkiewicz",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
+   "arxiv:2612.25922",
+   "paper",
+   "arXiv cs.LO",
+   "AFTD: An Open Programme for Auto-Formalizing Theoretical Domains",
+   "https://arxiv.org/abs/2612.25922",
+   "2026-12-16T05:21:09Z",
+   "AFTD is an autonomous agent that auto-formalizes open problems from theoretical CS and economics papers in Lean 4 and publishes the proofs Lean accepts.",
+   "Xinrun Wang, Chang Yang, Shiji Xing, Runsheng Yu, Bo Li",
+   "arxiv-api",
    ""
   ],
   [
@@ -182,6 +266,18 @@
    ""
   ],
   [
+   "arxiv:2612.25641",
+   "paper",
+   "arXiv cs.AI",
+   "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
+   "https://arxiv.org/abs/2612.25641",
+   "2026-12-15T23:51:27Z",
+   "FormalTraffic is a Lean 4 library formalizing the fundamentals of traffic flow theory so that its results can be machine-checked.",
+   "Wissam Kontar",
+   "arxiv-api",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/650536253",
    "lean",
    "Lean Zulip announcements",
@@ -191,6 +287,18 @@
    "Announces OMathGeo, a zero-SMT Euclidean geometry proof framework aimed at step-by-step secondary-school proofs, built with interactive visual feedback in mind.",
    "Charles Bao",
    "lean-zulip",
+   ""
+  ],
+  [
+   "arxiv:2612.25449",
+   "paper",
+   "arXiv cs.AI",
+   "Learning Latent Specifications from Structural Peers",
+   "https://arxiv.org/abs/2612.25449",
+   "2026-12-15T20:32:32Z",
+   "Proposes a neuro-symbolic approach to learning latent application-specific specifications from structural peers to support software verification where…",
+   "Leyi Cui, Saikat Chakraborty, Madanlal Musuvathi, Sarah Fakhoury",
+   "arxiv-api",
    ""
   ],
   [
