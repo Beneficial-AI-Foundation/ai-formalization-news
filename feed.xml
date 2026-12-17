@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-17T10:20:20Z</updated>
+ <updated>2026-12-17T14:21:13Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://fosstodon.org/@vpavlyshyn/117802023018353832</id>
+  <title>Our CI was green, and LeanRDF v0.13.0 still shipped empty: the release-only steps first ran after the tag. v0.14.1 rehearses the whole…</title>
+  <link href="https://fosstodon.org/@vpavlyshyn/117802023018353832" rel="alternate" />
+  <published>2026-12-17T14:03:40Z</published>
+  <updated>2026-12-17T14:03:40Z</updated>
+  <author>
+   <name>@vpavlyshyn@fosstodon.org</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post says LeanRDF v0.14.1 rehearses the full release on every PR and weekly after v0.13.0 shipped empty, without publishing anything. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/leanprover/lean4/releases/tag/v4.37.1</id>
+  <title>Lean 4 v4.37.1</title>
+  <link href="https://github.com/leanprover/lean4/releases/tag/v4.37.1" rel="alternate" />
+  <published>2026-12-17T13:52:55Z</published>
+  <updated>2026-12-17T13:52:55Z</updated>
+  <author>
+   <name>github-actions[bot]</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Release announcement for Lean 4 v4.37.1; the item text is empty, so only the title is known. (Lean 4 releases)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SciLean.20revived/near/651024487</id>
   <title>SciLean revived</title>
@@ -718,33 +742,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Show HN post for a tool called Formal that produces counterexamples and Lean 4 proofs of code for AI agents, shared with 5 points and no comments. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117784780840665415</id>
-  <title>Lecturas de la semana: 7 dic – 13 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117784780840665415" rel="alternate" />
-  <published>2026-12-14T12:58:45Z</published>
-  <updated>2026-12-14T13:26:38Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Spanish weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics. (#leanprover on Mathstodon, and 1 related item)</summary>
-  <content type="text">Spanish weekly reading list from 7 to 13 December 2026 covering ACL2, Agda, Lean, Isabelle and Rocq topics. (#leanprover on Mathstodon)
-
-Related items:
-- Weekly reads: Dic 7 – Dic 13, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/14-weekly_reads/ #ACL2 #Agda #AI #AI4Math #Emacs… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117784784342631199</content>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanCAD.3A.20BRep.20kernel.20in.20lean/near/649903025</id>
-  <title>LeanCAD: BRep kernel in lean</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/LeanCAD.3A.20BRep.20kernel.20in.20lean/near/649903025" rel="alternate" />
-  <published>2026-12-14T09:39:06Z</published>
-  <updated>2026-12-14T09:39:06Z</updated>
-  <author>
-   <name>Rouan van der Ende</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A founder describes an experimental B-rep CAD kernel written in Lean, aimed at more compact code and better validation of output correctness. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updated": "2026-12-17T10:20:20Z",
+ "updated": "2026-12-17T14:21:13Z",
  "items": [
+  {
+   "id": "u:6d0e7464b7f7449a",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Our CI was green, and LeanRDF v0.13.0 still shipped empty: the release-only steps first ran after the tag. v0.14.1 rehearses the whole…",
+   "url": "https://fosstodon.org/@vpavlyshyn/117802023018353832",
+   "authors": [
+    "@vpavlyshyn@fosstodon.org"
+   ],
+   "published": "2026-12-17T14:03:40Z",
+   "fetched": "2026-12-17T14:21:13Z",
+   "source_text": "Our CI was green, and LeanRDF v0.13.0 still shipped empty: the release-only steps first ran after the tag. v0.14.1 rehearses the whole release on every PR and weekly, and publishes nothing. Its own PR rehearsed it, and the tag run passed first try…",
+   "summary": "A Mastodon post says LeanRDF v0.14.1 rehearses the full release on every PR and weekly after v0.13.0 shipped empty, without publishing anything.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.58588
+  },
+  {
+   "id": "u:75f4603bef48c878",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.37.1",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.1",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-12-17T13:52:55Z",
+   "fetched": "2026-12-17T14:21:13Z",
+   "source_text": "",
+   "summary": "Release announcement for Lean 4 v4.37.1; the item text is empty, so only the title is known.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.578414
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/651024487",
    "type": "lean",
@@ -38,8 +76,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 278,
-    "hn_comments": 273
+    "hn_points": 281,
+    "hn_comments": 281
    },
    "same_as": null,
    "rank": 20813.434619
@@ -7744,44 +7782,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20798.541991
-  },
-  {
-   "id": "u:7aa9aa5a892f67f7",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Formalization of lexicographic breadth-first search (in Isabelle/HOL). ~ Thomas Holme Surlykke, Dmitriy Traytel…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117688226601697288",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-27T11:43:44Z",
-   "fetched": "2026-11-27T12:27:52Z",
-   "source_text": "Formalization of lexicographic breadth-first search (in Isabelle/HOL). ~ Thomas Holme Surlykke, Dmitriy Traytel. https://isa-afp.org/entries/Lexicographic_BFS.html #IsabelleHOL #ITP",
-   "summary": "Announces an Isabelle/HOL formalization of lexicographic breadth-first search in the Archive of Formal Proofs.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.488704
-  },
-  {
-   "id": "u:e35dbdbf6c3b7f68",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Anatomia d’un projecte en Lean. ~ Joaquim Puig. https://web.mat.upc.edu/joaquim.puig/posts/anatomia_dun_projecte_en_lean/ #LeanProver…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117688185032670172",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-27T11:33:10Z",
-   "fetched": "2026-11-27T12:27:52Z",
-   "source_text": "Anatomia d’un projecte en Lean. ~ Joaquim Puig. https://web.mat.upc.edu/joaquim.puig/posts/anatomia_dun_projecte_en_lean/ #LeanProver #LeanLang #ITP",
-   "summary": "A Catalan-language blog post by Joaquim Puig describing the anatomy of a Lean project.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20795.576103
   },
   {
    "id": "u:46cd86bf0efb5023",

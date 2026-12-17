@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:6d0e7464b7f7449a",
+   "social",
+   "#formalverification on Mathstodon",
+   "Our CI was green, and LeanRDF v0.13.0 still shipped empty: the release-only steps first ran after the tag. v0.14.1 rehearses the whole…",
+   "https://fosstodon.org/@vpavlyshyn/117802023018353832",
+   "2026-12-17T14:03:40Z",
+   "A Mastodon post says LeanRDF v0.14.1 rehearses the full release on every PR and weekly after v0.13.0 shipped empty, without publishing anything.",
+   "@vpavlyshyn@fosstodon.org",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "u:75f4603bef48c878",
+   "lean",
+   "Lean 4 releases",
+   "Lean 4 v4.37.1",
+   "https://github.com/leanprover/lean4/releases/tag/v4.37.1",
+   "2026-12-17T13:52:55Z",
+   "Release announcement for Lean 4 v4.37.1; the item text is empty, so only the title is known.",
+   "github-actions[bot]",
+   "lean4-releases",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/651024487",
    "lean",
    "Lean Zulip announcements",
