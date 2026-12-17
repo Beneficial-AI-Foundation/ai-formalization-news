@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:12a84d4284540a6c",
+   "paper",
+   "Rocq Discourse",
+   "VMC: a verified VM for Rocq",
+   "https://discourse.rocq-prover.org/t/vmc-a-verified-vm-for-rocq/3317",
+   "2026-12-17T14:43:48Z",
+   "VMC is a Rocq proof that the vm_compute virtual machine's convertibility answers are correct, checked against MetaRocq's PCUIC formalization down to the C code.",
+   "gares",
+   "rocq-discourse",
+   ""
+  ],
+  [
    "u:6d0e7464b7f7449a",
    "social",
    "#formalverification on Mathstodon",

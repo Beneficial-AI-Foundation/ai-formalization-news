@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-17T14:21:13Z</updated>
+ <updated>2026-12-17T15:20:00Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://discourse.rocq-prover.org/t/vmc-a-verified-vm-for-rocq/3317</id>
+  <title>VMC: a verified VM for Rocq</title>
+  <link href="https://discourse.rocq-prover.org/t/vmc-a-verified-vm-for-rocq/3317" rel="alternate" />
+  <published>2026-12-17T14:43:48Z</published>
+  <updated>2026-12-17T14:43:48Z</updated>
+  <author>
+   <name>gares</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">VMC is a Rocq proof that the vm_compute virtual machine's convertibility answers are correct, checked against MetaRocq's PCUIC formalization down to the C code. (Rocq Discourse)</summary>
+ </entry>
  <entry>
   <id>https://fosstodon.org/@vpavlyshyn/117802023018353832</id>
   <title>Our CI was green, and LeanRDF v0.13.0 still shipped empty: the release-only steps first ran after the tag. v0.14.1 rehearses the whole…</title>
@@ -730,17 +742,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A GitHub repository containing a Lean 4 formalization of a correspondence between the open KPZ equation and JT gravity. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/yamafaktory/formal</id>
-  <title>Show HN: Formal – Counterexamples and Lean 4 proofs of any code, for agents</title>
-  <link href="https://github.com/yamafaktory/formal" rel="alternate" />
-  <published>2026-12-14T14:55:17Z</published>
-  <updated>2026-12-14T14:55:17Z</updated>
-  <author>
-   <name>yamafaktory</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Show HN post for a tool called Formal that produces counterexamples and Lean 4 proofs of code for AI agents, shared with 5 points and no comments. (Hacker News)</summary>
  </entry>
 </feed>

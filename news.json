@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-17T14:21:13Z",
+ "updated": "2026-12-17T15:20:00Z",
  "items": [
+  {
+   "id": "u:12a84d4284540a6c",
+   "type": "paper",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "VMC: a verified VM for Rocq",
+   "url": "https://discourse.rocq-prover.org/t/vmc-a-verified-vm-for-rocq/3317",
+   "authors": [
+    "gares"
+   ],
+   "published": "2026-12-17T14:43:48Z",
+   "fetched": "2026-12-17T15:20:00Z",
+   "source_text": "Rocq can evaluate terms, and check that two terms are equal (convertible), with a virtual machine derived from the one of OCaml. Users know it through the vm_compute tactic. The virtual machine is much faster than the kernel’s own reduction, but it is a large piece of OCaml and C code that the kernel trusts. VMC is a proof, written in Rocq, that this trust is justified. It shows that when the virtual machine says that two well-typed terms are convertible, they really are convertible in PCUIC, MetaRocq’s formal description of Rocq’s type theory. The proof goes all the way down to the C code…",
+   "summary": "VMC is a Rocq proof that the vm_compute virtual machine's convertibility answers are correct, checked against MetaRocq's PCUIC formalization down to the C code.",
+   "score": 5,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.867247
+  },
   {
    "id": "u:6d0e7464b7f7449a",
    "type": "social",
@@ -76,8 +95,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 281,
-    "hn_comments": 281
+    "hn_points": 283,
+    "hn_comments": 284
    },
    "same_as": null,
    "rank": 20813.434619
@@ -7762,26 +7781,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20795.682492
-  },
-  {
-   "id": "arxiv:2611.37395",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
-   "url": "https://arxiv.org/abs/2611.37395",
-   "authors": [
-    "Guchan Li",
-    "Hongning Wang"
-   ],
-   "published": "2026-11-27T13:00:28Z",
-   "fetched": "2026-11-30T06:40:53Z",
-   "source_text": "Formal verification offers guarantees beyond software testing, but brings significant technical challenges as trade off. We present AutoSpec, a Rust-to-Lean toolchain and benchmark that enables coding agents to prove mathematical specifications of existing program implementations. Our toolchain extends translation-based verification to numerical algorithms, by connecting program computation with Lean's mathematical abstraction. Our benchmark comprises 159 testcases across nine algorithmic domains and, to our knowledge, is the first to decouple implementation from specification proving and…",
-   "summary": "AutoSpec is a Rust-to-Lean toolchain and 159-case benchmark for coding agents proving specifications of program implementations.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.541991
   },
   {
    "id": "u:46cd86bf0efb5023",
