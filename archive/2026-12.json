@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:4ffeb79328482edc",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The probability game. ~ Peter Pfaffelhuber. https://lean.mathematik.uni-freiburg.de/pg/ #LeanProver #LeanLang #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117802697236475789",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-17T16:55:08Z",
+   "fetched": "2026-12-17T17:20:04Z",
+   "source_text": "The probability game. ~ Peter Pfaffelhuber. https://lean.mathematik.uni-freiburg.de/pg/ #LeanProver #LeanLang #Math",
+   "summary": "A Mastodon post from the Lean prover account links to a page titled \"The probability game\" by Peter Pfaffelhuber.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:12a84d4284540a6c",
    "type": "paper",
    "source": "Rocq Discourse",
@@ -92,7 +110,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 286,
-    "hn_comments": 284
+    "hn_comments": 290
    },
    "same_as": null
   },

@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-17T15:20:00Z",
+ "updated": "2026-12-17T17:20:04Z",
  "items": [
+  {
+   "id": "u:4ffeb79328482edc",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The probability game. ~ Peter Pfaffelhuber. https://lean.mathematik.uni-freiburg.de/pg/ #LeanProver #LeanLang #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117802697236475789",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-17T16:55:08Z",
+   "fetched": "2026-12-17T17:20:04Z",
+   "source_text": "The probability game. ~ Peter Pfaffelhuber. https://lean.mathematik.uni-freiburg.de/pg/ #LeanProver #LeanLang #Math",
+   "summary": "A Mastodon post from the Lean prover account links to a page titled \"The probability game\" by Peter Pfaffelhuber.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20811.704954
+  },
   {
    "id": "u:12a84d4284540a6c",
    "type": "paper",
@@ -96,7 +115,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 286,
-    "hn_comments": 284
+    "hn_comments": 290
    },
    "same_as": null,
    "rank": 20813.434619
@@ -7762,25 +7781,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20795.737897
-  },
-  {
-   "id": "arxiv:2611.37492",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alpöge Lean Archive for the Riemann Hypothesis",
-   "url": "https://arxiv.org/abs/2611.37492",
-   "authors": [
-    "Eryk Schiller"
-   ],
-   "published": "2026-11-27T14:06:22Z",
-   "fetched": "2026-11-30T06:40:53Z",
-   "source_text": "On 20 November 2026 L. Alpöge released a Lean 4 archive of 175,187 source files whose headline theorem has type RiemannHypothesis. A critique by Nielsen argues that the formalization fails because its geometric witnesses are trivial or degenerate and several associated equalities hold by definition. The geometry predicate on the theorem's dependency route is the constant predicate True. We report an independent source build of the archive with its pinned Lean toolchain and the prebuilt Mathlib cache for the pinned commit. The build completed without error. The statement is Mathlib's Riemann…",
-   "summary": "Independent build and dependency audit of the Alpöge Lean 4 archive for the Riemann Hypothesis, examining a trivially true predicate.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20795.682492
   },
   {
    "id": "u:46cd86bf0efb5023",
