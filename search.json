@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:98485e87b11cdb2c",
+   "news",
+   "Hacker News (200+ points)",
+   "Claude Conjectures",
+   "https://www.anthropic.com/conjectures",
+   "2026-12-17T17:05:34Z",
+   "Anthropic page titled Claude Conjectures, linked from Hacker News; the text is too thin to tell whether it concerns mathematical conjecture proving or formal…",
+   "acossta",
+   "hackernews-top",
+   ""
+  ],
+  [
    "u:4ffeb79328482edc",
    "social",
    "#leanprover on Mathstodon",

@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-17T18:20:57Z",
+ "updated": "2026-12-17T19:20:15Z",
  "items": [
+  {
+   "id": "u:98485e87b11cdb2c",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "authors": [
+    "acossta"
+   ],
+   "published": "2026-12-17T17:05:34Z",
+   "fetched": "2026-12-17T19:20:15Z",
+   "source_text": "Link: https://www.anthropic.com/conjectures. Discussed on Hacker News: 218 points, 103 comments. https://news.ycombinator.com/item?id=50938868",
+   "summary": "Anthropic page titled Claude Conjectures, linked from Hacker News; the text is too thin to tell whether it concerns mathematical conjecture proving or formal…",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 218,
+    "hn_comments": 103
+   },
+   "same_as": null,
+   "rank": 20817.363684
+  },
   {
    "id": "u:4ffeb79328482edc",
    "type": "social",
@@ -114,8 +137,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 290,
-    "hn_comments": 295
+    "hn_points": 291,
+    "hn_comments": 299
    },
    "same_as": null,
    "rank": 20813.434619
@@ -7760,27 +7783,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20798.68147
-  },
-  {
-   "id": "arxiv:2611.37651",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "A Comparative Formal Verification Framework for General-Purpose CPU Scheduling in Rocq",
-   "url": "https://arxiv.org/abs/2611.37651",
-   "authors": [
-    "Arooj Fatima",
-    "Saad Saghir Minhas",
-    "Adnan Rashid"
-   ],
-   "published": "2026-11-27T15:53:41Z",
-   "fetched": "2026-11-30T06:40:53Z",
-   "source_text": "CPU scheduling determines which runnable process receives the processor and directly affects system responsiveness, fairness, and overall performance. Although many scheduling policies have been extensively studied and implemented, their correctness is typically justified through informal reasoning, examples, or simulations rather than machine-checked proofs. Existing formal verification efforts also focus predominantly on real-time scheduling, leaving general-purpose scheduling policies comparatively underexplored. This paper formalizes six general-purpose scheduler policies in Rocq: FIFO…",
-   "summary": "Formalizes six general-purpose CPU scheduler policies in Rocq with machine-checked proofs of correctness.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.66228
   },
   {
    "id": "u:46cd86bf0efb5023",

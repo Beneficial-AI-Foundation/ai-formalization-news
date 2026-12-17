@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-17T18:20:57Z</updated>
+ <updated>2026-12-17T19:20:15Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://www.anthropic.com/conjectures</id>
+  <title>Claude Conjectures</title>
+  <link href="https://www.anthropic.com/conjectures" rel="alternate" />
+  <published>2026-12-17T17:05:34Z</published>
+  <updated>2026-12-17T17:05:34Z</updated>
+  <author>
+   <name>acossta</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Anthropic page titled Claude Conjectures, linked from Hacker News; the text is too thin to tell whether it concerns mathematical conjecture proving or formal… (Hacker News (200+ points))</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117802697236475789</id>
   <title>The probability game. ~ Peter Pfaffelhuber. https://lean.mathematik.uni-freiburg.de/pg/ #LeanProver #LeanLang #Math</title>
@@ -727,20 +739,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Lean Zulip discussion on the minimum quality expected of formalisations of recent conjectures, including Mathlib versions and caches. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.22633</id>
-  <title>Towards the Formal Correctness of {log}'s Constraint Rewriting System in COQ</title>
-  <link href="https://arxiv.org/abs/2612.22633" rel="alternate" />
-  <published>2026-12-14T16:31:07Z</published>
-  <updated>2026-12-14T16:31:07Z</updated>
-  <author>
-   <name>Ricardo D. Katz</name>
-  </author>
-  <author>
-   <name>Maximiliano Cristiá</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a Coq mechanized formalization of the constraint rewriting system of {log} and proves its soundness and partial correctness. (arXiv cs.LO)</summary>
  </entry>
 </feed>
