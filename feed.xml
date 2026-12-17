@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-17T17:20:04Z</updated>
+ <updated>2026-12-17T18:20:57Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -338,6 +338,18 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Mastodon thread from the Lean community on a proof of Kahn's independent-sets conjecture for all regular graphs, checked by computer. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/DistriLake.3A.20a.20distributed.20compilation.20framework/near/650560968</id>
+  <title>DistriLake: a distributed compilation framework</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/DistriLake.3A.20a.20distributed.20compilation.20framework/near/650560968" rel="alternate" />
+  <published>2026-12-16T00:32:38Z</published>
+  <updated>2026-12-16T00:32:38Z</updated>
+  <author>
+   <name>Guchan Li</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean Zulip thread introduces DistriLake, a P2P distributed compilation framework for scaling Lean project builds such as Fermat's Last Theorem across… (Lean Zulip discussions)</summary>
  </entry>
  <entry>
   <id>https://bsky.app/profile/lean-lang.org/post/3n4qopkspas2d</id>
@@ -730,17 +742,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Presents a Coq mechanized formalization of the constraint rewriting system of {log} and proves its soundness and partial correctness. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117785591916365850</id>
-  <title>Algorithms in Lean 4. https://github.com/AItoBit/algorithms-in-lean4 #LeanProver #LeanLang #CompSci #Algorithms</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117785591916365850" rel="alternate" />
-  <published>2026-12-14T16:25:01Z</published>
-  <updated>2026-12-14T16:25:01Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A repository of algorithms implemented in Lean 4, shared on Mastodon by the Lean community account. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

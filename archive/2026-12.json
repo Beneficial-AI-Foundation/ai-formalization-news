@@ -109,8 +109,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 286,
-    "hn_comments": 290
+    "hn_points": 290,
+    "hn_comments": 295
    },
    "same_as": null
   },
@@ -580,6 +580,24 @@
    "also_from": [
     "mathstodon-formalverification"
    ],
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/650560968",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "DistriLake: a distributed compilation framework",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/DistriLake.3A.20a.20distributed.20compilation.20framework/near/650560968",
+   "authors": [
+    "Guchan Li"
+   ],
+   "published": "2026-12-16T00:32:38Z",
+   "fetched": "2026-12-17T18:20:57Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 11 messages from 5 people. Hi everyone! As Lean projects grow larger, compiling them requires increasingly powerful machines. For example, compiling Fermat’s Last Theorem takes 2–3 hours on a 256-core/1TB-RAM machine, and CFSG is even more demanding. To scale Lean compilation, I developed a P2P protocol that allows compilation to happen across machines. Results show that we could reach near-theoretical-optimum performance on a K8S cluster: | | [NavierStokesAndEuler](https://github.com/openai/NavierStokesAndEuler) | [Fermat's Last…",
+   "summary": "A Lean Zulip thread introduces DistriLake, a P2P distributed compilation framework for scaling Lean project builds such as Fermat's Last Theorem across…",
+   "score": 3,
+   "relevant": true,
    "same_as": null
   },
   {

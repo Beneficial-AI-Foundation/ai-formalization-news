@@ -326,6 +326,18 @@
    ""
   ],
   [
+   "zulip:leanprover.zulipchat.com/650560968",
+   "lean",
+   "Lean Zulip discussions",
+   "DistriLake: a distributed compilation framework",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/DistriLake.3A.20a.20distributed.20compilation.20framework/near/650560968",
+   "2026-12-16T00:32:38Z",
+   "A Lean Zulip thread introduces DistriLake, a P2P distributed compilation framework for scaling Lean project builds such as Fermat's Last Theorem across…",
+   "Guchan Li",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
    "u:b724249a72808d2c",
    "social",
    "#leanprover on Mathstodon",

@@ -1,15 +1,15 @@
 {
  "version": 1,
- "last_run": "2026-12-17T17:20:04Z",
- "duration_seconds": 30.0,
+ "last_run": "2026-12-17T18:20:57Z",
+ "duration_seconds": 22.2,
  "counts": {
   "items_in_news": 376,
   "items_in_hidden": 98,
-  "archive_total": 770,
+  "archive_total": 771,
   "new_kept": 1,
   "new_rejected": 0,
   "new_hidden": 0,
-  "new_dropped": 2
+  "new_dropped": 1
  },
  "sources": [
   {
@@ -72,7 +72,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-17T13:52:55Z",
    "stale": false
   },
@@ -88,7 +88,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-15T00:05:28Z",
    "stale": false
   },
@@ -100,12 +100,12 @@
    "status": "ok",
    "http_status": 200,
    "fetched": 49,
-   "new": 2,
+   "new": 1,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
-   "last_post": "2026-12-17T15:01:06Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
+   "last_post": "2026-12-17T16:05:10Z",
    "stale": false
   },
   {
@@ -120,7 +120,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-17T09:39:58Z",
    "stale": false
   },
@@ -131,12 +131,12 @@
    "enabled": true,
    "status": "ok",
    "http_status": 200,
-   "fetched": 3,
-   "new": 0,
-   "kept": 0,
+   "fetched": 4,
+   "new": 1,
+   "kept": 1,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-16T18:07:20Z",
    "stale": false
   },
@@ -179,12 +179,12 @@
    "enabled": true,
    "status": "ok",
    "http_status": 200,
-   "fetched": 5,
+   "fetched": 4,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-16T00:15:00Z",
    "stale": false
   },
@@ -324,11 +324,11 @@
    "status": "ok",
    "http_status": 200,
    "fetched": 17,
-   "new": 1,
-   "kept": 1,
+   "new": 0,
+   "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-17T16:55:08Z",
    "stale": false
   },
@@ -344,7 +344,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-17T14:03:40Z",
    "stale": false
   },
@@ -360,7 +360,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-14T12:59:39Z",
    "stale": false
   },
@@ -376,7 +376,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-14T12:59:39Z",
    "stale": false
   },
@@ -392,7 +392,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-10T01:14:50Z",
    "stale": false
   },
@@ -408,7 +408,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-11-27T10:46:05Z",
    "stale": false
   },
@@ -456,7 +456,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-02T18:08:15Z",
    "stale": false
   },
@@ -472,7 +472,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-15T07:37:17Z",
    "stale": false
   },
@@ -584,7 +584,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-17T17:20:04Z",
+   "last_fetch": "2026-12-17T18:20:57Z",
    "last_post": "2026-12-17T02:46:29Z",
    "stale": false
   }
@@ -595,19 +595,19 @@
   "model": "claude-haiku-5-5",
   "route": "anthropic",
   "fallback": false,
-  "input_tokens": 21511,
-  "output_tokens": 368,
+  "input_tokens": 27219,
+  "output_tokens": 338,
   "requests": 2,
-  "items_sent": 3,
-  "judged": 3,
+  "items_sent": 2,
+  "judged": 2,
   "hidden": 0,
-  "dropped": 2,
+  "dropped": 1,
   "kept_trusted": 0,
   "released": 0,
   "refusals": [],
   "errors": [],
   "same_story_checked": 1,
   "same_story_found": 0,
-  "seconds": 3.8
+  "seconds": 4.4
  }
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T17:20:04Z",
+ "updated": "2026-12-17T18:20:57Z",
  "items": [
   {
    "id": "u:4ffeb79328482edc",
@@ -114,8 +114,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 286,
-    "hn_comments": 290
+    "hn_points": 290,
+    "hn_comments": 295
    },
    "same_as": null,
    "rank": 20813.434619
@@ -536,6 +536,25 @@
    ],
    "same_as": null,
    "rank": 20817.045394
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/650560968",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "DistriLake: a distributed compilation framework",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/DistriLake.3A.20a.20distributed.20compilation.20framework/near/650560968",
+   "authors": [
+    "Guchan Li"
+   ],
+   "published": "2026-12-16T00:32:38Z",
+   "fetched": "2026-12-17T18:20:57Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 11 messages from 5 people. Hi everyone! As Lean projects grow larger, compiling them requires increasingly powerful machines. For example, compiling Fermat’s Last Theorem takes 2–3 hours on a 256-core/1TB-RAM machine, and CFSG is even more demanding. To scale Lean compilation, I developed a P2P protocol that allows compilation to happen across machines. Results show that we could reach near-theoretical-optimum performance on a K8S cluster: | | [NavierStokesAndEuler](https://github.com/openai/NavierStokesAndEuler) | [Fermat's Last…",
+   "summary": "A Lean Zulip thread introduces DistriLake, a P2P distributed compilation framework for scaling Lean project builds such as Fermat's Last Theorem across…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20814.1174
   },
   {
    "id": "u:b724249a72808d2c",
@@ -7762,25 +7781,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20798.66228
-  },
-  {
-   "id": "u:e20b8c05499c1f61",
-   "type": "news",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "False computer-checked proofs",
-   "url": "https://cr.yp.to/proofs/falseccp.html",
-   "authors": [
-    "_tk_"
-   ],
-   "published": "2026-11-27T15:26:09Z",
-   "fetched": "2026-11-28T05:20:50Z",
-   "source_text": "Link: https://cr.yp.to/proofs/falseccp.html. Discussed on Hacker News: 202 points, 79 comments. https://news.ycombinator.com/item?id=50667989",
-   "summary": "Daniel J. Bernstein's page on false computer-checked proofs, linked from a Hacker News discussion with 202 points and 79 comments.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20795.737897
   },
   {
    "id": "u:46cd86bf0efb5023",
