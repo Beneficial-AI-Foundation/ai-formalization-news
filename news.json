@@ -19,11 +19,16 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 294,
-    "hn_comments": 149
+    "hn_points": 351,
+    "hn_comments": 197
    },
    "same_as": null,
-   "rank": 20817.363684
+   "also_from": [
+    "anthropic-news",
+    "anthropic-research"
+   ],
+   "earliest_published": "2026-12-17T00:00:00Z",
+   "rank": 20819.189475
   },
   {
    "id": "u:4ffeb79328482edc",
@@ -137,8 +142,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 293,
-    "hn_comments": 313
+    "hn_points": 299,
+    "hn_comments": 320
    },
    "same_as": null,
    "rank": 20813.434619

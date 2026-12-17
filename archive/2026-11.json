@@ -1525,6 +1525,22 @@
    "same_as": null
   },
   {
+   "id": "u:a88101e15f9a868b",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Ehrenfeucht-Fraïssé Games for First-Order Logic",
+   "url": "https://isa-afp.org/entries/Ehrenfeucht_Fraisse_Games.html",
+   "authors": [],
+   "published": "2026-11-26T00:00:00Z",
+   "fetched": "2026-12-17T21:20:33Z",
+   "source_text": "Ehrenfeucht-Fraïssé Games for First-Order Logic in the AFP",
+   "summary": "Archive of Formal Proofs entry formalizing Ehrenfeucht-Fraïssé games for first-order logic, a machine-checked proof development.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:a59e8cbd381aecdb",
    "type": "paper",
    "source": "Archive of Formal Proofs",
