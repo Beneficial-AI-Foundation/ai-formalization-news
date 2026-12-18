@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "arxiv:2612.28652",
+   "paper",
+   "arXiv cs.PL",
+   "Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq",
+   "https://arxiv.org/abs/2612.28652",
+   "2026-12-18T05:00:00Z",
+   "Presents a Rocq-verified low-level regex matcher implementing PikeVM, derived to C and linked to Warblre JavaScript semantics and CompCert.",
+   "Kacper F. Korban, Aur\\`ele Barri\\`ere, Cl\\'ement Pit-Claudel",
+   "arxiv-rss",
+   ""
+  ],
+  [
    "u:98485e87b11cdb2c",
    "news",
    "Hacker News (200+ points)",
@@ -35,6 +47,30 @@
    "A Mastodon post from the Lean prover account links to a page titled \"The probability game\" by Peter Pfaffelhuber.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "arxiv:2612.29125",
+   "paper",
+   "arXiv cs.SE",
+   "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+   "https://arxiv.org/abs/2612.29125",
+   "2026-12-17T16:51:08Z",
+   "Agentic harness that uses Verus to formally verify LLM-generated Rust CUDA kernels against their specifications.",
+   "Mahadi Hasan, Anamul Hoque Emtiaj, Xiayan Ji, Wenxi Wang",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.28835",
+   "paper",
+   "arXiv cs.LG",
+   "Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice",
+   "https://arxiv.org/abs/2612.28835",
+   "2026-12-17T14:47:48Z",
+   "Machine-checked Lean 4 and Mathlib audit of an ICML 2020 continual learning paper, finding its memory results false and proposing a repair.",
+   "Jeremias Knoblauch, Tom Diethe",
+   "arxiv-api",
    ""
   ],
   [
@@ -71,6 +107,18 @@
    "Release announcement for Lean 4 v4.37.1; the item text is empty, so only the title is known.",
    "github-actions[bot]",
    "lean4-releases",
+   ""
+  ],
+  [
+   "arxiv:2612.28388",
+   "paper",
+   "arXiv cs.PL",
+   "QuickChecking the Cost of Laziness over Infinite Structures",
+   "https://arxiv.org/abs/2612.28388",
+   "2026-12-17T10:56:25Z",
+   "Proposes property-based testing of the computational cost of lazy functional programs, using a cost semantics for infinite data structures.",
+   "Xing Li, Yao Li, Peter Schachte, Christine Rizkallah",
+   "arxiv-api",
    ""
   ],
   [

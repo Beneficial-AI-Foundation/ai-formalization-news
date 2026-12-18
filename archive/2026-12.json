@@ -3,6 +3,26 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "arxiv:2612.28652",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-rss",
+   "title": "Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq",
+   "url": "https://arxiv.org/abs/2612.28652",
+   "authors": [
+    "Kacper F. Korban",
+    "Aur\\`ele Barri\\`ere",
+    "Cl\\'ement Pit-Claudel"
+   ],
+   "published": "2026-12-18T05:00:00Z",
+   "fetched": "2026-12-18T06:27:41Z",
+   "source_text": "We present a formally verified, low-level regular expression matcher implementing the linear PikeVM algorithm. Instead of writing and verifying the low-level implementation directly, we present a methodology to derive C code from a preexisting formally verified high-level model of the algorithm, using a mix of relational compilation and traditional verified compilation. Combining our compilation correctness proofs with the high-level model proof, we obtain the first specification-to-specification verification of a regex matcher, relating the Warblre JavaScript regex semantics to the CompCert…",
+   "summary": "Presents a Rocq-verified low-level regex matcher implementing PikeVM, derived to C and linked to Warblre JavaScript semantics and CompCert.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:98485e87b11cdb2c",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -19,8 +39,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 542,
-    "hn_comments": 317
+    "hn_points": 556,
+    "hn_comments": 325
    },
    "same_as": null,
    "also_from": [
@@ -44,6 +64,69 @@
    "source_text": "The probability game. ~ Peter Pfaffelhuber. https://lean.mathematik.uni-freiburg.de/pg/ #LeanProver #LeanLang #Math",
    "summary": "A Mastodon post from the Lean prover account links to a page titled \"The probability game\" by Peter Pfaffelhuber.",
    "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.29125",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+   "url": "https://arxiv.org/abs/2612.29125",
+   "authors": [
+    "Mahadi Hasan",
+    "Anamul Hoque Emtiaj",
+    "Xiayan Ji",
+    "Wenxi Wang"
+   ],
+   "published": "2026-12-17T16:51:08Z",
+   "fetched": "2026-12-18T06:27:41Z",
+   "source_text": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specifications. Verus is a natural choice for this task, but verifying these kernels requires models of their single-precision arithmetic and parallel execution. Moreover, agents may bypass proof obligations…",
+   "summary": "Agentic harness that uses Verus to formally verify LLM-generated Rust CUDA kernels against their specifications.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.28867",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Aligning and Folding: What Networks Do Before They Learn",
+   "url": "https://arxiv.org/abs/2612.28867",
+   "authors": [
+    "Jingchuan Xiao",
+    "Xinyi Sui",
+    "Cihan Ruan"
+   ],
+   "published": "2026-12-17T15:00:44Z",
+   "fetched": "2026-12-18T06:27:41Z",
+   "source_text": "Architectures are usually organized by name, which hides an elementary question: what are the reusable pieces from which they are assembled? We answer that a network is an alternation of two processes. An align exposes patterns on arbitrary supports in comparable coordinates; a fold combines responses and may identify distinctions. Convolutional networks, transformers, and state-space mixers are sub-families of this single class: residual blocks, a pre-norm transformer block, and the mixer of Mamba-130M agree with their translated programs to the order of $10^{-10}$ in forward values and…",
+   "summary": "Argues that neural architectures decompose into align and fold operations, with no formal verification or proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.28835",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice",
+   "url": "https://arxiv.org/abs/2612.28835",
+   "authors": [
+    "Jeremias Knoblauch",
+    "Tom Diethe"
+   ],
+   "published": "2026-12-17T14:47:48Z",
+   "fetched": "2026-12-18T06:27:41Z",
+   "source_text": "We formalised the definitions and results of our ICML 2020 paper in Lean 4 with Mathlib and checked every proof. Under the paper's Definition 5, an optimal continual learning (CL) algorithm exists if and only if the tasks' solution sets have the finite intersection property. As a result, the hardness results (Lemma 2, Theorem 1, Corollary 1, Example 1) are vacuous or trivial. Independently, the memory results (Theorem 2, Corollary 2) are false: we give a counterexample in which an optimal algorithm exists. Under a natural repair, weak optimality, we prove that both claims of the title hold…",
+   "summary": "Machine-checked Lean 4 and Mathlib audit of an ICML 2020 continual learning paper, finding its memory results false and proposing a repair.",
+   "score": 5,
    "relevant": true,
    "same_as": null
   },
@@ -102,6 +185,70 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.28655",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Safe to Switch: Target-Covered Off-Policy Evaluation via Policy Replacement",
+   "url": "https://arxiv.org/abs/2612.28655",
+   "authors": [
+    "Yanxiao Zhao",
+    "Xiaolin Qin"
+   ],
+   "published": "2026-12-17T13:27:58Z",
+   "fetched": "2026-12-18T06:27:41Z",
+   "source_text": "Offline reinforcement learning enables policy learning from existing data when further interaction is costly or unsafe. However, target occupancy coverage and linear realizability of the target's action values alone do not guarantee sample-efficient off-policy evaluation. We show that target coverage suffices under replacement-policy linear realizability, using safe partial corrections to logged returns. Replacement policies retain a drawn logger action or replace it with a fresh target draw, with arbitrary probabilities across stages, states and drawn actions. At every stage, every…",
+   "summary": "Offline reinforcement learning paper on off-policy evaluation with target coverage and policy replacement; no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.28558",
+   "type": "paper",
+   "source": "arXiv cs.OS",
+   "source_id": "arxiv-api",
+   "title": "Let It Go: Reliable Online Evolution of System Policies with Humans Out of the Loop",
+   "url": "https://arxiv.org/abs/2612.28558",
+   "authors": [
+    "Jiahao Zhou",
+    "Chengliang Lin",
+    "Mingkai Dong",
+    "Haibo Chen"
+   ],
+   "published": "2026-12-17T12:41:33Z",
+   "fetched": "2026-12-18T06:27:41Z",
+   "source_text": "Large language models (LLMs) can synthesize system policies that outperform expert designs, and shifting production workloads require evolving these policies continuously online. Yet LLM-generated code is unreliable and still requires human review before deployment, making humans the bottleneck. Under policy-mechanism separation, an isolated policy affects the system only through its returned decisions, reducing correctness to checking each decision against rules of the fixed mechanism rather than verifying ever-changing policy code. We present ELSA, a runtime for online LLM policy evolution…",
+   "summary": "Describes ELSA, a runtime for evolving LLM-generated OS system policies online by checking returned decisions against fixed mechanism rules.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.28388",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "QuickChecking the Cost of Laziness over Infinite Structures",
+   "url": "https://arxiv.org/abs/2612.28388",
+   "authors": [
+    "Xing Li",
+    "Yao Li",
+    "Peter Schachte",
+    "Christine Rizkallah"
+   ],
+   "published": "2026-12-17T10:56:25Z",
+   "fetched": "2026-12-18T06:27:41Z",
+   "source_text": "We present the first general framework for property-based testing of the computational cost of lazy functional programs. Cost specifications are written as executable properties and tested, QuickCheck-style, against randomly generated inputs and demands, yielding concrete counterexamples when they fail. The framework rests on a cost semantics with a new naming technique that makes cost testing practical even for infinite data structures. Under call-by-need, cost depends not only on a program and its input, but also on the demand placed on the result and on sharing between computations. The…",
+   "summary": "Proposes property-based testing of the computational cost of lazy functional programs, using a cost semantics for infinite data structures.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/651024487",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -120,6 +267,39 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.27957",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback",
+   "url": "https://arxiv.org/abs/2612.27957",
+   "authors": [
+    "Zehao Lin",
+    "Erenkai Zhu",
+    "Xixuan Hao",
+    "Chenxu Du",
+    "Qishuai Wen",
+    "Yihang Sun",
+    "Linyun Liu",
+    "Tianxiao Xu",
+    "Chunyu Li",
+    "Helan Hu",
+    "Juncheng Zhang",
+    "Zhenkai Ding",
+    "Bo Tang",
+    "Zhiyu Li",
+    "Shaobo Cui",
+    "Feiyu Xiong"
+   ],
+   "published": "2026-12-17T05:40:41Z",
+   "fetched": "2026-12-18T06:27:41Z",
+   "source_text": "After $n$ trials on a new task, should we try again or take a fallback with known success probability $p$? Each task has a success rate drawn independently from an unknown population and produces conditionally independent Bernoulli trials at that rate. The law of $n+1$ outcomes identifies the optimal decision after $n$ trials, yet efficient learning can require order $n$ extra trials per task. Splitting length-$n$ records achieves regret $\\varepsilon=a/\\sqrt n$ relative to the population oracle at cost $O_a(\\varepsilon^{-2})$ for every fixed $a>0$. When $\\varepsilon\\sqrt n\\to0$, minimax cost…",
+   "summary": "Studies how many repeated trials to run per task before using a fallback, with a statistical learning-theory focus and no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:c0c6a768336802f1",
    "type": "blog",
    "source": "Hacker News (200+ points)",
@@ -136,8 +316,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 318,
-    "hn_comments": 338
+    "hn_points": 320,
+    "hn_comments": 339
    },
    "same_as": null
   },

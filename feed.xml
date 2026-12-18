@@ -3,12 +3,30 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-17T19:20:15Z</updated>
+ <updated>2026-12-18T06:27:41Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.28652</id>
+  <title>Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq</title>
+  <link href="https://arxiv.org/abs/2612.28652" rel="alternate" />
+  <published>2026-12-18T05:00:00Z</published>
+  <updated>2026-12-18T05:00:00Z</updated>
+  <author>
+   <name>Kacper F. Korban</name>
+  </author>
+  <author>
+   <name>Aur\`ele Barri\`ere</name>
+  </author>
+  <author>
+   <name>Cl\'ement Pit-Claudel</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents a Rocq-verified low-level regex matcher implementing PikeVM, derived to C and linked to Warblre JavaScript semantics and CompCert. (arXiv cs.PL)</summary>
+ </entry>
  <entry>
   <id>https://www.anthropic.com/conjectures</id>
   <title>Claude Conjectures</title>
@@ -32,6 +50,42 @@
   </author>
   <category term="social" />
   <summary type="text">A Mastodon post from the Lean prover account links to a page titled "The probability game" by Peter Pfaffelhuber. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.29125</id>
+  <title>CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels</title>
+  <link href="https://arxiv.org/abs/2612.29125" rel="alternate" />
+  <published>2026-12-17T16:51:08Z</published>
+  <updated>2026-12-17T16:51:08Z</updated>
+  <author>
+   <name>Mahadi Hasan</name>
+  </author>
+  <author>
+   <name>Anamul Hoque Emtiaj</name>
+  </author>
+  <author>
+   <name>Xiayan Ji</name>
+  </author>
+  <author>
+   <name>Wenxi Wang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Agentic harness that uses Verus to formally verify LLM-generated Rust CUDA kernels against their specifications. (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.28835</id>
+  <title>Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice</title>
+  <link href="https://arxiv.org/abs/2612.28835" rel="alternate" />
+  <published>2026-12-17T14:47:48Z</published>
+  <updated>2026-12-17T14:47:48Z</updated>
+  <author>
+   <name>Jeremias Knoblauch</name>
+  </author>
+  <author>
+   <name>Tom Diethe</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Machine-checked Lean 4 and Mathlib audit of an ICML 2020 continual learning paper, finding its memory results false and proposing a repair. (arXiv cs.LG)</summary>
  </entry>
  <entry>
   <id>https://discourse.rocq-prover.org/t/vmc-a-verified-vm-for-rocq/3317</id>
@@ -68,6 +122,27 @@
   </author>
   <category term="lean" />
   <summary type="text">Release announcement for Lean 4 v4.37.1; the item text is empty, so only the title is known. (Lean 4 releases)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.28388</id>
+  <title>QuickChecking the Cost of Laziness over Infinite Structures</title>
+  <link href="https://arxiv.org/abs/2612.28388" rel="alternate" />
+  <published>2026-12-17T10:56:25Z</published>
+  <updated>2026-12-17T10:56:25Z</updated>
+  <author>
+   <name>Xing Li</name>
+  </author>
+  <author>
+   <name>Yao Li</name>
+  </author>
+  <author>
+   <name>Peter Schachte</name>
+  </author>
+  <author>
+   <name>Christine Rizkallah</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes property-based testing of the computational cost of lazy functional programs, using a cost semantics for infinite data structures. (arXiv cs.PL)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SciLean.20revived/near/651024487</id>
@@ -691,53 +766,5 @@ Related items:
 
 Related items:
 - facebookresearch/leanified-hoare-logic: LHL is a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, an evaluation protocol for LLM provers and benchmarks (New Lean repositories of AI labs (GitHub)): https://github.com/facebookresearch/leanified-hoare-logic</content>
- </entry>
- <entry>
-  <id>https://github.com/leanprover/lean4/releases/tag/v4.37.0</id>
-  <title>Lean 4 v4.37.0</title>
-  <link href="https://github.com/leanprover/lean4/releases/tag/v4.37.0" rel="alternate" />
-  <published>2026-12-14T21:29:22Z</published>
-  <updated>2026-12-14T21:29:22Z</updated>
-  <author>
-   <name>github-actions[bot]</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Release announcement for Lean 4 version 4.37.0; the text is empty, so only the title is known. (Lean 4 releases)</summary>
- </entry>
- <entry>
-  <id>https://math.mit.edu/~drew/alpoge-anon-claude</id>
-  <title>Anthropic releases intentionally obfuscated Lean proofs for claimed statements</title>
-  <link href="https://math.mit.edu/~drew/alpoge-anon-claude" rel="alternate" />
-  <published>2026-12-14T20:58:22Z</published>
-  <updated>2026-12-14T20:58:22Z</updated>
-  <author>
-   <name>spootydooty</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Anthropic released intentionally obfuscated Lean proofs for claimed statements, linked from an MIT math page, with a Hacker News discussion. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/EulerianModularity</id>
-  <title>AxiomMath/EulerianModularity: Lean formalization of Ken Ono's On the Modularity of Eulerian Series</title>
-  <link href="https://github.com/AxiomMath/EulerianModularity" rel="alternate" />
-  <published>2026-12-14T20:31:07Z</published>
-  <updated>2026-12-14T20:31:07Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">AxiomMath GitHub repository containing a Lean formalization of Ken Ono's paper On the Modularity of Eulerian Series. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Minimal.20quality.20to.20be.20expected.20of.20formalisations/near/650077421</id>
-  <title>Minimal quality to be expected of formalisations</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Minimal.20quality.20to.20be.20expected.20of.20formalisations/near/650077421" rel="alternate" />
-  <published>2026-12-14T18:53:40Z</published>
-  <updated>2026-12-14T18:53:40Z</updated>
-  <author>
-   <name>Adam Topaz</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip discussion on the minimum quality expected of formalisations of recent conjectures, including Mathlib versions and caches. (Lean Zulip discussions)</summary>
  </entry>
 </feed>
