@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-18T09:21:18Z</updated>
+ <updated>2026-12-18T11:20:39Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://math3.tamnd.com/read/a1</id>
+  <title>Show HN: Linear Algebra book (with Lean proofs)</title>
+  <link href="https://math3.tamnd.com/read/a1" rel="alternate" />
+  <published>2026-12-18T09:42:33Z</published>
+  <updated>2026-12-18T09:42:33Z</updated>
+  <author>
+   <name>tamnd</name>
+  </author>
+  <category term="news" />
+  <summary type="text">A Show HN post presenting a linear algebra book that includes Lean proofs, with a link to the reading site and its discussion thread. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://discourse.rocq-prover.org/t/unofficial-pure-rocq-9-3-1-packaging-of-flocq-gappa-interval-and-coquelicot/3319</id>
   <title>Unofficial pure-Rocq 9.3.1 packaging of Flocq, Gappa, Interval, and Coquelicot</title>
@@ -738,17 +750,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A GitHub repository containing a Lean 4 port of the CompCert 3.17 verified C compiler. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/facebookresearch/proofcert</id>
-  <title>facebookresearch/proofcert: ProofCert proves in Lean 4 that a C program has no undefined behaviour and meets its functional specification</title>
-  <link href="https://github.com/facebookresearch/proofcert" rel="alternate" />
-  <published>2026-12-14T22:23:25Z</published>
-  <updated>2026-12-14T22:23:25Z</updated>
-  <author>
-   <name>facebookresearch</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A GitHub repository in which Lean 4 proofs show that a C program has no undefined behaviour and meets its functional specification. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

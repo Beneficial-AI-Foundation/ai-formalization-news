@@ -3,6 +3,28 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:06b821fee92123e6",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: Linear Algebra book (with Lean proofs)",
+   "url": "https://math3.tamnd.com/read/a1",
+   "authors": [
+    "tamnd"
+   ],
+   "published": "2026-12-18T09:42:33Z",
+   "fetched": "2026-12-18T11:20:39Z",
+   "source_text": "Link: https://math3.tamnd.com/read/a1/. Discussed on Hacker News: 17 points, 7 comments. https://news.ycombinator.com/item?id=50949129",
+   "summary": "A Show HN post presenting a linear algebra book that includes Lean proofs, with a link to the reading site and its discussion thread.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 17,
+    "hn_comments": 7
+   },
+   "same_as": null
+  },
+  {
    "id": "u:43b54d42531dc3a4",
    "type": "lean",
    "source": "Rocq Discourse",
@@ -57,8 +79,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 594,
-    "hn_comments": 353
+    "hn_points": 603,
+    "hn_comments": 355
    },
    "same_as": null,
    "also_from": [
@@ -334,7 +356,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 322,
+    "hn_points": 323,
     "hn_comments": 347
    },
    "same_as": null

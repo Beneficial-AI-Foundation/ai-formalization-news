@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-18T09:21:18Z",
+ "updated": "2026-12-18T11:20:39Z",
  "items": [
+  {
+   "id": "u:06b821fee92123e6",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: Linear Algebra book (with Lean proofs)",
+   "url": "https://math3.tamnd.com/read/a1",
+   "authors": [
+    "tamnd"
+   ],
+   "published": "2026-12-18T09:42:33Z",
+   "fetched": "2026-12-18T11:20:39Z",
+   "source_text": "Link: https://math3.tamnd.com/read/a1/. Discussed on Hacker News: 17 points, 7 comments. https://news.ycombinator.com/item?id=50949129",
+   "summary": "A Show HN post presenting a linear algebra book that includes Lean proofs, with a link to the reading site and its discussion thread.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 17,
+    "hn_comments": 7
+   },
+   "same_as": null,
+   "rank": 20816.641349
+  },
   {
    "id": "u:43b54d42531dc3a4",
    "type": "lean",
@@ -59,8 +82,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 594,
-    "hn_comments": 353
+    "hn_points": 603,
+    "hn_comments": 355
    },
    "same_as": null,
    "also_from": [
@@ -252,7 +275,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 322,
+    "hn_points": 323,
     "hn_comments": 347
    },
    "same_as": null,
@@ -7767,25 +7790,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20799.674271
-  },
-  {
-   "id": "u:81a7e9efd637659f",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Real velocities in the eight-runner Lonely Runner theorem",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Real.20velocities.20in.20the.20eight-runner.20Lonely.20Runner.20theorem/near/644366245",
-   "authors": [
-    "Leon"
-   ],
-   "published": "2026-11-28T14:09:34Z",
-   "fetched": "2026-11-28T14:21:04Z",
-   "source_text": "We have formalized the classical statement for eight distinct real velocities in Lean 4.36.0. For each chosen runner, the theorem supplies a time when every other runner is at least one eighth of a lap away. The underlying integer theorem formalizes Matthieu Rosenfeld’s eight-runner result with a different geometric cutoff and prime schedule. [Rosenfeld](https://doi.org/10.1090/mcom/4243) The closed endpoint matters here. Rescaling preserves it exactly when the speeds are commensurate. Otherwise the reduction finds opposite, nonzero phase errors, applies the preceding real-speed case, and…",
-   "summary": "Announces a Lean 4 formalization of the eight-runner Lonely Runner theorem for real velocities, building on Rosenfeld's integer result.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20799.589977
   }
  ]
 }

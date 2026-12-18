@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:06b821fee92123e6",
+   "news",
+   "Hacker News",
+   "Show HN: Linear Algebra book (with Lean proofs)",
+   "https://math3.tamnd.com/read/a1",
+   "2026-12-18T09:42:33Z",
+   "A Show HN post presenting a linear algebra book that includes Lean proofs, with a link to the reading site and its discussion thread.",
+   "tamnd",
+   "hackernews",
+   ""
+  ],
+  [
    "u:43b54d42531dc3a4",
    "lean",
    "Rocq Discourse",
