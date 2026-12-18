@@ -3,6 +3,127 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:6b34b62f57b24b5f",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean → Isabelle: Galois’s Dan Matichuk demonstrates the path to an interoperable Formal Methods ecosystem…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117808903146428745",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-18T19:13:22Z",
+   "fetched": "2026-12-18T19:20:42Z",
+   "source_text": "Lean → Isabelle: Galois’s Dan Matichuk demonstrates the path to an interoperable Formal Methods ecosystem. https://www.galois.com/articles/lean-to-isabelle #LeanProver #LeanLang #ITP #IsabelleHOL",
+   "summary": "Galois article showing a path for moving formal methods work from Lean to Isabelle for an interoperable ecosystem.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "u:31aad66e549b14d8",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Mechanical proof for Haskell programs: a companion in Lean. ~ SimonThompson. https://simonjohnthompson.github.io/haskellcraft/lean/…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117808811374284814",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-18T18:50:02Z",
+   "fetched": "2026-12-18T19:20:42Z",
+   "source_text": "Mechanical proof for Haskell programs: a companion in Lean. ~ SimonThompson. https://simonjohnthompson.github.io/haskellcraft/lean/ #LeanProver #LeanLang #ITP #Haskell #FunctionalProgramming",
+   "summary": "A companion in Lean for mechanically proving properties of Haskell programs, by Simon Thompson.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "u:075051237c9aee90",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Ehrenfeucht-Fraïssé games for first-order logic (in Isabelle/HOL). ~ Hrishikesh Khade…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117808792605572234",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-18T18:45:16Z",
+   "fetched": "2026-12-18T19:20:42Z",
+   "source_text": "Ehrenfeucht-Fraïssé games for first-order logic (in Isabelle/HOL). ~ Hrishikesh Khade. https://isa-afp.org/entries/Ehrenfeucht_Fraisse_Games.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL Archive of Formal Proofs entry formalizing Ehrenfeucht-Fraïssé games for first-order logic.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:8423e4a212bce0e9",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Constructing the number systems in Agda, part 1: the integers. ~ Rodrigo Geraldo Ribeiro…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117808783795461705",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-18T18:43:01Z",
+   "fetched": "2026-12-18T19:20:42Z",
+   "source_text": "Constructing the number systems in Agda, part 1: the integers. ~ Rodrigo Geraldo Ribeiro. https://rodrigogribeiro.github.io/blog/2026/constructing-the-integers/ #Agda #ITP #Math",
+   "summary": "Blog post part 1 on constructing the integers as a number system in Agda.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "u:a83fbab9fa0c909b",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-18T18:20:43Z",
+   "fetched": "2026-12-18T19:20:42Z",
+   "source_text": "Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview Rust-like, dependently typed language whose contracts are written in its own proof assistant AnTT and proved down to x86-64 Linux executable bytes. The repo also…",
+   "summary": "Anthropic released Rattle, a research-preview dependently typed language with contracts proved in its AnTT proof assistant down to x86-64 executable bytes.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:04d5f4623c569437",
+   "type": "paper",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: 34,846,916 reversible 2D Moore cellular automata, proved in Lean 4",
+   "url": "https://github.com/zerobounds/axiomzero",
+   "authors": [
+    "imsoup"
+   ],
+   "published": "2026-12-18T16:52:50Z",
+   "fetched": "2026-12-18T19:20:42Z",
+   "source_text": "Link: https://github.com/zerobounds/axiomzero. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50953918",
+   "summary": "Show HN post presenting a Lean 4 proof development of reversible 2D Moore cellular automata, with a GitHub link and little other detail.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/651736315",
    "type": "lean",
    "source": "Lean Zulip discussions",
@@ -115,8 +236,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 654,
-    "hn_comments": 389
+    "hn_points": 657,
+    "hn_comments": 391
    },
    "same_as": null,
    "also_from": [
@@ -392,8 +513,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 326,
-    "hn_comments": 353
+    "hn_points": 327,
+    "hn_comments": 354
    },
    "same_as": null
   },

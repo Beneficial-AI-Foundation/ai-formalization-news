@@ -3,12 +3,84 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-18T18:22:41Z</updated>
+ <updated>2026-12-18T19:20:42Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117808903146428745</id>
+  <title>Lean → Isabelle: Galois’s Dan Matichuk demonstrates the path to an interoperable Formal Methods ecosystem…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117808903146428745" rel="alternate" />
+  <published>2026-12-18T19:13:22Z</published>
+  <updated>2026-12-18T19:13:22Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Galois article showing a path for moving formal methods work from Lean to Isabelle for an interoperable ecosystem. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117808811374284814</id>
+  <title>Mechanical proof for Haskell programs: a companion in Lean. ~ SimonThompson. https://simonjohnthompson.github.io/haskellcraft/lean/…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117808811374284814" rel="alternate" />
+  <published>2026-12-18T18:50:02Z</published>
+  <updated>2026-12-18T18:50:02Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A companion in Lean for mechanically proving properties of Haskell programs, by Simon Thompson. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117808792605572234</id>
+  <title>Ehrenfeucht-Fraïssé games for first-order logic (in Isabelle/HOL). ~ Hrishikesh Khade…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117808792605572234" rel="alternate" />
+  <published>2026-12-18T18:45:16Z</published>
+  <updated>2026-12-18T18:45:16Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Isabelle/HOL Archive of Formal Proofs entry formalizing Ehrenfeucht-Fraïssé games for first-order logic. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117808783795461705</id>
+  <title>Constructing the number systems in Agda, part 1: the integers. ~ Rodrigo Geraldo Ribeiro…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117808783795461705" rel="alternate" />
+  <published>2026-12-18T18:43:01Z</published>
+  <updated>2026-12-18T18:43:01Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Blog post part 1 on constructing the integers as a number system in Agda. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve</id>
+  <title>Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview…</title>
+  <link href="https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve" rel="alternate" />
+  <published>2026-12-18T18:20:43Z</published>
+  <updated>2026-12-18T18:20:43Z</updated>
+  <author>
+   <name>@best@welley.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Anthropic released Rattle, a research-preview dependently typed language with contracts proved in its AnTT proof assistant down to x86-64 executable bytes. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/zerobounds/axiomzero</id>
+  <title>Show HN: 34,846,916 reversible 2D Moore cellular automata, proved in Lean 4</title>
+  <link href="https://github.com/zerobounds/axiomzero" rel="alternate" />
+  <published>2026-12-18T16:52:50Z</published>
+  <updated>2026-12-18T16:52:50Z</updated>
+  <author>
+   <name>imsoup</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Show HN post presenting a Lean 4 proof development of reversible 2D Moore cellular automata, with a GitHub link and little other detail. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/breaking.20out.20of.20comparator/near/651736315</id>
   <title>breaking out of comparator</title>
@@ -654,101 +726,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A 2026 edition of a free 213-page Lean 4 book on logical verification, used in courses at several universities, covering proofs through Hoare logic. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.23724</id>
-  <title>VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents</title>
-  <link href="https://arxiv.org/abs/2612.23724" rel="alternate" />
-  <published>2026-12-15T04:51:07Z</published>
-  <updated>2026-12-15T04:51:07Z</updated>
-  <author>
-   <name>Zenan Li</name>
-  </author>
-  <author>
-   <name>Ziran Yang</name>
-  </author>
-  <author>
-   <name>Mike He</name>
-  </author>
-  <author>
-   <name>Zhaoyu Li</name>
-  </author>
-  <author>
-   <name>Aarti Gupta</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Introduces VeriTile, a framework using LLM agents and the Lean proof assistant to machine-check correctness of Triton GPU kernels. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.23709</id>
-  <title>FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory</title>
-  <link href="https://arxiv.org/abs/2612.23709" rel="alternate" />
-  <published>2026-12-15T04:26:20Z</published>
-  <updated>2026-12-15T04:26:20Z</updated>
-  <author>
-   <name>Ruibo Song</name>
-  </author>
-  <author>
-   <name>Ce Li</name>
-  </author>
-  <author>
-   <name>Ethan X. Fang</name>
-  </author>
-  <author>
-   <name>Junwei Lu</name>
-  </author>
-  <author>
-   <name>Zhuoran Yang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Describes FormalEcon, a multi-agent AI system built around Lean for verifying economic theory and solving open-ended theoretical problems. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</id>
-  <title>Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
-  <link href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html" rel="alternate" />
-  <published>2026-12-15T00:05:28Z</published>
-  <updated>2026-12-15T00:05:28Z</updated>
-  <author>
-   <name>slopinthebag</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Hacker News discussion linking to a page verifying Lean proofs associated with Alpöge, Anonymous and Claude. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.23453</id>
-  <title>Machine-checked lower bounds for regular determinantal representations of the permanents of size 5, 6 and 7</title>
-  <link href="https://arxiv.org/abs/2612.23453" rel="alternate" />
-  <published>2026-12-14T23:36:06Z</published>
-  <updated>2026-12-14T23:36:06Z</updated>
-  <author>
-   <name>Maritn Hofmann</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Machine-checked Lean 4 and Mathlib proofs of lower bounds on regular determinantal representations of permanents for sizes 5, 6 and 7. (arXiv cs.CC)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/StableAdams</id>
-  <title>AxiomMath/StableAdams: Lean formalization of the p-local stable Adams conjecture (Kitchloo, Theorem 5.12)</title>
-  <link href="https://github.com/AxiomMath/StableAdams" rel="alternate" />
-  <published>2026-12-14T22:23:25Z</published>
-  <updated>2026-12-14T22:23:25Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A GitHub repository with a Lean formalization of the p-local stable Adams conjecture, following Kitchloo's Theorem 5.12. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/facebookresearch/code-proof</id>
-  <title>facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C</title>
-  <link href="https://github.com/facebookresearch/code-proof" rel="alternate" />
-  <published>2026-12-14T22:23:25Z</published>
-  <updated>2026-12-14T22:23:25Z</updated>
-  <author>
-   <name>facebookresearch</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A GitHub repository for an agentic skill that finds bugs in real code using Lean 4 and proves their absence in C. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>
