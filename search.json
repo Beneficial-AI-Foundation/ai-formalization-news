@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:8e12d9b03757ef84",
+   "social",
+   "#formalverification on Mathstodon",
+   "A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code…",
+   "https://fosstodon.org/@atraplet/117809369220430751",
+   "2026-12-18T21:11:54Z",
+   "A Mastodon post announcing Anthropic's Rattle, a Rust-like language for mathematically verifying programs down to machine code.",
+   "@atraplet@fosstodon.org",
+   "mathstodon-formalverification",
+   "zulip:leanprover.zulipchat.com/651748668"
+  ],
+  [
    "u:df000da05b92d2cd",
    "social",
    "#leanprover on Mathstodon",
@@ -83,7 +95,7 @@
    "Anthropic released Rattle, a research-preview dependently typed language with contracts proved in its AnTT proof assistant down to x86-64 executable bytes.",
    "@best@welley.social",
    "mathstodon-formalverification",
-   ""
+   "zulip:leanprover.zulipchat.com/651748668"
   ],
   [
    "u:04d5f4623c569437",
@@ -96,6 +108,18 @@
    "imsoup",
    "hackernews",
    ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/651748668",
+   "lean",
+   "Lean Zulip discussions",
+   "Anthropic's Rattle",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668",
+   "2026-12-18T16:35:03Z",
+   "Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes.",
+   "Bryan Gin-ge Chen",
+   "lean-zulip-discussions",
+   "zulip:leanprover.zulipchat.com/651748668"
   ],
   [
    "zulip:leanprover.zulipchat.com/651736315",
@@ -287,6 +311,18 @@
    "Release candidate announcement for Lean 4 v4.38.0-rc1, a pre-release of the Lean theorem prover.",
    "github-actions[bot]",
    "lean4-releases",
+   ""
+  ],
+  [
+   "u:87379ad534d1d890",
+   "news",
+   "Anthropic Research",
+   "Progress on FlashProve: New features and improved efficiency",
+   "https://www.anthropic.com/research/progress-on-flashprove",
+   "2026-12-17T00:00:00Z",
+   "Anthropic's FlashProve prototype proves AI provider replies match a committed model, adding a faster prover and floating-point proof steps.",
+   "",
+   "anthropic-research",
    ""
   ],
   [

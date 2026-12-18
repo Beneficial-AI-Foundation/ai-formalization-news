@@ -3,12 +3,29 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-18T20:20:44Z</updated>
+ <updated>2026-12-18T21:20:23Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668</id>
+  <title>Anthropic's Rattle</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668" rel="alternate" />
+  <published>2026-12-18T16:35:03Z</published>
+  <updated>2026-12-18T21:20:23Z</updated>
+  <author>
+   <name>Bryan Gin-ge Chen</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes. (Lean Zulip discussions, and 2 related items)</summary>
+  <content type="text">Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes. (Lean Zulip discussions)
+
+Related items:
+- A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code… (#formalverification on Mathstodon): https://fosstodon.org/@atraplet/117809369220430751
+- Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve</content>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117809011373030370</id>
   <title>Physics Degree in Lean 4. ~ AItoBit. https://github.com/AItoBit/physics-degree-in-lean4 #LeanProver #LeanLang #Physics</title>
@@ -68,18 +85,6 @@
   </author>
   <category term="social" />
   <summary type="text">Blog post part 1 on constructing the integers as a number system in Agda. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve</id>
-  <title>Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview…</title>
-  <link href="https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve" rel="alternate" />
-  <published>2026-12-18T18:20:43Z</published>
-  <updated>2026-12-18T18:20:43Z</updated>
-  <author>
-   <name>@best@welley.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Anthropic released Rattle, a research-preview dependently typed language with contracts proved in its AnTT proof assistant down to x86-64 executable bytes. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
   <id>https://github.com/zerobounds/axiomzero</id>
@@ -311,6 +316,18 @@
   </author>
   <category term="lean" />
   <summary type="text">Release candidate announcement for Lean 4 v4.38.0-rc1, a pre-release of the Lean theorem prover. (Lean 4 releases)</summary>
+ </entry>
+ <entry>
+  <id>https://www.anthropic.com/research/progress-on-flashprove</id>
+  <title>Progress on FlashProve: New features and improved efficiency</title>
+  <link href="https://www.anthropic.com/research/progress-on-flashprove" rel="alternate" />
+  <published>2026-12-17T00:00:00Z</published>
+  <updated>2026-12-17T00:00:00Z</updated>
+  <author>
+   <name>Anthropic Research</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Anthropic's FlashProve prototype proves AI provider replies match a committed model, adding a faster prover and floating-point proof steps. (Anthropic Research)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521</id>
@@ -714,17 +731,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">PL-Bench, a benchmark of 100 tasks testing whether LLM agents can construct mechanized Rocq proofs of type system metatheory. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db</id>
-  <title>Add December 14 mathematics manuscripts and Lean formalizations</title>
-  <link href="https://github.com/openai/math/commit/b114a055eff859a44125453ac48797b1e16702db" rel="alternate" />
-  <published>2026-12-15T07:37:17Z</published>
-  <updated>2026-12-15T07:37:17Z</updated>
-  <author>
-   <name>dr-openai</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Adds December 14 mathematics manuscripts together with Lean formalizations to an OpenAI math repository on GitHub. (OpenAI math (GitHub))</summary>
  </entry>
 </feed>

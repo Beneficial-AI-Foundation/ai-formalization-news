@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-18T20:20:44Z",
+ "updated": "2026-12-18T21:20:23Z",
  "items": [
+  {
+   "id": "u:8e12d9b03757ef84",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code…",
+   "url": "https://fosstodon.org/@atraplet/117809369220430751",
+   "authors": [
+    "@atraplet@fosstodon.org"
+   ],
+   "published": "2026-12-18T21:11:54Z",
+   "fetched": "2026-12-18T21:20:23Z",
+   "source_text": "A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code https://github.com/anthropics/rattle #AI #Anthropic #Rattle #FormalVerification #ProgrammingLanguages #SoftwareEngineering #Rust #AICoding",
+   "summary": "A Mastodon post announcing Anthropic's Rattle, a Rust-like language for mathematically verifying programs down to machine code.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:a83fbab9fa0c909b",
+   "group": "zulip:leanprover.zulipchat.com/651748668",
+   "rank": 20823.785744
+  },
   {
    "id": "u:df000da05b92d2cd",
    "type": "social",
@@ -123,7 +143,8 @@
    "score": 4,
    "relevant": true,
    "same_as": null,
-   "rank": 20819.764387
+   "group": "zulip:leanprover.zulipchat.com/651748668",
+   "rank": 20823.785744
   },
   {
    "id": "u:04d5f4623c569437",
@@ -147,6 +168,26 @@
    },
    "same_as": null,
    "rank": 20816.840085
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/651748668",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Anthropic's Rattle",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668",
+   "authors": [
+    "Bryan Gin-ge Chen"
+   ],
+   "published": "2026-12-18T16:35:03Z",
+   "fetched": "2026-12-18T21:20:23Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 7 people. This apparently just appeared (with no announcement yet?) at https://github.com/anthropics/rattle ```quote Research preview. Not maintained and not accepting contributions. > [!WARNING] > Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals: - **Correctness**: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the…",
+   "summary": "Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes.",
+   "score": 5,
+   "relevant": true,
+   "same_as": "u:8e12d9b03757ef84",
+   "group": "zulip:leanprover.zulipchat.com/651748668",
+   "rank": 20823.785744
   },
   {
    "id": "zulip:leanprover.zulipchat.com/651736315",
@@ -247,8 +288,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 661,
-    "hn_comments": 393
+    "hn_points": 662,
+    "hn_comments": 397
    },
    "same_as": null,
    "also_from": [
@@ -483,6 +524,23 @@
    "relevant": true,
    "same_as": null,
    "rank": 20815.169622
+  },
+  {
+   "id": "u:87379ad534d1d890",
+   "type": "news",
+   "source": "Anthropic Research",
+   "source_id": "anthropic-research",
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "authors": [],
+   "published": "2026-12-17T00:00:00Z",
+   "fetched": "2026-12-18T21:20:23Z",
+   "source_text": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+   "summary": "Anthropic's FlashProve prototype proves AI provider replies match a committed model, adding a faster prover and floating-point proof steps.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20818.0
   },
   {
    "id": "u:b79e2cca0b009297",
@@ -7760,28 +7818,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20801.234433
-  },
-  {
-   "id": "arxiv:2611.40479",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Enabling Formal Verification in a Common Model of Cognition",
-   "url": "https://arxiv.org/abs/2611.40479",
-   "authors": [
-    "Parth Ganeriwala",
-    "Miki Matsumuro",
-    "Frank E. Ritter",
-    "Siddhartha Bhattacharyya"
-   ],
-   "published": "2026-11-30T05:32:32Z",
-   "fetched": "2026-12-01T06:41:27Z",
-   "source_text": "The development of accurate and efficient cognitive models remains a central challenge in cognitive science and artificial intelligence. This paper introduces a novel methodology that integrates formal verification techniques into cognitive model development, using the Common Model of Cognition (CMoC) as a unifying framework. By translating cognitive models into state machine representations, we enable automated analysis through formal verification tools such as nuXmv. We demonstrate this approach using three toy models, covering procedural execution, memory retrieval, and problem solving…",
-   "summary": "Integrates formal verification with nuXmv into Common Model of Cognition cognitive models via state machine translation.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.325663
   }
  ]
 }

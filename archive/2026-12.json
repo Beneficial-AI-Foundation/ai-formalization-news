@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:8e12d9b03757ef84",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code…",
+   "url": "https://fosstodon.org/@atraplet/117809369220430751",
+   "authors": [
+    "@atraplet@fosstodon.org"
+   ],
+   "published": "2026-12-18T21:11:54Z",
+   "fetched": "2026-12-18T21:20:23Z",
+   "source_text": "A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code https://github.com/anthropics/rattle #AI #Anthropic #Rattle #FormalVerification #ProgrammingLanguages #SoftwareEngineering #Rust #AICoding",
+   "summary": "A Mastodon post announcing Anthropic's Rattle, a Rust-like language for mathematically verifying programs down to machine code.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:a83fbab9fa0c909b"
+  },
+  {
    "id": "u:df000da05b92d2cd",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -142,6 +160,24 @@
    "same_as": null
   },
   {
+   "id": "zulip:leanprover.zulipchat.com/651748668",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Anthropic's Rattle",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668",
+   "authors": [
+    "Bryan Gin-ge Chen"
+   ],
+   "published": "2026-12-18T16:35:03Z",
+   "fetched": "2026-12-18T21:20:23Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 7 people. This apparently just appeared (with no announcement yet?) at https://github.com/anthropics/rattle ```quote Research preview. Not maintained and not accepting contributions. > [!WARNING] > Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code. Rattle is a Rust-like, dependently-typed language with the following goals: - **Correctness**: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the…",
+   "summary": "Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes.",
+   "score": 5,
+   "relevant": true,
+   "same_as": "u:8e12d9b03757ef84"
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/651736315",
    "type": "lean",
    "source": "Lean Zulip discussions",
@@ -254,8 +290,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 661,
-    "hn_comments": 393
+    "hn_points": 662,
+    "hn_comments": 397
    },
    "same_as": null,
    "also_from": [
@@ -569,6 +605,22 @@
    "source_text": "",
    "summary": "Release candidate announcement for Lean 4 v4.38.0-rc1, a pre-release of the Lean theorem prover.",
    "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:87379ad534d1d890",
+   "type": "news",
+   "source": "Anthropic Research",
+   "source_id": "anthropic-research",
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "url": "https://www.anthropic.com/research/progress-on-flashprove",
+   "authors": [],
+   "published": "2026-12-17T00:00:00Z",
+   "fetched": "2026-12-18T21:20:23Z",
+   "source_text": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+   "summary": "Anthropic's FlashProve prototype proves AI provider replies match a committed model, adding a faster prover and floating-point proof steps.",
+   "score": 4,
    "relevant": true,
    "same_as": null
   },
