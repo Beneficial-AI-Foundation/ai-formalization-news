@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:43b54d42531dc3a4",
+   "lean",
+   "Rocq Discourse",
+   "Unofficial pure-Rocq 9.3.1 packaging of Flocq, Gappa, Interval, and Coquelicot",
+   "https://discourse.rocq-prover.org/t/unofficial-pure-rocq-9-3-1-packaging-of-flocq-gappa-interval-and-coquelicot/3319",
+   "2026-12-18T08:40:56Z",
+   "Unofficial pure-Rocq 9.3.1 packaging of Flocq, Gappa, Interval and Coquelicot, built and tested against Rocq 9.3.1 with listed dependency versions.",
+   "grootstebozewolf",
+   "rocq-discourse",
+   ""
+  ],
+  [
    "arxiv:2612.28652",
    "paper",
    "arXiv cs.PL",

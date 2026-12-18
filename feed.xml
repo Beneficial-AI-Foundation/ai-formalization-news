@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-18T06:27:41Z</updated>
+ <updated>2026-12-18T09:21:18Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://discourse.rocq-prover.org/t/unofficial-pure-rocq-9-3-1-packaging-of-flocq-gappa-interval-and-coquelicot/3319</id>
+  <title>Unofficial pure-Rocq 9.3.1 packaging of Flocq, Gappa, Interval, and Coquelicot</title>
+  <link href="https://discourse.rocq-prover.org/t/unofficial-pure-rocq-9-3-1-packaging-of-flocq-gappa-interval-and-coquelicot/3319" rel="alternate" />
+  <published>2026-12-18T08:40:56Z</published>
+  <updated>2026-12-18T08:40:56Z</updated>
+  <author>
+   <name>grootstebozewolf</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Unofficial pure-Rocq 9.3.1 packaging of Flocq, Gappa, Interval and Coquelicot, built and tested against Rocq 9.3.1 with listed dependency versions. (Rocq Discourse)</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.28652</id>
   <title>Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq</title>
@@ -738,33 +750,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A GitHub repository in which Lean 4 proofs show that a C program has no undefined behaviour and meets its functional specification. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.19763</id>
-  <title>Leanified Hoare Logic</title>
-  <link href="https://arxiv.org/abs/2612.19763" rel="alternate" />
-  <published>2026-12-12T08:44:58Z</published>
-  <updated>2026-12-15T06:37:00Z</updated>
-  <author>
-   <name>David Pichardie</name>
-  </author>
-  <author>
-   <name>Azalea Raad</name>
-  </author>
-  <author>
-   <name>Sacha-Élie Ayoun</name>
-  </author>
-  <author>
-   <name>Maya Bechler-Speicher</name>
-  </author>
-  <author>
-   <name>Akos Hajdu</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Describes Leanified Hoare Logic, an embedding of Hoare logic into Lean where the kernel checks proofs against the language's operational semantics, with… (arXiv cs.PL, and 1 related item)</summary>
-  <content type="text">Describes Leanified Hoare Logic, an embedding of Hoare logic into Lean where the kernel checks proofs against the language's operational semantics, with… (arXiv cs.PL)
-
-Related items:
-- facebookresearch/leanified-hoare-logic: LHL is a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, an evaluation protocol for LLM provers and benchmarks (New Lean repositories of AI labs (GitHub)): https://github.com/facebookresearch/leanified-hoare-logic</content>
  </entry>
 </feed>
