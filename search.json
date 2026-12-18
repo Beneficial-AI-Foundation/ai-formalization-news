@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/651736315",
+   "lean",
+   "Lean Zulip discussions",
+   "breaking out of comparator",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/breaking.20out.20of.20comparator/near/651736315",
+   "2026-12-18T16:10:15Z",
+   "Lean Zulip thread on whether sandboxed checking of Lean proofs of informal theorems guards against malicious code escaping the sandbox.",
+   "Kevin Buzzard",
+   "lean-zulip-discussions",
+   ""
+  ],
+  [
    "u:06b821fee92123e6",
    "news",
    "Hacker News",

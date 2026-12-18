@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-18T15:20:45Z",
+ "updated": "2026-12-18T18:22:41Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/651736315",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "breaking out of comparator",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/breaking.20out.20of.20comparator/near/651736315",
+   "authors": [
+    "Kevin Buzzard"
+   ],
+   "published": "2026-12-18T16:10:15Z",
+   "fetched": "2026-12-18T18:22:41Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 12 messages from 6 people. I gave a talk in Heidelberg yesterday and in it I gave a brief summary of the procedure that we go through to check that lean code is a proof of a given informal theorem. After the talk someone asked about the first step -- \"compile in a sandbox because we don't know what the code might do\". They asked what precautions we took against malicious code possibly breaking out of its sandbox and causing trouble. I was in no position to answer but is this something the community has thought about?",
+   "summary": "Lean Zulip thread on whether sandboxed checking of Lean proofs of informal theorems guards against malicious code escaping the sandbox.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20816.768522
+  },
   {
    "id": "u:06b821fee92123e6",
    "type": "news",
@@ -82,8 +101,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 652,
-    "hn_comments": 387
+    "hn_points": 654,
+    "hn_comments": 389
    },
    "same_as": null,
    "also_from": [
@@ -276,7 +295,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 326,
-    "hn_comments": 351
+    "hn_comments": 353
    },
    "same_as": null,
    "rank": 20813.434619
@@ -7769,25 +7788,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20797.588291
-  },
-  {
-   "id": "u:d509fda5ea349d68",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Snaky loses on 9×9. Harary's Snaky hexomino can't be forced by the first player on a 9×9 board, which settles a case that QBF solvers had…",
-   "url": "https://mathstodon.xyz/@gotrevor/117695788626573901",
-   "authors": [
-    "@gotrevor@mathstodon.xyz"
-   ],
-   "published": "2026-11-28T19:46:52Z",
-   "fetched": "2026-11-28T20:20:56Z",
-   "source_text": "Snaky loses on 9×9. Harary's Snaky hexomino can't be forced by the first player on a 9×9 board, which settles a case that QBF solvers had left open. With the 15×15 win from October, only the boards from 10×10 to 14×14 are still unknown. The proof is a 3.65M-node Breaker certificate (pairing…",
-   "summary": "Announces a computer-search result settling Harary's Snaky hexomino on 9×9 boards, with a 3.65M-node Breaker certificate as the proof.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20796.91895
   }
  ]
 }
