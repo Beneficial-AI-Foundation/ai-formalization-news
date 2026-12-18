@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-18T06:27:41Z",
+ "updated": "2026-12-18T15:20:45Z",
  "items": [
+  {
+   "id": "u:b4a3c82255bf5cb5",
+   "type": "news",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "Fully funded Ph.D. in Applied Formal Methods at the University of Manchester",
+   "url": "https://discourse.rocq-prover.org/t/fully-funded-ph-d-in-applied-formal-methods-at-the-university-of-manchester/3320",
+   "authors": [
+    "wintered"
+   ],
+   "published": "2026-12-18T15:02:19Z",
+   "fetched": "2026-12-18T15:20:45Z",
+   "source_text": "Topic: PhD: AI vs Formal Verification (Manchester, deadline 15 Jan) Fully funded Ph.D. in Applied Formal Methods at the University of Manchester Formal verifiers like Lean, Dafny, Verus and SMT solvers now check AI-generated proofs and code, but they were built for good-faith users. In this project you’ll attack them (fuzzing, adversarial testing, AI agents that try to sneak false proofs through) to find soundness and stability bugs. Then you’ll develop defences that make them trustworthy in the AI era. Details 3.5 years, starting September 2027 UKRI stipend of £21,805/yr, with fees covered…",
+   "summary": "Funded PhD at Manchester on attacking and defending proof checkers like Lean, Dafny, Verus and SMT solvers against AI-generated false proofs, starting…",
+   "score": 4,
+   "relevant": true,
+   "hidden": true,
+   "rank": 20819.626609
+  },
   {
    "id": "arxiv:2612.28867",
    "type": "paper",

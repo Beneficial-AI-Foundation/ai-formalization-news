@@ -1430,6 +1430,18 @@
    "u:e7c2c3fa89b1c3c6"
   ],
   [
+   "u:0e901307c4e52585",
+   "paper",
+   "Archive of Formal Proofs",
+   "Rely-Guarantee Verification of the CLH and MCS Locks",
+   "https://isa-afp.org/entries/RG_CLH_MCS_Locks.html",
+   "2026-12-11T00:00:00Z",
+   "Archive of Formal Proofs entry giving a rely-guarantee verification of the CLH and MCS locks.",
+   "",
+   "afp",
+   ""
+  ],
+  [
    "arxiv:2612.17783",
    "paper",
    "arXiv cs.LO",
