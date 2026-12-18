@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-18T21:20:23Z</updated>
+ <updated>2026-12-18T23:20:42Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -85,6 +85,18 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Blog post part 1 on constructing the integers as a number system in Agda. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://news.ycombinator.com/item?id=50954111</id>
+  <title>Show HN: Formal Verification for TypeScript</title>
+  <link href="https://news.ycombinator.com/item?id=50954111" rel="alternate" />
+  <published>2026-12-18T17:03:08Z</published>
+  <updated>2026-12-18T17:03:08Z</updated>
+  <author>
+   <name>aidenyb</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Show HN post for TLA-ts, a tool that transpiles TypeScript into a TLA+ module and model checks it to verify properties. (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://github.com/zerobounds/axiomzero</id>
@@ -707,29 +719,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">ChemLean platform where AI agents formalise chemical theories in Lean 4 and build machine-checked relations between accepted formalisations. (arXiv physics.chem-ph)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.24169</id>
-  <title>PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?</title>
-  <link href="https://arxiv.org/abs/2612.24169" rel="alternate" />
-  <published>2026-12-15T10:25:47Z</published>
-  <updated>2026-12-15T10:25:47Z</updated>
-  <author>
-   <name>Zihao Zhang</name>
-  </author>
-  <author>
-   <name>Yi Fang</name>
-  </author>
-  <author>
-   <name>Siyuan He</name>
-  </author>
-  <author>
-   <name>Songlin Jia</name>
-  </author>
-  <author>
-   <name>Qianchuan Ye</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">PL-Bench, a benchmark of 100 tasks testing whether LLM agents can construct mechanized Rocq proofs of type system metatheory. (arXiv cs.PL)</summary>
  </entry>
 </feed>

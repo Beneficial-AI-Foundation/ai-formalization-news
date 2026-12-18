@@ -138,6 +138,28 @@
    "same_as": null
   },
   {
+   "id": "u:b611d99908d48c79",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: Formal Verification for TypeScript",
+   "url": "https://news.ycombinator.com/item?id=50954111",
+   "authors": [
+    "aidenyb"
+   ],
+   "published": "2026-12-18T17:03:08Z",
+   "fetched": "2026-12-18T23:20:42Z",
+   "source_text": "Hi HN, I'm Aiden. I built TLA-ts, a way to formally verify your TypeScript code with TLA+.You can test it by running `npx tla counter.ts`. It transpiles the file into a TLA+ module, then model checks it.Here is a small example: let count = 0; export const increment = () => { count += 1; }; export const small = () => count < 3; Here, `let` variables are state, and exported functions that change state are actions (`increment`). The exported functions that return a boolean are invariants (`small`). In this case, TLA-ts tries every order of actions and reports that `small` fails after three…",
+   "summary": "Show HN post for TLA-ts, a tool that transpiles TypeScript into a TLA+ module and model checks it to verify properties.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "same_as": null
+  },
+  {
    "id": "u:04d5f4623c569437",
    "type": "paper",
    "source": "Hacker News",

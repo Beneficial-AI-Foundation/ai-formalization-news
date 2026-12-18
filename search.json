@@ -98,6 +98,18 @@
    "zulip:leanprover.zulipchat.com/651748668"
   ],
   [
+   "u:b611d99908d48c79",
+   "news",
+   "Hacker News",
+   "Show HN: Formal Verification for TypeScript",
+   "https://news.ycombinator.com/item?id=50954111",
+   "2026-12-18T17:03:08Z",
+   "Show HN post for TLA-ts, a tool that transpiles TypeScript into a TLA+ module and model checks it to verify properties.",
+   "aidenyb",
+   "hackernews",
+   ""
+  ],
+  [
    "u:04d5f4623c569437",
    "paper",
    "Hacker News",
