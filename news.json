@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-18T19:20:42Z",
+ "updated": "2026-12-18T20:20:44Z",
  "items": [
+  {
+   "id": "u:df000da05b92d2cd",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Physics Degree in Lean 4. ~ AItoBit. https://github.com/AItoBit/physics-degree-in-lean4 #LeanProver #LeanLang #Physics",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117809011373030370",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-18T19:40:54Z",
+   "fetched": "2026-12-18T20:20:44Z",
+   "source_text": "Physics Degree in Lean 4. ~ AItoBit. https://github.com/AItoBit/physics-degree-in-lean4 #LeanProver #LeanLang #Physics",
+   "summary": "A Mastodon post links to a GitHub project formalizing a physics degree's content in Lean 4.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20816.914807
+  },
   {
    "id": "u:6b34b62f57b24b5f",
    "type": "social",
@@ -228,8 +247,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 657,
-    "hn_comments": 391
+    "hn_points": 661,
+    "hn_comments": 393
    },
    "same_as": null,
    "also_from": [
@@ -7763,26 +7782,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20798.325663
-  },
-  {
-   "id": "arxiv:2611.40218",
-   "type": "paper",
-   "source": "arXiv cs.LG",
-   "source_id": "arxiv-api",
-   "title": "FormalWeaver: Dependency-Aware Translation of Formal Repositories at Scale",
-   "url": "https://arxiv.org/abs/2611.40218",
-   "authors": [
-    "Hantao Lou",
-    "Alok Singh"
-   ],
-   "published": "2026-11-30T00:54:02Z",
-   "fetched": "2026-12-01T06:41:27Z",
-   "source_text": "AI agents are increasingly capable of generating formal code and proofs under given specifications, but repository construction requires coherence of specifications and proofs across dependencies, beyond isolated theorem completion. Existing evaluations largely focus on declaration-level success and therefore do not directly measure whether an agent can preserve source coverage, specification semantics, and proof correctness together while growing an integrated repository. We study this gap through formal repository translation, where the task is to translate formal source repositories into…",
-   "summary": "Benchmarks AI agents on dependency-aware translation of formal repositories, preserving specifications and proof correctness.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.037523
   }
  ]
 }

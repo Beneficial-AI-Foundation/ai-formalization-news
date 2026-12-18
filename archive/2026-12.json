@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:df000da05b92d2cd",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Physics Degree in Lean 4. ~ AItoBit. https://github.com/AItoBit/physics-degree-in-lean4 #LeanProver #LeanLang #Physics",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117809011373030370",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-18T19:40:54Z",
+   "fetched": "2026-12-18T20:20:44Z",
+   "source_text": "Physics Degree in Lean 4. ~ AItoBit. https://github.com/AItoBit/physics-degree-in-lean4 #LeanProver #LeanLang #Physics",
+   "summary": "A Mastodon post links to a GitHub project formalizing a physics degree's content in Lean 4.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:6b34b62f57b24b5f",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -236,8 +254,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 657,
-    "hn_comments": 391
+    "hn_points": 661,
+    "hn_comments": 393
    },
    "same_as": null,
    "also_from": [
