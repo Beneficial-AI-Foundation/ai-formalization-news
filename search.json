@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/652198936",
+   "lean",
+   "Lean Zulip announcements",
+   "Lonely runner conjecture up to 18 runners (k <= 17)",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/652198936",
+   "2026-12-19T15:16:07Z",
+   "Lean Zulip update on a lonely runner conjecture project, extending verified cases to up to 18 runners and correcting credit for prior Lean formalization work.",
+   "David H Silver",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:2ca6e33609793072",
    "social",
    "#agda on Mathstodon",

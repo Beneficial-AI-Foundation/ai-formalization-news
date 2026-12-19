@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-19T10:20:44Z",
+ "updated": "2026-12-19T15:20:36Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/652198936",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lonely runner conjecture up to 18 runners (k <= 17)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/652198936",
+   "authors": [
+    "David H Silver"
+   ],
+   "published": "2026-12-19T15:16:07Z",
+   "fetched": "2026-12-19T15:20:36Z",
+   "source_text": "Update (`v3.0.0`) on this project, along with an overdue citation note on bounded-height prior work: 1. **Prior Lean 4 credit on `[1, 2m]` (`BoundedLRC.lean`):** In item 3 of my 29 November announcement above, the special case `q = 2n + 1` prime (`hasLR_of_two_mul_add_one_prime`, proving $$\\mathrm{ML}(V) \\ge 1/(n+1)$$ for every $$n$$-subset of $$\\{1, \\dots, 2n\\}$$ when $$2n+1$$ is prime) matches Theorem D (`dense_floor_of_prime`) formalized and released six weeks earlier by Vico Bonfioli in [`ElVec1o/lonely-runner-covering`](https://github.com/ElVec1o/lonely-runner-covering) v1.0.0 (17 Oct…",
+   "summary": "Lean Zulip update on a lonely runner conjecture project, extending verified cases to up to 18 runners and correcting credit for prior Lean formalization work.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.636192
+  },
   {
    "id": "u:2ca6e33609793072",
    "type": "social",
@@ -175,8 +194,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 513,
-    "hn_comments": 131
+    "hn_points": 520,
+    "hn_comments": 136
    },
    "same_as": "u:b1e9faf76eccb3ee",
    "group": "u:0aac0c93d4c43cad",
@@ -491,7 +510,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 670,
+    "hn_points": 671,
     "hn_comments": 405
    },
    "same_as": null,
@@ -1015,7 +1034,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 206,
+    "hn_points": 207,
     "hn_comments": 64
    },
    "rank": 20822.397453
@@ -7853,25 +7872,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20801.436296
-  },
-  {
-   "id": "u:ccaec40f84545e43",
-   "type": "social",
-   "source": "#rocq on Mathstodon",
-   "source_id": "mathstodon-rocq",
-   "title": "Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml…",
-   "url": "https://ioc.exchange/@elykseer/117704785544666895",
-   "authors": [
-    "@elykseer@ioc.exchange"
-   ],
-   "published": "2026-11-30T09:54:54Z",
-   "fetched": "2026-11-30T17:21:26Z",
-   "source_text": "Restart with a new entry on the blog: From Proof to Product. eLyKseeR's archive logic is written and proved in #Rocq, extracted to #OCaml, model-checked in #TLAplus, and used as the reference for our C++ and #Rust implementations. What the proofs guarantee What tests still catch How far the…",
-   "summary": "Mastodon post on a blog entry describing an archive logic proved in Rocq, extracted to OCaml, model-checked in TLA+, and used as reference for C++ and Rust…",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.507863
   }
  ]
 }
