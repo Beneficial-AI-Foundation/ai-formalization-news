@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-19T02:22:20Z",
+ "updated": "2026-12-19T04:20:57Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/651990352",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "SAT ∈ DTIME(n) on Prove2Me",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SAT.20.E2.88.88.20DTIME.28n.29.20on.20Prove2Me/near/651990352",
+   "authors": [
+    "KaoruAK"
+   ],
+   "published": "2026-12-19T03:42:23Z",
+   "fetched": "2026-12-19T04:20:57Z",
+   "source_text": "Hi everyone! I've launched a collaborative Lean 4 research project on Prove2Me exploring the conjecture SAT ∈ DTIME(n), which would imply P = NP. The project includes formalized computational models and intermediate research milestones. The mission has passed compilation and moderator review. Anyone interested in contributing to the formalization, proving intermediate lemmas, or investigating mathematical obstacles is welcome! [https://prove2.me/missions/SAT_%E2%88%88_DTIME(n)?invite=1](https://prove2.me/missions/SAT_%E2%88%88_DTIME(n)?invite=1)",
+   "summary": "A Lean 4 collaborative project on the Prove2Me platform formalizes computational models to explore whether SAT is in DTIME(n), inviting contributors.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.154433
+  },
   {
    "id": "u:332c1aab5b94d164",
    "type": "lean",
@@ -96,8 +115,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 310,
-    "hn_comments": 75
+    "hn_points": 357,
+    "hn_comments": 84
    },
    "same_as": "u:b1e9faf76eccb3ee",
    "group": "u:0aac0c93d4c43cad",
@@ -412,8 +431,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 664,
-    "hn_comments": 402
+    "hn_points": 665,
+    "hn_comments": 403
    },
    "same_as": null,
    "also_from": [
@@ -932,7 +951,14 @@
    "score": 5,
    "relevant": true,
    "same_as": null,
-   "rank": 20819.747872
+   "also_from": [
+    "hackernews-top"
+   ],
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 61
+   },
+   "rank": 20822.397453
   },
   {
    "id": "arxiv:2612.26284",
@@ -3717,10 +3743,10 @@
    ],
    "same_as": null,
    "engagement": {
-    "hn_points": 20,
+    "hn_points": 22,
     "hn_comments": 3
    },
-   "rank": 20812.432375
+   "rank": 20812.442369
   },
   {
    "id": "arxiv:2612.14040",
@@ -7786,54 +7812,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20798.507863
-  },
-  {
-   "id": "u:f5482e9c18f67da1",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Weekly reads: Nov 23 – Nov 30, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/11/30-weekly_reads #AI #AI4Math…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117704785107269119",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-30T09:54:47Z",
-   "fetched": "2026-11-30T10:22:55Z",
-   "source_text": "Weekly reads: Nov 23 – Nov 30, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/11/30-weekly_reads #AI #AI4Math #FormalVerification #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #LLMs #Logic #Math #Nqthm #RetoLean4 #Rocq",
-   "summary": "A weekly reading roundup from a Mastodon post covering AI for math, formal verification, and proof assistants such as Lean and Isabelle.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:5141771c6d92367d",
-   "also_from": [
-    "mathstodon-formalverification",
-    "mathstodon-rocq"
-   ],
-   "group": "u:5141771c6d92367d",
-   "rank": 20794.336493
-  },
-  {
-   "id": "u:5141771c6d92367d",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117704351669041394",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-30T08:04:33Z",
-   "fetched": "2026-11-30T08:28:53Z",
-   "source_text": "Lecturas de la semana: 23 nov – 30 nov 2026. https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads #AI #AI4Math #FormalVerification #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #LLMs #Logic #Math #Nqthm #RetoLean4 #Rocq",
-   "summary": "Weekly reading list from a Lean Prover Mastodon account, tagged with AI for math, formal verification, Isabelle, HOL Light and Rocq topics.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:f5482e9c18f67da1",
-   "also_from": [
-    "mathstodon-formalverification",
-    "mathstodon-rocq"
-   ],
-   "group": "u:5141771c6d92367d",
-   "rank": 20794.336493
   }
  ]
 }

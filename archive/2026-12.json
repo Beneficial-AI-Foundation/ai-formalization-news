@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/651990352",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "SAT ∈ DTIME(n) on Prove2Me",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SAT.20.E2.88.88.20DTIME.28n.29.20on.20Prove2Me/near/651990352",
+   "authors": [
+    "KaoruAK"
+   ],
+   "published": "2026-12-19T03:42:23Z",
+   "fetched": "2026-12-19T04:20:57Z",
+   "source_text": "Hi everyone! I've launched a collaborative Lean 4 research project on Prove2Me exploring the conjecture SAT ∈ DTIME(n), which would imply P = NP. The project includes formalized computational models and intermediate research milestones. The mission has passed compilation and moderator review. Anyone interested in contributing to the formalization, proving intermediate lemmas, or investigating mathematical obstacles is welcome! [https://prove2.me/missions/SAT_%E2%88%88_DTIME(n)?invite=1](https://prove2.me/missions/SAT_%E2%88%88_DTIME(n)?invite=1)",
+   "summary": "A Lean 4 collaborative project on the Prove2Me platform formalizes computational models to explore whether SAT is in DTIME(n), inviting contributors.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:332c1aab5b94d164",
    "type": "lean",
    "source": "Lean 4 releases",
@@ -91,8 +109,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 310,
-    "hn_comments": 75
+    "hn_points": 357,
+    "hn_comments": 84
    },
    "same_as": "u:b1e9faf76eccb3ee"
   },
@@ -406,8 +424,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 664,
-    "hn_comments": 402
+    "hn_points": 665,
+    "hn_comments": 403
    },
    "same_as": null,
    "also_from": [
@@ -1046,7 +1064,14 @@
    "summary": "Introduces AlphaProof Code, where humans and AI agents write Lean specifications and agents write machine-checked proofs, used to verify key properties of…",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "hackernews-top"
+   ],
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 61
+   }
   },
   {
    "id": "arxiv:2612.26284",
@@ -4125,7 +4150,7 @@
    ],
    "same_as": null,
    "engagement": {
-    "hn_points": 20,
+    "hn_points": 22,
     "hn_comments": 3
    }
   },

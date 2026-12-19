@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/651990352",
+   "lean",
+   "Lean Zulip announcements",
+   "SAT ∈ DTIME(n) on Prove2Me",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SAT.20.E2.88.88.20DTIME.28n.29.20on.20Prove2Me/near/651990352",
+   "2026-12-19T03:42:23Z",
+   "A Lean 4 collaborative project on the Prove2Me platform formalizes computational models to explore whether SAT is in DTIME(n), inviting contributors.",
+   "KaoruAK",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:332c1aab5b94d164",
    "lean",
    "Lean 4 releases",
