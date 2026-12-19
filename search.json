@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:332c1aab5b94d164",
+   "lean",
+   "Lean 4 releases",
+   "Lean 4 v4.38.0-rc2 (pre-release)",
+   "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2",
+   "2026-12-19T02:06:18Z",
+   "Release candidate announcement for Lean 4 v4.38.0-rc2, with no further details in the item text.",
+   "github-actions[bot]",
+   "lean4-releases",
+   ""
+  ],
+  [
    "u:e2f5287111964bed",
    "lean",
    "New Lean repositories of AI labs (GitHub)",
@@ -47,7 +59,19 @@
    "Post on Mastodon linking to a blog article reporting three bugs in Anthropic's verified Rattle parser, with a Hacker News discussion.",
    "@h4ckernews@mastodon.social",
    "mathstodon-formalverification",
-   ""
+   "u:0aac0c93d4c43cad"
+  ],
+  [
+   "u:0aac0c93d4c43cad",
+   "news",
+   "Hacker News (200+ points)",
+   "Three bugs in Anthropic's verified Rattle parser",
+   "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+   "2026-12-18T23:17:24Z",
+   "Blog post reporting three bugs in Anthropic's verified Rattle parser, a formally verified component, discussed on Hacker News.",
+   "modulovalue",
+   "hackernews-top",
+   "u:0aac0c93d4c43cad"
   ],
   [
    "u:8e12d9b03757ef84",

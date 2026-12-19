@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-19T00:35:06Z",
+ "updated": "2026-12-19T02:22:20Z",
  "items": [
+  {
+   "id": "u:332c1aab5b94d164",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.38.0-rc2 (pre-release)",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-12-19T02:06:18Z",
+   "fetched": "2026-12-19T02:22:20Z",
+   "source_text": "",
+   "summary": "Release candidate announcement for Lean 4 v4.38.0-rc2, with no further details in the item text.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.087708
+  },
   {
    "id": "u:e2f5287111964bed",
    "type": "lean",
@@ -57,7 +76,32 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "rank": 20817.07961
+   "group": "u:0aac0c93d4c43cad",
+   "rank": 20823.186438
+  },
+  {
+   "id": "u:0aac0c93d4c43cad",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+   "authors": [
+    "modulovalue"
+   ],
+   "published": "2026-12-18T23:17:24Z",
+   "fetched": "2026-12-19T02:22:20Z",
+   "source_text": "Link: https://modulovalue.com/blog/bugs-in-a-verified-parser/. Discussed on Hacker News: 263 points, 65 comments. https://news.ycombinator.com/item?id=50958822",
+   "summary": "Blog post reporting three bugs in Anthropic's verified Rattle parser, a formally verified component, discussed on Hacker News.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 263,
+    "hn_comments": 65
+   },
+   "same_as": "u:b1e9faf76eccb3ee",
+   "group": "u:0aac0c93d4c43cad",
+   "rank": 20823.186438
   },
   {
    "id": "u:8e12d9b03757ef84",
@@ -3673,10 +3717,10 @@
    ],
    "same_as": null,
    "engagement": {
-    "hn_points": 12,
+    "hn_points": 17,
     "hn_comments": 2
    },
-   "rank": 20812.3923
+   "rank": 20812.417365
   },
   {
    "id": "arxiv:2612.14040",
@@ -7766,36 +7810,6 @@
    ],
    "group": "u:5141771c6d92367d",
    "rank": 20794.336493
-  },
-  {
-   "id": "arxiv:2611.40707",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
-   "url": "https://arxiv.org/abs/2611.40707",
-   "authors": [
-    "Chengwu Liu",
-    "Zijin Feng",
-    "Ye Yuan",
-    "Yifang Qin",
-    "Botao Li",
-    "Jiaxuan Xie",
-    "Siqi Li",
-    "Pu Suo",
-    "Haoli Bai",
-    "Yichun Yin",
-    "Lifeng Shang",
-    "Ming Zhang"
-   ],
-   "published": "2026-11-30T08:53:20Z",
-   "fetched": "2026-12-01T06:41:27Z",
-   "source_text": "Driven by rapid progress in autoformalization and automated theorem proving, formal mathematics is scaling up: mathematicians, often with AI assistance, advance large formalization projects around Lean blueprints, which tightly link a LaTeX proof plan to the Lean codebase. As mathlib and proof automation evolve, finished proofs accumulate optimization opportunities. Yet even in the mature mathlib library, 41% of commits add no new mathematics but improve existing proofs (shortening, deduplication, faster compilation), and 62% of these span multiple files, beyond the reach of theorem-level…",
-   "summary": "OPAL uses metric-driven coding agents to optimize existing Lean proofs at mathlib library scale.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.37037
   },
   {
    "id": "u:5141771c6d92367d",

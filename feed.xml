@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-19T00:35:06Z</updated>
+ <updated>2026-12-19T02:22:20Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2</id>
+  <title>Lean 4 v4.38.0-rc2 (pre-release)</title>
+  <link href="https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2" rel="alternate" />
+  <published>2026-12-19T02:06:18Z</published>
+  <updated>2026-12-19T02:06:18Z</updated>
+  <author>
+   <name>github-actions[bot]</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Release candidate announcement for Lean 4 v4.38.0-rc2, with no further details in the item text. (Lean 4 releases)</summary>
+ </entry>
  <entry>
   <id>https://github.com/AxiomMath/BCHM</id>
   <title>AxiomMath/BCHM</title>
@@ -34,16 +46,20 @@
   <summary type="text">arXiv paper presenting LePallas, a Lean-assisted formal verification approach for TPU Pallas kernels, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
-  <id>https://mastodon.social/@h4ckernews/117809944565993643</id>
-  <title>Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments…</title>
-  <link href="https://mastodon.social/@h4ckernews/117809944565993643" rel="alternate" />
-  <published>2026-12-18T23:38:13Z</published>
-  <updated>2026-12-18T23:38:13Z</updated>
+  <id>https://modulovalue.com/blog/bugs-in-a-verified-parser</id>
+  <title>Three bugs in Anthropic's verified Rattle parser</title>
+  <link href="https://modulovalue.com/blog/bugs-in-a-verified-parser" rel="alternate" />
+  <published>2026-12-18T23:17:24Z</published>
+  <updated>2026-12-19T02:22:20Z</updated>
   <author>
-   <name>@h4ckernews@mastodon.social</name>
+   <name>modulovalue</name>
   </author>
-  <category term="social" />
-  <summary type="text">Post on Mastodon linking to a blog article reporting three bugs in Anthropic's verified Rattle parser, with a Hacker News discussion. (#formalverification on Mathstodon)</summary>
+  <category term="news" />
+  <summary type="text">Blog post reporting three bugs in Anthropic's verified Rattle parser, a formally verified component, discussed on Hacker News. (Hacker News (200+ points), and 1 related item)</summary>
+  <content type="text">Blog post reporting three bugs in Anthropic's verified Rattle parser, a formally verified component, discussed on Hacker News. (Hacker News (200+ points))
+
+Related items:
+- Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117809944565993643</content>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668</id>
@@ -695,17 +711,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proposes a neuro-symbolic approach to learning latent application-specific specifications from structural peers to support software verification where… (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://openai.com/index/dynamic-weird-machine-programming</id>
-  <title>Dynamic Weird Machine Programming</title>
-  <link href="https://openai.com/index/dynamic-weird-machine-programming" rel="alternate" />
-  <published>2026-12-15T18:00:00Z</published>
-  <updated>2026-12-15T18:00:00Z</updated>
-  <author>
-   <name>OpenAI news</name>
-  </author>
-  <category term="news" />
-  <summary type="text">OpenAI reports using GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability and its exploitability. (OpenAI news)</summary>
  </entry>
 </feed>

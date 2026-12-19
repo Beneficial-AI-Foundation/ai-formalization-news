@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:332c1aab5b94d164",
+   "type": "lean",
+   "source": "Lean 4 releases",
+   "source_id": "lean4-releases",
+   "title": "Lean 4 v4.38.0-rc2 (pre-release)",
+   "url": "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2",
+   "authors": [
+    "github-actions[bot]"
+   ],
+   "published": "2026-12-19T02:06:18Z",
+   "fetched": "2026-12-19T02:22:20Z",
+   "source_text": "",
+   "summary": "Release candidate announcement for Lean 4 v4.38.0-rc2, with no further details in the item text.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:e2f5287111964bed",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -55,6 +73,28 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "u:0aac0c93d4c43cad",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+   "authors": [
+    "modulovalue"
+   ],
+   "published": "2026-12-18T23:17:24Z",
+   "fetched": "2026-12-19T02:22:20Z",
+   "source_text": "Link: https://modulovalue.com/blog/bugs-in-a-verified-parser/. Discussed on Hacker News: 263 points, 65 comments. https://news.ycombinator.com/item?id=50958822",
+   "summary": "Blog post reporting three bugs in Anthropic's verified Rattle parser, a formally verified component, discussed on Hacker News.",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 263,
+    "hn_comments": 65
+   },
+   "same_as": "u:b1e9faf76eccb3ee"
   },
   {
    "id": "u:8e12d9b03757ef84",
@@ -4085,7 +4125,7 @@
    ],
    "same_as": null,
    "engagement": {
-    "hn_points": 12,
+    "hn_points": 17,
     "hn_comments": 2
    }
   },
