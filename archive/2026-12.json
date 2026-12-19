@@ -3,6 +3,42 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:24351dfcf963d6b3",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "However, #FormalVerification can’t help you if your specification itself is buggy 😬: “Three Bugs In Anthropic’s Verified Rattle Parser”…",
+   "url": "https://mastodon.social/@rmathew/117811400888496929",
+   "authors": [
+    "@rmathew@mastodon.social"
+   ],
+   "published": "2026-12-19T05:48:35Z",
+   "fetched": "2026-12-19T06:25:35Z",
+   "source_text": "However, #FormalVerification can’t help you if your specification itself is buggy 😬: “Three Bugs In Anthropic’s Verified Rattle Parser”, Modestas Valauskas (https://modulovalue.com/blog/bugs-in-a-verified-parser/). Via HN: https://news.ycombinator.com/item?id=50958822 On Lobsters…",
+   "summary": "A post pointing to a blog article that reports three bugs in Anthropic's verified Rattle parser, showing that verification cannot catch a buggy specification.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:b1e9faf76eccb3ee"
+  },
+  {
+   "id": "u:ecc8dc44e1fab029",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "A vibe-coded Rust-like & Lean-like systems programming language that supports #FormalVerification 🧐: “Rattle”, Anthropic…",
+   "url": "https://mastodon.social/@rmathew/117811380604256568",
+   "authors": [
+    "@rmathew@mastodon.social"
+   ],
+   "published": "2026-12-19T05:43:25Z",
+   "fetched": "2026-12-19T06:25:35Z",
+   "source_text": "A vibe-coded Rust-like & Lean-like systems programming language that supports #FormalVerification 🧐: “Rattle”, Anthropic (https://github.com/anthropics/rattle). Via HN: https://news.ycombinator.com/item?id=50953345 #Rattle #Anthropic #Rust #Lean #PLDI #AI #AIAssistedCoding #ProgrammingLanguages…",
+   "summary": "A post announcing Anthropic's Rattle, a vibe-coded Rust-like and Lean-like systems language that supports formal verification, with a link to its GitHub…",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:a83fbab9fa0c909b"
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/651990352",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -109,8 +145,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 386,
-    "hn_comments": 91
+    "hn_points": 401,
+    "hn_comments": 94
    },
    "same_as": "u:b1e9faf76eccb3ee"
   },
@@ -424,7 +460,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 665,
+    "hn_points": 668,
     "hn_comments": 403
    },
    "same_as": null,
@@ -1069,7 +1105,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 200,
+    "hn_points": 202,
     "hn_comments": 64
    }
   },
@@ -4150,7 +4186,7 @@
    ],
    "same_as": null,
    "engagement": {
-    "hn_points": 24,
+    "hn_points": 27,
     "hn_comments": 3
    }
   },

@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:24351dfcf963d6b3",
+   "social",
+   "#formalverification on Mathstodon",
+   "However, #FormalVerification can’t help you if your specification itself is buggy 😬: “Three Bugs In Anthropic’s Verified Rattle Parser”…",
+   "https://mastodon.social/@rmathew/117811400888496929",
+   "2026-12-19T05:48:35Z",
+   "A post pointing to a blog article that reports three bugs in Anthropic's verified Rattle parser, showing that verification cannot catch a buggy specification.",
+   "@rmathew@mastodon.social",
+   "mathstodon-formalverification",
+   "u:0aac0c93d4c43cad"
+  ],
+  [
+   "u:ecc8dc44e1fab029",
+   "social",
+   "#formalverification on Mathstodon",
+   "A vibe-coded Rust-like & Lean-like systems programming language that supports #FormalVerification 🧐: “Rattle”, Anthropic…",
+   "https://mastodon.social/@rmathew/117811380604256568",
+   "2026-12-19T05:43:25Z",
+   "A post announcing Anthropic's Rattle, a vibe-coded Rust-like and Lean-like systems language that supports formal verification, with a link to its GitHub…",
+   "@rmathew@mastodon.social",
+   "mathstodon-formalverification",
+   "zulip:leanprover.zulipchat.com/651748668"
+  ],
+  [
    "zulip:leanprover.zulipchat.com/651990352",
    "lean",
    "Lean Zulip announcements",
