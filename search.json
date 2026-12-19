@@ -26,6 +26,18 @@
    ""
   ],
   [
+   "u:192ac3ab447eee82",
+   "social",
+   "#formalverification on Mathstodon",
+   "Anthropic’s Rattle language proves AI-written code correct to the last byte https://www.martincid.com/technology-sv/anthropic-rattle…",
+   "https://mastodon.social/@martincidmag/117813628460362857",
+   "2026-12-19T15:15:05Z",
+   "Report on Anthropic's Rattle programming language, described as proving AI-written code correct, with formal verification and Rust tags.",
+   "@martincidmag@mastodon.social",
+   "mathstodon-formalverification",
+   "zulip:leanprover.zulipchat.com/651748668"
+  ],
+  [
    "u:2ca6e33609793072",
    "social",
    "#agda on Mathstodon",

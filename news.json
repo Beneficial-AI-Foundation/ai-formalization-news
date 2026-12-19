@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T15:20:36Z",
+ "updated": "2026-12-19T16:20:26Z",
  "items": [
   {
    "id": "zulip:leanprover.zulipchat.com/652198936",
@@ -20,6 +20,26 @@
    "relevant": true,
    "same_as": null,
    "rank": 20820.636192
+  },
+  {
+   "id": "u:192ac3ab447eee82",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Anthropic’s Rattle language proves AI-written code correct to the last byte https://www.martincid.com/technology-sv/anthropic-rattle…",
+   "url": "https://mastodon.social/@martincidmag/117813628460362857",
+   "authors": [
+    "@martincidmag@mastodon.social"
+   ],
+   "published": "2026-12-19T15:15:05Z",
+   "fetched": "2026-12-19T16:20:26Z",
+   "source_text": "Anthropic&#8217;s Rattle language proves AI-written code correct to the last byte https://www.martincid.com/technology-sv/anthropic-rattle-programming-language-proves-ai-code-correct/ #FormalVerification #ProgrammingLanguages #Rust",
+   "summary": "Report on Anthropic's Rattle programming language, described as proving AI-written code correct, with formal verification and Rust tags.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:ecc8dc44e1fab029",
+   "group": "zulip:leanprover.zulipchat.com/651748668",
+   "rank": 20823.785744
   },
   {
    "id": "u:2ca6e33609793072",
@@ -194,8 +214,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 520,
-    "hn_comments": 136
+    "hn_points": 532,
+    "hn_comments": 139
    },
    "same_as": "u:b1e9faf76eccb3ee",
    "group": "u:0aac0c93d4c43cad",
@@ -1035,7 +1055,7 @@
    ],
    "engagement": {
     "hn_points": 207,
-    "hn_comments": 64
+    "hn_comments": 65
    },
    "rank": 20822.397453
   },
