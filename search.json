@@ -14,6 +14,42 @@
  ],
  "rows": [
   [
+   "u:e2f5287111964bed",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/BCHM",
+   "https://github.com/AxiomMath/BCHM",
+   "2026-12-19T00:35:06Z",
+   "GitHub repository formalizing Theorem 1.2 of Birkar, Cascini, Hacon and McKernan in Lean 4 on existence of log minimal models.",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "u:b86b9810230e4736",
+   "social",
+   "#formalverification on Mathstodon",
+   "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels https://arxiv.org/abs/2612.14168 Comments…",
+   "https://mastodon.social/@h4ckernews/117810140641664076",
+   "2026-12-19T00:28:05Z",
+   "arXiv paper presenting LePallas, a Lean-assisted formal verification approach for TPU Pallas kernels, with a Hacker News discussion link.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "u:b1e9faf76eccb3ee",
+   "social",
+   "#formalverification on Mathstodon",
+   "Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments…",
+   "https://mastodon.social/@h4ckernews/117809944565993643",
+   "2026-12-18T23:38:13Z",
+   "Post on Mastodon linking to a blog article reporting three bugs in Anthropic's verified Rattle parser, with a Hacker News discussion.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:8e12d9b03757ef84",
    "social",
    "#formalverification on Mathstodon",

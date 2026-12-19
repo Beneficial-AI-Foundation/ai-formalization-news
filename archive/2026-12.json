@@ -3,6 +3,60 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:e2f5287111964bed",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/BCHM",
+   "url": "https://github.com/AxiomMath/BCHM",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-19T00:35:06Z",
+   "fetched": "2026-12-19T00:35:06Z",
+   "source_text": "This repository formalizes Theorem 1.2 of Birkar, Cascini, Hacon, and McKernan in Lean 4. The theorem gives conditions under which a complex variety with a boundary divisor admits a log terminal or log canonical model. One consequence is that the canonical ring of a smooth projective complex variety is finitely generated in every dimension. *Existence of minimal models for varieties of log general type* (GitHub repository, created 14 Dec 2026).",
+   "summary": "GitHub repository formalizing Theorem 1.2 of Birkar, Cascini, Hacon and McKernan in Lean 4 on existence of log minimal models.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:b86b9810230e4736",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels https://arxiv.org/abs/2612.14168 Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117810140641664076",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-19T00:28:05Z",
+   "fetched": "2026-12-19T00:35:06Z",
+   "source_text": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels https://arxiv.org/abs/2612.14168 Comments: https://news.ycombinator.com/item?id=50958793 #HackerNews #LePallas #FormalVerification #Lean #TPU #Pallas",
+   "summary": "arXiv paper presenting LePallas, a Lean-assisted formal verification approach for TPU Pallas kernels, with a Hacker News discussion link.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:b1e9faf76eccb3ee",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117809944565993643",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-18T23:38:13Z",
+   "fetched": "2026-12-19T00:35:06Z",
+   "source_text": "Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments: https://news.ycombinator.com/item?id=50958822 #HackerNews #Anthropic #Rattle #parser #bugs #formalverification",
+   "summary": "Post on Mastodon linking to a blog article reporting three bugs in Anthropic's verified Rattle parser, with a Hacker News discussion.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:8e12d9b03757ef84",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -313,7 +367,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 663,
-    "hn_comments": 399
+    "hn_comments": 402
    },
    "same_as": null,
    "also_from": [
@@ -4026,9 +4080,14 @@
    "score": 4,
    "relevant": true,
    "also_from": [
-    "arxiv-rss"
+    "arxiv-rss",
+    "hackernews"
    ],
-   "same_as": null
+   "same_as": null,
+   "engagement": {
+    "hn_points": 12,
+    "hn_comments": 2
+   }
   },
   {
    "id": "arxiv:2612.14040",

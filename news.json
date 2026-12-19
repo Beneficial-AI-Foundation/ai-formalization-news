@@ -1,7 +1,64 @@
 {
  "version": 1,
- "updated": "2026-12-18T23:20:42Z",
+ "updated": "2026-12-19T00:35:06Z",
  "items": [
+  {
+   "id": "u:e2f5287111964bed",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/BCHM",
+   "url": "https://github.com/AxiomMath/BCHM",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-19T00:35:06Z",
+   "fetched": "2026-12-19T00:35:06Z",
+   "source_text": "This repository formalizes Theorem 1.2 of Birkar, Cascini, Hacon, and McKernan in Lean 4. The theorem gives conditions under which a complex variety with a boundary divisor admits a log terminal or log canonical model. One consequence is that the canonical ring of a smooth projective complex variety is finitely generated in every dimension. *Existence of minimal models for varieties of log general type* (GitHub repository, created 14 Dec 2026).",
+   "summary": "GitHub repository formalizing Theorem 1.2 of Birkar, Cascini, Hacon and McKernan in Lean 4 on existence of log minimal models.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.024375
+  },
+  {
+   "id": "u:b86b9810230e4736",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels https://arxiv.org/abs/2612.14168 Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117810140641664076",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-19T00:28:05Z",
+   "fetched": "2026-12-19T00:35:06Z",
+   "source_text": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels https://arxiv.org/abs/2612.14168 Comments: https://news.ycombinator.com/item?id=50958793 #HackerNews #LePallas #FormalVerification #Lean #TPU #Pallas",
+   "summary": "arXiv paper presenting LePallas, a Lean-assisted formal verification approach for TPU Pallas kernels, with a Hacker News discussion link.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.019502
+  },
+  {
+   "id": "u:b1e9faf76eccb3ee",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117809944565993643",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-18T23:38:13Z",
+   "fetched": "2026-12-19T00:35:06Z",
+   "source_text": "Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments: https://news.ycombinator.com/item?id=50958822 #HackerNews #Anthropic #Rattle #parser #bugs #formalverification",
+   "summary": "Post on Mastodon linking to a blog article reporting three bugs in Anthropic's verified Rattle parser, with a Hacker News discussion.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.07961
+  },
   {
    "id": "u:8e12d9b03757ef84",
    "type": "social",
@@ -312,7 +369,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 663,
-    "hn_comments": 399
+    "hn_comments": 402
    },
    "same_as": null,
    "also_from": [
@@ -3611,10 +3668,15 @@
    "score": 4,
    "relevant": true,
    "also_from": [
-    "arxiv-rss"
+    "arxiv-rss",
+    "hackernews"
    ],
    "same_as": null,
-   "rank": 20810.078391
+   "engagement": {
+    "hn_points": 12,
+    "hn_comments": 2
+   },
+   "rank": 20812.3923
   },
   {
    "id": "arxiv:2612.14040",
@@ -7736,26 +7798,6 @@
    "rank": 20801.37037
   },
   {
-   "id": "arxiv:2611.40661",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels",
-   "url": "https://arxiv.org/abs/2611.40661",
-   "authors": [
-    "Yan Liu",
-    "Alex Potanin"
-   ],
-   "published": "2026-11-30T08:23:56Z",
-   "fetched": "2026-12-01T06:41:27Z",
-   "source_text": "Embedded systems are built from components that compute on private state and communicate over bounded buffers in shared memory; since a component must keep running rather than wait on a slower one, a sender drops a message when the buffer is full, and a receiver blocks when it is empty. Process calculi, the established basis for reasoning about communicating systems, model these channels as bounded queues that block a sender when full. The code itself, written in a low-level language such as C, intertwines computation and communication so tightly that the protocol is hard to recover for…",
-   "summary": "CoreFi, a core calculus for embedded systems with bounded shared-memory channels, aimed at reasoning about communicating components.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.444691
-  },
-  {
    "id": "u:5141771c6d92367d",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -7778,46 +7820,6 @@
    ],
    "group": "u:5141771c6d92367d",
    "rank": 20794.336493
-  },
-  {
-   "id": "arxiv:2611.40606",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification",
-   "url": "https://arxiv.org/abs/2611.40606",
-   "authors": [
-    "Rui Ueyama",
-    "Takahiro Shinagawa"
-   ],
-   "published": "2026-11-30T07:32:18Z",
-   "fetched": "2026-12-01T06:41:27Z",
-   "source_text": "Executable formal specifications support reliable emulation, binary analysis, and formal verification of machine code. However, existing x86-64 specifications remain incomplete, and direct translations of instruction pseudocode introduce data-dependent branches that increase path exploration during symbolic execution. We present sail-x86, to our knowledge the most comprehensive executable formal specification of x86-64, written in Sail. It covers 96% (4,043 of 4,218) of the instructions in Intel's architecture manual and key system features including paging, exception handling, and…",
-   "summary": "sail-x86, an executable formal Sail specification of x86-64 for full-system execution and machine-code verification.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.314097
-  },
-  {
-   "id": "arxiv:2611.40581",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Normal Forms and Complete Relations for Circuits in Agda",
-   "url": "https://arxiv.org/abs/2611.40581",
-   "authors": [
-    "Xiaoning Bian",
-    "Yuan Feng"
-   ],
-   "published": "2026-11-30T07:03:26Z",
-   "fetched": "2026-12-01T06:41:27Z",
-   "source_text": "A set of equations between circuits is complete if it derives every true equation. Normal-form proofs of completeness must show how to reduce a normal form after adjoining one more gate. Recent proofs have appendices hundreds of pages long, produced and checked by hand. We present an Agda library that mechanizes monoid and group presentations by generators and relations, normal forms, and completeness of finite relation sets for wire-indexed circuits. The library represents presented monoids as inductively generated congruences on free monoids of words and normal forms as standard-library…",
-   "summary": "Agda library mechanizing monoid and group presentations, normal forms, and completeness proofs for circuits.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.294051
   }
  ]
 }

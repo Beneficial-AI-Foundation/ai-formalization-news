@@ -3,12 +3,48 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-18T23:20:42Z</updated>
+ <updated>2026-12-19T00:35:06Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/BCHM</id>
+  <title>AxiomMath/BCHM</title>
+  <link href="https://github.com/AxiomMath/BCHM" rel="alternate" />
+  <published>2026-12-19T00:35:06Z</published>
+  <updated>2026-12-19T00:35:06Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">GitHub repository formalizing Theorem 1.2 of Birkar, Cascini, Hacon and McKernan in Lean 4 on existence of log minimal models. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117810140641664076</id>
+  <title>LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels https://arxiv.org/abs/2612.14168 Comments…</title>
+  <link href="https://mastodon.social/@h4ckernews/117810140641664076" rel="alternate" />
+  <published>2026-12-19T00:28:05Z</published>
+  <updated>2026-12-19T00:28:05Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">arXiv paper presenting LePallas, a Lean-assisted formal verification approach for TPU Pallas kernels, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117809944565993643</id>
+  <title>Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments…</title>
+  <link href="https://mastodon.social/@h4ckernews/117809944565993643" rel="alternate" />
+  <published>2026-12-18T23:38:13Z</published>
+  <updated>2026-12-18T23:38:13Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Post on Mastodon linking to a blog article reporting three bugs in Anthropic's verified Rattle parser, with a Hacker News discussion. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668</id>
   <title>Anthropic's Rattle</title>
@@ -671,53 +707,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">OpenAI reports using GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability and its exploitability. (OpenAI news)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117791601943572837</id>
-  <title>Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques). ~ Joaquim Puig…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117791601943572837" rel="alternate" />
-  <published>2026-12-15T17:53:27Z</published>
-  <updated>2026-12-15T17:53:27Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Catalan-language blog post listing reference resources for learning Lean 4 for mathematics. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117791537442400852</id>
-  <title>Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4. ~ Josh Bald…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117791537442400852" rel="alternate" />
-  <published>2026-12-15T17:37:03Z</published>
-  <updated>2026-12-15T17:37:03Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Preprint on classical plane geometry theorems (Desargues, Monge, Simson, Napoleon, Lami) proved with coordinate certificates formalized in Lean 4. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.24774</id>
-  <title>ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4</title>
-  <link href="https://arxiv.org/abs/2612.24774" rel="alternate" />
-  <published>2026-12-15T16:12:14Z</published>
-  <updated>2026-12-15T16:12:14Z</updated>
-  <author>
-   <name>Junyi Gong</name>
-  </author>
-  <author>
-   <name>Zijie Qiu</name>
-  </author>
-  <author>
-   <name>Shuquan Ye</name>
-  </author>
-  <author>
-   <name>Ben Fei</name>
-  </author>
-  <author>
-   <name>Zhihui Wang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">ChemLean platform where AI agents formalise chemical theories in Lean 4 and build machine-checked relations between accepted formalisations. (arXiv physics.chem-ph)</summary>
  </entry>
 </feed>
