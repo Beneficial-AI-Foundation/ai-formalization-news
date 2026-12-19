@@ -96,8 +96,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 263,
-    "hn_comments": 65
+    "hn_points": 310,
+    "hn_comments": 75
    },
    "same_as": "u:b1e9faf76eccb3ee",
    "group": "u:0aac0c93d4c43cad",
@@ -412,7 +412,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 663,
+    "hn_points": 664,
     "hn_comments": 402
    },
    "same_as": null,
@@ -3717,10 +3717,10 @@
    ],
    "same_as": null,
    "engagement": {
-    "hn_points": 17,
-    "hn_comments": 2
+    "hn_points": 20,
+    "hn_comments": 3
    },
-   "rank": 20812.417365
+   "rank": 20812.432375
   },
   {
    "id": "arxiv:2612.14040",
