@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:2ca6e33609793072",
+   "social",
+   "#agda on Mathstodon",
+   "Interesting drop by Anthropic of Rattle, a Rust-like, dependently-typed language supporting end-to-end verification of high performance…",
+   "https://mastodon.acm.org/@avandeursen/117812398786923787",
+   "2026-12-19T10:02:22Z",
+   "A post on Mastodon highlights Anthropic's release of Rattle, a Rust-like dependently typed language for end-to-end verification of high performance…",
+   "@avandeursen@mastodon.acm.org",
+   "mathstodon-agda",
+   "zulip:leanprover.zulipchat.com/651748668"
+  ],
+  [
    "u:24351dfcf963d6b3",
    "social",
    "#formalverification on Mathstodon",

@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-19T06:25:35Z",
+ "updated": "2026-12-19T10:20:44Z",
  "items": [
+  {
+   "id": "u:2ca6e33609793072",
+   "type": "social",
+   "source": "#agda on Mathstodon",
+   "source_id": "mathstodon-agda",
+   "title": "Interesting drop by Anthropic of Rattle, a Rust-like, dependently-typed language supporting end-to-end verification of high performance…",
+   "url": "https://mastodon.acm.org/@avandeursen/117812398786923787",
+   "authors": [
+    "@avandeursen@mastodon.acm.org"
+   ],
+   "published": "2026-12-19T10:02:22Z",
+   "fetched": "2026-12-19T10:20:44Z",
+   "source_text": "Interesting drop by Anthropic of Rattle, a Rust-like, dependently-typed language supporting end-to-end verification of high performance applications. https://github.com/anthropics/rattle Framed positively, this further normalizes and scales formal verification, which ultimately is good for e.g…",
+   "summary": "A post on Mastodon highlights Anthropic's release of Rattle, a Rust-like dependently typed language for end-to-end verification of high performance…",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:ecc8dc44e1fab029",
+   "group": "zulip:leanprover.zulipchat.com/651748668",
+   "rank": 20823.785744
+  },
   {
    "id": "u:24351dfcf963d6b3",
    "type": "social",
@@ -155,8 +175,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 460,
-    "hn_comments": 112
+    "hn_points": 477,
+    "hn_comments": 113
    },
    "same_as": "u:b1e9faf76eccb3ee",
    "group": "u:0aac0c93d4c43cad",
@@ -472,7 +492,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 670,
-    "hn_comments": 403
+    "hn_comments": 404
    },
    "same_as": null,
    "also_from": [
@@ -995,7 +1015,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 203,
+    "hn_points": 204,
     "hn_comments": 64
    },
    "rank": 20822.397453

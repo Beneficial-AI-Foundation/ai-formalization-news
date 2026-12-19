@@ -3,12 +3,31 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-19T06:25:35Z</updated>
+ <updated>2026-12-19T10:20:44Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668</id>
+  <title>Anthropic's Rattle</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668" rel="alternate" />
+  <published>2026-12-18T16:35:03Z</published>
+  <updated>2026-12-19T10:20:44Z</updated>
+  <author>
+   <name>Bryan Gin-ge Chen</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes. (Lean Zulip discussions, and 4 related items)</summary>
+  <content type="text">Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes. (Lean Zulip discussions)
+
+Related items:
+- Interesting drop by Anthropic of Rattle, a Rust-like, dependently-typed language supporting end-to-end verification of high performance… (#agda on Mathstodon): https://mastodon.acm.org/@avandeursen/117812398786923787
+- A vibe-coded Rust-like &amp; Lean-like systems programming language that supports #FormalVerification 🧐: “Rattle”, Anthropic… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117811380604256568
+- A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code… (#formalverification on Mathstodon): https://fosstodon.org/@atraplet/117809369220430751
+- Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve</content>
+ </entry>
  <entry>
   <id>https://modulovalue.com/blog/bugs-in-a-verified-parser</id>
   <title>Three bugs in Anthropic's verified Rattle parser</title>
@@ -25,24 +44,6 @@
 Related items:
 - However, #FormalVerification can’t help you if your specification itself is buggy 😬: “Three Bugs In Anthropic’s Verified Rattle Parser”… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117811400888496929
 - Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117809944565993643</content>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668</id>
-  <title>Anthropic's Rattle</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668" rel="alternate" />
-  <published>2026-12-18T16:35:03Z</published>
-  <updated>2026-12-19T06:25:35Z</updated>
-  <author>
-   <name>Bryan Gin-ge Chen</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes. (Lean Zulip discussions, and 3 related items)</summary>
-  <content type="text">Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes. (Lean Zulip discussions)
-
-Related items:
-- A vibe-coded Rust-like &amp; Lean-like systems programming language that supports #FormalVerification 🧐: “Rattle”, Anthropic… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117811380604256568
-- A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code… (#formalverification on Mathstodon): https://fosstodon.org/@atraplet/117809369220430751
-- Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve</content>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SAT.20.E2.88.88.20DTIME.28n.29.20on.20Prove2Me/near/651990352</id>
