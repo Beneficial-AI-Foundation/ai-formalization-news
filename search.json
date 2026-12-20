@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/653311840",
+   "lean",
+   "Lean Zulip announcements",
+   "Lean 4 formalization of P vs NP under the Clay rules",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.204.20formalization.20of.20P.20vs.20NP.20under.20the.20Clay.20rules/near/653311840",
+   "2026-12-20T17:37:58Z",
+   "A Lean 4 formalization of P vs NP under Clay rules 1.1–1.3, with a main theorem on derivability under a consistency premise, and a request for review of the…",
+   "Eaden Xu",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:c5a6be353f428081",
    "news",
    "Hacker News",
