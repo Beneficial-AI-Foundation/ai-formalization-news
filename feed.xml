@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-19T16:20:26Z</updated>
+ <updated>2026-12-20T02:22:13Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771</id>
+  <title>Add December 19 mathematics manuscripts and Lean formalizations</title>
+  <link href="https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771" rel="alternate" />
+  <published>2026-12-20T01:14:40Z</published>
+  <updated>2026-12-20T01:14:40Z</updated>
+  <author>
+   <name>dr-openai</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Adds December 19 mathematics manuscripts and their Lean formalizations to the OpenAI math GitHub repository. (OpenAI math (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/652198936</id>
   <title>Lonely runner conjecture up to 18 runners (k &lt;= 17)</title>
@@ -81,6 +93,18 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Release candidate announcement for Lean 4 v4.38.0-rc2, with no further details in the item text. (Lean 4 releases)</summary>
+ </entry>
+ <entry>
+  <id>https://vitalik.eth.link/general/2026/05/18/fv.html</id>
+  <title>A shallow dive into formal verification – Vitalik Buterin</title>
+  <link href="https://vitalik.eth.link/general/2026/05/18/fv.html" rel="alternate" />
+  <published>2026-12-19T00:45:48Z</published>
+  <updated>2026-12-19T00:45:48Z</updated>
+  <author>
+   <name>gurjeet</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Vitalik Buterin's shallow introduction to formal verification, shared on Hacker News with few points and no comments. (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://github.com/AxiomMath/BCHM</id>
@@ -682,29 +706,5 @@ Related items:
 
 Related items:
 - Lean 4.37.0 is out, bringing 376 changes. Some highlights: • vcgen +jp checks code after an if or match once rather than once per branch •… (#leanprover on Mathstodon): https://functional.cafe/@leanprover/117793103316147441</content>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/.40.5Basm_extern.5D/near/650555799</id>
-  <title>@[asm_extern]</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/.40.5Basm_extern.5D/near/650555799" rel="alternate" />
-  <published>2026-12-16T00:00:16Z</published>
-  <updated>2026-12-16T00:00:16Z</updated>
-  <author>
-   <name>Kim Morrison</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Announces an experimental Lean attribute @[asm_extern] that links Lean functions to assembly code backed by proofs in the Kraken semantic model. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.25641</id>
-  <title>FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory</title>
-  <link href="https://arxiv.org/abs/2612.25641" rel="alternate" />
-  <published>2026-12-15T23:51:27Z</published>
-  <updated>2026-12-15T23:51:27Z</updated>
-  <author>
-   <name>Wissam Kontar</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">FormalTraffic is a Lean 4 library formalizing the fundamentals of traffic flow theory so that its results can be machine-checked. (arXiv cs.AI)</summary>
  </entry>
 </feed>

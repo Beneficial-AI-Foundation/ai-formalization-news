@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-19T16:20:26Z",
+ "updated": "2026-12-20T02:22:13Z",
  "items": [
+  {
+   "id": "u:33666f4e471ab6f1",
+   "type": "lean",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add December 19 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-20T01:14:40Z",
+   "fetched": "2026-12-20T02:22:13Z",
+   "source_text": "Add December 19 mathematics manuscripts and Lean formalizations",
+   "summary": "Adds December 19 mathematics manuscripts and their Lean formalizations to the OpenAI math GitHub repository.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20818.146589
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/652198936",
    "type": "lean",
@@ -140,6 +159,29 @@
    "rank": 20813.087708
   },
   {
+   "id": "u:87c77a945482cb28",
+   "type": "blog",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "A shallow dive into formal verification – Vitalik Buterin",
+   "url": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+   "authors": [
+    "gurjeet"
+   ],
+   "published": "2026-12-19T00:45:48Z",
+   "fetched": "2026-12-20T02:22:13Z",
+   "source_text": "Link: https://vitalik.eth.link/general/2026/05/18/fv.html. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50959836",
+   "summary": "Vitalik Buterin's shallow introduction to formal verification, shared on Hacker News with few points and no comments.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null,
+   "rank": 20813.094727
+  },
+  {
    "id": "u:e2f5287111964bed",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -214,7 +256,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 561,
+    "hn_points": 564,
     "hn_comments": 148
    },
    "same_as": "u:b1e9faf76eccb3ee",
@@ -3842,10 +3884,10 @@
    ],
    "same_as": null,
    "engagement": {
-    "hn_points": 28,
+    "hn_points": 29,
     "hn_comments": 3
    },
-   "rank": 20812.472291
+   "rank": 20812.47727
   },
   {
    "id": "arxiv:2612.14040",
@@ -7852,46 +7894,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20798.547863
-  },
-  {
-   "id": "arxiv:2611.40888",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "From Sequential to Dataflow: Formally-verified Compilation for Concurrent and Distributed Architectures",
-   "url": "https://arxiv.org/abs/2611.40888",
-   "authors": [
-    "Sebastian Ertel",
-    "Mohamed Elsheikh",
-    "Carmine Abate"
-   ],
-   "published": "2026-11-30T10:38:01Z",
-   "fetched": "2026-12-01T06:41:27Z",
-   "source_text": "On serverless cloud platforms, an application consists of many functions that communicate through the network, which makes it hard to debug, monitor and verify. A growing line of work therefore lets developers write a sequential, imperative program and compiles it into a distributed application. The correctness of these compilers, however, rests on informal arguments, and a mechanized guarantee is hard to obtain: the compiled program runs concurrently but must keep the order of the updates to each state, it must not deadlock, and it may be run by many different executors. We implement a…",
-   "summary": "Formally verified compilation from sequential imperative programs to concurrent, distributed dataflow applications on serverless platforms.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.443067
-  },
-  {
-   "id": "u:828043bf40df6b00",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "\"Deterministic\" informalizer",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/.22Deterministic.22.20informalizer/near/644695316",
-   "authors": [
-    "Stefan Zetzsche"
-   ],
-   "published": "2026-11-30T10:28:16Z",
-   "fetched": "2026-11-30T11:22:21Z",
-   "source_text": "The last few days I've been experimenting with building a \"deterministic\" informalizer for Lean proofs, i.e. one that uses no LLM at translation time. Here's its output on recent Lean proofs of the Riemann Hypothesis, VP ≠ VNP and the matrix multiplication exponent being 9/4. Still a bit rough around the edges, but it gives you an idea of where this could go: https://informalized.stefanzetzsche.com/",
-   "summary": "Experiment building a deterministic, LLM-free informalizer for Lean proofs, with example output on Riemann Hypothesis and VP vs VNP proofs.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.436296
   }
  ]
 }

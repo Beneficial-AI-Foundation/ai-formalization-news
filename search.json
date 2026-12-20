@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:33666f4e471ab6f1",
+   "lean",
+   "OpenAI math (GitHub)",
+   "Add December 19 mathematics manuscripts and Lean formalizations",
+   "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
+   "2026-12-20T01:14:40Z",
+   "Adds December 19 mathematics manuscripts and their Lean formalizations to the OpenAI math GitHub repository.",
+   "dr-openai",
+   "openai-math",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/652198936",
    "lean",
    "Lean Zulip announcements",
@@ -95,6 +107,18 @@
    "Release candidate announcement for Lean 4 v4.38.0-rc2, with no further details in the item text.",
    "github-actions[bot]",
    "lean4-releases",
+   ""
+  ],
+  [
+   "u:87c77a945482cb28",
+   "blog",
+   "Hacker News",
+   "A shallow dive into formal verification – Vitalik Buterin",
+   "https://vitalik.eth.link/general/2026/05/18/fv.html",
+   "2026-12-19T00:45:48Z",
+   "Vitalik Buterin's shallow introduction to formal verification, shared on Hacker News with few points and no comments.",
+   "gurjeet",
+   "hackernews",
    ""
   ],
   [

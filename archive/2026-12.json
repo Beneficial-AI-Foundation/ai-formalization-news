@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:33666f4e471ab6f1",
+   "type": "lean",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add December 19 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-20T01:14:40Z",
+   "fetched": "2026-12-20T02:22:13Z",
+   "source_text": "Add December 19 mathematics manuscripts and Lean formalizations",
+   "summary": "Adds December 19 mathematics manuscripts and their Lean formalizations to the OpenAI math GitHub repository.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/652198936",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -129,6 +147,28 @@
    "same_as": null
   },
   {
+   "id": "u:87c77a945482cb28",
+   "type": "blog",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "A shallow dive into formal verification – Vitalik Buterin",
+   "url": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+   "authors": [
+    "gurjeet"
+   ],
+   "published": "2026-12-19T00:45:48Z",
+   "fetched": "2026-12-20T02:22:13Z",
+   "source_text": "Link: https://vitalik.eth.link/general/2026/05/18/fv.html. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50959836",
+   "summary": "Vitalik Buterin's shallow introduction to formal verification, shared on Hacker News with few points and no comments.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null
+  },
+  {
    "id": "u:e2f5287111964bed",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -199,7 +239,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 561,
+    "hn_points": 564,
     "hn_comments": 148
    },
    "same_as": "u:b1e9faf76eccb3ee"
@@ -4240,7 +4280,7 @@
    ],
    "same_as": null,
    "engagement": {
-    "hn_points": 28,
+    "hn_points": 29,
     "hn_comments": 3
    }
   },
