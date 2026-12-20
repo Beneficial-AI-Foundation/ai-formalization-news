@@ -3,12 +3,52 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-20T07:20:36Z</updated>
+ <updated>2026-12-20T13:22:36Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117818741038707966</id>
+  <title>Formalising computability and complexity theory in interactive theorem provers: models, methods, and emerging directions. ~ Setareh Harfi…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117818741038707966" rel="alternate" />
+  <published>2026-12-20T12:55:17Z</published>
+  <updated>2026-12-20T12:55:17Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Survey of formalising computability and complexity theory in interactive theorem provers such as Rocq, Isabelle and Lean, covering models, methods and… (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.26449</id>
+  <title>A Lean Proof of the Brocard-Ramanujan Conjecture</title>
+  <link href="https://arxiv.org/abs/2612.26449" rel="alternate" />
+  <published>2026-12-16T12:12:19Z</published>
+  <updated>2026-12-20T13:22:36Z</updated>
+  <author>
+   <name>Florent Tariolle</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents a machine-checked Lean 4 proof resolving the Brocard-Ramanujan problem (Erdős problem #398) for n!+1 being a square. (arXiv math.NT, and 1 related item)</summary>
+  <content type="text">Presents a machine-checked Lean 4 proof resolving the Brocard-Ramanujan problem (Erdős problem #398) for n!+1 being a square. (arXiv math.NT)
+
+Related items:
+- A Lean proof of the Brocard-Ramanujan conjecture. ~ Florent Tariolle. https://arxiv.org/abs/2612.26449v1 #LeanProver #LeanLang #ITP #Math (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117818696906829327</content>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117818671980345800</id>
+  <title>Formalising Aristotle’s modal syllogistic in Isabelle/HOL. ~ Karol Wapniarski. https://platform.openjournals.nl/PAC/article/download/28678/…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117818671980345800" rel="alternate" />
+  <published>2026-12-20T12:37:43Z</published>
+  <updated>2026-12-20T12:37:43Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Describes a formalisation of Aristotle's modal syllogistic logic in Isabelle/HOL. (#itp on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771</id>
   <title>Add December 19 mathematics manuscripts and Lean formalizations</title>
@@ -569,18 +609,6 @@ Related items:
   <summary type="text">Formalizes asymptotic big-O complexity in Rocq and develops tactics to machine-check time complexity of a bisimulation algorithm. (arXiv cs.LO)</summary>
  </entry>
  <entry>
-  <id>https://arxiv.org/abs/2612.26449</id>
-  <title>A Lean Proof of the Brocard-Ramanujan Conjecture</title>
-  <link href="https://arxiv.org/abs/2612.26449" rel="alternate" />
-  <published>2026-12-16T12:12:19Z</published>
-  <updated>2026-12-16T12:12:19Z</updated>
-  <author>
-   <name>Florent Tariolle</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a machine-checked Lean 4 proof resolving the Brocard-Ramanujan problem (Erdős problem #398) for n!+1 being a square. (arXiv math.NT)</summary>
- </entry>
- <entry>
   <id>https://arxiv.org/abs/2612.26424</id>
   <title>Formally Verifying Signal's Security at the Machine-Code Level</title>
   <link href="https://arxiv.org/abs/2612.26424" rel="alternate" />
@@ -678,29 +706,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Presents local solvers for static analysis verified in Rocq, extractable to OCaml, with proofs of total correctness. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://mastodon.social/@pj_is_your_boi/117793300292211122</id>
-  <title>A 2001 conjecture on independent sets, now proved for every regular graph and checked by computer 🧵 Kahn's conjecture: among d-regular…</title>
-  <link href="https://mastodon.social/@pj_is_your_boi/117793300292211122" rel="alternate" />
-  <published>2026-12-16T01:05:22Z</published>
-  <updated>2026-12-16T01:05:22Z</updated>
-  <author>
-   <name>@pj_is_your_boi@mastodon.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Mastodon thread from the Lean community on a proof of Kahn's independent-sets conjecture for all regular graphs, checked by computer. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/DistriLake.3A.20a.20distributed.20compilation.20framework/near/650560968</id>
-  <title>DistriLake: a distributed compilation framework</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/DistriLake.3A.20a.20distributed.20compilation.20framework/near/650560968" rel="alternate" />
-  <published>2026-12-16T00:32:38Z</published>
-  <updated>2026-12-16T00:32:38Z</updated>
-  <author>
-   <name>Guchan Li</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean Zulip thread introduces DistriLake, a P2P distributed compilation framework for scaling Lean project builds such as Fermat's Last Theorem across… (Lean Zulip discussions)</summary>
  </entry>
 </feed>

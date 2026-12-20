@@ -14,6 +14,42 @@
  ],
  "rows": [
   [
+   "u:2c7e633429cbf2fd",
+   "social",
+   "#leanprover on Mathstodon",
+   "Formalising computability and complexity theory in interactive theorem provers: models, methods, and emerging directions. ~ Setareh Harfi…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117818741038707966",
+   "2026-12-20T12:55:17Z",
+   "Survey of formalising computability and complexity theory in interactive theorem provers such as Rocq, Isabelle and Lean, covering models, methods and…",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:57799b01cbf701cb",
+   "social",
+   "#leanprover on Mathstodon",
+   "A Lean proof of the Brocard-Ramanujan conjecture. ~ Florent Tariolle. https://arxiv.org/abs/2612.26449v1 #LeanProver #LeanLang #ITP #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117818696906829327",
+   "2026-12-20T12:44:03Z",
+   "Presents a Lean proof of the Brocard-Ramanujan conjecture, a machine-checked proof of a number theory problem.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "arxiv:2612.26449"
+  ],
+  [
+   "u:429c49bbb6fbc050",
+   "social",
+   "#itp on Mathstodon",
+   "Formalising Aristotle’s modal syllogistic in Isabelle/HOL. ~ Karol Wapniarski. https://platform.openjournals.nl/PAC/article/download/28678/…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117818671980345800",
+   "2026-12-20T12:37:43Z",
+   "Describes a formalisation of Aristotle's modal syllogistic logic in Isabelle/HOL.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
    "u:33666f4e471ab6f1",
    "lean",
    "OpenAI math (GitHub)",
@@ -647,7 +683,7 @@
    "Presents a machine-checked Lean 4 proof resolving the Brocard-Ramanujan problem (Erdős problem #398) for n!+1 being a square.",
    "Florent Tariolle",
    "arxiv-api",
-   ""
+   "arxiv:2612.26449"
   ],
   [
    "arxiv:2612.26424",
