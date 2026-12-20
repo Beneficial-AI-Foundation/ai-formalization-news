@@ -3,6 +3,28 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:c5a6be353f428081",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Eggshell: Agent memory as a cache invalidation problem (Lean 4, no LLM calls)",
+   "url": "https://github.com/momonpya/eggshell",
+   "authors": [
+    "momonpya"
+   ],
+   "published": "2026-12-20T13:08:24Z",
+   "fetched": "2026-12-20T14:22:36Z",
+   "source_text": "Link: https://github.com/momonpya/eggshell. Discussed on Hacker News: 5 points, 2 comments. https://news.ycombinator.com/item?id=50976506",
+   "summary": "Eggshell, a Lean 4 project that frames agent memory as cache invalidation with no LLM calls, shared on Hacker News with few comments.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 2
+   },
+   "same_as": null
+  },
+  {
    "id": "u:2c7e633429cbf2fd",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -112,8 +134,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 297,
-    "hn_comments": 237
+    "hn_points": 308,
+    "hn_comments": 243
    },
    "same_as": null
   },
@@ -336,7 +358,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 572,
+    "hn_points": 573,
     "hn_comments": 152
    },
    "same_as": "u:b1e9faf76eccb3ee"

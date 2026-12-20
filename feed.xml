@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-20T13:22:36Z</updated>
+ <updated>2026-12-20T14:22:36Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/momonpya/eggshell</id>
+  <title>Eggshell: Agent memory as a cache invalidation problem (Lean 4, no LLM calls)</title>
+  <link href="https://github.com/momonpya/eggshell" rel="alternate" />
+  <published>2026-12-20T13:08:24Z</published>
+  <updated>2026-12-20T13:08:24Z</updated>
+  <author>
+   <name>momonpya</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Eggshell, a Lean 4 project that frames agent memory as cache invalidation with no LLM calls, shared on Hacker News with few comments. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117818741038707966</id>
   <title>Formalising computability and complexity theory in interactive theorem provers: models, methods, and emerging directions. ~ Setareh Harfi…</title>
@@ -691,20 +703,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">AFTD is an autonomous agent that auto-formalizes open problems from theoretical CS and economics papers in Lean 4 and publishes the proofs Lean accepts. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.23025</id>
-  <title>Totally Correct Local Solvers for (Side-Effecting) Constraint Systems</title>
-  <link href="https://arxiv.org/abs/2612.23025" rel="alternate" />
-  <published>2026-12-16T05:00:00Z</published>
-  <updated>2026-12-16T05:00:00Z</updated>
-  <author>
-   <name>Kalmer Apinis</name>
-  </author>
-  <author>
-   <name>Simmo Saan</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents local solvers for static analysis verified in Rocq, extractable to OCaml, with proofs of total correctness. (arXiv cs.PL)</summary>
  </entry>
 </feed>
