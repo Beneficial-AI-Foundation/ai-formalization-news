@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:730f44fb291379ff",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "They say that the best time to start a mind uploading company is ten years ago, but the second best time is now. To that end, I'd like…",
+   "url": "https://mathstodon.xyz/@caten/117817075881871809",
+   "authors": [
+    "@caten@mathstodon.xyz"
+   ],
+   "published": "2026-12-20T05:51:48Z",
+   "fetched": "2026-12-20T06:26:26Z",
+   "source_text": "They say that the best time to start a mind uploading company is ten years ago, but the second best time is now. To that end, I'd like announce my start-up: NooLyfe™. Ever since the Singularity™ took place I've been working in secret to make sure that all of the most celebrated and important…",
+   "summary": "A satirical post announcing a mind uploading start-up called NooLyfe after a fictional Singularity event.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:33666f4e471ab6f1",
    "type": "lean",
    "source": "OpenAI math (GitHub)",
@@ -239,7 +257,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 567,
+    "hn_points": 569,
     "hn_comments": 148
    },
    "same_as": "u:b1e9faf76eccb3ee"
