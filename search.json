@@ -62,6 +62,18 @@
    ""
   ],
   [
+   "zulip:leanprover.zulipchat.com/653018957",
+   "lean",
+   "Lean Zulip discussions",
+   "Birch and Swinnerton-Dyer conjecture",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Birch.20and.20Swinnerton-Dyer.20conjecture/near/653018957",
+   "2026-12-20T01:32:25Z",
+   "Lean Zulip discussion of the Birch and Swinnerton-Dyer conjecture, linking to a new update in the OpenAI math repository.",
+   "Chris Henson",
+   "lean-zulip-discussions",
+   "u:53b2031ed3417b77"
+  ],
+  [
    "u:33666f4e471ab6f1",
    "lean",
    "OpenAI math (GitHub)",
@@ -83,7 +95,7 @@
    "Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text…",
    "aghuang",
    "hackernews-top",
-   ""
+   "u:53b2031ed3417b77"
   ],
   [
    "zulip:leanprover.zulipchat.com/652198936",

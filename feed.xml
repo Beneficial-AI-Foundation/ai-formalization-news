@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-20T14:22:36Z</updated>
+ <updated>2026-12-20T15:21:52Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -62,6 +62,22 @@ Related items:
   <summary type="text">Describes a formalisation of Aristotle's modal syllogistic logic in Isabelle/HOL. (#itp on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</id>
+  <title>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</title>
+  <link href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" rel="alternate" />
+  <published>2026-12-20T00:59:15Z</published>
+  <updated>2026-12-20T15:21:52Z</updated>
+  <author>
+   <name>aghuang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text… (Hacker News (200+ points), and 1 related item)</summary>
+  <content type="text">Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text… (Hacker News (200+ points))
+
+Related items:
+- Birch and Swinnerton-Dyer conjecture (Lean Zulip discussions): https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Birch.20and.20Swinnerton-Dyer.20conjecture/near/653018957</content>
+ </entry>
+ <entry>
   <id>https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771</id>
   <title>Add December 19 mathematics manuscripts and Lean formalizations</title>
   <link href="https://github.com/openai/math/commit/da599f2cecbc41da346df8a6f7af76ef37f27771" rel="alternate" />
@@ -72,18 +88,6 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Adds December 19 mathematics manuscripts and their Lean formalizations to the OpenAI math GitHub repository. (OpenAI math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</id>
-  <title>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</title>
-  <link href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" rel="alternate" />
-  <published>2026-12-20T00:59:15Z</published>
-  <updated>2026-12-20T00:59:15Z</updated>
-  <author>
-   <name>aghuang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text… (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/652198936</id>

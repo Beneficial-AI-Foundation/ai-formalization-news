@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T14:22:36Z",
+ "updated": "2026-12-20T15:21:52Z",
  "items": [
   {
    "id": "u:c5a6be353f428081",
@@ -87,6 +87,26 @@
    "rank": 20818.62093
   },
   {
+   "id": "zulip:leanprover.zulipchat.com/653018957",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "Birch and Swinnerton-Dyer conjecture",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Birch.20and.20Swinnerton-Dyer.20conjecture/near/653018957",
+   "authors": [
+    "Chris Henson"
+   ],
+   "published": "2026-12-20T01:32:25Z",
+   "fetched": "2026-12-20T15:21:52Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 24 messages from 9 people. A [new update](https://github.com/openai/math/blob/main/lean/docs/386.md) in the OpenAI math repo.",
+   "summary": "Lean Zulip discussion of the Birch and Swinnerton-Dyer conjecture, linking to a new update in the OpenAI math repository.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:53b2031ed3417b77",
+   "group": "u:53b2031ed3417b77",
+   "rank": 20819.69263
+  },
+  {
    "id": "u:33666f4e471ab6f1",
    "type": "lean",
    "source": "OpenAI math (GitHub)",
@@ -122,11 +142,12 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 308,
-    "hn_comments": 243
+    "hn_points": 323,
+    "hn_comments": 253
    },
    "same_as": null,
-   "rank": 20816.294642
+   "group": "u:53b2031ed3417b77",
+   "rank": 20819.69263
   },
   {
    "id": "zulip:leanprover.zulipchat.com/652198936",
@@ -363,8 +384,8 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 573,
-    "hn_comments": 152
+    "hn_points": 575,
+    "hn_comments": 153
    },
    "same_as": "u:b1e9faf76eccb3ee",
    "group": "u:0aac0c93d4c43cad",
