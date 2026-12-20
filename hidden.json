@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-20T06:26:26Z",
+ "updated": "2026-12-20T21:20:48Z",
  "items": [
+  {
+   "id": "u:d3676469b102603b",
+   "type": "news",
+   "source": "Rocq Discourse",
+   "source_id": "rocq-discourse",
+   "title": "PhD Position in Mathematics at the University of Siegen",
+   "url": "https://discourse.rocq-prover.org/t/phd-position-in-mathematics-at-the-university-of-siegen/3323",
+   "authors": [
+    "benediktahrens"
+   ],
+   "published": "2026-12-20T16:47:20Z",
+   "fetched": "2026-12-20T21:20:48Z",
+   "source_text": "In the Mathematics Department of the University of Siegen (Faculty IV - School of Science and Technology), we are looking for a PhD candidate as of the next possible date at the following conditions: 75% = 29,87 hours per week Pay grade E 13 TV-L 3 years Your tasks: Your research activities will be in the field of algorithmic category theory at the intersection of proof assistants and computer algebra systems. In our research group (led by Prof. Mohamed Barakat), this research area is funded by the German Research Foundation (DFG) as part of the project “Verified Algorithmic Category Theory”…",
+   "summary": "PhD position at the University of Siegen on algorithmic category theory at the intersection of proof assistants and computer algebra, in the project Verified…",
+   "score": 3,
+   "relevant": true,
+   "hidden": true,
+   "rank": 20818.794275
+  },
   {
    "id": "u:730f44fb291379ff",
    "type": "social",
