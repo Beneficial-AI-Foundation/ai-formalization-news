@@ -1,7 +1,7 @@
 {
  "version": 1,
- "last_run": "2026-12-20T10:20:12Z",
- "duration_seconds": 24.9,
+ "last_run": "2026-12-20T11:20:47Z",
+ "duration_seconds": 17.5,
  "counts": {
   "items_in_news": 381,
   "items_in_hidden": 104,
@@ -72,7 +72,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-19T02:06:18Z",
    "stale": false
   },
@@ -88,7 +88,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-19T00:45:48Z",
    "stale": false
   },
@@ -104,7 +104,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-20T02:44:21Z",
    "stale": false
   },
@@ -120,7 +120,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-19T15:16:07Z",
    "stale": false
   },
@@ -136,7 +136,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-18T16:35:03Z",
    "stale": false
   },
@@ -184,7 +184,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-16T00:15:00Z",
    "stale": false
   },
@@ -328,7 +328,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-18T19:40:54Z",
    "stale": false
   },
@@ -344,7 +344,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-20T05:51:48Z",
    "stale": false
   },
@@ -360,7 +360,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-18T19:13:22Z",
    "stale": false
   },
@@ -376,7 +376,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-19T10:02:22Z",
    "stale": false
   },
@@ -392,7 +392,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-10T01:14:50Z",
    "stale": false
   },
@@ -408,7 +408,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-11-27T10:46:05Z",
    "stale": false
   },
@@ -456,7 +456,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-02T18:08:15Z",
    "stale": false
   },
@@ -472,7 +472,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-20T01:14:40Z",
    "stale": false
   },
@@ -584,7 +584,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-20T10:20:12Z",
+   "last_fetch": "2026-12-20T11:20:47Z",
    "last_post": "2026-12-17T02:46:29Z",
    "stale": false
   }
