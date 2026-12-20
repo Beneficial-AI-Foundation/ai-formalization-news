@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:96c0d2d40d3b01f4",
+   "social",
+   "#formalverification on Mathstodon",
+   "I'd be interested to see how many people use model checking and formal verifications to tighten agentic loops. So far I see Lauren Tan…",
+   "https://mastodon.social/@jnpn/117820847679543700",
+   "2026-12-20T21:51:01Z",
+   "A Mastodon post asks how many people use model checking and formal verification to tighten agentic AI loops and whether this is real yet.",
+   "@jnpn@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/653311840",
    "lean",
    "Lean Zulip announcements",

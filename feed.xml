@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-20T18:21:52Z</updated>
+ <updated>2026-12-20T22:20:57Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@jnpn/117820847679543700</id>
+  <title>I'd be interested to see how many people use model checking and formal verifications to tighten agentic loops. So far I see Lauren Tan…</title>
+  <link href="https://mastodon.social/@jnpn/117820847679543700" rel="alternate" />
+  <published>2026-12-20T21:51:01Z</published>
+  <updated>2026-12-20T21:51:01Z</updated>
+  <author>
+   <name>@jnpn@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post asks how many people use model checking and formal verification to tighten agentic AI loops and whether this is real yet. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.204.20formalization.20of.20P.20vs.20NP.20under.20the.20Clay.20rules/near/653311840</id>
   <title>Lean 4 formalization of P vs NP under the Clay rules</title>
@@ -683,17 +695,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Empirical study of testing approaches for the Isabelle proof assistant, covering its kernel, Sledgehammer interface, PIDE layer and Poly/ML components. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenAI.27s.20proof.20of.20Beal.20conjecture.20and.20FLT.20constant/near/650628579</id>
-  <title>OpenAI's proof of Beal conjecture and FLT constant</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenAI.27s.20proof.20of.20Beal.20conjecture.20and.20FLT.20constant/near/650628579" rel="alternate" />
-  <published>2026-12-16T07:31:49Z</published>
-  <updated>2026-12-16T07:31:49Z</updated>
-  <author>
-   <name>Adam Kurkiewicz</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip discussion of an OpenAI preprint claiming a bound on solutions to Beal's conjecture that reduces Fermat's Last Theorem for n at least 4 to a finite… (Lean Zulip discussions)</summary>
  </entry>
 </feed>

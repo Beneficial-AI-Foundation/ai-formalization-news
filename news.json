@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-20T18:21:52Z",
+ "updated": "2026-12-20T22:20:57Z",
  "items": [
+  {
+   "id": "u:96c0d2d40d3b01f4",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "I'd be interested to see how many people use model checking and formal verifications to tighten agentic loops. So far I see Lauren Tan…",
+   "url": "https://mastodon.social/@jnpn/117820847679543700",
+   "authors": [
+    "@jnpn@mastodon.social"
+   ],
+   "published": "2026-12-20T21:51:01Z",
+   "fetched": "2026-12-20T22:20:57Z",
+   "source_text": "I'd be interested to see how many people use model checking and formal verifications to tighten agentic loops. So far I see Lauren Tan talked about it but is it a real thing now ? #cs #modelchecking #formalverification #systemthinking",
+   "summary": "A Mastodon post asks how many people use model checking and formal verification to tighten agentic AI loops and whether this is real yet.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20814.910428
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/653311840",
    "type": "lean",
@@ -161,8 +180,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 369,
-    "hn_comments": 274
+    "hn_points": 373,
+    "hn_comments": 275
    },
    "same_as": null,
    "group": "u:53b2031ed3417b77",
@@ -403,7 +422,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 579,
+    "hn_points": 580,
     "hn_comments": 154
    },
    "same_as": "u:b1e9faf76eccb3ee",
@@ -7928,25 +7947,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20798.861879
-  },
-  {
-   "id": "arxiv:2611.41529",
-   "type": "paper",
-   "source": "arXiv quant-ph",
-   "source_id": "arxiv-api",
-   "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2",
-   "url": "https://arxiv.org/abs/2611.41529",
-   "authors": [
-    "Konstantinos Karagiannis"
-   ],
-   "published": "2026-11-30T16:16:55Z",
-   "fetched": "2026-12-02T15:26:37Z",
-   "source_text": "Grover search against symmetric primitives is costed under a depth cap: NIST's MAXDEPTH forces an attacker to parallelise, and parallel Grover pays for depth in work. We give a machine-checked account of that accounting, built on DeepMind's Lean 4 formal-quantum-computation library. We add an ASAP circuit-depth and T-depth semantics, which the library lacks, and prove that disjoint parallel composition preserves both. Taking Zalka's parallel lower bound as the single cited hypothesis, we prove that parallelism never reduces total work, that a depth cap $D$ forces $m \\geq \\lceil (Sτ/D)^2…",
-   "summary": "Machine-checked Lean 4 account of depth-constrained costs for Grover attacks on AES and SHA-2, extending DeepMind's formal quantum library with circuit-depth…",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.678414
   }
  ]
 }

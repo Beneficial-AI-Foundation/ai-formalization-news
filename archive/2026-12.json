@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:96c0d2d40d3b01f4",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "I'd be interested to see how many people use model checking and formal verifications to tighten agentic loops. So far I see Lauren Tan…",
+   "url": "https://mastodon.social/@jnpn/117820847679543700",
+   "authors": [
+    "@jnpn@mastodon.social"
+   ],
+   "published": "2026-12-20T21:51:01Z",
+   "fetched": "2026-12-20T22:20:57Z",
+   "source_text": "I'd be interested to see how many people use model checking and formal verifications to tighten agentic loops. So far I see Lauren Tan talked about it but is it a real thing now ? #cs #modelchecking #formalverification #systemthinking",
+   "summary": "A Mastodon post asks how many people use model checking and formal verification to tighten agentic AI loops and whether this is real yet.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/653311840",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -188,8 +206,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 369,
-    "hn_comments": 274
+    "hn_points": 373,
+    "hn_comments": 275
    },
    "same_as": null
   },
@@ -412,7 +430,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 579,
+    "hn_points": 580,
     "hn_comments": 154
    },
    "same_as": "u:b1e9faf76eccb3ee"
