@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T02:22:13Z",
+ "updated": "2026-12-20T07:20:36Z",
  "items": [
   {
    "id": "u:33666f4e471ab6f1",
@@ -20,6 +20,29 @@
    "relevant": true,
    "same_as": null,
    "rank": 20818.146589
+  },
+  {
+   "id": "u:53b2031ed3417b77",
+   "type": "paper",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "authors": [
+    "aghuang"
+   ],
+   "published": "2026-12-20T00:59:15Z",
+   "fetched": "2026-12-20T07:20:36Z",
+   "source_text": "Link: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture. https://github.com/openai/math/tree/82134501e62799757b9ca899...",
+   "summary": "Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text…",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 207,
+    "hn_comments": 161
+   },
+   "same_as": null,
+   "rank": 20816.294642
   },
   {
    "id": "zulip:leanprover.zulipchat.com/652198936",
@@ -256,7 +279,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 569,
+    "hn_points": 570,
     "hn_comments": 148
    },
    "same_as": "u:b1e9faf76eccb3ee",
@@ -7875,25 +7898,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20798.550825
-  },
-  {
-   "id": "u:633f57daa51dca0a",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Qedium: Browser-native Lean 4 IDE. https://criticalthinking.de5.net #LeanProver #LeanLang #ITP",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117705012082667557",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-11-30T10:52:30Z",
-   "fetched": "2026-11-30T11:22:21Z",
-   "source_text": "Qedium: Browser-native Lean 4 IDE. https://criticalthinking.de5.net #LeanProver #LeanLang #ITP",
-   "summary": "Qedium is a browser-native IDE for Lean 4, announced on Mastodon with a link to the project site.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.547863
   }
  ]
 }

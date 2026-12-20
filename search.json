@@ -26,6 +26,18 @@
    ""
   ],
   [
+   "u:53b2031ed3417b77",
+   "paper",
+   "Hacker News (200+ points)",
+   "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "2026-12-20T00:59:15Z",
+   "Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text…",
+   "aghuang",
+   "hackernews-top",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/652198936",
    "lean",
    "Lean Zulip announcements",

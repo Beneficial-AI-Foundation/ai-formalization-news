@@ -39,6 +39,28 @@
    "same_as": null
   },
   {
+   "id": "u:53b2031ed3417b77",
+   "type": "paper",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "authors": [
+    "aghuang"
+   ],
+   "published": "2026-12-20T00:59:15Z",
+   "fetched": "2026-12-20T07:20:36Z",
+   "source_text": "Link: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture. https://github.com/openai/math/tree/82134501e62799757b9ca899...",
+   "summary": "Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text…",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 207,
+    "hn_comments": 161
+   },
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/652198936",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -257,7 +279,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 569,
+    "hn_points": 570,
     "hn_comments": 148
    },
    "same_as": "u:b1e9faf76eccb3ee"
