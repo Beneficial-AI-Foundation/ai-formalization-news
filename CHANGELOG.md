@@ -22,6 +22,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - One entry with an unreadable link, or one item whose text cannot be saved, no longer costs its source the whole run: it is skipped with a warning. A damaged row in the archive now stops the run before anything is fetched, and a run with a text that cannot be saved leaves every file as it was. A held-back repeat of a story no longer replaces an item already stored when it is released, and runs without Claude keep the held-back repeats ([#36]).
 - The hourly update keeps to its time limits: no source request starts once the time for fetching is up, and a slow one is cut off there; Claude's requests stop starting early enough to hold back a minute for publishing; and a server asking for a long wait is not waited for. When a source or Claude fails, the reason is now a short plain phrase, such as "could not connect" or "timed out", instead of a technical error message, and an address in it never shows a password ([#37]).
 - The config files are checked strictly, by the rules the planned Lean backend will also read them with: a setting of the wrong type or out of range, a key a source does not have (such as a misspelt `enabled`), a YAML form the files do not use, a feed address the job could not fetch, a keyword with nothing to match, a Zulip address not on `zulipchat.com`, or an empty file now stops the run with a clear error before anything is fetched, and a config error never shows a `url` or `site` value. Feeds skip entries by `exclude_title_starts`, a list of title starts, in place of the `exclude_titles` regular expression, which could be made slow; the old key is refused. Before, `enabled: "false"` switched a source on and a misspelt key was ignored ([#38]).
+- A slow source at the top of the config can no longer use up the fetch stage on every run and starve the sources after it: when the fetch stage runs out of time, the next run resumes at the first source skipped (or cut short after an earlier source ran) and wraps around, while still keeping the first copy of an item in `config/sources.yaml` order ([#39]).
 
 ## [0.2.0] - 2026-12-08
 
@@ -82,6 +83,7 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#36]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/36
 [#37]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/37
 [#38]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/38
+[#39]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/issues/39
 [#40]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/40
 [#41]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/41
 [#42]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/42

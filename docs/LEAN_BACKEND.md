@@ -172,7 +172,8 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
   can have `engagement` before `same_as` and another after it), and an absent field stays absent
   rather than null. Both backends therefore keep objects as ordered pairs from reading to writing.
 - `http_cache.json` is optional state kept in the GitHub Actions cache, not on the data branch: the
-  validators of each URL, and each source's `last_fetch`, `last_post` and `watched_since`. It is
+  validators of each URL, each source's `last_fetch`, `last_post` and `watched_since`, and
+  `next_source` when the previous run ran out of fetch time (D58). It is
   written with sorted keys and non-ASCII escaped (`json.dumps(..., indent=1, sort_keys=True)`). Only
   an attempt that is accepted stages its validators (D54); a source's new validators are kept only
   once its items are processed, and when it fails, they are dropped and the earlier ones stay.
@@ -284,7 +285,12 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
 - No request starts with less than 1 s left before its phase's cutoff (`MIN_ATTEMPT_SECONDS`), and
   no wait starts that would leave less; the clock is read once, after any wait, for both that check
   and the attempt's limit. A source reached with less than 1 s left is skipped with the warning
-  `time budget used up; fetched on the next run`.
+  `time budget used up; fetched on the next run`. When `http_cache.json` names an enabled source in
+  `next_source`, the fetch loop starts at that source and wraps around through the earlier enabled
+  sources, while reports, intake (D50) and `meta.json` still follow `config/sources.yaml` order. At
+  the end of fetching, `next_source` is set to the first source skipped by the fetch cutoff, or,
+  when none was skipped, the first source after the first one started that failed with
+  `time budget used up` (absent when none applies or when that source is first in the config; D58).
 - Source requests retry in our own loop (`HttpClient.get`): at most 3 attempts (`ATTEMPTS`), with
   waits of 0 s before the second and 2 s before the third (`RETRY_WAITS`). A failure to connect, a
   timeout, a lost connection (a reply cut short included) and a status of 429, 500, 502, 503 or 504

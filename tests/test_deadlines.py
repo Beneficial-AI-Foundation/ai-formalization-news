@@ -507,6 +507,192 @@ def test_sources_not_started_by_the_fetch_end_are_skipped(clock):
     assert all(r.warning == "time budget used up; fetched on the next run" for r in reports[1:])
 
 
+def test_a_slow_first_source_does_not_starve_the_sources_after_it(clock):
+    """Issue #39: while the first source keeps using up the 150 s fetch stage and failing, the next
+    run resumes at the first source skipped instead of starting from the top again, and reports stay
+    in config/sources.yaml order."""
+    calls: list[str] = []
+    fixtures = FixtureFetcher()
+
+    def fetcher(kind):
+        inner = fixtures(kind)
+
+        def fetch(source, ctx):
+            calls.append(source.id)
+            if source.id == "arxiv-api":
+                clock.advance(FETCH_SECONDS)
+                raise net.request_failed("https://export.arxiv.org/api/query", "out_of_time")
+            clock.advance(1)
+            return inner(source, ctx)
+        return fetch
+
+    cfg = _only("arxiv-api", "afp", "xena")
+    state: dict = {}
+    first = fetch_sources(cfg, HttpClient(), state, NOW, fetcher=fetcher, log=lambda s: None)
+    assert [r.id for r in first] == ["arxiv-api", "afp", "xena"]
+    assert [r.status for r in first] == ["error", "skipped", "skipped"]
+    assert calls == ["arxiv-api"] and state.get("next_source") == "afp"
+
+    calls.clear()
+    second = fetch_sources(cfg, HttpClient(), state, NOW, fetcher=fetcher, log=lambda s: None)
+    assert calls == ["afp", "xena", "arxiv-api"]
+    assert [r.id for r in second] == ["arxiv-api", "afp", "xena"]
+    assert [r.status for r in second] == ["error", "ok", "ok"]
+    assert second[1].fetched > 0 and second[2].fetched > 0
+
+
+def test_resumed_fetch_order_keeps_the_first_copy_in_config_order(clock, tmp_path):
+    """Even when a resumed run fetches a later source before an earlier one that has just recovered,
+    intake and meta.json follow config/sources.yaml order (D50), and a clean run clears next_source."""
+    calls: list[str] = []
+    fail_arxiv = True
+    fixtures = FixtureFetcher()
+
+    def fetcher(kind):
+        inner = fixtures(kind)
+
+        def fetch(source, ctx):
+            calls.append(source.id)
+            if source.id == "arxiv-api" and fail_arxiv:
+                clock.advance(FETCH_SECONDS)
+                raise net.request_failed("https://export.arxiv.org/api/query", "out_of_time")
+            clock.advance(1)
+            return inner(source, ctx)
+        return fetch
+
+    cfg = _only("arxiv-api", "arxiv-rss")
+    first = _run(tmp_path, fetcher, cfg=cfg, now=NOW)
+    assert [s["status"] for s in first["sources"]] == ["error", "skipped"]
+    cache = json.loads((tmp_path / "data" / "http_cache.json").read_text())
+    assert cache.get("next_source") == "arxiv-rss"
+
+    calls.clear()
+    fail_arxiv = False
+    from datetime import timedelta
+
+    second = _run(tmp_path, fetcher, cfg=cfg, now=NOW + timedelta(hours=1))
+    assert calls == ["arxiv-rss", "arxiv-api"]
+    assert [s["id"] for s in second["sources"]] == ["arxiv-api", "arxiv-rss"]
+    assert [s["status"] for s in second["sources"]] == ["ok", "ok"]
+    rss = second["sources"][1]
+    assert rss["fetched"] == 4 and rss["new"] == 0  # arxiv-api's copy won, as in config order
+    news_items = json.loads((tmp_path / "data" / "news.json").read_text())["items"]
+    assert news_items and all(i["source_id"] == "arxiv-api" for i in news_items)
+    assert any(i.get("also_from") == ["arxiv-rss"] for i in news_items)
+    cache_after = json.loads((tmp_path / "data" / "http_cache.json").read_text())
+    assert "next_source" not in cache_after
+
+
+def test_two_slow_failing_sources_still_advance_to_the_rest(clock):
+    calls: list[str] = []
+    fixtures = FixtureFetcher()
+
+    def fetcher(kind):
+        inner = fixtures(kind)
+
+        def fetch(source, ctx):
+            calls.append(source.id)
+            if source.id in ("arxiv-api", "arxiv-rss"):
+                clock.advance(FETCH_SECONDS)
+                raise net.request_failed("https://export.arxiv.org/api/query", "out_of_time")
+            clock.advance(1)
+            return inner(source, ctx)
+        return fetch
+
+    cfg = _only("arxiv-api", "arxiv-rss", "afp", "xena")
+    state: dict = {}
+    r1 = fetch_sources(cfg, HttpClient(), state, NOW, fetcher=fetcher, log=lambda s: None)
+    assert [r.status for r in r1] == ["error", "skipped", "skipped", "skipped"]
+    assert state.get("next_source") == "arxiv-rss"
+
+    r2 = fetch_sources(cfg, HttpClient(), state, NOW, fetcher=fetcher, log=lambda s: None)
+    assert [r.status for r in r2] == ["skipped", "error", "skipped", "skipped"]
+    assert state.get("next_source") == "afp"
+
+    calls.clear()
+    r3 = fetch_sources(cfg, HttpClient(), state, NOW, fetcher=fetcher, log=lambda s: None)
+    assert calls == ["afp", "xena", "arxiv-api"]
+    assert [r.status for r in r3] == ["error", "skipped", "ok", "ok"]
+
+
+def test_a_later_source_cut_mid_fetch_with_none_skipped_resumes_next(clock):
+    """When the last due source starts with a few seconds left and is cut mid-fetch by the stage
+    budget (no source after it is due to be skipped), the next run starts at that cut source."""
+    calls: list[str] = []
+    cfg = _only("xena", "afp")
+    first_id, second_id = [s.id for s in cfg.enabled_sources]
+    state: dict = {}
+
+    def fetcher(kind):
+        def fetch(source, ctx):
+            calls.append(source.id)
+            if source.id == first_id:
+                clock.advance(142)
+                raise net.request_failed("https://e.org/1", "timeout")
+            assert ctx.deadline is not None
+            if ctx.deadline.left(check="http.attempt", attrs={"url": "https://e.org/2"}) < 15:
+                clock.advance(8)
+                raise net.request_failed("https://e.org/2", "out_of_time")
+            clock.advance(15)
+            return SourceResult(items=[], http_status=200)
+        return fetch
+
+    r1 = fetch_sources(cfg, HttpClient(), state, NOW, fetcher=fetcher, log=lambda s: None)
+    assert [r.status for r in r1] == ["error", "error"]
+    assert state.get("next_source") == second_id
+
+    calls.clear()
+    r2 = fetch_sources(cfg, HttpClient(), state, NOW, fetcher=fetcher, log=lambda s: None)
+    assert calls == [second_id, first_id]
+    assert [r.status for r in r2] == ["error", "ok"]
+
+
+def test_a_slow_second_source_after_a_fast_first_resumes_at_the_skipped_third(clock):
+    """When a fast first source succeeds and the second hogs the rest of the stage, the next run
+    resumes at the skipped third source rather than giving the second another full stage first."""
+    cfg = _only("lean4-releases", "afp", "xena")
+    s0, s1, s2 = [s.id for s in cfg.enabled_sources]
+
+    def fetcher(kind):
+        def fetch(source, ctx):
+            if source.id == s1:
+                clock.advance(FETCH_SECONDS)
+                raise net.request_failed("https://e.org/slow", "out_of_time")
+            clock.advance(1)
+            return SourceResult(items=[], http_status=200)
+        return fetch
+
+    state: dict = {}
+    r1 = fetch_sources(cfg, HttpClient(), state, NOW, ignore_schedule=True, fetcher=fetcher, log=lambda s: None)
+    assert [r.status for r in r1] == ["ok", "error", "skipped"]
+    assert state.get("next_source") == s2
+
+    r2 = fetch_sources(cfg, HttpClient(), state, NOW, ignore_schedule=True, fetcher=fetcher, log=lambda s: None)
+    assert [r.status for r in r2] == ["ok", "error", "ok"]
+
+
+def test_unknown_or_filtered_next_source_leaves_normal_order_intact(clock):
+    cfg = _only("afp", "xena")
+    state = {"next_source": "no-such-source"}
+    calls: list[str] = []
+
+    def fetcher(kind):
+        def fetch(source, ctx):
+            calls.append(source.id)
+            return SourceResult(items=[], http_status=200)
+        return fetch
+
+    fetch_sources(cfg, HttpClient(), state, NOW, ignore_schedule=True, fetcher=fetcher, log=lambda s: None)
+    assert calls == [s.id for s in cfg.enabled_sources]
+    assert "next_source" not in state
+
+    state["next_source"] = "xena"
+    calls.clear()
+    fetch_sources(cfg, HttpClient(), state, NOW, ignore_schedule=True, only={"afp"}, fetcher=fetcher,
+                  log=lambda s: None)
+    assert calls == ["afp"] and state["next_source"] == "xena"
+
+
 def test_a_source_mid_request_at_the_fetch_end_fails_with_the_fixed_words(clock):
     session, _ = scripted_session([(200, {}, FakeRaw([b"x"] * 1000, clock, per_read=1.0))])
     start = clock.now

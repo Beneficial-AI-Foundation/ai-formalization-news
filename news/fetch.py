@@ -200,7 +200,14 @@ def fetch_sources(
     or else `budget_seconds` after this call (no end only for None; 0 leaves no time). A source
     that cannot start a request by then is skipped, and every request and retry wait is cut to
     the time left (through `http.deadline`; HttpClient says what a request can still overrun),
-    so a request still running fails its source."""
+    so a request still running fails its source.
+
+    When `state["next_source"]` names an enabled source (and `only` is not set), the fetch loop
+    starts there and wraps around through the earlier enabled sources, while reports are always
+    returned in `config/sources.yaml` order so intake keeps the first copy in config order (D50).
+    At the end, `state["next_source"]` records the first source skipped by the deadline, or, when
+    none was skipped, the first source after the first one started that failed with `out_of_time`
+    (omitted when none applies or when that source is already first in the config)."""
     keywords = compile_keywords(cfg.keywords)
     validator = Validator()
     source_state = state.setdefault("sources", {})
@@ -208,22 +215,34 @@ def fetch_sources(
         deadline = Deadline.after(budget_seconds)
     if hasattr(http, "deadline"):  # test doubles may not have one
         http.deadline = deadline
-    reports = []
-    for src in cfg.enabled_sources:
-        if only and src.id not in only:
-            continue
+    enabled = [src for src in cfg.enabled_sources if not only or src.id in only]
+    start = 0
+    if not only:
+        resume = state.get("next_source")
+        if isinstance(resume, str):
+            start = next((i for i, src in enumerate(enabled) if src.id == resume), 0)
+    order = enabled[start:] + enabled[:start]
+    reports: dict[str, SourceReport] = {}
+    started_any = False
+    first_skipped: str | None = None
+    first_cut_later: str | None = None
+    for src in order:
         st = source_state.setdefault(src.id, {})
         rep = SourceReport(id=src.id, name=src.name, type=src.type, last_fetch=st.get("last_fetch"))
-        reports.append(rep)
+        reports[src.id] = rep
         if not ignore_schedule and not is_due(src, st.get("last_fetch"), now):
             log(f"[skip] {src.id}: not due (every {src.every}, last {st.get('last_fetch')})")
             note_last_post(src, st, rep, [], now)
             continue
         if deadline is not None and not deadline.allows(check="fetch.source", attrs={"source": src.id}):
+            if first_skipped is None:
+                first_skipped = src.id
             rep.warning = "time budget used up; fetched on the next run"
             log(f"[skip] {src.id}: {rep.warning}")
             note_last_post(src, st, rep, [], now)
             continue
+        was_first_started = not started_any
+        started_any = True
         # A source whose items Claude must judge before they are stored is always fetched in
         # full: after a "not modified" reply, posts left unjudged (no Claude, an API error, or
         # over the per-run limit) would never be offered to Claude again.
@@ -253,6 +272,8 @@ def fetch_sources(
                 f"{rep.fetched} kept for dedup" + (f" ({rep.warning})" if rep.warning else ""))
         except FetchError as e:
             http.discard()
+            if not was_first_started and e.kind == "out_of_time" and first_cut_later is None:
+                first_cut_later = src.id
             rep.status, rep.error, rep.http_status = "error", clip(writable(str(e)), 300), e.http_status
             log(f"[error] {src.id}: {rep.error}")
             note_last_post(src, st, rep, [], now)
@@ -264,7 +285,13 @@ def fetch_sources(
             log(f"[error] {src.id}: {rep.error}")
             traceback.print_exc(file=sys.stderr)
             note_last_post(src, st, rep, [], now)
-    return reports
+    if not only:
+        resume_at = first_skipped or first_cut_later
+        if resume_at is not None and enabled and resume_at != enabled[0].id:
+            state["next_source"] = resume_at
+        else:
+            state.pop("next_source", None)
+    return [reports[src.id] for src in enabled]
 
 
 def main(argv: list[str] | None = None) -> int:
