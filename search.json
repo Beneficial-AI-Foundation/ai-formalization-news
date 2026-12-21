@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:c24b53d05a0b1775",
+   "social",
+   "#formalverification on Mathstodon",
+   "A shallow dive into formal verification – Vitalik Buterin https://vitalik.eth.link/general/2026/05/18/fv.html Comments…",
+   "https://mastodon.social/@h4ckernews/117825390063594068",
+   "2026-12-21T17:06:13Z",
+   "Vitalik Buterin's shallow dive into formal verification, shared with Hacker News discussion and tagged with Ethereum and smart contracts.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification",
+   "u:87c77a945482cb28"
+  ],
+  [
    "zulip:leanprover.zulipchat.com/653501868",
    "lean",
    "Lean Zulip announcements",
@@ -287,7 +299,7 @@
    "Vitalik Buterin's shallow introduction to formal verification, shared on Hacker News with few points and no comments.",
    "gurjeet",
    "hackernews",
-   ""
+   "u:87c77a945482cb28"
   ],
   [
    "u:e2f5287111964bed",
