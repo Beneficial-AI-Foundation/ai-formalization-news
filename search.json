@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:6d1642e2829eb48a",
+   "social",
+   "#leanprover on Mathstodon",
+   "Weekly reads: Dec 14 – Dec 20, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117823866869735481",
+   "2026-12-21T10:38:51Z",
+   "A weekly reading roundup for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "u:aef1789da67133e2"
+  ],
+  [
+   "u:aef1789da67133e2",
+   "social",
+   "#leanprover on Mathstodon",
+   "Lecturas de la semana: 14 dic – 20 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117823860587640357",
+   "2026-12-21T10:37:15Z",
+   "A Spanish-language weekly reading list for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "u:aef1789da67133e2"
+  ],
+  [
    "u:511c29121d995bde",
    "social",
    "#formalverification on Mathstodon",

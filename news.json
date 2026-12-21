@@ -1,7 +1,55 @@
 {
  "version": 1,
- "updated": "2026-12-21T08:26:31Z",
+ "updated": "2026-12-21T11:20:39Z",
  "items": [
+  {
+   "id": "u:6d1642e2829eb48a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Weekly reads: Dec 14 – Dec 20, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117823866869735481",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-21T10:38:51Z",
+   "fetched": "2026-12-21T11:20:39Z",
+   "source_text": "Weekly reads: Dec 14 – Dec 20, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms #CompSci #FunctionalProgramming #Haskell #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver",
+   "summary": "A weekly reading roundup for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda",
+    "mathstodon-itp"
+   ],
+   "same_as": "u:aef1789da67133e2",
+   "group": "u:aef1789da67133e2",
+   "rank": 20815.442535
+  },
+  {
+   "id": "u:aef1789da67133e2",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 14 dic – 20 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117823860587640357",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-21T10:37:15Z",
+   "fetched": "2026-12-21T11:20:39Z",
+   "source_text": "Lecturas de la semana: 14 dic – 20 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms #CompSci #FunctionalProgramming #Haskell #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver",
+   "summary": "A Spanish-language weekly reading list for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda",
+    "mathstodon-itp"
+   ],
+   "same_as": "u:6d1642e2829eb48a",
+   "group": "u:aef1789da67133e2",
+   "rank": 20815.442535
+  },
   {
    "id": "u:511c29121d995bde",
    "type": "social",
@@ -42,8 +90,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 560,
-    "hn_comments": 208
+    "hn_points": 566,
+    "hn_comments": 209
    },
    "same_as": null,
    "rank": 20817.282166
@@ -7948,25 +7996,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20795.293634
-  },
-  {
-   "id": "u:eef77dda27bae294",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Deterministic theorem comparison tool to classify results",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Deterministic.20theorem.20comparison.20tool.20to.20classify.20results/near/644956823",
-   "authors": [
-    "Plamen Dimitrov"
-   ],
-   "published": "2026-12-01T04:29:32Z",
-   "fetched": "2026-12-01T04:30:59Z",
-   "source_text": "I recently had to deal with neural searches from autoresearch pipelines that needed to improve upon pre-existing results from an established baseline theory. This prompted me to put down some initial ideas on theorem subsumption and a way to formally verify whether a new result constitutes an improvement over an old one. Of course the motivation was to do this in a deterministic way and better yet via a lean certificate since a lot of the criteria can actually be stated mathematically, e.g. a theorem with weaker assumptions and stronger conclusions subsumes another one with stronger…",
-   "summary": "Proposes a deterministic theorem subsumption comparison tool that could produce Lean certificates showing a new result improves an existing one.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20799.281913
   }
  ]
 }

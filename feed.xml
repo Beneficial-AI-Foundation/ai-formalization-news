@@ -3,12 +3,28 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-21T08:26:31Z</updated>
+ <updated>2026-12-21T11:20:39Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117823860587640357</id>
+  <title>Lecturas de la semana: 14 dic – 20 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117823860587640357" rel="alternate" />
+  <published>2026-12-21T10:37:15Z</published>
+  <updated>2026-12-21T11:20:39Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Spanish-language weekly reading list for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics. (#leanprover on Mathstodon, and 1 related item)</summary>
+  <content type="text">A Spanish-language weekly reading list for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics. (#leanprover on Mathstodon)
+
+Related items:
+- Weekly reads: Dec 14 – Dec 20, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117823866869735481</content>
+ </entry>
  <entry>
   <id>https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315</id>
   <title>Rocq4All: a verified type checker for the type theories of Lean and Rocq</title>
@@ -699,17 +715,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A paper by Anatole Dedecker and Jireh Loreaux on formalizing the continuous functional calculus in Lean, published in Archives of Formalized Mathematics. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117797574450428033</id>
-  <title>Synthetic differential geometry in Lean. ~ Riccardo Brasca, Gabriella Clemente. https://afm.episciences.org/20432 #LeanProver #LeanLang…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117797574450428033" rel="alternate" />
-  <published>2026-12-16T19:12:20Z</published>
-  <updated>2026-12-16T19:12:20Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A paper by Riccardo Brasca and Gabriella Clemente on synthetic differential geometry formalized in Lean, published in Archives of Formalized Mathematics. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

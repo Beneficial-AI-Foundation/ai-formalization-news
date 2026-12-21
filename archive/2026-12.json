@@ -3,6 +3,50 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:6d1642e2829eb48a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Weekly reads: Dec 14 – Dec 20, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117823866869735481",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-21T10:38:51Z",
+   "fetched": "2026-12-21T11:20:39Z",
+   "source_text": "Weekly reads: Dec 14 – Dec 20, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms #CompSci #FunctionalProgramming #Haskell #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver",
+   "summary": "A weekly reading roundup for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda",
+    "mathstodon-itp"
+   ],
+   "same_as": "u:aef1789da67133e2"
+  },
+  {
+   "id": "u:aef1789da67133e2",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 14 dic – 20 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117823860587640357",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-21T10:37:15Z",
+   "fetched": "2026-12-21T11:20:39Z",
+   "source_text": "Lecturas de la semana: 14 dic – 20 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms #CompSci #FunctionalProgramming #Haskell #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver",
+   "summary": "A Spanish-language weekly reading list for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda",
+    "mathstodon-itp"
+   ],
+   "same_as": "u:6d1642e2829eb48a"
+  },
+  {
    "id": "u:511c29121d995bde",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -40,8 +84,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 560,
-    "hn_comments": 208
+    "hn_points": 566,
+    "hn_comments": 209
    },
    "same_as": null
   },
