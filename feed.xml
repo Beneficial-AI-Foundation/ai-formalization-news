@@ -3,12 +3,28 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-21T06:36:01Z</updated>
+ <updated>2026-12-21T08:26:31Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315</id>
+  <title>Rocq4All: a verified type checker for the type theories of Lean and Rocq</title>
+  <link href="https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315" rel="alternate" />
+  <published>2026-12-16T16:59:42Z</published>
+  <updated>2026-12-21T08:26:31Z</updated>
+  <author>
+   <name>mattam82</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq. (Rocq Discourse, and 1 related item)</summary>
+  <content type="text">Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq. (Rocq Discourse)
+
+Related items:
+- Rocq4All: A certified kernel for Lean and Rocq https://galilei.com/research/who-specs-the-provers/ Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117823172015138607</content>
+ </entry>
  <entry>
   <id>https://danclark.org/blog/anthropic-verified-ai-guardrails</id>
   <title>Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
@@ -695,22 +711,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A paper by Riccardo Brasca and Gabriella Clemente on synthetic differential geometry formalized in Lean, published in Archives of Formalized Mathematics. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/lean-openssl</id>
-  <title>AxiomMath/lean-openssl: A Lean 4 specification of the TLS 1.3 client in OpenSSL 4.1.0 and the cryptography it uses</title>
-  <link href="https://github.com/AxiomMath/lean-openssl" rel="alternate" />
-  <published>2026-12-16T17:20:16Z</published>
-  <updated>2026-12-17T09:20:58Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">A Lean 4 repository specifying the TLS 1.3 client in OpenSSL 4.1.0 and the cryptography it uses, created 11 Dec 2026. (New Lean repositories of AI labs (GitHub), and 2 related items)</summary>
-  <content type="text">A Lean 4 repository specifying the TLS 1.3 client in OpenSSL 4.1.0 and the cryptography it uses, created 11 Dec 2026. (New Lean repositories of AI labs (GitHub))
-
-Related items:
-- OpenSSL discussion (Lean Zulip discussions): https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenSSL.20discussion/near/650825181
-- OpenSSL (Lean Zulip announcements): https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/OpenSSL/near/650824847</content>
  </entry>
 </feed>

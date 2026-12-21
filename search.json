@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:511c29121d995bde",
+   "social",
+   "#formalverification on Mathstodon",
+   "Rocq4All: A certified kernel for Lean and Rocq https://galilei.com/research/who-specs-the-provers/ Comments…",
+   "https://mastodon.social/@h4ckernews/117823172015138607",
+   "2026-12-21T07:42:08Z",
+   "Mastodon post linking to a piece on Rocq4All, a certified kernel for Lean and Rocq, with a Hacker News discussion.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification",
+   "u:ca4f8c5912a70940"
+  ],
+  [
    "u:eac6358bcb59ce20",
    "blog",
    "Hacker News (200+ points)",
@@ -791,7 +803,7 @@
    "Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq.",
    "mattam82",
    "rocq-discourse",
-   ""
+   "u:ca4f8c5912a70940"
   ],
   [
    "arxiv:2612.26776",

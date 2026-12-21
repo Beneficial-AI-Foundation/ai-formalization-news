@@ -3,6 +3,27 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:511c29121d995bde",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Rocq4All: A certified kernel for Lean and Rocq https://galilei.com/research/who-specs-the-provers/ Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117823172015138607",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-21T07:42:08Z",
+   "fetched": "2026-12-21T08:26:31Z",
+   "source_text": "Rocq4All: A certified kernel for Lean and Rocq https://galilei.com/research/who-specs-the-provers/ Comments: https://news.ycombinator.com/item?id=50950316 #HackerNews #Rocq4All #Lean #Rocq #formalverification #theoremproving",
+   "summary": "Mastodon post linking to a piece on Rocq4All, a certified kernel for Lean and Rocq, with a Hacker News discussion.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-rocq"
+   ],
+   "same_as": "u:ca4f8c5912a70940"
+  },
+  {
    "id": "u:eac6358bcb59ce20",
    "type": "blog",
    "source": "Hacker News (200+ points)",
@@ -19,8 +40,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 486,
-    "hn_comments": 161
+    "hn_points": 552,
+    "hn_comments": 202
    },
    "same_as": null
   },
@@ -246,8 +267,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 379,
-    "hn_comments": 288
+    "hn_points": 380,
+    "hn_comments": 289
    },
    "same_as": null
   },
