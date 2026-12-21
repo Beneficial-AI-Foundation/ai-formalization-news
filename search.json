@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/653501868",
+   "lean",
+   "Lean Zulip announcements",
+   "lean4 lens",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4.20lens/near/653501868",
+   "2026-12-21T12:08:43Z",
+   "Lean 4 Lens is a free Chrome extension adding an inline Lean 4 sandbox and highlight-to-explain glossary to lean-lang.org documentation.",
+   "Dimka Yilrit",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:6d1642e2829eb48a",
    "social",
    "#leanprover on Mathstodon",

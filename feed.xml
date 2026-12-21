@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-21T11:20:39Z</updated>
+ <updated>2026-12-21T12:25:26Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4.20lens/near/653501868</id>
+  <title>lean4 lens</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4.20lens/near/653501868" rel="alternate" />
+  <published>2026-12-21T12:08:43Z</published>
+  <updated>2026-12-21T12:08:43Z</updated>
+  <author>
+   <name>Dimka Yilrit</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean 4 Lens is a free Chrome extension adding an inline Lean 4 sandbox and highlight-to-explain glossary to lean-lang.org documentation. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117823860587640357</id>
   <title>Lecturas de la semana: 14 dic – 20 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math…</title>
@@ -703,17 +715,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Anthropic's FlashProve prototype proves AI provider replies match a committed model, adding a faster prover and floating-point proof steps. (Anthropic Research)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521</id>
-  <title>The continuous functional calculus in Lean. ~ Anatole Dedecker, Jireh Loreaux. https://afm.episciences.org/20508 #LeanProver #LeanLang #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117797582302117521" rel="alternate" />
-  <published>2026-12-16T19:14:20Z</published>
-  <updated>2026-12-16T19:14:20Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A paper by Anatole Dedecker and Jireh Loreaux on formalizing the continuous functional calculus in Lean, published in Archives of Formalized Mathematics. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

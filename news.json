@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-21T11:20:39Z",
+ "updated": "2026-12-21T12:25:26Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/653501868",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "lean4 lens",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4.20lens/near/653501868",
+   "authors": [
+    "Dimka Yilrit"
+   ],
+   "published": "2026-12-21T12:08:43Z",
+   "fetched": "2026-12-21T12:25:26Z",
+   "source_text": "Hi everyone! I've built **Lean 4 Lens**, a free and open-source Chrome extension that makes studying Lean 4 documentation more interactive. It works directly on [lean-lang.org](https://lean-lang.org/), including *Functional Programming in Lean* and *Theorem Proving in Lean 4*. **What it offers:** * **Inline Lean 4 Sandbox** – Run examples directly from the documentation or write and experiment with your own Lean 4 code in Chrome's Side Panel. * **Highlight-to-Explain & Offline Glossary** – Highlight anything you don't understand while reading, from Lean syntax and symbols to code snippets…",
+   "summary": "Lean 4 Lens is a free Chrome extension adding an inline Lean 4 sandbox and highlight-to-explain glossary to lean-lang.org documentation.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20819.600791
+  },
   {
    "id": "u:6d1642e2829eb48a",
    "type": "social",
@@ -90,8 +109,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 566,
-    "hn_comments": 209
+    "hn_points": 569,
+    "hn_comments": 211
    },
    "same_as": null,
    "rank": 20817.282166
@@ -274,7 +293,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 380,
+    "hn_points": 381,
     "hn_comments": 290
    },
    "same_as": null,
@@ -7977,25 +7996,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20799.419298
-  },
-  {
-   "id": "arxiv:2612.01141",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
-   "url": "https://arxiv.org/abs/2612.01141",
-   "authors": [
-    "Sebastian Senge"
-   ],
-   "published": "2026-12-01T07:02:50Z",
-   "fetched": "2026-12-02T15:26:37Z",
-   "source_text": "We present LAIF (Low hAngIng Fruits), autoresearch for the rest of us: a framework for autoresearch on open computational problems that individuals can run without fleet-scale infrastructure, unpublished frontier models or unlimited token budgets. LAIF does not aim at the great open problems of mathematics and science, such as the Riemann hypothesis, for which a machine-checked proof has recently been released. It aims at the ordinary results that most research consists of: the low-hanging fruits on which more spectacular work can build. Language-model agents select open questions stated in…",
-   "summary": "LAIF framework for autoresearch on open computational problems, mentioning machine-checked proofs only in passing.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20795.293634
   }
  ]
 }
