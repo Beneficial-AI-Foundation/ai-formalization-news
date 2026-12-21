@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-20T22:20:57Z</updated>
+ <updated>2026-12-21T04:23:04Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://danclark.org/blog/anthropic-verified-ai-guardrails</id>
+  <title>Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
+  <link href="https://danclark.org/blog/anthropic-verified-ai-guardrails" rel="alternate" />
+  <published>2026-12-21T00:41:17Z</published>
+  <updated>2026-12-21T00:41:17Z</updated>
+  <author>
+   <name>zanek</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Blog post proposing that AI guardrails be enforced by law and verified by cryptography, discussed on Hacker News with 300 points. (Hacker News (200+ points))</summary>
+ </entry>
  <entry>
   <id>https://mastodon.social/@jnpn/117820847679543700</id>
   <title>I'd be interested to see how many people use model checking and formal verifications to tighten agentic loops. So far I see Lauren Tan…</title>
@@ -671,29 +683,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Introduces AlphaProof Code, where humans and AI agents write Lean specifications and agents write machine-checked proofs, used to verify key properties of… (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.26284</id>
-  <title>Testing the Isabelle Ecosystem: An Empirical Study</title>
-  <link href="https://arxiv.org/abs/2612.26284" rel="alternate" />
-  <published>2026-12-16T10:12:52Z</published>
-  <updated>2026-12-16T10:12:52Z</updated>
-  <author>
-   <name>Mohammad Abdulaziz</name>
-  </author>
-  <author>
-   <name>Enzo Bestetti</name>
-  </author>
-  <author>
-   <name>Karine Even-Mendoza</name>
-  </author>
-  <author>
-   <name>Bartosz Głowacki</name>
-  </author>
-  <author>
-   <name>Aravinth Kaneshalingam</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Empirical study of testing approaches for the Isabelle proof assistant, covering its kernel, Sledgehammer interface, PIDE layer and Poly/ML components. (arXiv cs.SE)</summary>
  </entry>
 </feed>

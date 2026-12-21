@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:eac6358bcb59ce20",
+   "blog",
+   "Hacker News (200+ points)",
+   "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "2026-12-21T00:41:17Z",
+   "Blog post proposing that AI guardrails be enforced by law and verified by cryptography, discussed on Hacker News with 300 points.",
+   "zanek",
+   "hackernews-top",
+   ""
+  ],
+  [
    "u:96c0d2d40d3b01f4",
    "social",
    "#formalverification on Mathstodon",

@@ -3,6 +3,28 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:eac6358bcb59ce20",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "authors": [
+    "zanek"
+   ],
+   "published": "2026-12-21T00:41:17Z",
+   "fetched": "2026-12-21T04:23:04Z",
+   "source_text": "Link: https://danclark.org/blog/anthropic-verified-ai-guardrails. Discussed on Hacker News: 300 points, 86 comments. https://news.ycombinator.com/item?id=50983657",
+   "summary": "Blog post proposing that AI guardrails be enforced by law and verified by cryptography, discussed on Hacker News with 300 points.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 300,
+    "hn_comments": 86
+   },
+   "same_as": null
+  },
+  {
    "id": "u:3c08a64fa2aff8e8",
    "type": "social",
    "source": "#isabelle on Mathstodon",
@@ -224,8 +246,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 377,
-    "hn_comments": 283
+    "hn_points": 378,
+    "hn_comments": 286
    },
    "same_as": null
   },
