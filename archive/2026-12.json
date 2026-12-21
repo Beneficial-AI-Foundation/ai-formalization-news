@@ -104,6 +104,28 @@
    "same_as": "u:ca4f8c5912a70940"
   },
   {
+   "id": "u:6c93c0b9960cc4da",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc",
+   "authors": [
+    "todsacerdoti"
+   ],
+   "published": "2026-12-21T01:59:29Z",
+   "fetched": "2026-12-21T20:20:57Z",
+   "source_text": "Link: https://words.filippo.io/yubikey-agent-pqc/. Discussed on Hacker News: 201 points, 39 comments. https://news.ycombinator.com/item?id=50984249",
+   "summary": "Yubikey-agent gains post-quantum SSH keys, a cryptography update discussed on Hacker News; no AI or formal methods link is stated.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 201,
+    "hn_comments": 39
+   },
+   "same_as": null
+  },
+  {
    "id": "u:eac6358bcb59ce20",
    "type": "blog",
    "source": "Hacker News (200+ points)",
@@ -120,7 +142,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 588,
+    "hn_points": 590,
     "hn_comments": 217
    },
    "same_as": null
@@ -196,6 +218,24 @@
    "score": 3,
    "relevant": true,
    "hidden": true
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/653267174",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "FLT Speedrun",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/FLT.20Speedrun/near/653267174",
+   "authors": [
+    "Andrew Sutherland"
+   ],
+   "published": "2026-12-20T14:45:16Z",
+   "fetched": "2026-12-21T20:20:57Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 34 messages from 17 people. The OAI proof of FLT can be compressed to under 80K lines (but I don't think number of lines is the right metric). I was actually on the verge of publishing an FLT speedrun contest last night when I got distracted by the BSD news, but I will post it later today (we have to get it down to something that will fit in the margin!)",
+   "summary": "Lean Zulip discussion about compressing the OAI formal proof of Fermat's Last Theorem and an upcoming FLT speedrun contest.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:c5a6be353f428081",
@@ -366,7 +406,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 384,
-    "hn_comments": 292
+    "hn_comments": 294
    },
    "same_as": null
   },

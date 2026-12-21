@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T17:20:51Z",
+ "updated": "2026-12-21T20:20:57Z",
  "items": [
   {
    "id": "u:c24b53d05a0b1775",
@@ -113,6 +113,29 @@
    "rank": 20821.802863
   },
   {
+   "id": "u:6c93c0b9960cc4da",
+   "type": "news",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc",
+   "authors": [
+    "todsacerdoti"
+   ],
+   "published": "2026-12-21T01:59:29Z",
+   "fetched": "2026-12-21T20:20:57Z",
+   "source_text": "Link: https://words.filippo.io/yubikey-agent-pqc/. Discussed on Hacker News: 201 points, 39 comments. https://news.ycombinator.com/item?id=50984249",
+   "summary": "Yubikey-agent gains post-quantum SSH keys, a cryptography update discussed on Hacker News; no AI or formal methods link is stated.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 201,
+    "hn_comments": 39
+   },
+   "same_as": null,
+   "rank": 20817.336471
+  },
+  {
    "id": "u:eac6358bcb59ce20",
    "type": "blog",
    "source": "Hacker News (200+ points)",
@@ -129,7 +152,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 588,
+    "hn_points": 590,
     "hn_comments": 217
    },
    "same_as": null,
@@ -172,6 +195,25 @@
    "relevant": true,
    "same_as": null,
    "rank": 20818.829437
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/653267174",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "FLT Speedrun",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/FLT.20Speedrun/near/653267174",
+   "authors": [
+    "Andrew Sutherland"
+   ],
+   "published": "2026-12-20T14:45:16Z",
+   "fetched": "2026-12-21T20:20:57Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 34 messages from 17 people. The OAI proof of FLT can be compressed to under 80K lines (but I don't think number of lines is the right metric). I was actually on the verge of publishing an FLT speedrun contest last night when I got distracted by the BSD news, but I will post it later today (we have to get it down to something that will fit in the margin!)",
+   "summary": "Lean Zulip discussion about compressing the OAI formal proof of Fermat's Last Theorem and an upcoming FLT speedrun contest.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20818.709506
   },
   {
    "id": "u:c5a6be353f428081",
@@ -333,7 +375,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 384,
-    "hn_comments": 292
+    "hn_comments": 294
    },
    "same_as": null,
    "group": "u:53b2031ed3417b77",
@@ -7975,48 +8017,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20799.902805
-  },
-  {
-   "id": "u:81b204f10d7b2b76",
-   "type": "news",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
-   "url": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with",
-   "authors": [
-    "testiam"
-   ],
-   "published": "2026-12-01T15:55:17Z",
-   "fetched": "2026-12-01T16:29:31Z",
-   "source_text": "Link: https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/. Discussed on Hacker News: 6 points, 0 comments. https://news.ycombinator.com/item?id=50716524",
-   "summary": "A Reddit post describes AI agents optimizing machine code beyond -O3 with equivalence proved in Lean 4, linked from a Hacker News discussion with few points.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20799.758129
-  },
-  {
-   "id": "arxiv:2612.01482",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task",
-   "url": "https://arxiv.org/abs/2612.01482",
-   "authors": [
-    "Wenjie Zhang",
-    "Yun Lin",
-    "Zining He",
-    "Meiqi Wu",
-    "Jin Song Dong"
-   ],
-   "published": "2026-12-01T10:26:08Z",
-   "fetched": "2026-12-02T15:26:37Z",
-   "source_text": "LLMs now generate large amounts of usable code, but formal verification can certify it only against a specification, and in practice the intended specification usually exists only as an informal natural-language comment. We study Formal Specification Synthesis: given a natural-language requirement and a fixed formal signature, synthesize a Lean specification of the intended input-output relation. Direct LLM translation makes formalization choices, such as relation shape, guard scope, and collection semantics, implicitly in one step, and often yields plausible but under-constrained…",
-   "summary": "SpecBridge studies synthesizing Lean specifications from natural-language requirements to support formal specification synthesis for verified code.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20802.434815
   }
  ]
 }
