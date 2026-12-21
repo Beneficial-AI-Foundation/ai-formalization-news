@@ -1,0 +1,12 @@
+/-
+The Lean backend of the news pipeline (issue #18): the library `News`, run by `news-lean`.
+docs/LEAN_BACKEND.md says what it must match; docs/IMPLEMENTATION_NOTES.md (D59 onward) why it is
+built as it is.
+-/
+import News.Json.Raw
+import News.Json.Read
+import News.Json.Policy
+import News.Json.Write
+import News.Text.TitleStarts
+import News.Eval.Registry
+import News.Eval.Driver

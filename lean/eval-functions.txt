@@ -1,0 +1,5 @@
+# The driver's functions this build of news-lean answers (docs/LEAN_BACKEND.md, "The single-function
+# driver"; D59). One a line: the name, then `skip=REASON` for each skip the harness may make on its
+# lines, which the registry in News/Eval/Registry.lean must implement (`lake test` checks the two
+# agree). CI passes the names to `python -m news.eval_inputs --only`.
+title_starts_with

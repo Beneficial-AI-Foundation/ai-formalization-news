@@ -1,0 +1,68 @@
+name: Lean weekly
+
+# The long comparisons of `news-lean eval` with `python -m news.eval` (docs/IMPLEMENTATION_NOTES.md,
+# D59): generated calls in volume over several seeds, and every code point (tests/lean/sweep.py).
+# Only main's code runs here, by the schedule or by hand, with the same limits as lean.yml: read
+# access to the contents, no secrets, no token in its environment, checkouts without credentials.
+on:
+  schedule:
+    - cron: "41 4 * * 1"   # Mondays, 04:41 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-weekly
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    # A manual run can name another branch; only main's code runs here.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Restore the Lean toolchain
+        id: toolchain
+        uses: actions/cache/restore@v6
+        with:
+          path: ~/.elan
+          key: lean-toolchain-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain') }}-${{ hashFiles('lean/scripts/install-elan.sh') }}
+
+      - name: Install elan (pinned) and the Lean toolchain
+        if: steps.toolchain.outputs.cache-hit != 'true'
+        run: lean/scripts/install-elan.sh
+
+      - name: Put elan on the path
+        run: echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build, with warnings as errors
+        working-directory: lean
+        run: lake build --wfail
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # 200,000 calls of each function named, for each of five seeds new every week. The volume run
+      # is for the functions whose calls are short and whose inputs are open-ended: title starts now,
+      # and normalize_url, make_id and link_id when the links join the build (phase 1e); document
+      # functions, whose calls are long, stay out of it.
+      - name: Compare with Python on generated calls in volume
+        run: |
+          for n in 1 2 3 4 5; do
+            lean/scripts/parity.sh generated "$(( GITHUB_RUN_NUMBER * 10 + n ))" 200000 title_starts_with
+          done
+
+      - name: Compare with Python on every code point
+        run: lean/scripts/parity.sh sweep

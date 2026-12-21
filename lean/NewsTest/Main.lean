@@ -1,0 +1,62 @@
+/-
+`lake test`: the unit tests, the harness's own tests, the harness on the hand-written cases
+(`tests/fixtures/eval/`), and the protocol through real pipes. Exit 1 on any failure.
+-/
+import News
+import NewsTest.Util
+import NewsTest.Units
+import NewsTest.Harness
+import NewsTest.Protocol
+
+open NewsTest News.Eval
+
+/-- The repository's top folder: this program is `lean/.lake/build/bin/news_test`. -/
+def repoRoot : IO System.FilePath := do
+  let exe ← IO.appPath
+  let some bin := exe.parent | throw (IO.userError "no folder for the test program")
+  let root := bin / ".." / ".." / ".." / ".."
+  unless ← (root / "lean" / "eval-functions.txt").pathExists do
+    throw (IO.userError s!"{root} holds no lean/eval-functions.txt")
+  return root
+
+def report (name : String) (c : Checks) : IO Bool := do
+  IO.println s!"{name}: {c.ran - c.failures.size} of {c.ran} checks passed"
+  for f in c.failures do IO.println s!"  FAIL {f}"
+  return c.failures.isEmpty
+
+def main : IO UInt32 := do
+  let root ← repoRoot
+  let fixture (path : String) := readRepo root path
+  let mut ok := true
+  ok := (← report "line writer (golden from Python)" (Units.writer (← fixture "tests/fixtures/lean/line-writer.txt"))) && ok
+  ok := (← report "finite as a double (golden from Python)" (Units.rankFinite (← fixture "tests/fixtures/lean/rank-finite.txt"))) && ok
+  ok := (← report "driver lines of raw bytes (golden from Python)" (Units.driverLines (← fixture "tests/fixtures/lean/driver-lines.txt"))) && ok
+  ok := (← report "reader and policies" Units.reader) && ok
+  ok := (← report "large numbers" Units.largeNumbers) && ok
+  ok := (← report "failing streams" (← Units.failingStreams)) && ok
+  ok := (← report "title starts" Units.titleStarts) && ok
+  ok := (← report "harness self-tests" Harness.selfTests) && ok
+  -- The harness on the hand-written cases.
+  let declaredText ← IO.FS.readFile (root / "lean" / "eval-functions.txt")
+  match Harness.parseDeclared declaredText with
+  | .error e => IO.println s!"FAIL {e}"; ok := false
+  | .ok declared =>
+    let mismatches := Harness.checkDeclared registry declared
+    for m in mismatches do IO.println s!"FAIL eval-functions.txt: {m}"
+    ok := mismatches.isEmpty && ok
+    let mut pairs : Array Harness.Pair := #[]
+    let files := #[("cases.jsonl", "expected.jsonl"), ("cases-3.12.jsonl", "expected-3.12.jsonl")]
+    for (cases, expected) in files do
+      match Harness.pairsOf cases (← fixture s!"tests/fixtures/eval/{cases}") (← fixture s!"tests/fixtures/eval/{expected}") with
+      | .ok ps => pairs := pairs ++ ps
+      | .error e => IO.println s!"FAIL {e}"; ok := false
+    let r := Harness.run registry declared pairs answer
+    IO.println "harness on tests/fixtures/eval/:"
+    for l in r.fileLines (files.map (·.1)) ++ r.lines do IO.println s!"  {l}"
+    for f in r.failures do IO.println s!"  FAIL {f}"
+    ok := r.failures.isEmpty && ok
+  -- The protocol, through the program itself.
+  let some bin := (← IO.appPath).parent | throw (IO.userError "no folder for the test program")
+  ok := (← report "protocol through pipes" (← Protocol.run (bin / "news-lean"))) && ok
+  IO.println (if ok then "all tests passed" else "TESTS FAILED")
+  return if ok then 0 else 1

@@ -1,0 +1,23 @@
+# The Lean backend (issue #18; docs/IMPLEMENTATION_NOTES.md, D59). Declarative: no code runs when
+# Lake reads this file. Core Lean and Std only, no other package.
+name = "news"
+defaultTargets = ["News", "news-lean", "NewsTest", "news_test"]
+testDriver = "news_test"
+
+[[lean_lib]]
+name = "News"
+
+[[lean_exe]]
+name = "news-lean"
+root = "Main"
+
+# The tests (`lake test`): the harness on the hand-written cases, the protocol through a pipe,
+# and unit tests. The protocol tests run the news-lean program, so it is built first.
+[[lean_lib]]
+name = "NewsTest"
+globs = ["NewsTest.+"]
+
+[[lean_exe]]
+name = "news_test"
+root = "NewsTest.Main"
+needs = ["news-lean"]

@@ -1,0 +1,25 @@
+null	null
+true	true
+false	false
+zero	0
+negative	-7
+int18	999999999999999999
+int18_negative	-999999999999999999
+int_big	1180591620717411303424
+text_empty	""
+text_plain	"Merge pull request #12 from x/y"
+text_quote_backslash_slash	"a \"b\" \\ c / d"
+text_controls	"\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f"
+text_del	"\u007f~ "
+text_latin1	"\u00e9 \u00fc \u00a0 \u0080 \u009f \u00ff"
+text_bmp	"\u2028\u2029 \ufeff \ufffe \uffff \u4e2d \u212a"
+text_astral	"\ud800\udc00 \ud83d\ude00 \udbff\udfff \ud835\udd3d"
+text_mixed	"\u00dcn\u00ef \"x\"\n\t\ud83d\udc69\u200d\ud83d\udcbb"
+array_empty	[]
+object_empty	{}
+arrays_nested	[[], [1, [2, [3, []]]], [[[]]]]
+object_key_order	{"b": 1, "a": 2, "c": {"z": null, "y": [true, false]}}
+object_escaped_keys	{"\u00e9\n": "v", "\"": "\\", "\ud83d\ude00": []}
+answer_ok	{"ok": true}
+answer_error	{"error": "bad_line"}
+answer_nested	{"ok": {"document": {"items": [{"id": "u:1", "rank": 3}]}, "unranked": ["u:2"]}}

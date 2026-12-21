@@ -908,7 +908,9 @@ Inputs:
   job runs; written with 3.12.16.
 - Generated calls: `python -m news.eval_inputs --seed N --size K` writes K calls of each function from
   the seed (100 by default), the same bytes on Python 3.10 and 3.12; the Lean side reads the file
-  rather than reproducing Python's random source.
+  rather than reproducing Python's random source. `--only NAME,...` (in either mode) writes only the
+  calls of the functions named, exactly the lines the full output holds for them, since each
+  function has its own random source: K × (the names) calls with `--seed`.
 - Calls on stored items: `python -m news.eval_inputs --data-dir DIR` writes, for every item of DIR's
   archive (with the config and synonyms), calls the hourly run makes: the item's link and dates; then
   the archive's order (on the rows as loaded: month files in name order, rows in file order),
@@ -921,6 +923,39 @@ Inputs:
   the stored `same_as` answers checked against every visible item. Each call's `note` names its item
   and argument, and a probe's ends `(probe)`. The whole corpus goes to standard output (`--size` is
   refused); it holds the archive's text, so it stays outside the repository.
+
+The Lean driver, `news-lean eval` (D59), is built with the Lean version `lean/lean-toolchain` pins,
+exactly (`leanprover/lean4:v4.37.1`), and core Lean and Std only. It answers the functions
+`lean/eval-functions.txt` lists, a few more with each pull request of phase 1, and reads its input
+one byte at a time, so a line is judged on its bytes (UTF-8 or not) and a client that sends one call
+and waits gets its answer. It decides a line in the order above: every rule of `bad_line` first, on
+the line's text alone and with no number converted (a `rank` past a double's range is found by
+comparing its digits with 2^1024 − 2^970, from which a decimal rounds to infinity); then
+`unknown_function`; then a name of the 20 that this build does not have yet is a fault (status 1,
+the line's number and `not in this build` on standard error), never `unknown_function`, which is a
+real answer; and only then do the arguments become values. A fault of a call (that one, or a
+function failing in a way no kind names) is told apart from a transport fault: reading the input or
+writing an answer failed (a closed pipe, a full disk). The driver stops at either with status 1 and
+the line's number on standard error, naming the operation for a transport fault, best effort, and a
+failed write is not tried again; Python's driver lets a transport failure escape as a traceback, so
+only faults of calls are compared, and no comparison sends a call that faults. The comparison
+follows from that:
+
+- On the hand-written cases (`lake test`), a line is compared when Python answered `bad_line` or
+  `unknown_function`, or when its function is in the build, unless a skip that
+  `lean/eval-functions.txt` declares for the function applies (such as comparing a function only
+  on lines Python answered `ok`, with the reason). The harness prints, for each function and each
+  of the two kinds, how many lines it compared, and for each declared skip how many it skipped. A
+  function of the build with no compared line, no compared line at all, or a skip not declared
+  fails it, as does any difference.
+- Generated and stored calls are made with `--only` and functions of the build (all of
+  `lean/eval-functions.txt`, or for generated calls those named; any other name is refused), by
+  Python 3.12, and compared as above (`lean/scripts/parity.sh`): exactly K generated calls of each
+  function named, and at least one stored call, since `--only` can leave out the 8 on the whole
+  archive; every call must be of a function named. Generated, stored and sweep calls stay in their
+  functions' domains, so a call of `title_starts_with` among them must be answered `{"ok": true}` or
+  `{"ok": false}`: two drivers that agree on an error kind for every call compared nothing. Error
+  kinds are compared on the hand-written cases.
 
 Python 3.10 and 3.12 read some dates differently: `parse_iso` uses `datetime.fromisoformat`, which
 from Python 3.11 also reads forms such as `20261123T031700Z`, a fraction of one digit or a comma
