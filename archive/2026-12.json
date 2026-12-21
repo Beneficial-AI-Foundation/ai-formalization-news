@@ -19,8 +19,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 382,
-    "hn_comments": 121
+    "hn_points": 486,
+    "hn_comments": 161
    },
    "same_as": null
   },
@@ -247,7 +247,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 379,
-    "hn_comments": 287
+    "hn_comments": 288
    },
    "same_as": null
   },
@@ -709,6 +709,49 @@
    "hidden": true
   },
   {
+   "id": "arxiv:2612.30879",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+   "url": "https://arxiv.org/abs/2612.30879",
+   "authors": [
+    "Luca Müller",
+    "Rolf Drechsler"
+   ],
+   "published": "2026-12-18T14:42:44Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verification of a whole class of circuits takes polynomial time, e.g., with Binary Decision Diagrams (BDDs). However, these bounds rest on long pen-and-paper case analyses over BDD sizes, and none of them has been proved by machine for all input widths. In this work, we formalize the adder results of previous PFV work in Lean 4 and Mathlib. On a semantic model of BDD size and of the cost of If-Then-Else…",
+   "summary": "Formalizes polynomial formal verification adder bounds for circuits in Lean 4 and Mathlib, with AI-written proofs tightening the bounds.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.30549",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores",
+   "url": "https://arxiv.org/abs/2612.30549",
+   "authors": [
+    "Zehao Lin"
+   ],
+   "published": "2026-12-18T11:37:36Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "When a Lean proof uses one direction of an equivalence, a dependency extractor may credit the equivalence itself, both directions, or the lemmas behind the chosen direction. How much does that choice matter to a retrieval score? We replace projections with their original component proofs and submit each rewrite to Lean's kernel. In a fixed sample of 1,834 mathlib modules, 2,090 of 2,573 rewritten consumers gain direct theorem references, while 927 lose transitive theorem references beyond the disappearing bundles. Holding rankings fixed, mean Recall@5 falls from 22.64% to 15.06% for a…",
+   "summary": "Measures how replacing Lean proof projections with component proofs changes premise retrieval scores over sampled mathlib modules, checked by the kernel.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:06b821fee92123e6",
    "type": "news",
    "source": "Hacker News",
@@ -749,6 +792,24 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.30114",
+   "type": "paper",
+   "source": "arXiv quant-ph",
+   "source_id": "arxiv-api",
+   "title": "Symmetry without inverses: sharing a quantum weight in equivariant quantum neural networks",
+   "url": "https://arxiv.org/abs/2612.30114",
+   "authors": [
+    "Quoc Chuong Nguyen"
+   ],
+   "published": "2026-12-18T06:08:31Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Weight sharing and equivariance organize many neural networks: one set of parameters is reused at many places, and each layer commutes with a symmetry of the task. We study both principles when the shared weight is a quantum state available in a single copy and the symmetry is dephasing, which has no inverse. First, reuse makes a quantum weight classical: for devices with arbitrary quantum memory that receive their inputs one after the other, the best error over many uses converges to the distance from layers that measure the weight once and keep only the outcome. For symmetries given by…",
+   "summary": "Studies weight sharing and equivariance in quantum neural networks under dephasing symmetry, a machine-learning topic without formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "arxiv:2612.28652",
    "type": "paper",
    "source": "arXiv cs.PL",
@@ -767,6 +828,165 @@
    "score": 4,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.30042",
+   "type": "paper",
+   "source": "arXiv quant-ph",
+   "source_id": "arxiv-api",
+   "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
+   "url": "https://arxiv.org/abs/2612.30042",
+   "authors": [
+    "Le Chang",
+    "Kevin Ye",
+    "Junyi Liu",
+    "Xiaodi Wu",
+    "Mingsheng Ying",
+    "Runzhou Tao"
+   ],
+   "published": "2026-12-18T04:56:00Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking. In LOCC, parties may share entangled qubits in advance, perform quantum operations on their own qubits, and coordinate only through classical messages. Such protocols enable quantum-state transfer and entanglement-assisted gates between remote quantum processors. Verifying these protocols is essential, and it requires showing that the local actions of all parties, in every order the messages permit, jointly establish the intended global properties. Existing…",
+   "summary": "Presents a framework for compositional verification of LOCC quantum communication protocols, establishing global properties across message orders.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.29823",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+   "url": "https://arxiv.org/abs/2612.29823",
+   "authors": [
+    "Luis C. Lamb"
+   ],
+   "published": "2026-12-18T00:34:22Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems and technologies in safety-critical domains…",
+   "summary": "Describes a neurosymbolic operations methodology for deploying AI in industry, mentioning formal verification only in general terms.",
+   "score": 2,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.29792",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Refuto: Testing Formalized Mathematics by Interpretation",
+   "url": "https://arxiv.org/abs/2612.29792",
+   "authors": [
+    "Yifeng He",
+    "Xiaoyun Gong",
+    "Yinzhe Zhao",
+    "Jicheng Wang",
+    "Wenbo Chen",
+    "Hao Chen"
+   ],
+   "published": "2026-12-17T23:50:55Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "A mechanized proof can establish the wrong theorem: the kernel checks that a formal statement follows from its assumptions, not that it matches the public claim. We call that unchecked link the formalization's reading. Even hundreds of proved theorems can leave a definition unconstrained. When we altered a Lean definition of graph $r$-degeneracy to accept every graph at $r=0$, all 812 theorems in the module still checked unchanged. Checking equivalence with a manuscript transcription (a reference) misses this gap, because equivalence with a proved theorem reduces to proving the reference. We…",
+   "summary": "Refuto tests whether Lean formalizations match their intended statements by interpretation, addressing unchecked gaps between formal and public claims.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.29783",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Cut Generation with Large Language Models and Formal Verification",
+   "url": "https://arxiv.org/abs/2612.29783",
+   "authors": [
+    "Yuan Sun",
+    "Andreas T. Ernst",
+    "Xiaodong Li",
+    "Angus Kenny",
+    "Simon Bowly"
+   ],
+   "published": "2026-12-17T23:36:57Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we develop a Neuro-Symbolic Cut Generation (NSCG) framework to automate this process. We use a large language model (LLM) to propose cut families and their separation algorithms, while Lean 4 checks their mathematical properties required. For each generated family, the LLM needs to prove that every cut is valid for the…",
+   "summary": "Neuro-symbolic framework where an LLM proposes mixed integer programming cut families and Lean 4 checks their validity proofs.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.29781",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+   "url": "https://arxiv.org/abs/2612.29781",
+   "authors": [
+    "T. J. Barton",
+    "DX Research Group"
+   ],
+   "published": "2026-12-17T23:36:22Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop…",
+   "summary": "Audits long-context multi-model agent sessions for mathematical discovery, focusing on token budgets and file-edit recall rather than formal proof.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.29770",
+   "type": "paper",
+   "source": "arXiv q-fin.TR",
+   "source_id": "arxiv-api",
+   "title": "The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+   "url": "https://arxiv.org/abs/2612.29770",
+   "authors": [
+    "Alexander Litchev",
+    "Michael Okeke",
+    "Maksymilian Sieklinksi",
+    "Nick Firoozye",
+    "Philip Treleaven"
+   ],
+   "published": "2026-12-17T23:07:53Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Errors in limit order book reconstruction, such as stale queue positions or incorrect cached volumes, can distort simulated fills. We present the Verified Market Simulator (VMS), a formally verified engine that reconstructs the book and tracks the queue position of every resting order from historical order-by-order data. The engine is developed in Rocq and extracted to OCaml 5. We prove that its size-augmented AVL queues refine a functional list specification over whole message traces, with identical queue-position deltas. The proofs establish book-invariant preservation and price-level time…",
+   "summary": "Presents a formally verified limit order book engine developed in Rocq and extracted to OCaml, with proofs of book invariants and queue-position refinement.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.29533",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Split Safety for Tabular Data Handling: An Algebra and a Completeness Theorem",
+   "url": "https://arxiv.org/abs/2612.29533",
+   "authors": [
+    "Paulo Giovani de Faria Zeferino",
+    "Filipe Alves Neto Verri",
+    "Marcos Gonçalves Quiles"
+   ],
+   "published": "2026-12-17T19:00:19Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "We propose a small algebra of operations on indexed tables and formalize a property of central importance for statistical data handling, split invariance: the requirement that an operation commute with the recombination of disjoint pieces of a table. Split invariance is what prevents an operation from depending on the usually unknown way a dataset was sampled, and so it is a sufficient, machine-checkable guard against data leakage between training and test data. We model a table as a key-indexed family of multisets of rows; this makes recombination a commutative monoid and lets every result…",
+   "summary": "Proposes an algebra of operations on indexed tables built around split invariance, a property guarding against train-test data leakage.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
   },
   {
    "id": "u:98485e87b11cdb2c",
@@ -4514,6 +4734,26 @@
     "hn_points": 29,
     "hn_comments": 3
    }
+  },
+  {
+   "id": "arxiv:2612.30913",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The Parametricity Axiom",
+   "url": "https://arxiv.org/abs/2612.30913",
+   "authors": [
+    "Jem Lord"
+   ],
+   "published": "2026-12-09T01:40:15Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "A new approach to parametric polymorphism is proposed: postulating a single general-purpose parametricity axiom, which may be directly assumed in many dependent type theories and proof assistants. The parametricity axiom implies special properties of the category of sets; this enables the derivation of parametricity results inside the theory using elementary reasoning. These properties hold for a wide range of categories and imply results such as automatic naturality of transformations, correctness of impredicative encodings, and higher coherence properties for wild categories. The…",
+   "summary": "Proposes a single parametricity axiom for dependent type theories and proof assistants, deriving parametricity results such as naturality inside the theory.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ]
   },
   {
    "id": "arxiv:2612.14040",

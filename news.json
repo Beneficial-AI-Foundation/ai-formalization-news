@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T04:23:04Z",
+ "updated": "2026-12-21T06:36:01Z",
  "items": [
   {
    "id": "u:eac6358bcb59ce20",
@@ -19,8 +19,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 382,
-    "hn_comments": 121
+    "hn_points": 486,
+    "hn_comments": 161
    },
    "same_as": null,
    "rank": 20817.282166
@@ -204,7 +204,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 379,
-    "hn_comments": 287
+    "hn_comments": 288
    },
    "same_as": null,
    "group": "u:53b2031ed3417b77",
@@ -682,6 +682,51 @@
    "rank": 20816.768522
   },
   {
+   "id": "arxiv:2612.30879",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+   "url": "https://arxiv.org/abs/2612.30879",
+   "authors": [
+    "Luca Müller",
+    "Rolf Drechsler"
+   ],
+   "published": "2026-12-18T14:42:44Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verification of a whole class of circuits takes polynomial time, e.g., with Binary Decision Diagrams (BDDs). However, these bounds rest on long pen-and-paper case analyses over BDD sizes, and none of them has been proved by machine for all input widths. In this work, we formalize the adder results of previous PFV work in Lean 4 and Mathlib. On a semantic model of BDD size and of the cost of If-Then-Else…",
+   "summary": "Formalizes polynomial formal verification adder bounds for circuits in Lean 4 and Mathlib, with AI-written proofs tightening the bounds.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20819.613009
+  },
+  {
+   "id": "arxiv:2612.30549",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores",
+   "url": "https://arxiv.org/abs/2612.30549",
+   "authors": [
+    "Zehao Lin"
+   ],
+   "published": "2026-12-18T11:37:36Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "When a Lean proof uses one direction of an equivalence, a dependency extractor may credit the equivalence itself, both directions, or the lemmas behind the chosen direction. How much does that choice matter to a retrieval score? We replace projections with their original component proofs and submit each rewrite to Lean's kernel. In a fixed sample of 1,834 mathlib modules, 2,090 of 2,573 rewritten consumers gain direct theorem references, while 927 lose transitive theorem references beyond the disappearing bundles. Holding rankings fixed, mean Recall@5 falls from 22.64% to 15.06% for a…",
+   "summary": "Measures how replacing Lean proof projections with component proofs changes premise retrieval scores over sampled mathlib modules, checked by the kernel.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20819.484444
+  },
+  {
    "id": "u:06b821fee92123e6",
    "type": "news",
    "source": "Hacker News",
@@ -743,6 +788,109 @@
    "relevant": true,
    "same_as": null,
    "rank": 20819.208333
+  },
+  {
+   "id": "arxiv:2612.30042",
+   "type": "paper",
+   "source": "arXiv quant-ph",
+   "source_id": "arxiv-api",
+   "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
+   "url": "https://arxiv.org/abs/2612.30042",
+   "authors": [
+    "Le Chang",
+    "Kevin Ye",
+    "Junyi Liu",
+    "Xiaodi Wu",
+    "Mingsheng Ying",
+    "Runzhou Tao"
+   ],
+   "published": "2026-12-18T04:56:00Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking. In LOCC, parties may share entangled qubits in advance, perform quantum operations on their own qubits, and coordinate only through classical messages. Such protocols enable quantum-state transfer and entanglement-assisted gates between remote quantum processors. Verifying these protocols is essential, and it requires showing that the local actions of all parties, in every order the messages permit, jointly establish the intended global properties. Existing…",
+   "summary": "Presents a framework for compositional verification of LOCC quantum communication protocols, establishing global properties across message orders.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20816.300293
+  },
+  {
+   "id": "arxiv:2612.29792",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Refuto: Testing Formalized Mathematics by Interpretation",
+   "url": "https://arxiv.org/abs/2612.29792",
+   "authors": [
+    "Yifeng He",
+    "Xiaoyun Gong",
+    "Yinzhe Zhao",
+    "Jicheng Wang",
+    "Wenbo Chen",
+    "Hao Chen"
+   ],
+   "published": "2026-12-17T23:50:55Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "A mechanized proof can establish the wrong theorem: the kernel checks that a formal statement follows from its assumptions, not that it matches the public claim. We call that unchecked link the formalization's reading. Even hundreds of proved theorems can leave a definition unconstrained. When we altered a Lean definition of graph $r$-degeneracy to accept every graph at $r=0$, all 812 theorems in the module still checked unchanged. Checking equivalence with a manuscript transcription (a reference) misses this gap, because equivalence with a proved theorem reduces to proving the reference. We…",
+   "summary": "Refuto tests whether Lean formalizations match their intended statements by interpretation, addressing unchecked gaps between formal and public claims.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20818.993692
+  },
+  {
+   "id": "arxiv:2612.29783",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Cut Generation with Large Language Models and Formal Verification",
+   "url": "https://arxiv.org/abs/2612.29783",
+   "authors": [
+    "Yuan Sun",
+    "Andreas T. Ernst",
+    "Xiaodong Li",
+    "Angus Kenny",
+    "Simon Bowly"
+   ],
+   "published": "2026-12-17T23:36:57Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we develop a Neuro-Symbolic Cut Generation (NSCG) framework to automate this process. We use a large language model (LLM) to propose cut families and their separation algorithms, while Lean 4 checks their mathematical properties required. For each generated family, the LLM needs to prove that every cut is valid for the…",
+   "summary": "Neuro-symbolic framework where an LLM proposes mixed integer programming cut families and Lean 4 checks their validity proofs.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20818.983993
+  },
+  {
+   "id": "arxiv:2612.29770",
+   "type": "paper",
+   "source": "arXiv q-fin.TR",
+   "source_id": "arxiv-api",
+   "title": "The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+   "url": "https://arxiv.org/abs/2612.29770",
+   "authors": [
+    "Alexander Litchev",
+    "Michael Okeke",
+    "Maksymilian Sieklinksi",
+    "Nick Firoozye",
+    "Philip Treleaven"
+   ],
+   "published": "2026-12-17T23:07:53Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Errors in limit order book reconstruction, such as stale queue positions or incorrect cached volumes, can distort simulated fills. We present the Verified Market Simulator (VMS), a formally verified engine that reconstructs the book and tracks the queue position of every resting order from historical order-by-order data. The engine is developed in Rocq and extracted to OCaml 5. We prove that its size-augmented AVL queues refine a functional list specification over whole message traces, with identical queue-position deltas. The proofs establish book-invariant preservation and price-level time…",
+   "summary": "Presents a formally verified limit order book engine developed in Rocq and extracted to OCaml, with proofs of book invariants and queue-position refinement.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20818.963808
   },
   {
    "id": "u:98485e87b11cdb2c",
@@ -4078,6 +4226,27 @@
     "hn_comments": 3
    },
    "rank": 20812.47727
+  },
+  {
+   "id": "arxiv:2612.30913",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The Parametricity Axiom",
+   "url": "https://arxiv.org/abs/2612.30913",
+   "authors": [
+    "Jem Lord"
+   ],
+   "published": "2026-12-09T01:40:15Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "A new approach to parametric polymorphism is proposed: postulating a single general-purpose parametricity axiom, which may be directly assumed in many dependent type theories and proof assistants. The parametricity axiom implies special properties of the category of sets; this enables the derivation of parametricity results inside the theory using elementary reasoning. These properties hold for a wide range of categories and imply results such as automatic naturality of transformations, correctness of impredicative encodings, and higher coherence properties for wild categories. The…",
+   "summary": "Proposes a single parametricity axiom for dependent type theories and proof assistants, deriving parametricity results such as naturality inside the theory.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "rank": 20810.069618
   },
   {
    "id": "arxiv:2612.14040",
@@ -7773,184 +7942,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20799.281913
-  },
-  {
-   "id": "u:2d1d4af35d80d385",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell & Whitehead. For the first…",
-   "url": "https://mathstodon.xyz/@MDR/117708813468021714",
-   "authors": [
-    "@MDR@mathstodon.xyz"
-   ],
-   "published": "2026-12-01T02:59:15Z",
-   "fetched": "2026-12-01T03:33:36Z",
-   "source_text": "This thread is dedicated to record/announce the progress on deep embedding for Principia Mathematica by Russell & Whitehead. For the first milestone: look at this cute baby, he's saying hello world #RocqProver #TheoremProving #formalverification #AI4Math #typetheory #PrincipiaMathematica",
-   "summary": "A Mastodon thread announcing progress on a deep embedding of Principia Mathematica in the Rocq proof assistant, starting with a hello world milestone.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20799.219217
-  },
-  {
-   "id": "u:a9b7ffe2fbe75ac9",
-   "type": "news",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "Anthropic Papers on Lattice Attacks",
-   "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
-   "authors": [
-    "j2kun"
-   ],
-   "published": "2026-11-30T23:02:12Z",
-   "fetched": "2026-11-30T23:21:18Z",
-   "source_text": "Link: https://github.com/anthropics/formal-math/tree/main/lattices. Discussed on Hacker News: 6 points, 1 comments. https://news.ycombinator.com/item?id=50707914",
-   "summary": "Hacker News link to Anthropic's formal-math repository collection of papers on lattice attacks. The text is too thin to confirm formal content.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:14d23998f9e80a28",
-   "group": "u:14d23998f9e80a28",
-   "rank": 20801.871042
-  },
-  {
-   "id": "u:008e79103fab3d63",
-   "type": "paper",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "authors": [
-    "Skrillor"
-   ],
-   "published": "2026-11-30T23:00:42Z",
-   "fetched": "2026-11-30T23:21:18Z",
-   "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf. Discussed on Hacker News: 29 points, 4 comments. https://news.ycombinator.com/item?id=50707904",
-   "summary": "Paper on galactic quasi-polynomial quantum algorithms for integral and module lattices, hosted in a formal-math repository. The text is too thin to confirm…",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20794.958819
-  },
-  {
-   "id": "u:56333e76468c808e",
-   "type": "news",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-   "url": "https://cirg.org/statements/1?dedupe=",
-   "authors": [
-    "nwcs"
-   ],
-   "published": "2026-11-30T22:55:32Z",
-   "fetched": "2026-12-01T00:57:14Z",
-   "source_text": "Link: https://cirg.org/statements/1/?dedupe. Discussed on Hacker News: 241 points, 158 comments. https://news.ycombinator.com/item?id=50707834",
-   "summary": "A CIRG statement assessing Anthropic's findings on lattice cryptography, with a Hacker News discussion linked; the text is thin, so formal-methods content is…",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:0e3bf56e0ae9b22b",
-   "group": "u:0e3bf56e0ae9b22b",
-   "rank": 20799.049969
-  },
-  {
-   "id": "u:0e3bf56e0ae9b22b",
-   "type": "news",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "url": "https://cirg.org/statements/1",
-   "authors": [
-    "nwcs"
-   ],
-   "published": "2026-11-30T22:55:32Z",
-   "fetched": "2026-12-01T05:29:21Z",
-   "source_text": "Link: https://cirg.org/statements/1/. Discussed on Hacker News: 447 points, 267 comments. https://news.ycombinator.com/item?id=50707834",
-   "summary": "Initial assessment of Anthropic's findings on lattice cryptography, a statement from cirg.org discussed on Hacker News.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:56333e76468c808e",
-   "group": "u:0e3bf56e0ae9b22b",
-   "rank": 20799.049969
-  },
-  {
-   "id": "u:04092bee77c6b97e",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "ACPOG, a Lean 4 proof checker for exact model counting",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/ACPOG.2C.20a.20Lean.204.20proof.20checker.20for.20exact.20model.20counting/near/644897125",
-   "authors": [
-    "deyvium"
-   ],
-   "published": "2026-11-30T22:44:05Z",
-   "fetched": "2026-11-30T23:21:18Z",
-   "source_text": "Hi everyone, When a SAT solver says a formula has a solution, checking the answer is easy because the solver can just hand you that solution. Model counting is different. If a counter says a formula has 4,194,304 solutions, or reports a weighted sum, you cannot check that number by hand. A quiet bug in the solver can give the wrong answer with no warning at all. Existing verified model counters solve this by certifying decision-DNNF circuits. That works well for many formulas, but those circuits grow exponentially on structured problems like large parity systems or planar matching grids…",
-   "summary": "Announces ACPOG, a Lean 4 proof checker that certifies exact model counts, addressing silent solver bugs in counting.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.94728
-  },
-  {
-   "id": "u:14d23998f9e80a28",
-   "type": "lean",
-   "source": "Anthropic formal-math (GitHub)",
-   "source_id": "anthropic-formal-math",
-   "title": "Add lattices: four papers and their Lean formalization",
-   "url": "https://github.com/anthropics/formal-math/commit/44431b0b294e191241f480adc840c811fda1f44e",
-   "authors": [
-    "zygi-anthropic"
-   ],
-   "published": "2026-11-30T20:54:18Z",
-   "fetched": "2026-11-30T23:21:18Z",
-   "source_text": "Add lattices: four papers and their Lean formalization",
-   "summary": "Commit adding four lattice papers and their Lean formalization to the Anthropic formal-math repository.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:a9b7ffe2fbe75ac9",
-   "group": "u:14d23998f9e80a28",
-   "rank": 20801.871042
-  },
-  {
-   "id": "u:1892041b9673a0f0",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "A \"Counterexamples in Topology\" style database",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/A.20.22Counterexamples.20in.20Topology.22.20style.20database/near/644867558",
-   "authors": [
-    "David R. MacIver"
-   ],
-   "published": "2026-11-30T20:40:03Z",
-   "fetched": "2026-12-02T10:27:22Z",
-   "source_text": "Discussed on the Lean Zulip in #AI authored projects: 12 messages from 5 people. It's currently a very rough work in progress, but it occurred to me recently that the current LLM + Lean era was a good time for me to rekindle an old interest I had in an updated and searchable version of \"Counterexamples in Topology\", and that this problem was extremely well suited to an [Equational Theories](https://teorth.github.io/equational_theories/) style project where you could basically enumeate all of the possible theorems and ask an LLM to resolve whether they're true or not. It's still a rough work…",
-   "summary": "A Lean Zulip project proposes an updated, searchable Counterexamples in Topology database, using an Equational Theories style approach with LLMs resolving…",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.955883
-  },
-  {
-   "id": "arxiv:2611.41820",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
-   "url": "https://arxiv.org/abs/2611.41820",
-   "authors": [
-    "Ke Zhang",
-    "Pengzhen Lin",
-    "Zhouxing Shi",
-    "Maziar Raissi"
-   ],
-   "published": "2026-11-30T18:27:01Z",
-   "fetched": "2026-12-02T15:26:37Z",
-   "source_text": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-tuning, is served with vLLM on four A100 80 GB GPUs and drives one tool-calling agent per problem, while the node's CPUs compile, measure and search around it. The agent edits the reference proof…",
-   "summary": "Describes an open-weight LLM agent for Lean 4 proof refactoring, entered in the Lean Refactor Arena, running on four A100 GPUs.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20798.863499
   }
  ]
 }

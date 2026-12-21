@@ -410,6 +410,30 @@
    ""
   ],
   [
+   "arxiv:2612.30879",
+   "paper",
+   "arXiv cs.LO",
+   "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+   "https://arxiv.org/abs/2612.30879",
+   "2026-12-18T14:42:44Z",
+   "Formalizes polynomial formal verification adder bounds for circuits in Lean 4 and Mathlib, with AI-written proofs tightening the bounds.",
+   "Luca Müller, Rolf Drechsler",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.30549",
+   "paper",
+   "arXiv cs.LO",
+   "What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores",
+   "https://arxiv.org/abs/2612.30549",
+   "2026-12-18T11:37:36Z",
+   "Measures how replacing Lean proof projections with component proofs changes premise retrieval scores over sampled mathlib modules, checked by the kernel.",
+   "Zehao Lin",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:06b821fee92123e6",
    "news",
    "Hacker News",
@@ -443,6 +467,54 @@
    "Presents a Rocq-verified low-level regex matcher implementing PikeVM, derived to C and linked to Warblre JavaScript semantics and CompCert.",
    "Kacper F. Korban, Aur\\`ele Barri\\`ere, Cl\\'ement Pit-Claudel",
    "arxiv-rss",
+   ""
+  ],
+  [
+   "arxiv:2612.30042",
+   "paper",
+   "arXiv quant-ph",
+   "A Framework for Compositional Verification of LOCC Quantum Protocols",
+   "https://arxiv.org/abs/2612.30042",
+   "2026-12-18T04:56:00Z",
+   "Presents a framework for compositional verification of LOCC quantum communication protocols, establishing global properties across message orders.",
+   "Le Chang, Kevin Ye, Junyi Liu, Xiaodi Wu, Mingsheng Ying",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.29792",
+   "paper",
+   "arXiv cs.PL",
+   "Refuto: Testing Formalized Mathematics by Interpretation",
+   "https://arxiv.org/abs/2612.29792",
+   "2026-12-17T23:50:55Z",
+   "Refuto tests whether Lean formalizations match their intended statements by interpretation, addressing unchecked gaps between formal and public claims.",
+   "Yifeng He, Xiaoyun Gong, Yinzhe Zhao, Jicheng Wang, Wenbo Chen",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.29783",
+   "paper",
+   "arXiv cs.AI",
+   "Cut Generation with Large Language Models and Formal Verification",
+   "https://arxiv.org/abs/2612.29783",
+   "2026-12-17T23:36:57Z",
+   "Neuro-symbolic framework where an LLM proposes mixed integer programming cut families and Lean 4 checks their validity proofs.",
+   "Yuan Sun, Andreas T. Ernst, Xiaodong Li, Angus Kenny, Simon Bowly",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.29770",
+   "paper",
+   "arXiv q-fin.TR",
+   "The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+   "https://arxiv.org/abs/2612.29770",
+   "2026-12-17T23:07:53Z",
+   "Presents a formally verified limit order book engine developed in Rocq and extracted to OCaml, with proofs of book invariants and queue-position refinement.",
+   "Alexander Litchev, Michael Okeke, Maksymilian Sieklinksi, Nick Firoozye, Philip Treleaven",
+   "arxiv-api",
    ""
   ],
   [
@@ -2326,6 +2398,18 @@
    "2026-12-09T01:52:53Z",
    "LePallas is a Lean 4 framework that formally verifies TPU Pallas kernels against tiling, DMA synchronization and JAX reference defects.",
    "Tianle Liu, Zeyu Wang, Sihan Liu, Yiheng Duan, Chuan He",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.30913",
+   "paper",
+   "arXiv cs.LO",
+   "The Parametricity Axiom",
+   "https://arxiv.org/abs/2612.30913",
+   "2026-12-09T01:40:15Z",
+   "Proposes a single parametricity axiom for dependent type theories and proof assistants, deriving parametricity results such as naturality inside the theory.",
+   "Jem Lord",
    "arxiv-api",
    ""
   ],

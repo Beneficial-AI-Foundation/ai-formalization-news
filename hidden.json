@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T00:43:17Z",
+ "updated": "2026-12-21T06:36:01Z",
  "items": [
   {
    "id": "u:3c08a64fa2aff8e8",
@@ -77,6 +77,88 @@
    "relevant": true,
    "hidden": true,
    "rank": 20819.626609
+  },
+  {
+   "id": "arxiv:2612.30114",
+   "type": "paper",
+   "source": "arXiv quant-ph",
+   "source_id": "arxiv-api",
+   "title": "Symmetry without inverses: sharing a quantum weight in equivariant quantum neural networks",
+   "url": "https://arxiv.org/abs/2612.30114",
+   "authors": [
+    "Quoc Chuong Nguyen"
+   ],
+   "published": "2026-12-18T06:08:31Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Weight sharing and equivariance organize many neural networks: one set of parameters is reused at many places, and each layer commutes with a symmetry of the task. We study both principles when the shared weight is a quantum state available in a single copy and the symmetry is dephasing, which has no inverse. First, reuse makes a quantum weight classical: for devices with arbitrary quantum memory that receive their inputs one after the other, the best error over many uses converges to the distance from layers that measure the weight once and keep only the outcome. For symmetries given by…",
+   "summary": "Studies weight sharing and equivariance in quantum neural networks under dephasing symmetry, a machine-learning topic without formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20805.255914
+  },
+  {
+   "id": "arxiv:2612.29823",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+   "url": "https://arxiv.org/abs/2612.29823",
+   "authors": [
+    "Luis C. Lamb"
+   ],
+   "published": "2026-12-18T00:34:22Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems and technologies in safety-critical domains…",
+   "summary": "Describes a neurosymbolic operations methodology for deploying AI in industry, mentioning formal verification only in general terms.",
+   "score": 2,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20812.023866
+  },
+  {
+   "id": "arxiv:2612.29781",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+   "url": "https://arxiv.org/abs/2612.29781",
+   "authors": [
+    "T. J. Barton",
+    "DX Research Group"
+   ],
+   "published": "2026-12-17T23:36:22Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop…",
+   "summary": "Audits long-context multi-model agent sessions for mathematical discovery, focusing on token budgets and file-edit recall rather than formal proof.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20804.983588
+  },
+  {
+   "id": "arxiv:2612.29533",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Split Safety for Tabular Data Handling: An Algebra and a Completeness Theorem",
+   "url": "https://arxiv.org/abs/2612.29533",
+   "authors": [
+    "Paulo Giovani de Faria Zeferino",
+    "Filipe Alves Neto Verri",
+    "Marcos Gonçalves Quiles"
+   ],
+   "published": "2026-12-17T19:00:19Z",
+   "fetched": "2026-12-21T06:36:01Z",
+   "source_text": "We propose a small algebra of operations on indexed tables and formalize a property of central importance for statistical data handling, split invariance: the requirement that an operation commute with the recombination of disjoint pieces of a table. Split invariance is what prevents an operation from depending on the usually unknown way a dataset was sampled, and so it is a sufficient, machine-checkable guard against data leakage between training and test data. We model a table as a key-indexed family of multisets of rows; this makes recombination a commutative monoid and lets every result…",
+   "summary": "Proposes an algebra of operations on indexed tables built around split invariance, a property guarding against train-test data leakage.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true,
+   "rank": 20804.791887
   },
   {
    "id": "arxiv:2612.28867",
