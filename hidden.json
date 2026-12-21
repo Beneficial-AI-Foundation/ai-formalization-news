@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-20T21:20:48Z",
+ "updated": "2026-12-21T00:43:17Z",
  "items": [
+  {
+   "id": "u:3c08a64fa2aff8e8",
+   "type": "social",
+   "source": "#isabelle on Mathstodon",
+   "source_id": "mathstodon-isabelle",
+   "title": "Isabelle is a workaholic. (Voted for on Patreon) #nsfw #nude #breasts #isabelle #animal_crossing #dog_girl #furry #anthro #office",
+   "url": "https://mastodon.social/@furrgroup/117821462559615534",
+   "authors": [
+    "@furrgroup@mastodon.social"
+   ],
+   "published": "2026-12-21T00:27:24Z",
+   "fetched": "2026-12-21T00:43:17Z",
+   "source_text": "Isabelle is a workaholic. (Voted for on Patreon) #nsfw #nude #breasts #isabelle #animal_crossing #dog_girl #furry #anthro #office",
+   "summary": "A furry-art Mastodon post about the Animal Crossing character Isabelle, unrelated to the Isabelle proof assistant despite the hashtag.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20808.019028
+  },
   {
    "id": "u:d3676469b102603b",
    "type": "news",
