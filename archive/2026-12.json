@@ -120,7 +120,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 201,
+    "hn_points": 205,
     "hn_comments": 39
    },
    "same_as": null
@@ -142,7 +142,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 590,
+    "hn_points": 594,
     "hn_comments": 217
    },
    "same_as": null
@@ -164,6 +164,22 @@
    "score": 1,
    "relevant": false,
    "hidden": true
+  },
+  {
+   "id": "u:996a2b0ffaad8494",
+   "type": "news",
+   "source": "OpenAI news",
+   "source_id": "openai-news",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "authors": [],
+   "published": "2026-12-21T00:00:00Z",
+   "fetched": "2026-12-21T21:20:18Z",
+   "source_text": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "summary": "OpenAI announces GPT-6.2 Cyber, a model for vulnerability research and binary reverse engineering, available through early access in Daybreak Red.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:96c0d2d40d3b01f4",
@@ -406,7 +422,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 384,
-    "hn_comments": 294
+    "hn_comments": 295
    },
    "same_as": null
   },
@@ -1097,7 +1113,14 @@
    "summary": "Audits long-context multi-model agent sessions for mathematical discovery, focusing on token budgets and file-edit recall rather than formal proof.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "also_from": [
+    "hf-daily-papers"
+   ],
+   "engagement": {
+    "hf_upvotes": 2
+   },
+   "earliest_published": "2026-12-16T19:00:00Z"
   },
   {
    "id": "arxiv:2612.29770",
@@ -1532,6 +1555,27 @@
    "summary": "A paper by Riccardo Brasca and Gabriella Clemente on synthetic differential geometry formalized in Lean, published in Archives of Formalized Mathematics.",
    "score": 4,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.29654",
+   "type": "paper",
+   "source": "Hugging Face Daily Papers",
+   "source_id": "hf-daily-papers",
+   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+   "url": "https://arxiv.org/abs/2612.29654",
+   "authors": [
+    "T. J. Barton"
+   ],
+   "published": "2026-12-16T19:00:00Z",
+   "fetched": "2026-12-21T21:20:18Z",
+   "source_text": "1 upvotes on Hugging Face. Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant Res_{3,3} in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an F_2-optimal…",
+   "summary": "Paper on division-free resultant circuits, subset-sum and elliptic-curve results, with 2,032 theorems machine-checked in Lean 4.37.0 across 11 standalone…",
+   "score": 4,
+   "relevant": true,
+   "engagement": {
+    "hf_upvotes": 1
+   },
    "same_as": null
   },
   {
@@ -4446,6 +4490,21 @@
    "score": 2,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "u:2217be69bc002c56",
+   "type": "news",
+   "source": "OpenAI news",
+   "source_id": "openai-news",
+   "title": "Firmware Vulnerability Research With Codex",
+   "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "authors": [],
+   "published": "2026-12-10T00:00:00Z",
+   "fetched": "2026-12-21T21:20:18Z",
+   "source_text": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+   "summary": "OpenAI describes how security teams use Codex to inspect firmware binaries, trace attack paths and validate findings on authorized devices.",
+   "score": 2,
+   "relevant": true
   },
   {
    "id": "arxiv:2612.15867",

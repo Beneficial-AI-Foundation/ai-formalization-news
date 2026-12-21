@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-21T20:20:57Z</updated>
+ <updated>2026-12-21T21:20:18Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -92,6 +92,18 @@ Related items:
   </author>
   <category term="blog" />
   <summary type="text">Blog post proposing that AI guardrails be enforced by law and verified by cryptography, discussed on Hacker News with 300 points. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://openai.com/index/introducing-gpt-6-2-cyber</id>
+  <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+  <link href="https://openai.com/index/introducing-gpt-6-2-cyber" rel="alternate" />
+  <published>2026-12-21T00:00:00Z</published>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <author>
+   <name>OpenAI news</name>
+  </author>
+  <category term="news" />
+  <summary type="text">OpenAI announces GPT-6.2 Cyber, a model for vulnerability research and binary reverse engineering, available through early access in Daybreak Red. (OpenAI news)</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@jnpn/117820847679543700</id>
@@ -707,17 +719,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Announcement reviving SciLean, a Lean library for scientific computing, with split-out libraries including NumLean for multidimensional arrays. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior</id>
-  <title>Condemn Alpöge and Anthropic's anti-scientific behavior</title>
-  <link href="https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior" rel="alternate" />
-  <published>2026-12-17T04:20:49Z</published>
-  <updated>2026-12-17T04:20:49Z</updated>
-  <author>
-   <name>sega_sai</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">A blog post criticising Alpöge and Anthropic over a disputed mathematical claim; the text is too thin to say more, and its link to formal proof is unclear. (Hacker News (200+ points))</summary>
  </entry>
 </feed>

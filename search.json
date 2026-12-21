@@ -98,6 +98,18 @@
    ""
   ],
   [
+   "u:996a2b0ffaad8494",
+   "news",
+   "OpenAI news",
+   "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "2026-12-21T00:00:00Z",
+   "OpenAI announces GPT-6.2 Cyber, a model for vulnerability research and binary reverse engineering, available through early access in Daybreak Red.",
+   "",
+   "openai-news",
+   ""
+  ],
+  [
    "u:96c0d2d40d3b01f4",
    "social",
    "#formalverification on Mathstodon",
@@ -791,6 +803,18 @@
    "A paper by Riccardo Brasca and Gabriella Clemente on synthetic differential geometry formalized in Lean, published in Archives of Formalized Mathematics.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "arxiv:2612.29654",
+   "paper",
+   "Hugging Face Daily Papers",
+   "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+   "https://arxiv.org/abs/2612.29654",
+   "2026-12-16T19:00:00Z",
+   "Paper on division-free resultant circuits, subset-sum and elliptic-curve results, with 2,032 theorems machine-checked in Lean 4.37.0 across 11 standalone…",
+   "T. J. Barton",
+   "hf-daily-papers",
    ""
   ],
   [
@@ -2243,6 +2267,18 @@
    "A Mastodon post announces that a merge request adding Rocq (formerly Coq) syntax highlighting to KDE's Syntax Highlighting Engine was accepted.",
    "@clementaubert@lipn.info",
    "mathstodon-rocq",
+   ""
+  ],
+  [
+   "u:2217be69bc002c56",
+   "news",
+   "OpenAI news",
+   "Firmware Vulnerability Research With Codex",
+   "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "2026-12-10T00:00:00Z",
+   "OpenAI describes how security teams use Codex to inspect firmware binaries, trace attack paths and validate findings on authorized devices.",
+   "",
+   "openai-news",
    ""
   ],
   [

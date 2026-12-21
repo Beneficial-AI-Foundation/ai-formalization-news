@@ -134,7 +134,14 @@
    "score": 1,
    "relevant": false,
    "hidden": true,
-   "rank": 20804.983588
+   "also_from": [
+    "hf-daily-papers"
+   ],
+   "engagement": {
+    "hf_upvotes": 2
+   },
+   "earliest_published": "2026-12-16T19:00:00Z",
+   "rank": 20811.041034
   },
   {
    "id": "arxiv:2612.29533",
