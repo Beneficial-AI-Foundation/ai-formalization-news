@@ -102,8 +102,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 584,
-    "hn_comments": 212
+    "hn_points": 587,
+    "hn_comments": 214
    },
    "same_as": null
   },
@@ -275,6 +275,24 @@
    "score": 1,
    "relevant": false,
    "hidden": true
+  },
+  {
+   "id": "u:96026a8ca1956257",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/TasepSchubert: Lean formalizations for the paper \"Schubert Positivity for the Inhomogeneous TASEP on a Ring\"",
+   "url": "https://github.com/AxiomMath/TasepSchubert",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-20T04:11:52Z",
+   "fetched": "2026-12-21T16:20:33Z",
+   "source_text": "Lean formalizations for the paper \"Schubert Positivity for the Inhomogeneous TASEP on a Ring\" (GitHub repository, created 20 Dec 2026).",
+   "summary": "Lean formalizations accompanying the paper on Schubert positivity for the inhomogeneous TASEP on a ring, published as a GitHub repository by AxiomMath.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "zulip:leanprover.zulipchat.com/653018957",

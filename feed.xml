@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-21T12:25:26Z</updated>
+ <updated>2026-12-21T16:20:33Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -140,6 +140,18 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Describes a formalisation of Aristotle's modal syllogistic logic in Isabelle/HOL. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/AxiomMath/TasepSchubert</id>
+  <title>AxiomMath/TasepSchubert: Lean formalizations for the paper "Schubert Positivity for the Inhomogeneous TASEP on a Ring"</title>
+  <link href="https://github.com/AxiomMath/TasepSchubert" rel="alternate" />
+  <published>2026-12-20T04:11:52Z</published>
+  <updated>2026-12-20T04:11:52Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Lean formalizations accompanying the paper on Schubert positivity for the inhomogeneous TASEP on a ring, published as a GitHub repository by AxiomMath. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
  <entry>
   <id>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</id>
@@ -703,17 +715,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Release candidate announcement for Lean 4 v4.38.0-rc1, a pre-release of the Lean theorem prover. (Lean 4 releases)</summary>
- </entry>
- <entry>
-  <id>https://www.anthropic.com/research/progress-on-flashprove</id>
-  <title>Progress on FlashProve: New features and improved efficiency</title>
-  <link href="https://www.anthropic.com/research/progress-on-flashprove" rel="alternate" />
-  <published>2026-12-17T00:00:00Z</published>
-  <updated>2026-12-17T00:00:00Z</updated>
-  <author>
-   <name>Anthropic Research</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Anthropic's FlashProve prototype proves AI provider replies match a committed model, adding a faster prover and floating-point proof steps. (Anthropic Research)</summary>
  </entry>
 </feed>
