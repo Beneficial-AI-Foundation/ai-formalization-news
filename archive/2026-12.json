@@ -120,7 +120,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 205,
+    "hn_points": 208,
     "hn_comments": 39
    },
    "same_as": null
@@ -142,7 +142,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 594,
+    "hn_points": 595,
     "hn_comments": 217
    },
    "same_as": null
@@ -422,7 +422,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 384,
-    "hn_comments": 295
+    "hn_comments": 296
    },
    "same_as": null
   },
@@ -4504,7 +4504,8 @@
    "source_text": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
    "summary": "OpenAI describes how security teams use Codex to inspect firmware binaries, trace attack paths and validate findings on authorized devices.",
    "score": 2,
-   "relevant": true
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "arxiv:2612.15867",
