@@ -505,8 +505,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 604,
-    "hn_comments": 220
+    "hn_points": 605,
+    "hn_comments": 221
    },
    "same_as": null
   },
@@ -1261,7 +1261,14 @@
    "summary": "Compares Lean representations of 8,000 mathlib theorems with English descriptions using encoder alignment (CKA) to test representation agreement.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "hf-daily-papers"
+   ],
+   "engagement": {
+    "hf_upvotes": 0
+   },
+   "earliest_published": "2026-12-17T19:00:00Z"
   },
   {
    "id": "u:8e12d9b03757ef84",
@@ -1696,6 +1703,54 @@
    "score": 1,
    "relevant": false,
    "hidden": true
+  },
+  {
+   "id": "u:cff1d7abcab258ba",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Bounds for Finite Families of Complex Embeddings",
+   "url": "https://isa-afp.org/entries/Finite_Embedding_Bounds.html",
+   "authors": [],
+   "published": "2026-12-18T00:00:00Z",
+   "fetched": "2026-12-22T21:20:26Z",
+   "source_text": "Bounds for Finite Families of Complex Embeddings in the AFP",
+   "summary": "Archive of Formal Proofs entry titled Bounds for Finite Families of Complex Embeddings; the text is too short to say more than the title.",
+   "score": 2,
+   "relevant": true,
+   "same_as": "u:984c1479a125b286"
+  },
+  {
+   "id": "u:b0d1ff3fc9a35e16",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Bounded Integer Kernels",
+   "url": "https://isa-afp.org/entries/Bounded_Integer_Kernels.html",
+   "authors": [],
+   "published": "2026-12-18T00:00:00Z",
+   "fetched": "2026-12-22T21:20:26Z",
+   "source_text": "Bounded Integer Kernels in the AFP",
+   "summary": "Archive of Formal Proofs entry titled Bounded Integer Kernels; the text is too short to say more than the title.",
+   "score": 2,
+   "relevant": true,
+   "same_as": "u:fac49e2ea33dffe3"
+  },
+  {
+   "id": "u:6bb58c8470f88bf6",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "The Gelfond–Schneider Theorem",
+   "url": "https://isa-afp.org/entries/Gelfond_Schneider.html",
+   "authors": [],
+   "published": "2026-12-18T00:00:00Z",
+   "fetched": "2026-12-22T21:20:26Z",
+   "source_text": "The Gelfond–Schneider Theorem in the AFP",
+   "summary": "Archive of Formal Proofs entry formalizing the Gelfond–Schneider theorem on transcendence of certain algebraic powers.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:a4ce6567f9816e84"
   },
   {
    "id": "arxiv:2612.29792",

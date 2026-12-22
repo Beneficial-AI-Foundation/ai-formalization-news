@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T20:20:46Z</updated>
+ <updated>2026-12-22T21:20:26Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -70,28 +70,36 @@
   <summary type="text">An Isabelle/HOL formalization on integer frieze patterns and sign changes, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
  </entry>
  <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525</id>
-  <title>Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525" rel="alternate" />
-  <published>2026-12-22T17:02:07Z</published>
-  <updated>2026-12-22T17:02:07Z</updated>
+  <id>https://isa-afp.org/entries/Bounded_Integer_Kernels.html</id>
+  <title>Bounded Integer Kernels</title>
+  <link href="https://isa-afp.org/entries/Bounded_Integer_Kernels.html" rel="alternate" />
+  <published>2026-12-18T00:00:00Z</published>
+  <updated>2026-12-22T21:20:26Z</updated>
   <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+   <name>Archive of Formal Proofs</name>
   </author>
-  <category term="social" />
-  <summary type="text">An Isabelle/HOL formal development on bounded integer kernels, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+  <category term="paper" />
+  <summary type="text">Archive of Formal Proofs entry titled Bounded Integer Kernels; the text is too short to say more than the title. (Archive of Formal Proofs, and 1 related item)</summary>
+  <content type="text">Archive of Formal Proofs entry titled Bounded Integer Kernels; the text is too short to say more than the title. (Archive of Formal Proofs)
+
+Related items:
+- Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525</content>
  </entry>
  <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704</id>
-  <title>Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704" rel="alternate" />
-  <published>2026-12-22T16:59:18Z</published>
-  <updated>2026-12-22T16:59:18Z</updated>
+  <id>https://isa-afp.org/entries/Finite_Embedding_Bounds.html</id>
+  <title>Bounds for Finite Families of Complex Embeddings</title>
+  <link href="https://isa-afp.org/entries/Finite_Embedding_Bounds.html" rel="alternate" />
+  <published>2026-12-18T00:00:00Z</published>
+  <updated>2026-12-22T21:20:26Z</updated>
   <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+   <name>Archive of Formal Proofs</name>
   </author>
-  <category term="social" />
-  <summary type="text">An Isabelle/HOL formal development giving bounds for finite families of complex embeddings, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+  <category term="paper" />
+  <summary type="text">Archive of Formal Proofs entry titled Bounds for Finite Families of Complex Embeddings; the text is too short to say more than the title. (Archive of Formal Proofs, and 1 related item)</summary>
+  <content type="text">Archive of Formal Proofs entry titled Bounds for Finite Families of Complex Embeddings; the text is too short to say more than the title. (Archive of Formal Proofs)
+
+Related items:
+- Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704</content>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lambek.20-.20Verified.2C.20GC.2FRC-free.20backend.20for.20Lean.204/near/653954672</id>
@@ -106,16 +114,20 @@
   <summary type="text">Announcement of Lambek, a verified garbage-collection and reference-counting-free backend for Lean 4 that includes a Lean kernel and benchmark. (Lean Zulip announcements)</summary>
  </entry>
  <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445</id>
-  <title>The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445" rel="alternate" />
-  <published>2026-12-22T16:56:22Z</published>
-  <updated>2026-12-22T16:56:22Z</updated>
+  <id>https://isa-afp.org/entries/Gelfond_Schneider.html</id>
+  <title>The Gelfond–Schneider Theorem</title>
+  <link href="https://isa-afp.org/entries/Gelfond_Schneider.html" rel="alternate" />
+  <published>2026-12-18T00:00:00Z</published>
+  <updated>2026-12-22T21:20:26Z</updated>
   <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+   <name>Archive of Formal Proofs</name>
   </author>
-  <category term="social" />
-  <summary type="text">An Isabelle/HOL formalization of the Gelfond–Schneider theorem, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+  <category term="paper" />
+  <summary type="text">Archive of Formal Proofs entry formalizing the Gelfond–Schneider theorem on transcendence of certain algebraic powers. (Archive of Formal Proofs, and 1 related item)</summary>
+  <content type="text">Archive of Formal Proofs entry formalizing the Gelfond–Schneider theorem on transcendence of certain algebraic powers. (Archive of Formal Proofs)
+
+Related items:
+- The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445</content>
  </entry>
  <entry>
   <id>https://isa-afp.org/entries/Unsolvable_Prime_Degree.html</id>

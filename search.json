@@ -83,7 +83,7 @@
    "An Isabelle/HOL formal development on bounded integer kernels, listed in the Archive of Formal Proofs.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
-   ""
+   "u:b0d1ff3fc9a35e16"
   ],
   [
    "u:984c1479a125b286",
@@ -95,7 +95,7 @@
    "An Isabelle/HOL formal development giving bounds for finite families of complex embeddings, listed in the Archive of Formal Proofs.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
-   ""
+   "u:cff1d7abcab258ba"
   ],
   [
    "zulip:leanprover.zulipchat.com/653954672",
@@ -119,7 +119,7 @@
    "An Isabelle/HOL formalization of the Gelfond–Schneider theorem, listed in the Archive of Formal Proofs.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
-   ""
+   "u:6bb58c8470f88bf6"
   ],
   [
    "u:0691a7d7990858e5",
@@ -888,6 +888,42 @@
    "Le Chang, Kevin Ye, Junyi Liu, Xiaodi Wu, Mingsheng Ying",
    "arxiv-api",
    ""
+  ],
+  [
+   "u:cff1d7abcab258ba",
+   "paper",
+   "Archive of Formal Proofs",
+   "Bounds for Finite Families of Complex Embeddings",
+   "https://isa-afp.org/entries/Finite_Embedding_Bounds.html",
+   "2026-12-18T00:00:00Z",
+   "Archive of Formal Proofs entry titled Bounds for Finite Families of Complex Embeddings; the text is too short to say more than the title.",
+   "",
+   "afp",
+   "u:cff1d7abcab258ba"
+  ],
+  [
+   "u:b0d1ff3fc9a35e16",
+   "paper",
+   "Archive of Formal Proofs",
+   "Bounded Integer Kernels",
+   "https://isa-afp.org/entries/Bounded_Integer_Kernels.html",
+   "2026-12-18T00:00:00Z",
+   "Archive of Formal Proofs entry titled Bounded Integer Kernels; the text is too short to say more than the title.",
+   "",
+   "afp",
+   "u:b0d1ff3fc9a35e16"
+  ],
+  [
+   "u:6bb58c8470f88bf6",
+   "paper",
+   "Archive of Formal Proofs",
+   "The Gelfond–Schneider Theorem",
+   "https://isa-afp.org/entries/Gelfond_Schneider.html",
+   "2026-12-18T00:00:00Z",
+   "Archive of Formal Proofs entry formalizing the Gelfond–Schneider theorem on transcendence of certain algebraic powers.",
+   "",
+   "afp",
+   "u:6bb58c8470f88bf6"
   ],
   [
    "arxiv:2612.29792",
