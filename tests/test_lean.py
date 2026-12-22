@@ -1,0 +1,527 @@
+"""The Python side of the Lean backend's first pull request (phase 1a of #18, D59): `--only` for the
+driver's inputs, the names and goldens the Lean tests read, the scripts CI runs, and the two Lean
+workflows, which build code from pull requests and so must keep to read-only access."""
+
+from __future__ import annotations
+
+import importlib.util
+import io
+import json
+import os
+import re
+import shutil
+import stat
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+import yaml
+
+from news import eval as driver
+from news import eval_inputs
+from news.config import ROOT
+
+from .conftest import FIXTURES
+
+LEAN = ROOT / "lean"
+WORKFLOWS = ROOT / ".github" / "workflows"
+SNAPSHOT = FIXTURES / "build" / "snapshot"
+SNAPSHOT_ARGS = ["--config", str(FIXTURES / "build" / "config.yaml"), "--synonyms", str(FIXTURES / "build" / "synonyms.yaml")]
+BASH = shutil.which("bash")
+PY312 = sys.version_info[:2] == (3, 12)
+# The format of lean/eval-functions.txt, as all three of its readers take it; NewsTest/Harness.lean's
+# `sampleDeclarations` holds the same text.
+SAMPLE_DECLARATIONS = "# a comment\n  \t# an indented comment\n\ntitle_starts_with\n\titem_matches\tskip=unless-ok  skip=x \n"
+
+
+def _main_bytes(monkeypatch, argv: list[str]) -> bytes:
+    out = io.BytesIO()
+    monkeypatch.setattr("sys.stdout", type("Out", (), {"buffer": out})())
+    assert eval_inputs.main(argv) == 0
+    return out.getvalue()
+
+
+def _lines_of(data: bytes, names: set[str]) -> bytes:
+    return b"".join(line + b"\n" for line in data.split(b"\n")[:-1] if json.loads(line)["fn"] in names)
+
+
+# ---------- --only ----------
+
+def test_only_gives_exactly_the_lines_the_full_output_has_for_those_functions(monkeypatch):
+    names = {"title_starts_with", "normalize_url", "accept_matches"}
+    full = _main_bytes(monkeypatch, ["--seed", "7", "--size", "4"])
+    only = _main_bytes(monkeypatch, ["--seed", "7", "--size", "4", "--only", "accept_matches,title_starts_with,normalize_url"])
+    assert only == _lines_of(full, names) and only.count(b"\n") == len(names) * 4
+    full = _main_bytes(monkeypatch, ["--data-dir", str(SNAPSHOT), *SNAPSHOT_ARGS])
+    only = _main_bytes(monkeypatch, ["--data-dir", str(SNAPSHOT), *SNAPSHOT_ARGS, "--only", "title_starts_with,parse_iso"])
+    assert only == _lines_of(full, {"title_starts_with", "parse_iso"}) and b'"title_starts_with"' in only
+    # Each function keeps its own random source, so any one alone gives its lines of the full output.
+    full = _main_bytes(monkeypatch, ["--seed", "11", "--size", "3"])
+    for name in driver.ADAPTERS:
+        assert _main_bytes(monkeypatch, ["--seed", "11", "--size", "3", "--only", name]) == _lines_of(full, {name})
+
+
+@pytest.mark.parametrize("only", ["", "nope", "Title_starts_with", "title_starts_with,", ",title_starts_with",
+                                  "title_starts_with, normalize_url"])
+def test_only_takes_driver_function_names_alone(monkeypatch, capsys, only):
+    with pytest.raises(SystemExit) as stop:
+        eval_inputs.main(["--seed", "7", "--size", "1", "--only", only])
+    assert stop.value.code == 2 and "--only: not a driver function" in capsys.readouterr().err
+
+
+# ---------- names and goldens the Lean tests read ----------
+
+def _names_in(text: str) -> list[str]:
+    """The function names of a text in eval-functions.txt's format: comment lines start with `#`
+    after optional blanks; other non-blank lines start with a name, then skip=REASON words, all
+    separated by spaces or tabs."""
+    return [line.split()[0] for line in text.splitlines() if line.strip() and not line.lstrip().startswith("#")]
+
+
+def _declared() -> list[str]:
+    return _names_in((LEAN / "eval-functions.txt").read_text(encoding="utf-8"))
+
+
+@pytest.mark.skipif(BASH is None, reason="needs bash")
+def test_the_three_readers_of_eval_functions_agree(tmp_path):
+    sample = tmp_path / "functions.txt"
+    sample.write_text(SAMPLE_DECLARATIONS)
+    assert _names_in(SAMPLE_DECLARATIONS) == ["title_starts_with", "item_matches"]
+    result = _run([BASH, "lean/scripts/parity.sh", "names", str(sample)], ROOT)
+    assert (result.returncode, result.stdout) == (0, "title_starts_with,item_matches\n"), result.stderr
+    harness = (LEAN / "NewsTest" / "Harness.lean").read_text(encoding="utf-8")
+    lean_sample = re.search(r'def sampleDeclarations : String :=\n\s*"(.*)"\n', harness).group(1)
+    assert lean_sample.encode().decode("unicode_escape") == SAMPLE_DECLARATIONS
+
+
+def test_the_lean_build_names_driver_functions():
+    """S7 rests on Lean's list of the 20 names equalling the driver's, in its order; the functions
+    the build answers (lean/eval-functions.txt) are some of them, each once."""
+    text = (LEAN / "News" / "Eval" / "Registry.lean").read_text(encoding="utf-8")
+    block = re.search(r"-- BEGIN known functions.*?\n(.*?)-- END known functions", text, re.S).group(1)
+    assert re.findall(r'"([a-z_]+)"', block) == list(driver.ADAPTERS)
+    declared = _declared()
+    assert declared and len(set(declared)) == len(declared) and set(declared) <= set(driver.ADAPTERS)
+
+
+def _goldens_module():
+    spec = importlib.util.spec_from_file_location("lean_goldens", LEAN / "scripts" / "goldens.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_the_lean_goldens_are_what_python_writes():
+    """The writer's lines, which decimals are finite as doubles, and the driver's answers to lines
+    of raw bytes, as `lean/scripts/goldens.py` makes them from Python now."""
+    for name, data in _goldens_module().contents().items():
+        assert (FIXTURES / "lean" / name).read_bytes() == data, f"{name} is stale: run python lean/scripts/goldens.py"
+
+
+def test_the_driver_lines_golden_covers_each_kind_and_raw_bytes():
+    rows = [line.split("\t") for line in (FIXTURES / "lean" / "driver-lines.txt").read_text().splitlines()]
+    answers = {answer for _, answer in rows}
+    assert {'{"error": "bad_line"}', '{"error": "unknown_function"}', '{"error": "bad_arguments"}', '{"ok": true}',
+            '{"ok": false}'} <= answers
+    raw = [bytes.fromhex(h) for h, _ in rows]
+    for needle in (b"\r", "\u2028".encode(), b"\x00", b"\xef\xbb\xbf", b"\xff", b"\xed\xa0\x80"):
+        assert any(needle in line for line in raw), needle
+
+
+# ---------- the sweep ----------
+
+def test_the_sweep_counts_what_it_writes():
+    spec = importlib.util.spec_from_file_location("lean_sweep", ROOT / "tests" / "lean" / "sweep.py")
+    sweep = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sweep)
+    for name, (per_point, make) in sweep.COVERED.items():
+        assert name in driver.ADAPTERS
+        for c in ("a", "\u0130", "\u0131", "\u017f", "\u212a", "\U0010ffff", "\x00"):
+            calls = list(make(c))
+            assert len(calls) == per_point
+            for args in calls:
+                assert driver.answer(json.dumps({"fn": name, "args": args}).encode())["ok"] in (True, False)
+    assert ["\u0131", ["I"]] in list(sweep.COVERED["title_starts_with"][1]("\u0131"))  # upper case is ASCII
+    with pytest.raises(SystemExit) as stop:
+        sweep.main(["--only", "title_starts_with,nope", "--count"])
+    assert stop.value.code == 2
+    if not PY312:
+        with pytest.raises(SystemExit):
+            sweep.main(["--only", "title_starts_with", "--count"])
+
+
+# ---------- scripts ----------
+
+def _run(args: list[str], cwd: Path, **env: str) -> subprocess.CompletedProcess:
+    return subprocess.run(args, cwd=cwd, capture_output=True, text=True, timeout=120,
+                          env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1", **env})
+
+
+def _scan_tree(tmp_path: Path) -> tuple[Path, Path]:
+    """A tree with scan.sh, a strict module and a free one, both clean."""
+    (tmp_path / "lean" / "scripts").mkdir(parents=True)
+    shutil.copy(LEAN / "scripts" / "scan.sh", tmp_path / "lean" / "scripts" / "scan.sh")
+    strict = tmp_path / "lean" / "News" / "Text" / "TitleStarts.lean"
+    free = tmp_path / "lean" / "News" / "Free.lean"
+    strict.parent.mkdir(parents=True)
+    strict.write_text("def f : Nat := 1\n")
+    free.write_text("def g : Nat := 2\n")
+    return strict, free
+
+
+SCAN = [BASH or "bash", "lean/scripts/scan.sh"]
+
+
+@pytest.mark.skipif(BASH is None, reason="needs bash")
+def test_the_scan_refuses_each_banned_word(tmp_path):
+    strict, free = _scan_tree(tmp_path)
+    free.write_text("partial def g : Nat → Nat := g\n")
+    assert _run(SCAN, tmp_path).returncode == 0  # `partial` outside the strict modules is allowed
+    for word in ("sorry", "sorryAx", "admit", "axiom", "native_decide", "ofReduceBool", "ofReduceNat"):
+        free.write_text(f"theorem t : True := by exact Lean.{word}\n")
+        result = _run(SCAN, tmp_path)
+        assert result.returncode == 1 and f"Free.lean:1:theorem t : True := by exact Lean.{word}" in result.stderr, word
+    free.write_text("def ok := 1\n")
+    for word in ("partial", "unsafe", "implemented_by", "extern", "opaque"):
+        strict.write_text(f"{word} def f : Nat := 1\n")
+        result = _run(SCAN, tmp_path)
+        assert result.returncode == 1 and "a strict module" in result.stderr, word
+        # However the path is written, the strict module is the strict module.
+        for path in ("./lean/News/Text/TitleStarts.lean", str(strict), "lean/News/../News/Text/TitleStarts.lean"):
+            result = _run([*SCAN, path], tmp_path)
+            assert result.returncode == 1 and "a strict module" in result.stderr, (word, path)
+    strict.write_text("def partially := 1\n")
+    assert _run(SCAN, tmp_path).returncode == 0  # whole words only
+    strict.unlink()
+    result = _run(SCAN, tmp_path)
+    assert result.returncode == 1 and "listed in STRICT but not found" in result.stderr
+
+
+@pytest.mark.skipif(BASH is None, reason="needs bash")
+def test_the_scan_checks_every_set_option_on_a_line(tmp_path):
+    strict, free = _scan_tree(tmp_path)
+    free.write_text("set_option maxHeartbeats 0 in\ndef h := 1\n")
+    result = _run(SCAN, tmp_path)
+    assert result.returncode == 1 and "Free.lean:1: set_option maxHeartbeats is not allowed" in result.stderr
+    # Allow maxHeartbeats in Free.lean: then a second option on the same line is still refused.
+    script = tmp_path / "lean" / "scripts" / "scan.sh"
+    script.write_text(script.read_text().replace("ALLOWED_OPTIONS=()", "ALLOWED_OPTIONS=(lean/News/Free.lean:maxHeartbeats)"))
+    assert _run(SCAN, tmp_path).returncode == 0
+    assert _run([*SCAN, "./lean/News/Free.lean"], tmp_path).returncode == 0  # by identity, not spelling
+    free.write_text("set_option maxHeartbeats 0 in set_option linter.all false in\ndef h := 1\n")
+    result = _run(SCAN, tmp_path)
+    assert result.returncode == 1 and "set_option linter.all is not allowed" in result.stderr
+    assert "set_option maxHeartbeats is not allowed" not in result.stderr
+    free.write_text("def h := 1 -- set_option\n")
+    result = _run(SCAN, tmp_path)
+    assert result.returncode == 1 and "set_option (no option) is not allowed" in result.stderr
+
+
+@pytest.mark.skipif(BASH is None, reason="needs bash")
+def test_the_scan_reads_through_nul_bytes(tmp_path):
+    strict, free = _scan_tree(tmp_path)
+    free.write_bytes(b"def g := 1\n\x00 sorry\n")
+    result = _run(SCAN, tmp_path)
+    assert result.returncode == 1 and "Free.lean:2:" in result.stderr
+
+
+@pytest.mark.skipif(BASH is None or os.geteuid() == 0, reason="needs bash, and a user that file modes bind")
+def test_the_scan_fails_when_it_cannot_list_or_read(tmp_path):
+    strict, free = _scan_tree(tmp_path)
+    free.chmod(0)
+    try:
+        result = _run(SCAN, tmp_path)
+        assert result.returncode == 2 and "the scan did not finish" in result.stderr and "no findings" not in result.stdout
+    finally:
+        free.chmod(0o644)
+    hidden = tmp_path / "lean" / "News" / "Hidden"
+    hidden.mkdir()
+    (hidden / "More.lean").write_text("def m := 1\n")
+    hidden.chmod(0)
+    try:
+        result = _run(SCAN, tmp_path)
+        assert result.returncode == 2 and "listing the .lean files" in result.stderr and "no findings" not in result.stdout
+    finally:
+        hidden.chmod(0o755)
+
+
+@pytest.mark.skipif(BASH is None, reason="needs bash")
+def test_the_scan_fails_when_grep_fails(tmp_path):
+    """A grep that fails (status 2) is not a file without findings."""
+    _scan_tree(tmp_path)
+    fake = tmp_path / "bin" / "grep"
+    fake.parent.mkdir()
+    fake.write_text(f"#!{BASH}\necho 'grep: read error' >&2\nexit 2\n")
+    fake.chmod(0o755)
+    result = _run(SCAN, tmp_path, PATH=f"{fake.parent}:{os.environ['PATH']}")
+    assert result.returncode == 2 and "grep could not read" in result.stderr and "no findings" not in result.stdout
+
+
+@pytest.mark.skipif(BASH is None, reason="needs bash")
+def test_the_scan_passes_the_lean_files():
+    result = _run(SCAN, ROOT)
+    assert result.returncode == 0, result.stderr
+
+
+# ---------- the comparison script ----------
+
+def _check_module():
+    spec = importlib.util.spec_from_file_location("lean_parity_check", LEAN / "scripts" / "parity_check.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def _lines(path: Path, *lines: str, end: str = "\n") -> str:
+    path.write_text("\n".join(lines) + end)
+    return str(path)
+
+
+def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys):
+    check = _check_module().main
+    calls = _lines(tmp_path / "calls", *['{"fn": "a"}'] * 3, '{"fn": "b"}')
+    assert check(["calls", calls, "--names", "a,b", "--total", "4"]) == 0
+    assert check(["calls", calls, "--names", "a,b", "--each", "2"]) == 1  # 4 in all, but not 2 of each
+    assert "not 2 calls of each function: a 3, b 1" in capsys.readouterr().err
+    assert check(["calls", calls, "--names", "a", "--at-least", "1"]) == 1  # b is not selected
+    assert "call 4 is not of a function this comparison selects ('b')" in capsys.readouterr().err
+    assert check(["calls", calls, "--names", "a", "--at-least", "1", "--private"]) == 1
+    assert "'b'" not in capsys.readouterr().err
+    answers = _lines(tmp_path / "answers", "x", "y")
+    assert check(["answers", answers, "2"]) == 0 and check(["answers", answers, "3"]) == 1
+    assert check(["answers", _lines(tmp_path / "cut", "x", "y", end=""), "2"]) == 1
+    assert check(["answers", _lines(tmp_path / "extra", "x", "y", "z", end=""), "2"]) == 1
+    tsw = '{"fn": "title_starts_with", "args": ["SECRET", []]}'
+    probes = _lines(tmp_path / "probes", tsw, tsw, '{"fn": "other"}')
+    assert check(["probes", probes, _lines(tmp_path / "ok", '{"ok": true}', '{"ok": false}', '{"error": "x"}')]) == 0
+    capsys.readouterr()
+    assert check(["probes", probes, _lines(tmp_path / "no", '{"ok": true}', '{"error": "bad_arguments"}', "1"),
+                  "--private"]) == 1
+    assert "call 2 of title_starts_with was not answered true or false" in capsys.readouterr().err
+
+
+def test_the_comparison_shows_the_first_difference_alone(tmp_path, capsys):
+    check = _check_module().main
+    calls = _lines(tmp_path / "calls", "call SECRET 1", "call SECRET 2", "call SECRET 3")
+    same = _lines(tmp_path / "same", "a", "b", "c")
+    assert check(["diff", calls, same, same]) == 0
+    assert check(["diff", calls, same, _lines(tmp_path / "other", "a", "B", "C")]) == 1
+    err = capsys.readouterr().err
+    assert "first at line 2" in err and "call SECRET 2" in err and "SECRET 3" not in err and "C" not in err.split("lean:")[0][-3:]
+    assert check(["diff", calls, same, _lines(tmp_path / "short", "a", "b")]) == 1
+    assert "first at line 3" in (err := capsys.readouterr().err) and "<the file ended>" in err
+    assert check(["diff", calls, same, _lines(tmp_path / "longer", "a", "b", "c", "extra", end="")]) == 1
+    assert "first at line 4" in (err := capsys.readouterr().err) and "call:   <the file ended>" in err
+    assert check(["diff", calls, same, _lines(tmp_path / "other2", "a", "B", "C"), "--private"]) == 1
+    err = capsys.readouterr().err
+    assert "first at line 2" in err and "SECRET" not in err and "call:" not in err
+
+
+def _fake(tmp_path: Path, name: str, body: str) -> str:
+    path = tmp_path / name
+    path.write_text(f"#!{BASH}\n{body}\n")
+    path.chmod(0o755)
+    return str(path)
+
+
+def _maker(body: str) -> str:
+    """A stand-in for Python whose `-m news.eval_inputs` runs `body` instead; anything else runs
+    the real interpreter."""
+    return f'if [ "$1 $2" = "-m news.eval_inputs" ]; then {body}; exit 0; fi\nexec "{sys.executable}" "$@"'
+
+
+def _parity(tmp_path: Path, *args: str, lean: str, python: str = sys.executable) -> subprocess.CompletedProcess:
+    return _run([BASH, "lean/scripts/parity.sh", *args], ROOT, PYTHON=python, NEWS_LEAN=lean,
+                TMPDIR=str(tmp_path), GITHUB_STEP_SUMMARY="")
+
+
+def _work_folders(tmp_path: Path) -> list[str]:
+    return [p.name for p in tmp_path.iterdir() if p.name.startswith("lean-parity.")]
+
+
+@pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
+@pytest.mark.parametrize("fake, refusal", [
+    ('exec "$PYTHON" -m news.eval', None),
+    ('"$PYTHON" -m news.eval; exit 3', "lean exited with 3"),
+    ('"$PYTHON" -m news.eval | sed \'$d\'', "answers to {n} calls"),
+    ('"$PYTHON" -m news.eval | sed \'1s/.*/{"ok": null}/\'', "the answers differ"),
+    ('"$PYTHON" -m news.eval; printf extra', "the last answer is not ended by a newline"),
+    ('cat > /dev/null', "0 answers to {n} calls"),
+])
+def test_the_comparison_needs_both_drivers_to_answer_every_call_alike(tmp_path, fake, refusal):
+    """parity.sh with a stand-in for news-lean: only answers equal to Python's, one newline-ended
+    answer per call, from a driver that exited 0, pass. Counts come from the build's functions."""
+    n = 4 * len(_declared())
+    result = _parity(tmp_path, "generated", "3", "4", lean=_fake(tmp_path, "news-lean", fake))
+    if refusal is None:
+        assert result.returncode == 0 and "the same answers from both" in result.stdout, result.stderr
+        assert result.stdout.startswith("Python 3.12.")
+    else:
+        assert result.returncode == 1 and refusal.format(n=n) in result.stderr, result.stderr
+    assert _work_folders(tmp_path) == []  # its temporary folder is gone
+
+
+@pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
+@pytest.mark.parametrize("calls, refusal", [
+    ('{"fn": "typo", "args": []}', "call 1 is not of a function this comparison selects"),
+    ('{"fn": "title_starts_with", "args": []}', "call 1 of title_starts_with was not answered true or false"),
+])
+def test_the_comparison_refuses_calls_that_reach_no_function(tmp_path, calls, refusal):
+    """Two drivers that agree on unknown_function or bad_arguments for every call compared nothing."""
+    lean = _fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval')
+    python = _fake(tmp_path, "python", _maker(f"for _ in 1 2 3 4; do echo '{calls}'; done"))
+    result = _parity(tmp_path, "generated", "3", "4", "title_starts_with", lean=lean, python=python)
+    assert result.returncode == 1 and refusal in result.stderr, result.stderr
+
+
+@pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
+def test_the_comparison_takes_only_functions_of_the_build(tmp_path):
+    lean = _fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval')
+    for names in ("normalize_url", "title_starts_with,normalize_url", "nope"):
+        result = _parity(tmp_path, "generated", "3", "4", names, lean=lean)
+        assert result.returncode == 1 and "is not a function of this build" in result.stderr, names
+    result = _parity(tmp_path, "generated", "3", "0", lean=lean)
+    assert result.returncode == 1 and "SIZE must be" in result.stderr
+    empty = tmp_path / "empty"
+    (empty / "archive").mkdir(parents=True)
+    result = _parity(tmp_path, "stored", str(empty), lean=lean)
+    assert result.returncode == 1 and "fewer than 1" in result.stderr, result.stderr
+
+
+@pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
+def test_the_comparison_keeps_stored_text_private(tmp_path):
+    """A failure on stored calls is told by stage, status and line number, never with the archive's
+    text: not the maker's refusal, not a driver's messages, not a differing call."""
+    secret = "SENTINEL-4f1c"
+    archive = tmp_path / "data" / "archive"
+    shutil.copytree(SNAPSHOT / "archive", archive)
+    month = sorted(archive.iterdir())[0]
+    doc = json.loads(month.read_text(encoding="utf-8"))
+    doc["items"][0]["url"] = f"https://[bad/{secret}"
+    month.write_text(json.dumps(doc, indent=1, ensure_ascii=False), encoding="utf-8")
+    lean = _fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval')
+    result = _parity(tmp_path, "stored", str(tmp_path / "data"), lean=lean)
+    assert result.returncode == 1 and "news.eval_inputs exited with 2" in result.stderr, result.stderr
+    assert secret not in result.stdout + result.stderr
+    call = json.dumps({"fn": "title_starts_with", "args": [f"{secret} title", ["Merge"]], "note": f"{secret} (probe)"})
+    python = _fake(tmp_path, "python", _maker(f"echo '{call}'"))
+    for fake, refusal in [('cat >&2; exit 1', "lean exited with 1"),
+                          ('"$PYTHON" -m news.eval > /dev/null; echo \'{"ok": null}\'', "the answers differ")]:
+        result = _parity(tmp_path, "stored", str(tmp_path / "data"), lean=_fake(tmp_path, "news-lean", fake), python=python)
+        assert result.returncode == 1 and refusal in result.stderr, result.stderr
+        assert secret not in result.stdout + result.stderr
+    assert _work_folders(tmp_path) == []
+
+
+@pytest.mark.skipif(BASH is None, reason="needs bash")
+def test_the_comparison_needs_python_3_12(tmp_path):
+    lean = _fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval')
+    result = _parity(tmp_path, "generated", "3", "4", lean=lean, python=_fake(tmp_path, "python", "echo 3.10.12"))
+    assert result.returncode == 1 and "Python 3.12 is needed" in result.stderr and "3.10.12" in result.stdout
+    if not PY312:
+        result = _parity(tmp_path, "generated", "3", "4", lean=lean)
+        assert result.returncode == 1 and "Python 3.12 is needed" in result.stderr
+
+
+def test_the_elan_installer_is_pinned_and_checked():
+    script = LEAN / "scripts" / "install-elan.sh"
+    text = script.read_text(encoding="utf-8")
+    assert re.search(r"^version=v\d+\.\d+\.\d+ ", text, re.M)
+    assert re.search(r"^sha256=[0-9a-f]{64} ", text, re.M)
+    assert 'releases/download/${version}/' in text and "/latest/" not in text
+    assert 'sha256sum --check --strict' in text and not re.search(r"\| *(ba)?sh\b", text)
+    for name in ("install-elan.sh", "scan.sh", "parity.sh", "parity_check.py"):
+        assert stat.S_IMODE((LEAN / "scripts" / name).stat().st_mode) & 0o111 == 0o111, name
+
+
+# ---------- the workflows ----------
+
+TOOLCHAIN_KEY = ("lean-toolchain-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain') }}-"
+                 "${{ hashFiles('lean/scripts/install-elan.sh') }}")
+
+
+def _workflow(name: str) -> tuple[dict, str]:
+    text = (WORKFLOWS / name).read_text(encoding="utf-8")
+    return yaml.safe_load(text), text
+
+
+def _keys(value, found: set[str]) -> set[str]:
+    if isinstance(value, dict):
+        for k, v in value.items():
+            found.add(str(k))
+            _keys(v, found)
+    elif isinstance(value, list):
+        for v in value:
+            _keys(v, found)
+    return found
+
+
+@pytest.mark.parametrize("name, triggers", [
+    ("lean.yml", {"pull_request": {}, "push": {"branches": ["main"]}}),
+    ("lean-weekly.yml", {"schedule": [{"cron": "41 4 * * 1"}], "workflow_dispatch": {}}),
+])
+def test_the_lean_workflows_keep_to_read_only_access(name, triggers):
+    """A Lean build runs the code it builds, so these jobs get read access to the contents and
+    nothing else: no pull_request_target, no secrets, no token or other environment, and checkouts
+    that keep no credentials. PyYAML reads the `on` key as True."""
+    doc, text = _workflow(name)
+    assert doc[True] == triggers
+    assert doc["permissions"] == {"contents": "read"}
+    assert "secrets." not in text and "github.token" not in text and "GITHUB_TOKEN" not in text
+    assert "env" not in _keys(doc, set()) and "permissions" not in _keys(doc["jobs"], set())
+    steps = [s for job in doc["jobs"].values() for s in job["steps"]]
+    checkouts = [s for s in steps if s.get("uses", "").startswith("actions/checkout@")]
+    assert checkouts and all(s["with"]["persist-credentials"] is False for s in checkouts)
+    uses = {s["uses"].split("@")[0] for s in steps if "uses" in s}
+    assert uses <= {"actions/checkout", "actions/cache/restore", "actions/cache/save", "actions/setup-python"}
+    install = [s for s in steps if "install-elan" in s.get("run", "")]
+    assert [s["run"] for s in install] == ["lean/scripts/install-elan.sh"]
+    assert "curl" not in text and "elan-init" not in text and "upload-artifact" not in text
+
+
+def test_the_lean_workflow_builds_tests_scans_and_compares():
+    doc, _ = _workflow("lean.yml")
+    steps = doc["jobs"]["lean"]["steps"]
+    runs = [s.get("run", "") for s in steps]
+    assert any("lake build --wfail" in r for r in runs) and "lake test" in runs and "lean/scripts/scan.sh" in runs
+    assert [r for r in runs if r.startswith("lean/scripts/parity.sh")] == [
+        "lean/scripts/parity.sh generated 1 1000", 'lean/scripts/parity.sh generated "$GITHUB_RUN_NUMBER" 200',
+        "lean/scripts/parity.sh stored data-branch"]
+    data = next(s for s in steps if s.get("name") == "Check out the data branch")
+    assert data["with"] == {"ref": "data", "path": "data-branch", "fetch-depth": 1, "persist-credentials": False}
+    python = next(s for s in steps if s.get("uses", "").startswith("actions/setup-python@"))
+    assert python["with"]["python-version"] == "3.12"
+    caches = {s["with"]["path"]: s["with"] for s in steps if s.get("uses", "").startswith("actions/cache/restore@")}
+    assert caches["~/.elan"]["key"] == TOOLCHAIN_KEY
+    lake = caches["lean/.lake"]
+    assert lake["key"] == lake["restore-keys"] + "${{ github.run_id }}"
+    assert "hashFiles('lean/lean-toolchain')" in lake["key"] and "hashFiles('lean/lake-manifest.json')" in lake["key"]
+    saves = {s["with"]["path"]: s for s in steps if s.get("uses", "").startswith("actions/cache/save@")}
+    assert {path: s["with"]["key"] for path, s in saves.items()} == {path: caches[path]["key"] for path in ("~/.elan", "lean/.lake")}
+    # Each saved only when its exact key missed (a re-run of a run would find the .lake key taken).
+    restores = {s["with"]["path"]: s.get("id") for s in steps if s.get("uses", "").startswith("actions/cache/restore@")}
+    assert saves["~/.elan"]["if"] == f"steps.{restores['~/.elan']}.outputs.cache-hit != 'true'"
+    assert saves["lean/.lake"]["if"] == f"steps.{restores['lean/.lake']}.outputs.cache-hit != 'true'"
+
+
+def test_the_weekly_workflow_runs_main_only_with_named_functions():
+    doc, _ = _workflow("lean-weekly.yml")
+    job = doc["jobs"]["weekly"]
+    assert job["if"] == "github.ref == 'refs/heads/main'"
+    steps = job["steps"]
+    restore = next(s for s in steps if s.get("uses", "").startswith("actions/cache/restore@"))
+    assert restore["with"] == {"path": "~/.elan", "key": TOOLCHAIN_KEY}
+    runs = [s.get("run", "") for s in steps]
+    volume = next(r for r in runs if "parity.sh generated" in r)
+    assert re.search(r'parity\.sh generated "\$\(\( GITHUB_RUN_NUMBER \* 10 \+ n \)\)" 200000 title_starts_with$',
+                     volume.strip(), re.M)
+    assert "lean/scripts/parity.sh sweep" in runs
+
+
+def test_the_lean_toolchain_is_pinned_exactly():
+    assert (LEAN / "lean-toolchain").read_text() == "leanprover/lean4:v4.37.1\n"
+    manifest = json.loads((LEAN / "lake-manifest.json").read_text())
+    assert manifest["packages"] == []  # core Lean and Std only (D59)
+    lakefile = (LEAN / "lakefile.toml").read_text()
+    assert "require" not in lakefile

@@ -1,0 +1,89 @@
+/-
+The error kinds, the driver's 20 names, and the registry of what this build answers (D56, D59).
+
+A name of the 20 that is not in the registry is a fault when called (`not in this build`), never
+`unknown_function`, which is a real answer. `lean/eval-functions.txt` lists the registry's names and
+the skips each declares; a Lean test checks the two agree.
+-/
+import News.Json.Raw
+import News.Text.TitleStarts
+
+namespace News.Eval
+
+open News.Json
+
+/-- The error kinds of D56, each decided by a rule on the input. -/
+inductive Kind where
+  | badLine
+  | unknownFunction
+  | badArguments
+  | badLink
+  deriving Repr, BEq, Inhabited
+
+/-- The word an answer line gives for a kind. -/
+def Kind.word : Kind → String
+  | .badLine => "bad_line"
+  | .unknownFunction => "unknown_function"
+  | .badArguments => "bad_arguments"
+  | .badLink => "bad_link"
+
+-- BEGIN known functions (tests/test_lean.py compares this list with news/eval.py's ADAPTERS)
+/-- The driver's functions (D56), by the name a line gives, compared exactly. -/
+def knownFunctions : Array String := #[
+  "normalize_url",
+  "make_id",
+  "link_id",
+  "normalize_title",
+  "title_key",
+  "strip_html",
+  "clean_line",
+  "truncate",
+  "item_matches",
+  "title_starts_with",
+  "parse_iso",
+  "sort_newest_first",
+  "with_coverage",
+  "group_ids",
+  "point_units",
+  "rank_document",
+  "news_document",
+  "hidden_document",
+  "search_document",
+  "accept_matches"
+]
+-- END known functions
+
+/-- A skip the harness may make on a registry function's line, declared with its reason. -/
+structure SkipRule where
+  /-- One word naming the skip, as `lean/eval-functions.txt` declares it. -/
+  reason : String
+  /-- Whether a line is skipped, given Python's answer line to it. -/
+  applies : ByteArray → Bool
+
+/-- A function this build answers. -/
+structure Entry where
+  name : String
+  /-- The function on a call's arguments: its result, or the kind that refuses the call. -/
+  adapter : Array Value → Except Kind Value
+  /-- The skips the harness may make on this function's lines. -/
+  skips : Array SkipRule := #[]
+
+/-- `title_starts_with`: a text and an array of non-empty texts (D56). -/
+def titleStartsWithAdapter (args : Array Value) : Except Kind Value :=
+  match args.toList with
+  | [.str text, .arr phrases] => do
+    let ps ← phrases.mapM fun
+      | .str p => if p.isEmpty then throw .badArguments else pure p
+      | _ => throw .badArguments
+    pure (.bool (News.Text.titleStartsWith text ps))
+  | _ => throw .badArguments
+
+/-- What this build answers. -/
+def registry : Array Entry := #[
+  { name := "title_starts_with", adapter := titleStartsWithAdapter }
+]
+
+/-- The registry's entry for `name`. -/
+def find? (reg : Array Entry) (name : String) : Option Entry := reg.find? (·.name == name)
+
+end News.Eval
