@@ -21,7 +21,8 @@ from news.keywords import compile_keywords
 from news.net import FetchError, HttpClient
 from news.sources import FetchContext, SourceResult, fetcher_for
 from news.store import Validator, row_problem
-from news.util import LINK_LIMIT, Deadline, clip, iso, parse_iso, quoted, unwritable_text, utcnow, writable
+from news.util import LINK_LIMIT, MIN_ATTEMPT_SECONDS, Deadline, clip, iso, parse_iso, quoted, \
+    unwritable_text, utcnow, writable
 
 US_EASTERN = ZoneInfo("America/New_York")
 # A little under the nominal interval, because scheduled runs start a few minutes late.
@@ -200,7 +201,16 @@ def fetch_sources(
     or else `budget_seconds` after this call (no end only for None; 0 leaves no time). A source
     that cannot start a request by then is skipped, and every request and retry wait is cut to
     the time left (through `http.deadline`; HttpClient says what a request can still overrun),
-    so a request still running fails its source."""
+    so a request still running fails its source.
+
+    When `state["next_source"]` names an enabled source (and `only` is not set), the fetch loop
+    starts there and wraps around through the earlier enabled sources, while reports are always
+    returned in `config/sources.yaml` order so intake keeps the first copy in config order (D50).
+    At the end, `state["next_source"]` records the first source, in this run's order, that had no
+    fair share of the stage: skipped by the deadline, or failed with `out_of_time` after starting
+    with less than half the time the first started source had. When there is none, but another
+    source failed with `out_of_time`, it keeps the source this run's loop started at. It is omitted
+    when neither applies or when that source is the first enabled one in the config."""
     keywords = compile_keywords(cfg.keywords)
     validator = Validator()
     source_state = state.setdefault("sources", {})
@@ -208,22 +218,34 @@ def fetch_sources(
         deadline = Deadline.after(budget_seconds)
     if hasattr(http, "deadline"):  # test doubles may not have one
         http.deadline = deadline
-    reports = []
-    for src in cfg.enabled_sources:
-        if only and src.id not in only:
-            continue
+    enabled = [src for src in cfg.enabled_sources if not only or src.id in only]
+    start = 0
+    if not only:
+        resume = state.get("next_source")
+        if isinstance(resume, str):
+            start = next((i for i, src in enumerate(enabled) if src.id == resume), 0)
+    order = enabled[start:] + enabled[:start]
+    reports: dict[str, SourceReport] = {}
+    full: float | None = None  # the time left when the first source started
+    resume_at: str | None = None  # the first source, in this run's order, that had no fair share of the stage
+    ran_out = False  # whether a source that did have one was still cut short
+    for src in order:
         st = source_state.setdefault(src.id, {})
         rep = SourceReport(id=src.id, name=src.name, type=src.type, last_fetch=st.get("last_fetch"))
-        reports.append(rep)
+        reports[src.id] = rep
         if not ignore_schedule and not is_due(src, st.get("last_fetch"), now):
             log(f"[skip] {src.id}: not due (every {src.every}, last {st.get('last_fetch')})")
             note_last_post(src, st, rep, [], now)
             continue
-        if deadline is not None and not deadline.allows(check="fetch.source", attrs={"source": src.id}):
+        left = None if deadline is None else deadline.left(check="fetch.source", attrs={"source": src.id})
+        if left is not None and left < MIN_ATTEMPT_SECONDS:
+            resume_at = resume_at or src.id
             rep.warning = "time budget used up; fetched on the next run"
             log(f"[skip] {src.id}: {rep.warning}")
             note_last_post(src, st, rep, [], now)
             continue
+        if full is None:
+            full = left
         # A source whose items Claude must judge before they are stored is always fetched in
         # full: after a "not modified" reply, posts left unjudged (no Claude, an API error, or
         # over the per-run limit) would never be offered to Claude again.
@@ -253,6 +275,11 @@ def fetch_sources(
                 f"{rep.fetched} kept for dedup" + (f" ({rep.warning})" if rep.warning else ""))
         except FetchError as e:
             http.discard()
+            if e.kind == "out_of_time" and left is not None and full is not None:
+                if left < full / 2:  # squeezed by the sources before it: its turn comes first next time
+                    resume_at = resume_at or src.id
+                else:  # slow by itself: never moved to the front
+                    ran_out = True
             rep.status, rep.error, rep.http_status = "error", clip(writable(str(e)), 300), e.http_status
             log(f"[error] {src.id}: {rep.error}")
             note_last_post(src, st, rep, [], now)
@@ -264,7 +291,14 @@ def fetch_sources(
             log(f"[error] {src.id}: {rep.error}")
             traceback.print_exc(file=sys.stderr)
             note_last_post(src, st, rep, [], now)
-    return reports
+    if not only:
+        if resume_at is None and ran_out:
+            resume_at = order[0].id  # this order served everyone else, so keep it
+        if resume_at is not None and enabled and resume_at != enabled[0].id:
+            state["next_source"] = resume_at
+        else:
+            state.pop("next_source", None)
+    return [reports[src.id] for src in enabled]
 
 
 def main(argv: list[str] | None = None) -> int:

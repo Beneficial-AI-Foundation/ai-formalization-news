@@ -172,7 +172,8 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
   can have `engagement` before `same_as` and another after it), and an absent field stays absent
   rather than null. Both backends therefore keep objects as ordered pairs from reading to writing.
 - `http_cache.json` is optional state kept in the GitHub Actions cache, not on the data branch: the
-  validators of each URL, and each source's `last_fetch`, `last_post` and `watched_since`. It is
+  validators of each URL, each source's `last_fetch`, `last_post` and `watched_since`, and
+  `next_source` when the previous run ran out of fetch time (D58). It is
   written with sorted keys and non-ASCII escaped (`json.dumps(..., indent=1, sort_keys=True)`). Only
   an attempt that is accepted stages its validators (D54); a source's new validators are kept only
   once its items are processed, and when it fails, they are dropped and the earlier ones stay.
@@ -284,7 +285,16 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
 - No request starts with less than 1 s left before its phase's cutoff (`MIN_ATTEMPT_SECONDS`), and
   no wait starts that would leave less; the clock is read once, after any wait, for both that check
   and the attempt's limit. A source reached with less than 1 s left is skipped with the warning
-  `time budget used up; fetched on the next run`.
+  `time budget used up; fetched on the next run`. When `http_cache.json` names an enabled source in
+  `next_source`, the fetch loop starts at that source and wraps around through the earlier enabled
+  sources, while reports, intake (D50) and `meta.json` still follow `config/sources.yaml` order. It
+  starts at the first enabled source when `next_source` is absent, is not text, or names no enabled
+  source. At the end of fetching, `next_source` is set to the first source, in that run's order, that
+  was skipped by the fetch cutoff, or that failed with `time budget used up` after starting with less
+  than half the time left that the first started source had. A source that was not due never counts.
+  When there is none, but another source failed with `time budget used up`, it is set to the source
+  that run's loop started at. It is absent when neither applies, or when that source is the first
+  enabled one in `config/sources.yaml` order (D58).
 - Source requests retry in our own loop (`HttpClient.get`): at most 3 attempts (`ATTEMPTS`), with
   waits of 0 s before the second and 2 s before the third (`RETRY_WAITS`). A failure to connect, a
   timeout, a lost connection (a reply cut short included) and a status of 429, 500, 502, 503 or 504
@@ -665,7 +675,9 @@ On every pull request:
   must match, except the elapsed times in `meta.json`.
 - Handovers: from the same data, Python then Lean, and Lean then Python, each step compared with
   Python then Python; without `http_cache.json` and with it, including a failed parse retried with
-  the earlier validator; a run without Claude between holding back a copy and releasing it; a
+  the earlier validator; a run that runs out of fetch time and writes `next_source`, then a resumed
+  run that keeps it and one that clears it; a run without Claude between holding back a copy and
+  releasing it; a
   stored row under a held-back copy's id, which the release must leave alone; an expired seen id
   with a fresh delivery of its link; both orders of fields in one archive month, with a third row
   there changed so the month is rewritten and its bytes compared.
