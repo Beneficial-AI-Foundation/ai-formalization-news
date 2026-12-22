@@ -2,4 +2,7 @@
 # driver"; D59). One a line: the name, then `skip=REASON` for each skip the harness may make on its
 # lines, which the registry in News/Eval/Registry.lean must implement (`lake test` checks the two
 # agree). CI passes the names to `python -m news.eval_inputs --only`.
+normalize_title
+title_key
+truncate
 title_starts_with

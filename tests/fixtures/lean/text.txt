@@ -1,0 +1,291 @@
+sha1	07	5d1be7e9dda1ee8896be5b7e34a85ee16452a7b4
+sha1	0ea5	1e72d6e8adb5f1b81bb9368ad960547e1b236497
+sha1	15ac43	fd80721e4450658adb9f37b33f05cc6378d040bb
+sha1	1cb34ae1	7046171f55c29a9ba42c064023158da74d771983
+sha1	730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1881f	1e04edaed4d914b4261ddd1096719d4535b22bbc
+sha1	7a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f26bd	a2a8a6c0553ebcbabc3b104ae0bd06e912e7dab9
+sha1	8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f26bd54eb8219b047de750ca33ad168ff962dc45b	8485c77986bda66def72331bc2184eb6a339bc0e
+sha1	881fb64de47b12a940d76e059c33ca61f88f26bd54eb8219b047de750ca33ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb62f9	9be41e3d987674ad1025812569e628ee284b90d0
+sha1	8f26bd54eb8219b047de750ca33ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb62f99027be55ec831ab148df760da43bd2690097	1a02f45daf47d3e4e96cb2c0240313386a5e795f
+sha1	962dc45bf28920b74ee57c13aa41d86f069d34cb62f99027be55ec831ab148df760da43bd26900972ec55cf38a21b84fe67d14ab42d970079e35	d864b5685dcd71728f0c61627027ad082d8e8500
+sha1	9d34cb62f99027be55ec831ab148df760da43bd26900972ec55cf38a21b84fe67d14ab42d970079e35cc63fa9128bf56ed841bb249e0770ea53cd3	b7a3672d5cf022fd5f962bbffc8ebec67ba141c0
+sha1	a43bd26900972ec55cf38a21b84fe67d14ab42d970079e35cc63fa9128bf56ed841bb249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71	51915394388b1b1568af3361723018b200a60281
+sha1	ab42d970079e35cc63fa9128bf56ed841bb249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780f	467529c7997704bb19d7bd095d14d35d593fdd49
+sha1	b249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad	2ff9682e8404b77e636d88080b37591ec26bd93c
+sha1	b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44b	099bac45480e77e26a79f7378d23349d11072389
+sha1	c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e9	c8b4f7ef1867b7a1566baedf13010cc25e03dd0d
+sha1	c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f087	8870e6139d3b15a87db6eaddd244976315866737
+sha1	ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25	3252c894c4dccf1a1f4232fd2598411c3ce3bafe
+sha1	33ca61f88f26bd54eb8219b047de750ca33ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb62f99027be55ec831ab148df760da43bd26900972ec55cf38a21b84fe67d14ab42d970079e35cc63fa9128bf56ed841bb249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71089f	9544b6f810113ad6fc008e37a7c2062e8dcedbc0
+sha1	3ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb62f99027be55ec831ab148df760da43bd26900972ec55cf38a21b84fe67d14ab42d970079e35cc63fa9128bf56ed841bb249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780fa63d	a39584b8e9257425f876e7ee06cdc84d72637a52
+sha1	41d86f069d34cb62f99027be55ec831ab148df760da43bd26900972ec55cf38a21b84fe67d14ab42d970079e35cc63fa9128bf56ed841bb249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad44db	0e2a08a0c6b03dd8f303dc5691444c8b3f9b458e
+sha1	48df760da43bd26900972ec55cf38a21b84fe67d14ab42d970079e35cc63fa9128bf56ed841bb249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be279	9ebc7bb4b62141d2b1e1bf68da9dcecd5601bf42
+sha1	4fe67d14ab42d970079e35cc63fa9128bf56ed841bb249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017	5755b6617a6c9fa6d1f62eba1b685049949feae0
+sha1	56ed841bb249e0770ea53cd36a01982fc65df48b22b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f0871eb5	0c85aa067a01d11619dac27ffc7e9c6c0249e599
+sha1	5df48b22b950e77e15ac43da71089f36cd64fb9229c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25bc53	9ffe49d63232b0fb60f325720ef54afeb97e6fc2
+sha1	64fb9229c057ee851cb34ae1780fa63dd46b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1	843b96043504ca32a8b2bda03c6117b05e61055f
+sha1	6b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f	0be2f94f30b34b050e13f74ce45b9ac6a0fbdcb2
+sha1	7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f26bd54eb8219b047de750ca33ad168ff962d	2ef6384905565530570b05ad219ce1de875012cf
+sha1	7910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f26bd54eb8219b047de750ca33ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb	6aee721d34b623a2451e56abd72f0ecb77f30734
+sha1	8017ae45dc730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f26bd54eb8219b047de750ca33ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb62f99027be55ec831ab148df760da43bd269	076350d63951056e5ff40fbf70912052211c851a
+sha1	871eb54ce37a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f26bd54eb8219b047de750ca33ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb62f99027be55ec831ab148df760da43bd26900972ec55cf38a21b84fe67d14ab42d97007	ceec3a23be667be92ce3566fd218d9fd7a1e1212
+sha1	8e25bc53ea8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f26bd54eb8219b047de750ca33ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb62f99027be55ec831ab148df760da43bd26900972ec55cf38a21b84fe67d14ab42d970079e35cc63fa9128bf56ed841bb249e0770ea5	4fc56aaa348dfc7e7a370c63f0efd87ad16fdaf8
+sha1	780fa63dd46b029930c75ef58c23ba51e87f16ad44db7209a037ce65fc932ac158ef861db44be27910a73ed56c039a31c85ff68d24bb52e98017ae45dc730aa138cf66fd942bc259f0871eb54ce37a11a83fd66d049b32c960f78e25bc53ea8118af46dd740ba239d067fe952cc35af1881fb64de47b12a940d76e059c33ca61f88f26bd54eb8219b047de750ca33ad168ff962dc45bf28920b74ee57c13aa41d86f069d34cb62f99027be55ec831ab148df760da43bd26900972ec55cf38a21b84fe67d14ab42d9	c46f4261f2aa587663c845791ffa2fd8dd334399
+sha1	ce98ceb5cf8ecf81ceb7cebcceb1	0969afae41250342e85a017d3b0f4c34997627ed
+sha1	c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9c3a9	95bec3c7bb4821a5e9fad9a89c094682d91b179e
+sha1	e5ae9ae79086e5ae9ae79086e5ae9ae79086e5ae9ae79086e5ae9ae79086e5ae9ae79086e5ae9ae79086e5ae9ae79086e5ae9ae79086e5ae9ae79086e8ad89	5ea4b7526be049be35386cf08b78c47a4505cdb5
+sha1	f09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7aef09fa7ae	576c02edae4deb10a68906ee19f8a3b0cb676e32
+lower	ce91cea3	ceb1cf82
+lower	ce91cea3ce91	ceb1cf83ceb1
+lower	cea3	cf83
+lower	cea3cea3	cf83cf82
+lower	cea3cea3cea3	cf83cf83cf82
+lower	20cea3	20cf83
+lower	ce9fce94cea5cea3cea3ce95cea5cea32c20cea3ce9fcea6ce9fcea32e20cea3ce91cea327	cebfceb4cf85cf83cf83ceb5cf85cf822c20cf83cebfcf86cebfcf822e20cf83ceb1cf8227
+lower	ce912ecea32e	ceb12ecf822e
+lower	ce9127cea327ce91	ceb127cf8327ceb1
+lower	c4b0c4b149	69cc87c4b169
+lower	c785	c786
+lower	e1ba9ec39f	c39fc39f
+lower	e18fa3e182a0	eaaeb3e2b480
+lower	cea327	cf8327
+lower	c2adcea3	c2adcf83
+lower	27cea3	27cf83
+lower	cea3e4b8ad	cf83e4b8ad
+lower	cea3cd85	cf83cd85
+lower	f09d9080cea3	f09d9080cf82
+lower	e4b8adcea3	e4b8adcf83
+lower	20cea3	20cf83
+lower	cea3ce91	cf83ceb1
+lower	cea3cea3	cf83cf82
+lower	20cea3	20cf83
+lower	cc81cea3	cc81cf83
+lower	ce91cea327	ceb1cf8227
+lower	cab0cea3c2ad	cab0cf83c2ad
+lower	c2adc2adcea3	c2adc2adcf83
+lower	ce91cea3cea3	ceb1cf83cf82
+lower	e4b8ad27cea3	e4b8ad27cf83
+lower	c38961cea3	c3a961cf82
+lower	f09d9080c4b0cea3	f09d908069cc87cf82
+lower	20c2adcea3	20c2adcf83
+lower	cea3cd85e4b8ad	cf83cd85e4b8ad
+lower	61cea3c4b0	61cf8369cc87
+lower	cea3cea3cea3	cf83cf83cf82
+lower	cea3ce9161	cf83ceb161
+lower	cab0cea3cab0cc81	cab0cf83cab0cc81
+lower	312ecea32e	312ecf832e
+lower	27cd85cea3cea3	27cd85cf83cf82
+lower	cab0cc81cea361	cab0cc81cf8361
+lower	cea361cc81cea3	cf8361cc81cf82
+lower	cea3f09d9080ce9161	cf83f09d9080ceb161
+lower	ce91cea3cd85c4b0	ceb1cf83cd8569cc87
+lower	2ec4b0cea3cd85	2e69cc87cf82cd85
+lower	31cd85cea327	31cd85cf8327
+lower	cea3c3892e27	cf83c3a92e27
+lower	cea3e4b8adcea327	cf83e4b8adcf8327
+lower	f09d9080cea3cab0c389	f09d9080cf83cab0c3a9
+lower	6161cea320cab0	6161cf8220cab0
+lower	cd85cea33161cab0	cd85cf833161cab0
+lower	cea3c4b0c2adf09d9080c4b0	cf8369cc87c2adf09d908069cc87
+lower	cea3ce91cea3c2ad27	cf83ceb1cf82c2ad27
+lower	cc81c4b020cea3ce91	cc8169cc8720cf83ceb1
+lower	ce913127cea3cd85	ceb13127cf83cd85
+lower	c2adcea3cab020c2ad	c2adcf83cab020c2ad
+lower	31c4b0cea3ce91f09d9080	3169cc87cf83ceb1f09d9080
+lower	ce9120cea320e4b8ad	ceb120cf8320e4b8ad
+lower	20cea3312761	20cf83312761
+lower	20cc81cea3cab020	20cc81cf83cab020
+lower	c4b0c2ad61c2adcea3	69cc87c2ad61c2adcf82
+lower	cea3c2adcab0c389cab0c389	cf83c2adcab0c3a9cab0c3a9
+lower	cd8561cea361cab020	cd8561cf8361cab020
+lower	61cea361cd85cc81cea3	61cf8361cd85cc81cf82
+lower	cea3cc81cea3c389c389cd85	cf83cc81cf83c3a9c3a9cd85
+lower	cd85cea3cd85cab0cab0c4b0	cd85cf83cd85cab0cab069cc87
+lower	cc81ce91f09d9080c4b0cc81cea3	cc81ceb1f09d908069cc87cc81cf82
+lower	c4b0cea3cab06131c4b0	69cc87cf83cab0613169cc87
+lower	c4b0cab0c389cea361cab0	69cc87cab0c3a9cf8361cab0
+lower	2ecab0cea32ee4b8ad20	2ecab0cf832ee4b8ad20
+lower	61e4b8adc389c38931cea3	61e4b8adc3a9c3a931cf83
+lower	c389c2adc38927cea3ce91	c3a9c2adc3a927cf83ceb1
+lower	c4b0cc8127cea3c4b0e4b8ad	69cc87cc8127cf8369cc87e4b8ad
+lower	cab031e4b8adc2adcab02ecea3	cab031e4b8adc2adcab02ecf83
+lower	2ec4b0cea331f09d9080cea320	2e69cc87cf8231f09d9080cf8220
+lower	cd852ecea3cea3c4b0e4b8ad20	cd852ecf83cf8369cc87e4b8ad20
+lower	6131cea32e2ee4b8ade4b8ad	6131cf832e2ee4b8ade4b8ad
+lower	6131cea3ce91e4b8adf09d9080cab0	6131cf83ceb1e4b8adf09d9080cab0
+lower	c2ad20ce91cea3c2adcea3cab0	c2ad20ceb1cf83c2adcf82cab0
+lower	cea3cab0ce91cd85f09d9080e4b8adcd85	cf83cab0ceb1cd85f09d9080e4b8adcd85
+lower	cea3f09d9080cea3cab020f09d9080cc81	cf83f09d9080cf82cab020f09d9080cc81
+lower	2e2031e4b8adc2adcea3cea3	2e2031e4b8adc2adcf83cf82
+lower	31cab0cea3c389ce91f09d9080cea3	31cab0cf83c3a9ceb1f09d9080cf82
+lower	27cea3c3892ecc81c4b02e	27cf83c3a92ecc8169cc872e
+lower	e4b8ad2ecea327c389f09d908027	e4b8ad2ecf8327c3a9f09d908027
+lower	cea32720202ec4b0cab0cd85	cf832720202e69cc87cab0cd85
+lower	cc81cea3f09d9080c389c4b020cea3cab0	cc81cf83f09d9080c3a969cc8720cf83cab0
+lower	ce91cc8161ce91cd85cea3e4b8ad31	ceb1cc8161ceb1cd85cf82e4b8ad31
+lower	cea3cab0cd852e312ece91c4b0	cf83cab0cd852e312eceb169cc87
+lower	31c3892ecea3e4b8adcd85f09d9080e4b8ad	31c3a92ecf82e4b8adcd85f09d9080e4b8ad
+lower	2027cea3c2ad61e4b8ad2ecab0	2027cf83c2ad61e4b8ad2ecab0
+lower	61c4b061cea3cd85cea3c38961	6169cc8761cf83cd85cf83c3a961
+lower	cea3cd853161312ece9161	cf83cd853161312eceb161
+lower	ce91cea3f09d9080c38920cc81cc812e	ceb1cf83f09d9080c3a920cc81cc812e
+lower	c4b0cea3f09d9080c389f09d908020c4b0cea3	69cc87cf83f09d9080c3a9f09d90802069cc87cf82
+lower	cd85c2adcd8520cea331c2ade4b8ad	cd85c2adcd8520cf8331c2ade4b8ad
+lower	e4b8adce91c2adcea3cab0f09d90802731	e4b8adceb1c2adcf83cab0f09d90802731
+lower	cab027e4b8adc389cea3f09d9080c2ad2ecc81	cab027e4b8adc3a9cf83f09d9080c2ad2ecc81
+lower	2727cea3cea3c389cea3c38920c4b0	2727cf83cf83c3a9cf83c3a92069cc87
+lower	c3892ecab0cea32061c4b0e4b8ad61	c3a92ecab0cf82206169cc87e4b8ad61
+lower	cea3cab0cc81e4b8adf09d9080cd8520c4b0cc81	cf83cab0cc81e4b8adf09d9080cd852069cc87cc81
+lower	c4b0cea3f09d9080c2ad2e27c4b0cea361	69cc87cf83f09d9080c2ad2e2769cc87cf8361
+lower	2731f09d9080272ecea3cc8161cab0	2731f09d9080272ecf83cc8161cab0
+lower	c2adcea327c38931cab0f09d9080cab027	c2adcf8327c3a931cab0f09d9080cab027
+lower	cea3cc8161c2adcea3c2ad61c4b0cd85	cf83cc8161c2adcf83c2ad6169cc87cd85
+lower	c38920c4b02ecea331c4b0cc81e4b8ad	c3a92069cc872ecf823169cc87cc81e4b8ad
+lower	cab031cea320ce91cea3cd85cc81c389	cab031cf8320ceb1cf83cd85cc81c3a9
+lower	ce91c389cea3cea3c2ad2ee4b8adc4b0cea3	ceb1c3a9cf83cf82c2ad2ee4b8ad69cc87cf82
+lower	e4b8adce91cd85cd85e4b8adce91e4b8ad61cea3	e4b8adceb1cd85cd85e4b8adceb1e4b8ad61cf82
+call	{"fn": "title_key", "args": ["abc def ghijklmn"]}	{"ok": "dee0ecaceaa5f5ff"}
+call	{"fn": "normalize_title", "args": ["abc def ghijklmn"]}	{"ok": "abc def ghijklmn"}
+call	{"fn": "title_key", "args": ["abc def ghijklm"]}	{"ok": null}
+call	{"fn": "normalize_title", "args": ["abc def ghijklm"]}	{"ok": "abc def ghijklm"}
+call	{"fn": "title_key", "args": ["abcdefgh ijklmno"]}	{"ok": null}
+call	{"fn": "normalize_title", "args": ["abcdefgh ijklmno"]}	{"ok": "abcdefgh ijklmno"}
+call	{"fn": "title_key", "args": ["abcdefg hijklm no"]}	{"ok": "252508d6d2c3ab13"}
+call	{"fn": "normalize_title", "args": ["abcdefg hijklm no"]}	{"ok": "abcdefg hijklm no"}
+call	{"fn": "title_key", "args": ["ab cd ef gh ij k"]}	{"ok": "d112ba984f85f977"}
+call	{"fn": "normalize_title", "args": ["ab cd ef gh ij k"]}	{"ok": "ab cd ef gh ij k"}
+call	{"fn": "title_key", "args": ["Abc\u2014def: ghijklmn"]}	{"ok": null}
+call	{"fn": "normalize_title", "args": ["Abc\u2014def: ghijklmn"]}	{"ok": "abcdef ghijklmn"}
+call	{"fn": "title_key", "args": ["  ABC  def\tghijklmn!  "]}	{"ok": "dee0ecaceaa5f5ff"}
+call	{"fn": "normalize_title", "args": ["  ABC  def\tghijklmn!  "]}	{"ok": "abc def ghijklmn"}
+call	{"fn": "title_key", "args": ["\uff21\uff22\uff23 \uff44\uff45\uff46 \uff47\uff48\uff49\uff4a\uff4b\uff4c\uff4d\uff4e"]}	{"ok": "dee0ecaceaa5f5ff"}
+call	{"fn": "normalize_title", "args": ["\uff21\uff22\uff23 \uff44\uff45\uff46 \uff47\uff48\uff49\uff4a\uff4b\uff4c\uff4d\uff4e"]}	{"ok": "abc def ghijklmn"}
+call	{"fn": "title_key", "args": ["abc def ghijklm\u00e9"]}	{"ok": "3a18cf3d15a7985f"}
+call	{"fn": "normalize_title", "args": ["abc def ghijklm\u00e9"]}	{"ok": "abc def ghijklme"}
+call	{"fn": "title_key", "args": ["\uff41\u00b2\uff0f\u2462 \u338f \ufb03 \u00bd \u2121 \u2116"]}	{"ok": "82ce0e2a6b45fe60"}
+call	{"fn": "normalize_title", "args": ["\uff41\u00b2\uff0f\u2462 \u338f \ufb03 \u00bd \u2121 \u2116"]}	{"ok": "a2 3 kg ffi 12 tel no"}
+call	{"fn": "normalize_title", "args": [""]}	{"ok": ""}
+call	{"fn": "normalize_title", "args": [" "]}	{"ok": ""}
+call	{"fn": "normalize_title", "args": ["!?"]}	{"ok": ""}
+call	{"fn": "normalize_title", "args": ["a"]}	{"ok": "a"}
+call	{"fn": "normalize_title", "args": ["\u0301a\u0301b"]}	{"ok": "ab"}
+call	{"fn": "normalize_title", "args": ["a\u00a0b"]}	{"ok": "a b"}
+call	{"fn": "normalize_title", "args": ["a\u2028b"]}	{"ok": "ab"}
+call	{"fn": "normalize_title", "args": ["a\u200bb"]}	{"ok": "ab"}
+call	{"fn": "normalize_title", "args": ["a_b"]}	{"ok": "a b"}
+call	{"fn": "normalize_title", "args": ["\u03a3=\u03c2"]}	{"ok": ""}
+call	{"fn": "normalize_title", "args": ["\u2100\u2a74"]}	{"ok": "a c"}
+call	{"fn": "normalize_title", "args": ["\u0130\u0131"]}	{"ok": "i"}
+call	{"fn": "normalize_title", "args": ["\u017ft K \u00c5"]}	{"ok": "st k a"}
+call	{"fn": "normalize_title", "args": []}	{"error": "bad_arguments"}
+call	{"fn": "title_key", "args": []}	{"error": "bad_arguments"}
+call	{"fn": "normalize_title", "args": ["a", "b"]}	{"error": "bad_arguments"}
+call	{"fn": "title_key", "args": ["a", "b"]}	{"error": "bad_arguments"}
+call	{"fn": "normalize_title", "args": [null]}	{"error": "bad_arguments"}
+call	{"fn": "title_key", "args": [null]}	{"error": "bad_arguments"}
+call	{"fn": "normalize_title", "args": [1]}	{"error": "bad_arguments"}
+call	{"fn": "title_key", "args": [1]}	{"error": "bad_arguments"}
+call	{"fn": "normalize_title", "args": [["a"]]}	{"error": "bad_arguments"}
+call	{"fn": "title_key", "args": [["a"]]}	{"error": "bad_arguments"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 1]}	{"ok": "\u2026"}
+call	{"fn": "truncate", "args": [" b", 1]}	{"ok": "b"}
+call	{"fn": "truncate", "args": ["\u00e9 \u00fc", 1]}	{"ok": "\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 2]}	{"ok": "a\u2026"}
+call	{"fn": "truncate", "args": ["a bb", 2]}	{"ok": "a\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9 \u00fc\u00fc", 2]}	{"ok": "\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 3]}	{"ok": "ab\u2026"}
+call	{"fn": "truncate", "args": ["a bbb", 3]}	{"ok": "a\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9 \u00fc\u00fc\u00fc", 3]}	{"ok": "\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 4]}	{"ok": "abc\u2026"}
+call	{"fn": "truncate", "args": ["aa bbbb", 4]}	{"ok": "aa\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc", 4]}	{"ok": "\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 5]}	{"ok": "abcd\u2026"}
+call	{"fn": "truncate", "args": ["aaa bbbbb", 5]}	{"ok": "aaa\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc", 5]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 6]}	{"ok": "abcde\u2026"}
+call	{"fn": "truncate", "args": ["aaa bbbbbb", 6]}	{"ok": "aaa b\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 6]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 7]}	{"ok": "abcdef\u2026"}
+call	{"fn": "truncate", "args": ["aaaa bbbbbbb", 7]}	{"ok": "aaaa b\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 7]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 8]}	{"ok": "abcdef\u2026"}
+call	{"fn": "truncate", "args": ["aaaa bbbbbbbb", 8]}	{"ok": "aaaa bb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 8]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 9]}	{"ok": "abcdef\u2026"}
+call	{"fn": "truncate", "args": ["aaaaa bbbbbbbbb", 9]}	{"ok": "aaaaa bb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 9]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 10]}	{"ok": "abcdef gh\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaa bbbbbbbbbb", 10]}	{"ok": "aaaaaa bb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 10]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 11]}	{"ok": "abcdef gh\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaa bbbbbbbbbbb", 11]}	{"ok": "aaaaaa bbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 11]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 12]}	{"ok": "abcdef gh\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaa bbbbbbbbbbbb", 12]}	{"ok": "aaaaaaa bbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 12]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 13]}	{"ok": "abcdef gh\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaa bbbbbbbbbbbbb", 13]}	{"ok": "aaaaaaa bbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 13]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 14]}	{"ok": "abcdef gh\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaa bbbbbbbbbbbbbb", 14]}	{"ok": "aaaaaaaa bbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 14]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 15]}	{"ok": "abcdef gh ijkl\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaa bbbbbbbbbbbbbbb", 15]}	{"ok": "aaaaaaaaa bbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 15]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 16]}	{"ok": "abcdef gh ijklm\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaa bbbbbbbbbbbbbbbb", 16]}	{"ok": "aaaaaaaaa bbbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 16]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 17]}	{"ok": "abcdef gh ijklm\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaaa bbbbbbbbbbbbbbbbb", 17]}	{"ok": "aaaaaaaaaa bbbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 17]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 18]}	{"ok": "abcdef gh ijklm\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaaa bbbbbbbbbbbbbbbbbb", 18]}	{"ok": "aaaaaaaaaa bbbbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 18]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 19]}	{"ok": "abcdef gh ijklm\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaaaa bbbbbbbbbbbbbbbbbbb", 19]}	{"ok": "aaaaaaaaaaa bbbbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 19]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 20]}	{"ok": "abcdef gh ijklm\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbb", 20]}	{"ok": "aaaaaaaaaaaa bbbbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 20]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 21]}	{"ok": "abcdef gh ijklm\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbb", 21]}	{"ok": "aaaaaaaaaaaa bbbbbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 21]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 22]}	{"ok": "abcdef gh ijklm\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbb", 22]}	{"ok": "aaaaaaaaaaaaa bbbbbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 22]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdef gh ijklm, nopqrs tuvwxyz", 23]}	{"ok": "abcdef gh ijklm\u2026"}
+call	{"fn": "truncate", "args": ["aaaaaaaaaaaaa bbbbbbbbbbbbbbbbbbbbbbb", 23]}	{"ok": "aaaaaaaaaaaaa bbbbbbbb\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9 \u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc\u00fc", 23]}	{"ok": "\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh ijklm", 10]}	{"ok": "abcdefgh\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh,ijklm", 10]}	{"ok": "abcdefgh\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh.ijklm", 10]}	{"ok": "abcdefgh\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh;ijklm", 10]}	{"ok": "abcdefgh\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh:ijklm", 10]}	{"ok": "abcdefgh\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh-ijklm", 10]}	{"ok": "abcdefgh\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh_ijklm", 10]}	{"ok": "abcdefgh_\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh!ijklm", 10]}	{"ok": "abcdefgh!\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh\u2026ijklm", 10]}	{"ok": "abcdefgh\u2026\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh\u2013ijklm", 10]}	{"ok": "abcdefgh\u2013\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh\u00a0ijklm", 10]}	{"ok": "abcdefgh\u00a0\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh\tijklm", 10]}	{"ok": "abcdefgh\t\u2026"}
+call	{"fn": "truncate", "args": ["abcdefgh ,.;:- ijklm", 10]}	{"ok": "abcdefgh\u2026"}
+call	{"fn": "truncate", "args": ["\u3000abc\u2003", 3]}	{"ok": "abc"}
+call	{"fn": "truncate", "args": ["\u001f\u0085abcd\u001c", 3]}	{"ok": "ab\u2026"}
+call	{"fn": "truncate", "args": ["\u200babc", 3]}	{"ok": "\u200ba\u2026"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9", 4]}	{"ok": "\u00e9\u00e9\u00e9\u00e9"}
+call	{"fn": "truncate", "args": ["\u00e9\u00e9\u00e9\u00e9", 3]}	{"ok": "\u00e9\u00e9\u2026"}
+call	{"fn": "truncate", "args": ["", 1]}	{"ok": ""}
+call	{"fn": "truncate", "args": ["   ", 1]}	{"ok": ""}
+call	{"fn": "truncate", "args": [" .,;", 2]}	{"ok": "\u2026"}
+call	{"fn": "truncate", "args": [".,;:x", 4]}	{"ok": "\u2026"}
+call	{"fn": "truncate", "args": ["ab", 999999999999999999]}	{"ok": "ab"}
+call	{"fn": "truncate", "args": ["a\u2003b\u2003c d", 6]}	{"ok": "a\u2003b\u2003c\u2026"}
+call	{"fn": "truncate", "args": ["\ud83e\uddee\u0301x yz", 5]}	{"ok": "\ud83e\uddee\u0301x\u2026"}
+call	{"fn": "truncate", "args": ["abc", 0]}	{"error": "bad_arguments"}
+call	{"fn": "truncate", "args": ["abc", -1]}	{"error": "bad_arguments"}
+call	{"fn": "truncate", "args": ["abc", true]}	{"error": "bad_arguments"}
+call	{"fn": "truncate", "args": ["abc", null]}	{"error": "bad_arguments"}
+call	{"fn": "truncate", "args": ["abc", "3"]}	{"error": "bad_arguments"}
+call	{"fn": "truncate", "args": [3, "abc"]}	{"error": "bad_arguments"}
+call	{"fn": "truncate", "args": ["abc"]}	{"error": "bad_arguments"}
+call	{"fn": "truncate", "args": ["abc", 3, 3]}	{"error": "bad_arguments"}

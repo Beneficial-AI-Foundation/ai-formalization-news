@@ -1,5 +1,5 @@
 /-
-Number and text policies: from `Raw` to `Value` (D59; plan for phase 1, S2 and S4).
+Number and text policies: from `Raw` to `Value` (D59, D61; plan for phase 1, S2 and S4).
 
 A policy decides, from lexemes alone, which numbers it takes and that every text and key holds no
 lone surrogate (`check`), and then turns a value it took into a `Value` (`toValue`). The decision
@@ -8,124 +8,109 @@ never needs a double: whether a decimal is finite as a double is worked out exac
 Policies of this build:
 - `strict`, the archive's number rule (D51): a whole number of at most 18 digits, without a fraction
   or an exponent; `-0` reads as 0.
+- `published`, for the files that hold doubles too (`news.json`, `hidden.json` and `meta.json`),
+  reads numbers as Python's `json` does, anywhere in the file. A whole number stays whole up to the
+  4,300 digits Python converts, and a longer one is refused: `meta.json` holds totals of the token
+  counts a reply gives, for which `_count` in `news/claude.py` sets no limit, so D51's 18 digits do
+  not hold there. A number with a fraction or an exponent is the double nearest to it (`doubleOf?`);
+  one past a double's range is refused, as are `NaN` and the infinities.
 - `driverLine`, the driver's line (D56): `strict`, except that in a call of `rank_document` the
   `rank` of each item of the document (`args[0].items[*].rank`) may be any number a double holds,
   in any spelling (`1e18`, `1000000000000000000.0`); one past a double's range (`1e400`) is refused.
-  Such a rank becomes a double only in `toValue`, which this build cannot do yet: decimal-to-double
-  conversion comes with the data-file writers (phase 1b), and no function of this build takes a
-  document, so `toValue` answers `notConverted` there.
+  Such a rank becomes a double, a whole number of more than 18 digits included, as `_ranks_read` in
+  `news/eval.py` reads it.
 -/
 import News.Json.Raw
+import News.Json.Float
 
 namespace News.Json
 
 inductive Policy where
   | strict
+  | published
   | driverLine
   deriving Repr, BEq
 
-/-- Why a policy refused a value, or could not convert one. -/
+/-- Why a policy refused a value. -/
 inductive Problem where
   /-- A number the policy refuses, as written. -/
   | number (lexeme : String)
   /-- A text or a key holding a lone surrogate. -/
   | loneSurrogate
-  /-- A number the policy takes but this build cannot turn into a value yet (a double; 1b). -/
-  | notConverted (lexeme : String)
   deriving Repr, BEq
 
 /-- Most digits of a whole number the archive keeps (D51; `COUNT_DIGITS` in `news/util.py`). -/
 def countDigits : Nat := 18
 
+/-- Most digits of a whole number Python converts from or to text, unless it is told otherwise
+(`sys.int_info.default_max_str_digits`); the sign does not count. -/
+def pythonDigits : Nat := 4300
+
 private def digitsValue (s : List Char) : Nat :=
   s.foldl (fun n c => n * 10 + (c.toNat - 48)) 0
 
-/-- The whole number a lexeme spells under the archive's rule: `-?(0|[1-9][0-9]*)` with at most 18
-digits, `-0` as 0; `none` for anything else (a fraction, an exponent, more digits, a constant). A
-lexeme longer than 19 bytes is refused by its length, before anything is built from it. -/
-def strictWhole? (lexeme : String) : Option Int :=
-  if lexeme.utf8ByteSize > countDigits + 1 then none else
+/-- The whole number a lexeme spells, `-?(0|[1-9][0-9]*)` with at most `most` digits, `-0` as 0;
+`none` for anything else (a fraction, an exponent, more digits, a constant). A lexeme longer than
+`most` digits and a sign is refused by its length, before anything is built from it. -/
+def whole? (most : Nat) (lexeme : String) : Option Int :=
+  if lexeme.utf8ByteSize > most + 1 then none else
   let cs := lexeme.toList
   let (neg, ds) := match cs with
     | '-' :: rest => (true, rest)
     | _ => (false, cs)
-  if ds.isEmpty || ds.length > countDigits || !ds.all Char.isDigit then none
+  if ds.isEmpty || ds.length > most || !ds.all Char.isDigit then none
   else if ds.length > 1 && ds.head? == some '0' then none
   else
     let n : Int := digitsValue ds
     some (if neg then -n else n)
 
-/-- 2^1024 − 2^970, written in decimal (309 digits): the least magnitude a decimal can have and
-round to infinity as a double, ties to even (IEEE 754, section 7.4). -/
-def overflowDigits : ByteArray := (toString (2 ^ 1024 - 2 ^ 970 : Nat)).toUTF8
+/-- The whole number a lexeme spells under the archive's rule (D51). -/
+def strictWhole? (lexeme : String) : Option Int := whole? countDigits lexeme
 
-/-- The cap on an exponent's magnitude: exact for every lexeme shorter than 10^18 − 400 bytes. -/
-private def expCap : Nat := 10 ^ 18
+/-- Which numbers a policy takes at one place of a value, and how it reads them. -/
+inductive NumberRule where
+  /-- Whole numbers of at most 18 digits. -/
+  | whole
+  /-- Whole numbers of at most 4,300 digits, and a number with a fraction or an exponent that is
+  finite as a double. -/
+  | decimal
+  /-- Whole numbers of at most 18 digits, and any other number finite as a double, a longer whole
+  one too. -/
+  | rank
+  deriving Repr, BEq
 
-@[inline] private def byteAt (b : ByteArray) (i : Nat) : UInt8 := if h : i < b.size then b[i] else 0
-@[inline] private def isDigitByte (c : UInt8) : Bool := 48 ≤ c && c ≤ 57
+/-- Most digits of a number the rule keeps whole. -/
+def NumberRule.digits : NumberRule → Nat
+  | .decimal => pythonDigits
+  | .whole | .rank => countDigits
 
-/-- Whether a number lexeme the reader accepted is finite as a double, as Python's
-`math.isfinite(float(lexeme))` says, decided on its digits with no double: a value whose
-magnitude is at least 2^1024 − 2^970 rounds to infinity. `NaN` and the infinities are not.
+/-- Whether the rule takes a number, decided on its lexeme alone. (What `decimal` does not keep whole
+and a double holds has a fraction or an exponent, since 10^4300 is far past a double's range.) -/
+def NumberRule.takes (rule : NumberRule) (lexeme : String) : Bool :=
+  (whole? rule.digits lexeme).isSome || (rule != .whole && finiteAsDouble lexeme)
 
-One pass over the bytes, keeping only the count of significant digits, the count of fraction
-digits, the exponent (capped) and the first 309 significant digits, so a long lexeme costs no more
-memory than a short one. -/
-def finiteAsDouble (lexeme : String) : Bool := Id.run do
-  let b := lexeme.toUTF8
-  let width := overflowDigits.size
-  let mut i := if byteAt b 0 == 45 then 1 else 0
-  if !isDigitByte (byteAt b i) then return false  -- NaN, Infinity, -Infinity
-  -- The value is D × 10^(exp − fraction digits), D the digits of both parts without leading zeros.
-  let mut significant := 0
-  let mut head := ByteArray.emptyWithCapacity width
-  let mut fraction := 0
-  let mut inFraction := false
-  while i < b.size do
-    let c := byteAt b i
-    if isDigitByte c then
-      if significant > 0 || c != 48 then
-        significant := significant + 1
-        if head.size < width then head := head.push c
-      if inFraction then fraction := fraction + 1
-      i := i + 1
-    else if c == 46 && !inFraction then
-      inFraction := true
-      i := i + 1
-    else break
-  let mut exp : Int := 0
-  if byteAt b i == 101 || byteAt b i == 69 then
-    i := i + 1
-    let negative := byteAt b i == 45
-    if negative || byteAt b i == 43 then i := i + 1
-    let mut magnitude := 0
-    while i < b.size && isDigitByte (byteAt b i) do
-      magnitude := min expCap (magnitude * 10 + (byteAt b i - 48).toNat)
-      i := i + 1
-    exp := if negative then -(magnitude : Int) else magnitude
-  if significant == 0 then return true
-  let top : Int := significant + (exp - fraction)  -- 10^(top-1) ≤ value < 10^top
-  if top < width then return true
-  if top > width then return false
-  -- The same number of integer digits as the threshold: compare digit by digit, the missing ones
-  -- zeros; equal to the threshold, or above it by the digits left over, is infinite.
-  for k in [0:width] do
-    let d := byteAt head k
-    let d := if k < head.size then d else 48
-    let t := byteAt overflowDigits k
-    if d < t then return true
-    if d > t then return false
-  return false
+/-- The value of a number the rule takes, whole or the double nearest to it; `none` for any other. -/
+def NumberRule.value? (rule : NumberRule) (lexeme : String) : Option Value :=
+  match whole? rule.digits lexeme with
+  | some n => some (.int n)
+  | none => if rule == .whole then none else ((doubleOf? lexeme).filter Float.isFinite).map .float
 
-private partial def checkStrict : Raw → Except Problem Unit
+/-- The rule a policy takes numbers by, everywhere but at the ranks of a `driverLine`. -/
+def Policy.rule : Policy → NumberRule
+  | .published => .decimal
+  | .strict | .driverLine => .whole
+
+/-- Whether `rule` takes every number of a value, and every text and key has a value. -/
+private partial def checkAll (rule : NumberRule) : Raw → Except Problem Unit
   | .null | .bool _ => pure ()
-  | .num l => if (strictWhole? l).isSome then pure () else throw (.number l)
+  | .num l => if rule.takes l then pure () else throw (.number l)
   | .str l => if (decodeText? l).isSome then pure () else throw .loneSurrogate
-  | .arr xs => xs.forM checkStrict
+  | .arr xs => xs.forM (checkAll rule)
   | .obj fs => fs.forM fun (k, v) => do
       if (decodeText? k).isNone then throw .loneSurrogate
-      checkStrict v
+      checkAll rule v
+
+private def checkStrict : Raw → Except Problem Unit := checkAll .whole
 
 /-- The value of key `name` in `fields`, keys compared as decoded texts. -/
 def field? (fields : Array (String × Raw)) (name : String) : Option Raw :=
@@ -151,7 +136,7 @@ private def walkFields (fs : Array (String × Raw)) (special : String) (onSpecia
 
 private def checkRank (v : Raw) : Except Problem Unit :=
   match v with
-  | .num l => if (strictWhole? l).isSome || finiteAsDouble l then pure () else throw (.number l)
+  | .num _ => checkAll .rank v
   | other => checkStrict other
 
 private def checkItem (v : Raw) : Except Problem Unit :=
@@ -180,22 +165,24 @@ private def checkArgs (v : Raw) : Except Problem Unit :=
 def check (p : Policy) (r : Raw) : Except Problem Unit :=
   match p, r with
   | .driverLine, .obj fs => if callsRankDocument r then walkFields fs "args" checkArgs checkStrict else checkStrict r
-  | _, _ => checkStrict r
+  | _, _ => checkAll p.rule r
 
-private partial def convert (atRank : Bool) : Raw → Except Problem Value
+private partial def convertAll (rule : NumberRule) : Raw → Except Problem Value
   | .null => pure .null
   | .bool b => pure (.bool b)
-  | .num l => match strictWhole? l with
-    | some n => pure (.int n)
-    | none => throw (if atRank && finiteAsDouble l then .notConverted l else .number l)
+  | .num l => match rule.value? l with
+    | some v => pure v
+    | none => throw (.number l)
   | .str l => match decodeText? l with
     | some s => pure (.str s)
     | none => throw .loneSurrogate
-  | .arr xs => return .arr (← xs.mapM (convert false))
+  | .arr xs => return .arr (← xs.mapM (convertAll rule))
   | .obj fs => return .obj (← fs.mapM fun (k, v) => do
       match decodeText? k with
-      | some key => pure (key, ← convert false v)
+      | some key => pure (key, ← convertAll rule v)
       | none => throw .loneSurrogate)
+
+private def convert : Raw → Except Problem Value := convertAll .whole
 
 private def convertFields (fs : Array (String × Raw)) (special : String) (onSpecial : Raw → Except Problem Value)
     (elsewhere : Raw → Except Problem Value) : Except Problem Value := do
@@ -204,33 +191,37 @@ private def convertFields (fs : Array (String × Raw)) (special : String) (onSpe
     | none => throw .loneSurrogate
     | some name => return (name, ← if name == special then onSpecial v else elsewhere v))
 
+private def convertRank (v : Raw) : Except Problem Value :=
+  match v with
+  | .num _ => convertAll .rank v
+  | other => convert other
+
 private def convertItem (v : Raw) : Except Problem Value :=
   match v with
-  | .obj fs => convertFields fs "rank" (convert true) (convert false)
-  | other => convert false other
+  | .obj fs => convertFields fs "rank" convertRank convert
+  | other => convert other
 
 private def convertItems (v : Raw) : Except Problem Value :=
   match v with
   | .arr xs => return .arr (← xs.mapM convertItem)
-  | other => convert false other
+  | other => convert other
 
 private def convertDocument (v : Raw) : Except Problem Value :=
   match v with
-  | .obj fs => convertFields fs "items" convertItems (convert false)
-  | other => convert false other
+  | .obj fs => convertFields fs "items" convertItems convert
+  | other => convert other
 
 private def convertArgs (v : Raw) : Except Problem Value :=
   match v with
-  | .arr xs => return .arr (← xs.mapIdxM fun n x => if n == 0 then convertDocument x else convert false x)
-  | other => convert false other
+  | .arr xs => return .arr (← xs.mapIdxM fun n x => if n == 0 then convertDocument x else convert x)
+  | other => convert other
 
-/-- `r` as a `Value` under `p`, by the same walk as `check`. Call it only after `check p r`
-passed: then the only problem left is a rank that needs a double (`notConverted`), which this
-build cannot convert yet. -/
+/-- `r` as a `Value` under `p`, by the same walk as `check`. It refuses what `check p` refuses, so
+after `check p r` passed it gives a value. -/
 def toValue (p : Policy) (r : Raw) : Except Problem Value :=
   match p, r with
   | .driverLine, .obj fs =>
-    if callsRankDocument r then convertFields fs "args" convertArgs (convert false) else convert false r
-  | _, _ => convert false r
+    if callsRankDocument r then convertFields fs "args" convertArgs convert else convert r
+  | _, _ => convertAll p.rule r
 
 end News.Json
