@@ -8,4 +8,6 @@ _site/
 data/
 data-branch/
 *.tmp
+# The Lean backend's build folder (lake build).
+lean/.lake/
 notes/

@@ -1,0 +1,115 @@
+name: Lean
+
+# The Lean backend (lean/, issue #18): build it, run its tests, and compare `news-lean eval` with
+# `python -m news.eval` byte for byte, on every pull request and on main after a merge. There is no
+# path filter: a Python change moves the oracle (docs/IMPLEMENTATION_NOTES.md, D59).
+#
+# Building Lean runs the pull request's code (Lean code can run while it compiles), so this job gets
+# what test.yml gets and no more: read access to the contents, no secrets, no token in its
+# environment, and checkouts that keep no credentials. A fork's pull request runs here with those
+# limits (pull_request, never pull_request_target), and the caches it saves stay with that pull
+# request, where main's runs never read them.
+on:
+  pull_request: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      # For the calls on the stored items. They hold the archive's text, so parity.sh writes them to
+      # the runner's temporary folder, deletes them, and never uploads them.
+      - name: Check out the data branch
+        uses: actions/checkout@v7
+        with:
+          ref: data
+          path: data-branch
+          fetch-depth: 1
+          persist-credentials: false
+
+      # elan and the toolchain lean/lean-toolchain pins, about 3.3 GB unpacked (D59 gives the
+      # compressed size and the time an install takes instead). The key holds the installer too, so
+      # a new elan pin installs afresh.
+      - name: Restore the Lean toolchain
+        id: toolchain
+        uses: actions/cache/restore@v6
+        with:
+          path: ~/.elan
+          key: lean-toolchain-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain') }}-${{ hashFiles('lean/scripts/install-elan.sh') }}
+
+      - name: Install elan (pinned) and the Lean toolchain
+        if: steps.toolchain.outputs.cache-hit != 'true'
+        run: lean/scripts/install-elan.sh
+
+      - name: Save the Lean toolchain
+        if: steps.toolchain.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: ~/.elan
+          key: lean-toolchain-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain') }}-${{ hashFiles('lean/scripts/install-elan.sh') }}
+
+      - name: Put elan on the path
+        run: echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Restore the build folder
+        id: lake
+        uses: actions/cache/restore@v6
+        with:
+          path: lean/.lake
+          key: lean-lake-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain') }}-${{ hashFiles('lean/lake-manifest.json') }}-${{ github.run_id }}
+          restore-keys: lean-lake-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain') }}-${{ hashFiles('lean/lake-manifest.json') }}-
+
+      - name: Build, with warnings as errors
+        working-directory: lean
+        run: |
+          start=$(date +%s)
+          lake build --wfail
+          echo "- lake build: $(( $(date +%s) - start )) s" >> "$GITHUB_STEP_SUMMARY"
+
+      # Only when this run's key missed: a re-run of the same run finds it taken.
+      - name: Save the build folder
+        if: steps.lake.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: lean/.lake
+          key: lean-lake-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain') }}-${{ hashFiles('lean/lake-manifest.json') }}-${{ github.run_id }}
+
+      # The harness on the hand-written cases, the goldens from Python, and the protocol through pipes.
+      - name: Lean tests
+        working-directory: lean
+        run: lake test
+
+      - name: Scan the Lean files
+        run: lean/scripts/scan.sh
+
+      # The same Python as the hourly update (update.yml); parity.sh prints its patch release.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Compare with Python on generated calls (seed 1)
+        run: lean/scripts/parity.sh generated 1 1000
+
+      - name: Compare with Python on generated calls (this run's seed)
+        run: lean/scripts/parity.sh generated "$GITHUB_RUN_NUMBER" 200
+
+      - name: Compare with Python on the stored items
+        run: lean/scripts/parity.sh stored data-branch

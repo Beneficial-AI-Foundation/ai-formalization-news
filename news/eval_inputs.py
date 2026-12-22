@@ -4,6 +4,9 @@ from every stored item of an archive.
     python -m news.eval_inputs --seed N [--size K]       # K generated calls of each function (default 100)
     python -m news.eval_inputs --data-dir DIR [--config P] [--synonyms Q]   # calls on every stored item
 
+Either mode takes `--only NAME,...`: only the calls of those functions, exactly the lines the full
+output holds for them, in the same order (so K generated calls of each name given).
+
 Both write one call per line, as the driver reads them. Generated calls depend only on the seed and
 the size: the same bytes on every run and every supported Python (3.10 to 3.12), since they use
 only `random.Random(int)` with `randrange` and `choice`, and characters from fixed lists, never a
@@ -378,9 +381,13 @@ GENERATORS: dict[str, Callable[[random.Random], dict[str, Any]]] = {
 }
 
 
-def generated(seed: int, size: int) -> Iterator[dict[str, Any]]:
-    """`size` calls of each function, function by function in the order of GENERATORS."""
+def generated(seed: int, size: int, only: frozenset[str] | None = None) -> Iterator[dict[str, Any]]:
+    """`size` calls of each function (of those in `only`, if given), function by function in the
+    order of GENERATORS. Each function has its own random source, so leaving one out changes no
+    other's calls."""
     for name, make in GENERATORS.items():
+        if only is not None and name not in only:
+            continue
         rng = _rng(seed, name)
         for _ in range(size):
             yield make(rng)
@@ -445,6 +452,15 @@ def _stored_calls(cfg: Any, synonyms: list[list[str]], items: list[dict[str, Any
                {i["id"]: i for i in visible})
 
 
+def only_names(text: str) -> frozenset[str]:
+    """The function names `--only` gives, comma-separated: each one of the driver's, none empty."""
+    names = text.split(",")
+    unknown = [n for n in names if n not in GENERATORS]
+    if unknown:
+        raise ValueError(f"not a driver function: {', '.join(repr(n) for n in unknown)}")
+    return frozenset(names)
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python -m news.eval_inputs", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -456,15 +472,23 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--synonyms", default=None,
                     help="with --data-dir; default: config/search_synonyms.yaml (missing: no synonyms); a file named "
                          "here must exist")
+    ap.add_argument("--only", default=None, metavar="NAME,...",
+                    help="only the calls of these driver functions (comma-separated), as the full output has them")
     args = ap.parse_args(argv)
     if (args.seed is None) == (args.data_dir is None):
         ap.error("give --seed or --data-dir, not both")
+    only = None
+    if args.only is not None:
+        try:
+            only = only_names(args.only)
+        except ValueError as e:
+            ap.error(f"--only: {e}")
     if args.seed is not None:
         if args.config is not None or args.synonyms is not None:
             ap.error("--config and --synonyms go with --data-dir")
         if args.size is not None and args.size < 0:
             ap.error("--size must be 0 or more")
-        calls = generated(args.seed, 100 if args.size is None else args.size)
+        calls = generated(args.seed, 100 if args.size is None else args.size, only)
     else:
         if args.size is not None:
             ap.error("--size goes with --seed; --data-dir writes a call for every stored item")
@@ -474,6 +498,8 @@ def main(argv: list[str] | None = None) -> int:
         except Refused as e:
             print(f"[eval_inputs] refused: {writable(str(e))}", file=sys.stderr)
             return 2
+        if only is not None:
+            calls = (c for c in calls if c["fn"] in only)
     out = sys.stdout.buffer
     for call in calls:
         out.write(dumps(call).encode("ascii") + b"\n")
