@@ -179,7 +179,12 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
   once its items are processed, and when it fails, they are dropped and the earlier ones stay.
   Sources marked `needs_claude` are always fetched in full.
 - JSON is decoded by a policy for each boundary. Archive files hold only whole numbers of at most
-  18 digits (D51), checked on the number as written, before it is converted. Hacker News and
+  18 digits (D51), checked on the number as written, before it is converted. `news.json`,
+  `hidden.json` and `meta.json` hold floats too: the Lean backend reads a number written there with a
+  fraction or an exponent as the double nearest to it, as Python's `float` does (at a tie, the one
+  whose last bit is 0), and refuses one past a double's range. A whole number stays whole there up to
+  the 4,300 digits Python's `json` reads, since the token totals in `meta.json` have no limit of
+  their own (D61). Hacker News and
   Hugging Face replies keep a whole number of more than 18 digits as text (`bounded_int`), so long
   ids stay distinct; the other sources read numbers as Python's `json` does.
 - `rank` is `round(days + 7 × log2(point_units / 400), 6)`, computed with Python's operations, and

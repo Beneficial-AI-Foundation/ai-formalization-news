@@ -1,0 +1,43 @@
+{
+ "a_text": "\u00e9lan \ud83d\ude00",
+ "sources": {
+  "Alpha": {
+   "last_post": "2026-12-21T10:00:00Z",
+   "notes": [
+    {
+     "a": {},
+     "b": []
+    },
+    "\u4e2d\u6587",
+    3
+   ],
+   "watched_since": "2026-11-30T09:00:00Z"
+  },
+  "alpha": {
+   "last_fetch": "2026-12-22T03:17:01Z",
+   "last_post": null
+  },
+  "zeta-blog": {
+   "last_fetch": "2026-12-22T03:17:00Z",
+   "watched_since": "2026-12-01T00:00:00Z"
+  }
+ },
+ "validators": {
+  "https://example.org/a.xml?b=1&a=2": {},
+  "https://example.org/z.xml": {
+   "etag": "W/\"5f-\u00e9\"",
+   "last_modified": "Mon, 14 Dec 2026 08:00:00 GMT"
+  },
+  "https://example.org/\u00e9t\u00e9": {
+   "last_modified": "a\u2028b\u007f\\"
+  },
+  "https://example.org/\ufb01/feed": {
+   "etag": "\"bmp\"",
+   "last_modified": null
+  },
+  "https://example.org/\ud835\udd3d/feed": {
+   "etag": "\"astral\""
+  }
+ },
+ "version": 1
+}

@@ -118,3 +118,8 @@ jobs:
 
       - name: Compare with Python on the stored items
         run: lean/scripts/parity.sh stored data-branch
+
+      # Every JSON file of the data branch read and written back by the Lean backend, byte for byte.
+      # A failure names a file and a byte offset, never the archive's text.
+      - name: Round-trip the data branch's JSON files
+        run: lean/scripts/roundtrip.sh data-branch
