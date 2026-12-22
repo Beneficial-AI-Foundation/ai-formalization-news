@@ -131,46 +131,106 @@ def test_the_driver_lines_golden_covers_each_kind_and_raw_bytes():
 
 # ---------- the sweep ----------
 
-def test_the_sweep_counts_what_it_writes():
+# The functions the weekly sweep calls and the number of contexts it puts each code point in, by hand.
+SWEPT = {"normalize_title": 2, "title_key": 3, "truncate": 3, "title_starts_with": 5}
+
+
+def _sweep_module():
     spec = importlib.util.spec_from_file_location("lean_sweep", ROOT / "tests" / "lean" / "sweep.py")
-    sweep = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(sweep)
-    for name, (per_point, make) in sweep.COVERED.items():
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_the_sweep_leaves_out_no_function_without_a_reason(monkeypatch, capsys):
+    sweep = _sweep_module()
+    assert {name: per_point for name, (per_point, _) in sweep.COVERED.items()} == SWEPT
+    assert sorted([*SWEPT, *sweep.LEFT_OUT]) == sorted(_declared()) and all(sweep.LEFT_OUT.values())
+    monkeypatch.setattr(sweep.sys, "version_info", (3, 12, 0))
+    assert sweep.main(["--only", ",".join(SWEPT), "--count"]) == 0
+    assert capsys.readouterr().out == "14456832\n"  # 13 contexts of 1,112,064 code points
+    # A function the build may have one day, with neither contexts nor a reason; then with a reason.
+    with pytest.raises(SystemExit) as stop:
+        sweep.main(["--only", "title_starts_with,item_matches", "--count"])
+    assert stop.value.code == 2 and "no reason in LEFT_OUT: item_matches" in capsys.readouterr().err
+    monkeypatch.setitem(sweep.LEFT_OUT, "item_matches", "why not")
+    assert sweep.main(["--only", "title_starts_with,item_matches", "--count"]) == 0
+    said = capsys.readouterr()
+    assert said.out == "5560320\n" and "item_matches left out: why not" in said.err
+
+
+def test_the_sweep_counts_what_it_writes(monkeypatch, capsys):
+    sweep = _sweep_module()
+    for name, (_, make) in sweep.COVERED.items():
         assert name in driver.ADAPTERS
         for c in ("a", "\u0130", "\u0131", "\u017f", "\u212a", "\U0010ffff", "\x00"):
             calls = list(make(c))
-            assert len(calls) == per_point
+            assert len(calls) == SWEPT[name]
             for args in calls:
-                assert driver.answer(json.dumps({"fn": name, "args": args}).encode())["ok"] in (True, False)
+                answer = driver.dumps(driver.answer(json.dumps({"fn": name, "args": args}).encode()))
+                assert _check_module().OK_ONLY[name][1].fullmatch(answer.encode() + b"\n"), (name, args, answer)
     assert ["\u0131", ["I"]] in list(sweep.COVERED["title_starts_with"][1]("\u0131"))  # upper case is ASCII
     with pytest.raises(SystemExit) as stop:
         sweep.main(["--only", "title_starts_with,nope", "--count"])
-    assert stop.value.code == 2
-    if not PY312:
-        with pytest.raises(SystemExit):
-            sweep.main(["--only", "title_starts_with", "--count"])
+    assert stop.value.code == 2 and "not a driver function: 'nope'" in capsys.readouterr().err
+    monkeypatch.setattr(sweep.sys, "version_info", (3, 11, 0))
+    with pytest.raises(SystemExit) as stop:
+        sweep.main(["--only", "title_starts_with", "--count"])
+    assert stop.value.code == 2 and "Python 3.12 only" in capsys.readouterr().err
 
 
 # ---------- scripts ----------
 
 def _run(args: list[str], cwd: Path, **env: str) -> subprocess.CompletedProcess:
-    return subprocess.run(args, cwd=cwd, capture_output=True, text=True, timeout=120,
+    """The command's result. No `timeout`: with one, `subprocess` sleeps while it waits for a program
+    that closed its output but has not ended yet, and the suite's guard refuses any sleep."""
+    return subprocess.run(args, cwd=cwd, capture_output=True, text=True,
                           env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1", **env})
 
 
-def _scan_tree(tmp_path: Path) -> tuple[Path, Path]:
-    """A tree with scan.sh, a strict module and a free one, both clean."""
+def _scan_text() -> str:
+    return (LEAN / "scripts" / "scan.sh").read_text(encoding="utf-8")
+
+
+def strict_modules(text: str | None = None) -> list[str]:
+    """The modules scan.sh holds to total definitions. `_scan_tree` writes files at these paths, so
+    each word of the array must be the path of a Lean module under lean/, and nothing else."""
+    words = re.search(r"^STRICT=\(\n(.*?)^\)$", text or _scan_text(), re.M | re.S).group(1).split()
+    other = [w for w in words if not re.fullmatch(r"lean(/[A-Za-z][A-Za-z0-9_]*)+\.lean", w)]
+    assert not other, f"STRICT in scan.sh holds more than module paths under lean/: {other}"
+    return words
+
+
+def _scan_tree(tmp_path: Path, text: str | None = None) -> tuple[Path, Path]:
+    """A tree with scan.sh, its strict modules (one of them returned) and a free one, all clean."""
+    text = text or _scan_text()
+    modules = strict_modules(text)
     (tmp_path / "lean" / "scripts").mkdir(parents=True)
-    shutil.copy(LEAN / "scripts" / "scan.sh", tmp_path / "lean" / "scripts" / "scan.sh")
+    (tmp_path / "lean" / "scripts" / "scan.sh").write_text(text, encoding="utf-8")
+    for name in modules:
+        module = tmp_path / name
+        module.parent.mkdir(parents=True, exist_ok=True)
+        module.write_text("def f : Nat := 1\n")
     strict = tmp_path / "lean" / "News" / "Text" / "TitleStarts.lean"
+    assert strict.exists()
     free = tmp_path / "lean" / "News" / "Free.lean"
-    strict.parent.mkdir(parents=True)
-    strict.write_text("def f : Nat := 1\n")
     free.write_text("def g : Nat := 2\n")
     return strict, free
 
 
 SCAN = [BASH or "bash", "lean/scripts/scan.sh"]
+
+
+@pytest.mark.parametrize("entry", ["{}/outside/Absolute.lean", "lean/../../outside/Up.lean", "lean/News/Free.lean  # why"])
+def test_the_scan_tree_is_built_from_module_paths_alone(tmp_path, entry):
+    """A STRICT entry that is absolute, climbs with `..` or has a comment stops the test that would
+    write files at those paths before it writes any."""
+    (tmp_path / "outside").mkdir()
+    (tmp_path / "tree").mkdir()
+    text = _scan_text().replace("STRICT=(\n", f"STRICT=(\n  {entry.format(tmp_path)}\n")
+    with pytest.raises(AssertionError, match="more than module paths"):
+        _scan_tree(tmp_path / "tree", text)
+    assert sorted(p.name for p in tmp_path.rglob("*")) == ["outside", "tree"]
 
 
 @pytest.mark.skipif(BASH is None, reason="needs bash")
@@ -299,6 +359,28 @@ def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys)
     assert check(["probes", probes, _lines(tmp_path / "no", '{"ok": true}', '{"error": "bad_arguments"}', "1"),
                   "--private"]) == 1
     assert "call 2 of title_starts_with was not answered true or false" in capsys.readouterr().err
+    # Each other function by the kind of its own results.
+    for name, good, bad in [("normalize_title", '{"ok": ""}', '{"ok": null}'), ("truncate", '{"ok": "x"}', '{"ok": true}'),
+                            ("title_key", '{"ok": null}', '{"ok": "0123"}'),
+                            ("title_key", '{"ok": "0123456789abcdef"}', '{"error": "bad_arguments"}')]:
+        probe = _lines(tmp_path / "probe", json.dumps({"fn": name, "args": ["x"]}))
+        assert check(["probes", probe, _lines(tmp_path / "good", good)]) == 0, name
+        assert check(["probes", probe, _lines(tmp_path / "bad", bad)]) == 1, name
+        assert f"call 1 of {name} was not answered with a" in capsys.readouterr().err
+
+
+def test_a_text_answer_is_one_text_as_json_dumps_writes_it():
+    text = _check_module().OK_ONLY["truncate"][1]
+    samples = ["", "a", '"', "\\", '\\"', 'a"b\\', "\b\f\n\r\t/", "é定\U0001f9ee", *map(chr, range(0x180)),
+               "".join(map(chr, range(0x180)))]
+    for sample in samples:
+        assert text.fullmatch(driver.dumps({"ok": sample}).encode() + b"\n"), repr(sample)
+    for bad in (rb'{"ok": "x", "error": "bad_arguments"}', rb'{"ok": "x", "ok": "y"}', rb'{"ok": "a"} {"ok": "b"}',
+                rb'{"ok": "a"b"}', rb'{"ok": "a\"}', rb'{"ok": "a\\"b"}', rb'{"ok": "\x41"}', rb'{"ok": "\/"}',
+                rb'{"ok": "\u00E9"}', rb'{"ok": "\u00e"}', '{"ok": "é"}'.encode(), b'{"ok": "\t"}', b'{"ok": "\x7f"}',
+                b'{"ok": "a\nb"}', rb'{"ok":"a"}', rb'{"ok": "a" }', rb'{"ok": ["a"]}', rb'["a"]', b""):
+        assert not text.fullmatch(bad + b"\n"), bad
+    assert not text.fullmatch(b'{"ok": "a"}') and not text.fullmatch(b'{"ok": "a"}\n\n')
 
 
 def test_the_comparison_shows_the_first_difference_alone(tmp_path, capsys):
@@ -488,6 +570,10 @@ def test_the_lean_workflow_builds_tests_scans_and_compares():
     assert [r for r in runs if r.startswith("lean/scripts/parity.sh")] == [
         "lean/scripts/parity.sh generated 1 1000", 'lean/scripts/parity.sh generated "$GITHUB_RUN_NUMBER" 200',
         "lean/scripts/parity.sh stored data-branch"]
+    # The tables are compared under the same Python, before the comparisons that rest on them.
+    names = [s.get("name") for s in steps]
+    tables = runs.index("python lean/scripts/gen_tables.py --check")
+    assert names.index("Install dependencies") < tables < runs.index("lean/scripts/parity.sh generated 1 1000")
     data = next(s for s in steps if s.get("name") == "Check out the data branch")
     assert data["with"] == {"ref": "data", "path": "data-branch", "fetch-depth": 1, "persist-credentials": False}
     python = next(s for s in steps if s.get("uses", "").startswith("actions/setup-python@"))

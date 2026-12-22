@@ -9,10 +9,10 @@
   K times, N in all, or at least N in all); prints the count of each function.
 - `answers`: exactly COUNT lines, each ended by `\\n`: a driver that wrote an unterminated fragment
   after its answers fails here.
-- `probes`: the answers to the calls of the functions in OK_ONLY are all `{"ok": ...}`. Generated,
-  stored and sweep calls stay in those functions' domains, so an error kind there means the calls
-  never reached the function (a misspelt name, arguments of the wrong shape), and two drivers that
-  agree on it compared nothing.
+- `probes`: the answers to the calls of the functions in OK_ONLY are all `{"ok": ...}`, with a result
+  of the function's kind. Generated, stored and sweep calls stay in those functions' domains, so an
+  error kind there means the calls never reached the function (a misspelt name, arguments of the
+  wrong shape), and two drivers that agree on it compared nothing.
 - `diff`: the first line where the two answers differ, or where one file ends first, and nothing
   more: its number, and unless `--private`, the call and the two answers, each cut to 1,000
   characters.
@@ -28,12 +28,22 @@ import argparse
 import collections
 import itertools
 import json
+import re
 import sys
 from typing import Any
 
-# Functions whose generated, stored and sweep calls must all answer {"ok": ...}. A function joins
-# with its own rule when it joins the build (link functions also answer bad_link).
-OK_ONLY = frozenset({"title_starts_with"})
+# Functions whose generated, stored and sweep calls must all answer {"ok": ...}, each with what its
+# results are and the answer lines that hold one. A function joins with its own rule when it joins the
+# build (link functions also answer bad_link). A text is as json.dumps writes one: printable ASCII,
+# with these escapes only.
+_TEXT = ("with a text", re.compile(
+    rb'\{"ok": "[ !#-\[\]-~]*(?:\\(?:["\\bfnrt]|u[0-9a-f]{4})[ !#-\[\]-~]*)*"\}\n'))
+OK_ONLY = {
+    "normalize_title": _TEXT,
+    "title_key": ("with a key or null", re.compile(rb'\{"ok": (?:"[0-9a-f]{16}"|null)\}\n')),
+    "truncate": _TEXT,
+    "title_starts_with": ("true or false", re.compile(rb'\{"ok": (?:true|false)\}\n')),
+}
 CUT = 1000
 
 
@@ -88,13 +98,15 @@ def check_answers(path: str, count: int) -> int:
 
 
 def check_probes(calls: str, answers: str, private: bool) -> int:
-    ok_lines = (b'{"ok": true}\n', b'{"ok": false}\n')
     with open(calls, "rb") as fc, open(answers, "rb") as fa:
         for n, (call, answer) in enumerate(zip(fc, fa), 1):
             fn = _fn(call)
-            if fn in OK_ONLY and answer not in ok_lines:
+            if fn not in OK_ONLY:
+                continue
+            kind, line = OK_ONLY[fn]
+            if not line.fullmatch(answer):
                 what = "" if private else f": {answer[:CUT]!r}"
-                return _fail(f"call {n} of {fn} was not answered true or false{what}")
+                return _fail(f"call {n} of {fn} was not answered {kind}{what}")
     return 0
 
 

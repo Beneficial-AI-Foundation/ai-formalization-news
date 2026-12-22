@@ -6,7 +6,9 @@ A name of the 20 that is not in the registry is a fault when called (`not in thi
 the skips each declares; a Lean test checks the two agree.
 -/
 import News.Json.Raw
+import News.Text.Title
 import News.Text.TitleStarts
+import News.Text.Truncate
 
 namespace News.Eval
 
@@ -78,8 +80,30 @@ def titleStartsWithAdapter (args : Array Value) : Except Kind Value :=
     pure (.bool (News.Text.titleStartsWith text ps))
   | _ => throw .badArguments
 
+/-- `normalize_title`: a text (D56). -/
+def normalizeTitleAdapter (args : Array Value) : Except Kind Value :=
+  match args.toList with
+  | [.str title] => pure (.str (News.Text.normalizeTitle title))
+  | _ => throw .badArguments
+
+/-- `title_key`: a text; the key, or null for a title too short to compare (D56). -/
+def titleKeyAdapter (args : Array Value) : Except Kind Value :=
+  match args.toList with
+  | [.str title] => pure (((News.Text.titleKey title).map Value.str).getD .null)
+  | _ => throw .badArguments
+
+/-- `truncate`: a text and a limit, a whole number of at least 1 (D56). -/
+def truncateAdapter (args : Array Value) : Except Kind Value :=
+  match args.toList with
+  | [.str text, .int limit] =>
+    if limit < 1 then throw .badArguments else pure (.str (News.Text.truncate text limit.toNat))
+  | _ => throw .badArguments
+
 /-- What this build answers. -/
 def registry : Array Entry := #[
+  { name := "normalize_title", adapter := normalizeTitleAdapter },
+  { name := "title_key", adapter := titleKeyAdapter },
+  { name := "truncate", adapter := truncateAdapter },
   { name := "title_starts_with", adapter := titleStartsWithAdapter }
 ]
 
