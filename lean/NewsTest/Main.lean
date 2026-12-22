@@ -5,6 +5,8 @@
 import News
 import NewsTest.Util
 import NewsTest.Units
+import NewsTest.Json
+import NewsTest.RoundTrip
 import NewsTest.Harness
 import NewsTest.Protocol
 
@@ -24,7 +26,13 @@ def report (name : String) (c : Checks) : IO Bool := do
   for f in c.failures do IO.println s!"  FAIL {f}"
   return c.failures.isEmpty
 
-def main : IO UInt32 := do
+def main (args : List String) : IO UInt32 := do
+  match args with
+  | [] => pure ()
+  | ["roundtrip", dir] => return ← RoundTrip.main dir
+  | _ =>
+    IO.eprintln "usage: news_test [roundtrip DATA_DIR]"
+    return 2
   let root ← repoRoot
   let fixture (path : String) := readRepo root path
   let mut ok := true
@@ -32,7 +40,15 @@ def main : IO UInt32 := do
   ok := (← report "finite as a double (golden from Python)" (Units.rankFinite (← fixture "tests/fixtures/lean/rank-finite.txt"))) && ok
   ok := (← report "driver lines of raw bytes (golden from Python)" (Units.driverLines (← fixture "tests/fixtures/lean/driver-lines.txt"))) && ok
   ok := (← report "reader and policies" Units.reader) && ok
-  ok := (← report "large numbers" Units.largeNumbers) && ok
+  ok := (← report "large numbers" (Units.largeNumbers ())) && ok
+  ok := (← report "doubles to repr and back (golden from Python)" (Json.floatRepr (← fixture "tests/fixtures/lean/float-repr.txt"))) && ok
+  ok := (← report "decimals to doubles (golden from Python)" (Json.floatRead (← fixture "tests/fixtures/lean/float-read.txt") (← fixture "tests/fixtures/lean/rank-finite.txt"))) && ok
+  ok := (← report "large decimals" (Json.largeDecimals ())) && ok
+  ok := (← report "published numbers (golden from Python)" (Json.published (← fixture "tests/fixtures/lean/published-numbers.txt"))) && ok
+  ok := (← report "the three JSON writers (golden from Python)" (Json.writers (← fixture "tests/fixtures/lean/json-writers.txt"))) && ok
+  ok := (← report "http_cache.json (golden from Python)" (Json.httpCache (← fixture "tests/fixtures/lean/http-cache-state.json") (← fixture "tests/fixtures/lean/http-cache.json"))) && ok
+  ok := (← report "the driver's lines as values (golden from Python)" (Json.driverValues (← fixture "tests/fixtures/lean/driver-lines.txt") (← fixture "tests/fixtures/lean/driver-values.txt"))) && ok
+  ok := (← report "round trip of data files" (← RoundTrip.tests root)) && ok
   ok := (← report "failing streams" (← Units.failingStreams)) && ok
   ok := (← report "title starts" Units.titleStarts) && ok
   ok := (← report "harness self-tests" Harness.selfTests) && ok

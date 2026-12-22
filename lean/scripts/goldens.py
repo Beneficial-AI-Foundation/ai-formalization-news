@@ -3,13 +3,27 @@
     python lean/scripts/goldens.py [--check]
 
 - tests/fixtures/lean/line-writer.txt: `name<TAB>line`, each value of WRITER as the driver writes an
-  answer line (`json.dumps(value, ensure_ascii=True, allow_nan=False)`). NewsTest/Units.lean builds
-  the same values by hand, by name, so the writer is tested apart from the reader.
+  answer line (`news.eval.dumps`). NewsTest/Units.lean builds the same values by hand, by name, so
+  the writer is tested apart from the reader.
 - tests/fixtures/lean/rank-finite.txt: `lexeme<TAB>1|0`, whether `float(lexeme)` is finite, for
   lexemes on both sides of 2**1024 - 2**970 in many spellings (the `rank` exception, S4).
 - tests/fixtures/lean/driver-lines.txt: `hex<TAB>answer`, a line's bytes in hex and
   `news.eval.answer`'s line for it: raw bytes the hand-written fixtures never hold (invalid UTF-8, a
   byte-order mark, NUL, `\\r`, U+2028), every rule of `bad_line`, names, and title starts.
+- tests/fixtures/lean/driver-values.txt: `number<TAB>args`, the arguments `news.eval.read_call`
+  reads from that line of driver-lines.txt, written back as an answer line would hold them: every
+  line it takes, so every rank it turns into a float.
+- tests/fixtures/lean/json-writers.txt: `name<TAB>line<TAB>data<TAB>cache`, each value of WRITER and
+  of SHAPES as the three JSON writers write it: the driver's line (`refused` where `news.eval.dumps`
+  raises), and in hex `store.dump_json`'s text and that of the write of `http_cache.json` in
+  news/run.py. NewsTest/Json.lean builds the same values by hand, by name.
+- tests/fixtures/lean/http-cache-state.json and http-cache.json: a made-up `http_cache.json` with its
+  keys in the order they were added, as `dump_json` writes it, and as news/run.py writes it.
+- tests/fixtures/lean/float-repr.txt: `bits<TAB>repr`, a double's bits in hex and Python's `repr`.
+- tests/fixtures/lean/float-read.txt: `lexeme<TAB>bits`, a JSON number and the double `float` reads.
+- tests/fixtures/lean/published-numbers.txt: `lexeme<TAB>line`, a JSON number as `json.loads` reads it,
+  written back by `news.eval.dumps`; `refused` for one no data file can hold: more digits than Python
+  converts, or past a double's range.
 
 Each file's lines are the same on Python 3.10 and 3.12 (no Unicode table is involved); they were
 written with Python 3.12. `--check` writes nothing and exits 1 if a file differs (the test suite
@@ -20,13 +34,16 @@ from __future__ import annotations
 
 import json
 import math
+import random
+import struct
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-from news.eval import answer, dumps  # noqa: E402
+from news.eval import Refusal, answer, dumps, read_call  # noqa: E402
+from news.store import dump_json  # noqa: E402
 
 OUT = ROOT / "tests" / "fixtures" / "lean"
 
@@ -62,7 +79,7 @@ WRITER: list[tuple[str, object]] = [
 
 
 def writer_lines() -> list[str]:
-    return [f"{name}\t{json.dumps(value, ensure_ascii=True, allow_nan=False)}" for name, value in WRITER]
+    return [f"{name}\t{dumps(value)}" for name, value in WRITER]
 
 
 # ---------- whether a decimal is finite as a double ----------
@@ -244,15 +261,246 @@ def driver_line_pairs() -> list[str]:
     return out
 
 
+def driver_values() -> list[str]:
+    out = []
+    for number, line in enumerate(driver_lines(), 1):
+        try:
+            _, args = read_call(line)
+        except Refusal:
+            continue
+        out.append(f"{number}\t{dumps(args)}")
+    return out
+
+
+# ---------- the data-file and cache writers ----------
+
+NAN, INFINITY = float("nan"), float("inf")
+
+SHAPES: list[tuple[str, object]] = [
+    ("double_zero", 0.0),
+    ("double_negative_zero", -0.0),
+    ("double_whole", 7.0),
+    ("double_small", 1.2e-05),
+    ("double_rank", 20810.716021),
+    ("double_large", 1e16),
+    ("double_nested", [0.5, {"rank": -1.5, "n": 3}]),
+    ("nan", NAN),
+    ("infinities", [INFINITY, -INFINITY]),
+    ("nan_nested", {"a": [{"b": NAN}]}),
+    ("containers", {"a": [], "b": {}, "c": [[], {}, [[]], [{}], {"x": {}, "y": []}],
+                    "d": [1, [2, [3, 4]], {"k": [5, {"l": None}]}], "e": {"f": {"g": {"h": True}}}}),
+    ("array_of_one", [[[1]]]),
+    ("texts_raw", ["\x7f", "\x80\x9f\u00a0", "\u2028\u2029", "\ufeff\uffff", "\U0001f600", "\x1f \b\f\n\r\t\"\\/"]),
+    # Code points against UTF-16, where U+10000 is D800 DC00 and comes before U+E000 and U+FFFF.
+    ("keys_code_points", {"\U00010000": 1, "\uffff": 2, "\ue000": 3, "\ud7ff": 4, "\U0010ffff": 5, "z": 6,
+                          "\x7f": 7, "\u00e9": 8, "e\u0301": 9, "e": 10, "Z": 11, "": 12, "a b": 13, "a": 14,
+                          "ab": 15, "10": 16, "9": 17, "\u2028": 18, "\n": 19, '"': 20}),
+    ("keys_at_depth", {"b": {"d": 1, "c": {"f": 2, "e": [{"h": 3, "g": {"j": 4, "i": 5}}]}},
+                       "a": [[{"l": 6, "k": 7}], {"n": 8, "m": 9}]}),
+]
+
+
+def cache_text(cache: object) -> str:
+    """`http_cache.json`, as news/run.py writes it (tests/test_lean_json.py checks that it does)."""
+    return json.dumps(cache, indent=1, sort_keys=True) + "\n"
+
+
+def shape_lines() -> list[str]:
+    out = []
+    for name, value in WRITER + SHAPES:
+        try:
+            line = dumps(value)
+        except ValueError:
+            line = "refused"
+        texts = [text.encode("utf-8").hex() for text in (dump_json(value), cache_text(value))]
+        out.append("\t".join([name, line, *texts]))
+    return out
+
+
+# Made up, in the shape news/net.py and news/fetch.py give the cache: no real source, link or tag.
+HTTP_CACHE = {
+    "version": 1,
+    "validators": {
+        "https://example.org/z.xml": {"last_modified": "Mon, 14 Dec 2026 08:00:00 GMT", "etag": 'W/"5f-\u00e9"'},
+        "https://example.org/\U0001d53d/feed": {"etag": '"astral"'},
+        "https://example.org/\ufb01/feed": {"etag": '"bmp"', "last_modified": None},
+        "https://example.org/a.xml?b=1&a=2": {},
+        "https://example.org/\u00e9t\u00e9": {"last_modified": "a\u2028b\x7f\\"},
+    },
+    "sources": {
+        "zeta-blog": {"watched_since": "2026-12-01T00:00:00Z", "last_fetch": "2026-12-22T03:17:00Z"},
+        "alpha": {"last_post": None, "last_fetch": "2026-12-22T03:17:01Z"},
+        "Alpha": {"watched_since": "2026-11-30T09:00:00Z", "last_post": "2026-12-21T10:00:00Z", "notes": [
+            {"b": [], "a": {}}, "\u4e2d\u6587", 3]},
+    },
+    "a_text": "\u00e9lan \U0001f600",
+}
+
+
+# ---------- doubles ----------
+
+def bits_of(x: float) -> int:
+    return struct.unpack(">Q", struct.pack(">d", x))[0]
+
+
+def double_of(bits: int) -> float:
+    return struct.unpack(">d", struct.pack(">Q", bits))[0]
+
+
+def near(x: float, n: int) -> list[float]:
+    """The doubles up to `n` places before and after a positive `x`."""
+    return [double_of(bits_of(x) + i) for i in range(-n, n + 1)]
+
+
+def halfway_reprs() -> list[float]:
+    """Doubles exactly halfway between the two shortest decimals that read back as them, such as
+    1125899906842624.25 between ...624.2 and ...624.3: the even last digit is taken."""
+    places = [(20, 11), (21, 11), (23, 10), (24, 10), (26, 9), (27, 9), (29, 8), (30, 8), (31, 8), (33, 7),
+              (34, 7), (36, 6), (37, 6), (39, 5), (40, 5), (41, 5), (43, 4), (44, 4), (46, 3), (47, 3), (49, 2), (50, 2)]
+    return [2.0 ** k + j / 2 ** n for k, n in places for j in (1, 3)]
+
+
+def doubles() -> list[float]:
+    r = random.Random(61)
+    out = [
+        # Decision 7's cases: how `rank` and the times of meta.json look.
+        0.0, -0.0, 1.0, -1.0, 7.0, 20810.0, 1.2e-05, -1.2e-05, 1e-06, 5e-06, 0.5, -0.5, 0.1, 0.3, 0.1 + 0.2, 2.675,
+        20818.511404, 20810.716021, -20810.716021, 27.0, 3.9, 123456789012.0, 1e15, 1e21, 1e22, 1e23, 9.5367431640625e-07,
+        math.pi, 1 / 3, 2 / 3, 1.7976931348623157e308, 2.2250738585072014e-308, 2.225073858507201e-308, 5e-324,
+    ]
+    out += [round(r.uniform(-30000, 30000), 6) for _ in range(300)]
+    out += [round(r.uniform(-0.001, 0.001), 6) for _ in range(60)]
+    # Where the exponent form starts and ends, and where whole numbers leave gaps.
+    for x in (1e-4, 1e-5, 0.001, 1e15, 1e16, 1e17, 2.0 ** 53, 2.0 ** 63, 2.0 ** 64):
+        out += near(x, 6)
+    # Every power of two: the neighbour below is half as far as the one above.
+    out += [math.ldexp(1.0, k) for k in range(-1074, 1024)]
+    # Every power of ten, and the ties between two shortest decimals.
+    out += [float(f"1e{k}") for k in range(-323, 309)]
+    out += halfway_reprs()
+    # Subnormals, and the first normal doubles.
+    out += [double_of(b) for b in range(1, 41)]
+    out += [double_of(r.randrange(1, 1 << 52)) for _ in range(200)]
+    out += near(2.0 ** -1022, 5)
+    out += [double_of(bits_of(sys.float_info.max) - i) for i in range(5)]
+    # Any bits at all.
+    drawn = [double_of(r.getrandbits(64)) for _ in range(5000)]
+    return out + [x for x in drawn if math.isfinite(x)]
+
+
+def repr_lines() -> list[str]:
+    lines = [f"{bits_of(x):016x}\t{x!r}" for x in doubles()]
+    return list(dict.fromkeys(lines))  # each double once, in this order
+
+
+def halfway_after(x: float) -> tuple[int, int]:
+    """The point halfway between a finite `x` >= 0 and the next double, exactly: (d, e), d x 10**e."""
+    bits = bits_of(x)
+    field, fraction = bits >> 52, bits % (1 << 52)
+    m, e = (fraction, -1074) if field == 0 else (fraction + (1 << 52), field - 1075)
+    d, e = 2 * m + 1, e - 1  # (m + 1/2) x 2**e
+    return (d << e, 0) if e >= 0 else (d * 5 ** -e, e)
+
+
+def read_lexemes() -> list[str]:
+    r = random.Random(62)
+    out = [
+        # Spellings.
+        "0.0", "-0.0", "0e0", "-0e5", "0.000e-5", "0E99999999999999999999", "1.0", "1.50", "1e0", "1E0", "1e+0", "1e-0",
+        "1e007", "1E-007", "12.5e1", "0.00125e4", "1250e-2", "125000000000000000000000e-22", "-1.5e-3", "100000.0e-5",
+        "1000000000000000000", "1000000000000000000.0", "1e18", "123456789012345678901234567890",
+        # Halfway points, spelled short: a tie goes to the double whose last bit is 0.
+        "1e23", "-1e23", "8.5e22", "9007199254740993.0", "9007199254740995.0", "9007199254740993e0", "4503599627370497.5",
+        "4503599627370498.5", "36028797018963970.0", "36028797018963972.0",
+        "9007199254740993.00000000000000000000000000000001", "9007199254740992.99999999999999999999999999999999",
+        # The least double, and half of it.
+        "5e-324", "4.9406564584124654e-324", "3e-324", "2e-324", "2.4703282292062327e-324", "2.4703282292062328e-324",
+        "7.4109846876186981e-324", "7.4109846876186982e-324", "1e-323", "1e-324", "1e-325", "1e-400", "-1e-400",
+        "2.2250738585072011e-308", "2.2250738585072012e-308", "2.2250738585072014e-308",
+        # The largest, and what rounds past it.
+        "1.7976931348623157e308", "1.7976931348623158e308", "1.7976931348623159e308", "-1.7976931348623159e308",
+        "1.797693134862315807e308", "1.797693134862315808e308", "1e308", "1e309", "-1e309",
+        T, "-" + T, T + ".0", str(THRESHOLD - 1), str(THRESHOLD - 1) + "." + "9" * 900, "0." + T + "e309",
+        # Exponents and lengths past any double, which decide the result alone.
+        "1e99999999999999999999", "-1e99999999999999999999", "1e-99999999999999999999", "-1e-99999999999999999999",
+        "0e-99999999999999999999", "0." + "0" * 1000 + "1e1001", "1" + "0" * 1000 + "e-1000", "1" * 1000 + "e-999",
+        "0." + "0" * 1000 + "1", "1" + "0" * 1000,
+    ]
+    # Around exact halfway points: the point itself (a tie), with zeros after it past the digits
+    # Lean keeps (still a tie), with a 1 after those (above it), and just below it.
+    points = [0.0, double_of(1), double_of(2), double_of(6), double_of((1 << 52) - 1), double_of(1 << 52), 2.0 ** -1021,
+              double_of(bits_of(2.0 ** -1021) - 1), 1e-300, 1.0, double_of(bits_of(1.0) - 1), 0.1, 20810.716021,
+              2.0 ** 52, 2.0 ** 60, 1e300]
+    points += [abs(double_of(r.getrandbits(63) % bits_of(math.inf))) for _ in range(4)]
+    for x in points:
+        d, e = halfway_after(x)
+        for digits, power in [(d, e), (d * 10 ** 900, e - 900), (d * 10 ** 900 + 1, e - 900), (d * 10 + 1, e - 1),
+                              (d * 10 - 1, e - 1), (d * 10 ** 900 - 1, e - 900)]:
+            out.append(f"{r.choice(['', '-'])}{digits}e{power}")
+    # A tie, or not, at the last digit Lean keeps (800) and the first it leaves out.
+    d, e = halfway_after(1.0)
+    for zeros in (798, 799, 800, 801):
+        k = zeros - len(str(d))
+        out += [f"{d}{'0' * k}1e{e - k - 1}", f"{d}{'0' * k}01e{e - k - 2}", f"{d}{'0' * k}0e{e - k - 1}"]
+    # Ordinary numbers, of more digits and exponents than `repr` writes.
+    for _ in range(300):
+        digits = str(r.randrange(10 ** r.randrange(1, 40)))
+        out.append(f"{digits[0]}.{digits[1:] or '0'}e{r.randrange(-330, 310)}")
+        out.append(f"{r.randrange(10 ** r.randrange(1, 20))}.{r.randrange(10 ** 9)}")
+    return out
+
+
+def read_lines() -> list[str]:
+    return [f"{lexeme}\t{bits_of(float(lexeme)):016x}" for lexeme in read_lexemes()]
+
+
+# ---------- the numbers of news.json, hidden.json and meta.json ----------
+
+PUBLISHED = [
+    # Whole numbers stay whole, `-0` as 0, up to the 4,300 digits Python converts; the sign is not one.
+    "0", "-0", "7", "-7", "999999999999999999", "-999999999999999999", "1000000000000000000", "-1000000000000000000",
+    "9007199254740993", "18446744073709551616", "1" + "0" * 24, "123456789" * 40, "-" + "123456789" * 40,
+    "9" * 4299, "9" * 4300, "-" + "9" * 4300, "1" + "0" * 4299,
+    "1" + "0" * 4300, "-1" + "0" * 4300, "9" * 4301, "7" * 5000,
+    # A fraction or an exponent makes a double, however whole its value; `-0.0` keeps its sign.
+    "0.0", "-0.0", "-0e0", "7.0", "1e2", "1E2", "1e18", "1000000000000000000.0", "20810.716021", "1.2e-05",
+    "0.1000000000000000055", "1e-400", "-1e-400", "1.7976931348623157e308", "1" * 4301 + "e-4300", "0." + "0" * 4400 + "1",
+    # What no double holds.
+    "1e400", "-1e400", "1.7976931348623159e308", "1e99999999999999999999", "NaN", "Infinity", "-Infinity",
+]
+
+
+def published_lines() -> list[str]:
+    out = []
+    for lexeme in PUBLISHED:
+        try:
+            line = dumps(json.loads(lexeme))
+        except ValueError:
+            line = "refused"
+        out.append(f"{lexeme}\t{line}")
+    return out
+
+
 FILES = {
     "line-writer.txt": writer_lines,
     "rank-finite.txt": rank_lines,
     "driver-lines.txt": driver_line_pairs,
+    "driver-values.txt": driver_values,
+    "json-writers.txt": shape_lines,
+    "float-repr.txt": repr_lines,
+    "float-read.txt": read_lines,
+    "published-numbers.txt": published_lines,
+}
+TEXTS = {
+    "http-cache-state.json": lambda: dump_json(HTTP_CACHE),
+    "http-cache.json": lambda: cache_text(HTTP_CACHE),
 }
 
 
 def contents() -> dict[str, bytes]:
-    return {name: "".join(line + "\n" for line in make()).encode("ascii") for name, make in FILES.items()}
+    out = {name: "".join(line + "\n" for line in make()).encode("ascii") for name, make in FILES.items()}
+    out.update((name, make().encode("utf-8")) for name, make in TEXTS.items())
+    return out
 
 
 def main(argv: list[str]) -> int:

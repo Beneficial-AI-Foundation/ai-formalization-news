@@ -64,10 +64,7 @@ def writer (golden : ByteArray) : Checks := Id.run do
       match line v with
       | .ok text => c := c.check (some text == r[1]?) s!"writer {name}: wrote {text}, Python {r[1]?.getD "?"}"
       | .error _ => c := c.check false s!"writer {name}: refused"
-  c := c.check (match line (.float 1.0) with | .error .float => true | _ => false)
-    "writer: a double is refused in this build"
-  c := c.check (match line (.arr #[.int 1, .float 0.5]) with | .error .float => true | _ => false)
-    "writer: a nested double is refused"
+  -- Doubles, finite or not, are in `NewsTest.Json`.
   return c
 
 def rankFinite (golden : ByteArray) : Checks := Id.run do
@@ -170,10 +167,10 @@ def reader : Checks := Id.run do
     | .error _ => c := c.check false s!"read {fn} rank {rank}"
   match rawOf (doc "rank_document" "1.5") with
   | .ok raw =>
-    let notConverted := match toValue .driverLine raw with
-      | .error (.notConverted "1.5") => true
-      | _ => false
-    c := c.check notConverted "a double rank cannot become a value in this build"
+    let read := match toValue .driverLine raw with
+      | .ok v => (line v).toOption
+      | .error _ => none
+    c := c.check (read == some (doc "rank_document" "1.5")) "a double rank becomes a value"
   | .error _ => c := c.check false "read rank 1.5"
   match rawOf (doc "rank_document" "3") with
   | .ok raw =>
@@ -191,19 +188,21 @@ def reader : Checks := Id.run do
   return c
 
 /-- Numbers of two million digits: refused or decided by their length and digits, with nothing
-built from them that grows with them (a regression for C-F-3 of the first review). -/
-def largeNumbers : Checks := Id.run do
+built from them that grows with them (a regression for C-F-3 of the first review). (A function, so
+that the test program does not work it out when it starts, before a round trip.) -/
+def largeNumbers (_ : Unit) : Checks := Id.run do
   let mut c : Checks := {}
-  let digits := String.ofList (List.replicate 2000000 '7')
+  let digits := "".pushn '7' 2000000
   c := c.check (strictWhole? digits).isNone "a 2,000,000-digit whole number is refused"
   c := c.check (strictWhole? ("-" ++ digits)).isNone "a negative 2,000,000-digit whole number is refused"
-  c := c.check (!finiteAsDouble ("1" ++ String.ofList (List.replicate 2000000 '0')))
+  c := c.check (whole? pythonDigits digits).isNone "a 2,000,000-digit whole number is past Python's limit"
+  c := c.check (!finiteAsDouble ("1".pushn '0' 2000000))
     "10^2,000,000 is infinite as a double"
-  c := c.check (finiteAsDouble ("0." ++ String.ofList (List.replicate 2000000 '0') ++ "1"))
+  c := c.check (finiteAsDouble ("0.".pushn '0' 2000000 ++ "1"))
     "10^-2,000,001 is finite as a double"
-  c := c.check (finiteAsDouble (String.ofList (List.replicate 308 '9') ++ "." ++ digits))
+  c := c.check (finiteAsDouble ("".pushn '9' 308 ++ "." ++ digits))
     "308 nines and 2,000,000 fraction digits are finite"
-  c := c.check (!finiteAsDouble (String.ofList (List.replicate 309 '9') ++ "." ++ digits))
+  c := c.check (!finiteAsDouble ("".pushn '9' 309 ++ "." ++ digits))
     "309 nines and 2,000,000 fraction digits are infinite"
   let line := s!"\{\"fn\": \"title_starts_with\", \"args\": [{digits}, []]}"
   c := c.check (answer line.toUTF8 == .answer (errorLine .badLine)) "a 2,000,000-digit argument is a bad line"
