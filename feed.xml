@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T21:20:26Z</updated>
+ <updated>2026-12-22T22:20:29Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/EtaPowers</id>
+  <title>AxiomMath/EtaPowers: A Lean 4 formalization of every numbered result of The Parity of the Partition Function and the Arithmetic of Eta Powers.</title>
+  <link href="https://github.com/AxiomMath/EtaPowers" rel="alternate" />
+  <published>2026-12-22T20:49:42Z</published>
+  <updated>2026-12-22T20:49:42Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean 4 repository formalizing every numbered result of a paper on the parity of the partition function and arithmetic of eta powers. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://github.com/anthropics/crypto-notes</id>
   <title>anthropics/crypto-notes</title>
@@ -657,17 +669,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A Mastodon post links to a GitHub project formalizing a physics degree's content in Lean 4. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117808903146428745</id>
-  <title>Lean → Isabelle: Galois’s Dan Matichuk demonstrates the path to an interoperable Formal Methods ecosystem…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117808903146428745" rel="alternate" />
-  <published>2026-12-18T19:13:22Z</published>
-  <updated>2026-12-18T19:13:22Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Galois article showing a path for moving formal methods work from Lean to Isabelle for an interoperable ecosystem. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

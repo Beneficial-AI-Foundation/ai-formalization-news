@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:c7702e39a013b8b3",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/EtaPowers: A Lean 4 formalization of every numbered result of The Parity of the Partition Function and the Arithmetic of Eta Powers.",
+   "https://github.com/AxiomMath/EtaPowers",
+   "2026-12-22T20:49:42Z",
+   "A Lean 4 repository formalizing every numbered result of a paper on the parity of the partition function and arithmetic of eta powers.",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
    "u:cb810989b9de80d5",
    "blog",
    "New Lean repositories of AI labs (GitHub)",

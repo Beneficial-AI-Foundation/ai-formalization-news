@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-22T21:20:26Z",
+ "updated": "2026-12-22T22:20:29Z",
  "items": [
+  {
+   "id": "u:c7702e39a013b8b3",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/EtaPowers: A Lean 4 formalization of every numbered result of The Parity of the Partition Function and the Arithmetic of Eta Powers.",
+   "url": "https://github.com/AxiomMath/EtaPowers",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-22T20:49:42Z",
+   "fetched": "2026-12-22T22:20:29Z",
+   "source_text": "A Lean 4 formalization of every numbered result of The Parity of the Partition Function and the Arithmetic of Eta Powers. (GitHub repository, created 22 Dec 2026).",
+   "summary": "A Lean 4 repository formalizing every numbered result of a paper on the parity of the partition function and arithmetic of eta powers.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20823.867847
+  },
   {
    "id": "u:cb810989b9de80d5",
    "type": "blog",
@@ -7964,27 +7983,6 @@
    "same_as": "u:25c42d547cc2326a",
    "group": "arxiv:2612.05731",
    "rank": 20804.584525
-  },
-  {
-   "id": "arxiv:2612.05729",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Formalizing the Connectivity Theorem for the Matrix Multiplication Flip Graph in ACL2",
-   "url": "https://arxiv.org/abs/2612.05729",
-   "authors": [
-    "Quan Luu",
-    "Zeke Medley",
-    "Panagiotis Manolios"
-   ],
-   "published": "2026-12-03T14:01:03Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "The vertices of the matrix multiplication flip graph are ways to compute the product of matrices; some ways require fewer scalar multiplications than others. Several recent records for computing the matrix product with as few multiplications as possible have been found by searching the flip graph. One important property for search is that the graph is connected: all unknown schemes are reachable from known ones. We give a complete ACL2 formalization of a proof of flip graph connectivity over F_2, and prove that the vertices of the graph are exactly the bilinear matrix multiplication…",
-   "summary": "ACL2 formalization of a proof that the matrix multiplication flip graph over F_2 is connected.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20804.584062
   },
   {
    "id": "u:cf2fba6bbc0ef3cb",
