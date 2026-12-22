@@ -1,7 +1,48 @@
 {
  "version": 1,
- "updated": "2026-12-22T06:28:48Z",
+ "updated": "2026-12-22T09:21:59Z",
  "items": [
+  {
+   "id": "u:1d0b7e1dbb6e6c9e",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Enormous finite numbers in Lean. ~ Brian Mingus. https://brianmingus.com/papers/enormous-finite-numbers.pdf #LeanProver #LeanLang",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T09:13:51Z",
+   "fetched": "2026-12-22T09:21:59Z",
+   "source_text": "Enormous finite numbers in Lean. ~ Brian Mingus. https://brianmingus.com/papers/enormous-finite-numbers.pdf #LeanProver #LeanLang",
+   "summary": "Brian Mingus shares a paper on enormous finite numbers formalized in Lean, linked as a PDF.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.479356
+  },
+  {
+   "id": "u:c6628a737225cfa6",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Foundations and automation for verifying monadic programs. ~ Vladimir Gladshtein. https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117829182376694747",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T09:10:39Z",
+   "fetched": "2026-12-22T09:21:59Z",
+   "source_text": "Foundations and automation for verifying monadic programs. ~ Vladimir Gladshtein. https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf #LeanProver #LeanLang #ITP #FunctionalProgramming",
+   "summary": "PhD thesis by Vladimir Gladshtein on foundations and automation for verifying monadic programs, shared with Lean tags.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null,
+   "rank": 20823.382396
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/653758384",
    "type": "lean",
@@ -149,7 +190,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 224,
-    "hn_comments": 46
+    "hn_comments": 48
    },
    "same_as": null,
    "rank": 20817.336471
@@ -212,7 +253,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 58,
-    "hn_comments": 19
+    "hn_comments": 23
    },
    "same_as": null,
    "rank": 20819.49752
@@ -7968,51 +8009,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20803.435671
-  },
-  {
-   "id": "u:7ffb2389cb57e19b",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Lean is now on code.golf",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Lean.20is.20now.20on.20code.2Egolf/near/645311046",
-   "authors": [
-    "Bubbler"
-   ],
-   "published": "2026-12-02T05:41:13Z",
-   "fetched": "2026-12-02T06:41:05Z",
-   "source_text": "Now you can solve various programming tasks on [code.golf](https://code.golf) using Lean! The current version is 4.36, and will be regularly updated (likely on each stable version).",
-   "summary": "Announces that Lean can be used for programming tasks on code.golf, with the current version 4.36 to be updated regularly.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20796.236956
-  },
-  {
-   "id": "arxiv:2612.02353",
-   "type": "paper",
-   "source": "arXiv quant-ph",
-   "source_id": "arxiv-rss",
-   "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
-   "url": "https://arxiv.org/abs/2612.02353",
-   "authors": [
-    "Weichen Winston Yin",
-    "Jacob M. Taylor",
-    "Dirk R. Englund",
-    "Frank H. L. Koppens"
-   ],
-   "published": "2026-12-02T05:00:00Z",
-   "fetched": "2026-12-02T06:41:05Z",
-   "source_text": "Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics but its consistency with physical principles. Autoformalising a physics library requires more than…",
-   "summary": "Proposes autoformalisation of finite-dimensional quantum mechanics in a proof assistant, grounded in axiomatic foundations, to give AI-generated physics a…",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "also_from": [
-    "arxiv-api"
-   ],
-   "earliest_published": "2026-12-01T18:11:44Z",
-   "rank": 20799.852886
   }
  ]
 }

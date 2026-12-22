@@ -3,6 +3,45 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:1d0b7e1dbb6e6c9e",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Enormous finite numbers in Lean. ~ Brian Mingus. https://brianmingus.com/papers/enormous-finite-numbers.pdf #LeanProver #LeanLang",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T09:13:51Z",
+   "fetched": "2026-12-22T09:21:59Z",
+   "source_text": "Enormous finite numbers in Lean. ~ Brian Mingus. https://brianmingus.com/papers/enormous-finite-numbers.pdf #LeanProver #LeanLang",
+   "summary": "Brian Mingus shares a paper on enormous finite numbers formalized in Lean, linked as a PDF.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:c6628a737225cfa6",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Foundations and automation for verifying monadic programs. ~ Vladimir Gladshtein. https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117829182376694747",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T09:10:39Z",
+   "fetched": "2026-12-22T09:21:59Z",
+   "source_text": "Foundations and automation for verifying monadic programs. ~ Vladimir Gladshtein. https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf #LeanProver #LeanLang #ITP #FunctionalProgramming",
+   "summary": "PhD thesis by Vladimir Gladshtein on foundations and automation for verifying monadic programs, shared with Lean tags.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/653758384",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -177,7 +216,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 224,
-    "hn_comments": 46
+    "hn_comments": 48
    },
    "same_as": null
   },
@@ -255,7 +294,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 58,
-    "hn_comments": 19
+    "hn_comments": 23
    },
    "same_as": null
   },

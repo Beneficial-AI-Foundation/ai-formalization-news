@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:1d0b7e1dbb6e6c9e",
+   "social",
+   "#leanprover on Mathstodon",
+   "Enormous finite numbers in Lean. ~ Brian Mingus. https://brianmingus.com/papers/enormous-finite-numbers.pdf #LeanProver #LeanLang",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552",
+   "2026-12-22T09:13:51Z",
+   "Brian Mingus shares a paper on enormous finite numbers formalized in Lean, linked as a PDF.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:c6628a737225cfa6",
+   "social",
+   "#leanprover on Mathstodon",
+   "Foundations and automation for verifying monadic programs. ~ Vladimir Gladshtein. https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117829182376694747",
+   "2026-12-22T09:10:39Z",
+   "PhD thesis by Vladimir Gladshtein on foundations and automation for verifying monadic programs, shared with Lean tags.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/653758384",
    "lean",
    "Lean Zulip announcements",

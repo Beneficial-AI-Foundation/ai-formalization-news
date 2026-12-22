@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T06:28:48Z</updated>
+ <updated>2026-12-22T09:21:59Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552</id>
+  <title>Enormous finite numbers in Lean. ~ Brian Mingus. https://brianmingus.com/papers/enormous-finite-numbers.pdf #LeanProver #LeanLang</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552" rel="alternate" />
+  <published>2026-12-22T09:13:51Z</published>
+  <updated>2026-12-22T09:13:51Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Brian Mingus shares a paper on enormous finite numbers formalized in Lean, linked as a PDF. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117829182376694747</id>
+  <title>Foundations and automation for verifying monadic programs. ~ Vladimir Gladshtein. https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117829182376694747" rel="alternate" />
+  <published>2026-12-22T09:10:39Z</published>
+  <updated>2026-12-22T09:10:39Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">PhD thesis by Vladimir Gladshtein on foundations and automation for verifying monadic programs, shared with Lean tags. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384</id>
   <title>lean-hardware-float</title>
@@ -674,41 +698,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Neuro-symbolic framework where an LLM proposes mixed integer programming cut families and Lean 4 checks their validity proofs. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.29770</id>
-  <title>The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation</title>
-  <link href="https://arxiv.org/abs/2612.29770" rel="alternate" />
-  <published>2026-12-17T23:07:53Z</published>
-  <updated>2026-12-17T23:07:53Z</updated>
-  <author>
-   <name>Alexander Litchev</name>
-  </author>
-  <author>
-   <name>Michael Okeke</name>
-  </author>
-  <author>
-   <name>Maksymilian Sieklinksi</name>
-  </author>
-  <author>
-   <name>Nick Firoozye</name>
-  </author>
-  <author>
-   <name>Philip Treleaven</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a formally verified limit order book engine developed in Rocq and extracted to OCaml, with proofs of book invariants and queue-position refinement. (arXiv q-fin.TR)</summary>
- </entry>
- <entry>
-  <id>https://www.anthropic.com/conjectures</id>
-  <title>Claude Conjectures</title>
-  <link href="https://www.anthropic.com/conjectures" rel="alternate" />
-  <published>2026-12-17T17:05:34Z</published>
-  <updated>2026-12-17T17:05:34Z</updated>
-  <author>
-   <name>acossta</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Anthropic page titled Claude Conjectures, linked from Hacker News; the text is too thin to tell whether it concerns mathematical conjecture proving or formal… (Hacker News (200+ points))</summary>
  </entry>
 </feed>
