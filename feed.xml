@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T22:20:29Z</updated>
+ <updated>2026-12-22T23:20:45Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://tellviolet.com/</id>
+  <title>VioletOS: Smartphone operating system built on the seL4 microkernel</title>
+  <link href="https://tellviolet.com/" rel="alternate" />
+  <published>2026-12-22T22:48:24Z</published>
+  <updated>2026-12-22T22:48:24Z</updated>
+  <author>
+   <name>ENadyr</name>
+  </author>
+  <category term="news" />
+  <summary type="text">VioletOS, a smartphone operating system said to be built on the seL4 verified microkernel, was shared on Hacker News. (Hacker News)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/cuenca.3A.20a.20distributed.20build.20backend.20for.20lean.20projects/near/654080594</id>
+  <title>cuenca: a distributed build backend for lean projects</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/cuenca.3A.20a.20distributed.20build.20backend.20for.20lean.20projects/near/654080594" rel="alternate" />
+  <published>2026-12-22T22:46:03Z</published>
+  <updated>2026-12-22T22:46:03Z</updated>
+  <author>
+   <name>Marcelo Lynch</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Cuenca, a self-hostable distributed build service for Lean projects with interactive incremental builds and lake cache publishing, is released as a preview. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://github.com/AxiomMath/EtaPowers</id>
   <title>AxiomMath/EtaPowers: A Lean 4 formalization of every numbered result of The Parity of the Partition Function and the Arithmetic of Eta Powers.</title>
@@ -645,29 +669,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">arXiv paper presenting LePallas, a Lean-assisted formal verification approach for TPU Pallas kernels, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.31683</id>
-  <title>What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis</title>
-  <link href="https://arxiv.org/abs/2612.31683" rel="alternate" />
-  <published>2026-12-18T21:40:36Z</published>
-  <updated>2026-12-18T21:40:36Z</updated>
-  <author>
-   <name>Fatih Kutlu</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Compares Lean representations of 8,000 mathlib theorems with English descriptions using encoder alignment (CKA) to test representation agreement. (arXiv cs.LG)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117809011373030370</id>
-  <title>Physics Degree in Lean 4. ~ AItoBit. https://github.com/AItoBit/physics-degree-in-lean4 #LeanProver #LeanLang #Physics</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117809011373030370" rel="alternate" />
-  <published>2026-12-18T19:40:54Z</published>
-  <updated>2026-12-18T19:40:54Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post links to a GitHub project formalizing a physics degree's content in Lean 4. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

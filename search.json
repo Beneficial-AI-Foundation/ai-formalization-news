@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:bb9f69ed0fd298b9",
+   "news",
+   "Hacker News",
+   "VioletOS: Smartphone operating system built on the seL4 microkernel",
+   "https://tellviolet.com/",
+   "2026-12-22T22:48:24Z",
+   "VioletOS, a smartphone operating system said to be built on the seL4 verified microkernel, was shared on Hacker News.",
+   "ENadyr",
+   "hackernews",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/654080594",
+   "lean",
+   "Lean Zulip announcements",
+   "cuenca: a distributed build backend for lean projects",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/cuenca.3A.20a.20distributed.20build.20backend.20for.20lean.20projects/near/654080594",
+   "2026-12-22T22:46:03Z",
+   "Cuenca, a self-hostable distributed build service for Lean projects with interactive incremental builds and lake cache publishing, is released as a preview.",
+   "Marcelo Lynch",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:c7702e39a013b8b3",
    "lean",
    "New Lean repositories of AI labs (GitHub)",

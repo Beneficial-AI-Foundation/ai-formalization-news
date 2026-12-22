@@ -1,7 +1,49 @@
 {
  "version": 1,
- "updated": "2026-12-22T22:20:29Z",
+ "updated": "2026-12-22T23:20:45Z",
  "items": [
+  {
+   "id": "u:bb9f69ed0fd298b9",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+   "url": "https://tellviolet.com/",
+   "authors": [
+    "ENadyr"
+   ],
+   "published": "2026-12-22T22:48:24Z",
+   "fetched": "2026-12-22T23:20:45Z",
+   "source_text": "Link: https://tellviolet.com/. Discussed on Hacker News: 13 points, 3 comments. https://news.ycombinator.com/item?id=51015197",
+   "summary": "VioletOS, a smartphone operating system said to be built on the seL4 verified microkernel, was shared on Hacker News.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 13,
+    "hn_comments": 3
+   },
+   "same_as": null,
+   "rank": 20821.153831
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/654080594",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "cuenca: a distributed build backend for lean projects",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/cuenca.3A.20a.20distributed.20build.20backend.20for.20lean.20projects/near/654080594",
+   "authors": [
+    "Marcelo Lynch"
+   ],
+   "published": "2026-12-22T22:46:03Z",
+   "fetched": "2026-12-22T23:20:45Z",
+   "source_text": "I'm happy to share [Cuenca](https://github.com/mathlib-initiative/cuenca), my latest project at the Mathlib Initiative. **Cuenca is a self-hostable distributed build service for Lean projects**, with support for running interactive incremental build sessions on a cluster, designed to accomdoate very large builds, and with native publishing of build artifacts to a `lake cache` endpoint. The project is still under active internal development, but it's a good time to share the current version of it as a preview for experimentation and feedback (there's links to the code at the end of the post!)…",
+   "summary": "Cuenca, a self-hostable distributed build service for Lean projects with interactive incremental builds and lake cache publishing, is released as a preview.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20823.948646
+  },
   {
    "id": "u:c7702e39a013b8b3",
    "type": "lean",
@@ -496,7 +538,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 232,
+    "hn_points": 233,
     "hn_comments": 53
    },
    "same_as": null,
@@ -7864,45 +7906,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20801.681138
-  },
-  {
-   "id": "arxiv:2612.05748",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Formalizing the Chandy-Lamport Distributed Snapshot Reordering Theorem in ACL2",
-   "url": "https://arxiv.org/abs/2612.05748",
-   "authors": [
-    "Mohammad Bin Monjil",
-    "Sandip Ray"
-   ],
-   "published": "2026-12-03T14:04:04Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "The correctness of the Chandy Lamport snapshot algorithm relies on a reordering argument that relates the recorded snapshot to a reachable global state. The original proof observes that, whenever a postrecording event immediately precedes a prerecording event, the two events can be exchanged without changing the relevant execution state. Repeated application of this transformation yields an equivalent execution in which all prerecording events occur before all postrecording events. We present an ACL2 formalization of this argument. Our model captures process steps, FIFO communication…",
-   "summary": "ACL2 formalization of the reordering theorem underlying the correctness of the Chandy-Lamport distributed snapshot algorithm.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.680895
-  },
-  {
-   "id": "arxiv:2612.05746",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Arrayset Revisited",
-   "url": "https://arxiv.org/abs/2612.05746",
-   "authors": [
-    "David Hardin"
-   ],
-   "published": "2026-12-03T14:03:44Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "Rust has gained significant popularity as a modern, type-safe, memory-safe, and formally analyzable programming language. We also see potential for Rust as a High-Level Synthesis (HLS) language, providing hardware/software co-assurance for critical systems, and have crafted a Rust subset for this purpose inspired by Russinoff's Restricted Algorithmic C (RAC), a language we have imaginatively named Restricted Algorithmic Rust (RAR). In this paper, we revisit an array-backed set (technically, a multiset) data structure, suitable for hardware implementation and previously implemented using a…",
-   "summary": "Revisits an array-backed multiset for Rust subset for high-level synthesis, with formal analysis in the Restricted Algorithmic Rust setting.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20797.585926
   },
   {
    "id": "arxiv:2612.05743",
