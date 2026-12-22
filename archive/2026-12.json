@@ -3,6 +3,42 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:cb810989b9de80d5",
+   "type": "blog",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "anthropics/crypto-notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "authors": [
+    "anthropics"
+   ],
+   "published": "2026-12-22T20:20:46Z",
+   "fetched": "2026-12-22T20:20:46Z",
+   "source_text": "This repo contains rough notes and working ideas related to cryptography research. Unless otherwise specified, these notes are presented “as is”, without warranty of any kind. By sharing these unpolished working ideas, we hope to advance discussion of cryptography. Pull requests and issues will not be accepted. (GitHub repository, created 03 Dec 2026).",
+   "summary": "A GitHub repository of rough, unpolished working notes on cryptography research, shared without warranty and not accepting contributions.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/654008808",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lean Draftboard: bidirectional visual editor",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20Draftboard.3A.20bidirectional.20visual.20editor/near/654008808",
+   "authors": [
+    "Marta Davila Mateu"
+   ],
+   "published": "2026-12-22T19:28:05Z",
+   "fetched": "2026-12-22T20:20:46Z",
+   "source_text": "Hi all, I'm new to Lean, and while I was learning, I wished there were a tool to better visualize what was left to prove, how goals relate, and just how everything fit together. So I built Lean Draftboard, a bidirectional visual editor that connects Lean source code to an editable graph of the proof structure. Changes on either view update each other. I think it might be useful for anyone learning Lean, so here's the link: https://lean.martadavma.com/. The first compilation takes a little longer while Lean starts up. Also, I’m hosting this on a small 2-vCPU server, so heavier Mathlib proofs…",
+   "summary": "Lean Draftboard, a bidirectional visual editor that links Lean source code to an editable graph of proof structure, announced on the Lean Zulip.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/653972844",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -448,7 +484,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 232,
-    "hn_comments": 52
+    "hn_comments": 53
    },
    "same_as": null
   },
@@ -470,7 +506,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 604,
-    "hn_comments": 219
+    "hn_comments": 220
    },
    "same_as": null
   },

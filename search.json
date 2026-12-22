@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:cb810989b9de80d5",
+   "blog",
+   "New Lean repositories of AI labs (GitHub)",
+   "anthropics/crypto-notes",
+   "https://github.com/anthropics/crypto-notes",
+   "2026-12-22T20:20:46Z",
+   "A GitHub repository of rough, unpolished working notes on cryptography research, shared without warranty and not accepting contributions.",
+   "anthropics",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/654008808",
+   "lean",
+   "Lean Zulip announcements",
+   "Lean Draftboard: bidirectional visual editor",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20Draftboard.3A.20bidirectional.20visual.20editor/near/654008808",
+   "2026-12-22T19:28:05Z",
+   "Lean Draftboard, a bidirectional visual editor that links Lean source code to an editable graph of proof structure, announced on the Lean Zulip.",
+   "Marta Davila Mateu",
+   "lean-zulip",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/653972844",
    "lean",
    "Lean Zulip announcements",

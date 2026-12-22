@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T18:22:59Z</updated>
+ <updated>2026-12-22T20:20:46Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/anthropics/crypto-notes</id>
+  <title>anthropics/crypto-notes</title>
+  <link href="https://github.com/anthropics/crypto-notes" rel="alternate" />
+  <published>2026-12-22T20:20:46Z</published>
+  <updated>2026-12-22T20:20:46Z</updated>
+  <author>
+   <name>anthropics</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">A GitHub repository of rough, unpolished working notes on cryptography research, shared without warranty and not accepting contributions. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20Draftboard.3A.20bidirectional.20visual.20editor/near/654008808</id>
+  <title>Lean Draftboard: bidirectional visual editor</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20Draftboard.3A.20bidirectional.20visual.20editor/near/654008808" rel="alternate" />
+  <published>2026-12-22T19:28:05Z</published>
+  <updated>2026-12-22T19:28:05Z</updated>
+  <author>
+   <name>Marta Davila Mateu</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Lean Draftboard, a bidirectional visual editor that links Lean source code to an editable graph of proof structure, announced on the Lean Zulip. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20in.20Jupyter.20Notebooks/near/653972844</id>
   <title>Lean in Jupyter Notebooks</title>
@@ -633,29 +657,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Galois article showing a path for moving formal methods work from Lean to Isabelle for an interoperable ecosystem. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117808811374284814</id>
-  <title>Mechanical proof for Haskell programs: a companion in Lean. ~ SimonThompson. https://simonjohnthompson.github.io/haskellcraft/lean/…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117808811374284814" rel="alternate" />
-  <published>2026-12-18T18:50:02Z</published>
-  <updated>2026-12-18T18:50:02Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A companion in Lean for mechanically proving properties of Haskell programs, by Simon Thompson. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117808792605572234</id>
-  <title>Ehrenfeucht-Fraïssé games for first-order logic (in Isabelle/HOL). ~ Hrishikesh Khade…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117808792605572234" rel="alternate" />
-  <published>2026-12-18T18:45:16Z</published>
-  <updated>2026-12-18T18:45:16Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Isabelle/HOL Archive of Formal Proofs entry formalizing Ehrenfeucht-Fraïssé games for first-order logic. (#itp on Mathstodon)</summary>
  </entry>
 </feed>
