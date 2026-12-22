@@ -6,7 +6,8 @@
 #   lean/scripts/parity.sh generated SEED SIZE [NAME,...]   SIZE generated calls of each function named
 #                                                           (default: every function of the build)
 #   lean/scripts/parity.sh stored DATA_DIR                  the calls on DATA_DIR's stored items
-#   lean/scripts/parity.sh sweep                            tests/lean/sweep.py's calls on every code point
+#   lean/scripts/parity.sh sweep                            tests/lean/sweep.py's calls on every code point;
+#                                                           names the functions it leaves out, and why
 #   lean/scripts/parity.sh names [FILE]                     the build's functions (lean/eval-functions.txt)
 #
 # The build's functions are those lean/eval-functions.txt names; a name outside them is refused. The
@@ -66,6 +67,7 @@ in_build() {  # every name of a comma-separated list is one of the build's
 work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/lean-parity.XXXXXX")
 trap 'rm -rf "$work"' EXIT
 calls=$work/calls.jsonl
+: > "$work/left-out"  # the sweep's functions with no calls, each with its reason
 private=
 case "$mode" in
   generated)
@@ -98,6 +100,8 @@ case "$mode" in
       || { head -c 2000 "$work/make.err" >&2; fail "sweep.py could not count its calls"; }
     "$python" tests/lean/sweep.py --only "$names" > "$calls" 2> "$work/make.err" \
       || { head -c 2000 "$work/make.err" >&2; fail "sweep.py failed"; }
+    grep '^\[sweep\] ' "$work/make.err" > "$work/left-out" || true
+    grep -v '^\[sweep\] ' "$work/make.err" >&2 || true  # a warning of Python's, say
     count_rule=(--total "$want")
     ;;
   *) usage ;;
@@ -134,7 +138,7 @@ fi
 
 summary="$label: $count calls ($by_function), the same answers from both; Python $version"
 echo "$summary"
-cat "$work/times"
+cat "$work/left-out" "$work/times"
 if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
-  { echo "- $summary"; sed 's/^/  - /' "$work/times"; } >> "$GITHUB_STEP_SUMMARY"
+  { echo "- $summary"; sed 's/^/  - /' "$work/left-out" "$work/times"; } >> "$GITHUB_STEP_SUMMARY"
 fi

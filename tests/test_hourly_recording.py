@@ -47,6 +47,7 @@ from .test_record_replay import (  # noqa: F401 (fixtures used by name)
     no_staging,
     quick_git,
     write_config,
+    xena_quoting,
 )
 from .test_record_replay import record_run as record_bundle
 from .test_review_fixes import _atom
@@ -113,15 +114,13 @@ def copies(tmp_path: Path, network, config: Path) -> tuple[Path, Path]:
     return shutil.copytree(seed, tmp_path / "data"), shutil.copytree(seed, tmp_path / "plain")
 
 
-def echoing(marker: str, header: bool = True, zulip: bool = False):
-    """Sources' replies with `marker` in an extra reply header, or in a Zulip error's text."""
+def echoing(marker: str):
+    """Sources' replies with `marker` in an extra reply header."""
     sources = Sources(xena_failures=0)
 
     def answer(request):
-        if zulip and urlsplit(request.url).hostname == "leanprover.zulipchat.com":
-            return 200, {}, json.dumps({"result": "error", "msg": f"bad request {marker}"}).encode()
         step = sources(request)
-        if header and isinstance(step, tuple):
+        if isinstance(step, tuple):
             return step[0], {**step[1], "X-Echo": marker}, step[2]
         return step
 
@@ -267,45 +266,64 @@ def test_a_credential_found_only_in_a_reply_header_keeps_the_files(tmp_path, mon
 
 @pytest.mark.parametrize("stopped", [False, True])
 def test_a_credential_carried_into_the_runs_files_fails_the_step(tmp_path, monkeypatch, network, capsys, stopped):
-    """A Zulip error's text holds a credential, which goes into meta.json: the files must not be
+    """A feed's link holds a credential, and a warning in meta.json quotes it: the files must not be
     committed, cached or deployed, so the command exits with 1, naming the file, never the value.
     The same when the recording had already stopped (here, at its size limit), so no bundle was
     searched."""
-    for name in ("ZULIP_EMAIL", "ZULIP_API_KEY"):
-        monkeypatch.setenv(name, PLANTED[name])
     monkeypatch.setenv("ANTHROPIC_AUTH_TOKEN", "planted-marker-0123")
     stops, real_stop = [], record.Recorder.stop
     monkeypatch.setattr(record.Recorder, "stop", lambda self, error: (stops.append(error), real_stop(self, error)))
     if stopped:
         monkeypatch.setattr(record, "BODY_LIMIT", 0)
-    config = write_config(tmp_path, "xena", "lean-zulip")
-    answer = echoing("planted-marker-0123", header=False, zulip=True)
+    config = write_config(tmp_path, "xena")
+    answer = Sources(xena_failures=0, xena_body=xena_quoting("planted-marker-0123"))
     assert recorded_main(tmp_path, network, config, tmp_path / "data", answer) == 1
-    err = capsys.readouterr().err
+    out, err = capsys.readouterr()
     assert bool(stops) == stopped
     assert "[record] a credential or a cookie value is in the run's files, which must not be published: " \
            "ANTHROPIC_AUTH_TOKEN in meta.json" in err
+    assert out == "[record] the run's log is not shown, as it can quote what the files hold\n"  # its warning does
     assert "planted-marker" not in err and not (tmp_path / "bundle").exists() and no_staging(tmp_path)
     assert b"planted-marker-0123" in (tmp_path / "data" / "meta.json").read_bytes()
 
 
-def test_a_cookie_value_carried_into_the_runs_files_fails_the_step(tmp_path, monkeypatch, network, capsys):
-    """Zulip sets a cookie and echoes its value in an error, which goes into meta.json: the search
-    of the run's files looks for the cookie values the run saw as well (C2-F-1)."""
-    for name in ("ZULIP_EMAIL", "ZULIP_API_KEY"):
-        monkeypatch.setenv(name, PLANTED[name])
-    sources = Sources(xena_failures=0)
+@pytest.mark.parametrize("stopped", [False, True])
+def test_a_cookie_value_carried_into_the_runs_files_fails_the_step(tmp_path, monkeypatch, network, capsys, stopped):
+    """Xena sets a cookie and echoes its value in a link, which a warning in meta.json quotes: the
+    search of the run's files looks for the cookie values the run saw as well (C2-F-1), also for one
+    set after the recording had stopped (here, at the first body, of the source before; D62)."""
+    if stopped:
+        monkeypatch.setattr(record, "BODY_LIMIT", 0)
+    answer = Sources(xena_failures=0, xena_body=xena_quoting(COOKIE))
+    config = write_config(tmp_path, "lean4-releases", "xena")
+    assert recorded_main(tmp_path, network, config, tmp_path / "data", answer) == 1
+    assert [urlsplit(r.url).hostname for r in network.sent] == ["api.github.com", "xenaproject.wordpress.com"]
+    out, err = capsys.readouterr()
+    assert "must not be published: a cookie value in meta.json" in err and COOKIE not in out + err
 
+
+def test_a_cookie_value_that_cannot_be_kept_fails_the_step(tmp_path, monkeypatch, network, capsys):
+    """The search of the run's files would then miss it: they must not be published either (exit 1)."""
+    def broken(*args):
+        raise ValueError("no")
+
+    monkeypatch.setattr(record, "_cookie_values", broken)
+    assert recorded_main(tmp_path, network, write_config(tmp_path, "xena"), tmp_path / "data") == 1
+    assert "could not be searched for every cookie value the run saw" in capsys.readouterr().err
+
+
+def test_claudes_cookies_are_kept_once_the_recording_has_stopped(tmp_path):
+    """Each hop's, through the SDK's client (D62)."""
     def answer(request):
-        if urlsplit(request.url).hostname == "leanprover.zulipchat.com":
-            return 200, {"Set-Cookie": f"zs={COOKIE}; Path=/"}, json.dumps({"result": "error",
-                                                                           "msg": f"bad session {COOKIE}"}).encode()
-        return sources(request)
+        if request.url.path == "/first":
+            return httpx2.Response(307, headers={"location": "https://api.example.org/last", "set-cookie": f"a={COOKIE}"})
+        return httpx2.Response(200, headers={"set-cookie": "b=another-cookie-value"})
 
-    assert recorded_main(tmp_path, network, write_config(tmp_path, "xena", "lean-zulip"), tmp_path / "data",
-                         answer) == 1
-    err = capsys.readouterr().err
-    assert "must not be published: a cookie value in meta.json" in err and COOKIE not in err
+    recorder = record.Recorder(tmp_path / "b", claude_transport=httpx2.MockTransport(answer))
+    recorder.stop(OSError("full"))
+    with recorder.claude_http_client() as client:
+        assert client.post("https://api.example.org/first", json={}).status_code == 200
+    assert recorder.cookie_values == {COOKIE, "another-cookie-value"} and recorder.events == []
 
 
 def test_a_search_of_the_runs_files_that_cannot_finish_fails_the_step(tmp_path, monkeypatch, network, capsys):

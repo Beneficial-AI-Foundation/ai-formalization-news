@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import contextlib
 import json
+import secrets
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
@@ -88,15 +90,30 @@ def dump_json(data: Any) -> str:
 def write_if_changed(path: Path, text: str | bytes) -> bool:
     """Write only when the content differs, so unchanged files keep a clean git diff. Text is
     written as UTF-8, and the file's bytes are compared, not its text: read as text, a file
-    that differs only in line endings (CRLF) would pass as unchanged and never be rewritten."""
+    that differs only in line endings (CRLF) would pass as unchanged and never be rewritten.
+    A link in the file's place is replaced by a file, whatever it leads to (D62)."""
     data = text.encode("utf-8") if isinstance(text, str) else text
-    if path.exists() and path.read_bytes() == data:
+    if path.is_file() and not path.is_symlink() and path.read_bytes() == data:
         return False
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_bytes(data)
-    tmp.replace(path)
+    _replace_file(path, data)
     return True
+
+
+def _replace_file(path: Path, data: bytes) -> None:
+    """Put `data` at `path` in one step: written to a new file beside it, which then takes its
+    place. The new file's name is random and must be free ("x" creates the file or fails, and
+    follows no link), so nothing already in the folder is written through (D62)."""
+    tmp = path.with_name(f".{path.name}.{secrets.token_hex(8)}.tmp")
+    f = open(tmp, "xb")
+    try:
+        with f:
+            f.write(data)
+        tmp.replace(path)
+    except BaseException:
+        with contextlib.suppress(OSError):  # the first error is the one to raise
+            tmp.unlink()  # made by this call
+        raise
 
 
 def encode_outputs(outputs: list[tuple[str, str]]) -> list[tuple[str, bytes]]:
@@ -226,8 +243,11 @@ class Archive:
         field, an item id used twice, a number written as a decimal or too long to be a count,
         a link that does not normalise, a text that cannot be written as UTF-8) stops the run
         instead of losing rows or changing values, which the next write of that month would
-        make permanent."""
+        make permanent. An archive folder that is a link is refused: the run would write
+        through it (D62)."""
         self.dir = data_dir / "archive"
+        if self.dir.is_symlink() or (self.dir.exists() and not self.dir.is_dir()):
+            raise SchemaError("archive: a link or not a folder")
         self.months: dict[str, dict[str, dict[str, Any]]] = {}
         self.dirty: set[str] = set()
         where: dict[str, str] = {}  # item id -> the file and position it was first read at

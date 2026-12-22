@@ -112,11 +112,10 @@ def _goldens_module():
     return module
 
 
-def test_the_lean_goldens_are_what_python_writes():
+def test_the_lean_goldens_are_what_python_writes(capsys):
     """The writer's lines, which decimals are finite as doubles, and the driver's answers to lines
     of raw bytes, as `lean/scripts/goldens.py` makes them from Python now."""
-    for name, data in _goldens_module().contents().items():
-        assert (FIXTURES / "lean" / name).read_bytes() == data, f"{name} is stale: run python lean/scripts/goldens.py"
+    assert _goldens_module().main(["--check"]) == 0, capsys.readouterr().err
 
 
 def test_the_driver_lines_golden_covers_each_kind_and_raw_bytes():
@@ -413,9 +412,10 @@ def _maker(body: str) -> str:
     return f'if [ "$1 $2" = "-m news.eval_inputs" ]; then {body}; exit 0; fi\nexec "{sys.executable}" "$@"'
 
 
-def _parity(tmp_path: Path, *args: str, lean: str, python: str = sys.executable) -> subprocess.CompletedProcess:
+def _parity(tmp_path: Path, *args: str, lean: str, python: str = sys.executable,
+            summary: str = "") -> subprocess.CompletedProcess:
     return _run([BASH, "lean/scripts/parity.sh", *args], ROOT, PYTHON=python, NEWS_LEAN=lean,
-                TMPDIR=str(tmp_path), GITHUB_STEP_SUMMARY="")
+                TMPDIR=str(tmp_path), GITHUB_STEP_SUMMARY=summary)
 
 
 def _work_folders(tmp_path: Path) -> list[str]:
@@ -469,6 +469,28 @@ def test_the_comparison_takes_only_functions_of_the_build(tmp_path):
     (empty / "archive").mkdir(parents=True)
     result = _parity(tmp_path, "stored", str(empty), lean=lean)
     assert result.returncode == 1 and "fewer than 1" in result.stderr, result.stderr
+
+
+@pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
+@pytest.mark.parametrize("left_out", [[], ["title_key", "truncate"]])
+def test_the_sweep_says_what_it_leaves_out(tmp_path, left_out):
+    """A comparison that passes names the functions sweep.py wrote no calls for, each with its
+    reason, in the log and in the job's summary, so they do not pass as compared."""
+    said = [f"[sweep] {name} left out: reason {n}" for n, name in enumerate(left_out)]
+    calls = [json.dumps({"fn": name, "args": args}) for name, args in
+             [("title_starts_with", ["Bump x", ["Bump"]]), ("normalize_title", ["A b"])]]
+    python = _fake(tmp_path, "python", "\n".join([
+        'if [ "$1" = tests/lean/sweep.py ]; then',
+        *(f"  echo '{line}' >&2" for line in said), "  echo 'x.py:1: DeprecationWarning: old' >&2",
+        '  if [ "${@: -1}" = --count ]; then echo 2; exit 0; fi',
+        *(f"  echo '{call}'" for call in calls), "  exit 0", "fi", f'exec "{sys.executable}" "$@"']))
+    summary = tmp_path / "summary.md"
+    result = _parity(tmp_path, "sweep", lean=_fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval'), python=python,
+                     summary=str(summary))
+    assert result.returncode == 0 and "every code point: 2 calls" in result.stdout, result.stderr
+    after = result.stdout.splitlines()[2:]  # Python's version and the comparison come first, the two times last
+    assert after[:-2] == said and "DeprecationWarning" in result.stderr
+    assert summary.read_text().splitlines()[1:-2] == [f"  - {line}" for line in said]
 
 
 @pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")

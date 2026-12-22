@@ -18,7 +18,7 @@ from urllib.parse import quote
 from news.config import Source
 from news.net import FetchError
 from news.sources import FetchContext, SourceResult, entry_warnings
-from news.util import LINK_LIMIT, clip, make_item, plain, quoted, strip_html, unwritable_text, writable
+from news.util import LINK_LIMIT, clip, make_item, quoted, strip_html, unwritable_text, writable
 
 DEFAULT_SITE = "https://leanprover.zulipchat.com"
 
@@ -66,9 +66,9 @@ def fetch(source: Source, ctx: FetchContext) -> SourceResult:
 
 
 def _reply(content: bytes) -> dict[str, Any]:
-    """The reply as an object, or a FetchError in our own words; Zulip's own error message (its
-    `msg`) is kept when it gives one, as the server's words (`plain`: its line breaks and other
-    control characters escaped, at most 200 characters)."""
+    """The reply as an object, or a FetchError in our own words. Zulip's own error message (its
+    `msg`) is left out: the request carried a credential, which the message could repeat, and the
+    error goes to the job's public log and to meta.json (D62)."""
     try:
         data = json.loads(content)
     except ValueError as e:
@@ -76,8 +76,7 @@ def _reply(content: bytes) -> dict[str, Any]:
     if not isinstance(data, dict):
         raise FetchError("unexpected Zulip response")
     if data.get("result") != "success":
-        msg = data.get("msg")
-        raise FetchError(f"Zulip error: {plain(msg, 200)}" if isinstance(msg, str) and msg else "Zulip error")
+        raise FetchError("Zulip error")
     return data
 
 

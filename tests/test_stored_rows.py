@@ -6,6 +6,8 @@ from __future__ import annotations
 
 import io
 import json
+import os
+import stat
 import sys
 from datetime import timedelta
 from types import SimpleNamespace
@@ -20,6 +22,7 @@ from news.dedup import SeenStore, link_id, make_id, normalize_url
 from news.fetch import prepare_items
 from news.net import FetchError
 from news import build as build_module
+from news import store
 from news.run import run
 from news.sources import FetchContext, SourceResult, arxiv, arxiv_rss, feed, hf_papers
 from news.store import Archive, SchemaError, Validator, dump_json, write_if_changed
@@ -277,6 +280,100 @@ def test_file_differing_only_in_line_endings_is_rewritten(tmp_path):
     assert write_if_changed(path, text) is False
     path.write_bytes(b"\xff\xfe not UTF-8")  # read as text, this would fail the run
     assert write_if_changed(path, text.encode()) is True and path.read_bytes() == text.encode()
+
+
+# ---------- a file is replaced in one step, through a new file of its own (D62) ----------
+
+@pytest.mark.parametrize("linked", [True, False])
+def test_a_write_goes_through_nothing_already_in_the_folder(tmp_path, monkeypatch, linked):
+    """A link or a file at the name the writer used before D62 is left alone, and one at the name it
+    picks now stops the write: they, what a link leads to, and the file itself stay as they were."""
+    kept, data = tmp_path / "kept", tmp_path / "data"
+    kept.write_text("sentinel")
+    data.mkdir()
+
+    def plant(name):
+        path = data / name
+        path.symlink_to(kept) if linked else path.write_text("sentinel")
+        return path
+
+    old = plant("news.json.tmp")
+    assert write_if_changed(data / "news.json", "one") is True
+    assert (data / "news.json").read_text() == "one" and not (data / "news.json").is_symlink()
+    monkeypatch.setattr(store.secrets, "token_hex", lambda n: "0" * 2 * n)
+    new = plant(".news.json.0000000000000000.tmp")
+    with pytest.raises(FileExistsError):
+        write_if_changed(data / "news.json", "two")
+    assert (data / "news.json").read_text() == "one" and kept.read_text() == "sentinel"
+    assert all(p.is_symlink() == linked and p.read_text() == "sentinel" for p in (old, new))
+
+
+def test_a_link_in_a_files_place_is_replaced(tmp_path):
+    """Also one that leads to what the file should hold: a recorded run refuses a linked file."""
+    (tmp_path / "kept").write_text("one")
+    for text in ("one", "two"):
+        path = tmp_path / f"{text}.json"
+        path.symlink_to(tmp_path / "kept")
+        assert write_if_changed(path, text) is True and not path.is_symlink() and path.read_text() == text
+    assert (tmp_path / "kept").read_text() == "one"
+
+
+@pytest.mark.parametrize("kind", ["a link", "a broken link", "a file"])
+def test_a_run_refuses_an_archive_that_is_no_folder_of_its_own(tmp_path, kind):
+    """Before anything is fetched or written: the months would go where a link leads."""
+    data, outside = tmp_path / "data", tmp_path / "outside"
+    data.mkdir()
+    if kind == "a link":
+        outside.mkdir()
+    if kind == "a file":
+        (data / "archive").write_text("")
+    else:
+        (data / "archive").symlink_to(outside)
+    fetcher = FixtureFetcher()
+    with pytest.raises(SchemaError, match="^archive: a link or not a folder$"):
+        _run(tmp_path, fetcher)
+    assert fetcher.calls == {} and [p.name for p in data.iterdir()] == ["archive"]
+    assert kind != "a link" or list(outside.iterdir()) == []
+
+
+@pytest.mark.parametrize("umask,mode", [(0o022, 0o644), (0o077, 0o600)])
+def test_a_written_file_has_the_mode_of_any_new_file(tmp_path, umask, mode):
+    """The site's upload must be able to read it."""
+    before = os.umask(umask)
+    try:
+        assert write_if_changed(tmp_path / "news.json", "one") is True
+    finally:
+        os.umask(before)
+    assert stat.S_IMODE((tmp_path / "news.json").stat().st_mode) == mode
+
+
+@pytest.mark.parametrize("fails", ["the write", "the rename", "the rename and the clean-up"])
+def test_a_write_that_fails_leaves_the_old_file(tmp_path, monkeypatch, fails):
+    """And nothing beside it, unless the new file cannot be removed; the error raised is the first."""
+    path = tmp_path / "news.json"
+    assert write_if_changed(path, "one") is True
+
+    class Full(io.FileIO):
+        def write(self, data):
+            super().write(data[:1])
+            raise OSError("first")
+
+    def refuse(message):
+        def call(*args, **kwargs):
+            raise OSError(message)
+        return call
+
+    with monkeypatch.context() as m:
+        if fails == "the write":
+            m.setattr(store, "open", lambda p, mode: Full(p, mode.replace("b", "")), raising=False)
+        else:
+            m.setattr(type(path), "replace", refuse("first"))
+        if fails == "the rename and the clean-up":
+            m.setattr(type(path), "unlink", refuse("second"))
+        with pytest.raises(OSError, match="first"):
+            write_if_changed(path, "two")
+    left = sorted(p.name for p in tmp_path.iterdir())
+    assert path.read_text() == "one" and len(left) == (2 if fails == "the rename and the clean-up" else 1)
 
 
 # ---------- releases never replace a stored row ----------

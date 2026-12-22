@@ -360,7 +360,8 @@ The words below appear in `meta.json` (a source's `error` and `warning`, the `er
   kept, and cut so that the whole error fits a source's 300 characters.
 - A reply a source cannot read fails it in that source's own fixed words, such as
   `not a valid feed`, `feed has no entries and no title`, `{what} response is not JSON`,
-  `unexpected releases response`, `unexpected Zulip response` or `Zulip error: {msg}`; any other
+  `unexpected releases response`, `unexpected Zulip response` or `Zulip error` (a reply whose
+  `result` is not `success`; its `msg` is not shown, D62); any other
   failure while reading a reply reads `unexpected error while reading the reply`, with the
   traceback in the job's log only.
 - Problem lines for skipped rows: `bad link {link}: not readable`; `bad link {value}: not text`,
@@ -392,7 +393,7 @@ The words below appear in `meta.json` (a source's `error` and `warning`, the `er
   way without quotes, except that an empty name or one holding `/` is quoted (`path_segment`); a key
   that cannot be written as UTF-8 ends the path quoted and followed by ` (a key)`; and the path is
   cut to 100 characters.
-- Words a server sent (Zulip's `msg`, Claude's error type and message, a refusal's category) are
+- Words a server sent (Claude's error type and message, a refusal's category) are
   shown as they are, except that a backslash reads `\\`, and U+0000 to U+001F, U+007F to U+009F,
   U+2028, U+2029 and lone surrogates read `\uXXXX` (`plain`), in at most 200 characters (60 for a
   category). A source's whole warning and error pass through `writable`, which writes each

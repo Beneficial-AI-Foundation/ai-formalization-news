@@ -238,7 +238,7 @@ def quoted(text: Any, limit: int | None = None) -> str:
 
 
 def plain(text: str, limit: int | None = None) -> str:
-    """Words a server sent (a Zulip or Claude error message), for a diagnostic: kept as they are,
+    """Words a server sent (a Claude error message, a refusal's category), for a diagnostic: kept as they are,
     except that a backslash reads \\\\ and line breaks and other control characters (U+0000 to
     U+001F, U+007F to U+009F, U+2028, U+2029) and lone surrogates read as \\uXXXX escapes, so the
     text stays on its log line, can be written as UTF-8, and follows the escapes `clip` reads.
