@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T17:20:27Z</updated>
+ <updated>2026-12-22T18:22:59Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20in.20Jupyter.20Notebooks/near/653972844</id>
+  <title>Lean in Jupyter Notebooks</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20in.20Jupyter.20Notebooks/near/653972844" rel="alternate" />
+  <published>2026-12-22T17:47:28Z</published>
+  <updated>2026-12-22T17:47:28Z</updated>
+  <author>
+   <name>Richard Kelley</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Jupyter kernel and frontend extension for Lean 4 that shows live proof state in notebook cells, usable with Lake projects and Mathlib. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117831052929930278</id>
   <title>König's edge colouring theorem (in Isabelle/HOL). ~ Ari Gilchrist. https://isa-afp.org/entries/Koenig_Edge_Colouring.html #IsabelleHOL…</title>
@@ -645,17 +657,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Isabelle/HOL Archive of Formal Proofs entry formalizing Ehrenfeucht-Fraïssé games for first-order logic. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117808783795461705</id>
-  <title>Constructing the number systems in Agda, part 1: the integers. ~ Rodrigo Geraldo Ribeiro…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117808783795461705" rel="alternate" />
-  <published>2026-12-18T18:43:01Z</published>
-  <updated>2026-12-18T18:43:01Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Blog post part 1 on constructing the integers as a number system in Agda. (#itp on Mathstodon)</summary>
  </entry>
 </feed>

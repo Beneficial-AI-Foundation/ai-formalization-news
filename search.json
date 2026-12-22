@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/653972844",
+   "lean",
+   "Lean Zulip announcements",
+   "Lean in Jupyter Notebooks",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20in.20Jupyter.20Notebooks/near/653972844",
+   "2026-12-22T17:47:28Z",
+   "A Jupyter kernel and frontend extension for Lean 4 that shows live proof state in notebook cells, usable with Lake projects and Mathlib.",
+   "Richard Kelley",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:ccdf7e3267a7811c",
    "social",
    "#itp on Mathstodon",

@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-22T17:20:27Z",
+ "updated": "2026-12-22T18:22:59Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/653972844",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lean in Jupyter Notebooks",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20in.20Jupyter.20Notebooks/near/653972844",
+   "authors": [
+    "Richard Kelley"
+   ],
+   "published": "2026-12-22T17:47:28Z",
+   "fetched": "2026-12-22T18:22:59Z",
+   "source_text": "I've implemented a Jupyter kernel for Lean 4, including a frontend extension that allows for \"proof cells\" - cells that dynamically update their output as you type to show proof state and goals. If you have Lean installed on your computer, you can run `pip install lean-notebook` and `jupyter lab` to start the server. If you run the server in an existing Lake project, you should be able to import the project's dependencies (like Mathlib) and the project's files into your notebooks. Given Jupyter notebooks' support for LaTeX in markdown cells, I think these notebooks could be a useful…",
+   "summary": "A Jupyter kernel and frontend extension for Lean 4 that shows live proof state in notebook cells, usable with Lake projects and Mathlib.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.836034
+  },
   {
    "id": "u:ccdf7e3267a7811c",
    "type": "social",
@@ -480,11 +499,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 69,
+    "hn_points": 70,
     "hn_comments": 27
    },
    "same_as": null,
-   "rank": 20819.585441
+   "rank": 20819.593396
   },
   {
    "id": "u:96c0d2d40d3b01f4",
@@ -7946,25 +7965,6 @@
    "same_as": "u:842ef6ef8b28d3c4",
    "group": "u:aafef5c22dcd6a46",
    "rank": 20797.47809
-  },
-  {
-   "id": "arxiv:2612.05016",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Do dive planners keep their own gradient factors? An audit of four open-source decompression codes with Lean-proved endpoint theorems",
-   "url": "https://arxiv.org/abs/2612.05016",
-   "authors": [
-    "Hiroki Fukui"
-   ],
-   "published": "2026-12-03T05:23:11Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "Planners implementing the Bühlmann ZHL-16C model with gradient factors (GF) are rarely tested against their own settings. We asked whether four open-source planners (dive-deco, OSTC4, hwOS, Subsurface) keep the GF line reconstructed from their settings and reported anchor depths, and which code is responsible when they do not. We proved in Lean 4 when endpoint ceiling checks certify a whole constant-rate ascent and built an interval-arithmetic scorer on these theorems. Each planner, built at a pinned commit on a host computer, planned 720 air profiles; observation builds logged internal…",
-   "summary": "Audits four open-source dive planners against gradient factor settings, using Lean 4 proved endpoint theorems for ascent ceiling checks.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.31917
   }
  ]
 }

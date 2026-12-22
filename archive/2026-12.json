@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/653972844",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lean in Jupyter Notebooks",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20in.20Jupyter.20Notebooks/near/653972844",
+   "authors": [
+    "Richard Kelley"
+   ],
+   "published": "2026-12-22T17:47:28Z",
+   "fetched": "2026-12-22T18:22:59Z",
+   "source_text": "I've implemented a Jupyter kernel for Lean 4, including a frontend extension that allows for \"proof cells\" - cells that dynamically update their output as you type to show proof state and goals. If you have Lean installed on your computer, you can run `pip install lean-notebook` and `jupyter lab` to start the server. If you run the server in an existing Lake project, you should be able to import the project's dependencies (like Mathlib) and the project's files into your notebooks. Given Jupyter notebooks' support for LaTeX in markdown cells, I think these notebooks could be a useful…",
+   "summary": "A Jupyter kernel and frontend extension for Lean 4 that shows live proof state in notebook cells, usable with Lake projects and Mathlib.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:ccdf7e3267a7811c",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -507,7 +525,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 69,
+    "hn_points": 70,
     "hn_comments": 27
    },
    "same_as": null
