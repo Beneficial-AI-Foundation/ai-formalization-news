@@ -32,9 +32,11 @@ def _script(name: str):
     return module
 
 
-# ---------- the two scripts ----------
+# ---------- the scripts that write files ----------
 
-SCRIPTS = pytest.mark.parametrize("name", ["gen_tables", "text_goldens"])
+# Each with the Python its messages name: goldens.py's files are the same on any.
+PYTHONS = {"gen_tables": "python3.12", "goldens": "python", "text_goldens": "python3.12"}
+SCRIPTS = pytest.mark.parametrize("name", list(PYTHONS))
 SMALL = {"A.txt": b"one\n", "B.txt": b"two\n"}
 
 
@@ -43,7 +45,7 @@ def _with_small_files(name: str, out: Path, monkeypatch):
     module = _script(name)
     monkeypatch.setattr(module.sys, "version_info", (3, 12, 0))
     monkeypatch.setattr(module, "OUT", out)
-    if name == "gen_tables":
+    if name != "text_goldens":
         monkeypatch.setattr(module, "contents", lambda: SMALL)
     else:
         monkeypatch.setattr(module, "FILES", {file: data.decode().splitlines for file, data in SMALL.items()})
@@ -55,9 +57,14 @@ def _held(folder: Path) -> dict[str, bytes]:
 
 
 @SCRIPTS
-def test_the_scripts_refuse_another_python_and_other_arguments(name, monkeypatch, capsys):
+def test_the_scripts_refuse_other_arguments(name, capsys):
+    assert _script(name).main(["--chekc"]) == 2
+    assert f"usage: {PYTHONS[name]} lean/scripts/{name}.py [--check]\n" == capsys.readouterr().err
+
+
+@pytest.mark.parametrize("name", ["gen_tables", "text_goldens"])
+def test_the_scripts_on_unicode_refuse_another_python(name, monkeypatch, capsys):
     module = _script(name)
-    assert module.main(["--chekc"]) == 2 and "usage:" in capsys.readouterr().err
     monkeypatch.setattr(module.sys, "version_info", (3, 11, 0))
     for argv in ([], ["--check"]):
         assert module.main(argv) == 2 and "Python 3.12 only" in capsys.readouterr().err
@@ -108,6 +115,14 @@ def test_the_scripts_write_through_no_link(name, tmp_path, monkeypatch):
     for argv in ([], ["--check"]):
         with pytest.raises(SystemExit, match="link is a link, not a folder"):
             module.main(argv)
+    # A link above it.
+    (kept / "out").mkdir()
+    monkeypatch.setattr(module, "OUT", tmp_path / "link" / "out")
+    for argv in ([], ["--check"]):
+        with pytest.raises(SystemExit, match="link is a link, not a folder"):
+            module.main(argv)
+    assert _held(kept / "out") == {}
+    (kept / "out").rmdir()
     assert _held(kept) == {"B.txt": b"sentinel\n"}
 
 
@@ -116,7 +131,7 @@ def test_the_scripts_compare_names_then_files(name, tmp_path, monkeypatch, capsy
     out = tmp_path / "out"
     module = _with_small_files(name, out, monkeypatch)
     assert module.main(["--check"]) == 1  # no folder yet
-    assert f"A.txt, B.txt (run python3.12 lean/scripts/{name}.py)" in capsys.readouterr().err
+    assert f"A.txt, B.txt (run {PYTHONS[name]} lean/scripts/{name}.py)" in capsys.readouterr().err
     assert not out.exists() and module.main([]) == 0
     (out / "A.txt").write_bytes(b"One\n")
     assert module.main(["--check"]) == 1

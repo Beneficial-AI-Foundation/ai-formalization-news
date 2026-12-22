@@ -182,6 +182,15 @@ class Sources:
         return 404, {}, b""
 
 
+def xena_quoting(text: str) -> bytes:
+    """Xena's feed with its first post's link unreadable: the post is skipped, and the source's
+    warning, in the log and in meta.json, quotes the link, so it holds `text`."""
+    link = b"<link>https://xenaproject.wordpress.com/2026/11/21/lean-for-the-working-mathematician/</link>"
+    body = fixture("xena.xml")
+    assert body.count(link) == 1
+    return body.replace(link, f"<link>https://[{text}</link>".encode())
+
+
 def write_config(tmp_path: Path, *enabled: str, urls: dict[str, str] | None = None) -> Path:
     """config/sources.yaml with only `enabled` switched on (and some addresses replaced)."""
     urls = urls or {}
@@ -1805,26 +1814,19 @@ def test_a_bundle_is_never_inside_the_code_checkout(tmp_path, network):
 
 
 def test_a_matching_replay_shows_no_server_text(tmp_path, monkeypatch, network, clock, capsys):
-    """The replay command shows only counts of the replayed run's own log and errors: a Zulip
-    error's server text and a parser's traceback reach neither stdout nor stderr, unless
+    """The replay command shows only counts of the replayed run's own log and errors: a reply's
+    text, quoted in a warning, and a parser's traceback reach neither stdout nor stderr, unless
     --diagnostics asks for them (C2-F-4)."""
-    for name in ("ZULIP_EMAIL", "ZULIP_API_KEY"):
-        monkeypatch.setenv(name, PLANTED[name])
-    sources = Sources(xena_failures=0)
+    sources = Sources(xena_failures=0, xena_body=xena_quoting("PLANTED-SERVER-TEXT"))
 
     def answer(request):
-        host = urlsplit(request.url).hostname
-        if host == "leanprover.zulipchat.com":
-            return 200, {}, json.dumps({"result": "error", "msg": "PLANTED-ZULIP-SERVER-TEXT"}).encode()
-        if host == "huggingface.co":
+        if urlsplit(request.url).hostname == "huggingface.co":
             return 200, {}, b"[null]"  # a row the parser cannot read: an unexpected error, with a traceback
         return sources(request)
 
     network.answer = answer
-    folder, _, meta = record_run(tmp_path, write_config(tmp_path, "xena", "lean-zulip", "hf-daily-papers"),
-                                 no_claude=True)
-    assert {s["id"]: s["status"] for s in meta["sources"]} == {"xena": "ok", "lean-zulip": "error",
-                                                                "hf-daily-papers": "error"}
+    folder, _, meta = record_run(tmp_path, write_config(tmp_path, "xena", "hf-daily-papers"), no_claude=True)
+    assert {s["id"]: s["status"] for s in meta["sources"]} == {"xena": "ok", "hf-daily-papers": "error"}
     capsys.readouterr()
     assert run_module.main(["--replay", str(clean_copy(tmp_path, folder))]) == 0
     out = capsys.readouterr()
@@ -1832,7 +1834,7 @@ def test_a_matching_replay_shows_no_server_text(tmp_path, monkeypatch, network, 
     assert "lines of errors, not shown" in out.out and "files match the recording" in out.out
     assert run_module.main(["--replay", str(clean_copy(tmp_path, folder)), "--diagnostics"]) == 0
     out = capsys.readouterr()
-    assert "PLANTED-ZULIP-SERVER-TEXT" in out.out and "Traceback" in out.err
+    assert "PLANTED-SERVER-TEXT" in out.out and "Traceback" in out.err
 
 
 def test_free_text_attributes_and_body_numbers_are_not_shown(tmp_path, monkeypatch, network, small):

@@ -1384,7 +1384,7 @@ def test_parser_errors_in_fixed_words():
         == "GitHub search response is not JSON"
     assert error(zulip._reply, b"{oops") == "Zulip response is not JSON"
     assert error(zulip._reply, b"[1, 2]") == "unexpected Zulip response"
-    assert error(zulip._reply, b'{"result": "error", "msg": "Invalid API key"}') == "Zulip error: Invalid API key"
+    assert error(zulip._reply, b'{"result": "error", "msg": "Invalid API key"}') == "Zulip error"
     assert error(zulip._reply, b'{"result": "error"}') == "Zulip error"
 
 
@@ -1535,12 +1535,13 @@ def test_schema_warning_in_fixed_words():
 
 
 LOCAL = "local-words-q7x"  # what the parser bug says: it must not reach meta.json
+ZULIPS = "zulips-words-q7x"  # what Zulip says of its error: nor must it (D62)
 
 
 class _Broken(FixtureFetcher):
     """Every source answers garbage its parser cannot read; one source has a parser bug; the Zulip
-    discussions source runs its real fetch, and its first channel answers with Zulip's own error
-    words, "Upstream TimeoutError", so the source publishes them in a warning."""
+    discussions source runs its real fetch, and its first channel answers with an error, so the
+    source publishes a warning."""
 
     def __call__(self, kind):
         inner = super().__call__(kind)
@@ -1550,7 +1551,7 @@ class _Broken(FixtureFetcher):
                 raise KeyError(LOCAL)
             if source.id == "lean-zulip-discussions":
                 first = zulip.channels_of(source)[0]
-                bad = json.dumps({"result": "error", "msg": "Upstream TimeoutError"}).encode()
+                bad = json.dumps({"result": "error", "msg": ZULIPS}).encode()
                 ok = json.dumps({"result": "success", "messages": []}).encode()
                 http = SimpleNamespace(get=lambda url, params=None, **kw: SimpleNamespace(
                     status=200, content=bad if first in params["narrow"] else ok))
@@ -1559,9 +1560,9 @@ class _Broken(FixtureFetcher):
         return fetch
 
 
-def test_meta_json_errors_hold_our_words_and_the_servers(tmp_path, monkeypatch):
-    """Every source error is one of our fixed phrases; the parser bug's text and class stay out;
-    the server's own words are kept as they are, in a source's warning and in Claude's errors,
+def test_meta_json_errors_hold_our_words_and_claudes(tmp_path, monkeypatch):
+    """Every source error is one of our fixed phrases; the parser bug's text and class stay out,
+    and so do Zulip's words for its error; Claude's own words are kept as they are in its errors,
     even when they say TimeoutError."""
     monkeypatch.setenv("ZULIP_EMAIL", "bot@example.org")
     monkeypatch.setenv("ZULIP_API_KEY", "k")
@@ -1578,9 +1579,10 @@ def test_meta_json_errors_hold_our_words_and_the_servers(tmp_path, monkeypatch):
     errors = {s["id"]: s["error"] for s in written["sources"] if s["status"] == "error"}
     assert errors and set(errors.values()) <= fixed, set(errors.values()) - fixed
     assert errors["afp"] == "unexpected error while reading the reply" and LOCAL not in text and "KeyError" not in text
+    assert ZULIPS not in text
     first = zulip.channels_of(cfg.source("lean-zulip-discussions"))[0]
     warnings = {s["id"]: s["warning"] for s in written["sources"] if s["warning"]}
-    assert warnings == {"lean-zulip-discussions": f"1 channel(s) failed, first: {first}: Zulip error: Upstream TimeoutError"}
+    assert warnings == {"lean-zulip-discussions": f"1 channel(s) failed, first: {first}: Zulip error"}
     claude_errors = meta["claude"]["errors"]
     assert claude_errors and all(e.startswith("HTTP 400 invalid_request_error: Upstream TimeoutError (items: ")
                                  or e == "same-story check: HTTP 400 invalid_request_error: Upstream TimeoutError"
@@ -1656,21 +1658,22 @@ def test_a_source_warning_or_error_is_cut_without_splitting_an_escape(fail):
     assert (rep.error if fail else rep.warning) == "a" + "\\ud800" * 49
 
 
-def test_a_zulip_channel_warning_is_cut_without_splitting_an_escape(monkeypatch):
+@pytest.mark.parametrize("name,kept", [("a" * 300, "a" * 172), ("a" * 169 + "\\u1234" + "a" * 100, "a" * 169)])
+def test_a_zulip_channel_warning_is_cut_without_splitting_an_escape(monkeypatch, name, kept):
+    """At 200 characters, or before an escape that would pass them: a channel's name is the
+    config's, and may hold a backslash."""
     monkeypatch.setenv("ZULIP_EMAIL", "bot@example.org")
     monkeypatch.setenv("ZULIP_API_KEY", "k")
     src = load_config().source("lean-zulip-discussions")
-    first = zulip.channels_of(src)[0]
-    prefix = f"1 channel(s) failed, first: {first}: Zulip error: "
-    pad = (200 - len(prefix) - 3) % 6  # so that character 200 falls inside an escape
-    bad = json.dumps({"result": "error", "msg": "a" * pad + "\x01" * 40}).encode()
-    ok = json.dumps({"result": "success", "messages": []}).encode()
+    src.params["channels"] = [name, "general"]
 
     def get(url, params=None, **kw):
-        return SimpleNamespace(status=200, content=bad if first in params["narrow"] else ok)
+        if json.loads(params["narrow"])[0]["operand"] == name:
+            raise net.status_failed(url, 400)
+        return SimpleNamespace(status=200, content=json.dumps({"result": "success", "messages": []}).encode())
 
     res = zulip.fetch(src, FetchContext(http=SimpleNamespace(get=get), now=NOW, keywords=[]))
-    assert res.warnings == [prefix + "a" * pad + "\\u0001" * ((200 - len(prefix) - pad) // 6)]
+    assert res.warnings == ["1 channel(s) failed, first: " + kept]
 
 
 @pytest.mark.parametrize("text,limit,cut", [("ab\\u00e9cd", 4, "ab"), ("ab\\u00e9cd", 8, "ab\\u00e9"),
@@ -1680,16 +1683,36 @@ def test_clip_never_cuts_an_escape(text, limit, cut):
     assert util.clip(text, limit) == cut
 
 
-def test_zulip_message_with_line_breaks_stays_on_its_log_line(monkeypatch):
+@pytest.mark.parametrize("every", [True, False])
+def test_zulips_own_error_words_reach_neither_meta_json_nor_the_log(tmp_path, monkeypatch, capsys, every):
+    """The request carries the bot's key, which Zulip's `msg` could repeat, and the log is public
+    (D62): the error of a source whose every channel failed, and the warning of one that lost its
+    first channel, say `Zulip error` and nothing of the reply."""
     monkeypatch.setenv("ZULIP_EMAIL", "bot@example.org")
-    monkeypatch.setenv("ZULIP_API_KEY", "k")
-    reply = json.dumps({"result": "error", "msg": "one\ntwo\u2028three"}).encode()
-    http = SimpleNamespace(get=lambda url, **kw: SimpleNamespace(status=200, content=reply), commit=lambda: None,
-                           discard=lambda: None)
-    lines: list[str] = []
-    rep = fetch_sources(_only("lean-zulip"), http, {}, NOW, ignore_schedule=True, log=lines.append)[0]
-    assert "Zulip error: one\\\\u000atwo\\\\u2028three" in rep.error  # plain's escapes, then writable's \\
-    assert lines == [f"[error] lean-zulip: {rep.error}"] and "\n" not in lines[0] and "\u2028" not in lines[0]
+    monkeypatch.setenv("ZULIP_API_KEY", "echoed-key-q7x")
+    cfg = _only("lean-zulip-discussions")
+    channels = zulip.channels_of(cfg.source("lean-zulip-discussions"))
+    failing = channels if every else channels[:1]
+
+    def get(url, params=None, **kw):
+        if json.loads(params["narrow"])[0]["operand"] in failing:
+            reply = {"result": "error", "msg": "bad key echoed-key-q7x\nand more"}
+        else:
+            reply = {"result": "success", "messages": []}
+        return SimpleNamespace(status=200, content=json.dumps(reply).encode())
+
+    http = SimpleNamespace(get=get, commit=lambda: None, discard=lambda: None)
+    run_module.run(cfg, data_dir=tmp_path / "data", http=http, now=NOW, use_claude=False, synonyms=[])
+    text = (tmp_path / "data" / "meta.json").read_text(encoding="utf-8")
+    source, = json.loads(text)["sources"]
+    if every:
+        said = source["error"]
+        assert said == "every Zulip channel failed: " + "; ".join(f"{c}: Zulip error" for c in channels[:3])
+    else:
+        said = source["warning"]
+        assert said == f"1 channel(s) failed, first: {channels[0]}: Zulip error" and source["error"] is None
+    out, err = capsys.readouterr()
+    assert said in out and not any(word in text + out + err for word in ("echoed-key", "and more"))
 
 
 def test_budget_of_zero_seconds_leaves_no_time(clock):

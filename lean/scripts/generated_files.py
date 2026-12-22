@@ -1,4 +1,4 @@
-"""How gen_tables.py and text_goldens.py write their files and look for differences (D60).
+"""How gen_tables.py, goldens.py and text_goldens.py write their files and look for differences (D60).
 
 A write never goes through a link and never leaves half a file: `save` refuses, before it writes
 anything, a folder or a file's place taken by anything else, and puts each file in place whole. A
@@ -27,8 +27,11 @@ def kind(path: Path) -> str | None:
 
 
 def _need_folder(folder: Path) -> None:
-    if kind(folder) not in (None, "a folder"):
-        raise SystemExit(f"{folder} is {kind(folder)}, not a folder: nothing was read or written")
+    """`folder` is a folder or missing, and nothing above it is a link. The scripts give a path below
+    their own, resolved; nothing else may change the tree meanwhile."""
+    for path in (*reversed(folder.parents), folder):
+        if kind(path) not in (None, "a folder"):
+            raise SystemExit(f"{path} is {kind(path)}, not a folder: nothing was read or written")
 
 
 def save(folder: Path, files: dict[str, bytes]) -> None:
@@ -43,7 +46,7 @@ def save(folder: Path, files: dict[str, bytes]) -> None:
         try:
             with os.fdopen(handle, "wb") as f:
                 f.write(data)
-            os.chmod(temporary, 0o644)  # mkstemp makes it private
+                os.fchmod(f.fileno(), 0o644)  # mkstemp makes it private
             os.replace(temporary, folder / name)
         except BaseException:
             os.unlink(temporary)

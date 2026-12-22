@@ -26,8 +26,9 @@
   converts, or past a double's range.
 
 Each file's lines are the same on Python 3.10 and 3.12 (no Unicode table is involved); they were
-written with Python 3.12. `--check` writes nothing and exits 1 if a file differs (the test suite
-runs the same comparison).
+written with Python 3.12, through generated_files.py: never through a link, never half a file.
+`--check` writes nothing and exits 1 if a file differs or is not a file (the test suite compares
+them too).
 """
 
 from __future__ import annotations
@@ -40,8 +41,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(ROOT), str(Path(__file__).resolve().parent)]
 
+import generated_files  # noqa: E402
 from news.eval import Refusal, answer, dumps, read_call  # noqa: E402
 from news.store import dump_json  # noqa: E402
 
@@ -507,19 +509,16 @@ def main(argv: list[str]) -> int:
     if argv not in ([], ["--check"]):
         print("usage: python lean/scripts/goldens.py [--check]", file=sys.stderr)
         return 2
-    stale = []
-    for name, data in contents().items():
-        path = OUT / name
-        if argv:
-            if not path.exists() or path.read_bytes() != data:
-                stale.append(name)
-        else:
-            OUT.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(data)
+    files = contents()
+    if not argv:
+        generated_files.save(OUT, files)
+        return 0
+    stale, remove = generated_files.differences(OUT, files, alone=False)  # text_goldens.py's are there too
+    if remove:
+        print(f"goldens: remove from tests/fixtures/lean/: {', '.join(remove)}", file=sys.stderr)
     if stale:
-        print(f"stale: {', '.join(stale)} (run python lean/scripts/goldens.py)", file=sys.stderr)
-        return 1
-    return 0
+        print(f"goldens: missing or stale: {', '.join(stale)} (run python lean/scripts/goldens.py)", file=sys.stderr)
+    return 1 if stale or remove else 0
 
 
 if __name__ == "__main__":

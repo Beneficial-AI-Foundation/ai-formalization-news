@@ -823,18 +823,16 @@ class _RecordingClient(anthropic.DefaultHttpxClient):  # type: ignore[misc, vali
     """The SDK's own HTTP client (its redirects, limits and proxies). Each `send`, which follows
     redirects inside it, is one Claude attempt and one event: the request as the SDK built it, and
     the final reply (status, final address, headers, decoded body) or the failure. Every reply on
-    the way, each redirect hop included, gives its cookie values to the final search. Once the
-    recording has stopped, it sends as the SDK's own client would and records nothing (D57)."""
+    the way, each redirect hop included, gives its cookie values to the final search, also once the
+    recording has stopped; it then sends as the SDK's own client would and records nothing else
+    (D57, D62)."""
 
     def __init__(self, recorder: Recorder, **kwargs: Any):
         super().__init__(event_hooks={"response": [self._each_hop]}, **kwargs)
         self._recorder = recorder
 
     def _each_hop(self, response: httpx2.Response) -> None:
-        rec = self._recorder
-        if not rec.stopped:
-            with rec.recording():
-                rec.cookie_values |= _cookie_values(None, response.headers.get_list("set-cookie"))
+        self._recorder.see_cookies(None, response.headers.get_list("set-cookie"))
 
     def send(self, request: httpx2.Request, **kwargs: Any) -> httpx2.Response:
         rec = self._recorder
@@ -885,6 +883,7 @@ class Recorder:
         self.start_wall: float | None = None
         self.overhead = 0.0
         self.cookie_values: set[str] = set()
+        self.cookies_missed = False  # whether a reply's cookie values could not be kept
         self.failure: BaseException | None = None
         self.stopped = False
         self._depth = 0
@@ -942,6 +941,17 @@ class Recorder:
         self.events.clear()
         shutil.rmtree(self.bodies.folder, ignore_errors=True)
         shutil.rmtree(self.folder / "before" / "data", ignore_errors=True)
+
+    def see_cookies(self, jar: Any, set_cookie: list[str | None]) -> None:
+        """Keep the cookie values of one reply for the search of the run's files (`_check_outputs`).
+        That search follows every run that finished, so this goes on after the recording has stopped
+        (D62); values that could not be kept fail it."""
+        with self.recording():
+            try:
+                self.cookie_values |= _cookie_values(jar, set_cookie)
+            except Exception:
+                self.cookies_missed = True
+                raise
 
     def clock(self) -> float:
         now = self._clock()
@@ -1001,21 +1011,23 @@ class Recorder:
         the failure that came instead, the cookies it left when it changed them, and the elapsed
         time at its start and end. A request carrying authentication the code did not supply (from
         ~/.netrc) stops the recording, since no clean replay could match it, and is sent as in an
-        unrecorded run."""
+        unrecorded run. Each reply's cookie values are kept, whether the recording still runs or not."""
+        def each_hop(response: requests.Response, *args: Any, **kwargs: Any) -> None:
+            self.see_cookies(response.cookies, [response.headers.get("set-cookie")])
+
+        def watch(prepared: requests.PreparedRequest) -> None:
+            prepared.hooks.setdefault("response", []).append(each_hop)  # every hop, redirects included
+
         if not self.stopped:
             with self.recording():
                 limit = net.attempt_limit(timeout, left)
                 before = _cookies(client.session.cookies)
         if self.stopped:
-            return client._attempt(url, params, headers, auth, timeout, started, left)
+            return client._attempt(url, params, headers, auth, timeout, started, left, observe=watch)
         seen: list[tuple[dict[str, Any], int]] = []
 
-        def each_hop(response: requests.Response, *args: Any, **kwargs: Any) -> None:
-            if not self.stopped:
-                with self.recording():
-                    self.cookie_values |= _cookie_values(response.cookies, [response.headers.get("set-cookie")])
-
         def observe(prepared: requests.PreparedRequest) -> None:
+            watch(prepared)
             if self.stopped:
                 return
             supplied = auth is not None or any(k.lower() == "authorization" for k in headers)
@@ -1025,7 +1037,6 @@ class Recorder:
                                           "code did not supply (such as from ~/.netrc), which no clean replay could "
                                           "match")
                 seen.append((describe_prepared(prepared, limit), _cookie_clock()))
-                prepared.hooks.setdefault("response", []).append(each_hop)  # every hop, redirects included
 
         result: Any = None
         error: BaseException | None = None
@@ -1344,6 +1355,9 @@ def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None =
                 finally:
                     util.end_session()
             if run_error is None:  # the run wrote its files: check them, whatever becomes of the bundle
+                if recorder.cookies_missed:
+                    raise CredentialInOutput("the run's files could not be searched for every cookie value the run "
+                                             "saw, so they must not be published")
                 _check_outputs(data_dir, recorder.cookie_values)
             if recorder.failure is not None:
                 raise RecordingFailed(f"the recording stopped during the run: {_failure_text(recorder.failure)}")
@@ -1401,11 +1415,21 @@ def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_
     not be searched (`CredentialInOutput`), and when an error escaped while the run was running,
     so whether it wrote its files is unknown; and the run's own error is raised as without a
     recording (exit 1), even when its unfinished bundle could not be kept either. Messages are the
-    recording's own words, or an error's type (and an OSError's reason), never text from a reply."""
+    recording's own words, or an error's type (and an OSError's reason), never text from a reply.
+    The run's log is printed when it ends, and not at all on `CredentialInOutput`: a warning in it can
+    quote the same reply (D62)."""
     progress = Progress()
+    lines: list[str] = []
     try:
-        record_run(folder, data_dir=data_dir, config_path=config_path, no_claude=no_claude,
-                   ignore_schedule=ignore_schedule, progress=progress)
+        try:
+            record_run(folder, data_dir=data_dir, config_path=config_path, no_claude=no_claude,
+                       ignore_schedule=ignore_schedule, progress=progress, log=lines.append)
+        except CredentialInOutput:
+            lines = ["[record] the run's log is not shown, as it can quote what the files hold"]
+            raise
+        finally:
+            for line in lines:
+                print(line)
         return 0
     except InputRefused as e:
         print(f"[record] {writable(str(e))}", file=sys.stderr)
