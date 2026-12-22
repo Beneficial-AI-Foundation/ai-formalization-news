@@ -1,7 +1,47 @@
 {
  "version": 1,
- "updated": "2026-12-21T06:36:01Z",
+ "updated": "2026-12-22T06:28:48Z",
  "items": [
+  {
+   "id": "arxiv:2612.33902",
+   "type": "paper",
+   "source": "arXiv math.DS",
+   "source_id": "arxiv-api",
+   "title": "Non-oscillation of gradient trajectories for definable potentials",
+   "url": "https://arxiv.org/abs/2612.33902",
+   "authors": [
+    "Thang Do",
+    "Arnulf Jentzen",
+    "Benno Kuckuck"
+   ],
+   "published": "2026-12-21T03:11:42Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "In this work we prove that for every o-minimal structure $\\mathcal S$, every $n\\in\\mathbb N$, every open $U\\subseteq\\mathbb R^n$, every $\\mathcal S$-definable $F\\in C^1(U,\\mathbb R)$, every $\\mathcal S$-definable $A\\subseteq U$, every convex $I\\subseteq\\mathbb R$ with nonempty interior, and every $θ\\in C^1(I,U)$ with $θ'=(\\nabla F)\\circθ$ it holds that $θ^{-1}(A)$ is a finite union of convex sets. In other words, in every o-minimal structure we have that every gradient trajectory of a definable $C^1$-potential enters and leaves a definable set at most finitely many times. We note that the…",
+   "summary": "Shows gradient trajectories of definable potentials in o-minimal structures meet definable sets finitely often; pure dynamical systems.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20808.133125
+  },
+  {
+   "id": "arxiv:2612.33843",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Converting Neural Architectures to Clustering Algorithms",
+   "url": "https://arxiv.org/abs/2612.33843",
+   "authors": [
+    "Alan Oursland"
+   ],
+   "published": "2026-12-21T02:04:00Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Neural networks trained by gradient descent and classical clustering algorithms such as K-Means are usually treated as separate worlds: one updates weights by iterative backpropagation, while the other alternates explicit statistical updates. Yet during training, many single-layer neural networks that score inputs by distance or similarity under a soft competition loss are silently performing Expectation-Maximization (EM) via gradient descent. Calling such architectures Neural EM, we present a symbolic conversion procedure that solves their stationarity equations directly to extract the…",
+   "summary": "Converts single-layer neural architectures into clustering algorithms via Expectation-Maximization; no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20808.086111
+  },
   {
    "id": "u:3c08a64fa2aff8e8",
    "type": "social",
@@ -41,6 +81,90 @@
    "rank": 20818.794275
   },
   {
+   "id": "arxiv:2612.33260",
+   "type": "paper",
+   "source": "arXiv cs.DS",
+   "source_id": "arxiv-api",
+   "title": "Fewest Edge Counters for Exact Block Profiles: Settling the 1994 Conjecture of Ball and Larus",
+   "url": "https://arxiv.org/abs/2612.33260",
+   "authors": [
+    "S M Abdulla Al Mamun",
+    "Mohd. Ruhul Ameen",
+    "Akif Islam"
+   ],
+   "published": "2026-12-20T13:47:16Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "A profiler often needs only one number per basic block: how many times it ran. It can get these numbers by counting control transfers on a few edges and solving for the rest. Fewer counters mean less instrumentation, so which edges should it count? In 1994 Ball and Larus asked this question, gave a heuristic, and conjectured that finding the fewest counters is NP-complete. The question has stayed open since then. We prove their conjecture. Choosing the fewest edge counters, or the cheapest ones, is NP-complete and APX-hard, even on simple acyclic control-flow graphs in which every block has…",
+   "summary": "Proves NP-completeness of choosing fewest edge counters for block profiles, settling a 1994 Ball and Larus conjecture; no formal methods.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20807.574491
+  },
+  {
+   "id": "arxiv:2612.33191",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Automated Regulatory Compliance Verification for Software and AI Systems: A Reference Architecture, Taxonomy, and Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2612.33191",
+   "authors": [
+    "Filippo Scaramuzza",
+    "Damian A. Tamburri"
+   ],
+   "published": "2026-12-20T12:26:36Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Under the GDPR, the EU AI Act, and industry safety standards, manual auditing cannot keep up with modern software and AI systems. We systematically review 185 studies (2006--2026) on automated regulatory compliance verification to establish conceptual foundations, a reference architecture, adoption drivers and barriers, and a taxonomy of verification mechanisms, representative tools, and evaluation practices. Across two decades of research, we observe strong recent momentum driven by privacy, AI regulation, and LLMs alongside steady formal verification, yet a wide gap still separates…",
+   "summary": "Systematic review of automated regulatory compliance verification for software and AI systems, mostly privacy and AI regulation.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20807.518472
+  },
+  {
+   "id": "arxiv:2612.32948",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "Multiplayer Lotteries Without Advanced Cryptography",
+   "url": "https://arxiv.org/abs/2612.32948",
+   "authors": [
+    "Jonas Lindstrøm",
+    "Kostas Kryptos Chalkias",
+    "Lam-Anh Phan"
+   ],
+   "published": "2026-12-20T07:07:35Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We define coalition dominance: for every coalition and threshold, its probability of collecting at least that amount is no greater than in the ideal lottery. We show that natural multi-winner designs…",
+   "summary": "Fairness design for multiplayer on-chain lotteries using commit-reveal; no formal verification content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20807.296933
+  },
+  {
+   "id": "arxiv:2612.32945",
+   "type": "paper",
+   "source": "arXiv math.AP",
+   "source_id": "arxiv-api",
+   "title": "Polylogarithmic velocity bounds and multiscale stability estimates for the Kuramoto--Sivashinsky equation on the real line",
+   "url": "https://arxiv.org/abs/2612.32945",
+   "authors": [
+    "Zihao Li",
+    "Qiao Ke",
+    "Zhongpu Qiu",
+    "Xin-Ya Zhang"
+   ],
+   "published": "2026-12-20T06:54:36Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "The Kuramoto--Sivashinsky equation combines long-wave instability, nonlinear transport, and short-wave dissipation. We investigate how these competing mechanisms constrain the growth of individual solutions and the amplification of perturbations on the real line. For the velocity equation $U_t+UU_x+U_{xx}+U_{xxxx}=0$, Galaktionov, Mitidieri, and Pohozaev established an exponential pointwise bound for sufficiently regular initial data. We improve this estimate to a polylogarithmic bound and extend it to arbitrary finite-energy initial velocities. Combining Hopf--Lax comparison, estimates…",
+   "summary": "PDE analysis of the Kuramoto-Sivashinsky equation on the real line; no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20807.287917
+  },
+  {
    "id": "u:730f44fb291379ff",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -58,6 +182,44 @@
    "relevant": false,
    "hidden": true,
    "rank": 20807.244306
+  },
+  {
+   "id": "arxiv:2612.32432",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "$π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse",
+   "url": "https://arxiv.org/abs/2612.32432",
+   "authors": [
+    "Teerth Sharma"
+   ],
+   "published": "2026-12-19T17:30:25Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "When a language model fails to retrieve a fact, different entities often collapse onto the same answer. We show that this collapse proves a lower bound on the number of wrong answers without any ground truth. Pull the discrete topology on answers back along the model's answer map $f\\colon E\\to A$. The connected components $π_0$ of the resulting space are the groups of entities that share an answer, and every reader that sees only the answer is a continuous map that cannot separate them. If distinct entities have distinct correct answers, at least $n-|π_0|$ of the $n$ answers are wrong. Given…",
+   "summary": "Uses topology of answer collapse to bound wrong language model answers; mentions kernel-checked certificates but no clear formal proof-assistant focus.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20806.729456
+  },
+  {
+   "id": "arxiv:2612.32075",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-api",
+   "title": "What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication",
+   "url": "https://arxiv.org/abs/2612.32075",
+   "authors": [
+    "Iliya Jafarizadeh"
+   ],
+   "published": "2026-12-19T10:28:23Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "A writer paused immediately before a compare-and-swap (CAS) can both tie up a prepared buffer and block reuse of the comparison identity it expects. We determine whether an adaptive allocator can always collapse these two losses onto the same buffer in fixed pools with $R$ roots, at most $f$ stopped calls, $T$ comparison identities per slot per root, and $d$ clients entitled to retain their targets. When validated reads complete irrevocably, only the issuer publishes, and successful CAS requires an uninterrupted source history, the exact minimum pool size under sequential consistency and…",
+   "summary": "Space bounds for lock-free compare-and-swap publication in concurrent memory pools; no formal verification content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20806.436377
   },
   {
    "id": "u:b4a3c82255bf5cb5",
@@ -115,6 +277,44 @@
    "relevant": false,
    "hidden": true,
    "rank": 20812.023866
+  },
+  {
+   "id": "arxiv:2612.31380",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+   "url": "https://arxiv.org/abs/2612.31380",
+   "authors": [
+    "Masahito Yamazaki"
+   ],
+   "published": "2026-12-18T00:17:21Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At fixed entropy, excess loss on flat controls is up to 34 times that on hierarchical corpora for small training sets. (2) In group word problems, growth degree and the number of possible answers predict sample complexity poorly; among nilpotent groups, higher nilpotency class generally requires more data in models with 0.8M to 85M parameters. (3)…",
+   "summary": "Neural network sample complexity on synthetic mathematical tasks such as group word problems; no formal proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20805.012049
+  },
+  {
+   "id": "arxiv:2612.31378",
+   "type": "paper",
+   "source": "arXiv math.NT",
+   "source_id": "arxiv-api",
+   "title": "Resonance and instability in divisor-perturbed Collatz maps: cycles, parity statistics and denominator escape",
+   "url": "https://arxiv.org/abs/2612.31378",
+   "authors": [
+    "Russell Beale"
+   ],
+   "published": "2026-12-18T00:00:40Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "We examine two ways of perturbing the divisor in the shortcut Collatz map. For the integer-valued floor map $F_d(n)=\\lfloor(3^{b(n)}n+b(n))/d\\rfloor$, with $b(n)=n\\bmod2$, we prove that every resonance $d=3^{k/\\ell}$, $0\\sqrt3$, almost every integer eventually falls below its starting value in natural density. The distinguishing result is that, with multiplier three and additive constant one fixed, divisors arbitrarily close to two can have as many large cycles as desired while retaining the ordinary finite parity frequencies and density-one descent. A second, unrounded rational deformation…",
+   "summary": "Analysis of divisor-perturbed Collatz maps, covering cycles, parity statistics and density of descent; no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20805.000463
   },
   {
    "id": "arxiv:2612.29781",

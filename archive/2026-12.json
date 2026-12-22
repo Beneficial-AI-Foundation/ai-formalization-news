@@ -122,6 +122,44 @@
    "same_as": "u:ca4f8c5912a70940"
   },
   {
+   "id": "arxiv:2612.33902",
+   "type": "paper",
+   "source": "arXiv math.DS",
+   "source_id": "arxiv-api",
+   "title": "Non-oscillation of gradient trajectories for definable potentials",
+   "url": "https://arxiv.org/abs/2612.33902",
+   "authors": [
+    "Thang Do",
+    "Arnulf Jentzen",
+    "Benno Kuckuck"
+   ],
+   "published": "2026-12-21T03:11:42Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "In this work we prove that for every o-minimal structure $\\mathcal S$, every $n\\in\\mathbb N$, every open $U\\subseteq\\mathbb R^n$, every $\\mathcal S$-definable $F\\in C^1(U,\\mathbb R)$, every $\\mathcal S$-definable $A\\subseteq U$, every convex $I\\subseteq\\mathbb R$ with nonempty interior, and every $θ\\in C^1(I,U)$ with $θ'=(\\nabla F)\\circθ$ it holds that $θ^{-1}(A)$ is a finite union of convex sets. In other words, in every o-minimal structure we have that every gradient trajectory of a definable $C^1$-potential enters and leaves a definable set at most finitely many times. We note that the…",
+   "summary": "Shows gradient trajectories of definable potentials in o-minimal structures meet definable sets finitely often; pure dynamical systems.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.33843",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Converting Neural Architectures to Clustering Algorithms",
+   "url": "https://arxiv.org/abs/2612.33843",
+   "authors": [
+    "Alan Oursland"
+   ],
+   "published": "2026-12-21T02:04:00Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Neural networks trained by gradient descent and classical clustering algorithms such as K-Means are usually treated as separate worlds: one updates weights by iterative backpropagation, while the other alternates explicit statistical updates. Yet during training, many single-layer neural networks that score inputs by distance or similarity under a soft competition loss are silently performing Expectation-Maximization (EM) via gradient descent. Calling such architectures Neural EM, we present a symbolic conversion procedure that solves their stationarity equations directly to extract the…",
+   "summary": "Converts single-layer neural architectures into clustering algorithms via Expectation-Maximization; no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:6c93c0b9960cc4da",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -138,7 +176,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 222,
+    "hn_points": 223,
     "hn_comments": 46
    },
    "same_as": null
@@ -216,8 +254,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 33,
-    "hn_comments": 10
+    "hn_points": 41,
+    "hn_comments": 15
    },
    "same_as": null
   },
@@ -276,6 +314,24 @@
    "hidden": true
   },
   {
+   "id": "arxiv:2612.33466",
+   "type": "paper",
+   "source": "arXiv math.NT",
+   "source_id": "arxiv-api",
+   "title": "Lean Proofs of Two Generalizations of the Brocard-Ramanujan Conjecture",
+   "url": "https://arxiv.org/abs/2612.33466",
+   "authors": [
+    "Florent Tariolle"
+   ],
+   "published": "2026-12-20T16:41:04Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "We give unconditional, machine-checked proofs in Lean 4 of two classifications that generalize the Brocard-Ramanujan conjecture and resolve equations (9) and (10) of Kihel and Luca (2008) as well as the odd double-factorial equation $(2m-1)!!+1=y^2$. First, setting $T(n)=\\prod_{d\\mid n}d$, we show that for all positive integers $n,Q$ with $Q\\mid T(n)$ and all $y\\in\\mathbb{N}$, the equation $n!/Q+1=y^2$ holds if and only if $(n,Q,y)$ is one of nine explicit triples. Second, for Gauss factorials $G(n,d)=\\prod_{1\\le k\\le n,\\,\\gcd(k,d)=1}k$, we show that for all positive integers $n,d$ with…",
+   "summary": "Machine-checked Lean 4 proofs classifying solutions to factorial and Gauss factorial equations generalizing Brocard-Ramanujan.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/653267174",
    "type": "lean",
    "source": "Lean Zulip discussions",
@@ -292,6 +348,26 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.33260",
+   "type": "paper",
+   "source": "arXiv cs.DS",
+   "source_id": "arxiv-api",
+   "title": "Fewest Edge Counters for Exact Block Profiles: Settling the 1994 Conjecture of Ball and Larus",
+   "url": "https://arxiv.org/abs/2612.33260",
+   "authors": [
+    "S M Abdulla Al Mamun",
+    "Mohd. Ruhul Ameen",
+    "Akif Islam"
+   ],
+   "published": "2026-12-20T13:47:16Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "A profiler often needs only one number per basic block: how many times it ran. It can get these numbers by counting control transfers on a few edges and solving for the rest. Fewer counters mean less instrumentation, so which edges should it count? In 1994 Ball and Larus asked this question, gave a heuristic, and conjectured that finding the fewest counters is NP-complete. The question has stayed open since then. We prove their conjecture. Choosing the fewest edge counters, or the cheapest ones, is NP-complete and APX-hard, even on simple acyclic control-flow graphs in which every block has…",
+   "summary": "Proves NP-completeness of choosing fewest edge counters for block profiles, settling a 1994 Ball and Larus conjecture; no formal methods.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:c5a6be353f428081",
@@ -371,6 +447,87 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.33191",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Automated Regulatory Compliance Verification for Software and AI Systems: A Reference Architecture, Taxonomy, and Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2612.33191",
+   "authors": [
+    "Filippo Scaramuzza",
+    "Damian A. Tamburri"
+   ],
+   "published": "2026-12-20T12:26:36Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Under the GDPR, the EU AI Act, and industry safety standards, manual auditing cannot keep up with modern software and AI systems. We systematically review 185 studies (2006--2026) on automated regulatory compliance verification to establish conceptual foundations, a reference architecture, adoption drivers and barriers, and a taxonomy of verification mechanisms, representative tools, and evaluation practices. Across two decades of research, we observe strong recent momentum driven by privacy, AI regulation, and LLMs alongside steady formal verification, yet a wide gap still separates…",
+   "summary": "Systematic review of automated regulatory compliance verification for software and AI systems, mostly privacy and AI regulation.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.32969",
+   "type": "paper",
+   "source": "arXiv cs.OS",
+   "source_id": "arxiv-api",
+   "title": "From Developer Intent to Verified File Systems via Joint Code-and-Proof Generation",
+   "url": "https://arxiv.org/abs/2612.32969",
+   "authors": [
+    "Hengbin Zhang",
+    "Jiutao Mao",
+    "Yubin Xia",
+    "Dong Du"
+   ],
+   "published": "2026-12-20T07:35:53Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Formal verification provides strong correctness guarantees for file systems, but building verified systems requires substantial manual effort. Although automated verification approaches have eased the burden of writing proofs, developers still struggle to formulate formal specifications and build efficient, verifiable implementations. As designs or correctness requirements evolve, they must repeatedly rework the implementation, specifications, and proofs. This paper presents generative verified systems, a new approach to building formally verified systems. Instead of manually building a…",
+   "summary": "Proposes generative verified systems that jointly produce code and proofs for verified file systems from developer intent.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.32948",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "Multiplayer Lotteries Without Advanced Cryptography",
+   "url": "https://arxiv.org/abs/2612.32948",
+   "authors": [
+    "Jonas Lindstrøm",
+    "Kostas Kryptos Chalkias",
+    "Lam-Anh Phan"
+   ],
+   "published": "2026-12-20T07:07:35Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We define coalition dominance: for every coalition and threshold, its probability of collecting at least that amount is no greater than in the ideal lottery. We show that natural multi-winner designs…",
+   "summary": "Fairness design for multiplayer on-chain lotteries using commit-reveal; no formal verification content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.32945",
+   "type": "paper",
+   "source": "arXiv math.AP",
+   "source_id": "arxiv-api",
+   "title": "Polylogarithmic velocity bounds and multiscale stability estimates for the Kuramoto--Sivashinsky equation on the real line",
+   "url": "https://arxiv.org/abs/2612.32945",
+   "authors": [
+    "Zihao Li",
+    "Qiao Ke",
+    "Zhongpu Qiu",
+    "Xin-Ya Zhang"
+   ],
+   "published": "2026-12-20T06:54:36Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "The Kuramoto--Sivashinsky equation combines long-wave instability, nonlinear transport, and short-wave dissipation. We investigate how these competing mechanisms constrain the growth of individual solutions and the amplification of perturbations on the real line. For the velocity equation $U_t+UU_x+U_{xx}+U_{xxxx}=0$, Galaktionov, Mitidieri, and Pohozaev established an exponential pointwise bound for sufficiently regular initial data. We improve this estimate to a polylogarithmic bound and extend it to arbitrary finite-energy initial velocities. Combining Hopf--Lax comparison, estimates…",
+   "summary": "PDE analysis of the Kuramoto-Sivashinsky equation on the real line; no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:730f44fb291379ff",
@@ -467,6 +624,61 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.32601",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Theorem Reuse and the Language of a Formalization",
+   "url": "https://arxiv.org/abs/2612.32601",
+   "authors": [
+    "Michael Alexander",
+    "Philipp Petersen"
+   ],
+   "published": "2026-12-19T21:42:46Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Can the way a theorem is stated and proved reveal its general value beyond the problem that motivated it? For a theorem in a Lean project, one sign of that wider value is its later inclusion in Mathlib, Lean's shared mathematics library. We ask whether that later decision could have been anticipated from an earlier version of the project. To study this question, we use LeanMine to trace the project declarations mentioned in each theorem's statement and proof and to search for related results in Mathlib. LeanMine uses these relationships to rank candidates for transfer. It gives lower…",
+   "summary": "Uses LeanMine to study whether theorem statements in a Lean project predict later inclusion in Mathlib.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.32446",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "A machine-checked weighted Möbius bound for the short-divisor Goldbach reduction",
+   "url": "https://arxiv.org/abs/2612.32446",
+   "authors": [
+    "Shuyue Wei"
+   ],
+   "published": "2026-12-19T17:46:38Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "We formalize in Lean 4 a lower bound for a weighted M\"obius sum in a short-divisor approach to Goldbach's conjecture. For every even integer $n>50{,}000$, set $q(n)=\\lfloor n^{1/4}\\rfloor$ and $D(n)=\\lfloor\\sqrt{\\lfloor n/q(n)\\rfloor}\\rfloor$. We prove $-\\sum_{1\\le d\\le D(n), \\gcd(d,n)=1}μ(d)\\log d/\\varphi(d)>1$. For $D<2^{20}$ we use finite arithmetic certificates. For larger cutoffs a Dirichlet convolution reduces the bound to explicit estimates for $\\sum_{d\\le x}μ(d)/d$. The proof for $D(n)\\le 10^{10}$ uses Mertens and Chebyshev certificates and covers every even integer from $50{,}002$…",
+   "summary": "Formalizes in Lean 4 a lower bound on a weighted Mobius sum for a short-divisor approach to Goldbach's conjecture.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.32432",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "$π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse",
+   "url": "https://arxiv.org/abs/2612.32432",
+   "authors": [
+    "Teerth Sharma"
+   ],
+   "published": "2026-12-19T17:30:25Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "When a language model fails to retrieve a fact, different entities often collapse onto the same answer. We show that this collapse proves a lower bound on the number of wrong answers without any ground truth. Pull the discrete topology on answers back along the model's answer map $f\\colon E\\to A$. The connected components $π_0$ of the resulting space are the groups of entities that share an answer, and every reader that sees only the answer is a continuous map that cannot separate them. If distinct entities have distinct correct answers, at least $n-|π_0|$ of the $n$ answers are wrong. Given…",
+   "summary": "Uses topology of answer collapse to bound wrong language model answers; mentions kernel-checked certificates but no clear formal proof-assistant focus.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/652198936",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -501,6 +713,42 @@
    "score": 4,
    "relevant": true,
    "same_as": "u:ecc8dc44e1fab029"
+  },
+  {
+   "id": "arxiv:2612.32246",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Completeness of Kozen's Axiomatisation of the Hybrid $μ$-Calculus",
+   "url": "https://arxiv.org/abs/2612.32246",
+   "authors": [
+    "Kuniaki Tamura"
+   ],
+   "published": "2026-12-19T15:01:33Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "We show that Kozen's axiomatisation of the modal $μ$-calculus is complete for the hybrid $μ$-calculus when augmented with five basic axioms and the necessitation rule for nominals and satisfaction operators. The proof is a reduction to the Kozen-Walukiewicz completeness theorem for the modal $μ$-calculus, based on two ingredients: (1) a separation theorem, proved within the deductive system, which moves satisfaction subformulas out of the scope of fixpoint binders; and (2) a splitting translation with a locality lemma for $I$-bisimulations, which allows us to redirect edges into named…",
+   "summary": "Proves completeness of Kozen's axiomatisation for the hybrid mu-calculus by reduction to the Kozen-Walukiewicz theorem.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.32075",
+   "type": "paper",
+   "source": "arXiv cs.DC",
+   "source_id": "arxiv-api",
+   "title": "What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication",
+   "url": "https://arxiv.org/abs/2612.32075",
+   "authors": [
+    "Iliya Jafarizadeh"
+   ],
+   "published": "2026-12-19T10:28:23Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "A writer paused immediately before a compare-and-swap (CAS) can both tie up a prepared buffer and block reuse of the comparison identity it expects. We determine whether an adaptive allocator can always collapse these two losses onto the same buffer in fixed pools with $R$ roots, at most $f$ stopped calls, $T$ comparison identities per slot per root, and $d$ clients entitled to retain their targets. When validated reads complete irrevocably, only the issuer publishes, and successful CAS requires an uninterrupted source history, the exact minimum pool size under sequential consistency and…",
+   "summary": "Space bounds for lock-free compare-and-swap publication in concurrent memory pools; no formal verification content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:2ca6e33609793072",
@@ -689,6 +937,24 @@
     "hn_comments": 154
    },
    "same_as": "u:b1e9faf76eccb3ee"
+  },
+  {
+   "id": "arxiv:2612.31683",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+   "url": "https://arxiv.org/abs/2612.31683",
+   "authors": [
+    "Fatih Kutlu"
+   ],
+   "published": "2026-12-18T21:40:36Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements. The analysis uses 8,000 mathlib theorems and five frozen encoders applied to both Lean and English, giving 25 encoder pairs. Linear centered kernel alignment (CKA) measures how closely the two sets of representations agree on which theorems are similar. In the main sample of 4,000 theorems, mean CKA was 0.406 for single observations and…",
+   "summary": "Compares Lean representations of 8,000 mathlib theorems with English descriptions using encoder alignment (CKA) to test representation agreement.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:8e12d9b03757ef84",
@@ -1085,6 +1351,42 @@
    "source_text": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems and technologies in safety-critical domains…",
    "summary": "Describes a neurosymbolic operations methodology for deploying AI in industry, mentioning formal verification only in general terms.",
    "score": 2,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.31380",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+   "url": "https://arxiv.org/abs/2612.31380",
+   "authors": [
+    "Masahito Yamazaki"
+   ],
+   "published": "2026-12-18T00:17:21Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At fixed entropy, excess loss on flat controls is up to 34 times that on hierarchical corpora for small training sets. (2) In group word problems, growth degree and the number of possible answers predict sample complexity poorly; among nilpotent groups, higher nilpotency class generally requires more data in models with 0.8M to 85M parameters. (3)…",
+   "summary": "Neural network sample complexity on synthetic mathematical tasks such as group word problems; no formal proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.31378",
+   "type": "paper",
+   "source": "arXiv math.NT",
+   "source_id": "arxiv-api",
+   "title": "Resonance and instability in divisor-perturbed Collatz maps: cycles, parity statistics and denominator escape",
+   "url": "https://arxiv.org/abs/2612.31378",
+   "authors": [
+    "Russell Beale"
+   ],
+   "published": "2026-12-18T00:00:40Z",
+   "fetched": "2026-12-22T06:28:48Z",
+   "source_text": "We examine two ways of perturbing the divisor in the shortcut Collatz map. For the integer-valued floor map $F_d(n)=\\lfloor(3^{b(n)}n+b(n))/d\\rfloor$, with $b(n)=n\\bmod2$, we prove that every resonance $d=3^{k/\\ell}$, $0\\sqrt3$, almost every integer eventually falls below its starting value in natural density. The distinguishing result is that, with multiplier three and additive constant one fixed, divisors arbitrarily close to two can have as many large cycles as desired while retaining the ordinary finite parity frequencies and density-one descent. A second, unrounded rational deformation…",
+   "summary": "Analysis of divisor-perturbed Collatz maps, covering cycles, parity statistics and density of descent; no formal-methods content.",
+   "score": 1,
    "relevant": false,
    "hidden": true
   },

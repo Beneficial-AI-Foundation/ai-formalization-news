@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T04:21:46Z</updated>
+ <updated>2026-12-22T06:28:48Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -154,6 +154,18 @@ Related items:
   <summary type="text">A Lean 4 formalization of P vs NP under Clay rules 1.1–1.3, with a main theorem on derivability under a consistency premise, and a request for review of the… (Lean Zulip announcements)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.33466</id>
+  <title>Lean Proofs of Two Generalizations of the Brocard-Ramanujan Conjecture</title>
+  <link href="https://arxiv.org/abs/2612.33466" rel="alternate" />
+  <published>2026-12-20T16:41:04Z</published>
+  <updated>2026-12-20T16:41:04Z</updated>
+  <author>
+   <name>Florent Tariolle</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Machine-checked Lean 4 proofs classifying solutions to factorial and Gauss factorial equations generalizing Brocard-Ramanujan. (arXiv math.NT)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/FLT.20Speedrun/near/653267174</id>
   <title>FLT Speedrun</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/FLT.20Speedrun/near/653267174" rel="alternate" />
@@ -218,6 +230,27 @@ Related items:
   <summary type="text">Describes a formalisation of Aristotle's modal syllogistic logic in Isabelle/HOL. (#itp on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.32969</id>
+  <title>From Developer Intent to Verified File Systems via Joint Code-and-Proof Generation</title>
+  <link href="https://arxiv.org/abs/2612.32969" rel="alternate" />
+  <published>2026-12-20T07:35:53Z</published>
+  <updated>2026-12-20T07:35:53Z</updated>
+  <author>
+   <name>Hengbin Zhang</name>
+  </author>
+  <author>
+   <name>Jiutao Mao</name>
+  </author>
+  <author>
+   <name>Yubin Xia</name>
+  </author>
+  <author>
+   <name>Dong Du</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes generative verified systems that jointly produce code and proofs for verified file systems from developer intent. (arXiv cs.OS)</summary>
+ </entry>
+ <entry>
   <id>https://github.com/AxiomMath/TasepSchubert</id>
   <title>AxiomMath/TasepSchubert: Lean formalizations for the paper "Schubert Positivity for the Inhomogeneous TASEP on a Ring"</title>
   <link href="https://github.com/AxiomMath/TasepSchubert" rel="alternate" />
@@ -258,6 +291,33 @@ Related items:
   <summary type="text">Adds December 19 mathematics manuscripts and their Lean formalizations to the OpenAI math GitHub repository. (OpenAI math (GitHub))</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.32601</id>
+  <title>Theorem Reuse and the Language of a Formalization</title>
+  <link href="https://arxiv.org/abs/2612.32601" rel="alternate" />
+  <published>2026-12-19T21:42:46Z</published>
+  <updated>2026-12-19T21:42:46Z</updated>
+  <author>
+   <name>Michael Alexander</name>
+  </author>
+  <author>
+   <name>Philipp Petersen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Uses LeanMine to study whether theorem statements in a Lean project predict later inclusion in Mathlib. (arXiv cs.LG)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.32446</id>
+  <title>A machine-checked weighted Möbius bound for the short-divisor Goldbach reduction</title>
+  <link href="https://arxiv.org/abs/2612.32446" rel="alternate" />
+  <published>2026-12-19T17:46:38Z</published>
+  <updated>2026-12-19T17:46:38Z</updated>
+  <author>
+   <name>Shuyue Wei</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Formalizes in Lean 4 a lower bound on a weighted Mobius sum for a short-divisor approach to Goldbach's conjecture. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/652198936</id>
   <title>Lonely runner conjecture up to 18 runners (k &lt;= 17)</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/652198936" rel="alternate" />
@@ -288,6 +348,18 @@ Related items:
 - A vibe-coded Rust-like &amp; Lean-like systems programming language that supports #FormalVerification 🧐: “Rattle”, Anthropic… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117811380604256568
 - A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code… (#formalverification on Mathstodon): https://fosstodon.org/@atraplet/117809369220430751
 - Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve</content>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.32246</id>
+  <title>Completeness of Kozen's Axiomatisation of the Hybrid $μ$-Calculus</title>
+  <link href="https://arxiv.org/abs/2612.32246" rel="alternate" />
+  <published>2026-12-19T15:01:33Z</published>
+  <updated>2026-12-19T15:01:33Z</updated>
+  <author>
+   <name>Kuniaki Tamura</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proves completeness of Kozen's axiomatisation for the hybrid mu-calculus by reduction to the Kozen-Walukiewicz theorem. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://modulovalue.com/blog/bugs-in-a-verified-parser</id>
@@ -353,6 +425,18 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">arXiv paper presenting LePallas, a Lean-assisted formal verification approach for TPU Pallas kernels, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.31683</id>
+  <title>What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis</title>
+  <link href="https://arxiv.org/abs/2612.31683" rel="alternate" />
+  <published>2026-12-18T21:40:36Z</published>
+  <updated>2026-12-18T21:40:36Z</updated>
+  <author>
+   <name>Fatih Kutlu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Compares Lean representations of 8,000 mathlib theorems with English descriptions using encoder alignment (CKA) to test representation agreement. (arXiv cs.LG)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117809011373030370</id>
@@ -626,89 +710,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Anthropic page titled Claude Conjectures, linked from Hacker News; the text is too thin to tell whether it concerns mathematical conjecture proving or formal… (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117802697236475789</id>
-  <title>The probability game. ~ Peter Pfaffelhuber. https://lean.mathematik.uni-freiburg.de/pg/ #LeanProver #LeanLang #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117802697236475789" rel="alternate" />
-  <published>2026-12-17T16:55:08Z</published>
-  <updated>2026-12-17T16:55:08Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post from the Lean prover account links to a page titled "The probability game" by Peter Pfaffelhuber. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.29125</id>
-  <title>CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels</title>
-  <link href="https://arxiv.org/abs/2612.29125" rel="alternate" />
-  <published>2026-12-17T16:51:08Z</published>
-  <updated>2026-12-17T16:51:08Z</updated>
-  <author>
-   <name>Mahadi Hasan</name>
-  </author>
-  <author>
-   <name>Anamul Hoque Emtiaj</name>
-  </author>
-  <author>
-   <name>Xiayan Ji</name>
-  </author>
-  <author>
-   <name>Wenxi Wang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Agentic harness that uses Verus to formally verify LLM-generated Rust CUDA kernels against their specifications. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.28835</id>
-  <title>Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice</title>
-  <link href="https://arxiv.org/abs/2612.28835" rel="alternate" />
-  <published>2026-12-17T14:47:48Z</published>
-  <updated>2026-12-17T14:47:48Z</updated>
-  <author>
-   <name>Jeremias Knoblauch</name>
-  </author>
-  <author>
-   <name>Tom Diethe</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Machine-checked Lean 4 and Mathlib audit of an ICML 2020 continual learning paper, finding its memory results false and proposing a repair. (arXiv cs.LG)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/vmc-a-verified-vm-for-rocq/3317</id>
-  <title>VMC: a verified VM for Rocq</title>
-  <link href="https://discourse.rocq-prover.org/t/vmc-a-verified-vm-for-rocq/3317" rel="alternate" />
-  <published>2026-12-17T14:43:48Z</published>
-  <updated>2026-12-17T14:43:48Z</updated>
-  <author>
-   <name>gares</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">VMC is a Rocq proof that the vm_compute virtual machine's convertibility answers are correct, checked against MetaRocq's PCUIC formalization down to the C code. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://fosstodon.org/@vpavlyshyn/117802023018353832</id>
-  <title>Our CI was green, and LeanRDF v0.13.0 still shipped empty: the release-only steps first ran after the tag. v0.14.1 rehearses the whole…</title>
-  <link href="https://fosstodon.org/@vpavlyshyn/117802023018353832" rel="alternate" />
-  <published>2026-12-17T14:03:40Z</published>
-  <updated>2026-12-17T14:03:40Z</updated>
-  <author>
-   <name>@vpavlyshyn@fosstodon.org</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post says LeanRDF v0.14.1 rehearses the full release on every PR and weekly after v0.13.0 shipped empty, without publishing anything. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://github.com/leanprover/lean4/releases/tag/v4.37.1</id>
-  <title>Lean 4 v4.37.1</title>
-  <link href="https://github.com/leanprover/lean4/releases/tag/v4.37.1" rel="alternate" />
-  <published>2026-12-17T13:52:55Z</published>
-  <updated>2026-12-17T13:52:55Z</updated>
-  <author>
-   <name>github-actions[bot]</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Release announcement for Lean 4 v4.37.1; the item text is empty, so only the title is known. (Lean 4 releases)</summary>
  </entry>
 </feed>
