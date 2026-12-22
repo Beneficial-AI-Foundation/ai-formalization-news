@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/653939661",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "PNT+ Project Closing; Further Development Moving to Tau Ceti",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/near/653939661",
+   "authors": [
+    "Alex Kontorovich"
+   ],
+   "published": "2026-12-22T16:15:11Z",
+   "fetched": "2026-12-22T16:22:14Z",
+   "source_text": "Hi all, The PNT+ project, which Terence Tao and I co-organized, and to which many, many of you generously contributed to develop formalizations of different versions of the prime number theorem, has now been archived, because all the of the material has been successfully upstreamed into Mathlib and Tau Ceti (many thanks to Kim Morrison for leading the charge!). Further development work should happen in those libraries. If you currently have a project depending on our repository, please update your `lakefile.toml` to point to Mathlib and/or Tau Ceti. We think this project was a great success…",
+   "summary": "The PNT+ Lean project for prime number theorem formalizations is archived, with its material moved into Mathlib and Tau Ceti, and users are told to update…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:e7e03ac29923d15f",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -285,7 +303,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 230,
+    "hn_points": 231,
     "hn_comments": 49
    },
    "same_as": null
@@ -307,8 +325,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 601,
-    "hn_comments": 218
+    "hn_points": 603,
+    "hn_comments": 219
    },
    "same_as": null
   },
@@ -363,8 +381,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 67,
-    "hn_comments": 25
+    "hn_points": 68,
+    "hn_comments": 27
    },
    "same_as": null
   },

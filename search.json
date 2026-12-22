@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/653939661",
+   "lean",
+   "Lean Zulip announcements",
+   "PNT+ Project Closing; Further Development Moving to Tau Ceti",
+   "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/near/653939661",
+   "2026-12-22T16:15:11Z",
+   "The PNT+ Lean project for prime number theorem formalizations is archived, with its material moved into Mathlib and Tau Ceti, and users are told to update…",
+   "Alex Kontorovich",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:e7e03ac29923d15f",
    "social",
    "#formalverification on Mathstodon",

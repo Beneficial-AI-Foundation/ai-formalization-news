@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T15:22:07Z</updated>
+ <updated>2026-12-22T16:22:14Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/near/653939661</id>
+  <title>PNT+ Project Closing; Further Development Moving to Tau Ceti</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/near/653939661" rel="alternate" />
+  <published>2026-12-22T16:15:11Z</published>
+  <updated>2026-12-22T16:15:11Z</updated>
+  <author>
+   <name>Alex Kontorovich</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">The PNT+ Lean project for prime number theorem formalizations is archived, with its material moved into Mathlib and Tau Ceti, and users are told to update… (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@errXiv/117830123060123367</id>
   <title>Introducing errXiv — stderr for science: https://errxiv.org Formalizing a 1,000-paper compressed sensing corpus in #Lean4 + #Mathlib…</title>
@@ -644,17 +656,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">A Show HN post presenting a linear algebra book that includes Lean proofs, with a link to the reading site and its discussion thread. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/unofficial-pure-rocq-9-3-1-packaging-of-flocq-gappa-interval-and-coquelicot/3319</id>
-  <title>Unofficial pure-Rocq 9.3.1 packaging of Flocq, Gappa, Interval, and Coquelicot</title>
-  <link href="https://discourse.rocq-prover.org/t/unofficial-pure-rocq-9-3-1-packaging-of-flocq-gappa-interval-and-coquelicot/3319" rel="alternate" />
-  <published>2026-12-18T08:40:56Z</published>
-  <updated>2026-12-18T08:40:56Z</updated>
-  <author>
-   <name>grootstebozewolf</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Unofficial pure-Rocq 9.3.1 packaging of Flocq, Gappa, Interval and Coquelicot, built and tested against Rocq 9.3.1 with listed dependency versions. (Rocq Discourse)</summary>
  </entry>
 </feed>
