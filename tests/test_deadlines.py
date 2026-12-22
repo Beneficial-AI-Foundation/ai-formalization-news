@@ -671,6 +671,44 @@ def test_a_slow_second_source_after_a_fast_first_resumes_at_the_skipped_third(cl
     assert [r.status for r in r2] == ["ok", "error", "ok"]
 
 
+@pytest.mark.parametrize("stage, sources, first_run, later_runs", [
+    # A slow last source costs the healthy ones nothing.
+    (150, {"arxiv-rss": (1, True), "afp": (1, True), "xena": (1, True), "lab-lean-repos": (150, False)},
+     "ok ok ok error", "ok ok ok error"),
+    # Two sources cut in one run: the squeezed one goes first next time, not the slow one.
+    (122, {"arxiv-api": (120, False), "arxiv-rss": (4, True), "lean4-releases": (0.25, True)},
+     "error error skipped", "error ok ok"),
+    # A squeezed source goes before the skipped ones after it.
+    (150, {"arxiv-api": (148, False), "arxiv-rss": (4, True), "lean4-releases": (0.5, True), "afp": (0.5, True),
+           "xena": (0.5, True)},
+     "error error skipped skipped skipped", "error ok ok ok ok"),
+    # A slow first source (issue #39) or second source holds the others up on one run only.
+    (150, {"arxiv-api": (150, False), "afp": (1, True), "xena": (1, True)}, "error skipped skipped", "error ok ok"),
+    (150, {"arxiv-api": (1, True), "arxiv-rss": (150, False), "afp": (1, True), "xena": (1, True)},
+     "ok error skipped skipped", "ok error ok ok"),
+], ids=["slow last", "two cut", "squeezed before skipped", "slow first", "slow second"])
+def test_only_a_squeezed_source_is_moved_to_the_front(clock, stage, sources, first_run, later_runs):
+    """Each source: the seconds it takes, and whether it then succeeds. Every source is due on every run."""
+    def fetcher(kind):
+        def fetch(source, ctx):
+            seconds, works = sources[source.id]
+            left = ctx.deadline.at - clock.now
+            clock.advance(min(seconds, left))
+            if not works or seconds > left:
+                raise net.request_failed("https://e.org/x", "out_of_time")
+            return SourceResult(items=[], http_status=200)
+        return fetch
+
+    cfg = _only(*sources)
+    state: dict = {}
+    runs = []
+    for _ in range(5):
+        reports = fetch_sources(cfg, HttpClient(), state, NOW, ignore_schedule=True, budget_seconds=stage,
+                                fetcher=fetcher, log=lambda s: None)
+        runs.append(" ".join(r.status for r in reports))
+    assert runs == [first_run] + [later_runs] * 4
+
+
 def test_unknown_or_filtered_next_source_leaves_normal_order_intact(clock):
     cfg = _only("afp", "xena")
     state = {"next_source": "no-such-source"}
@@ -687,10 +725,11 @@ def test_unknown_or_filtered_next_source_leaves_normal_order_intact(clock):
     assert "next_source" not in state
 
     state["next_source"] = "xena"
-    calls.clear()
-    fetch_sources(cfg, HttpClient(), state, NOW, ignore_schedule=True, only={"afp"}, fetcher=fetcher,
-                  log=lambda s: None)
-    assert calls == ["afp"] and state["next_source"] == "xena"
+    for only, expected in (({"afp"}, ["afp"]), ({"afp", "xena"}, ["afp", "xena"])):
+        calls.clear()
+        fetch_sources(cfg, HttpClient(), state, NOW, ignore_schedule=True, only=only, fetcher=fetcher,
+                      log=lambda s: None)
+        assert calls == expected and state["next_source"] == "xena"
 
 
 def test_a_source_mid_request_at_the_fetch_end_fails_with_the_fixed_words(clock):

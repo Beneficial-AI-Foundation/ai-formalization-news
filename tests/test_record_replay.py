@@ -593,6 +593,30 @@ def test_round_trip_of_a_later_run_on_earlier_data(tmp_path, monkeypatch, networ
     assert problems == [] and without_meta(files(out)) == without_meta(files(data))
 
 
+def test_round_trip_of_a_starved_run_and_the_run_that_resumes(tmp_path, monkeypatch, network, clock):
+    """Issue #39: arXiv's API hangs until the fetch stage ends, so the first run leaves
+    `next_source`; the second starts there. Both recordings replay to the same files."""
+    answer = Sources()
+
+    def hang(request):
+        if urlsplit(request.url).hostname == "export.arxiv.org":
+            clock.advance(60)
+            return requests.ReadTimeout("timed out")
+        return answer(request)
+
+    network.answer = hang
+    config = write_config(tmp_path, "arxiv-api", "lean4-releases", "xena")
+    ids = [s.id for s in load_config(config).enabled_sources]
+    data = tmp_path / "data"
+    for hour, order in ((3, ids), (4, ids[1:] + ids[:1])):
+        folder, _, _ = record_run(tmp_path, config, data=data, now=NOW.replace(hour=hour), ignore_schedule=True,
+                                  no_claude=True)
+        assert [e["attrs"]["source"] for e in events(folder) if e.get("name") == "fetch.source"] == order
+        assert json.loads((data / "http_cache.json").read_text())["next_source"] == ids[1]
+        out, problems = replay_clean(tmp_path, folder, monkeypatch, network)
+        assert problems == [] and without_meta(files(out)) == without_meta(files(data))
+
+
 def test_round_trip_with_a_sonnet_model_and_another_base_url(tmp_path, monkeypatch, network, clock):
     """CLAUDE_MODEL and ANTHROPIC_BASE_URL are settings, set again in the replay (here the
     environment holds others); the base URL is recorded without a user part, query or fragment. A
