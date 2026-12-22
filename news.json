@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T14:21:20Z",
+ "updated": "2026-12-22T15:22:07Z",
  "items": [
   {
    "id": "u:e7e03ac29923d15f",
@@ -39,6 +39,25 @@
    "relevant": true,
    "same_as": null,
    "rank": 20816.534618
+  },
+  {
+   "id": "u:443086537ac1dc9a",
+   "type": "blog",
+   "source": "Xena (Kevin Buzzard)",
+   "source_id": "xena",
+   "title": "The Langlands Lab",
+   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab",
+   "authors": [
+    "xenaproject"
+   ],
+   "published": "2026-12-22T10:24:59Z",
+   "fetched": "2026-12-22T15:22:07Z",
+   "source_text": "The PhD system in mathematics So it’s an open secret that the PhD system in pure mathematics is going to have to be seriously re-thought. Furthermore there is no end of people saying this, and also saying that it’s urgent … Continue reading →",
+   "summary": "Kevin Buzzard's post on the PhD system in pure mathematics, with no formalization or proof-checking angle in the excerpt.",
+   "score": 1,
+   "relevant": false,
+   "same_as": null,
+   "rank": 20809.434016
   },
   {
    "id": "u:1d0b7e1dbb6e6c9e",
@@ -99,6 +118,23 @@
    "relevant": true,
    "same_as": null,
    "rank": 20820.254981
+  },
+  {
+   "id": "u:dcbddbe16484c198",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Unsolvable Polynomials of Every Prime Degree",
+   "url": "https://isa-afp.org/entries/Unsolvable_Prime_Degree.html",
+   "authors": [],
+   "published": "2026-12-22T00:00:00Z",
+   "fetched": "2026-12-22T15:22:07Z",
+   "source_text": "Unsolvable Polynomials of Every Prime Degree in the AFP",
+   "summary": "Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.094738
   },
   {
    "id": "u:c24b53d05a0b1775",
@@ -227,7 +263,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 228,
+    "hn_points": 230,
     "hn_comments": 49
    },
    "same_as": null,
@@ -250,7 +286,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 600,
+    "hn_points": 601,
     "hn_comments": 218
    },
    "same_as": null,
@@ -2361,6 +2397,23 @@
    },
    "same_as": null,
    "rank": 20816.920312
+  },
+  {
+   "id": "u:54c9b083c5d5a91b",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Integer Frieze Patterns and Sign Changes",
+   "url": "https://isa-afp.org/entries/Integer_Frieze_Rows.html",
+   "authors": [],
+   "published": "2026-12-15T00:00:00Z",
+   "fetched": "2026-12-22T15:22:07Z",
+   "source_text": "Integer Frieze Patterns and Sign Changes in the AFP",
+   "summary": "Archive of Formal Proofs entry formalizing integer frieze patterns and sign changes.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20813.094738
   },
   {
    "id": "arxiv:2612.23453",
@@ -7951,63 +8004,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20803.65963
-  },
-  {
-   "id": "u:ea2b028e88175711",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre…",
-   "url": "https://mastodon.social/@linuxmint_hun/117717245732507609",
-   "authors": [
-    "@linuxmint_hun@mastodon.social"
-   ],
-   "published": "2026-12-02T14:43:41Z",
-   "fetched": "2026-12-02T15:26:37Z",
-   "source_text": "Megjelent a CUDA‑Oxide 0.5: előzetes Lean 4 alapú, fordítási idejű bizonyítóellenőrzés (#[verify]) memóriabiztonságra, versenymentességre, barrier‑invariánsokra. Unsafe‑mentes \"speed‑of‑light\" kernekek, 45 páros GPU‑sync teszt, és MSVC Windows host/device támogatás. #CUDA #Rust #GPU #Lean4…",
-   "summary": "Announces CUDA-Oxide 0.5, with preliminary Lean 4-based compile-time proof verification of memory safety and barrier invariants for GPU kernels.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20800.708406
-  },
-  {
-   "id": "arxiv:2612.03923",
-   "type": "paper",
-   "source": "arXiv cs.IT",
-   "source_id": "arxiv-api",
-   "title": "LeanInfoTheory: A Lean 4 Library for Information Theory",
-   "url": "https://arxiv.org/abs/2612.03923",
-   "authors": [
-    "Serhat Emre Coban"
-   ],
-   "published": "2026-12-02T14:34:20Z",
-   "fetched": "2026-12-03T06:42:21Z",
-   "source_text": "We present LeanInfoTheory, a Lean 4 library providing a reusable information-theoretic layer above mathlib, with current coverage of finite discrete information theory. Checking a formal proof does not by itself establish that its statement and definitions express the intended mathematics. Once the mathematical meaning of shared definitions and theorem statements has been reviewed, subsequent papers can reuse that review. This can reduce repeated checking of shared foundations. We explain the library's interfaces for joint distributions and random variables, semantic bridges between…",
-   "summary": "LeanInfoTheory, a Lean 4 library above mathlib covering finite discrete information theory, with interfaces for distributions and semantic bridges.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20803.607176
-  },
-  {
-   "id": "arxiv:2612.03715",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "Density Elimination for Involutive Uninorm Logic: A Revised Proof and Lean Formalization",
-   "url": "https://arxiv.org/abs/2612.03715",
-   "authors": [
-    "SanMin Wang"
-   ],
-   "published": "2026-12-02T12:14:29Z",
-   "fetched": "2026-12-03T06:42:21Z",
-   "source_text": "We revisit the density-elimination argument for involutive uninorm logic and give a corrected construction for its multiple-conclusion hypersequent calculus. The proof retains the derivation-grafting method and the two-stage, five-step separation procedure of the author's 2019 paper. We make component occurrences, closed labelled copies, complete current inputs, and their ancestry explicit. The revised extraction construction handles all permitted open inputs, while finite elimination of predecessor families preserves protected occurrences and excludes previously eliminated sources. An…",
-   "summary": "Corrected proof of density elimination for involutive uninorm logic, with a Lean formalization and explicit separation procedure.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20803.510058
   }
  ]
 }

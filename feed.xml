@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T14:21:20Z</updated>
+ <updated>2026-12-22T15:22:07Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -32,6 +32,18 @@
   </author>
   <category term="social" />
   <summary type="text">A Korean-language post announcing the second session of a Rocq study group working through Software Foundations Volume 1, Logical Foundations. (#rocq on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab</id>
+  <title>The Langlands Lab</title>
+  <link href="https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab" rel="alternate" />
+  <published>2026-12-22T10:24:59Z</published>
+  <updated>2026-12-22T10:24:59Z</updated>
+  <author>
+   <name>xenaproject</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Kevin Buzzard's post on the PhD system in pure mathematics, with no formalization or proof-checking angle in the excerpt. (Xena (Kevin Buzzard))</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552</id>
@@ -68,6 +80,18 @@
   </author>
   <category term="lean" />
   <summary type="text">Announces lean-hardware-float, a Lean description of IEEE 754 floating-point results as x86-64 and AArch64 hardware computes them, tested on real hardware. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://isa-afp.org/entries/Unsolvable_Prime_Degree.html</id>
+  <title>Unsolvable Polynomials of Every Prime Degree</title>
+  <link href="https://isa-afp.org/entries/Unsolvable_Prime_Degree.html" rel="alternate" />
+  <published>2026-12-22T00:00:00Z</published>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <author>
+   <name>Archive of Formal Proofs</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree. (Archive of Formal Proofs)</summary>
  </entry>
  <entry>
   <id>https://vitalik.eth.link/general/2026/05/18/fv.html</id>
@@ -632,47 +656,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Unofficial pure-Rocq 9.3.1 packaging of Flocq, Gappa, Interval and Coquelicot, built and tested against Rocq 9.3.1 with listed dependency versions. (Rocq Discourse)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.28652</id>
-  <title>Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq</title>
-  <link href="https://arxiv.org/abs/2612.28652" rel="alternate" />
-  <published>2026-12-18T05:00:00Z</published>
-  <updated>2026-12-18T05:00:00Z</updated>
-  <author>
-   <name>Kacper F. Korban</name>
-  </author>
-  <author>
-   <name>Aur\`ele Barri\`ere</name>
-  </author>
-  <author>
-   <name>Cl\'ement Pit-Claudel</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a Rocq-verified low-level regex matcher implementing PikeVM, derived to C and linked to Warblre JavaScript semantics and CompCert. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.30042</id>
-  <title>A Framework for Compositional Verification of LOCC Quantum Protocols</title>
-  <link href="https://arxiv.org/abs/2612.30042" rel="alternate" />
-  <published>2026-12-18T04:56:00Z</published>
-  <updated>2026-12-18T04:56:00Z</updated>
-  <author>
-   <name>Le Chang</name>
-  </author>
-  <author>
-   <name>Kevin Ye</name>
-  </author>
-  <author>
-   <name>Junyi Liu</name>
-  </author>
-  <author>
-   <name>Xiaodi Wu</name>
-  </author>
-  <author>
-   <name>Mingsheng Ying</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a framework for compositional verification of LOCC quantum communication protocols, establishing global properties across message orders. (arXiv quant-ph)</summary>
  </entry>
 </feed>

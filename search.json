@@ -38,6 +38,18 @@
    ""
   ],
   [
+   "u:443086537ac1dc9a",
+   "blog",
+   "Xena (Kevin Buzzard)",
+   "The Langlands Lab",
+   "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab",
+   "2026-12-22T10:24:59Z",
+   "Kevin Buzzard's post on the PhD system in pure mathematics, with no formalization or proof-checking angle in the excerpt.",
+   "xenaproject",
+   "xena",
+   ""
+  ],
+  [
    "u:1d0b7e1dbb6e6c9e",
    "social",
    "#leanprover on Mathstodon",
@@ -71,6 +83,18 @@
    "Announces lean-hardware-float, a Lean description of IEEE 754 floating-point results as x86-64 and AArch64 hardware computes them, tested on real hardware.",
    "Kim Morrison",
    "lean-zulip",
+   ""
+  ],
+  [
+   "u:dcbddbe16484c198",
+   "paper",
+   "Archive of Formal Proofs",
+   "Unsolvable Polynomials of Every Prime Degree",
+   "https://isa-afp.org/entries/Unsolvable_Prime_Degree.html",
+   "2026-12-22T00:00:00Z",
+   "Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree.",
+   "",
+   "afp",
    ""
   ],
   [
@@ -1355,6 +1379,18 @@
    "Hacker News discussion linking to a page verifying Lean proofs associated with Alpöge, Anonymous and Claude.",
    "slopinthebag",
    "hackernews",
+   ""
+  ],
+  [
+   "u:54c9b083c5d5a91b",
+   "paper",
+   "Archive of Formal Proofs",
+   "Integer Frieze Patterns and Sign Changes",
+   "https://isa-afp.org/entries/Integer_Frieze_Rows.html",
+   "2026-12-15T00:00:00Z",
+   "Archive of Formal Proofs entry formalizing integer frieze patterns and sign changes.",
+   "",
+   "afp",
    ""
   ],
   [

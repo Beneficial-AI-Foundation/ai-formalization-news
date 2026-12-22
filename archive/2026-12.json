@@ -39,6 +39,24 @@
    "same_as": null
   },
   {
+   "id": "u:443086537ac1dc9a",
+   "type": "blog",
+   "source": "Xena (Kevin Buzzard)",
+   "source_id": "xena",
+   "title": "The Langlands Lab",
+   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab",
+   "authors": [
+    "xenaproject"
+   ],
+   "published": "2026-12-22T10:24:59Z",
+   "fetched": "2026-12-22T15:22:07Z",
+   "source_text": "The PhD system in mathematics So it’s an open secret that the PhD system in pure mathematics is going to have to be seriously re-thought. Furthermore there is no end of people saying this, and also saying that it’s urgent … Continue reading →",
+   "summary": "Kevin Buzzard's post on the PhD system in pure mathematics, with no formalization or proof-checking angle in the excerpt.",
+   "score": 1,
+   "relevant": false,
+   "same_as": null
+  },
+  {
    "id": "u:1d0b7e1dbb6e6c9e",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -91,6 +109,22 @@
    "fetched": "2026-12-22T04:21:46Z",
    "source_text": "[lean-hardware-float](https://github.com/kim-em/lean-hardware-float) is a Lean description of IEEE 754 arithmetic as x86-64 (SSE, FMA3, x87) and AArch64 actually compute it. It describes result bits, NaN payloads, signed zeros and sticky flags, in binary16/32/64, bfloat16 and both `long double` formats. It's tested on AMD EPYC and Graviton4 hardware, and binary32/64 run on the host FPU at run time through `@[csimp]`. In particular, it is somewhat orthogonal to other released float libraries: it is not trying to model the full float spec, but rather just a description of how that spec is…",
    "summary": "Announces lean-hardware-float, a Lean description of IEEE 754 floating-point results as x86-64 and AArch64 hardware computes them, tested on real hardware.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:dcbddbe16484c198",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Unsolvable Polynomials of Every Prime Degree",
+   "url": "https://isa-afp.org/entries/Unsolvable_Prime_Degree.html",
+   "authors": [],
+   "published": "2026-12-22T00:00:00Z",
+   "fetched": "2026-12-22T15:22:07Z",
+   "source_text": "Unsolvable Polynomials of Every Prime Degree in the AFP",
+   "summary": "Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree.",
    "score": 3,
    "relevant": true,
    "same_as": null
@@ -251,7 +285,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 228,
+    "hn_points": 230,
     "hn_comments": 49
    },
    "same_as": null
@@ -273,7 +307,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 600,
+    "hn_points": 601,
     "hn_comments": 218
    },
    "same_as": null
@@ -2836,6 +2870,22 @@
     "hn_points": 152,
     "hn_comments": 140
    },
+   "same_as": null
+  },
+  {
+   "id": "u:54c9b083c5d5a91b",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Integer Frieze Patterns and Sign Changes",
+   "url": "https://isa-afp.org/entries/Integer_Frieze_Rows.html",
+   "authors": [],
+   "published": "2026-12-15T00:00:00Z",
+   "fetched": "2026-12-22T15:22:07Z",
+   "source_text": "Integer Frieze Patterns and Sign Changes in the AFP",
+   "summary": "Archive of Formal Proofs entry formalizing integer frieze patterns and sign changes.",
+   "score": 3,
+   "relevant": true,
    "same_as": null
   },
   {
