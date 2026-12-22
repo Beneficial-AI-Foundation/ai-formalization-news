@@ -363,7 +363,7 @@ The words below appear in `meta.json` (a source's `error` and `warning`, the `er
   `unexpected releases response`, `unexpected Zulip response` or `Zulip error` (a reply whose
   `result` is not `success`; its `msg` is not shown, D62); any other
   failure while reading a reply reads `unexpected error while reading the reply`, with the
-  traceback in the job's log only.
+  traceback in the job's log only, less any line that holds a credential or a cookie value.
 - Problem lines for skipped rows: `bad link {link}: not readable`; `bad link {value}: not text`,
   the value written as compact JSON with an object's keys sorted, or `?` for a value JSON cannot
   write (NaN and infinities included), then quoted; `{link}: {path} cannot be written as UTF-8`;

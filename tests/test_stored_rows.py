@@ -8,7 +8,6 @@ import io
 import json
 import os
 import stat
-import sys
 from datetime import timedelta
 from types import SimpleNamespace
 
@@ -255,10 +254,8 @@ def test_output_that_cannot_be_written_leaves_every_file_as_it_was(tmp_path, mon
 @pytest.mark.parametrize("error,shown", [(RuntimeError, "unexpected error while reading the reply"),
                                          (FetchError, "broken \\ud800")])
 def test_source_error_quoting_a_lone_surrogate_does_not_stop_the_others(tmp_path, capsys, monkeypatch, error, shown):
-    """With the real logger: printed raw, the error would fail in the handler and stop the loop.
-    Standard output is strict, as on the runner; standard error escapes, as Python's always does
-    (the traceback goes there)."""
-    monkeypatch.setattr(sys, "stderr", io.TextIOWrapper(io.BytesIO(), encoding="utf-8", errors="backslashreplace"))
+    """With the real logger: printed raw, the error or its traceback would fail in the handler and
+    stop the loop, as standard output is strict here and on the runner."""
     cfg = load_config()
     for s in cfg.sources:
         s.enabled = s.id in ("afp", "xena")  # afp comes first in the config

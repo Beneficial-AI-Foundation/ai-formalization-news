@@ -17,14 +17,14 @@ import sys
 import time
 from datetime import timedelta
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 import anthropic
 import httpx2
 import pytest
 import yaml
 
-from news import claude, net, record, util
+from news import claude, fetch, net, record, util
 from news import run as run_module
 from news.config import CONFIG_PATH, KINDS, ROOT, load_config
 from news.keywords import compile_keywords
@@ -324,6 +324,81 @@ def test_claudes_cookies_are_kept_once_the_recording_has_stopped(tmp_path):
     with recorder.claude_http_client() as client:
         assert client.post("https://api.example.org/first", json={}).status_code == 200
     assert recorder.cookie_values == {COOKIE, "another-cookie-value"} and recorder.events == []
+
+
+# ---------- the job's public log, however a run ends (issue #51) ----------
+
+HIDDEN_COOKIE = "[log] a line is not shown, as it holds a cookie value"
+
+
+def main_of(tmp_path: Path, network, config: Path, recorded: bool) -> int:
+    """`python -m news.run --no-claude`, with or without `--record`, on a new data folder."""
+    if recorded:
+        return recorded_main(tmp_path, network, config, tmp_path / "data")
+    with pytest.MonkeyPatch.context() as m:
+        fresh_clock(m)
+        network.answer = Sources(xena_failures=0)
+        return run_module.main(["--no-claude", "--config", str(config), "--data-dir", str(tmp_path / "data")])
+
+
+@pytest.mark.parametrize("recorded", [True, False])
+def test_a_parsers_traceback_does_not_show_a_cookie_value(tmp_path, monkeypatch, network, capsys, recorded):
+    """A parser's error quotes the cookie Xena set. The run goes on and its files are clean, so its
+    log is shown: with the traceback, where it can be read what failed, less the line that quotes."""
+    def broken(items, validator):
+        raise ValueError(f"cannot read {COOKIE!r}")
+
+    monkeypatch.setattr(fetch, "prepare_items", broken)
+    assert main_of(tmp_path, network, write_config(tmp_path, "xena"), recorded) == 0
+    out, err = capsys.readouterr()
+    assert COOKIE not in out + err and out.count(HIDDEN_COOKIE) == 1
+    assert "[error] xena: unexpected error while reading the reply\nTraceback (most recent call last):\n" in out
+    assert ", in broken\n" in out and "\n[done] " in out
+
+
+@pytest.mark.parametrize("interrupted", [False, True])
+@pytest.mark.parametrize("recorded", [True, False])
+def test_a_run_that_stops_does_not_show_a_cookie_value(tmp_path, monkeypatch, network, capsys, recorded, interrupted):
+    """The run logs the cookie Xena set, and then stops with an error that quotes it, or is
+    interrupted while it handles that error: neither the log nor the traceback shows the value."""
+    def stopping(archive, validator, cfg, synonyms, log):
+        log(f"[build] {COOKIE}")
+        try:
+            raise ValueError(f"no such topic: {COOKIE}")
+        except ValueError:
+            if interrupted:
+                raise KeyboardInterrupt
+            raise
+
+    monkeypatch.setattr(run_module.build, "build_outputs", stopping)
+    assert main_of(tmp_path, network, write_config(tmp_path, "xena"), recorded) == 1
+    out, err = capsys.readouterr()
+    assert COOKIE not in out + err
+    assert "[ok] xena: HTTP 200" in out and out.count(HIDDEN_COOKIE) == 1
+    assert ", in stopping\n" in err and err.count(HIDDEN_COOKIE) == 1
+    assert err.endswith("KeyboardInterrupt\n") == interrupted
+
+
+@pytest.mark.parametrize("quoted_as", [str, repr, json.dumps, quote])
+def test_a_log_line_is_searched_for_a_credential_in_each_form(monkeypatch, quoted_as):
+    value = "pla'nted\\mark\u00e9r"
+    monkeypatch.setenv("ANTHROPIC_AUTH_TOKEN", value)
+    text = f"first\nno such key: {quoted_as(value)}\nlast"
+    assert record.shown_log(text, None) == \
+        "first\n[log] a line is not shown, as it holds ANTHROPIC_AUTH_TOKEN\nlast"
+
+
+def test_a_log_that_cannot_be_searched_is_not_shown(tmp_path, monkeypatch, network, capsys):
+    """A reply's cookie values could not be kept: the run without a recording goes on, and nothing
+    it logs from then on is shown."""
+    def broken(*args):
+        raise ValueError("no")
+
+    monkeypatch.setattr(record, "_cookie_values", broken)
+    assert main_of(tmp_path, network, write_config(tmp_path, "xena"), recorded=False) == 0
+    assert set(capsys.readouterr().out.splitlines()) == {
+        "[log] not shown: it could not be searched for every cookie value the run saw"}
+    assert (tmp_path / "data" / "news.json").exists()
 
 
 def test_a_search_of_the_runs_files_that_cannot_finish_fails_the_step(tmp_path, monkeypatch, network, capsys):

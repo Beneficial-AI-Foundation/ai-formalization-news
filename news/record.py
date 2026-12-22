@@ -47,6 +47,7 @@ import stat
 import subprocess
 import sys
 import tempfile
+import traceback
 from collections import Counter
 from contextlib import contextmanager
 from dataclasses import dataclass, field
@@ -872,11 +873,12 @@ class Recorder:
     (monotonic and wall) read that time less the time spent in the recorder's own work (describing,
     hashing, writing: `bookkeeping`), so the run decides as an unrecorded one would, and a replay,
     given the same numbers, makes the same decisions to the last bit. A failure of that work stops
-    the recording, never the run (`stop`, D57)."""
+    the recording, never the run (`stop`, D57). With no folder nothing is recorded, as once the
+    recording has stopped: only the replies' cookie values are kept, for `shown_log`."""
 
-    def __init__(self, folder: Path, claude_transport: httpx2.BaseTransport | None = None):
+    def __init__(self, folder: Path | None, claude_transport: httpx2.BaseTransport | None = None):
         self.folder = folder
-        self.bodies = _Bodies(folder / "bodies")
+        self.bodies = _Bodies(folder / "bodies") if folder is not None else None
         self.events: list[dict[str, Any]] = []
         self.claude_transport = claude_transport  # tests pass a mock; None sends for real
         self.origin: float | None = None
@@ -885,7 +887,7 @@ class Recorder:
         self.cookie_values: set[str] = set()
         self.cookies_missed = False  # whether a reply's cookie values could not be kept
         self.failure: BaseException | None = None
-        self.stopped = False
+        self.stopped = folder is None
         self._depth = 0
         self._clock: Callable[[], float] = util.clock
         self._sleep: Callable[[float], None] = util.sleep
@@ -939,8 +941,9 @@ class Recorder:
             self.failure = error
         self.stopped = True
         self.events.clear()
-        shutil.rmtree(self.bodies.folder, ignore_errors=True)
-        shutil.rmtree(self.folder / "before" / "data", ignore_errors=True)
+        if self.folder is not None:
+            shutil.rmtree(self.folder / "bodies", ignore_errors=True)
+            shutil.rmtree(self.folder / "before" / "data", ignore_errors=True)
 
     def see_cookies(self, jar: Any, set_cookie: list[str | None]) -> None:
         """Keep the cookie values of one reply for the search of the run's files (`_check_outputs`).
@@ -1149,10 +1152,11 @@ def describe(cfg: Config, *, use_claude: bool, no_claude: bool, ignore_schedule:
 
 
 def _forms(value: str) -> set[bytes]:
-    """The ways a value can stand in a bundle: as it is, URL-encoded, and JSON-escaped (a file is
-    also searched once percent-decoded, which covers other percent encodings)."""
+    """The ways a value can stand in a bundle or a log: as it is, URL-encoded, JSON-escaped, and as
+    Python quotes it in an error (a file or a line is also searched once percent-decoded, which
+    covers other percent encodings)."""
     found = {value, quote(value, safe=""), quote_plus(value), json.dumps(value)[1:-1],
-             json.dumps(value, ensure_ascii=False)[1:-1]}
+             json.dumps(value, ensure_ascii=False)[1:-1], repr(value)[1:-1]}
     return {f.encode("utf-8", "surrogatepass") for f in found if f}
 
 
@@ -1197,12 +1201,41 @@ def _needles(cookie_values: set[str] | frozenset[str]) -> list[tuple[str, bytes]
 
 
 def _search(files: dict[str, Path], needles: list[tuple[str, bytes]]) -> list[str]:
-    found = set()
-    for name, path in files.items():
-        data = path.read_bytes()
-        renderings = (data, unquote_to_bytes(data)) if b"%" in data else (data,)
-        found.update(f"{label} in {name}" for label, needle in needles if any(needle in r for r in renderings))
-    return sorted(found)
+    return sorted({f"{label} in {name}" for name, path in files.items() for label in _held(path.read_bytes(), needles)})
+
+
+def _held(data: bytes, needles: list[tuple[str, bytes]]) -> set[str]:
+    """The names of the needles in `data`, as it is or once percent-decoded."""
+    renderings = (data, unquote_to_bytes(data)) if b"%" in data else (data,)
+    return {label for label, needle in needles if any(needle in r for r in renderings)}
+
+
+def shown_log(text: str, recorder: Recorder | None) -> str:
+    """`text` as the job's public log may show it: each line that holds a credential of the
+    environment or a cookie value the run saw (as `find_secrets` looks for them) is replaced by
+    one that names what it held, and all of `text` when a reply's cookie values could not be kept.
+    A reply's cookies are kept before any of its words can be logged, so a line may be printed as
+    soon as it comes. A value cut short (`clip`) is not found."""
+    if recorder is not None and recorder.cookies_missed:
+        return "[log] not shown: it could not be searched for every cookie value the run saw"
+    needles = _needles(recorder.cookie_values if recorder is not None else frozenset())
+    lines = []
+    for line in text.split("\n"):
+        held = _held(line.encode("utf-8", "surrogatepass"), needles)
+        lines.append(f"[log] a line is not shown, as it holds {' and '.join(sorted(held))}" if held else line)
+    return "\n".join(lines)
+
+
+def _end_with(error: BaseException, recorder: Recorder | None) -> int:
+    """End the command with an error that stopped its run: raised as it is, unless a line of the
+    traceback Python would print for it must not be shown (`shown_log`). Then the rest of the
+    traceback is printed here, and the exit status is 1, as for an error raised."""
+    text = "".join(traceback.format_exception(error))
+    shown = shown_log(text, recorder)
+    if shown == text:
+        raise error
+    print(shown.rstrip("\n"), file=sys.stderr)
+    return 1
 
 
 def _capture_inputs(stage: Path, captured: dict[str, bytes], config_path: Path) -> dict[str, Any]:
@@ -1295,9 +1328,11 @@ class Progress:
     "failed" when it stopped with an error of its own, kept in `error`. A recorder failure stops
     only the recording (D57), so a run that did not start wrote nothing; one still "running" when
     an error came out of `record_run` was stopped by something that escaped a recorder hook, after
-    live work (a Claude request) may have been done, and whether it wrote its files is unknown."""
+    live work (a Claude request) may have been done, and whether it wrote its files is unknown.
+    `recorder` holds the cookie values the run saw, which its log is searched for."""
     run: str = "not started"
     error: BaseException | None = None
+    recorder: Recorder | None = None
 
 
 def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None = None, no_claude: bool = False,
@@ -1328,7 +1363,7 @@ def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None =
         published = False
         try:
             stage = Path(tempfile.mkdtemp(prefix=f".{target.name}.", suffix=".staging", dir=target.parent))
-            recorder = Recorder(stage, claude_transport)
+            recorder = progress.recorder = Recorder(stage, claude_transport)
             info: dict[str, Any] = {}
             before = _capture_inputs(stage, captured, Path(config_path) if config_path else CONFIG_PATH)
             try:
@@ -1416,8 +1451,9 @@ def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_
     so whether it wrote its files is unknown; and the run's own error is raised as without a
     recording (exit 1), even when its unfinished bundle could not be kept either. Messages are the
     recording's own words, or an error's type (and an OSError's reason), never text from a reply.
-    The run's log is printed when it ends, and not at all on `CredentialInOutput`: a warning in it can
-    quote the same reply (D62)."""
+    The run's log is printed when it ends, however it ends, without the lines that hold a credential
+    or a cookie value (`shown_log`), and not at all on `CredentialInOutput`: a warning in it can
+    quote the same reply (D62). The traceback of an error that ends the command is searched too."""
     progress = Progress()
     lines: list[str] = []
     try:
@@ -1428,8 +1464,8 @@ def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_
             lines = ["[record] the run's log is not shown, as it can quote what the files hold"]
             raise
         finally:
-            for line in lines:
-                print(line)
+            if lines:
+                print(shown_log("\n".join(lines), progress.recorder))
         return 0
     except InputRefused as e:
         print(f"[record] {writable(str(e))}", file=sys.stderr)
@@ -1439,11 +1475,11 @@ def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_
         return 1
     except (Exception, RecordingFailed) as e:
         if progress.run == "failed":
-            if e is progress.error:
-                raise
-            print(f"[record] the run stopped with an error, and its unfinished recording was not kept either: "
-                  f"{_failure_text(e)}", file=sys.stderr)
-            raise progress.error from None
+            if e is not progress.error:
+                print(f"[record] the run stopped with an error, and its unfinished recording was not kept either: "
+                      f"{_failure_text(e)}", file=sys.stderr)
+                progress.error.__suppress_context__ = True  # the recording's failure has its line above
+            return _end_with(progress.error, progress.recorder)
         print(f"[record] {_failure_text(e)}", file=sys.stderr)
         if progress.run == "finished":
             print("[record] the run finished and wrote its files; only its recording was not kept", file=sys.stderr)
@@ -1454,6 +1490,26 @@ def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_
             return 1
         print("[record] the run did not start, so it wrote no file", file=sys.stderr)
         return RERUN_WITHOUT_RECORDING
+    except BaseException as e:  # interrupted
+        return _end_with(e, progress.recorder)
+
+
+def unrecorded_command(cfg: Config, *, data_dir: Path, no_claude: bool, ignore_schedule: bool) -> int:
+    """`python -m news.run` without `--record`, such as the hourly job's second try: each line of the
+    log is printed as it comes, unless it holds a credential or a cookie value (`shown_log`), and
+    an error that stops the run is raised under the same condition (`_end_with`)."""
+    recorder = Recorder(None)
+    try:
+        with util.exclusive_run("run"):
+            util.start_session(recorder)
+            try:
+                run_module.run(cfg, data_dir=data_dir, use_claude=False if no_claude else None,
+                               ignore_schedule=ignore_schedule, log=lambda line: print(shown_log(line, recorder)))
+            finally:
+                util.end_session()
+    except BaseException as e:
+        return _end_with(e, recorder)
+    return 0
 
 
 # ---------- reading and checking a bundle ----------
