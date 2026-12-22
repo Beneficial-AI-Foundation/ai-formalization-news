@@ -110,6 +110,18 @@
    ""
   ],
   [
+   "u:257d7ee4fd5ee082",
+   "lean",
+   "Hacker News",
+   "slean: A faster, drop-in Lean 4 toolchain that just works",
+   "https://github.com/vjeux/slean",
+   "2026-12-20T22:13:35Z",
+   "slean is a drop-in Lean 4 toolchain described as faster and easier to use, shared on Hacker News with a link to its GitHub repository.",
+   "bpierre",
+   "hackernews",
+   ""
+  ],
+  [
    "u:96c0d2d40d3b01f4",
    "social",
    "#formalverification on Mathstodon",

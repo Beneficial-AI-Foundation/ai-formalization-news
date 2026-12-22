@@ -120,8 +120,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 219,
-    "hn_comments": 44
+    "hn_points": 221,
+    "hn_comments": 46
    },
    "same_as": null
   },
@@ -179,6 +179,28 @@
    "summary": "OpenAI announces GPT-6.2 Cyber, a model for vulnerability research and binary reverse engineering, available through early access in Daybreak Red.",
    "score": 3,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:257d7ee4fd5ee082",
+   "type": "lean",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+   "url": "https://github.com/vjeux/slean",
+   "authors": [
+    "bpierre"
+   ],
+   "published": "2026-12-20T22:13:35Z",
+   "fetched": "2026-12-22T03:22:21Z",
+   "source_text": "Link: https://github.com/vjeux/slean. Discussed on Hacker News: 10 points, 2 comments. https://news.ycombinator.com/item?id=50982424",
+   "summary": "slean is a drop-in Lean 4 toolchain described as faster and easier to use, shared on Hacker News with a link to its GitHub repository.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 10,
+    "hn_comments": 2
+   },
    "same_as": null
   },
   {
@@ -1118,7 +1140,7 @@
     "hf-daily-papers"
    ],
    "engagement": {
-    "hf_upvotes": 2
+    "hf_upvotes": 3
    },
    "earliest_published": "2026-12-16T19:00:00Z"
   },

@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-21T21:20:18Z</updated>
+ <updated>2026-12-22T03:22:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -104,6 +104,18 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">OpenAI announces GPT-6.2 Cyber, a model for vulnerability research and binary reverse engineering, available through early access in Daybreak Red. (OpenAI news)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/vjeux/slean</id>
+  <title>slean: A faster, drop-in Lean 4 toolchain that just works</title>
+  <link href="https://github.com/vjeux/slean" rel="alternate" />
+  <published>2026-12-20T22:13:35Z</published>
+  <updated>2026-12-20T22:13:35Z</updated>
+  <author>
+   <name>bpierre</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">slean is a drop-in Lean 4 toolchain described as faster and easier to use, shared on Hacker News with a link to its GitHub repository. (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@jnpn/117820847679543700</id>
@@ -707,17 +719,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proposes property-based testing of the computational cost of lazy functional programs, using a cost semantics for infinite data structures. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SciLean.20revived/near/651024487</id>
-  <title>SciLean revived</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SciLean.20revived/near/651024487" rel="alternate" />
-  <published>2026-12-17T09:39:58Z</published>
-  <updated>2026-12-17T09:39:58Z</updated>
-  <author>
-   <name>Tomas Skrivan</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Announcement reviving SciLean, a Lean library for scientific computing, with split-out libraries including NumLean for multidimensional arrays. (Lean Zulip announcements)</summary>
  </entry>
 </feed>
