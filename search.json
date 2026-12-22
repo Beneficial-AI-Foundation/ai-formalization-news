@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:e7e03ac29923d15f",
+   "social",
+   "#formalverification on Mathstodon",
+   "Introducing errXiv — stderr for science: https://errxiv.org Formalizing a 1,000-paper compressed sensing corpus in #Lean4 + #Mathlib…",
+   "https://mathstodon.xyz/@errXiv/117830123060123367",
+   "2026-12-22T13:09:52Z",
+   "Announces errXiv, which formalized a 1,000-paper compressed sensing corpus in Lean 4 and Mathlib and reports 57 machine-checked findings across 46 papers.",
+   "@errXiv@mathstodon.xyz",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:1d0b7e1dbb6e6c9e",
    "social",
    "#leanprover on Mathstodon",
