@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22T13:21:18Z",
+ "updated": "2026-12-22T14:21:20Z",
  "items": [
   {
    "id": "u:e7e03ac29923d15f",
@@ -20,6 +20,25 @@
    "relevant": true,
    "same_as": null,
    "rank": 20823.548519
+  },
+  {
+   "id": "u:c78516059cb86cca",
+   "type": "social",
+   "source": "#rocq on Mathstodon",
+   "source_id": "mathstodon-rocq",
+   "title": "Rocq 스터디 (SOFTWARE FOUNDATION - VOLUME 1: LOGICAL FOUNDATIONS) #2 https://hackers.pub/@jasonkim/2026/rocq-study-2",
+   "url": "https://hackers.pub/@jasonkim/2026/rocq-study-2",
+   "authors": [
+    "@jasonkim@hackers.pub"
+   ],
+   "published": "2026-12-22T12:49:51Z",
+   "fetched": "2026-12-22T14:21:20Z",
+   "source_text": "Rocq 스터디 (SOFTWARE FOUNDATION - VOLUME 1: LOGICAL FOUNDATIONS) #2 https://hackers.pub/@jasonkim/2026/rocq-study-2",
+   "summary": "A Korean-language post announcing the second session of a Rocq study group working through Software Foundations Volume 1, Logical Foundations.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20816.534618
   },
   {
    "id": "u:1d0b7e1dbb6e6c9e",
@@ -208,8 +227,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 227,
-    "hn_comments": 48
+    "hn_points": 228,
+    "hn_comments": 49
    },
    "same_as": null,
    "rank": 20817.336471
@@ -7989,26 +8008,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20803.510058
-  },
-  {
-   "id": "arxiv:2612.03645",
-   "type": "event",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Proceedings 20th International Workshop on the ACL2 Theorem Prover and Its Applications",
-   "url": "https://arxiv.org/abs/2612.03645",
-   "authors": [
-    "Alessandro Coglio",
-    "Sudarshan Srinivasan"
-   ],
-   "published": "2026-12-02T11:29:04Z",
-   "fetched": "2026-12-03T06:42:21Z",
-   "source_text": "The ACL2 Workshop series is the major technical forum for users of the ACL2 theorem proving system to present research related to the ACL2 theorem prover and its applications. ACL2 is an industrial-strength automated reasoning system, the latest in the Boyer-Moore family of theorem provers. The 2005 ACM Software System Award was awarded to Boyer, Kaufmann, and Moore for their work on ACL2 and the other theorem provers in the Boyer-Moore family.",
-   "summary": "Proceedings of the 20th ACL2 Theorem Prover Workshop, the main forum for ACL2 users to present research and applications.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20800.573256
   }
  ]
 }

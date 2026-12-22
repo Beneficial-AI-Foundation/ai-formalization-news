@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T13:21:18Z</updated>
+ <updated>2026-12-22T14:21:20Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -20,6 +20,18 @@
   </author>
   <category term="social" />
   <summary type="text">Announces errXiv, which formalized a 1,000-paper compressed sensing corpus in Lean 4 and Mathlib and reports 57 machine-checked findings across 46 papers. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://hackers.pub/@jasonkim/2026/rocq-study-2</id>
+  <title>Rocq 스터디 (SOFTWARE FOUNDATION - VOLUME 1: LOGICAL FOUNDATIONS) #2 https://hackers.pub/@jasonkim/2026/rocq-study-2</title>
+  <link href="https://hackers.pub/@jasonkim/2026/rocq-study-2" rel="alternate" />
+  <published>2026-12-22T12:49:51Z</published>
+  <updated>2026-12-22T12:49:51Z</updated>
+  <author>
+   <name>@jasonkim@hackers.pub</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Korean-language post announcing the second session of a Rocq study group working through Software Foundations Volume 1, Logical Foundations. (#rocq on Mathstodon)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552</id>
@@ -662,29 +674,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Presents a framework for compositional verification of LOCC quantum communication protocols, establishing global properties across message orders. (arXiv quant-ph)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.29792</id>
-  <title>Refuto: Testing Formalized Mathematics by Interpretation</title>
-  <link href="https://arxiv.org/abs/2612.29792" rel="alternate" />
-  <published>2026-12-17T23:50:55Z</published>
-  <updated>2026-12-17T23:50:55Z</updated>
-  <author>
-   <name>Yifeng He</name>
-  </author>
-  <author>
-   <name>Xiaoyun Gong</name>
-  </author>
-  <author>
-   <name>Yinzhe Zhao</name>
-  </author>
-  <author>
-   <name>Jicheng Wang</name>
-  </author>
-  <author>
-   <name>Wenbo Chen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Refuto tests whether Lean formalizations match their intended statements by interpretation, addressing unchecked gaps between formal and public claims. (arXiv cs.PL)</summary>
  </entry>
 </feed>
