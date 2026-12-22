@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/653758384",
+   "lean",
+   "Lean Zulip announcements",
+   "lean-hardware-float",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384",
+   "2026-12-22T03:50:45Z",
+   "Announces lean-hardware-float, a Lean description of IEEE 754 floating-point results as x86-64 and AArch64 hardware computes them, tested on real hardware.",
+   "Kim Morrison",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:c24b53d05a0b1775",
    "social",
    "#formalverification on Mathstodon",

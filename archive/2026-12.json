@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/653758384",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "lean-hardware-float",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384",
+   "authors": [
+    "Kim Morrison"
+   ],
+   "published": "2026-12-22T03:50:45Z",
+   "fetched": "2026-12-22T04:21:46Z",
+   "source_text": "[lean-hardware-float](https://github.com/kim-em/lean-hardware-float) is a Lean description of IEEE 754 arithmetic as x86-64 (SSE, FMA3, x87) and AArch64 actually compute it. It describes result bits, NaN payloads, signed zeros and sticky flags, in binary16/32/64, bfloat16 and both `long double` formats. It's tested on AMD EPYC and Graviton4 hardware, and binary32/64 run on the host FPU at run time through `@[csimp]`. In particular, it is somewhat orthogonal to other released float libraries: it is not trying to model the full float spec, but rather just a description of how that spec is…",
+   "summary": "Announces lean-hardware-float, a Lean description of IEEE 754 floating-point results as x86-64 and AArch64 hardware computes them, tested on real hardware.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:c24b53d05a0b1775",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -142,7 +160,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 597,
+    "hn_points": 598,
     "hn_comments": 218
    },
    "same_as": null
@@ -198,8 +216,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 10,
-    "hn_comments": 2
+    "hn_points": 23,
+    "hn_comments": 8
    },
    "same_as": null
   },

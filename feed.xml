@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T03:22:21Z</updated>
+ <updated>2026-12-22T04:21:46Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384</id>
+  <title>lean-hardware-float</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384" rel="alternate" />
+  <published>2026-12-22T03:50:45Z</published>
+  <updated>2026-12-22T03:50:45Z</updated>
+  <author>
+   <name>Kim Morrison</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces lean-hardware-float, a Lean description of IEEE 754 floating-point results as x86-64 and AArch64 hardware computes them, tested on real hardware. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://vitalik.eth.link/general/2026/05/18/fv.html</id>
   <title>A shallow dive into formal verification – Vitalik Buterin</title>
@@ -698,26 +710,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Release announcement for Lean 4 v4.37.1; the item text is empty, so only the title is known. (Lean 4 releases)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.28388</id>
-  <title>QuickChecking the Cost of Laziness over Infinite Structures</title>
-  <link href="https://arxiv.org/abs/2612.28388" rel="alternate" />
-  <published>2026-12-17T10:56:25Z</published>
-  <updated>2026-12-17T10:56:25Z</updated>
-  <author>
-   <name>Xing Li</name>
-  </author>
-  <author>
-   <name>Yao Li</name>
-  </author>
-  <author>
-   <name>Peter Schachte</name>
-  </author>
-  <author>
-   <name>Christine Rizkallah</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes property-based testing of the computational cost of lazy functional programs, using a cost semantics for infinite data structures. (arXiv cs.PL)</summary>
  </entry>
 </feed>
