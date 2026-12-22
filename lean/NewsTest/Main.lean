@@ -7,6 +7,7 @@ import NewsTest.Util
 import NewsTest.Units
 import NewsTest.Harness
 import NewsTest.Protocol
+import NewsTest.Text
 
 open NewsTest News.Eval
 
@@ -35,6 +36,12 @@ def main : IO UInt32 := do
   ok := (← report "large numbers" Units.largeNumbers) && ok
   ok := (← report "failing streams" (← Units.failingStreams)) && ok
   ok := (← report "title starts" Units.titleStarts) && ok
+  ok := (← report "Unicode lookups on every code point (golden from Python)" (Text.lookups (← fixture "tests/fixtures/lean/unicode.txt"))) && ok
+  ok := (← report "SHA-1, lower case, titles and truncate (golden from Python)" (Text.texts (← fixture "tests/fixtures/lean/text.txt"))) && ok
+  ok := (← report "lines and words no golden may have" Text.goldenTests) && ok
+  ok := (← report "packed tables" Text.decoding) && ok
+  ok := (← report "SHA-1 examples" Text.sha1Examples) && ok
+  ok := (← report "texts of a million characters" Text.longTexts) && ok
   ok := (← report "harness self-tests" Harness.selfTests) && ok
   -- The harness on the hand-written cases.
   let declaredText ← IO.FS.readFile (root / "lean" / "eval-functions.txt")

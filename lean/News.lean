@@ -8,5 +8,9 @@ import News.Json.Read
 import News.Json.Policy
 import News.Json.Write
 import News.Text.TitleStarts
+import News.Hash.Sha1
+import News.Unicode
+import News.Text.Title
+import News.Text.Truncate
 import News.Eval.Registry
 import News.Eval.Driver

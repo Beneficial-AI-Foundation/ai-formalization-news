@@ -105,6 +105,11 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # The tables in lean/News/Unicode/ must be what this Python gives (D60): a difference is an edit
+      # by hand, or a Python with another version of Unicode.
+      - name: Regenerate the Unicode tables and compare
+        run: python lean/scripts/gen_tables.py --check
+
       - name: Compare with Python on generated calls (seed 1)
         run: lean/scripts/parity.sh generated 1 1000
 

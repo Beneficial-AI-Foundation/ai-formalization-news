@@ -1,18 +1,25 @@
 """Calls on every code point, for the weekly comparison of `news-lean eval` with `python -m news.eval`
-(lean-weekly.yml; docs/IMPLEMENTATION_NOTES.md, D59):
+(lean-weekly.yml; docs/IMPLEMENTATION_NOTES.md, D59 and D60):
 
     python tests/lean/sweep.py --only NAME,... [--count]
 
 The generated calls (`news.eval_inputs`) keep to characters that Python 3.10 and 3.12 read the same
 way; this script puts each code point (surrogates aside) in a few contexts for each function it
 covers, so it runs on Python 3.12 only, the Python the hourly job runs and the Lean backend follows.
-It writes the calls of the functions named that it covers, function by function, and names the
-others on standard error; a name that is not one of the driver's is refused. `--count` writes only
-how many calls it would write.
+It writes the calls of the functions named, function by function. A name that is not one of the
+driver's is refused, and so is a function with no contexts here, since the comparison would pass
+without it, unless LEFT_OUT gives the reason; such a function is named on standard error. `--count`
+writes only how many calls it would write.
 
-Covered: `title_starts_with` (the character after a word, as a `#` digit, as a phrase of its own,
-and against its own lower and upper case, which must not fold outside ASCII: `ı` and `ſ` upper-case
-to `I` and `S`, the Kelvin sign lower-cases to `k`).
+Covered:
+- `title_starts_with`: the character after a word, as a `#` digit, as a phrase of its own, and
+  against its own lower and upper case, which must not fold outside ASCII (`ı` and `ſ` upper-case to
+  `I` and `S`, the Kelvin sign lower-cases to `k`);
+- `normalize_title`: inside a word, and at both ends;
+- `title_key`: in a long title, whose key takes what the character leaves; as the 16th character; and
+  where it decides whether the title has 2 words or 3;
+- `truncate`: at both ends, to be stripped or not; as the space to cut at (only U+0020 is); and as the
+  last character before the cut.
 """
 
 from __future__ import annotations
@@ -44,9 +51,32 @@ def _title_starts(c: str) -> Iterator[list[object]]:
     yield [c, [c.upper()]]
 
 
+def _titles(c: str) -> Iterator[list[object]]:
+    yield ["A" + c + "9"]
+    yield [c + " x " + c]
+
+
+def _title_keys(c: str) -> Iterator[list[object]]:
+    yield ["A formal proof of " + c + "s lemma"]
+    yield ["abc def ghijklm" + c]
+    yield ["abcdefgh" + c + "ijklmnop qrst"]
+
+
+def _truncations(c: str) -> Iterator[list[object]]:
+    yield [c + "ab" + c, 9]
+    yield ["abcdefg" + c + "h ijkl", 10]
+    yield ["abcdefgh" + c + "ijkl", 10]
+
+
 COVERED: dict[str, tuple[int, Callable[[str], Iterator[list[object]]]]] = {
+    "normalize_title": (2, _titles),
+    "title_key": (3, _title_keys),
+    "truncate": (3, _truncations),
     "title_starts_with": (5, _title_starts),
 }
+
+# The functions of the build with no contexts here, each with its reason. Empty.
+LEFT_OUT: dict[str, str] = {}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -55,16 +85,19 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--only", required=True, metavar="NAME,...", help="the functions to write calls for")
     ap.add_argument("--count", action="store_true", help="write only the number of calls")
     args = ap.parse_args(argv)
-    if sys.version_info[:2] != (3, 12):
-        ap.error(f"Python 3.12 only (this is {sys.version.split()[0]})")
     names = args.only.split(",")
     unknown = [n for n in names if n not in ADAPTERS]
     if unknown:
         ap.error(f"--only: not a driver function: {', '.join(repr(n) for n in unknown)}")
+    missing = [n for n in names if n not in COVERED and n not in LEFT_OUT]
+    if missing:
+        ap.error(f"--only: no contexts in COVERED and no reason in LEFT_OUT: {', '.join(missing)}")
+    if sys.version_info[:2] != (3, 12):
+        ap.error(f"Python 3.12 only (this is {sys.version.split()[0]})")
     covered = [n for n in COVERED if n in names]
-    others = [n for n in names if n not in COVERED]
-    if others:
-        print(f"[sweep] not covered yet: {', '.join(others)}", file=sys.stderr)
+    for n in names:
+        if n in LEFT_OUT:
+            print(f"[sweep] {n} left out: {LEFT_OUT[n]}", file=sys.stderr)
     points = LAST + 1 - 0x800
     if args.count:
         print(sum(COVERED[n][0] for n in covered) * points)

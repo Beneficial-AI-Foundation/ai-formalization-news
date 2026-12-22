@@ -19,11 +19,21 @@ export LC_ALL=C
 # "path:option" pairs that may use set_option. Empty.
 ALLOWED_OPTIONS=()
 
-# The modules that must be total. The URL, id, title and keyword modules, and the table lookups they
-# call, join this list as they arrive (phases 1c, 1e and 1f). News/Text/TitleStarts.lean is total by
-# choice, which keeps this check in use before them.
+# The modules that must be total. The title modules, the hash and the Unicode tables with their
+# lookups are here (phase 1c); the URL, id and keyword modules join as they arrive (phases 1e and 1f).
+# News/Text/TitleStarts.lean and News/Text/Truncate.lean, which #22 does not name, are total by choice.
 STRICT=(
   lean/News/Text/TitleStarts.lean
+  lean/News/Hash/Sha1.lean
+  lean/News/Unicode.lean
+  lean/News/Unicode/Cased.lean
+  lean/News/Unicode/CaseIgnorable.lean
+  lean/News/Unicode/Decimal.lean
+  lean/News/Unicode/Lower.lean
+  lean/News/Unicode/NfkdAscii.lean
+  lean/News/Unicode/Space.lean
+  lean/News/Text/Title.lean
+  lean/News/Text/Truncate.lean
 )
 
 BANNED='sorry|sorryAx|admit|axiom|native_decide|ofReduceBool|ofReduceNat'
