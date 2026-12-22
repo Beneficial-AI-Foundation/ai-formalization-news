@@ -14,6 +14,90 @@
  ],
  "rows": [
   [
+   "u:ccdf7e3267a7811c",
+   "social",
+   "#itp on Mathstodon",
+   "König's edge colouring theorem (in Isabelle/HOL). ~ Ari Gilchrist. https://isa-afp.org/entries/Koenig_Edge_Colouring.html #IsabelleHOL…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117831052929930278",
+   "2026-12-22T17:06:21Z",
+   "An Isabelle/HOL formalization of König's edge colouring theorem, listed in the Archive of Formal Proofs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:0f2ceebc74ead409",
+   "social",
+   "#itp on Mathstodon",
+   "Integer frieze patterns and sign changes (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Integer_Frieze_Rows.html…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117831046472337747",
+   "2026-12-22T17:04:43Z",
+   "An Isabelle/HOL formalization on integer frieze patterns and sign changes, listed in the Archive of Formal Proofs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:fac49e2ea33dffe3",
+   "social",
+   "#itp on Mathstodon",
+   "Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525",
+   "2026-12-22T17:02:07Z",
+   "An Isabelle/HOL formal development on bounded integer kernels, listed in the Archive of Formal Proofs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:984c1479a125b286",
+   "social",
+   "#itp on Mathstodon",
+   "Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704",
+   "2026-12-22T16:59:18Z",
+   "An Isabelle/HOL formal development giving bounds for finite families of complex embeddings, listed in the Archive of Formal Proofs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/653954672",
+   "lean",
+   "Lean Zulip announcements",
+   "Lambek - Verified, GC/RC-free backend for Lean 4",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lambek.20-.20Verified.2C.20GC.2FRC-free.20backend.20for.20Lean.204/near/653954672",
+   "2026-12-22T16:57:56Z",
+   "Announcement of Lambek, a verified garbage-collection and reference-counting-free backend for Lean 4 that includes a Lean kernel and benchmark.",
+   "James Skillen",
+   "lean-zulip",
+   ""
+  ],
+  [
+   "u:a4ce6567f9816e84",
+   "social",
+   "#itp on Mathstodon",
+   "The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445",
+   "2026-12-22T16:56:22Z",
+   "An Isabelle/HOL formalization of the Gelfond–Schneider theorem, listed in the Archive of Formal Proofs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:0691a7d7990858e5",
+   "social",
+   "#itp on Mathstodon",
+   "Unsolvable polynomials of every prime degree (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Unsolvable_Prime_Degree.html…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117831002341864772",
+   "2026-12-22T16:53:29Z",
+   "An Isabelle/HOL formalization of the unsolvability of polynomials of every prime degree, listed in the Archive of Formal Proofs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "u:dcbddbe16484c198"
+  ],
+  [
    "zulip:leanprover.zulipchat.com/653939661",
    "lean",
    "Lean Zulip announcements",
@@ -107,7 +191,7 @@
    "Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree.",
    "",
    "afp",
-   ""
+   "u:dcbddbe16484c198"
   ],
   [
    "u:c24b53d05a0b1775",

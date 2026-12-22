@@ -3,6 +3,132 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:ccdf7e3267a7811c",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "König's edge colouring theorem (in Isabelle/HOL). ~ Ari Gilchrist. https://isa-afp.org/entries/Koenig_Edge_Colouring.html #IsabelleHOL…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831052929930278",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T17:06:21Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "König's edge colouring theorem (in Isabelle/HOL). ~ Ari Gilchrist. https://isa-afp.org/entries/Koenig_Edge_Colouring.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization of König's edge colouring theorem, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:0f2ceebc74ead409",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Integer frieze patterns and sign changes (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Integer_Frieze_Rows.html…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831046472337747",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T17:04:43Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Integer frieze patterns and sign changes (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Integer_Frieze_Rows.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization on integer frieze patterns and sign changes, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:fac49e2ea33dffe3",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T17:02:07Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formal development on bounded integer kernels, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:984c1479a125b286",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T16:59:18Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formal development giving bounds for finite families of complex embeddings, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/653954672",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lambek - Verified, GC/RC-free backend for Lean 4",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lambek.20-.20Verified.2C.20GC.2FRC-free.20backend.20for.20Lean.204/near/653954672",
+   "authors": [
+    "James Skillen"
+   ],
+   "published": "2026-12-22T16:57:56Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Released early in time for Christmas and after other programming language annoucements you may have seen. Some goodies in there for your consideration including a Lean kernel and zip benchmark. https://github.com/lambek-lang/lambek",
+   "summary": "Announcement of Lambek, a verified garbage-collection and reference-counting-free backend for Lean 4 that includes a Lean kernel and benchmark.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:a4ce6567f9816e84",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T16:56:22Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization of the Gelfond–Schneider theorem, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:0691a7d7990858e5",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Unsolvable polynomials of every prime degree (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Unsolvable_Prime_Degree.html…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831002341864772",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T16:53:29Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Unsolvable polynomials of every prime degree (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Unsolvable_Prime_Degree.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization of the unsolvability of polynomials of every prime degree, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:dcbddbe16484c198"
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/653939661",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -381,7 +507,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 68,
+    "hn_points": 69,
     "hn_comments": 27
    },
    "same_as": null

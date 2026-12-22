@@ -3,12 +3,100 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T16:22:14Z</updated>
+ <updated>2026-12-22T17:20:27Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831052929930278</id>
+  <title>König's edge colouring theorem (in Isabelle/HOL). ~ Ari Gilchrist. https://isa-afp.org/entries/Koenig_Edge_Colouring.html #IsabelleHOL…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831052929930278" rel="alternate" />
+  <published>2026-12-22T17:06:21Z</published>
+  <updated>2026-12-22T17:06:21Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">An Isabelle/HOL formalization of König's edge colouring theorem, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831046472337747</id>
+  <title>Integer frieze patterns and sign changes (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Integer_Frieze_Rows.html…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831046472337747" rel="alternate" />
+  <published>2026-12-22T17:04:43Z</published>
+  <updated>2026-12-22T17:04:43Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">An Isabelle/HOL formalization on integer frieze patterns and sign changes, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525</id>
+  <title>Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525" rel="alternate" />
+  <published>2026-12-22T17:02:07Z</published>
+  <updated>2026-12-22T17:02:07Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">An Isabelle/HOL formal development on bounded integer kernels, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704</id>
+  <title>Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704" rel="alternate" />
+  <published>2026-12-22T16:59:18Z</published>
+  <updated>2026-12-22T16:59:18Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">An Isabelle/HOL formal development giving bounds for finite families of complex embeddings, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lambek.20-.20Verified.2C.20GC.2FRC-free.20backend.20for.20Lean.204/near/653954672</id>
+  <title>Lambek - Verified, GC/RC-free backend for Lean 4</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lambek.20-.20Verified.2C.20GC.2FRC-free.20backend.20for.20Lean.204/near/653954672" rel="alternate" />
+  <published>2026-12-22T16:57:56Z</published>
+  <updated>2026-12-22T16:57:56Z</updated>
+  <author>
+   <name>James Skillen</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announcement of Lambek, a verified garbage-collection and reference-counting-free backend for Lean 4 that includes a Lean kernel and benchmark. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445</id>
+  <title>The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445" rel="alternate" />
+  <published>2026-12-22T16:56:22Z</published>
+  <updated>2026-12-22T16:56:22Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">An Isabelle/HOL formalization of the Gelfond–Schneider theorem, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://isa-afp.org/entries/Unsolvable_Prime_Degree.html</id>
+  <title>Unsolvable Polynomials of Every Prime Degree</title>
+  <link href="https://isa-afp.org/entries/Unsolvable_Prime_Degree.html" rel="alternate" />
+  <published>2026-12-22T00:00:00Z</published>
+  <updated>2026-12-22T17:20:27Z</updated>
+  <author>
+   <name>Archive of Formal Proofs</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree. (Archive of Formal Proofs, and 1 related item)</summary>
+  <content type="text">Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree. (Archive of Formal Proofs)
+
+Related items:
+- Unsolvable polynomials of every prime degree (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Unsolvable_Prime_Degree.html… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117831002341864772</content>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/near/653939661</id>
   <title>PNT+ Project Closing; Further Development Moving to Tau Ceti</title>
@@ -92,18 +180,6 @@
   </author>
   <category term="lean" />
   <summary type="text">Announces lean-hardware-float, a Lean description of IEEE 754 floating-point results as x86-64 and AArch64 hardware computes them, tested on real hardware. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://isa-afp.org/entries/Unsolvable_Prime_Degree.html</id>
-  <title>Unsolvable Polynomials of Every Prime Degree</title>
-  <link href="https://isa-afp.org/entries/Unsolvable_Prime_Degree.html" rel="alternate" />
-  <published>2026-12-22T00:00:00Z</published>
-  <updated>2026-12-22T00:00:00Z</updated>
-  <author>
-   <name>Archive of Formal Proofs</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree. (Archive of Formal Proofs)</summary>
  </entry>
  <entry>
   <id>https://vitalik.eth.link/general/2026/05/18/fv.html</id>
@@ -581,80 +657,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Blog post part 1 on constructing the integers as a number system in Agda. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://news.ycombinator.com/item?id=50954111</id>
-  <title>Show HN: Formal Verification for TypeScript</title>
-  <link href="https://news.ycombinator.com/item?id=50954111" rel="alternate" />
-  <published>2026-12-18T17:03:08Z</published>
-  <updated>2026-12-18T17:03:08Z</updated>
-  <author>
-   <name>aidenyb</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Show HN post for TLA-ts, a tool that transpiles TypeScript into a TLA+ module and model checks it to verify properties. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://github.com/zerobounds/axiomzero</id>
-  <title>Show HN: 34,846,916 reversible 2D Moore cellular automata, proved in Lean 4</title>
-  <link href="https://github.com/zerobounds/axiomzero" rel="alternate" />
-  <published>2026-12-18T16:52:50Z</published>
-  <updated>2026-12-18T16:52:50Z</updated>
-  <author>
-   <name>imsoup</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Show HN post presenting a Lean 4 proof development of reversible 2D Moore cellular automata, with a GitHub link and little other detail. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/breaking.20out.20of.20comparator/near/651736315</id>
-  <title>breaking out of comparator</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/breaking.20out.20of.20comparator/near/651736315" rel="alternate" />
-  <published>2026-12-18T16:10:15Z</published>
-  <updated>2026-12-18T16:10:15Z</updated>
-  <author>
-   <name>Kevin Buzzard</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip thread on whether sandboxed checking of Lean proofs of informal theorems guards against malicious code escaping the sandbox. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.30879</id>
-  <title>Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs</title>
-  <link href="https://arxiv.org/abs/2612.30879" rel="alternate" />
-  <published>2026-12-18T14:42:44Z</published>
-  <updated>2026-12-18T14:42:44Z</updated>
-  <author>
-   <name>Luca Müller</name>
-  </author>
-  <author>
-   <name>Rolf Drechsler</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Formalizes polynomial formal verification adder bounds for circuits in Lean 4 and Mathlib, with AI-written proofs tightening the bounds. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.30549</id>
-  <title>What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores</title>
-  <link href="https://arxiv.org/abs/2612.30549" rel="alternate" />
-  <published>2026-12-18T11:37:36Z</published>
-  <updated>2026-12-18T11:37:36Z</updated>
-  <author>
-   <name>Zehao Lin</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Measures how replacing Lean proof projections with component proofs changes premise retrieval scores over sampled mathlib modules, checked by the kernel. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://math3.tamnd.com/read/a1</id>
-  <title>Show HN: Linear Algebra book (with Lean proofs)</title>
-  <link href="https://math3.tamnd.com/read/a1" rel="alternate" />
-  <published>2026-12-18T09:42:33Z</published>
-  <updated>2026-12-18T09:42:33Z</updated>
-  <author>
-   <name>tamnd</name>
-  </author>
-  <category term="news" />
-  <summary type="text">A Show HN post presenting a linear algebra book that includes Lean proofs, with a link to the reading site and its discussion thread. (Hacker News)</summary>
  </entry>
 </feed>

@@ -1,7 +1,141 @@
 {
  "version": 1,
- "updated": "2026-12-22T16:22:14Z",
+ "updated": "2026-12-22T17:20:27Z",
  "items": [
+  {
+   "id": "u:ccdf7e3267a7811c",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "König's edge colouring theorem (in Isabelle/HOL). ~ Ari Gilchrist. https://isa-afp.org/entries/Koenig_Edge_Colouring.html #IsabelleHOL…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831052929930278",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T17:06:21Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "König's edge colouring theorem (in Isabelle/HOL). ~ Ari Gilchrist. https://isa-afp.org/entries/Koenig_Edge_Colouring.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization of König's edge colouring theorem, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.807481
+  },
+  {
+   "id": "u:0f2ceebc74ead409",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Integer frieze patterns and sign changes (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Integer_Frieze_Rows.html…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831046472337747",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T17:04:43Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Integer frieze patterns and sign changes (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Integer_Frieze_Rows.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization on integer frieze patterns and sign changes, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.806346
+  },
+  {
+   "id": "u:fac49e2ea33dffe3",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T17:02:07Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formal development on bounded integer kernels, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.804541
+  },
+  {
+   "id": "u:984c1479a125b286",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T16:59:18Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formal development giving bounds for finite families of complex embeddings, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.802585
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/653954672",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lambek - Verified, GC/RC-free backend for Lean 4",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lambek.20-.20Verified.2C.20GC.2FRC-free.20backend.20for.20Lean.204/near/653954672",
+   "authors": [
+    "James Skillen"
+   ],
+   "published": "2026-12-22T16:57:56Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Released early in time for Christmas and after other programming language annoucements you may have seen. Some goodies in there for your consideration including a Lean kernel and zip benchmark. https://github.com/lambek-lang/lambek",
+   "summary": "Announcement of Lambek, a verified garbage-collection and reference-counting-free backend for Lean 4 that includes a Lean kernel and benchmark.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.801636
+  },
+  {
+   "id": "u:a4ce6567f9816e84",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T16:56:22Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization of the Gelfond–Schneider theorem, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.800548
+  },
+  {
+   "id": "u:0691a7d7990858e5",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Unsolvable polynomials of every prime degree (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Unsolvable_Prime_Degree.html…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117831002341864772",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-22T16:53:29Z",
+   "fetched": "2026-12-22T17:20:27Z",
+   "source_text": "Unsolvable polynomials of every prime degree (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Unsolvable_Prime_Degree.html #IsabelleHOL #ITP #Math",
+   "summary": "An Isabelle/HOL formalization of the unsolvability of polynomials of every prime degree, listed in the Archive of Formal Proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:dcbddbe16484c198",
+   "group": "u:dcbddbe16484c198",
+   "rank": 20823.0
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/653939661",
    "type": "lean",
@@ -153,7 +287,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "rank": 20820.094738
+   "group": "u:dcbddbe16484c198",
+   "rank": 20823.0
   },
   {
    "id": "u:c24b53d05a0b1775",
@@ -345,11 +480,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 68,
+    "hn_points": 69,
     "hn_comments": 27
    },
    "same_as": null,
-   "rank": 20819.577479
+   "rank": 20819.585441
   },
   {
    "id": "u:96c0d2d40d3b01f4",
@@ -7830,180 +7965,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20801.31917
-  },
-  {
-   "id": "arxiv:2612.04978",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
-   "url": "https://arxiv.org/abs/2612.04978",
-   "authors": [
-    "Simran Kaur",
-    "Evan Becker",
-    "Benjamin Bowman",
-    "Aditya Golatkar",
-    "Alessandro Achille",
-    "Wei Xia",
-    "Stefano Soatto"
-   ],
-   "published": "2026-12-03T04:48:21Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes the quality of agents in the verified setting. We study how this search cost, measured in output…",
-   "summary": "Studies how agent memory affects time-to-solution for coding agents generating code that must pass formal correctness proofs for Trainium kernels.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "also_from": [
-    "hf-daily-papers"
-   ],
-   "engagement": {
-    "hf_upvotes": 1
-   },
-   "earliest_published": "2026-12-02T19:00:00Z",
-   "rank": 20803.854588
-  },
-  {
-   "id": "arxiv:2612.04726",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Rely-Guarantee Verification of Queue Locks with Proof Support in Isabelle/HOL",
-   "url": "https://arxiv.org/abs/2612.04726",
-   "authors": [
-    "Roger C. Su",
-    "Peter Höfner",
-    "Robert J. Colvin",
-    "Scott Heiner"
-   ],
-   "published": "2026-12-02T23:01:11Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "We present an extension to Isabelle/HOL's built-in rely-guarantee library, used here to verify a hierarchy of queue locks. The extension incorporates recent Isabelle features to enable flexible syntax, assertion annotations, and tactics for both automated and structured proofs. Together, these afford an elegant top-down specification style, which we demonstrate on a hierarchy of locks ranging from an Abstract Queue Lock down to the more concrete Ticket Lock, Circular Buffer Lock, and MCS Lock.",
-   "summary": "Extends Isabelle/HOL's rely-guarantee library and verifies a hierarchy of queue locks, from abstract queue lock to MCS lock.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.053893
-  },
-  {
-   "id": "arxiv:2612.04709",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Grade Soundness from Flexibly Graded Effect Trees",
-   "url": "https://arxiv.org/abs/2612.04709",
-   "authors": [
-    "Zachery Casey",
-    "Shin-ya Katsumata",
-    "Marco Gaboardi"
-   ],
-   "published": "2026-12-02T22:48:36Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "Graded monads attach a grade index to the monadic type of a computation to describe its computational effects. Grade soundness states that the grade of a computation bounds the computational effects it performs. We develop an operational approach to proving grade soundness in type theories with a graded monad. Our monadic small-step semantics runs a term to a tree of its executed operations. We grade the tree flexibly so that each leaf carries the grade of what remains to be run. The grade of the tree then bounds every trace through it followed by the grade of what remains at its end. We…",
-   "summary": "Operational approach to proving grade soundness for graded monads in type theories, using flexibly graded effect trees.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.045154
-  },
-  {
-   "id": "arxiv:2612.04693",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "A Tactic-Based Prover for Dependent Session Types: Exploiting Curry-Howard to Develop Correct-by-Construction Concurrent Processes",
-   "url": "https://arxiv.org/abs/2612.04693",
-   "authors": [
-    "Kegan McIlwaine",
-    "James Caldwell"
-   ],
-   "published": "2026-12-02T22:21:01Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "STILL is an interactive, tactic-based theorem prover for dependent session types with polymorphism and coinduction. Under the Curry-Howard correspondence between session types and intuitionistic linear logic, propositions are session types and proofs are processes, so STILL extracts correct-by-construction $π$-calculus processes from proofs. STILL provides tactic engines and kernels for two dependent type systems: a session type layer for specifying protocols and a functional layer, the Extended Calculus of Constructions, for the data and computations within processes. A central challenge…",
-   "summary": "STILL, a tactic-based theorem prover for dependent session types that extracts correct-by-construction pi-calculus processes from proofs.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20803.931262
-  },
-  {
-   "id": "u:4715f4a7e5a73910",
-   "type": "paper",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "A counterexample to the invariant subspace problem on \\ell^2 [pdf]",
-   "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf",
-   "authors": [
-    "MableCookie"
-   ],
-   "published": "2026-12-02T19:47:14Z",
-   "fetched": "2026-12-02T21:27:04Z",
-   "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces%2Fpaper.pdf. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50734823",
-   "summary": "A paper giving a counterexample to the invariant subspace problem on the Hilbert space l^2, hosted in a formal-math repository, with a Hacker News discussion.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:c2d7506785d5ce28",
-   "group": "u:c2d7506785d5ce28",
-   "rank": 20807.850467
-  },
-  {
-   "id": "u:f5e50966e2678249",
-   "type": "paper",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "A counterexample to the invariant subspace problem [pdf]",
-   "url": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
-   "authors": [
-    "marvinborner"
-   ],
-   "published": "2026-12-02T19:42:49Z",
-   "fetched": "2026-12-02T21:27:04Z",
-   "source_text": "Link: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf. Discussed on Hacker News: 13 points, 2 comments. https://news.ycombinator.com/item?id=50734752",
-   "summary": "A paper giving a counterexample to the invariant subspace problem, hosted in a formal-math repository, with a Hacker News discussion.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:4715f4a7e5a73910",
-   "group": "u:c2d7506785d5ce28",
-   "rank": 20807.850467
-  },
-  {
-   "id": "u:c2d7506785d5ce28",
-   "type": "paper",
-   "source": "Anthropic formal-math (GitHub)",
-   "source_id": "anthropic-formal-math",
-   "title": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial clo…",
-   "url": "https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b",
-   "authors": [
-    "claude"
-   ],
-   "published": "2026-12-02T18:08:15Z",
-   "fetched": "2026-12-02T18:33:43Z",
-   "source_text": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial closed invariant subspace (paper and Lean proof) Adds isp-hilbert-spaces/: the paper \"A counterexample to the invariant subspace problem on l^2\" (Claude, Anthropic) as paper.pdf with its LaTeX source, and its Lean 4 formalization (Lean 4.34.1, Mathlib d13f23b7) in this repository's layout: Statement.lean (Mathlib-only statements OnL2, ISP, HilbertSpaceForm), Challenge.lean (the same with sorry, for Comparator), Solution.lean (proofs from Minimal/), comparator.json, scripts/PrintAxioms.lean, DEVIATIONS.md, LICENSE and NOTICE…",
-   "summary": "A paper and Lean 4 formalization giving a bounded operator on l^2 with no non-trivial closed invariant subspace, with Mathlib-based statements and proofs.",
-   "score": 5,
-   "relevant": true,
-   "same_as": "u:4715f4a7e5a73910",
-   "group": "u:c2d7506785d5ce28",
-   "rank": 20807.850467
-  },
-  {
-   "id": "u:99d37ccfd6ddcaa6",
-   "type": "lean",
-   "source": "Lean 4 releases",
-   "source_id": "lean4-releases",
-   "title": "Lean 4 v4.37.0-rc2 (pre-release)",
-   "url": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2",
-   "authors": [
-    "github-actions[bot]"
-   ],
-   "published": "2026-12-02T16:48:34Z",
-   "fetched": "2026-12-02T18:33:43Z",
-   "source_text": "This is release candidate 2 for the v4.37.0 release of Lean. View the [release notes](https://lean-lang.org/doc/reference/latest/releases/v4.37.0/) for more information.",
-   "summary": "Release candidate 2 of Lean 4 v4.37.0, with a link to the release notes.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20800.795131
   }
  ]
 }
