@@ -278,6 +278,30 @@
    ""
   ],
   [
+   "arxiv:2612.36505",
+   "paper",
+   "arXiv cs.SE",
+   "SREORG: Refinement-Aware Program Specification Reorganization",
+   "https://arxiv.org/abs/2612.36505",
+   "2026-12-22T08:05:40Z",
+   "SREORG reorganizes Hoare-style formal specifications for LLM-generated code, grounded in lattice theory, to improve specification validation for verification.",
+   "Yuxi Ling, Yufan Cai, Yuwei Liu, Xinyi Wan, Lin Huang",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.36429",
+   "paper",
+   "arXiv cs.AI",
+   "Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems",
+   "https://arxiv.org/abs/2612.36429",
+   "2026-12-22T07:10:38Z",
+   "Introduces MedRust, a formally verified Rust framework checking decision robustness of neuro-symbolic clinical rules applied to language-model-extracted…",
+   "Zenan Huang, Chao Li, Zhihao Tang, Jiaqi Wu, Jun Zhao",
+   "arxiv-api",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/653758384",
    "lean",
    "Lean Zulip announcements",
@@ -312,6 +336,18 @@
    "@h4ckernews@mastodon.social",
    "mathstodon-formalverification",
    "u:87c77a945482cb28"
+  ],
+  [
+   "arxiv:2612.35042",
+   "paper",
+   "arXiv cs.LO",
+   "From Reduction-Free to Algorithmic Normalisation in Dependent Type Theory",
+   "https://arxiv.org/abs/2612.35042",
+   "2026-12-21T15:38:48Z",
+   "Shows algorithmic normalisation for dependent type theory can be proven from reduction-free normalisation plus injectivity and disjointness of type formers.",
+   "Thiago Felicissimo, Meven Lennon-Bertrand, Yann Leray",
+   "arxiv-api",
+   ""
   ],
   [
    "zulip:leanprover.zulipchat.com/653501868",

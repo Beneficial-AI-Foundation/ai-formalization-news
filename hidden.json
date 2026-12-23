@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T06:28:53Z",
+ "updated": "2026-12-23T07:21:50Z",
  "items": [
   {
    "id": "arxiv:2612.35751",
@@ -24,7 +24,94 @@
    "score": 1,
    "relevant": false,
    "hidden": true,
-   "rank": 20810.208333
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-21T19:55:18Z",
+   "rank": 20808.830069
+  },
+  {
+   "id": "arxiv:2612.37603",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+   "url": "https://arxiv.org/abs/2612.37603",
+   "authors": [
+    "Takuo Hamaguchi"
+   ],
+   "published": "2026-12-22T17:59:58Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features across depth from blind randomness, why overparameterized networks generalize, and why the same architecture memorizes random labels effortlessly yet generalizes on structured tasks. Continuum limits---infinite width, infinitesimal steps, and uniform hypothesis suprema---fragment these questions by projecting away the finite-scale terms that drive learning. This monograph…",
+   "summary": "A monograph analysing neural network learning geometry through jet calculus and ratchet flow; no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20809.749977
+  },
+  {
+   "id": "arxiv:2612.36065",
+   "type": "paper",
+   "source": "arXiv q-fin.TR",
+   "source_id": "arxiv-api",
+   "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
+   "url": "https://arxiv.org/abs/2612.36065",
+   "authors": [
+    "Nick Firoozye",
+    "Philip Treleaven"
+   ],
+   "published": "2026-12-22T00:54:34Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Passive limit-order execution depends on the volume resting ahead in the price-level queue, which is exact in order-by-order (Level-3, L3) feeds but unobservable in aggregated depth-by-price (Level-2, L2) feeds. Existing L2 backtesters and execution engines either assume fixed heuristics based on queue fraction or ignore cancellations altogether. We cast L2 queue-position tracking as an online estimation problem supervised by L3 ground-truth labels via sequential imitation learning (DAgger), subject to an $O(1)$ per-event, sub-microsecond latency budget. Using the formally verified…",
+   "summary": "Online estimation of queue position from Level-2 order book data using Level-3 supervision; formal verification is mentioned only in passing.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20809.037894
+  },
+  {
+   "id": "arxiv:2612.35337",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+   "url": "https://arxiv.org/abs/2612.35337",
+   "authors": [
+    "Nhan Pham",
+    "Harikrishna Sivvala",
+    "Manisha Verma",
+    "Biswa Sengupta"
+   ],
+   "published": "2026-12-21T17:50:24Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic graphs (DAGs), our guarantee requires non-harm for every parent-correctness configuration…",
+   "summary": "Studies when verifier-gated loops help or harm accuracy in agentic LLM workflows; verification here means checking outputs, not formal proof.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20808.743333
+  },
+  {
+   "id": "arxiv:2612.35246",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+   "url": "https://arxiv.org/abs/2612.35246",
+   "authors": [
+    "Yonghao Wang",
+    "Zebang Zhou",
+    "Yutao Wang",
+    "Chengxi Li"
+   ],
+   "published": "2026-12-21T17:15:12Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexity of gate-level netlists, the need for precise circuit manipulation, and the dependencies among multi-step instructions. In this work, we present a tool-augmented LLM agent for netlist question answering (QA), analysis, and transformation. The proposed framework integrates intent-aware tool…",
+   "summary": "An LLM agent for gate-level netlist question answering, analysis and transformation in electronic design automation; no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20808.718889
   },
   {
    "id": "arxiv:2612.33902",

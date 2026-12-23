@@ -21,7 +21,11 @@
    "summary": "Presents AdaptCert, a Lean 4 formalization of adaptive clinical trial theory proving type I error control results using standard axioms.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-22T01:10:21Z"
   },
   {
    "id": "arxiv:2612.35870",
@@ -39,7 +43,11 @@
    "summary": "Formalizes the complete Babylonian Talmud in Lean 4 using a two-layer kernel-checked architecture for whole-corpus legal reasoning.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-21T21:20:38Z"
   },
   {
    "id": "arxiv:2612.35751",
@@ -62,7 +70,11 @@
    "summary": "Investigates graph-informed MLPs as a trade-off between predictive utility and ease of formal verification compared with GNNs.",
    "score": 1,
    "relevant": false,
-   "hidden": true
+   "hidden": true,
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-21T19:55:18Z"
   },
   {
    "id": "arxiv:2612.35739",
@@ -82,7 +94,11 @@
    "summary": "Presents a machine-checked verification of the pKVM hypervisor in Android, proving security and correctness properties against a malicious host.",
    "score": 5,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-21T19:46:55Z"
   },
   {
    "id": "u:bb9f69ed0fd298b9",
@@ -101,8 +117,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 117,
-    "hn_comments": 50
+    "hn_points": 127,
+    "hn_comments": 53
    },
    "same_as": null
   },
@@ -177,6 +193,24 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.37603",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Jet Geometry and Ratchet Flow: A Scale-Native Analysis of Neural Networks",
+   "url": "https://arxiv.org/abs/2612.37603",
+   "authors": [
+    "Takuo Hamaguchi"
+   ],
+   "published": "2026-12-22T17:59:58Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "What geometry do neural networks natively inhabit? Smooth-manifold calculus breaks down across activation kinks and unit symmetries, splitting learning into three apparent paradoxes: how discrete updates extract features across depth from blind randomness, why overparameterized networks generalize, and why the same architecture memorizes random labels effortlessly yet generalizes on structured tasks. Continuum limits---infinite width, infinitesimal steps, and uniform hypothesis suprema---fragment these questions by projecting away the finite-scale terms that drive learning. This monograph…",
+   "summary": "A monograph analysing neural network learning geometry through jet calculus and ratchet flow; no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "zulip:leanprover.zulipchat.com/653972844",
@@ -434,6 +468,53 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.36505",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "SREORG: Refinement-Aware Program Specification Reorganization",
+   "url": "https://arxiv.org/abs/2612.36505",
+   "authors": [
+    "Yuxi Ling",
+    "Yufan Cai",
+    "Yuwei Liu",
+    "Xinyi Wan",
+    "Lin Huang",
+    "Minghua Wang",
+    "Naipeng Dong",
+    "Jin Song Dong"
+   ],
+   "published": "2026-12-22T08:05:40Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Formal verification serves as a correctness oracle in many LLM-assisted code generation pipelines. However, its guarantees are only as reliable as the formal specifications they check against. While LLMs can generate specifications at large scale, the resulting specifications are often redundant, inconsistent, incomplete, and structurally disorganized, shifting the bottleneck from specification generation to specification validation and organization. In this paper, we present SREORG, a refinement-aware framework for reorganizing Hoare-style specifications, grounded in lattice theory. SREORG…",
+   "summary": "SREORG reorganizes Hoare-style formal specifications for LLM-generated code, grounded in lattice theory, to improve specification validation for verification.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.36429",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems",
+   "url": "https://arxiv.org/abs/2612.36429",
+   "authors": [
+    "Zenan Huang",
+    "Chao Li",
+    "Zhihao Tang",
+    "Jiaqi Wu",
+    "Jun Zhao"
+   ],
+   "published": "2026-12-22T07:10:38Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Clinical decision systems must sometimes withhold a conclusion when evidence is incomplete or contradictory. They must also preserve a justified conclusion when the evidence strengthens. We study decision robustness under imperfect evidence in neuro-symbolic systems that apply clinical rules to observations extracted by language models. We introduce MedRust, a formally verified Rust framework that checks both individual evidence states and how decisions respond to specified changes in evidence. An audit across eight cancer types reveals 22 distinct defects in evidence handling and rule…",
+   "summary": "Introduces MedRust, a formally verified Rust framework checking decision robustness of neuro-symbolic clinical rules applied to language-model-extracted…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/653758384",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -452,6 +533,25 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.36065",
+   "type": "paper",
+   "source": "arXiv q-fin.TR",
+   "source_id": "arxiv-api",
+   "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
+   "url": "https://arxiv.org/abs/2612.36065",
+   "authors": [
+    "Nick Firoozye",
+    "Philip Treleaven"
+   ],
+   "published": "2026-12-22T00:54:34Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Passive limit-order execution depends on the volume resting ahead in the price-level queue, which is exact in order-by-order (Level-3, L3) feeds but unobservable in aggregated depth-by-price (Level-2, L2) feeds. Existing L2 backtesters and execution engines either assume fixed heuristics based on queue fraction or ignore cancellations altogether. We cast L2 queue-position tracking as an online estimation problem supervised by L3 ground-truth labels via sequential imitation learning (DAgger), subject to an $O(1)$ per-event, sub-microsecond latency budget. Using the formally verified…",
+   "summary": "Online estimation of queue position from Level-2 order book data using Level-3 supervision; formal verification is mentioned only in passing.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:dcbddbe16484c198",
    "type": "paper",
    "source": "Archive of Formal Proofs",
@@ -466,6 +566,48 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.35337",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+   "url": "https://arxiv.org/abs/2612.35337",
+   "authors": [
+    "Nhan Pham",
+    "Harikrishna Sivvala",
+    "Manisha Verma",
+    "Biswa Sengupta"
+   ],
+   "published": "2026-12-21T17:50:24Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic graphs (DAGs), our guarantee requires non-harm for every parent-correctness configuration…",
+   "summary": "Studies when verifier-gated loops help or harm accuracy in agentic LLM workflows; verification here means checking outputs, not formal proof.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.35246",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+   "url": "https://arxiv.org/abs/2612.35246",
+   "authors": [
+    "Yonghao Wang",
+    "Zebang Zhou",
+    "Yutao Wang",
+    "Chengxi Li"
+   ],
+   "published": "2026-12-21T17:15:12Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural complexity of gate-level netlists, the need for precise circuit manipulation, and the dependencies among multi-step instructions. In this work, we present a tool-augmented LLM agent for netlist question answering (QA), analysis, and transformation. The proposed framework integrates intent-aware tool…",
+   "summary": "An LLM agent for gate-level netlist question answering, analysis and transformation in electronic design automation; no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:c24b53d05a0b1775",
@@ -484,6 +626,26 @@
    "score": 3,
    "relevant": true,
    "same_as": "u:87c77a945482cb28"
+  },
+  {
+   "id": "arxiv:2612.35042",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "From Reduction-Free to Algorithmic Normalisation in Dependent Type Theory",
+   "url": "https://arxiv.org/abs/2612.35042",
+   "authors": [
+    "Thiago Felicissimo",
+    "Meven Lennon-Bertrand",
+    "Yann Leray"
+   ],
+   "published": "2026-12-21T15:38:48Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Type theory implementations decide conversion by means of normalisation algorithms that compute normal forms incrementally, alternating between eta-expansions and weak-head reductions. On the other hand, recent works have proposed conceptual proofs of reduction-free normalisation, an abstract property that does not directly justify these algorithms. In this work we show that algorithmic normalisation can be proven from reduction-free normalisation, plus injectivity and disjointness of type formers. Our analysis isolates the property of completeness of weak-head reduction as the main required…",
+   "summary": "Shows algorithmic normalisation for dependent type theory can be proven from reduction-free normalisation plus injectivity and disjointness of type formers.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "zulip:leanprover.zulipchat.com/653501868",

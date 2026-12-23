@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-23T06:28:53Z</updated>
+ <updated>2026-12-23T07:21:50Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -305,6 +305,54 @@ Related items:
   <summary type="text">PhD thesis by Vladimir Gladshtein on foundations and automation for verifying monadic programs, shared with Lean tags. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.36505</id>
+  <title>SREORG: Refinement-Aware Program Specification Reorganization</title>
+  <link href="https://arxiv.org/abs/2612.36505" rel="alternate" />
+  <published>2026-12-22T08:05:40Z</published>
+  <updated>2026-12-22T08:05:40Z</updated>
+  <author>
+   <name>Yuxi Ling</name>
+  </author>
+  <author>
+   <name>Yufan Cai</name>
+  </author>
+  <author>
+   <name>Yuwei Liu</name>
+  </author>
+  <author>
+   <name>Xinyi Wan</name>
+  </author>
+  <author>
+   <name>Lin Huang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">SREORG reorganizes Hoare-style formal specifications for LLM-generated code, grounded in lattice theory, to improve specification validation for verification. (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.36429</id>
+  <title>Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems</title>
+  <link href="https://arxiv.org/abs/2612.36429" rel="alternate" />
+  <published>2026-12-22T07:10:38Z</published>
+  <updated>2026-12-22T07:10:38Z</updated>
+  <author>
+   <name>Zenan Huang</name>
+  </author>
+  <author>
+   <name>Chao Li</name>
+  </author>
+  <author>
+   <name>Zhihao Tang</name>
+  </author>
+  <author>
+   <name>Jiaqi Wu</name>
+  </author>
+  <author>
+   <name>Jun Zhao</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Introduces MedRust, a formally verified Rust framework checking decision robustness of neuro-symbolic clinical rules applied to language-model-extracted… (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384</id>
   <title>lean-hardware-float</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384" rel="alternate" />
@@ -331,6 +379,24 @@ Related items:
 
 Related items:
 - A shallow dive into formal verification – Vitalik Buterin https://vitalik.eth.link/general/2026/05/18/fv.html Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117825390063594068</content>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.35042</id>
+  <title>From Reduction-Free to Algorithmic Normalisation in Dependent Type Theory</title>
+  <link href="https://arxiv.org/abs/2612.35042" rel="alternate" />
+  <published>2026-12-21T15:38:48Z</published>
+  <updated>2026-12-21T15:38:48Z</updated>
+  <author>
+   <name>Thiago Felicissimo</name>
+  </author>
+  <author>
+   <name>Meven Lennon-Bertrand</name>
+  </author>
+  <author>
+   <name>Yann Leray</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Shows algorithmic normalisation for dependent type theory can be proven from reduction-free normalisation plus injectivity and disjointness of type formers. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4.20lens/near/653501868</id>
@@ -643,46 +709,5 @@ Related items:
 - A vibe-coded Rust-like &amp; Lean-like systems programming language that supports #FormalVerification 🧐: “Rattle”, Anthropic… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117811380604256568
 - A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code… (#formalverification on Mathstodon): https://fosstodon.org/@atraplet/117809369220430751
 - Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve</content>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.32246</id>
-  <title>Completeness of Kozen's Axiomatisation of the Hybrid $μ$-Calculus</title>
-  <link href="https://arxiv.org/abs/2612.32246" rel="alternate" />
-  <published>2026-12-19T15:01:33Z</published>
-  <updated>2026-12-19T15:01:33Z</updated>
-  <author>
-   <name>Kuniaki Tamura</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proves completeness of Kozen's axiomatisation for the hybrid mu-calculus by reduction to the Kozen-Walukiewicz theorem. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://modulovalue.com/blog/bugs-in-a-verified-parser</id>
-  <title>Three bugs in Anthropic's verified Rattle parser</title>
-  <link href="https://modulovalue.com/blog/bugs-in-a-verified-parser" rel="alternate" />
-  <published>2026-12-18T23:17:24Z</published>
-  <updated>2026-12-19T06:25:35Z</updated>
-  <author>
-   <name>modulovalue</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Blog post reporting three bugs in Anthropic's verified Rattle parser, a formally verified component, discussed on Hacker News. (Hacker News (200+ points), and 2 related items)</summary>
-  <content type="text">Blog post reporting three bugs in Anthropic's verified Rattle parser, a formally verified component, discussed on Hacker News. (Hacker News (200+ points))
-
-Related items:
-- However, #FormalVerification can’t help you if your specification itself is buggy 😬: “Three Bugs In Anthropic’s Verified Rattle Parser”… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117811400888496929
-- Three bugs in Anthropic's verified Rattle parser https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117809944565993643</content>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SAT.20.E2.88.88.20DTIME.28n.29.20on.20Prove2Me/near/651990352</id>
-  <title>SAT ∈ DTIME(n) on Prove2Me</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SAT.20.E2.88.88.20DTIME.28n.29.20on.20Prove2Me/near/651990352" rel="alternate" />
-  <published>2026-12-19T03:42:23Z</published>
-  <updated>2026-12-19T03:42:23Z</updated>
-  <author>
-   <name>KaoruAK</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean 4 collaborative project on the Prove2Me platform formalizes computational models to explore whether SAT is in DTIME(n), inviting contributors. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

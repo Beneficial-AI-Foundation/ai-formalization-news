@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T06:28:53Z",
+ "updated": "2026-12-23T07:21:50Z",
  "items": [
   {
    "id": "arxiv:2612.36078",
@@ -22,7 +22,11 @@
    "score": 4,
    "relevant": true,
    "same_as": null,
-   "rank": 20824.208333
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-22T01:10:21Z",
+   "rank": 20823.048854
   },
   {
    "id": "arxiv:2612.35870",
@@ -41,7 +45,11 @@
    "score": 4,
    "relevant": true,
    "same_as": null,
-   "rank": 20824.208333
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-21T21:20:38Z",
+   "rank": 20822.889329
   },
   {
    "id": "arxiv:2612.35739",
@@ -62,7 +70,11 @@
    "score": 5,
    "relevant": true,
    "same_as": null,
-   "rank": 20826.46183
+   "also_from": [
+    "arxiv-api"
+   ],
+   "earliest_published": "2026-12-21T19:46:55Z",
+   "rank": 20825.077744
   },
   {
    "id": "u:bb9f69ed0fd298b9",
@@ -81,11 +93,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 117,
-    "hn_comments": 50
+    "hn_points": 127,
+    "hn_comments": 53
    },
    "same_as": null,
-   "rank": 20821.984562
+   "rank": 20822.060953
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
@@ -437,6 +449,55 @@
    "rank": 20823.382396
   },
   {
+   "id": "arxiv:2612.36505",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "SREORG: Refinement-Aware Program Specification Reorganization",
+   "url": "https://arxiv.org/abs/2612.36505",
+   "authors": [
+    "Yuxi Ling",
+    "Yufan Cai",
+    "Yuwei Liu",
+    "Xinyi Wan",
+    "Lin Huang",
+    "Minghua Wang",
+    "Naipeng Dong",
+    "Jin Song Dong"
+   ],
+   "published": "2026-12-22T08:05:40Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Formal verification serves as a correctness oracle in many LLM-assisted code generation pipelines. However, its guarantees are only as reliable as the formal specifications they check against. While LLMs can generate specifications at large scale, the resulting specifications are often redundant, inconsistent, incomplete, and structurally disorganized, shifting the bottleneck from specification generation to specification validation and organization. In this paper, we present SREORG, a refinement-aware framework for reorganizing Hoare-style specifications, grounded in lattice theory. SREORG…",
+   "summary": "SREORG reorganizes Hoare-style formal specifications for LLM-generated code, grounded in lattice theory, to improve specification validation for verification.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.432006
+  },
+  {
+   "id": "arxiv:2612.36429",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems",
+   "url": "https://arxiv.org/abs/2612.36429",
+   "authors": [
+    "Zenan Huang",
+    "Chao Li",
+    "Zhihao Tang",
+    "Jiaqi Wu",
+    "Jun Zhao"
+   ],
+   "published": "2026-12-22T07:10:38Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Clinical decision systems must sometimes withhold a conclusion when evidence is incomplete or contradictory. They must also preserve a justified conclusion when the evidence strengthens. We study decision robustness under imperfect evidence in neuro-symbolic systems that apply clinical rules to observations extracted by language models. We introduce MedRust, a formally verified Rust framework that checks both individual evidence states and how decisions respond to specified changes in evidence. An audit across eight cancer types reveals 22 distinct defects in evidence handling and rule…",
+   "summary": "Introduces MedRust, a formally verified Rust framework checking decision robustness of neuro-symbolic clinical rules applied to language-model-extracted…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20820.393788
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/653758384",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -492,6 +553,27 @@
    "same_as": "u:87c77a945482cb28",
    "group": "u:87c77a945482cb28",
    "rank": 20817.168534
+  },
+  {
+   "id": "arxiv:2612.35042",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "From Reduction-Free to Algorithmic Normalisation in Dependent Type Theory",
+   "url": "https://arxiv.org/abs/2612.35042",
+   "authors": [
+    "Thiago Felicissimo",
+    "Meven Lennon-Bertrand",
+    "Yann Leray"
+   ],
+   "published": "2026-12-21T15:38:48Z",
+   "fetched": "2026-12-23T07:21:50Z",
+   "source_text": "Type theory implementations decide conversion by means of normalisation algorithms that compute normal forms incrementally, alternating between eta-expansions and weak-head reductions. On the other hand, recent works have proposed conceptual proofs of reduction-free normalisation, an abstract property that does not directly justify these algorithms. In this work we show that algorithmic normalisation can be proven from reduction-free normalisation, plus injectivity and disjointness of type formers. Our analysis isolates the property of completeness of weak-head reduction as the main required…",
+   "summary": "Shows algorithmic normalisation for dependent type theory can be proven from reduction-free normalisation plus injectivity and disjointness of type formers.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20822.651944
   },
   {
    "id": "zulip:leanprover.zulipchat.com/653501868",
@@ -7832,44 +7914,6 @@
    "rank": 20801.666937
   },
   {
-   "id": "arxiv:2612.05824",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "The Settle proof assistant: we can formalise every lecture",
-   "url": "https://arxiv.org/abs/2612.05824",
-   "authors": [
-    "Alexei Vernitski"
-   ],
-   "published": "2026-12-03T14:39:35Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We present case studies including sample lectures on vector spaces and a term's worth of lectures proving both versions of Menger's theorem from…",
-   "summary": "Settle, a Python-input proof assistant that generates LaTeX output in parallel with checking, tested on lecture case studies.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20804.610822
-  },
-  {
-   "id": "arxiv:2612.05755",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics",
-   "url": "https://arxiv.org/abs/2612.05755",
-   "authors": [
-    "Eric McCarthy"
-   ],
-   "published": "2026-12-03T14:06:27Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "Aeneas translates safe Rust programs into pure functional code by symbolically resolving borrows, with existing backends for F*, Rocq, HOL4, and Lean. We present an ACL2 backend for Aeneas, together with supporting changes to Aeneas and to its Rust front end Charon, and use it to verify a real-world cryptographic implementation: the RustCrypto project's 32-bit fixsliced AES-128, extracted essentially verbatim from the upstream crate. We prove that the extracted encryption and decryption functions, key schedule included, equal the existing ACL2 AES-128 specification for all keys and blocks…",
-   "summary": "Adds an ACL2 backend to Aeneas and verifies RustCrypto's fixsliced AES-128 implementation against an ACL2 AES specification.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20804.587813
-  },
-  {
    "id": "arxiv:2612.05754",
    "type": "paper",
    "source": "arXiv cs.LO",
@@ -7889,25 +7933,6 @@
    "same_as": "u:591848d5993c53b7",
    "group": "arxiv:2612.05754",
    "rank": 20804.587581
-  },
-  {
-   "id": "arxiv:2612.05753",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Mechanized Verification of q-Pulse Rectifier Voltage Equations in ACL2(r): Certified Results and a Refined Roadmap",
-   "url": "https://arxiv.org/abs/2612.05753",
-   "authors": [
-    "Pablo Oscar Cayuela"
-   ],
-   "published": "2026-12-03T14:05:46Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "Closed-form expressions for the average and RMS output voltage of q-pulse rectifiers are usually quoted topology by topology. We mechanize in ACL2(r) the unified model of a companion paper, built on the sampling function Sa(x)=sin(x)/x: thirteen certified theorems give exact values of Sa, confirm a frequently misquoted three-phase bridge coefficient, expose an inconsistency in a published table row, and prove three semi-converter cross-checks. Most are instances of facts in the trigonometric library, and the circuits are ideal; we also locate the differentiability fact that the…",
-   "summary": "Mechanizes q-pulse rectifier voltage equations in ACL2(r), certifying thirteen theorems and noting an inconsistency in a published table.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20797.587338
   },
   {
    "id": "arxiv:2612.05743",
