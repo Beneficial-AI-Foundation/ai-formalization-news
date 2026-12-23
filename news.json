@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updated": "2026-12-23T14:22:07Z",
+ "updated": "2026-12-23T16:21:50Z",
  "items": [
+  {
+   "id": "u:9a65693d69144c46",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Formal theorem proving with Lean world models. ~ Lazar Milikic et al. https://arxiv.org/abs/2612.34760 #LeanProver #LeanLang #AI #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117836530764364056",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-23T16:19:26Z",
+   "fetched": "2026-12-23T16:21:50Z",
+   "source_text": "Formal theorem proving with Lean world models. ~ Lazar Milikic et al. https://arxiv.org/abs/2612.34760 #LeanProver #LeanLang #AI #Math",
+   "summary": "Preprint by Lazar Milikic et al. on formal theorem proving with Lean world models.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20824.680162
+  },
+  {
+   "id": "u:53c16a5f7bea63d7",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: \"UNPRL: Nuprl…",
+   "url": "https://bayes.club/@zerology/117836400726778816",
+   "authors": [
+    "@zerology@bayes.club"
+   ],
+   "published": "2026-12-23T15:46:22Z",
+   "fetched": "2026-12-23T16:21:50Z",
+   "source_text": "As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: \"UNPRL: Nuprl Proof Re-evaluation Logic\", Proceedings of SIGBOVIK 2016, p 29. Quote from p 33. https://archive.org/details/SIGBOVIK2016 #FormalVerification #verification",
+   "summary": "Post pointing to Ryan Kavanagh's SIGBOVIK 2016 paper on UNPRL, Nuprl Proof Re-evaluation Logic, as an example for formal verification discussion.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.657199
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/654331897",
    "type": "lean",
@@ -131,11 +169,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 160,
-    "hn_comments": 86
+    "hn_points": 161,
+    "hn_comments": 87
    },
    "same_as": null,
-   "rank": 20822.309021
+   "rank": 20822.316444
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
@@ -196,7 +234,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 212,
+    "hn_points": 214,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z",
@@ -7880,45 +7918,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20804.739444
-  },
-  {
-   "id": "arxiv:2612.06123",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Uniform Subexponential $\\mathsf{TC}^0$-Frege Refutations of CNFs",
-   "url": "https://arxiv.org/abs/2612.06123",
-   "authors": [
-    "Yuya Uezato",
-    "Sho Sonoda"
-   ],
-   "published": "2026-12-03T17:30:51Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "We give a deterministic algorithm that writes a bounded-depth threshold Frege ($\\mathsf{TC}^0$-Frege) refutation of every unsatisfiable CNF in subexponential time. Up to polynomial factors in the input length, both the running time and the proof size are $2^{o(n)}$ for fixed-width CNFs on $n$ variables and $2^{O(m/\\log\\log m)}$ for arbitrary CNFs with $m$ literal occurrences. The refutations use only the input variables. We use a determinant to express the satisfaction test as a signed sum. We sum the squared values of the current expression over one block of bits at a time and prove each…",
-   "summary": "Deterministic algorithm writing subexponential-size TC0-Frege refutations of unsatisfiable CNFs, a proof complexity result.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.824494
-  },
-  {
-   "id": "u:23fa3d3aa45a78ac",
-   "type": "news",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "Musings on use of formalization",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Musings.20on.20use.20of.20formalization/near/645865122",
-   "authors": [
-    "David Ang"
-   ],
-   "published": "2026-12-03T17:19:58Z",
-   "fetched": "2026-12-03T18:30:43Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 21 messages from 7 people. I'm happy Tau Ceti turned out the way it is, and I understand the need for it e.g. I use it myself for maths research projects. I'm annoyed at the frequent mentions (around 28:30) that \"humans write the roadmaps\" when *it's simply not true*. My understanding of the common process is that \"humans tell AI to generate the roadmaps\", and then read/curate/justify them if needed. It may be the best/fastest way of writing the roadmaps nowadays, but it's *not the same as humans writing the roadmaps*. It should be an important…",
-   "summary": "Lean Zulip discussion of a talk's claim that humans write AI-generated roadmaps for the Tau Ceti project, and whether that wording is accurate.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20797.722199
   },
   {
    "id": "arxiv:2612.05754",

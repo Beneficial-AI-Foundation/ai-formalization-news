@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-23T14:22:07Z</updated>
+ <updated>2026-12-23T16:21:50Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117836530764364056</id>
+  <title>Formal theorem proving with Lean world models. ~ Lazar Milikic et al. https://arxiv.org/abs/2612.34760 #LeanProver #LeanLang #AI #Math</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117836530764364056" rel="alternate" />
+  <published>2026-12-23T16:19:26Z</published>
+  <updated>2026-12-23T16:19:26Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Preprint by Lazar Milikic et al. on formal theorem proving with Lean world models. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://bayes.club/@zerology/117836400726778816</id>
+  <title>As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: "UNPRL: Nuprl…</title>
+  <link href="https://bayes.club/@zerology/117836400726778816" rel="alternate" />
+  <published>2026-12-23T15:46:22Z</published>
+  <updated>2026-12-23T15:46:22Z</updated>
+  <author>
+   <name>@zerology@bayes.club</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Post pointing to Ryan Kavanagh's SIGBOVIK 2016 paper on UNPRL, Nuprl Proof Re-evaluation Logic, as an example for formal verification discussion. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897</id>
   <title>Lean proving platform: software development with Talmenta</title>
@@ -674,32 +698,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Adds December 19 mathematics manuscripts and their Lean formalizations to the OpenAI math GitHub repository. (OpenAI math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.32601</id>
-  <title>Theorem Reuse and the Language of a Formalization</title>
-  <link href="https://arxiv.org/abs/2612.32601" rel="alternate" />
-  <published>2026-12-19T21:42:46Z</published>
-  <updated>2026-12-19T21:42:46Z</updated>
-  <author>
-   <name>Michael Alexander</name>
-  </author>
-  <author>
-   <name>Philipp Petersen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Uses LeanMine to study whether theorem statements in a Lean project predict later inclusion in Mathlib. (arXiv cs.LG)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.32446</id>
-  <title>A machine-checked weighted Möbius bound for the short-divisor Goldbach reduction</title>
-  <link href="https://arxiv.org/abs/2612.32446" rel="alternate" />
-  <published>2026-12-19T17:46:38Z</published>
-  <updated>2026-12-19T17:46:38Z</updated>
-  <author>
-   <name>Shuyue Wei</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Formalizes in Lean 4 a lower bound on a weighted Mobius sum for a short-divisor approach to Goldbach's conjecture. (arXiv cs.LO)</summary>
  </entry>
 </feed>

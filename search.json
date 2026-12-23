@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:9a65693d69144c46",
+   "social",
+   "#leanprover on Mathstodon",
+   "Formal theorem proving with Lean world models. ~ Lazar Milikic et al. https://arxiv.org/abs/2612.34760 #LeanProver #LeanLang #AI #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117836530764364056",
+   "2026-12-23T16:19:26Z",
+   "Preprint by Lazar Milikic et al. on formal theorem proving with Lean world models.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:53c16a5f7bea63d7",
+   "social",
+   "#formalverification on Mathstodon",
+   "As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: \"UNPRL: Nuprl…",
+   "https://bayes.club/@zerology/117836400726778816",
+   "2026-12-23T15:46:22Z",
+   "Post pointing to Ryan Kavanagh's SIGBOVIK 2016 paper on UNPRL, Nuprl Proof Re-evaluation Logic, as an example for formal verification discussion.",
+   "@zerology@bayes.club",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/654331897",
    "lean",
    "Lean Zulip announcements",

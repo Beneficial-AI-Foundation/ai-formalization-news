@@ -3,6 +3,42 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:9a65693d69144c46",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Formal theorem proving with Lean world models. ~ Lazar Milikic et al. https://arxiv.org/abs/2612.34760 #LeanProver #LeanLang #AI #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117836530764364056",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-23T16:19:26Z",
+   "fetched": "2026-12-23T16:21:50Z",
+   "source_text": "Formal theorem proving with Lean world models. ~ Lazar Milikic et al. https://arxiv.org/abs/2612.34760 #LeanProver #LeanLang #AI #Math",
+   "summary": "Preprint by Lazar Milikic et al. on formal theorem proving with Lean world models.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:53c16a5f7bea63d7",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: \"UNPRL: Nuprl…",
+   "url": "https://bayes.club/@zerology/117836400726778816",
+   "authors": [
+    "@zerology@bayes.club"
+   ],
+   "published": "2026-12-23T15:46:22Z",
+   "fetched": "2026-12-23T16:21:50Z",
+   "source_text": "As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: \"UNPRL: Nuprl Proof Re-evaluation Logic\", Proceedings of SIGBOVIK 2016, p 29. Quote from p 33. https://archive.org/details/SIGBOVIK2016 #FormalVerification #verification",
+   "summary": "Post pointing to Ryan Kavanagh's SIGBOVIK 2016 paper on UNPRL, Nuprl Proof Re-evaluation Logic, as an example for formal verification discussion.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/654331897",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -153,8 +189,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 160,
-    "hn_comments": 86
+    "hn_points": 161,
+    "hn_comments": 87
    },
    "same_as": null
   },
@@ -215,7 +251,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 212,
+    "hn_points": 214,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z"
