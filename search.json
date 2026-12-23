@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/654271679",
+   "lean",
+   "Lean Zulip announcements",
+   "Mathlib roadmap experiment",
+   "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Mathlib.20roadmap.20experiment/near/654271679",
+   "2026-12-23T10:19:19Z",
+   "Mathlib maintainers announce an experiment using roadmaps to plan and review semi-large contributions, typically spanning 10-100 pull requests.",
+   "Michael Rothgang",
+   "lean-zulip",
+   ""
+  ],
+  [
    "arxiv:2612.36078",
    "paper",
    "arXiv stat.ME",

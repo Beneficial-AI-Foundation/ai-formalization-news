@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-23T07:21:50Z</updated>
+ <updated>2026-12-23T10:21:47Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Mathlib.20roadmap.20experiment/near/654271679</id>
+  <title>Mathlib roadmap experiment</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Mathlib.20roadmap.20experiment/near/654271679" rel="alternate" />
+  <published>2026-12-23T10:19:19Z</published>
+  <updated>2026-12-23T10:19:19Z</updated>
+  <author>
+   <name>Michael Rothgang</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Mathlib maintainers announce an experiment using roadmaps to plan and review semi-large contributions, typically spanning 10-100 pull requests. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.36078</id>
   <title>Machine-Checked Type I Error Control: Bounding Decision Uncertainty in Adaptive Clinical Trial Designs</title>
@@ -689,25 +701,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Lean Zulip update on a lonely runner conjecture project, extending verified cases to up to 18 runners and correcting credit for prior Lean formalization work. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668</id>
-  <title>Anthropic's Rattle</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Anthropic.27s.20Rattle/near/651748668" rel="alternate" />
-  <published>2026-12-18T16:35:03Z</published>
-  <updated>2026-12-19T16:20:26Z</updated>
-  <author>
-   <name>Bryan Gin-ge Chen</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes. (Lean Zulip discussions, and 5 related items)</summary>
-  <content type="text">Lean Zulip discussion of Anthropic's Rattle, a dependently-typed language for end-to-end verification of programs down to executable bytes. (Lean Zulip discussions)
-
-Related items:
-- Anthropic’s Rattle language proves AI-written code correct to the last byte https://www.martincid.com/technology-sv/anthropic-rattle… (#formalverification on Mathstodon): https://mastodon.social/@martincidmag/117813628460362857
-- Interesting drop by Anthropic of Rattle, a Rust-like, dependently-typed language supporting end-to-end verification of high performance… (#agda on Mathstodon): https://mastodon.acm.org/@avandeursen/117812398786923787
-- A vibe-coded Rust-like &amp; Lean-like systems programming language that supports #FormalVerification 🧐: “Rattle”, Anthropic… (#formalverification on Mathstodon): https://mastodon.social/@rmathew/117811380604256568
-- A new Rust-like language from Anthropic designed to mathematically verify correctness down to machine code… (#formalverification on Mathstodon): https://fosstodon.org/@atraplet/117809369220430751
-- Anthropic's Rattle Language github.com · 247 points · 181 comments · HN thread TL;DR Anthropic published Rattle, a research-preview… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01ma5652dwepfv3pxr52s1qjve</content>
  </entry>
 </feed>

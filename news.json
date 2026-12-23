@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-23T07:21:50Z",
+ "updated": "2026-12-23T10:21:47Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/654271679",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Mathlib roadmap experiment",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Mathlib.20roadmap.20experiment/near/654271679",
+   "authors": [
+    "Michael Rothgang"
+   ],
+   "published": "2026-12-23T10:19:19Z",
+   "fetched": "2026-12-23T10:21:47Z",
+   "source_text": "On behalf of the mathlib maintainers, I would like to announce an experiment, about using *roadmaps* for mathlib. A roadmap will be about a semi-large contribution (such as, adding a particular concept, a key theorem with its supporting theory or a major refactoring to enable a new application). A major refactoring can be a roadmap on its own (but of course, should still be motivated). While roadmap sizes will vary, spanning 10-100 pull requests is a good rule of thumb. Accepting a roadmap signals we see this as an important contribution, are willing to review it and may prioritise it over…",
+   "summary": "Mathlib maintainers announce an experiment using roadmaps to plan and review semi-large contributions, typically spanning 10-100 pull requests.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20824.430081
+  },
   {
    "id": "arxiv:2612.36078",
    "type": "paper",
@@ -93,11 +112,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 140,
-    "hn_comments": 62
+    "hn_points": 148,
+    "hn_comments": 68
    },
    "same_as": null,
-   "rank": 20822.159405
+   "rank": 20822.219518
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
@@ -158,8 +177,8 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 200,
-    "hn_comments": 80
+    "hn_points": 203,
+    "hn_comments": 82
    },
    "earliest_published": "2026-12-22T19:56:29Z",
    "rank": 20822.482376
@@ -7902,26 +7921,6 @@
    "rank": 20804.684225
   },
   {
-   "id": "u:7627f3bfc50d421b",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550…",
-   "url": "https://mastodon.social/@h4ckernews/117723015961632829",
-   "authors": [
-    "@h4ckernews@mastodon.social"
-   ],
-   "published": "2026-12-03T15:11:08Z",
-   "fetched": "2026-12-03T15:27:32Z",
-   "source_text": "What formal verification is in reality https://formalverification.fail/ Comments: https://news.ycombinator.com/item?id=50745550 #HackerNews #FormalVerification #FormalMethods #SoftwareEngineering #ProgramVerification #HackerNews",
-   "summary": "A Mastodon post linking to a site titled \"What formal verification is in reality\" and its Hacker News discussion.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:cf2fba6bbc0ef3cb",
-   "group": "u:cf2fba6bbc0ef3cb",
-   "rank": 20801.666937
-  },
-  {
    "id": "arxiv:2612.05754",
    "type": "paper",
    "source": "arXiv cs.LO",
@@ -8021,26 +8020,6 @@
    "same_as": "u:25c42d547cc2326a",
    "group": "arxiv:2612.05731",
    "rank": 20804.584525
-  },
-  {
-   "id": "u:cf2fba6bbc0ef3cb",
-   "type": "news",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "What formal verification is in reality",
-   "url": "https://formalverification.fail/",
-   "authors": [
-    "encyclopedism"
-   ],
-   "published": "2026-12-03T13:43:58Z",
-   "fetched": "2026-12-03T15:27:32Z",
-   "source_text": "Link: https://formalverification.fail/. Discussed on Hacker News: 21 points, 10 comments. https://news.ycombinator.com/item?id=50745550",
-   "summary": "Hacker News thread about the essay \"What formal verification is in reality\" at formalverification.fail, with 21 points and 10 comments.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:7627f3bfc50d421b",
-   "group": "u:cf2fba6bbc0ef3cb",
-   "rank": 20801.666937
   }
  ]
 }
