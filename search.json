@@ -14,6 +14,42 @@
  ],
  "rows": [
   [
+   "arxiv:2612.36078",
+   "paper",
+   "arXiv stat.ME",
+   "Machine-Checked Type I Error Control: Bounding Decision Uncertainty in Adaptive Clinical Trial Designs",
+   "https://arxiv.org/abs/2612.36078",
+   "2026-12-23T05:00:00Z",
+   "Presents AdaptCert, a Lean 4 formalization of adaptive clinical trial theory proving type I error control results using standard axioms.",
+   "Lei Yang, Fei Jiang, Yi Wang, Tianyu Ding",
+   "arxiv-rss",
+   ""
+  ],
+  [
+   "arxiv:2612.35870",
+   "paper",
+   "arXiv cs.AI",
+   "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+   "https://arxiv.org/abs/2612.35870",
+   "2026-12-23T05:00:00Z",
+   "Formalizes the complete Babylonian Talmud in Lean 4 using a two-layer kernel-checked architecture for whole-corpus legal reasoning.",
+   "Bernardo Aceituno",
+   "arxiv-rss",
+   ""
+  ],
+  [
+   "arxiv:2612.35739",
+   "paper",
+   "arXiv cs.CR",
+   "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
+   "https://arxiv.org/abs/2612.35739",
+   "2026-12-23T05:00:00Z",
+   "Presents a machine-checked verification of the pKVM hypervisor in Android, proving security and correctness properties against a malicious host.",
+   "Xuheng Li, Elaine Li, Jason Nieh",
+   "arxiv-rss",
+   ""
+  ],
+  [
    "u:bb9f69ed0fd298b9",
    "news",
    "Hacker News",

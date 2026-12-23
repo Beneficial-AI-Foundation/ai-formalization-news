@@ -3,12 +3,63 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-22T23:20:45Z</updated>
+ <updated>2026-12-23T06:28:53Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.36078</id>
+  <title>Machine-Checked Type I Error Control: Bounding Decision Uncertainty in Adaptive Clinical Trial Designs</title>
+  <link href="https://arxiv.org/abs/2612.36078" rel="alternate" />
+  <published>2026-12-23T05:00:00Z</published>
+  <updated>2026-12-23T05:00:00Z</updated>
+  <author>
+   <name>Lei Yang</name>
+  </author>
+  <author>
+   <name>Fei Jiang</name>
+  </author>
+  <author>
+   <name>Yi Wang</name>
+  </author>
+  <author>
+   <name>Tianyu Ding</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents AdaptCert, a Lean 4 formalization of adaptive clinical trial theory proving type I error control results using standard axioms. (arXiv stat.ME)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.35870</id>
+  <title>Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus</title>
+  <link href="https://arxiv.org/abs/2612.35870" rel="alternate" />
+  <published>2026-12-23T05:00:00Z</published>
+  <updated>2026-12-23T05:00:00Z</updated>
+  <author>
+   <name>Bernardo Aceituno</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Formalizes the complete Babylonian Talmud in Lean 4 using a two-layer kernel-checked architecture for whole-corpus legal reasoning. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.35739</id>
+  <title>Machine-Checked Security and Correctness Verification of the pKVM Hypervisor</title>
+  <link href="https://arxiv.org/abs/2612.35739" rel="alternate" />
+  <published>2026-12-23T05:00:00Z</published>
+  <updated>2026-12-23T05:00:00Z</updated>
+  <author>
+   <name>Xuheng Li</name>
+  </author>
+  <author>
+   <name>Elaine Li</name>
+  </author>
+  <author>
+   <name>Jason Nieh</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents a machine-checked verification of the pKVM hypervisor in Android, proving security and correctness properties against a malicious host. (arXiv cs.CR)</summary>
+ </entry>
  <entry>
   <id>https://tellviolet.com/</id>
   <title>VioletOS: Smartphone operating system built on the seL4 microkernel</title>
@@ -633,41 +684,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A Lean 4 collaborative project on the Prove2Me platform formalizes computational models to explore whether SAT is in DTIME(n), inviting contributors. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2</id>
-  <title>Lean 4 v4.38.0-rc2 (pre-release)</title>
-  <link href="https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2" rel="alternate" />
-  <published>2026-12-19T02:06:18Z</published>
-  <updated>2026-12-19T02:06:18Z</updated>
-  <author>
-   <name>github-actions[bot]</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Release candidate announcement for Lean 4 v4.38.0-rc2, with no further details in the item text. (Lean 4 releases)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/BCHM</id>
-  <title>AxiomMath/BCHM</title>
-  <link href="https://github.com/AxiomMath/BCHM" rel="alternate" />
-  <published>2026-12-19T00:35:06Z</published>
-  <updated>2026-12-19T00:35:06Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">GitHub repository formalizing Theorem 1.2 of Birkar, Cascini, Hacon and McKernan in Lean 4 on existence of log minimal models. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://mastodon.social/@h4ckernews/117810140641664076</id>
-  <title>LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels https://arxiv.org/abs/2612.14168 Comments…</title>
-  <link href="https://mastodon.social/@h4ckernews/117810140641664076" rel="alternate" />
-  <published>2026-12-19T00:28:05Z</published>
-  <updated>2026-12-19T00:28:05Z</updated>
-  <author>
-   <name>@h4ckernews@mastodon.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">arXiv paper presenting LePallas, a Lean-assisted formal verification approach for TPU Pallas kernels, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>

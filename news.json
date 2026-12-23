@@ -1,7 +1,69 @@
 {
  "version": 1,
- "updated": "2026-12-22T23:20:45Z",
+ "updated": "2026-12-23T06:28:53Z",
  "items": [
+  {
+   "id": "arxiv:2612.36078",
+   "type": "paper",
+   "source": "arXiv stat.ME",
+   "source_id": "arxiv-rss",
+   "title": "Machine-Checked Type I Error Control: Bounding Decision Uncertainty in Adaptive Clinical Trial Designs",
+   "url": "https://arxiv.org/abs/2612.36078",
+   "authors": [
+    "Lei Yang",
+    "Fei Jiang",
+    "Yi Wang",
+    "Tianyu Ding"
+   ],
+   "published": "2026-12-23T05:00:00Z",
+   "fetched": "2026-12-23T06:28:53Z",
+   "source_text": "Confirmatory adaptive clinical trials must keep the type I error rate, the probability that chance alone produces a false claim of efficacy, at most a prespecified level $\\alpha$; this bound is the trial's guarantee on the uncertainty of its conclusion. Adaptive designs put the bound at risk, because interim decisions react to the same data the bound describes, and the conditions that preserve it are checked by hand. We present AdaptCert, a Lean 4 formalization of adaptive clinical trial theory that uses only Lean's standard axioms. It proves the M\\\"uller-Sch\\\"afer conditional error…",
+   "summary": "Presents AdaptCert, a Lean 4 formalization of adaptive clinical trial theory proving type I error control results using standard axioms.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20824.208333
+  },
+  {
+   "id": "arxiv:2612.35870",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-rss",
+   "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+   "url": "https://arxiv.org/abs/2612.35870",
+   "authors": [
+    "Bernardo Aceituno"
+   ],
+   "published": "2026-12-23T05:00:00Z",
+   "fetched": "2026-12-23T06:28:53Z",
+   "source_text": "Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside a proof-checker kernel without introducing ungrounded axioms or collapsing genuine interpretive disputes into a single reading? This paper studies whole-corpus legal formalization through a two-layer architecture implemented in Lean 4 over the complete Babylonian Talmud. At the structural layer…",
+   "summary": "Formalizes the complete Babylonian Talmud in Lean 4 using a two-layer kernel-checked architecture for whole-corpus legal reasoning.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20824.208333
+  },
+  {
+   "id": "arxiv:2612.35739",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-rss",
+   "title": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
+   "url": "https://arxiv.org/abs/2612.35739",
+   "authors": [
+    "Xuheng Li",
+    "Elaine Li",
+    "Jason Nieh"
+   ],
+   "published": "2026-12-23T05:00:00Z",
+   "fetched": "2026-12-23T06:28:53Z",
+   "source_text": "The protected KVM (pKVM) hypervisor in the Android Linux kernel protects security-critical workloads from a compromised host. Its guarantees rest on a lowvisor deployed on millions of devices but assured to date only through code review and testing. We present the first machine-checked verification of pKVM, proving both its security and its correctness. For security, we prove confidentiality and integrity of protected VM CPU and memory state against a malicious host. For correctness, we prove conditional virtualization equivalence, a reformulation of the classical Popek-Goldberg property…",
+   "summary": "Presents a machine-checked verification of the pKVM hypervisor in Android, proving security and correctness properties against a malicious host.",
+   "score": 5,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20826.46183
+  },
   {
    "id": "u:bb9f69ed0fd298b9",
    "type": "news",
@@ -19,11 +81,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 103,
-    "hn_comments": 49
+    "hn_points": 117,
+    "hn_comments": 50
    },
    "same_as": null,
-   "rank": 20821.876634
+   "rank": 20821.984562
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
@@ -7846,66 +7908,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20797.587338
-  },
-  {
-   "id": "arxiv:2612.05752",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Mechanized Verification of Complex-to-Vector Derivations in a Three-Phase AC Machine Model",
-   "url": "https://arxiv.org/abs/2612.05752",
-   "authors": [
-    "Pablo Oscar Cayuela"
-   ],
-   "published": "2026-12-03T14:05:26Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "We use ACL2 and ACL2(r) as an independent proof checker for a chain of hand-derived algebraic steps in a vectorial reformulation of the classical complex-domain model of the symmetric three-phase AC machine (Leonhard, Control of Electrical Drives). Complex numbers and planar vectors are represented as pairs of ACL2 numbers; the few transcendental facts needed (Euler's formula, angle-difference identities) are isolated in an encapsulate. We mechanically prove the complex/dot/cross-product correspondences, the three-phase collapse lemma, the algebraic core of the space-vector angle, and a…",
-   "summary": "Mechanically checks in ACL2 and ACL2(r) algebraic derivations in a vectorial model of a three-phase AC machine.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20797.587106
-  },
-  {
-   "id": "arxiv:2612.05751",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Erlang in ACL2: A Continuation-Passing Style Evaluator",
-   "url": "https://arxiv.org/abs/2612.05751",
-   "authors": [
-    "Kuter Bora",
-    "Mark R. Greenstreet"
-   ],
-   "published": "2026-12-03T14:05:05Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "We present an evaluator in ACL2 for Erlang, a functional language for concurrent programming. The evaluator is written in two parts: an AST evaluator and a scheduler. The AST evaluator uses continuation-passing style. At each point in an execution, each process has a current continuation that holds all state needed for further execution of the process. Thus, the global state of an Erlang program is a mapping from Erlang process identifiers to their continuations. The scheduler provides a non-deterministic interleaving of processes between globally visible actions such as process spawns and…",
-   "summary": "Continuation-passing style evaluator for Erlang written in ACL2, with an AST evaluator and a process scheduler.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20797.586863
-  },
-  {
-   "id": "arxiv:2612.05749",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Smtlink 3: Rewrite-driven Compilation to SMT-LIB",
-   "url": "https://arxiv.org/abs/2612.05749",
-   "authors": [
-    "Christopher K. Chen",
-    "Mark R. Greenstreet",
-    "Margo I. Seltzer"
-   ],
-   "published": "2026-12-03T14:04:25Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "There is a long history of integration between the ACL2 theorem prover and satisfiability modulo theories (SMT) solvers. While both systems operate over first-order logic, translating between their languages requires careful consideration of their differing semantics and typing disciplines. Many projects have taken an ad hoc approach to translation, validating the results through proof reconstruction. Another approach is to write a compiler and verify it, but this poses a substantial proof burden. In this paper, we present Smtlink 3, which uses the ACL2 rewriter to infer types and translate…",
-   "summary": "Smtlink 3 uses the ACL2 rewriter to infer types and compile ACL2 formulas to SMT-LIB for SMT solver proofs.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.681138
   },
   {
    "id": "arxiv:2612.05743",

@@ -1,7 +1,31 @@
 {
  "version": 1,
- "updated": "2026-12-22T06:28:48Z",
+ "updated": "2026-12-23T06:28:53Z",
  "items": [
+  {
+   "id": "arxiv:2612.35751",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-rss",
+   "title": "Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning",
+   "url": "https://arxiv.org/abs/2612.35751",
+   "authors": [
+    "Qinwen Ge",
+    "Ping He",
+    "Anne Tumlin",
+    "Soheil Kolouri",
+    "Taylor Johnson",
+    "Tyler Derr"
+   ],
+   "published": "2026-12-23T05:00:00Z",
+   "fetched": "2026-12-23T06:28:53Z",
+   "source_text": "Many real-world systems are inherently relational. Graph neural networks (GNNs) exploit these relationships to improve predictive utility, but their message-passing operations introduce dependencies that make formal verification computationally expensive or even infeasible. Conversely, conventional multilayer perceptrons (MLPs) are generally easier to verify but sacrifice predictive utility by ignoring graph structure. In this work, we investigate whether graph-informed MLPs can provide a favorable balance by retaining relational information without requiring message passing in the learned…",
+   "summary": "Investigates graph-informed MLPs as a trade-off between predictive utility and ease of formal verification compared with GNNs.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20810.208333
+  },
   {
    "id": "arxiv:2612.33902",
    "type": "paper",
