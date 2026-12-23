@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/654331897",
+   "lean",
+   "Lean Zulip announcements",
+   "Lean proving platform: software development with Talmenta",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897",
+   "2026-12-23T13:56:49Z",
+   "A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration.",
+   "Jasper van de Kreeke",
+   "lean-zulip",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/654271679",
    "lean",
    "Lean Zulip announcements",

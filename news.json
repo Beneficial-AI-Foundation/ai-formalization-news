@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-23T10:21:47Z",
+ "updated": "2026-12-23T14:22:07Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/654331897",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lean proving platform: software development with Talmenta",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897",
+   "authors": [
+    "Jasper van de Kreeke"
+   ],
+   "published": "2026-12-23T13:56:49Z",
+   "fetched": "2026-12-23T14:22:07Z",
+   "source_text": "Dear Lean fellows, We are going to develop another Lean-based proving platform for the mathematical community. Please join! For some context, we could say that math = technology + human effort. Now that technology is already at light speed, we want to lift collaborations and knowledge flow to light speed as well. If one can now prove anything from PhD-level theorem to millennium prize problem in a few weeks, why stick to the employment, conference, collaboration and relationship building standards that we got accustomed to over the past centuries? In terms of what is already around in the…",
+   "summary": "A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.581123
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/654271679",
    "type": "lean",
@@ -112,11 +131,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 153,
-    "hn_comments": 75
+    "hn_points": 157,
+    "hn_comments": 82
    },
    "same_as": null,
-   "rank": 20822.256907
+   "rank": 20822.286719
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
@@ -177,7 +196,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 208,
+    "hn_points": 210,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z",
@@ -7900,25 +7919,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20797.722199
-  },
-  {
-   "id": "arxiv:2612.06013",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Who Checks the Model Checkers: Hardened Testing of TLA+ Tools",
-   "url": "https://arxiv.org/abs/2612.06013",
-   "authors": [
-    "Igor Konnov"
-   ],
-   "published": "2026-12-03T16:25:17Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "In 2026, frontier AI tools have adopted the TLA+ trifecta (TLC, Apalache, and TLAPS) for protocol verification, alongside Lean 4. As LLMs rely on the verdicts of model checkers and proof assistants to guide specification and verification, these formal verification tools must themselves be as free of bugs as possible. Until recently, soundness and completeness issues in these tools were mostly found by human experts. A bug in a verification tool has two consequences: (1) a false negative may misguide AI-driven proof search, and, more importantly, (2) a false positive may give designers false…",
-   "summary": "Describes hardened testing of TLA+ tools TLC, Apalache and TLAPS to find soundness and completeness bugs in model checkers and provers.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20804.684225
   },
   {
    "id": "arxiv:2612.05754",

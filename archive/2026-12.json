@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/654331897",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lean proving platform: software development with Talmenta",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897",
+   "authors": [
+    "Jasper van de Kreeke"
+   ],
+   "published": "2026-12-23T13:56:49Z",
+   "fetched": "2026-12-23T14:22:07Z",
+   "source_text": "Dear Lean fellows, We are going to develop another Lean-based proving platform for the mathematical community. Please join! For some context, we could say that math = technology + human effort. Now that technology is already at light speed, we want to lift collaborations and knowledge flow to light speed as well. If one can now prove anything from PhD-level theorem to millennium prize problem in a few weeks, why stick to the employment, conference, collaboration and relationship building standards that we got accustomed to over the past centuries? In terms of what is already around in the…",
+   "summary": "A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/654271679",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -135,8 +153,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 153,
-    "hn_comments": 75
+    "hn_points": 157,
+    "hn_comments": 82
    },
    "same_as": null
   },
@@ -197,7 +215,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 208,
+    "hn_points": 210,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z"

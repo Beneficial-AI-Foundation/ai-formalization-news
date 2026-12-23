@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-23T10:21:47Z</updated>
+ <updated>2026-12-23T14:22:07Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897</id>
+  <title>Lean proving platform: software development with Talmenta</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897" rel="alternate" />
+  <published>2026-12-23T13:56:49Z</published>
+  <updated>2026-12-23T13:56:49Z</updated>
+  <author>
+   <name>Jasper van de Kreeke</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Mathlib.20roadmap.20experiment/near/654271679</id>
   <title>Mathlib roadmap experiment</title>
@@ -689,17 +701,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Formalizes in Lean 4 a lower bound on a weighted Mobius sum for a short-divisor approach to Goldbach's conjecture. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/652198936</id>
-  <title>Lonely runner conjecture up to 18 runners (k &lt;= 17)</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lonely.20runner.20conjecture.20up.20to.2018.20runners.20.28k.20.3C.3D.2017.29/near/652198936" rel="alternate" />
-  <published>2026-12-19T15:16:07Z</published>
-  <updated>2026-12-19T15:16:07Z</updated>
-  <author>
-   <name>David H Silver</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip update on a lonely runner conjecture project, extending verified cases to up to 18 runners and correcting credit for prior Lean formalization work. (Lean Zulip announcements)</summary>
  </entry>
 </feed>
