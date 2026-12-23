@@ -13,6 +13,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - The hourly update records each run in the runner's temporary folder, which is never uploaded, and after publishing replays the recording as a check that logs one line. A recording that fails never stops the update: refused before the run starts, the run is repeated without it; failing during or after the run, only the recording is dropped and the run's files are kept, unless a credential or a cookie value the run saw is in them, which stops the job before anything is published. `python -m news.run --record` exits with 3 or 4 for those cases, not 2. The job's time limit is now 35 minutes. `python -m news.record export` turns a recording made on your own machine into test fixtures: the first reply of each public source as committed, never Zulip's, never one that came after a redirect, nothing from a recording made with credentials, and no credential, cookie or request header ([#44]).
 - The Lean backend's first piece (issue #18): a Lean 4 project in `lean/`, pinned to Lean v4.37.1 with no other package, whose program `news-lean eval` answers calls as `python -m news.eval` does, so far for `title_starts_with`. Every pull request builds and tests it and compares its answers with Python's, byte for byte, on the hand-written cases, on generated calls and on calls made from the stored items, with read-only access and no secrets; a weekly job runs longer comparisons. `python -m news.eval_inputs --only NAME,...` writes the calls of some functions only ([#46]).
 - `news-lean eval` also answers `normalize_title`, `title_key` and `truncate` (issue #18), with SHA-1 and Unicode tables of its own; the tables are written from Python 3.12, and every pull request checks that they still match it. The weekly comparison with Python now covers all four functions on every Unicode character ([#48]).
+- The README says how to find something to work on: the Lean backend (issue #18) is split into small tasks, many of them open to anyone ([#129]).
 
 ### Changed
 
@@ -95,3 +96,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#46]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/46
 [#48]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/48
 [#50]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/50
+[#129]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/129
