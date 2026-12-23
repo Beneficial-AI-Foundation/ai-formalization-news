@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-23T17:20:21Z</updated>
+ <updated>2026-12-23T23:20:35Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://news.ycombinator.com/item?id=51027707</id>
+  <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+  <link href="https://news.ycombinator.com/item?id=51027707" rel="alternate" />
+  <published>2026-12-23T19:26:21Z</published>
+  <updated>2026-12-23T19:26:21Z</updated>
+  <author>
+   <name>stackghost</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A user reports that an OpenAI model with a special access tier refused to break an XOR cipher in a CTF challenge, and refused to analyse a binary once crypto… (Hacker News (200+ points))</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117836677941028659</id>
   <title>Kirchhoff's matrix-tree theorem (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html #IsabelleHOL…</title>
@@ -682,21 +694,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Lean formalizations accompanying the paper on Schubert positivity for the inhomogeneous TASEP on a ring, published as a GitHub repository by AxiomMath. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</id>
-  <title>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</title>
-  <link href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" rel="alternate" />
-  <published>2026-12-20T00:59:15Z</published>
-  <updated>2026-12-20T15:21:52Z</updated>
-  <author>
-   <name>aghuang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text… (Hacker News (200+ points), and 1 related item)</summary>
-  <content type="text">Shares a link to an alphaxiv paper and an openai/math GitHub repository on the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q; the text… (Hacker News (200+ points))
-
-Related items:
-- Birch and Swinnerton-Dyer conjecture (Lean Zulip discussions): https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Birch.20and.20Swinnerton-Dyer.20conjecture/near/653018957</content>
  </entry>
 </feed>

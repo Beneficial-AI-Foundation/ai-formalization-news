@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-23T17:20:21Z",
+ "updated": "2026-12-23T23:20:35Z",
  "items": [
+  {
+   "id": "u:a2b4d40c2b165209",
+   "type": "social",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "authors": [
+    "stackghost"
+   ],
+   "published": "2026-12-23T19:26:21Z",
+   "fetched": "2026-12-23T23:20:35Z",
+   "source_text": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is.Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:>I…",
+   "summary": "A user reports that an OpenAI model with a special access tier refused to break an XOR cipher in a CTF challenge, and refused to analyse a binary once crypto…",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 275,
+    "hn_comments": 122
+   },
+   "same_as": null,
+   "rank": 20820.063462
+  },
   {
    "id": "u:b66ff8124d9f8a1d",
    "type": "social",
@@ -188,11 +211,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 169,
-    "hn_comments": 103
+    "hn_points": 170,
+    "hn_comments": 104
    },
    "same_as": null,
-   "rank": 20822.375632
+   "rank": 20822.383006
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
@@ -253,7 +276,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 219,
+    "hn_points": 220,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z",
@@ -7897,25 +7920,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20804.901493
-  },
-  {
-   "id": "u:66faf40651da1593",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "Sketching a future for mathematics",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Sketching.20a.20future.20for.20mathematics/near/645934735",
-   "authors": [
-    "David Forsman"
-   ],
-   "published": "2026-12-03T21:33:57Z",
-   "fetched": "2026-12-04T18:24:14Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 12 messages from 5 people. Hey all, What may lie ahead in mathematics, and how should one prepare? I want to offer a few cents on the topic. I think the following might have a meaningful impact on how mathematics is created and curated in the future: 1. **Pressure to formalize**: As paper output increases and formalization becomes easier, the pressure on individuals to formalize their work grows. At first the pressure can be social, later institutional. So, I expect formalization to become a bigger part of academic mathematics. As people want to…",
-   "summary": "Lean Zulip thread speculating on how formalization may become a bigger expectation in academic mathematics and how to prepare.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20801.993314
   },
   {
    "id": "arxiv:2612.05754",

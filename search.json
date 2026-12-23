@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:a2b4d40c2b165209",
+   "social",
+   "Hacker News (200+ points)",
+   "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "https://news.ycombinator.com/item?id=51027707",
+   "2026-12-23T19:26:21Z",
+   "A user reports that an OpenAI model with a special access tier refused to break an XOR cipher in a CTF challenge, and refused to analyse a binary once crypto…",
+   "stackghost",
+   "hackernews-top",
+   ""
+  ],
+  [
    "u:b66ff8124d9f8a1d",
    "social",
    "#itp on Mathstodon",

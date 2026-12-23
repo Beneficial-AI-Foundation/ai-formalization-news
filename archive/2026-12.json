@@ -3,6 +3,28 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:a2b4d40c2b165209",
+   "type": "social",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "authors": [
+    "stackghost"
+   ],
+   "published": "2026-12-23T19:26:21Z",
+   "fetched": "2026-12-23T23:20:35Z",
+   "source_text": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is.Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up:>I…",
+   "summary": "A user reports that an OpenAI model with a special access tier refused to break an XOR cipher in a CTF challenge, and refused to analyse a binary once crypto…",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 275,
+    "hn_comments": 122
+   },
+   "same_as": null
+  },
+  {
    "id": "u:b66ff8124d9f8a1d",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -207,8 +229,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 169,
-    "hn_comments": 103
+    "hn_points": 170,
+    "hn_comments": 104
    },
    "same_as": null
   },
@@ -269,7 +291,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 219,
+    "hn_points": 220,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z"
