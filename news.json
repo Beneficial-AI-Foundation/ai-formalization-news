@@ -19,11 +19,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 79,
-    "hn_comments": 32
+    "hn_points": 88,
+    "hn_comments": 39
    },
    "same_as": null,
-   "rank": 20821.688888
+   "rank": 20821.759703
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
@@ -1193,10 +1193,10 @@
     "hf-daily-papers"
    ],
    "engagement": {
-    "hf_upvotes": 0
+    "hf_upvotes": 1
    },
    "earliest_published": "2026-12-17T19:00:00Z",
-   "rank": 20821.045163
+   "rank": 20821.095532
   },
   {
    "id": "u:8e12d9b03757ef84",

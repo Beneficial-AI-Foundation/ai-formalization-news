@@ -19,8 +19,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 79,
-    "hn_comments": 32
+    "hn_points": 88,
+    "hn_comments": 39
    },
    "same_as": null
   },
@@ -1324,7 +1324,7 @@
     "hf-daily-papers"
    ],
    "engagement": {
-    "hf_upvotes": 0
+    "hf_upvotes": 1
    },
    "earliest_published": "2026-12-17T19:00:00Z"
   },
