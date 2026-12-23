@@ -34,9 +34,9 @@ def _script(name: str):
 
 # ---------- the scripts that write files ----------
 
-# Each with the Python its messages name: the files of goldens.py and quoting_goldens.py are the same on any.
+# Each with the Python its messages name: the files of goldens.py, quoting_goldens.py and sha256_goldens.py are the same on any.
 PYTHONS = {"gen_tables": "python3.12", "goldens": "python", "text_goldens": "python3.12",
-           "link_goldens": "python3.12", "quoting_goldens": "python"}
+           "link_goldens": "python3.12", "quoting_goldens": "python", "sha256_goldens": "python"}
 SCRIPTS = pytest.mark.parametrize("name", list(PYTHONS))
 SMALL = {"A.txt": b"one\n", "B.txt": b"two\n"}
 
