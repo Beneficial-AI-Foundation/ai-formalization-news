@@ -24,7 +24,9 @@ ALLOWED_OPTIONS=()
 # News/Text/TitleStarts.lean and News/Text/Truncate.lean, which #22 does not name, are total by choice.
 STRICT=(
   lean/News/Text/TitleStarts.lean
+  lean/News/Hash/Words.lean
   lean/News/Hash/Sha1.lean
+  lean/News/Hash/Sha256.lean
   lean/News/Unicode.lean
   lean/News/Unicode/Cased.lean
   lean/News/Unicode/CaseIgnorable.lean
