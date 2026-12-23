@@ -4,6 +4,7 @@ A static news page kept by the Beneficial AI Foundation. Every hour a GitHub Act
 
 - Page: <https://beneficial-ai-foundation.github.io/ai-formalization-news/>
 - Atom feed: `feed.xml` on the same site
+- Want to help? See [Find something to work on](#find-something-to-work-on)
 
 ## How it works
 
@@ -340,7 +341,26 @@ GitHub disables scheduled workflows in a public repository after 60 days with no
 
 ## Contributing and releases
 
+### Find something to work on
+
+Anyone can pick up an issue in this repository. For now we are working on [issue #18](https://github.com/Beneficial-AI-Foundation/ai-formalization-news/issues/18), a second backend for the hourly job, written in Lean 4. It is split into small tasks, each with an issue of its own and meant for one pull request.
+
+In the task table of issue #18, look for a task that is both:
+
+1. **Not waiting for another task.** Its "Needs" column is empty (`—`), or everything listed there is done. "Status" then says `ready`.
+2. **Open to everyone.** Its "Who" column says `open`. The `team` tasks are kept for BAIF.
+
+Then:
+
+1. **Read the task's own issue, and the rules in issue #18, right before you start.** BAIF team members may update the issues at any time, so read them again even if you know them.
+2. Comment on the task's issue that you would like to do it, and wait to be assigned, so that two people do not do the same work.
+3. Open one pull request for the task, with its ID at the start of the title, for example `[1d] Answer strip_html and clean_line in Lean`. For these tasks, leave `CHANGELOG.md` alone and put your suggested line in the pull request; a maintainer adds it.
+
+### Pull requests
+
 Changes to `main` go through pull requests. Each pull request adds a line to `CHANGELOG.md` under Unreleased, in the group that fits (Added, Changed, Fixed or Removed), written for readers of the page and linking to the pull request; the pull request form has a reminder. A change nobody outside would notice, such as a test or a comment, needs no line, and neither does a fix to an item on the `data` branch.
+
+### Releases
 
 Releases mark milestones, not every change: v0.1.0 is the site as it ran in December 2026, v0.2.0 (8 December 2026) added lab news, grouping and ranking, and v1.0.0 is to run the hourly job on the Lean backend ([issue #23](https://github.com/Beneficial-AI-Foundation/ai-formalization-news/issues/23)). Version numbers follow Semantic Versioning, so a fix between milestones would be, for example, v0.2.1. To release version 1.0.0:
 
