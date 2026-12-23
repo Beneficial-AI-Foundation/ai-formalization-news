@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:b66ff8124d9f8a1d",
+   "social",
+   "#itp on Mathstodon",
+   "Kirchhoff's matrix-tree theorem (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html #IsabelleHOL…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117836677941028659",
+   "2026-12-23T16:56:52Z",
+   "Isabelle/HOL formalization of Kirchhoff's matrix-tree theorem, published in the Archive of Formal Proofs by Carles Marín.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
    "u:9a65693d69144c46",
    "social",
    "#leanprover on Mathstodon",

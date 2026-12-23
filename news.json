@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-23T16:21:50Z",
+ "updated": "2026-12-23T17:20:21Z",
  "items": [
+  {
+   "id": "u:b66ff8124d9f8a1d",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Kirchhoff's matrix-tree theorem (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html #IsabelleHOL…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117836677941028659",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-23T16:56:52Z",
+   "fetched": "2026-12-23T17:20:21Z",
+   "source_text": "Kirchhoff's matrix-tree theorem (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL formalization of Kirchhoff's matrix-tree theorem, published in the Archive of Formal Proofs by Carles Marín.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20821.800895
+  },
   {
    "id": "u:9a65693d69144c46",
    "type": "social",
@@ -169,11 +188,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 161,
-    "hn_comments": 87
+    "hn_points": 162,
+    "hn_comments": 88
    },
    "same_as": null,
-   "rank": 20822.316444
+   "rank": 20822.323861
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
@@ -234,7 +253,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 214,
+    "hn_points": 216,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z",
@@ -7897,27 +7916,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20801.993314
-  },
-  {
-   "id": "arxiv:2612.06157",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
-   "url": "https://arxiv.org/abs/2612.06157",
-   "authors": [
-    "Zhihao Tang",
-    "Chao Li",
-    "Jun Zhao"
-   ],
-   "published": "2026-12-03T17:44:48Z",
-   "fetched": "2026-12-04T06:31:01Z",
-   "source_text": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their interactive safety world model. Focusing on oncology, we introduce MedLean, a two-stage Lean 4…",
-   "summary": "MedLean uses a two-stage Lean 4 approach with MLLMs to revive formal medical verification of oncology care plans as a safety model.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20804.739444
   },
   {
    "id": "arxiv:2612.05754",

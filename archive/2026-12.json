@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:b66ff8124d9f8a1d",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Kirchhoff's matrix-tree theorem (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html #IsabelleHOL…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117836677941028659",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-23T16:56:52Z",
+   "fetched": "2026-12-23T17:20:21Z",
+   "source_text": "Kirchhoff's matrix-tree theorem (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL formalization of Kirchhoff's matrix-tree theorem, published in the Archive of Formal Proofs by Carles Marín.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:9a65693d69144c46",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -189,8 +207,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 161,
-    "hn_comments": 87
+    "hn_points": 162,
+    "hn_comments": 88
    },
    "same_as": null
   },
@@ -251,7 +269,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 214,
+    "hn_points": 216,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z"
