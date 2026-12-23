@@ -117,8 +117,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 127,
-    "hn_comments": 53
+    "hn_points": 135,
+    "hn_comments": 61
    },
    "same_as": null
   },
@@ -174,7 +174,15 @@
    "summary": "A GitHub repository of rough, unpolished working notes on cryptography research, shared without warranty and not accepting contributions.",
    "score": 2,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "hackernews-top"
+   ],
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 80
+   },
+   "earliest_published": "2026-12-22T19:56:29Z"
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654008808",
