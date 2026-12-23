@@ -1,7 +1,7 @@
 {
  "version": 1,
- "last_run": "2026-12-23T11:20:31Z",
- "duration_seconds": 22.0,
+ "last_run": "2026-12-23T12:25:27Z",
+ "duration_seconds": 18.0,
  "counts": {
   "items_in_news": 384,
   "items_in_hidden": 125,
@@ -72,7 +72,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-19T02:06:18Z",
    "stale": false
   },
@@ -88,7 +88,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-22T22:48:24Z",
    "stale": false
   },
@@ -104,7 +104,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-23T08:07:08Z",
    "stale": false
   },
@@ -115,12 +115,12 @@
    "enabled": true,
    "status": "ok",
    "http_status": 200,
-   "fetched": 22,
+   "fetched": 21,
    "new": 0,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-23T10:19:19Z",
    "stale": false
   },
@@ -136,7 +136,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-20T14:45:16Z",
    "stale": false
   },
@@ -184,7 +184,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-16T00:15:00Z",
    "stale": false
   },
@@ -328,7 +328,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-22T09:13:51Z",
    "stale": false
   },
@@ -344,7 +344,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-22T13:09:52Z",
    "stale": false
   },
@@ -360,7 +360,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-22T17:06:21Z",
    "stale": false
   },
@@ -376,7 +376,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-21T10:38:51Z",
    "stale": false
   },
@@ -392,7 +392,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-22T12:49:51Z",
    "stale": false
   },
@@ -408,7 +408,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-21T00:27:24Z",
    "stale": false
   },
@@ -456,7 +456,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-02T18:08:15Z",
    "stale": false
   },
@@ -472,7 +472,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-20T01:14:40Z",
    "stale": false
   },
@@ -584,7 +584,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-23T11:20:31Z",
+   "last_fetch": "2026-12-23T12:25:27Z",
    "last_post": "2026-12-22T20:49:42Z",
    "stale": false
   }
@@ -595,8 +595,8 @@
   "model": "claude-haiku-5-5",
   "route": "anthropic",
   "fallback": false,
-  "input_tokens": 2427,
-  "output_tokens": 177,
+  "input_tokens": 2315,
+  "output_tokens": 183,
   "requests": 1,
   "items_sent": 2,
   "judged": 2,
@@ -608,6 +608,6 @@
   "errors": [],
   "same_story_checked": 0,
   "same_story_found": 0,
-  "seconds": 1.6
+  "seconds": 1.3
  }
 }
