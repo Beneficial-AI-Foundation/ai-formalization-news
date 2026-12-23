@@ -3,19 +3,14 @@ SHA-1 (FIPS 180-4), as `hashlib.sha1(data).hexdigest()` gives it: item ids and t
 from it. Core Lean and Std have none. It is no protection against a forged input, and is not used as
 one.
 -/
+import News.Hash.Words
+
 namespace News.Sha1
+
+open News.Hash
 
 /-- `x` rotated left by `n` bits, 0 < n < 32. -/
 private def rotl (x n : UInt32) : UInt32 := (x <<< n) ||| (x >>> (32 - n))
-
-/-- The message with its padding: the byte 0x80, zeros up to 8 bytes short of a multiple of 64, and
-the message's length in bits in 8 bytes, the highest first. -/
-private def pad (data : ByteArray) : ByteArray := Id.run do
-  let bits := (8 * data.size).toUInt64
-  let mut out := data.push 0x80
-  for _ in [0:(119 - data.size % 64) % 64] do out := out.push 0
-  for i in [0:8] do out := out.push (bits >>> (56 - 8 * i).toUInt64).toUInt8
-  return out
 
 /-- The five words of the hash. -/
 private structure State where
@@ -24,13 +19,6 @@ private structure State where
   c : UInt32 := 0x98BADCFE
   d : UInt32 := 0x10325476
   e : UInt32 := 0xC3D2E1F0
-
-/-- The byte at `i`, or 0 past the end, which `hex` never asks for: a padded message is whole blocks. -/
-private def byteAt (bytes : ByteArray) (i : Nat) : UInt32 := if h : i < bytes.size then bytes[i].toUInt32 else 0
-
-/-- The word of four bytes at `i`, the highest first. -/
-private def wordAt (bytes : ByteArray) (i : Nat) : UInt32 :=
-  (byteAt bytes i <<< 24) ||| (byteAt bytes (i + 1) <<< 16) ||| (byteAt bytes (i + 2) <<< 8) ||| byteAt bytes (i + 3)
 
 /-- One of the 80 steps: `t` counts them from 0, `w` is the step's word. -/
 private def step (s : State) (t : Nat) (w : UInt32) : State :=
@@ -53,10 +41,6 @@ private def block (bytes : ByteArray) (h : State) (start : Nat) : State := Id.ru
       w := w.set (t % 16) (rotl x 1)
     s := step s t w[t % 16]
   return { a := h.a + s.a, b := h.b + s.b, c := h.c + s.c, d := h.d + s.d, e := h.e + s.e }
-
-/-- A word as 8 lower-case hex digits. -/
-private def hexWord (x : UInt32) : String :=
-  String.ofList ((List.range 8).map fun i => Nat.digitChar ((x >>> (28 - 4 * i).toUInt32) &&& 15).toNat)
 
 /-- The SHA-1 of `data`, as 40 lower-case hex digits. -/
 def hex (data : ByteArray) : String := Id.run do
