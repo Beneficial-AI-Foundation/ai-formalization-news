@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:bb39c4fb31307b42",
+   "social",
+   "#leanprover on Mathstodon",
+   "Math 3.0 is a handbook of all of mathematics, from counting to current research. Each volume has the text with complete proofs, the…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117840865476560664",
+   "2026-12-24T10:41:49Z",
+   "Math 3.0 is a mathematics handbook whose volumes include a Lean proof for each formal statement, shared on the Lean Mastodon channel.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "arxiv:2612.38135",
    "paper",
    "arXiv cs.AI",

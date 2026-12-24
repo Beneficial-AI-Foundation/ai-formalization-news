@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-24T09:21:00Z</updated>
+ <updated>2026-12-24T11:20:28Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117840865476560664</id>
+  <title>Math 3.0 is a handbook of all of mathematics, from counting to current research. Each volume has the text with complete proofs, the…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117840865476560664" rel="alternate" />
+  <published>2026-12-24T10:41:49Z</published>
+  <updated>2026-12-24T10:41:49Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Math 3.0 is a mathematics handbook whose volumes include a Lean proof for each formal statement, shared on the Lean Mastodon channel. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.38135</id>
   <title>Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier</title>
@@ -684,17 +696,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">OpenAI announces GPT-6.2 Cyber, a model for vulnerability research and binary reverse engineering, available through early access in Daybreak Red. (OpenAI news)</summary>
- </entry>
- <entry>
-  <id>https://github.com/vjeux/slean</id>
-  <title>slean: A faster, drop-in Lean 4 toolchain that just works</title>
-  <link href="https://github.com/vjeux/slean" rel="alternate" />
-  <published>2026-12-20T22:13:35Z</published>
-  <updated>2026-12-20T22:13:35Z</updated>
-  <author>
-   <name>bpierre</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">slean is a drop-in Lean 4 toolchain described as faster and easier to use, shared on Hacker News with a link to its GitHub repository. (Hacker News)</summary>
  </entry>
 </feed>

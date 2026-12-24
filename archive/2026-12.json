@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:bb39c4fb31307b42",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Math 3.0 is a handbook of all of mathematics, from counting to current research. Each volume has the text with complete proofs, the…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117840865476560664",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-24T10:41:49Z",
+   "fetched": "2026-12-24T11:20:28Z",
+   "source_text": "Math 3.0 is a handbook of all of mathematics, from counting to current research. Each volume has the text with complete proofs, the figures, exercises with solutions, and a Lean proof for each formal statement. ~ Duc-Tam Nguyen. https://github.com/tamnd/math3 #LeanProver #Math",
+   "summary": "Math 3.0 is a mathematics handbook whose volumes include a Lean proof for each formal statement, shared on the Lean Mastodon channel.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.38135",
    "type": "paper",
    "source": "arXiv cs.AI",
@@ -55,7 +73,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 539,
+    "hn_points": 542,
     "hn_comments": 213
    },
    "same_as": null
