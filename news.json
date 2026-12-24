@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-23T23:20:35Z",
+ "updated": "2026-12-24T00:36:50Z",
  "items": [
+  {
+   "id": "u:86ca9b5a816c09d2",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/AbcDConjecture: Lean 4 formalization of A. Granville, The abc…d-conjecture",
+   "url": "https://github.com/AxiomMath/AbcDConjecture",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-24T00:36:50Z",
+   "fetched": "2026-12-24T00:36:50Z",
+   "source_text": "Lean 4 formalization of A. Granville, The abc…d-conjecture (GitHub repository, created 20 Dec 2026).",
+   "summary": "A Lean 4 formalization repository from AxiomMath of Granville's abc…d-conjecture paper.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20822.120316
+  },
   {
    "id": "u:a2b4d40c2b165209",
    "type": "social",
@@ -19,8 +38,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 275,
-    "hn_comments": 122
+    "hn_points": 371,
+    "hn_comments": 161
    },
    "same_as": null,
    "rank": 20820.063462
@@ -276,7 +295,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 220,
+    "hn_points": 221,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z",
@@ -7900,26 +7919,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20802.094738
-  },
-  {
-   "id": "arxiv:2612.06558",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "source_id": "arxiv-api",
-   "title": "HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model",
-   "url": "https://arxiv.org/abs/2612.06558",
-   "authors": [
-    "Chandradeep Dey",
-    "Arthur Azevedo de Amorim"
-   ],
-   "published": "2026-12-03T21:38:09Z",
-   "fetched": "2026-12-07T06:40:40Z",
-   "source_text": "Cryptographic protocol verification in the symbolic model in the style of Dolev and Yao has been widely successful in verifying the security of large-scale real-world protocols. Cryptis, a logic based on the Iris separation logic framework, is a recent tool in this space, bringing modular verification of protocol components and composite verification with application-level properties proved in other Iris-based logics. In this paper, we present HyperCryptis, an extension of Cryptis based on Iris and ReLoC, a logic for program equivalence in the logical relations paradigm. We provide a…",
-   "summary": "HyperCryptis extends the Cryptis Iris-based separation logic for Dolev-Yao protocol verification with indistinguishability reasoning, building on ReLoC.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20804.901493
   },
   {
    "id": "arxiv:2612.05754",

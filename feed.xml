@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-23T23:20:35Z</updated>
+ <updated>2026-12-24T00:36:50Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/AbcDConjecture</id>
+  <title>AxiomMath/AbcDConjecture: Lean 4 formalization of A. Granville, The abc…d-conjecture</title>
+  <link href="https://github.com/AxiomMath/AbcDConjecture" rel="alternate" />
+  <published>2026-12-24T00:36:50Z</published>
+  <updated>2026-12-24T00:36:50Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean 4 formalization repository from AxiomMath of Granville's abc…d-conjecture paper. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://news.ycombinator.com/item?id=51027707</id>
   <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
@@ -682,17 +694,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proposes generative verified systems that jointly produce code and proofs for verified file systems from developer intent. (arXiv cs.OS)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/TasepSchubert</id>
-  <title>AxiomMath/TasepSchubert: Lean formalizations for the paper "Schubert Positivity for the Inhomogeneous TASEP on a Ring"</title>
-  <link href="https://github.com/AxiomMath/TasepSchubert" rel="alternate" />
-  <published>2026-12-20T04:11:52Z</published>
-  <updated>2026-12-20T04:11:52Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Lean formalizations accompanying the paper on Schubert positivity for the inhomogeneous TASEP on a ring, published as a GitHub repository by AxiomMath. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>

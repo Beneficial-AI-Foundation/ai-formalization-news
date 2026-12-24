@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:86ca9b5a816c09d2",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/AbcDConjecture: Lean 4 formalization of A. Granville, The abc…d-conjecture",
+   "https://github.com/AxiomMath/AbcDConjecture",
+   "2026-12-24T00:36:50Z",
+   "A Lean 4 formalization repository from AxiomMath of Granville's abc…d-conjecture paper.",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
    "u:a2b4d40c2b165209",
    "social",
    "Hacker News (200+ points)",

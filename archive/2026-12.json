@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:86ca9b5a816c09d2",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/AbcDConjecture: Lean 4 formalization of A. Granville, The abc…d-conjecture",
+   "url": "https://github.com/AxiomMath/AbcDConjecture",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-24T00:36:50Z",
+   "fetched": "2026-12-24T00:36:50Z",
+   "source_text": "Lean 4 formalization of A. Granville, The abc…d-conjecture (GitHub repository, created 20 Dec 2026).",
+   "summary": "A Lean 4 formalization repository from AxiomMath of Granville's abc…d-conjecture paper.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:a2b4d40c2b165209",
    "type": "social",
    "source": "Hacker News (200+ points)",
@@ -19,8 +37,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 275,
-    "hn_comments": 122
+    "hn_points": 371,
+    "hn_comments": 161
    },
    "same_as": null
   },
@@ -291,7 +309,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 220,
+    "hn_points": 221,
     "hn_comments": 84
    },
    "earliest_published": "2026-12-22T19:56:29Z"
