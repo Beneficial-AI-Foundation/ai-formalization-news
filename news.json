@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T06:28:42Z",
+ "updated": "2026-12-24T09:21:00Z",
  "items": [
   {
    "id": "arxiv:2612.38135",
@@ -57,8 +57,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 528,
-    "hn_comments": 208
+    "hn_points": 535,
+    "hn_comments": 212
    },
    "same_as": null,
    "rank": 20820.063462
@@ -334,6 +334,23 @@
    "fetched": "2026-12-24T03:22:32Z",
    "source_text": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
    "summary": "Anthropic engineers and mathematicians formalize the current state of quantum topology in Lean, with a guest post by David Jordan.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20824.0
+  },
+  {
+   "id": "u:376c5ad6b88f014e",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "The Schur Number S(4) = 44, via Kernel Replay of LRAT Proofs",
+   "url": "https://isa-afp.org/entries/Schur_Number_Four.html",
+   "authors": [],
+   "published": "2026-12-23T00:00:00Z",
+   "fetched": "2026-12-24T09:21:00Z",
+   "source_text": "The Schur Number S(4) = 44, via Kernel Replay of LRAT Proofs in the AFP",
+   "summary": "An Archive of Formal Proofs entry computing the Schur number S(4) = 44 by replaying LRAT proofs in a kernel for machine-checked verification.",
    "score": 4,
    "relevant": true,
    "same_as": null,
@@ -7896,28 +7913,6 @@
     "mathstodon-itp"
    ],
    "rank": 20802.537238
-  },
-  {
-   "id": "u:9079b75439c80691",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727569585764720",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-04T10:29:11Z",
-   "fetched": "2026-12-04T11:21:09Z",
-   "source_text": "Riemann con leche. ~ Joachim Breitner. https://www.joachim-breitner.de/blog/820-Riemann_con_leche #LeanProver #LeanLang #ITP #AI4Math #AI #Math",
-   "summary": "Joachim Breitner's blog post titled \"Riemann con leche\", tagged with Lean, ITP and AI for math topics.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "also_from": [
-    "mathstodon-itp"
-   ],
-   "rank": 20802.53167
   },
   {
    "id": "arxiv:2612.05743",

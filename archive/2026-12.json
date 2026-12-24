@@ -55,8 +55,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 528,
-    "hn_comments": 208
+    "hn_points": 535,
+    "hn_comments": 212
    },
    "same_as": null
   },
@@ -346,6 +346,22 @@
    "fetched": "2026-12-24T03:22:32Z",
    "source_text": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
    "summary": "Anthropic engineers and mathematicians formalize the current state of quantum topology in Lean, with a guest post by David Jordan.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:376c5ad6b88f014e",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "The Schur Number S(4) = 44, via Kernel Replay of LRAT Proofs",
+   "url": "https://isa-afp.org/entries/Schur_Number_Four.html",
+   "authors": [],
+   "published": "2026-12-23T00:00:00Z",
+   "fetched": "2026-12-24T09:21:00Z",
+   "source_text": "The Schur Number S(4) = 44, via Kernel Replay of LRAT Proofs in the AFP",
+   "summary": "An Archive of Formal Proofs entry computing the Schur number S(4) = 44 by replaying LRAT proofs in a kernel for machine-checked verification.",
    "score": 4,
    "relevant": true,
    "same_as": null
