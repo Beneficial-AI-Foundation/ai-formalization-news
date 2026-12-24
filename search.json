@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "arxiv:2612.38135",
+   "paper",
+   "arXiv cs.AI",
+   "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+   "https://arxiv.org/abs/2612.38135",
+   "2026-12-24T05:00:00Z",
+   "Describes an open community where AI systems and a proof checker jointly produce proofs, reporting that it proved the Corrádi-Katai conjecture.",
+   "Our Goldbach",
+   "arxiv-rss",
+   ""
+  ],
+  [
    "u:86ca9b5a816c09d2",
    "lean",
    "New Lean repositories of AI labs (GitHub)",
@@ -62,6 +74,18 @@
    ""
   ],
   [
+   "arxiv:2612.39405",
+   "paper",
+   "arXiv cs.LO",
+   "DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing",
+   "https://arxiv.org/abs/2612.39405",
+   "2026-12-23T16:00:19Z",
+   "Proposes DQC-SMT, an SMT framework for joint optimization and formal verification of qubit placement and gate scheduling in distributed quantum computing.",
+   "Luan V. Nguyen, Hui Zhong",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:53c16a5f7bea63d7",
    "social",
    "#formalverification on Mathstodon",
@@ -74,6 +98,18 @@
    ""
   ],
   [
+   "arxiv:2612.39160",
+   "paper",
+   "arXiv cs.AI",
+   "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization",
+   "https://arxiv.org/abs/2612.39160",
+   "2026-12-23T14:07:29Z",
+   "Presents Mathformer, a controlled agentic reasoning framework for autoformalizing real-world mathematical proofs that depend on earlier definitions.",
+   "Danilo Gusicuma, Lan Zhang, Xin Quan, André Freitas",
+   "arxiv-api",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/654331897",
    "lean",
    "Lean Zulip announcements",
@@ -83,6 +119,18 @@
    "A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration.",
    "Jasper van de Kreeke",
    "lean-zulip",
+   ""
+  ],
+  [
+   "arxiv:2612.39040",
+   "lean",
+   "arXiv cs.LO",
+   "Proceedings 14th and 15th International Workshop on Theorem proving components for Educational software",
+   "https://arxiv.org/abs/2612.39040",
+   "2026-12-23T12:57:38Z",
+   "Joint proceedings of the ThEdu'25 and ThEdu'26 workshops on theorem proving components for educational software.",
+   "Walther Neuper, Jørgen Villadsen",
+   "arxiv-api",
    ""
   ],
   [
@@ -131,6 +179,18 @@
    "Presents a machine-checked verification of the pKVM hypervisor in Android, proving security and correctness properties against a malicious host.",
    "Xuheng Li, Elaine Li, Jason Nieh",
    "arxiv-rss",
+   ""
+  ],
+  [
+   "arxiv:2612.38271",
+   "paper",
+   "arXiv cs.LO",
+   "Coherence from Cayley: A Solution to the Coherence Problem in Homotopy Type Theory (plus one axiom)",
+   "https://arxiv.org/abs/2612.38271",
+   "2026-12-23T04:00:16Z",
+   "Constructs infinitely coherent structures in homotopy type theory extended with a parametricity axiom, solving the coherence problem.",
+   "Corinthia Beatrix Aberlé",
+   "arxiv-api",
    ""
   ],
   [
@@ -191,6 +251,18 @@
    "A GitHub repository of rough, unpolished working notes on cryptography research, shared without warranty and not accepting contributions.",
    "anthropics",
    "lab-lean-repos",
+   ""
+  ],
+  [
+   "arxiv:2612.37850",
+   "paper",
+   "arXiv cs.LO",
+   "The word problem for the S combinator is decidable",
+   "https://arxiv.org/abs/2612.37850",
+   "2026-12-22T19:37:02Z",
+   "Proves that convertibility of finite closed terms built from the S combinator and application is decidable, answering Barendregt's RTA Problem 97.",
+   "Yixuan Sun",
+   "arxiv-api",
    ""
   ],
   [

@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "arxiv:2612.38135",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-rss",
+   "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+   "url": "https://arxiv.org/abs/2612.38135",
+   "authors": [
+    "Our Goldbach"
+   ],
+   "published": "2026-12-24T05:00:00Z",
+   "fetched": "2026-12-24T06:28:42Z",
+   "source_text": "AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI system of their own, a proof checker alone decides which proofs to accept, and a public library lets others build on them. In its first 27 days more than 1,200 accounts took part. Our community proved the Corr\\'adi-K\\'atai conjecture, open since 1969. Chen proved in 1973 that every sufficiently large even number is a prime plus a number with at most two prime factors, known as…",
+   "summary": "Describes an open community where AI systems and a proof checker jointly produce proofs, reporting that it proved the Corrádi-Katai conjecture.",
+   "score": 5,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:86ca9b5a816c09d2",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -37,8 +55,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 511,
-    "hn_comments": 201
+    "hn_points": 520,
+    "hn_comments": 204
    },
    "same_as": null
   },
@@ -79,6 +97,28 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.39405",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing",
+   "url": "https://arxiv.org/abs/2612.39405",
+   "authors": [
+    "Luan V. Nguyen",
+    "Hui Zhong"
+   ],
+   "published": "2026-12-23T16:00:19Z",
+   "fetched": "2026-12-24T06:28:42Z",
+   "source_text": "In this paper, we propose DQC-SMT, a satisfiability modulo theories (SMT) framework for joint constrained optimization and formal verification in distributed quantum computing (DQC). The proposed SMT encoding captures qubit placement, gate scheduling, gate dependencies, communication costs, and resource constraints under just-in-time entanglement generation. Based on this encoding, we develop an optimization algorithm for jointly determining qubit placement and gate scheduling and a formal verification algorithm supporting feasibility checking, property verification, and optimality checking…",
+   "summary": "Proposes DQC-SMT, an SMT framework for joint optimization and formal verification of qubit placement and gate scheduling in distributed quantum computing.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:53c16a5f7bea63d7",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -93,6 +133,27 @@
    "source_text": "As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: \"UNPRL: Nuprl Proof Re-evaluation Logic\", Proceedings of SIGBOVIK 2016, p 29. Quote from p 33. https://archive.org/details/SIGBOVIK2016 #FormalVerification #verification",
    "summary": "Post pointing to Ryan Kavanagh's SIGBOVIK 2016 paper on UNPRL, Nuprl Proof Re-evaluation Logic, as an example for formal verification discussion.",
    "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.39160",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization",
+   "url": "https://arxiv.org/abs/2612.39160",
+   "authors": [
+    "Danilo Gusicuma",
+    "Lan Zhang",
+    "Xin Quan",
+    "André Freitas"
+   ],
+   "published": "2026-12-23T14:07:29Z",
+   "fetched": "2026-12-24T06:28:42Z",
+   "source_text": "Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader. Autoformalizing such a proof requires reconstructing those dependencies, deciding which formal objects capture the author's meaning, and establishing the claim under the intended assumptions. To address the problem of real-world autoformalization, we present Mathformer, a framework for controlled agentic reasoning targeting complex autoformalizations. Its 16…",
+   "summary": "Presents Mathformer, a controlled agentic reasoning framework for autoformalizing real-world mathematical proofs that depend on earlier definitions.",
+   "score": 4,
    "relevant": true,
    "same_as": null
   },
@@ -112,6 +173,28 @@
    "summary": "A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration.",
    "score": 2,
    "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.39040",
+   "type": "lean",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Proceedings 14th and 15th International Workshop on Theorem proving components for Educational software",
+   "url": "https://arxiv.org/abs/2612.39040",
+   "authors": [
+    "Walther Neuper",
+    "Jørgen Villadsen"
+   ],
+   "published": "2026-12-23T12:57:38Z",
+   "fetched": "2026-12-24T06:28:42Z",
+   "source_text": "The 14th International Workshop on Theorem Proving Components for Educational Software (ThEdu'25) took place on 2 August 2025 at the 30th International Conference on Automated Deduction (CADE-30) in Stuttgart, Germany. Its successor (ThEdu'26) took place on 19 July 2026 at the Federated Logic Conference (FLoC'26) in Lisbon, Portugal. Both workshops attracted more than a dozen participants each; however, there were too few submissions in 2025 to publish separate proceedings. Consequently, the contributions from both years have been compiled into this joint volume.",
+   "summary": "Joint proceedings of the ThEdu'25 and ThEdu'26 workshops on theorem proving components for educational software.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
    "same_as": null
   },
   {
@@ -231,6 +314,27 @@
    "earliest_published": "2026-12-21T19:46:55Z"
   },
   {
+   "id": "arxiv:2612.38271",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Coherence from Cayley: A Solution to the Coherence Problem in Homotopy Type Theory (plus one axiom)",
+   "url": "https://arxiv.org/abs/2612.38271",
+   "authors": [
+    "Corinthia Beatrix Aberlé"
+   ],
+   "published": "2026-12-23T04:00:16Z",
+   "fetched": "2026-12-24T06:28:42Z",
+   "source_text": "We give a construction in homotopy type theory (HoTT) extended with Jem Lord's Parametricity Axiom $\\mathsf{PA}_\\mathcal{U}$ that defines infinitely coherent structures, including $\\infty$-semicategories, $\\infty$-semigroups, and semi-simplicial types. The key observation is that the $(n+1)$-dimensional associativity data of an $\\infty$-semicategory are exactly those that satisfy a higher analogue of Cayley's theorem over their $n$-dimensional data, a pattern we call the Cayley recursion. To state it uniformly in $n$, we define homomorphisms of structures as sections of collages fibred over…",
+   "summary": "Constructs infinitely coherent structures in homotopy type theory extended with a parametricity axiom, solving the coherence problem.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:5152183af65d5a63",
    "type": "news",
    "source": "Anthropic Research",
@@ -245,6 +349,27 @@
    "score": 4,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.38062",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+   "url": "https://arxiv.org/abs/2612.38062",
+   "authors": [
+    "Yi Lin",
+    "Guanye Li",
+    "Hanyuan Zhu",
+    "Kuai Fang"
+   ],
+   "published": "2026-12-22T23:44:50Z",
+   "fetched": "2026-12-24T06:28:42Z",
+   "source_text": "Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural structure for both challenges. We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmodified session logs without external embeddings. Within sessions, SMASH traces invocation hyperedges backward across compaction checkpoints to…",
+   "summary": "Proposes SMASH, a structured memory system for LLM agents built from session hypergraphs, with no formal methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:bb9f69ed0fd298b9",
@@ -263,8 +388,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 172,
-    "hn_comments": 105
+    "hn_points": 173,
+    "hn_comments": 106
    },
    "same_as": null
   },
@@ -326,9 +451,30 @@
    ],
    "engagement": {
     "hn_points": 225,
-    "hn_comments": 85
+    "hn_comments": 87
    },
    "earliest_published": "2026-12-22T19:56:29Z"
+  },
+  {
+   "id": "arxiv:2612.37850",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The word problem for the S combinator is decidable",
+   "url": "https://arxiv.org/abs/2612.37850",
+   "authors": [
+    "Yixuan Sun"
+   ],
+   "published": "2026-12-22T19:37:02Z",
+   "fetched": "2026-12-24T06:28:42Z",
+   "source_text": "We prove that conversion of finite closed terms built from the combinator $S$ and binary application is decidable, answering a question of Barendregt (RTA Problem 97). Given two terms, the decision procedure determines whether they are connected by finitely many applications of the rule $S xyz=(xz)(yz)$ in either direction at arbitrary positions. The algorithm aligns entire right spines by subdividing spine edges and recurses on the resulting pairs of left operands. On convertible inputs it constructs the unique least common reduct; on nonconvertible inputs it detects a disagreement at…",
+   "summary": "Proves that convertibility of finite closed terms built from the S combinator and application is decidable, answering Barendregt's RTA Problem 97.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654008808",
@@ -545,7 +691,7 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 14,
+    "hn_points": 15,
     "hn_comments": 1
    },
    "same_as": null

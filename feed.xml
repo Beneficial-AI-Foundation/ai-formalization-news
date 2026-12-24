@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-24T03:22:32Z</updated>
+ <updated>2026-12-24T06:28:42Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.38135</id>
+  <title>Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier</title>
+  <link href="https://arxiv.org/abs/2612.38135" rel="alternate" />
+  <published>2026-12-24T05:00:00Z</published>
+  <updated>2026-12-24T05:00:00Z</updated>
+  <author>
+   <name>Our Goldbach</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes an open community where AI systems and a proof checker jointly produce proofs, reporting that it proved the Corrádi-Katai conjecture. (arXiv cs.AI)</summary>
+ </entry>
  <entry>
   <id>https://github.com/AxiomMath/AbcDConjecture</id>
   <title>AxiomMath/AbcDConjecture: Lean 4 formalization of A. Granville, The abc…d-conjecture</title>
@@ -58,6 +70,21 @@
   <summary type="text">Preprint by Lazar Milikic et al. on formal theorem proving with Lean world models. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.39405</id>
+  <title>DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing</title>
+  <link href="https://arxiv.org/abs/2612.39405" rel="alternate" />
+  <published>2026-12-23T16:00:19Z</published>
+  <updated>2026-12-23T16:00:19Z</updated>
+  <author>
+   <name>Luan V. Nguyen</name>
+  </author>
+  <author>
+   <name>Hui Zhong</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes DQC-SMT, an SMT framework for joint optimization and formal verification of qubit placement and gate scheduling in distributed quantum computing. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://bayes.club/@zerology/117836400726778816</id>
   <title>As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: "UNPRL: Nuprl…</title>
   <link href="https://bayes.club/@zerology/117836400726778816" rel="alternate" />
@@ -70,6 +97,27 @@
   <summary type="text">Post pointing to Ryan Kavanagh's SIGBOVIK 2016 paper on UNPRL, Nuprl Proof Re-evaluation Logic, as an example for formal verification discussion. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.39160</id>
+  <title>Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization</title>
+  <link href="https://arxiv.org/abs/2612.39160" rel="alternate" />
+  <published>2026-12-23T14:07:29Z</published>
+  <updated>2026-12-23T14:07:29Z</updated>
+  <author>
+   <name>Danilo Gusicuma</name>
+  </author>
+  <author>
+   <name>Lan Zhang</name>
+  </author>
+  <author>
+   <name>Xin Quan</name>
+  </author>
+  <author>
+   <name>André Freitas</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents Mathformer, a controlled agentic reasoning framework for autoformalizing real-world mathematical proofs that depend on earlier definitions. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897</id>
   <title>Lean proving platform: software development with Talmenta</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897" rel="alternate" />
@@ -80,6 +128,21 @@
   </author>
   <category term="lean" />
   <summary type="text">A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.39040</id>
+  <title>Proceedings 14th and 15th International Workshop on Theorem proving components for Educational software</title>
+  <link href="https://arxiv.org/abs/2612.39040" rel="alternate" />
+  <published>2026-12-23T12:57:38Z</published>
+  <updated>2026-12-23T12:57:38Z</updated>
+  <author>
+   <name>Walther Neuper</name>
+  </author>
+  <author>
+   <name>Jørgen Villadsen</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Joint proceedings of the ThEdu'25 and ThEdu'26 workshops on theorem proving components for educational software. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Mathlib.20roadmap.20experiment/near/654271679</id>
@@ -145,6 +208,18 @@
   <summary type="text">Presents a machine-checked verification of the pKVM hypervisor in Android, proving security and correctness properties against a malicious host. (arXiv cs.CR)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.38271</id>
+  <title>Coherence from Cayley: A Solution to the Coherence Problem in Homotopy Type Theory (plus one axiom)</title>
+  <link href="https://arxiv.org/abs/2612.38271" rel="alternate" />
+  <published>2026-12-23T04:00:16Z</published>
+  <updated>2026-12-23T04:00:16Z</updated>
+  <author>
+   <name>Corinthia Beatrix Aberlé</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Constructs infinitely coherent structures in homotopy type theory extended with a parametricity axiom, solving the coherence problem. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://www.anthropic.com/research/tools-for-a-golden-library</id>
   <title>Tools for building a golden library for all of mathematics</title>
   <link href="https://www.anthropic.com/research/tools-for-a-golden-library" rel="alternate" />
@@ -203,6 +278,18 @@
   </author>
   <category term="blog" />
   <summary type="text">A GitHub repository of rough, unpolished working notes on cryptography research, shared without warranty and not accepting contributions. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.37850</id>
+  <title>The word problem for the S combinator is decidable</title>
+  <link href="https://arxiv.org/abs/2612.37850" rel="alternate" />
+  <published>2026-12-22T19:37:02Z</published>
+  <updated>2026-12-22T19:37:02Z</updated>
+  <author>
+   <name>Yixuan Sun</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proves that convertibility of finite closed terms built from the S combinator and application is decidable, answering Barendregt's RTA Problem 97. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20Draftboard.3A.20bidirectional.20visual.20editor/near/654008808</id>
@@ -609,81 +696,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A Mastodon post asks how many people use model checking and formal verification to tighten agentic AI loops and whether this is real yet. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.204.20formalization.20of.20P.20vs.20NP.20under.20the.20Clay.20rules/near/653311840</id>
-  <title>Lean 4 formalization of P vs NP under the Clay rules</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.204.20formalization.20of.20P.20vs.20NP.20under.20the.20Clay.20rules/near/653311840" rel="alternate" />
-  <published>2026-12-20T17:37:58Z</published>
-  <updated>2026-12-20T17:37:58Z</updated>
-  <author>
-   <name>Eaden Xu</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean 4 formalization of P vs NP under Clay rules 1.1–1.3, with a main theorem on derivability under a consistency premise, and a request for review of the… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.33466</id>
-  <title>Lean Proofs of Two Generalizations of the Brocard-Ramanujan Conjecture</title>
-  <link href="https://arxiv.org/abs/2612.33466" rel="alternate" />
-  <published>2026-12-20T16:41:04Z</published>
-  <updated>2026-12-20T16:41:04Z</updated>
-  <author>
-   <name>Florent Tariolle</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Machine-checked Lean 4 proofs classifying solutions to factorial and Gauss factorial equations generalizing Brocard-Ramanujan. (arXiv math.NT)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/FLT.20Speedrun/near/653267174</id>
-  <title>FLT Speedrun</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/FLT.20Speedrun/near/653267174" rel="alternate" />
-  <published>2026-12-20T14:45:16Z</published>
-  <updated>2026-12-20T14:45:16Z</updated>
-  <author>
-   <name>Andrew Sutherland</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Zulip discussion about compressing the OAI formal proof of Fermat's Last Theorem and an upcoming FLT speedrun contest. (Lean Zulip discussions)</summary>
- </entry>
- <entry>
-  <id>https://github.com/momonpya/eggshell</id>
-  <title>Eggshell: Agent memory as a cache invalidation problem (Lean 4, no LLM calls)</title>
-  <link href="https://github.com/momonpya/eggshell" rel="alternate" />
-  <published>2026-12-20T13:08:24Z</published>
-  <updated>2026-12-20T13:08:24Z</updated>
-  <author>
-   <name>momonpya</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Eggshell, a Lean 4 project that frames agent memory as cache invalidation with no LLM calls, shared on Hacker News with few comments. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117818741038707966</id>
-  <title>Formalising computability and complexity theory in interactive theorem provers: models, methods, and emerging directions. ~ Setareh Harfi…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117818741038707966" rel="alternate" />
-  <published>2026-12-20T12:55:17Z</published>
-  <updated>2026-12-20T12:55:17Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Survey of formalising computability and complexity theory in interactive theorem provers such as Rocq, Isabelle and Lean, covering models, methods and… (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.26449</id>
-  <title>A Lean Proof of the Brocard-Ramanujan Conjecture</title>
-  <link href="https://arxiv.org/abs/2612.26449" rel="alternate" />
-  <published>2026-12-16T12:12:19Z</published>
-  <updated>2026-12-20T13:22:36Z</updated>
-  <author>
-   <name>Florent Tariolle</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a machine-checked Lean 4 proof resolving the Brocard-Ramanujan problem (Erdős problem #398) for n!+1 being a square. (arXiv math.NT, and 1 related item)</summary>
-  <content type="text">Presents a machine-checked Lean 4 proof resolving the Brocard-Ramanujan problem (Erdős problem #398) for n!+1 being a square. (arXiv math.NT)
-
-Related items:
-- A Lean proof of the Brocard-Ramanujan conjecture. ~ Florent Tariolle. https://arxiv.org/abs/2612.26449v1 #LeanProver #LeanLang #ITP #Math (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117818696906829327</content>
  </entry>
 </feed>
