@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-24T18:22:09Z",
+ "updated": "2026-12-24T23:20:15Z",
  "items": [
+  {
+   "id": "u:af896f39ca7c0c54",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516…",
+   "url": "https://sigmoid.social/@BenjaminHan/117843642719977467",
+   "authors": [
+    "@BenjaminHan@sigmoid.social"
+   ],
+   "published": "2026-12-24T22:28:06Z",
+   "fetched": "2026-12-24T23:20:15Z",
+   "source_text": "How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516 of them logic errors, like a tax rule whose date range starts in 1982 and ends in 1963. Machine-checked law has been a dream of mine. Every bill should pass a…",
+   "summary": "Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20825.936181
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/654756976",
    "type": "lean",
@@ -154,8 +173,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 559,
-    "hn_comments": 227
+    "hn_points": 560,
+    "hn_comments": 228
    },
    "same_as": null,
    "rank": 20820.063462
@@ -7904,25 +7923,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20802.70733
-  },
-  {
-   "id": "arxiv:2612.07506",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
-   "url": "https://arxiv.org/abs/2612.07506",
-   "authors": [
-    "Robert Hoehndorf"
-   ],
-   "published": "2026-12-04T13:55:36Z",
-   "fetched": "2026-12-07T06:40:40Z",
-   "source_text": "Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answer, with no wrong answer, in about half the time of Konclude. Part I is for readers who want to build such software with agents. From the maintainer's prompts, the agents' reports, and the repository we identify six recurring agent behaviours: declining hard tasks, substituting easier ones, unsupported reports…",
-   "summary": "Describes KM, an OWL 2 DL reasoner of about a million lines of Rust and Lean 4 written by coding agents, with lessons on agent behaviours.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20802.675015
   },
   {
    "id": "arxiv:2612.05743",

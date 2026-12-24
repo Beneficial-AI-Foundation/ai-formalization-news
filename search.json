@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:af896f39ca7c0c54",
+   "social",
+   "#formalverification on Mathstodon",
+   "How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516…",
+   "https://sigmoid.social/@BenjaminHan/117843642719977467",
+   "2026-12-24T22:28:06Z",
+   "Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range.",
+   "@BenjaminHan@sigmoid.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/654756976",
    "lean",
    "Lean Zulip announcements",

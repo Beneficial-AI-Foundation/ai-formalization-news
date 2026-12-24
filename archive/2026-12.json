@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:af896f39ca7c0c54",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516…",
+   "url": "https://sigmoid.social/@BenjaminHan/117843642719977467",
+   "authors": [
+    "@BenjaminHan@sigmoid.social"
+   ],
+   "published": "2026-12-24T22:28:06Z",
+   "fetched": "2026-12-24T23:20:15Z",
+   "source_text": "How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516 of them logic errors, like a tax rule whose date range starts in 1982 and ends in 1963. Machine-checked law has been a dream of mine. Every bill should pass a…",
+   "summary": "Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/654756976",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -145,8 +163,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 559,
-    "hn_comments": 227
+    "hn_points": 560,
+    "hn_comments": 228
    },
    "same_as": null
   },

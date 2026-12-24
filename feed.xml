@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-24T18:22:09Z</updated>
+ <updated>2026-12-24T23:20:15Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://sigmoid.social/@BenjaminHan/117843642719977467</id>
+  <title>How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516…</title>
+  <link href="https://sigmoid.social/@BenjaminHan/117843642719977467" rel="alternate" />
+  <published>2026-12-24T22:28:06Z</published>
+  <updated>2026-12-24T22:28:06Z</updated>
+  <author>
+   <name>@BenjaminHan@sigmoid.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976</id>
   <title>Ix: certified x86 compilation and zkSTARKs for Lean</title>
@@ -684,21 +696,5 @@ Related items:
 
 Related items:
 - Weekly reads: Dec 14 – Dec 20, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117823866869735481</content>
- </entry>
- <entry>
-  <id>https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315</id>
-  <title>Rocq4All: a verified type checker for the type theories of Lean and Rocq</title>
-  <link href="https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315" rel="alternate" />
-  <published>2026-12-16T16:59:42Z</published>
-  <updated>2026-12-21T08:26:31Z</updated>
-  <author>
-   <name>mattam82</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq. (Rocq Discourse, and 1 related item)</summary>
-  <content type="text">Release of Rocq4All, a type checker for the type theories of Lean and Rocq, verified in Rocq on a fork of MetaRocq. (Rocq Discourse)
-
-Related items:
-- Rocq4All: A certified kernel for Lean and Rocq https://galilei.com/research/who-specs-the-provers/ Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117823172015138607</content>
  </entry>
 </feed>
