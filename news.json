@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-24T11:20:28Z",
+ "updated": "2026-12-24T12:25:21Z",
  "items": [
+  {
+   "id": "u:4df511d9b16f26fd",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lean 4 and Mathlib source of Math 3.0: a formal statement and a checked proof for each definition and theorem of the handbook. ~ Duc-Tam…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117841258613554415",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-24T12:21:48Z",
+   "fetched": "2026-12-24T12:25:21Z",
+   "source_text": "Lean 4 and Mathlib source of Math 3.0: a formal statement and a checked proof for each definition and theorem of the handbook. ~ Duc-Tam Nguyen. https://github.com/tamnd/math3-lean #LeanProver #Math",
+   "summary": "A Lean 4 and Mathlib formalization of Math 3.0 providing a checked proof for each definition and theorem of the handbook, released on GitHub.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:bb39c4fb31307b42",
+   "group": "u:bb39c4fb31307b42",
+   "rank": 20822.540444
+  },
   {
    "id": "u:bb39c4fb31307b42",
    "type": "social",
@@ -19,6 +39,7 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
+   "group": "u:bb39c4fb31307b42",
    "rank": 20822.540444
   },
   {
@@ -76,7 +97,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 542,
+    "hn_points": 543,
     "hn_comments": 213
    },
    "same_as": null,

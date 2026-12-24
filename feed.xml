@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-24T11:20:28Z</updated>
+ <updated>2026-12-24T12:25:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -14,12 +14,16 @@
   <title>Math 3.0 is a handbook of all of mathematics, from counting to current research. Each volume has the text with complete proofs, the…</title>
   <link href="https://mathstodon.xyz/@Jose_A_Alonso/117840865476560664" rel="alternate" />
   <published>2026-12-24T10:41:49Z</published>
-  <updated>2026-12-24T10:41:49Z</updated>
+  <updated>2026-12-24T12:25:21Z</updated>
   <author>
    <name>@Jose_A_Alonso@mathstodon.xyz</name>
   </author>
   <category term="social" />
-  <summary type="text">Math 3.0 is a mathematics handbook whose volumes include a Lean proof for each formal statement, shared on the Lean Mastodon channel. (#leanprover on Mathstodon)</summary>
+  <summary type="text">Math 3.0 is a mathematics handbook whose volumes include a Lean proof for each formal statement, shared on the Lean Mastodon channel. (#leanprover on Mathstodon, and 1 related item)</summary>
+  <content type="text">Math 3.0 is a mathematics handbook whose volumes include a Lean proof for each formal statement, shared on the Lean Mastodon channel. (#leanprover on Mathstodon)
+
+Related items:
+- Lean 4 and Mathlib source of Math 3.0: a formal statement and a checked proof for each definition and theorem of the handbook. ~ Duc-Tam… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117841258613554415</content>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.38135</id>
