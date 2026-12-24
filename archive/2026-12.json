@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/654756976",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Ix: certified x86 compilation and zkSTARKs for Lean",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976",
+   "authors": [
+    "J.C. Burnham"
+   ],
+   "published": "2026-12-24T17:37:29Z",
+   "fetched": "2026-12-24T18:22:09Z",
+   "source_text": "Hi Lean community, I'm excited to share with all of you our alpha release of our Ix *argument-carrying code* system for Lean: - Release blog post: https://argument.xyz/blog/ix-0-5/ - Repository: https://github.com/argumentcomputer/ix We have coined the term *argument-carrying* to describe a particular instantiation of the *proof-carrying code* paradigm of Necula & Lee, but here using transparent cryptographic certificates rather than proof artifacts directly. Originally we conceived of this as purely a technique for improving typechecking reuse and caching, as described in our previous…",
+   "summary": "Alpha release of Ix, an argument-carrying code system for Lean using transparent cryptographic certificates for certified x86 compilation and typechecking…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:7eb1d353cb4c8184",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -127,8 +145,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 553,
-    "hn_comments": 219
+    "hn_points": 555,
+    "hn_comments": 220
    },
    "same_as": null
   },

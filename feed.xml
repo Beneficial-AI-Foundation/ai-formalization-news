@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-24T13:20:38Z</updated>
+ <updated>2026-12-24T18:22:09Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976</id>
+  <title>Ix: certified x86 compilation and zkSTARKs for Lean</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976" rel="alternate" />
+  <published>2026-12-24T17:37:29Z</published>
+  <updated>2026-12-24T17:37:29Z</updated>
+  <author>
+   <name>J.C. Burnham</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Alpha release of Ix, an argument-carrying code system for Lean using transparent cryptographic certificates for certified x86 compilation and typechecking… (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117841308661292782</id>
   <title>Learning Lean through architecture - Volume 2: The limits of automated proof. ~ Madhav Dhiman. https://doi.org/10.5281/zenodo.23073217…</title>
@@ -688,17 +700,5 @@ Related items:
 
 Related items:
 - Rocq4All: A certified kernel for Lean and Rocq https://galilei.com/research/who-specs-the-provers/ Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117823172015138607</content>
- </entry>
- <entry>
-  <id>https://words.filippo.io/yubikey-agent-pqc</id>
-  <title>Yubikey-Agent, Now with Post-Quantum SSH Keys</title>
-  <link href="https://words.filippo.io/yubikey-agent-pqc" rel="alternate" />
-  <published>2026-12-21T01:59:29Z</published>
-  <updated>2026-12-21T01:59:29Z</updated>
-  <author>
-   <name>todsacerdoti</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Yubikey-agent gains post-quantum SSH keys, a cryptography update discussed on Hacker News; no AI or formal methods link is stated. (Hacker News (200+ points))</summary>
  </entry>
 </feed>

@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/654756976",
+   "lean",
+   "Lean Zulip announcements",
+   "Ix: certified x86 compilation and zkSTARKs for Lean",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976",
+   "2026-12-24T17:37:29Z",
+   "Alpha release of Ix, an argument-carrying code system for Lean using transparent cryptographic certificates for certified x86 compilation and typechecking…",
+   "J.C. Burnham",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:7eb1d353cb4c8184",
    "social",
    "#leanprover on Mathstodon",
