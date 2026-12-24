@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-24T00:36:50Z</updated>
+ <updated>2026-12-24T03:22:32Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -143,6 +143,18 @@
   </author>
   <category term="paper" />
   <summary type="text">Presents a machine-checked verification of the pKVM hypervisor in Android, proving security and correctness properties against a malicious host. (arXiv cs.CR)</summary>
+ </entry>
+ <entry>
+  <id>https://www.anthropic.com/research/tools-for-a-golden-library</id>
+  <title>Tools for building a golden library for all of mathematics</title>
+  <link href="https://www.anthropic.com/research/tools-for-a-golden-library" rel="alternate" />
+  <published>2026-12-23T00:00:00Z</published>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <author>
+   <name>Anthropic Research</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Anthropic engineers and mathematicians formalize the current state of quantum topology in Lean, with a guest post by David Jordan. (Anthropic Research)</summary>
  </entry>
  <entry>
   <id>https://tellviolet.com/</id>
@@ -327,6 +339,18 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">The PNT+ Lean project for prime number theorem formalizations is archived, with its material moved into Mathlib and Tau Ceti, and users are told to update… (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://chakibbelgaid.com/writing/rattle-zlib-energy</id>
+  <title>Where the joules go in verified code: Rattle's zlib, measured</title>
+  <link href="https://chakibbelgaid.com/writing/rattle-zlib-energy" rel="alternate" />
+  <published>2026-12-22T15:28:53Z</published>
+  <updated>2026-12-22T15:28:53Z</updated>
+  <author>
+   <name>chakibbelgaid</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">A blog post measuring the energy use of Rattle's verified zlib implementation, with a Hacker News discussion linked. (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@errXiv/117830123060123367</id>
@@ -661,38 +685,5 @@ Related items:
 
 Related items:
 - A Lean proof of the Brocard-Ramanujan conjecture. ~ Florent Tariolle. https://arxiv.org/abs/2612.26449v1 #LeanProver #LeanLang #ITP #Math (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117818696906829327</content>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117818671980345800</id>
-  <title>Formalising Aristotle’s modal syllogistic in Isabelle/HOL. ~ Karol Wapniarski. https://platform.openjournals.nl/PAC/article/download/28678/…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117818671980345800" rel="alternate" />
-  <published>2026-12-20T12:37:43Z</published>
-  <updated>2026-12-20T12:37:43Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Describes a formalisation of Aristotle's modal syllogistic logic in Isabelle/HOL. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.32969</id>
-  <title>From Developer Intent to Verified File Systems via Joint Code-and-Proof Generation</title>
-  <link href="https://arxiv.org/abs/2612.32969" rel="alternate" />
-  <published>2026-12-20T07:35:53Z</published>
-  <updated>2026-12-20T07:35:53Z</updated>
-  <author>
-   <name>Hengbin Zhang</name>
-  </author>
-  <author>
-   <name>Jiutao Mao</name>
-  </author>
-  <author>
-   <name>Yubin Xia</name>
-  </author>
-  <author>
-   <name>Dong Du</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes generative verified systems that jointly produce code and proofs for verified file systems from developer intent. (arXiv cs.OS)</summary>
  </entry>
 </feed>

@@ -134,6 +134,18 @@
    ""
   ],
   [
+   "u:5152183af65d5a63",
+   "news",
+   "Anthropic Research",
+   "Tools for building a golden library for all of mathematics",
+   "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "2026-12-23T00:00:00Z",
+   "Anthropic engineers and mathematicians formalize the current state of quantum topology in Lean, with a guest post by David Jordan.",
+   "",
+   "anthropic-research",
+   ""
+  ],
+  [
    "u:bb9f69ed0fd298b9",
    "news",
    "Hacker News",
@@ -299,6 +311,18 @@
    "The PNT+ Lean project for prime number theorem formalizations is archived, with its material moved into Mathlib and Tau Ceti, and users are told to update…",
    "Alex Kontorovich",
    "lean-zulip",
+   ""
+  ],
+  [
+   "u:8347a1b271754fd9",
+   "blog",
+   "Hacker News",
+   "Where the joules go in verified code: Rattle's zlib, measured",
+   "https://chakibbelgaid.com/writing/rattle-zlib-energy",
+   "2026-12-22T15:28:53Z",
+   "A blog post measuring the energy use of Rattle's verified zlib implementation, with a Hacker News discussion linked.",
+   "chakibbelgaid",
+   "hackernews",
    ""
   ],
   [

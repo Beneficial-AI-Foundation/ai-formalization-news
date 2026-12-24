@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T00:36:50Z",
+ "updated": "2026-12-24T03:22:32Z",
  "items": [
   {
    "id": "u:86ca9b5a816c09d2",
@@ -38,8 +38,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 437,
-    "hn_comments": 180
+    "hn_points": 476,
+    "hn_comments": 189
    },
    "same_as": null,
    "rank": 20820.063462
@@ -214,6 +214,23 @@
    "rank": 20825.077744
   },
   {
+   "id": "u:5152183af65d5a63",
+   "type": "news",
+   "source": "Anthropic Research",
+   "source_id": "anthropic-research",
+   "title": "Tools for building a golden library for all of mathematics",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "authors": [],
+   "published": "2026-12-23T00:00:00Z",
+   "fetched": "2026-12-24T03:22:32Z",
+   "source_text": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+   "summary": "Anthropic engineers and mathematicians formalize the current state of quantum topology in Lean, with a guest post by David Jordan.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20824.0
+  },
+  {
    "id": "u:bb9f69ed0fd298b9",
    "type": "news",
    "source": "Hacker News",
@@ -295,7 +312,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 222,
+    "hn_points": 224,
     "hn_comments": 85
    },
    "earliest_published": "2026-12-22T19:56:29Z",
@@ -494,6 +511,29 @@
    "relevant": true,
    "same_as": null,
    "rank": 20823.677211
+  },
+  {
+   "id": "u:8347a1b271754fd9",
+   "type": "blog",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Where the joules go in verified code: Rattle's zlib, measured",
+   "url": "https://chakibbelgaid.com/writing/rattle-zlib-energy",
+   "authors": [
+    "chakibbelgaid"
+   ],
+   "published": "2026-12-22T15:28:53Z",
+   "fetched": "2026-12-24T03:22:32Z",
+   "source_text": "Link: https://chakibbelgaid.com/writing/rattle-zlib-energy/. Discussed on Hacker News: 8 points, 0 comments. https://news.ycombinator.com/item?id=51008110",
+   "summary": "A blog post measuring the energy use of Rattle's verified zlib implementation, with a Hacker News discussion linked.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 8,
+    "hn_comments": 0
+   },
+   "same_as": null,
+   "rank": 20820.806898
   },
   {
    "id": "u:e7e03ac29923d15f",
@@ -7883,42 +7923,6 @@
    },
    "earliest_published": "2026-12-03T19:00:00Z",
    "rank": 20804.791667
-  },
-  {
-   "id": "u:5011191f2f5c4482",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Finite-time blow-up in compressible Navier–Stokes (Lean)",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Finite-time.20blow-up.20in.20compressible.20Navier.E2.80.93Stokes.20.28Lean.29/near/645986863",
-   "authors": [
-    "Andrey Borovikov"
-   ],
-   "published": "2026-12-04T01:59:50Z",
-   "fetched": "2026-12-04T02:27:35Z",
-   "source_text": "This Lean project formalizes two theorems from my preprint on finite-time blow-up in the three-dimensional compressible Navier–Stokes equations with constant viscosity. Both solutions share an exactly self-similar core in which viscosity contributes to the balance up to blow-up. One solution has smooth exterior forcing and finite relative energy. The other is unforced and has infinite total energy, with finite energy on every bounded ball. The project builds without `sorry`. Both theorems depend only on Lean’s standard axioms (`propext`, `Classical.choice`, and `Quot.sound`) and the axioms…",
-   "summary": "A Lean project formalizing two blow-up theorems for the compressible Navier–Stokes equations; the formalization is mechanised, so this is relevant rather than…",
-   "score": 1,
-   "relevant": false,
-   "same_as": null,
-   "rank": 20791.083218
-  },
-  {
-   "id": "u:3c06088f03f7a123",
-   "type": "news",
-   "source": "Forsyte, TU Wien",
-   "source_id": "forsyte",
-   "title": "TU Wien Informatics Wins €12.5M in FWF Funding",
-   "url": "https://example.org/news/2026-12-04",
-   "authors": [],
-   "published": "2026-12-04T00:00:00Z",
-   "fetched": "2026-12-07T10:21:50Z",
-   "source_text": "Three TU Wien Informatics projects at the intersection of cybersecurity and AI (CertiSec, SPyCoDe, and the Logic and Algorithms doctoral program) have won more than €12.5 million in FWF funding. The grants support research on certified security for autonomous systems, cryptographic foundations for privacy, and the theory of logic in the age of AI. Read the full news item here.",
-   "summary": "TU Wien Informatics reports more than €12.5M in FWF funding for projects on certified security for autonomous systems, cryptographic privacy foundations and…",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20802.094738
   },
   {
    "id": "arxiv:2612.05754",
