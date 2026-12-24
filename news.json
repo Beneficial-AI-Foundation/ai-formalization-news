@@ -154,8 +154,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 556,
-    "hn_comments": 224
+    "hn_points": 558,
+    "hn_comments": 225
    },
    "same_as": null,
    "rank": 20820.063462
@@ -470,11 +470,11 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 177,
+    "hn_points": 178,
     "hn_comments": 112
    },
    "same_as": null,
-   "rank": 20822.434474
+   "rank": 20822.441806
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654080594",
