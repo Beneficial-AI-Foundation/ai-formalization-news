@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:7eb1d353cb4c8184",
+   "social",
+   "#leanprover on Mathstodon",
+   "Learning Lean through architecture - Volume 2: The limits of automated proof. ~ Madhav Dhiman. https://doi.org/10.5281/zenodo.23073217…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117841308661292782",
+   "2026-12-24T12:34:31Z",
+   "Volume 2 of a Lean-based learning text by Madhav Dhiman on the limits of automated proof, published on Zenodo.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:f0e9872fcf33a3d5",
+   "social",
+   "#leanprover on Mathstodon",
+   "Learning Lean through architecture - Volume 1: Introduction to mathematical proofs and Lean 4. ~ Madhav Dhiman…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117841300090538965",
+   "2026-12-24T12:32:20Z",
+   "Volume 1 of a Lean 4 learning text by Madhav Dhiman introducing mathematical proofs, published on Zenodo.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "u:4df511d9b16f26fd",
    "social",
    "#leanprover on Mathstodon",

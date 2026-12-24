@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updated": "2026-12-24T12:25:21Z",
+ "updated": "2026-12-24T13:20:38Z",
  "items": [
+  {
+   "id": "u:7eb1d353cb4c8184",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Learning Lean through architecture - Volume 2: The limits of automated proof. ~ Madhav Dhiman. https://doi.org/10.5281/zenodo.23073217…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117841308661292782",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-24T12:34:31Z",
+   "fetched": "2026-12-24T13:20:38Z",
+   "source_text": "Learning Lean through architecture - Volume 2: The limits of automated proof. ~ Madhav Dhiman. https://doi.org/10.5281/zenodo.23073217 #LeanProver #LeanLang #Logic #Math",
+   "summary": "Volume 2 of a Lean-based learning text by Madhav Dhiman on the limits of automated proof, published on Zenodo.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20822.618707
+  },
+  {
+   "id": "u:f0e9872fcf33a3d5",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Learning Lean through architecture - Volume 1: Introduction to mathematical proofs and Lean 4. ~ Madhav Dhiman…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117841300090538965",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-24T12:32:20Z",
+   "fetched": "2026-12-24T13:20:38Z",
+   "source_text": "Learning Lean through architecture - Volume 1: Introduction to mathematical proofs and Lean 4. ~ Madhav Dhiman. https://zenodo.org/records/25591966 #LeanProver #LeanLang #Logic #Math",
+   "summary": "Volume 1 of a Lean 4 learning text by Madhav Dhiman introducing mathematical proofs, published on Zenodo.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20822.617191
+  },
   {
    "id": "u:4df511d9b16f26fd",
    "type": "social",
@@ -97,7 +135,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 543,
+    "hn_points": 545,
     "hn_comments": 213
    },
    "same_as": null,
@@ -414,7 +452,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 175,
-    "hn_comments": 110
+    "hn_comments": 111
    },
    "same_as": null,
    "rank": 20822.419796
@@ -7886,51 +7924,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20805.580081
-  },
-  {
-   "id": "arxiv:2612.07376",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Directed Multi-Relational GCNs for Premise Selection in Lean",
-   "url": "https://arxiv.org/abs/2612.07376",
-   "authors": [
-    "Shu Miao",
-    "Zichen Wang",
-    "Anjie Dong",
-    "Yishan Wu",
-    "Zaiwen Wen"
-   ],
-   "published": "2026-12-04T12:21:05Z",
-   "fetched": "2026-12-07T06:40:40Z",
-   "source_text": "Premise selection is a central bottleneck for interactive theorem proving over large formal libraries. Semantic similarity can miss syntactic roles that govern premise applicability, while Lean elaboration can give similar expressions different tree representations through implicit arguments and typeclass evidence. We present R-DGCN, which learns from expression graphs designed to reduce this variation while retaining role distinctions. Retrieval preprocessing reduces recurring expression-tree variation. Typed edges encode constructor-field roles, and paired reverse edges expose subterms to…",
-   "summary": "R-DGCN, a graph neural network for premise selection in Lean, learns from normalized expression graphs with typed edges to aid theorem proving.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20805.514641
-  },
-  {
-   "id": "u:25f57eee5f102a34",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117727719283906153",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-04T11:07:15Z",
-   "fetched": "2026-12-04T11:21:09Z",
-   "source_text": "Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune its 17 million lines of code). ~ Zack Savitsky. https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof #LeanProver…",
-   "summary": "Science article on a global mathematicians' effort to verify and prune an AI-generated Riemann proof of 17 million lines of code.",
-   "score": 5,
-   "relevant": true,
-   "same_as": null,
-   "also_from": [
-    "mathstodon-itp"
-   ],
-   "rank": 20807.716865
   },
   {
    "id": "arxiv:2612.05743",
