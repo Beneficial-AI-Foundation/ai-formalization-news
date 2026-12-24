@@ -1832,9 +1832,11 @@ def test_a_matching_replay_shows_no_server_text(tmp_path, monkeypatch, network, 
     out = capsys.readouterr()
     assert "PLANTED" not in out.out + out.err and "Traceback" not in out.out + out.err
     assert "lines of errors, not shown" in out.out and "files match the recording" in out.out
+    logged = int(re.search(r"wrote (\d+) log lines", out.out)[1])
     assert run_module.main(["--replay", str(clean_copy(tmp_path, folder)), "--diagnostics"]) == 0
     out = capsys.readouterr()
     assert "PLANTED-SERVER-TEXT" in out.out and "Traceback" in out.out
+    assert len(out.out.splitlines()) == logged + 1  # each line of the traceback was counted
 
 
 def test_free_text_attributes_and_body_numbers_are_not_shown(tmp_path, monkeypatch, network, small):

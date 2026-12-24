@@ -1156,7 +1156,8 @@ def _forms(value: str) -> set[bytes]:
     Python quotes it in an error (a file or a line is also searched once percent-decoded, which
     covers other percent encodings)."""
     found = {value, quote(value, safe=""), quote_plus(value), json.dumps(value)[1:-1],
-             json.dumps(value, ensure_ascii=False)[1:-1], repr(value)[1:-1]}
+             json.dumps(value, ensure_ascii=False)[1:-1], repr(value)[1:-1], repr('"' + value)[2:-1]}
+    found |= {writable(f) for f in found}  # a warning is logged through `writable`
     return {f.encode("utf-8", "surrogatepass") for f in found if f}
 
 
@@ -1229,12 +1230,14 @@ def shown_log(text: str, recorder: Recorder | None) -> str:
 def _end_with(error: BaseException, recorder: Recorder | None) -> int:
     """End the command with an error that stopped its run: raised as it is, unless a line of the
     traceback Python would print for it must not be shown (`shown_log`). Then the rest of the
-    traceback is printed here, and the exit status is 1, as for an error raised."""
+    traceback is printed here, with the error's type, which never quotes a reply, and the exit
+    status is 1, as for an error raised."""
     text = "".join(traceback.format_exception(error))
     shown = shown_log(text, recorder)
     if shown == text:
         raise error
     print(shown.rstrip("\n"), file=sys.stderr)
+    print(f"[log] the run stopped with {type(error).__name__}", file=sys.stderr)
     return 1
 
 
@@ -1307,9 +1310,9 @@ def _schema_from(path: Path) -> Iterator[None]:
 
 
 def _check_outputs(data_dir: Path, cookie_values: set[str]) -> None:
-    """After a recorded run that finished, search the files it manages (what the hourly job
-    commits, caches and publishes) for every credential in the environment and every cookie value
-    the run saw (`published_secrets`). A find, or a search that cannot finish, is
+    """After a run that finished, recorded or not, search the files it manages (what the hourly
+    job commits, caches and publishes) for every credential in the environment and every cookie
+    value the run saw (`published_secrets`). A find, or a search that cannot finish, is
     CredentialInOutput: the files must not be published (D57)."""
     try:
         leaked = published_secrets(data_dir, cookie_values)
@@ -1497,7 +1500,8 @@ def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_
 def unrecorded_command(cfg: Config, *, data_dir: Path, no_claude: bool, ignore_schedule: bool) -> int:
     """`python -m news.run` without `--record`, such as the hourly job's second try: each line of the
     log is printed as it comes, unless it holds a credential or a cookie value (`shown_log`), and
-    an error that stops the run is raised under the same condition (`_end_with`)."""
+    an error that stops the run is raised under the same condition (`_end_with`). The files of a
+    run that finished are searched as after a recorded one: 1 when they must not be published."""
     recorder = Recorder(None)
     try:
         with util.exclusive_run("run"):
@@ -1509,6 +1513,14 @@ def unrecorded_command(cfg: Config, *, data_dir: Path, no_claude: bool, ignore_s
                 util.end_session()
     except BaseException as e:
         return _end_with(e, recorder)
+    try:  # the run wrote its files: search them, as after a recorded run
+        if recorder.cookies_missed:
+            raise CredentialInOutput("the run's files could not be searched for every cookie value the run "
+                                     "saw, so they must not be published")
+        _check_outputs(data_dir, recorder.cookie_values)
+    except CredentialInOutput as e:
+        print(f"[run] {writable(str(e))}", file=sys.stderr)
+        return 1
     return 0
 
 
@@ -2086,10 +2098,10 @@ def replay(folder: Path, *, log: Callable[[str], None] = print) -> tuple[Path, l
 def replay_command(folder: Path, diagnostics: bool = False) -> int:
     """`python -m news.run --replay DIR`: 0 when the replay matches, 1 when a valid recording
     disagrees with the run, 2 when the bundle cannot be replayed. Messages name events, paths,
-    lengths and hashes, never text from a request or reply. The replayed run's own log and
-    anything it writes to stderr (a traceback, which can quote a reply) are counted, not shown,
-    unless `diagnostics` is set; so is an error that stops the replayed run (exit 1), which then
-    shows only its type, and with `diagnostics` is raised as it is."""
+    lengths and hashes, never text from a request or reply. The replayed run's own log
+    (with a parser's traceback, which can quote a reply) and anything it writes to stderr are
+    counted, not shown, unless `diagnostics` is set; so is an error that stops the replayed run
+    (exit 1), which then shows only its type, and with `diagnostics` is raised as it is."""
     lines: list[str] = []
     captured = io.StringIO()
     log: Callable[[str], None] = print if diagnostics else lines.append
@@ -2111,7 +2123,8 @@ def replay_command(folder: Path, diagnostics: bool = False) -> int:
         return 1
     finally:
         if not diagnostics:
-            print(f"[replay] the replayed run wrote {len(lines)} log lines and "
+            logged = sum(line.count("\n") + 1 for line in lines)
+            print(f"[replay] the replayed run wrote {logged} log lines and "
                   f"{len(captured.getvalue().splitlines())} lines of errors, not shown (--diagnostics shows them)")
     if problems:
         print("[replay] the files differ from the recording:\n  " + "\n  ".join(problems), file=sys.stderr)

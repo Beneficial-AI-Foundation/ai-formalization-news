@@ -15,6 +15,7 @@ import stat
 import subprocess
 import sys
 import time
+import traceback
 from datetime import timedelta
 from pathlib import Path
 from urllib.parse import quote, urlsplit
@@ -344,16 +345,30 @@ def main_of(tmp_path: Path, network, config: Path, recorded: bool) -> int:
 @pytest.mark.parametrize("recorded", [True, False])
 def test_a_parsers_traceback_does_not_show_a_cookie_value(tmp_path, monkeypatch, network, capsys, recorded):
     """A parser's error quotes the cookie Xena set. The run goes on and its files are clean, so its
-    log is shown: with the traceback, where it can be read what failed, less the line that quotes."""
+    log is shown: with the traceback as Python writes it, less the line that quotes."""
     def broken(items, validator):
-        raise ValueError(f"cannot read {COOKIE!r}")
+        raise ValueError(f"cannot read {COOKIE!r}\nwith the pattern \\d+")
 
     monkeypatch.setattr(fetch, "prepare_items", broken)
     assert main_of(tmp_path, network, write_config(tmp_path, "xena"), recorded) == 0
     out, err = capsys.readouterr()
     assert COOKIE not in out + err and out.count(HIDDEN_COOKIE) == 1
     assert "[error] xena: unexpected error while reading the reply\nTraceback (most recent call last):\n" in out
-    assert ", in broken\n" in out and "\n[done] " in out
+    assert ", in broken\n" in out and "\nwith the pattern \\d+\n" in out and "\n[done] " in out
+
+
+@pytest.mark.parametrize("text", ["pla'nted\\mark\u00e9r", 'tag="x" val=abc\'def12345'])
+def test_a_parsers_traceback_does_not_show_an_unusual_credential(tmp_path, monkeypatch, network, capsys, text):
+    """One that Python writes with backslashes when an error quotes the text around it."""
+    def broken(items, validator):
+        raise ValueError(f"cannot read {text!r}")
+
+    monkeypatch.setenv("ANTHROPIC_AUTH_TOKEN", text.removeprefix('tag="x" val='))
+    monkeypatch.setattr(fetch, "prepare_items", broken)
+    assert main_of(tmp_path, network, write_config(tmp_path, "xena"), recorded=False) == 0
+    out, err = capsys.readouterr()
+    assert "cannot read" not in (out + err).replace('f"cannot read {text!r}"', "")
+    assert out.count("[log] a line is not shown, as it holds ANTHROPIC_AUTH_TOKEN") == 1
 
 
 @pytest.mark.parametrize("interrupted", [False, True])
@@ -376,10 +391,30 @@ def test_a_run_that_stops_does_not_show_a_cookie_value(tmp_path, monkeypatch, ne
     assert COOKIE not in out + err
     assert "[ok] xena: HTTP 200" in out and out.count(HIDDEN_COOKIE) == 1
     assert ", in stopping\n" in err and err.count(HIDDEN_COOKIE) == 1
-    assert err.endswith("KeyboardInterrupt\n") == interrupted
+    assert ("\nKeyboardInterrupt\n" in err) == interrupted
+    assert err.endswith(f"\n[log] the run stopped with {'KeyboardInterrupt' if interrupted else 'ValueError'}\n")
 
 
-@pytest.mark.parametrize("quoted_as", [str, repr, json.dumps, quote])
+def test_a_recording_that_fails_too_adds_nothing_to_the_runs_error(tmp_path, monkeypatch, network):
+    """Python would print the second error after the search, as the context of the run's own."""
+    def broken(*args, **kwargs):
+        raise ValueError("the run's own error")
+
+    def full(*args, **kwargs):
+        raise OSError(28, "No space left on device")
+
+    monkeypatch.setattr(run_module.build, "build_outputs", broken)
+    monkeypatch.setattr(record, "_write_bundle", full)
+    with pytest.raises(ValueError, match="the run's own error") as caught:
+        recorded_main(tmp_path, network, write_config(tmp_path, "xena"), tmp_path / "data")
+    assert "No space left" not in "".join(traceback.format_exception(caught.value))
+
+
+def quoted_in_a_warning(value: str) -> str:
+    return util.writable(repr(value))
+
+
+@pytest.mark.parametrize("quoted_as", [str, repr, json.dumps, quote, quoted_in_a_warning])
 def test_a_log_line_is_searched_for_a_credential_in_each_form(monkeypatch, quoted_as):
     value = "pla'nted\\mark\u00e9r"
     monkeypatch.setenv("ANTHROPIC_AUTH_TOKEN", value)
@@ -389,16 +424,26 @@ def test_a_log_line_is_searched_for_a_credential_in_each_form(monkeypatch, quote
 
 
 def test_a_log_that_cannot_be_searched_is_not_shown(tmp_path, monkeypatch, network, capsys):
-    """A reply's cookie values could not be kept: the run without a recording goes on, and nothing
-    it logs from then on is shown."""
+    """A reply's cookie values could not be kept: the run without a recording goes on, nothing it
+    logs from then on is shown, and its files must not be published (exit 1)."""
     def broken(*args):
         raise ValueError("no")
 
     monkeypatch.setattr(record, "_cookie_values", broken)
-    assert main_of(tmp_path, network, write_config(tmp_path, "xena"), recorded=False) == 0
+    assert main_of(tmp_path, network, write_config(tmp_path, "xena"), recorded=False) == 1
     assert set(capsys.readouterr().out.splitlines()) == {
         "[log] not shown: it could not be searched for every cookie value the run saw"}
     assert (tmp_path / "data" / "news.json").exists()
+
+
+def test_the_files_of_a_run_without_a_recording_are_searched_too(tmp_path, monkeypatch, network, capsys):
+    """A cookie value in them: they must not be published (exit 1), as after a recorded run."""
+    fresh_clock(monkeypatch)
+    network.answer = Sources(xena_failures=0, xena_body=xena_quoting(COOKIE))
+    assert run_module.main(["--no-claude", "--config", str(write_config(tmp_path, "xena")),
+                            "--data-dir", str(tmp_path / "data")]) == 1
+    out, err = capsys.readouterr()
+    assert "must not be published: a cookie value in meta.json" in err and COOKIE not in out + err
 
 
 def test_a_search_of_the_runs_files_that_cannot_finish_fails_the_step(tmp_path, monkeypatch, network, capsys):

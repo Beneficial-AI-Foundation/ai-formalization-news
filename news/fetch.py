@@ -289,7 +289,7 @@ def fetch_sources(
             # for credentials as every line is (news/record.py, `shown_log`).
             rep.status, rep.error = "error", "unexpected error while reading the reply"
             log(f"[error] {src.id}: {rep.error}")
-            log(writable(traceback.format_exc().rstrip("\n")))
+            log(traceback.format_exc().rstrip("\n").encode("utf-8", "backslashreplace").decode("utf-8"))
             note_last_post(src, st, rep, [], now)
     if not only:
         if resume_at is None and ran_out:
