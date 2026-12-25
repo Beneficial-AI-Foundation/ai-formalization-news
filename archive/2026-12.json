@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "arxiv:2612.39998",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-rss",
+   "title": "A Formal Semantics of Mojo 1.2 and Its Ownership Checker",
+   "url": "https://arxiv.org/abs/2612.39998",
+   "authors": [
+    "Mark Utting"
+   ],
+   "published": "2026-12-25T05:00:00Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "Mojo is a new systems programming language that combines Python-like syntax with value ownership, argument conventions, first-class origins and as-soon-as-possible (ASAP) destruction of values. Its memory-safety rules are described in prose and by the behaviour of a rapidly evolving compiler; there is no formal specification. We report on a formalisation in Isabelle/HOL of the ownership system plus a subset of the Mojo language, micro-Mojo, that is large enough to exhibit the interesting ownership phenomena but small enough to be tractable: a big-step semantics (a clocked definitional…",
+   "summary": "Isabelle/HOL formalisation of Mojo's ownership system and a subset of the language, with a big-step semantics.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:42607cc62fa81ddc",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -39,6 +57,71 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.41391",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "CoreCalc: A Core Sequent Calculus Tool",
+   "url": "https://arxiv.org/abs/2612.41391",
+   "authors": [
+    "Jørgen Villadsen"
+   ],
+   "published": "2026-12-24T18:33:08Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+   "summary": "CoreCalc, an Isabelle formalization of a sequent calculus for propositional logic, proved sound and complete, used in teaching.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.41388",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL",
+   "url": "https://arxiv.org/abs/2612.41388",
+   "authors": [
+    "Terru Stübinger",
+    "Henriette Färber"
+   ],
+   "published": "2026-12-24T18:32:49Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL. It offers powerful proof automation (among a plethora of other features). Ordinarily, this is a strong advantage of Isabelle in its use as a tool. However, at the same time it presents a challenge for teaching its use in formalising mathematics: powerful automation can easily obscure the basic underlying mechanics of a proof assistant, and thus lead a beginner's still-developing understanding astray. Likewise, Isabelle's version of HOL has…",
+   "summary": "MiniHOL, a minimal object logic in Isabelle/HOL designed for teaching practical formalisation work without heavy automation.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.41380",
+   "type": "paper",
+   "source": "arXiv cs.CY",
+   "source_id": "arxiv-api",
+   "title": "Teaching Isabelle to Secondary-School Students: A Case Study",
+   "url": "https://arxiv.org/abs/2612.41380",
+   "authors": [
+    "Paul Baumgartner",
+    "Daniel Luckhardt"
+   ],
+   "published": "2026-12-24T18:28:45Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "In German secondary education, students' exposure to proof-writing is typically limited to simple term rewriting, informal arguments, and the use of computer algebra systems. The Deutsche SchuelerAkademie is a program offering intensive academic level summer courses to secondary-school students in their final two years before graduation. Within this context, a course aimed at teaching students the basics of Isabelle/HOL was conducted, culminating in the formalization of the students' own correctness proof of the RSA cryptosystem. The authors participated in this course, one as a student and…",
+   "summary": "Case study of a German summer course teaching secondary-school students Isabelle/HOL, culminating in a formalized RSA correctness proof.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/654756976",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -55,6 +138,25 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.41268",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+   "url": "https://arxiv.org/abs/2612.41268",
+   "authors": [
+    "Recep Kerem Çelik",
+    "Can Göloğlu"
+   ],
+   "published": "2026-12-24T17:07:58Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection. We show the score can rank inputs backwards even when embeddings look healthy. On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error…",
+   "summary": "Analysis of Jacobian volume as a density score for out-of-distribution detection in Gaussianized JEPA encoders, with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "u:7eb1d353cb4c8184",
@@ -181,7 +283,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 564,
+    "hn_points": 565,
     "hn_comments": 231
    },
    "same_as": null
@@ -512,6 +614,27 @@
    "score": 1,
    "relevant": false,
    "hidden": true
+  },
+  {
+   "id": "arxiv:2612.39772",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+   "url": "https://arxiv.org/abs/2612.39772",
+   "authors": [
+    "Shaotong Sun"
+   ],
+   "published": "2026-12-22T23:22:44Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear…",
+   "summary": "Machine-checked Lean 4 proof that a single-layer linear-attention transformer can simulate any partial recursive function via chain-of-thought decoding.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
   },
   {
    "id": "u:bb9f69ed0fd298b9",
@@ -895,8 +1018,8 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 202,
-    "hn_comments": 85
+    "hn_points": 205,
+    "hn_comments": 86
    }
   },
   {
@@ -8926,6 +9049,26 @@
     "arxiv-rss"
    ],
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.39996",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "TScert: Foundational Type-Safety Verification for Strict TypeScript",
+   "url": "https://arxiv.org/abs/2612.39996",
+   "authors": [
+    "Cristiano Calcagno"
+   ],
+   "published": "2026-12-04T04:01:59Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "TypeScript's type checker intentionally admits unsound patterns (any, unchecked type assertions, covariant mutable arrays, bivariant methods, unchecked indexed reads), so tsc --strict-accepted programs can yield undefined at a string type or throw TypeError at runtime. We present TScert, an independent, foundational verifier for strict TypeScript backed by a mechanized operational calculus and soundness proof in Lean 4. TScert separates untrusted proposal synthesis from proved checking: a front end built on TypeScript's compiler API desugars strict TypeScript into a core AST; Lean…",
+   "summary": "TScert, a verifier for strict TypeScript with a mechanized operational calculus and soundness proof in Lean 4.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ]
   },
   {
    "id": "u:ae29117fc1dd82da",

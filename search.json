@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "arxiv:2612.39998",
+   "paper",
+   "arXiv cs.PL",
+   "A Formal Semantics of Mojo 1.2 and Its Ownership Checker",
+   "https://arxiv.org/abs/2612.39998",
+   "2026-12-25T05:00:00Z",
+   "Isabelle/HOL formalisation of Mojo's ownership system and a subset of the language, with a big-step semantics.",
+   "Mark Utting",
+   "arxiv-rss",
+   ""
+  ],
+  [
    "u:42607cc62fa81ddc",
    "social",
    "#formalverification on Mathstodon",
@@ -35,6 +47,42 @@
    "Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range.",
    "@BenjaminHan@sigmoid.social",
    "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "arxiv:2612.41391",
+   "paper",
+   "arXiv cs.LO",
+   "CoreCalc: A Core Sequent Calculus Tool",
+   "https://arxiv.org/abs/2612.41391",
+   "2026-12-24T18:33:08Z",
+   "CoreCalc, an Isabelle formalization of a sequent calculus for propositional logic, proved sound and complete, used in teaching.",
+   "Jørgen Villadsen",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.41388",
+   "paper",
+   "arXiv cs.LO",
+   "MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL",
+   "https://arxiv.org/abs/2612.41388",
+   "2026-12-24T18:32:49Z",
+   "MiniHOL, a minimal object logic in Isabelle/HOL designed for teaching practical formalisation work without heavy automation.",
+   "Terru Stübinger, Henriette Färber",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.41380",
+   "paper",
+   "arXiv cs.CY",
+   "Teaching Isabelle to Secondary-School Students: A Case Study",
+   "https://arxiv.org/abs/2612.41380",
+   "2026-12-24T18:28:45Z",
+   "Case study of a German summer course teaching secondary-school students Isabelle/HOL, culminating in a formalized RSA correctness proof.",
+   "Paul Baumgartner, Daniel Luckhardt",
+   "arxiv-api",
    ""
   ],
   [
@@ -299,6 +347,18 @@
    "An Archive of Formal Proofs entry computing the Schur number S(4) = 44 by replaying LRAT proofs in a kernel for machine-checked verification.",
    "",
    "afp",
+   ""
+  ],
+  [
+   "arxiv:2612.39772",
+   "paper",
+   "arXiv cs.LG",
+   "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+   "https://arxiv.org/abs/2612.39772",
+   "2026-12-22T23:22:44Z",
+   "Machine-checked Lean 4 proof that a single-layer linear-attention transformer can simulate any partial recursive function via chain-of-thought decoding.",
+   "Shaotong Sun",
+   "arxiv-api",
    ""
   ],
   [
@@ -4702,6 +4762,18 @@
    "2026-12-04T04:45:07Z",
    "DGPType is a Lean 4 verified checker that certifies or refutes whether a Python-written statistical data-generating process meets a method's assumptions.",
    "Lei Yang, Fei Jiang, Tianyu Ding, Yi Wang",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.39996",
+   "paper",
+   "arXiv cs.PL",
+   "TScert: Foundational Type-Safety Verification for Strict TypeScript",
+   "https://arxiv.org/abs/2612.39996",
+   "2026-12-04T04:01:59Z",
+   "TScert, a verifier for strict TypeScript with a mechanized operational calculus and soundness proof in Lean 4.",
+   "Cristiano Calcagno",
    "arxiv-api",
    ""
   ],

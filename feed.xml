@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-25T02:23:59Z</updated>
+ <updated>2026-12-25T06:29:01Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.39998</id>
+  <title>A Formal Semantics of Mojo 1.2 and Its Ownership Checker</title>
+  <link href="https://arxiv.org/abs/2612.39998" rel="alternate" />
+  <published>2026-12-25T05:00:00Z</published>
+  <updated>2026-12-25T05:00:00Z</updated>
+  <author>
+   <name>Mark Utting</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Isabelle/HOL formalisation of Mojo's ownership system and a subset of the language, with a big-step semantics. (arXiv cs.PL)</summary>
+ </entry>
  <entry>
   <id>https://welley.social/g/hndigest/@best/posts/pt_01mand52b3e64bjv79n6yve7zd</id>
   <title>Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL github.com · 16 points · 5 comments · HN thread TL;DR str is…</title>
@@ -32,6 +44,48 @@
   </author>
   <category term="social" />
   <summary type="text">Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.41391</id>
+  <title>CoreCalc: A Core Sequent Calculus Tool</title>
+  <link href="https://arxiv.org/abs/2612.41391" rel="alternate" />
+  <published>2026-12-24T18:33:08Z</published>
+  <updated>2026-12-24T18:33:08Z</updated>
+  <author>
+   <name>Jørgen Villadsen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">CoreCalc, an Isabelle formalization of a sequent calculus for propositional logic, proved sound and complete, used in teaching. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.41388</id>
+  <title>MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL</title>
+  <link href="https://arxiv.org/abs/2612.41388" rel="alternate" />
+  <published>2026-12-24T18:32:49Z</published>
+  <updated>2026-12-24T18:32:49Z</updated>
+  <author>
+   <name>Terru Stübinger</name>
+  </author>
+  <author>
+   <name>Henriette Färber</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">MiniHOL, a minimal object logic in Isabelle/HOL designed for teaching practical formalisation work without heavy automation. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.41380</id>
+  <title>Teaching Isabelle to Secondary-School Students: A Case Study</title>
+  <link href="https://arxiv.org/abs/2612.41380" rel="alternate" />
+  <published>2026-12-24T18:28:45Z</published>
+  <updated>2026-12-24T18:28:45Z</updated>
+  <author>
+   <name>Paul Baumgartner</name>
+  </author>
+  <author>
+   <name>Daniel Luckhardt</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Case study of a German summer course teaching secondary-school students Isabelle/HOL, culminating in a formalized RSA correctness proof. (arXiv cs.CY)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976</id>
@@ -318,6 +372,18 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">An Archive of Formal Proofs entry computing the Schur number S(4) = 44 by replaying LRAT proofs in a kernel for machine-checked verification. (Archive of Formal Proofs)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.39772</id>
+  <title>Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4</title>
+  <link href="https://arxiv.org/abs/2612.39772" rel="alternate" />
+  <published>2026-12-22T23:22:44Z</published>
+  <updated>2026-12-22T23:22:44Z</updated>
+  <author>
+   <name>Shaotong Sun</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Machine-checked Lean 4 proof that a single-layer linear-attention transformer can simulate any partial recursive function via chain-of-thought decoding. (arXiv cs.LG)</summary>
  </entry>
  <entry>
   <id>https://tellviolet.com/</id>
@@ -610,87 +676,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">SREORG reorganizes Hoare-style formal specifications for LLM-generated code, grounded in lattice theory, to improve specification validation for verification. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.36429</id>
-  <title>Decision Robustness under Imperfect Evidence in Neuro-Symbolic Clinical Systems</title>
-  <link href="https://arxiv.org/abs/2612.36429" rel="alternate" />
-  <published>2026-12-22T07:10:38Z</published>
-  <updated>2026-12-22T07:10:38Z</updated>
-  <author>
-   <name>Zenan Huang</name>
-  </author>
-  <author>
-   <name>Chao Li</name>
-  </author>
-  <author>
-   <name>Zhihao Tang</name>
-  </author>
-  <author>
-   <name>Jiaqi Wu</name>
-  </author>
-  <author>
-   <name>Jun Zhao</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Introduces MedRust, a formally verified Rust framework checking decision robustness of neuro-symbolic clinical rules applied to language-model-extracted… (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384</id>
-  <title>lean-hardware-float</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean-hardware-float/near/653758384" rel="alternate" />
-  <published>2026-12-22T03:50:45Z</published>
-  <updated>2026-12-22T03:50:45Z</updated>
-  <author>
-   <name>Kim Morrison</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Announces lean-hardware-float, a Lean description of IEEE 754 floating-point results as x86-64 and AArch64 hardware computes them, tested on real hardware. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://vitalik.eth.link/general/2026/05/18/fv.html</id>
-  <title>A shallow dive into formal verification – Vitalik Buterin</title>
-  <link href="https://vitalik.eth.link/general/2026/05/18/fv.html" rel="alternate" />
-  <published>2026-12-19T00:45:48Z</published>
-  <updated>2026-12-21T17:20:51Z</updated>
-  <author>
-   <name>gurjeet</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">Vitalik Buterin's shallow introduction to formal verification, shared on Hacker News with few points and no comments. (Hacker News, and 1 related item)</summary>
-  <content type="text">Vitalik Buterin's shallow introduction to formal verification, shared on Hacker News with few points and no comments. (Hacker News)
-
-Related items:
-- A shallow dive into formal verification – Vitalik Buterin https://vitalik.eth.link/general/2026/05/18/fv.html Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117825390063594068</content>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.35042</id>
-  <title>From Reduction-Free to Algorithmic Normalisation in Dependent Type Theory</title>
-  <link href="https://arxiv.org/abs/2612.35042" rel="alternate" />
-  <published>2026-12-21T15:38:48Z</published>
-  <updated>2026-12-21T15:38:48Z</updated>
-  <author>
-   <name>Thiago Felicissimo</name>
-  </author>
-  <author>
-   <name>Meven Lennon-Bertrand</name>
-  </author>
-  <author>
-   <name>Yann Leray</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Shows algorithmic normalisation for dependent type theory can be proven from reduction-free normalisation plus injectivity and disjointness of type formers. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4.20lens/near/653501868</id>
-  <title>lean4 lens</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/lean4.20lens/near/653501868" rel="alternate" />
-  <published>2026-12-21T12:08:43Z</published>
-  <updated>2026-12-21T12:08:43Z</updated>
-  <author>
-   <name>Dimka Yilrit</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean 4 Lens is a free Chrome extension adding an inline Lean 4 sandbox and highlight-to-explain glossary to lean-lang.org documentation. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

@@ -1,7 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-24T06:28:42Z",
+ "updated": "2026-12-25T06:29:01Z",
  "items": [
+  {
+   "id": "arxiv:2612.41268",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+   "url": "https://arxiv.org/abs/2612.41268",
+   "authors": [
+    "Recep Kerem Çelik",
+    "Can Göloğlu"
+   ],
+   "published": "2026-12-24T17:07:58Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection. We show the score can rank inputs backwards even when embeddings look healthy. On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error…",
+   "summary": "Analysis of Jacobian volume as a density score for out-of-distribution detection in Gaussianized JEPA encoders, with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20811.713866
+  },
   {
    "id": "arxiv:2612.35751",
    "type": "paper",

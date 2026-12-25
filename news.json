@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-25T02:23:59Z",
+ "updated": "2026-12-25T06:29:01Z",
  "items": [
+  {
+   "id": "arxiv:2612.39998",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-rss",
+   "title": "A Formal Semantics of Mojo 1.2 and Its Ownership Checker",
+   "url": "https://arxiv.org/abs/2612.39998",
+   "authors": [
+    "Mark Utting"
+   ],
+   "published": "2026-12-25T05:00:00Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "Mojo is a new systems programming language that combines Python-like syntax with value ownership, argument conventions, first-class origins and as-soon-as-possible (ASAP) destruction of values. Its memory-safety rules are described in prose and by the behaviour of a rapidly evolving compiler; there is no formal specification. We report on a formalisation in Isabelle/HOL of the ownership system plus a subset of the Mojo language, micro-Mojo, that is large enough to exhibit the interesting ownership phenomena but small enough to be tractable: a big-step semantics (a clocked definitional…",
+   "summary": "Isabelle/HOL formalisation of Mojo's ownership system and a subset of the language, with a big-step semantics.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20823.303071
+  },
   {
    "id": "u:42607cc62fa81ddc",
    "type": "social",
@@ -39,6 +58,74 @@
    "relevant": true,
    "same_as": null,
    "rank": 20825.936181
+  },
+  {
+   "id": "arxiv:2612.41391",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "CoreCalc: A Core Sequent Calculus Tool",
+   "url": "https://arxiv.org/abs/2612.41391",
+   "authors": [
+    "Jørgen Villadsen"
+   ],
+   "published": "2026-12-24T18:33:08Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+   "summary": "CoreCalc, an Isabelle formalization of a sequent calculus for propositional logic, proved sound and complete, used in teaching.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20822.867747
+  },
+  {
+   "id": "arxiv:2612.41388",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL",
+   "url": "https://arxiv.org/abs/2612.41388",
+   "authors": [
+    "Terru Stübinger",
+    "Henriette Färber"
+   ],
+   "published": "2026-12-24T18:32:49Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL. It offers powerful proof automation (among a plethora of other features). Ordinarily, this is a strong advantage of Isabelle in its use as a tool. However, at the same time it presents a challenge for teaching its use in formalising mathematics: powerful automation can easily obscure the basic underlying mechanics of a proof assistant, and thus lead a beginner's still-developing understanding astray. Likewise, Isabelle's version of HOL has…",
+   "summary": "MiniHOL, a minimal object logic in Isabelle/HOL designed for teaching practical formalisation work without heavy automation.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20822.867527
+  },
+  {
+   "id": "arxiv:2612.41380",
+   "type": "paper",
+   "source": "arXiv cs.CY",
+   "source_id": "arxiv-api",
+   "title": "Teaching Isabelle to Secondary-School Students: A Case Study",
+   "url": "https://arxiv.org/abs/2612.41380",
+   "authors": [
+    "Paul Baumgartner",
+    "Daniel Luckhardt"
+   ],
+   "published": "2026-12-24T18:28:45Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "In German secondary education, students' exposure to proof-writing is typically limited to simple term rewriting, informal arguments, and the use of computer algebra systems. The Deutsche SchuelerAkademie is a program offering intensive academic level summer courses to secondary-school students in their final two years before graduation. Within this context, a course aimed at teaching students the basics of Isabelle/HOL was conducted, culminating in the formalization of the students' own correctness proof of the RSA cryptosystem. The authors participated in this course, one as a student and…",
+   "summary": "Case study of a German summer course teaching secondary-school students Isabelle/HOL, culminating in a formalized RSA correctness proof.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20822.864703
   },
   {
    "id": "zulip:leanprover.zulipchat.com/654756976",
@@ -192,7 +279,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 564,
+    "hn_points": 565,
     "hn_comments": 231
    },
    "same_as": null,
@@ -490,6 +577,28 @@
    "relevant": true,
    "same_as": null,
    "rank": 20824.0
+  },
+  {
+   "id": "arxiv:2612.39772",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+   "url": "https://arxiv.org/abs/2612.39772",
+   "authors": [
+    "Shaotong Sun"
+   ],
+   "published": "2026-12-22T23:22:44Z",
+   "fetched": "2026-12-25T06:29:01Z",
+   "source_text": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear…",
+   "summary": "Machine-checked Lean 4 proof that a single-layer linear-attention transformer can simulate any partial recursive function via chain-of-thought decoding.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20823.97412
   },
   {
    "id": "u:bb9f69ed0fd298b9",
@@ -877,8 +986,8 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 202,
-    "hn_comments": 85
+    "hn_points": 205,
+    "hn_comments": 86
    },
    "rank": 20818.687513
   },
@@ -7808,91 +7917,6 @@
    "rank": 20803.006913
   },
   {
-   "id": "arxiv:2612.08225",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
-   "url": "https://arxiv.org/abs/2612.08225",
-   "authors": [
-    "Ahmad B. Hassanat"
-   ],
-   "published": "2026-12-04T19:18:41Z",
-   "fetched": "2026-12-08T03:23:41Z",
-   "source_text": "In November 2026 Levent Alpöge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was written by Claude: about 300,000 lines of code that compile against Mathlib and prove Mathlib's RiemannHypothesis using only Lean's three standard axioms. Kernel checking does not by itself give mathematicians a human understanding of the argument, or a check that the formal statement says what is intended, and the readable edition is far longer…",
-   "summary": "Describes organising a distributed human audit of a Lean 4 development, with a readable rewrite of a Riemann hypothesis proof that compiles against Mathlib.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20805.804641
-  },
-  {
-   "id": "arxiv:2609.33066",
-   "type": "paper",
-   "source": "Hugging Face Daily Papers",
-   "source_id": "hf-daily-papers",
-   "title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
-   "url": "https://arxiv.org/abs/2609.33066",
-   "authors": [
-    "Volkan Dagli",
-    "Zerrin Dagli",
-    "Daghan Dagli",
-    "Volkan Dağlı"
-   ],
-   "published": "2026-12-04T19:00:00Z",
-   "fetched": "2026-12-08T21:20:39Z",
-   "source_text": "1 upvotes on Hugging Face. Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM). While feedforward ReLU verification is NP-complete via SMT and bound-propagation tools (Reluplex, Marabou, alpha,beta-CROWN, VNN-COMP), unbounded orbit halting over continuous domains is undecidable in the Blum-Shub-Smale model. We present Version 3 of our two-tier constant-storage procedural boundary verification bridge unifying FNS v4.0, OED v4.0…",
-   "summary": "Version 3 of a constant-storage procedural boundary verification bridge, with formal verification in Lean 4 and bare-metal validation, discussing neural…",
-   "score": 2,
-   "relevant": true,
-   "engagement": {
-    "hf_upvotes": 1
-   },
-   "same_as": null,
-   "rank": 20798.91712
-  },
-  {
-   "id": "arxiv:2612.07926",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-   "url": "https://arxiv.org/abs/2612.07926",
-   "authors": [
-    "Xinyu Guo",
-    "Zelin Zhao",
-    "Cassie S. Mitchell",
-    "Yongxin Chen"
-   ],
-   "published": "2026-12-04T18:31:24Z",
-   "fetched": "2026-12-07T06:40:40Z",
-   "source_text": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta…",
-   "summary": "UnderPar, an LLM agent harness entered in the Lean Refactor Arena, shortens Lean 4 proofs under a per-problem model budget while preserving statements.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20802.866543
-  },
-  {
-   "id": "arxiv:2612.07924",
-   "type": "paper",
-   "source": "arXiv math.AT",
-   "source_id": "arxiv-api",
-   "title": "The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again",
-   "url": "https://arxiv.org/abs/2612.07924",
-   "authors": [
-    "Pierre Cagne"
-   ],
-   "published": "2026-12-04T18:29:22Z",
-   "fetched": "2026-12-07T06:40:40Z",
-   "source_text": "Brunerie's number is the integer $n$ such that $π_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/n\\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $π_3(\\mathbb{S}^2)\\cong\\mathbb{Z}$ of the Whitehead product $[i_2,i_2]\\inπ_3(\\mathbb{S}^2)$, where $i_2\\inπ_2(\\mathbb{S}^2)$ is the class of the identity map of $\\mathbb{S}^2$. We give a new proof that $n=\\pm2$, based on the James-Hopf map $H:\\mathsf{J}(\\mathbb{S}^1)\\to\\mathsf{J}(\\mathbb{S}^2)$ between James constructions, which model the loop spaces $Ω\\mathbb{S}^2$ and $Ω\\mathbb{S}^3$. We use the abelianized form…",
-   "summary": "Gives a new proof in homotopy type theory that Brunerie's number is -2 (up to sign), using the James-Hopf invariant in univalent foundations.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20805.770394
-  },
-  {
    "id": "u:492dfff77440ce86",
    "type": "lean",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -7911,25 +7935,6 @@
    "same_as": "u:02d6fe1619a13427",
    "group": "u:492dfff77440ce86",
    "rank": 20809.813418
-  },
-  {
-   "id": "arxiv:2612.07590",
-   "type": "paper",
-   "source": "arXiv math.LO",
-   "source_id": "arxiv-api",
-   "title": "The Euler Bracket and \\texorpdfstring{$\\Proj$}{Proj}",
-   "url": "https://arxiv.org/abs/2612.07590",
-   "authors": [
-    "Geoffrey Mboya"
-   ],
-   "published": "2026-12-04T14:52:07Z",
-   "fetched": "2026-12-07T06:40:40Z",
-   "source_text": "The Euler bracket of a graded commutative algebra gives products in unequal degrees. We recover equal-degree products by cancellation against a lifted homogeneous element whose image is regular. For a standard graded algebra $R$, this identifies the functor of marked bracket quotients onto symmetric algebras of line bundles with the functor of points of $\\Proj R$, including over nonreduced bases. Stable kernels describe the fixed scheme of a graded automorphism. Normalized iterated brackets also test homogeneous relations in bounded degree. The accompanying Lean~4 package verifies the…",
-   "summary": "Shows the Euler bracket recovers equal-degree products and identifies Proj R functorially, with an accompanying Lean 4 package verifying the results.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20802.714263
   },
   {
    "id": "arxiv:2612.05743",
