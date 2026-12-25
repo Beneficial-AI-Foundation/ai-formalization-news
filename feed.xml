@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-24T23:20:15Z</updated>
+ <updated>2026-12-25T02:23:59Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://welley.social/g/hndigest/@best/posts/pt_01mand52b3e64bjv79n6yve7zd</id>
+  <title>Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL github.com · 16 points · 5 comments · HN thread TL;DR str is…</title>
+  <link href="https://welley.social/g/hndigest/@best/posts/pt_01mand52b3e64bjv79n6yve7zd" rel="alternate" />
+  <published>2026-12-25T01:30:54Z</published>
+  <updated>2026-12-25T01:30:54Z</updated>
+  <author>
+   <name>@best@welley.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Show HN post for str, an MIT-licensed x86-64 string library of 26 libc routines written in a custom SIMD DSL and verified with Z3. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://sigmoid.social/@BenjaminHan/117843642719977467</id>
   <title>How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516…</title>
@@ -680,21 +692,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Lean 4 Lens is a free Chrome extension adding an inline Lean 4 sandbox and highlight-to-explain glossary to lean-lang.org documentation. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117823860587640357</id>
-  <title>Lecturas de la semana: 14 dic – 20 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117823860587640357" rel="alternate" />
-  <published>2026-12-21T10:37:15Z</published>
-  <updated>2026-12-21T11:20:39Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Spanish-language weekly reading list for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics. (#leanprover on Mathstodon, and 1 related item)</summary>
-  <content type="text">A Spanish-language weekly reading list for Dec 14-20, 2026, covering Agda, Lean, Isabelle, Rocq and AI for mathematics. (#leanprover on Mathstodon)
-
-Related items:
-- Weekly reads: Dec 14 – Dec 20, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/21-weekly_reads/ #Agda #AI #AI4Math #Algorithms… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117823866869735481</content>
  </entry>
 </feed>

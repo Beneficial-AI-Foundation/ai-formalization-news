@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-24T23:20:15Z",
+ "updated": "2026-12-25T02:23:59Z",
  "items": [
+  {
+   "id": "u:42607cc62fa81ddc",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL github.com · 16 points · 5 comments · HN thread TL;DR str is…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01mand52b3e64bjv79n6yve7zd",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-25T01:30:54Z",
+   "fetched": "2026-12-25T02:23:59Z",
+   "source_text": "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL github.com · 16 points · 5 comments · HN thread TL;DR str is an MIT-licensed, dependency-free x86-64 library of 26 libc string and memory routines (memcpy, strlen, memmem, strstr, etc.) written in a custom SIMD DSL called…",
+   "summary": "Show HN post for str, an MIT-licensed x86-64 string library of 26 libc routines written in a custom SIMD DSL and verified with Z3.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20823.157863
+  },
   {
    "id": "u:af896f39ca7c0c54",
    "type": "social",
@@ -173,8 +192,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 560,
-    "hn_comments": 229
+    "hn_points": 562,
+    "hn_comments": 230
    },
    "same_as": null,
    "rank": 20820.063462
@@ -7904,25 +7923,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20802.714263
-  },
-  {
-   "id": "u:aa1921768805b08f",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "Feedback request: writing up AI-discovered results",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/583339-AI.20authored.20projects/topic/Feedback.20request.3A.20writing.20up.20AI-discovered.20results/near/646143510",
-   "authors": [
-    "Michael Righi"
-   ],
-   "published": "2026-12-04T14:42:08Z",
-   "fetched": "2026-12-04T18:24:14Z",
-   "source_text": "Discussed on the Lean Zulip in #AI authored projects: 15 messages from 5 people. Since the name of this channel is “AI authored projects” I hope this is an appropriate place to discuss… With the use of AI I believe I have solved 5 open math problems (all minor compared to RH) and I’m in the process of writing up the papers now. For each discovery my planned process is: 1) Push the lean and manuscript to a private GitHub repo. 2) Create a draft with manuscript and documents on Zenodo 3) Reach out to relevant mathematicians as a courtesy and for feedback if they wish 4) After a few days…",
-   "summary": "Lean Zulip thread where a researcher seeks feedback on writing up five AI-discovered results, with Lean code accompanying the manuscripts.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20802.70733
   },
   {
    "id": "arxiv:2612.05743",

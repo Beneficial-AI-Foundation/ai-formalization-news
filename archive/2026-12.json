@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:42607cc62fa81ddc",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL github.com · 16 points · 5 comments · HN thread TL;DR str is…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01mand52b3e64bjv79n6yve7zd",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-25T01:30:54Z",
+   "fetched": "2026-12-25T02:23:59Z",
+   "source_text": "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL github.com · 16 points · 5 comments · HN thread TL;DR str is an MIT-licensed, dependency-free x86-64 library of 26 libc string and memory routines (memcpy, strlen, memmem, strstr, etc.) written in a custom SIMD DSL called…",
+   "summary": "Show HN post for str, an MIT-licensed x86-64 string library of 26 libc routines written in a custom SIMD DSL and verified with Z3.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:af896f39ca7c0c54",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -163,8 +181,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 560,
-    "hn_comments": 229
+    "hn_points": 562,
+    "hn_comments": 230
    },
    "same_as": null
   },

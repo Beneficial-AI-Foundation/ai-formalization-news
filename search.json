@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:42607cc62fa81ddc",
+   "social",
+   "#formalverification on Mathstodon",
+   "Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL github.com · 16 points · 5 comments · HN thread TL;DR str is…",
+   "https://welley.social/g/hndigest/@best/posts/pt_01mand52b3e64bjv79n6yve7zd",
+   "2026-12-25T01:30:54Z",
+   "Show HN post for str, an MIT-licensed x86-64 string library of 26 libc routines written in a custom SIMD DSL and verified with Z3.",
+   "@best@welley.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:af896f39ca7c0c54",
    "social",
    "#formalverification on Mathstodon",
