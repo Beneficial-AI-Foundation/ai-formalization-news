@@ -182,7 +182,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 564,
-    "hn_comments": 230
+    "hn_comments": 231
    },
    "same_as": null
   },
@@ -890,7 +890,14 @@
    "summary": "Kevin Buzzard's post on the PhD system in pure mathematics, with no formalization or proof-checking angle in the excerpt.",
    "score": 1,
    "relevant": false,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "hackernews-top"
+   ],
+   "engagement": {
+    "hn_points": 202,
+    "hn_comments": 85
+   }
   },
   {
    "id": "u:1d0b7e1dbb6e6c9e",
