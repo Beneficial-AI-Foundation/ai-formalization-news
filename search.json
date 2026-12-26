@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:412c1ae152332af6",
+   "social",
+   "#agda on Mathstodon",
+   "Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in…",
+   "https://mathstodon.xyz/@mltt/117854828429315020",
+   "2026-12-26T21:52:47Z",
+   "Two preprints on semisimplicial types in homotopy type theory, with Agda code, one assuming univalence as the only axiom.",
+   "@mltt@mathstodon.xyz",
+   "mathstodon-agda",
+   ""
+  ],
+  [
    "arxiv:2612.39998",
    "paper",
    "arXiv cs.PL",

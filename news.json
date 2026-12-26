@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-25T06:29:01Z",
+ "updated": "2026-12-26T22:20:24Z",
  "items": [
+  {
+   "id": "u:412c1ae152332af6",
+   "type": "social",
+   "source": "#agda on Mathstodon",
+   "source_id": "mathstodon-agda",
+   "title": "Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in…",
+   "url": "https://mathstodon.xyz/@mltt/117854828429315020",
+   "authors": [
+    "@mltt@mathstodon.xyz"
+   ],
+   "published": "2026-12-26T21:52:47Z",
+   "fetched": "2026-12-26T22:20:24Z",
+   "source_text": "Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in which vertices, edges and triangles are arbitrary, and every higher layer is an arbitrary family of 4-types. The bound is sharp for the encoding used. 2. A note…",
+   "summary": "Two preprints on semisimplicial types in homotopy type theory, with Agda code, one assuming univalence as the only axiom.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20827.911655
+  },
   {
    "id": "arxiv:2612.39998",
    "type": "paper",
@@ -7891,30 +7910,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20803.069575
-  },
-  {
-   "id": "arxiv:2612.08350",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
-   "url": "https://arxiv.org/abs/2612.08350",
-   "authors": [
-    "Oren E. Hartstein",
-    "Denis F. Lim",
-    "Harsh Soni",
-    "Ke Zhang",
-    "Luiza Corpaci",
-    "Shivam Raval"
-   ],
-   "published": "2026-12-04T21:53:32Z",
-   "fetched": "2026-12-08T03:23:41Z",
-   "source_text": "Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search. We describe an experimental methodology that avoids this for a controlled class of statements. Deterministic renderers turn a formal statement into several matched natural-language versions. Models are asked to recover the formal statement from one of these versions, and their answers are graded against the original. This allows faithfulness to be measured exactly on text that describes everyday objects and actions, which…",
-   "summary": "Proposes a method to measure autoformalization faithfulness exactly by rendering formal statements into matched natural-language versions and grading…",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20803.006913
   },
   {
    "id": "u:492dfff77440ce86",

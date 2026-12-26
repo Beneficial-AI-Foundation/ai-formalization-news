@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-25T06:29:01Z</updated>
+ <updated>2026-12-26T22:20:24Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@mltt/117854828429315020</id>
+  <title>Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in…</title>
+  <link href="https://mathstodon.xyz/@mltt/117854828429315020" rel="alternate" />
+  <published>2026-12-26T21:52:47Z</published>
+  <updated>2026-12-26T21:52:47Z</updated>
+  <author>
+   <name>@mltt@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Two preprints on semisimplicial types in homotopy type theory, with Agda code, one assuming univalence as the only axiom. (#agda on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.39998</id>
   <title>A Formal Semantics of Mojo 1.2 and Its Ownership Checker</title>
@@ -652,29 +664,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">PhD thesis by Vladimir Gladshtein on foundations and automation for verifying monadic programs, shared with Lean tags. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.36505</id>
-  <title>SREORG: Refinement-Aware Program Specification Reorganization</title>
-  <link href="https://arxiv.org/abs/2612.36505" rel="alternate" />
-  <published>2026-12-22T08:05:40Z</published>
-  <updated>2026-12-22T08:05:40Z</updated>
-  <author>
-   <name>Yuxi Ling</name>
-  </author>
-  <author>
-   <name>Yufan Cai</name>
-  </author>
-  <author>
-   <name>Yuwei Liu</name>
-  </author>
-  <author>
-   <name>Xinyi Wan</name>
-  </author>
-  <author>
-   <name>Lin Huang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">SREORG reorganizes Hoare-style formal specifications for LLM-generated code, grounded in lattice theory, to improve specification validation for verification. (arXiv cs.SE)</summary>
  </entry>
 </feed>

@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:412c1ae152332af6",
+   "type": "social",
+   "source": "#agda on Mathstodon",
+   "source_id": "mathstodon-agda",
+   "title": "Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in…",
+   "url": "https://mathstodon.xyz/@mltt/117854828429315020",
+   "authors": [
+    "@mltt@mathstodon.xyz"
+   ],
+   "published": "2026-12-26T21:52:47Z",
+   "fetched": "2026-12-26T22:20:24Z",
+   "source_text": "Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in which vertices, edges and triangles are arbitrary, and every higher layer is an arbitrary family of 4-types. The bound is sharp for the encoding used. 2. A note…",
+   "summary": "Two preprints on semisimplicial types in homotopy type theory, with Agda code, one assuming univalence as the only axiom.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.39998",
    "type": "paper",
    "source": "arXiv cs.PL",
