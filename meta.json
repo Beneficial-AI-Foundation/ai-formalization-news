@@ -1,7 +1,7 @@
 {
  "version": 1,
- "last_run": "2026-12-26T14:20:24Z",
- "duration_seconds": 42.6,
+ "last_run": "2026-12-26T16:20:22Z",
+ "duration_seconds": 30.9,
  "counts": {
   "items_in_news": 384,
   "items_in_hidden": 127,
@@ -9,7 +9,7 @@
   "new_kept": 0,
   "new_rejected": 0,
   "new_hidden": 0,
-  "new_dropped": 1
+  "new_dropped": 2
  },
  "sources": [
   {
@@ -56,7 +56,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-09T12:00:00Z",
    "stale": false
   },
@@ -72,7 +72,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-19T02:06:18Z",
    "stale": false
   },
@@ -88,7 +88,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-22T22:48:24Z",
    "stale": false
   },
@@ -100,12 +100,12 @@
    "status": "ok",
    "http_status": 200,
    "fetched": 29,
-   "new": 1,
+   "new": 2,
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
-   "last_post": "2026-12-25T23:17:07Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
+   "last_post": "2026-12-26T13:05:59Z",
    "stale": false
   },
   {
@@ -120,7 +120,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-24T17:37:29Z",
    "stale": false
   },
@@ -136,7 +136,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-20T14:45:16Z",
    "stale": false
   },
@@ -152,7 +152,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-23T00:00:00Z",
    "stale": false
   },
@@ -168,7 +168,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-22T10:24:59Z",
    "stale": false
   },
@@ -184,7 +184,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-16T00:15:00Z",
    "stale": false
   },
@@ -200,7 +200,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-20T16:47:20Z",
    "stale": false
   },
@@ -216,7 +216,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-09-19T00:00:00Z",
    "stale": false
   },
@@ -232,7 +232,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-11-13T10:32:53Z",
    "stale": false
   },
@@ -248,7 +248,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-23T15:18:59Z",
    "stale": false
   },
@@ -264,7 +264,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-21T16:25:56Z",
    "stale": false
   },
@@ -280,7 +280,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-23T19:00:00Z",
    "stale": false
   },
@@ -296,7 +296,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-21T21:14:51Z",
    "stale": false
   },
@@ -312,7 +312,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-11T00:00:00Z",
    "stale": false
   },
@@ -328,7 +328,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-24T12:34:31Z",
    "stale": false
   },
@@ -344,7 +344,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-25T01:30:54Z",
    "stale": false
   },
@@ -360,7 +360,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-23T16:56:52Z",
    "stale": false
   },
@@ -376,7 +376,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-21T10:38:51Z",
    "stale": false
   },
@@ -392,7 +392,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-22T12:49:51Z",
    "stale": false
   },
@@ -408,7 +408,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-21T00:27:24Z",
    "stale": false
   },
@@ -424,7 +424,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-04T00:00:00Z",
    "stale": false
   },
@@ -440,7 +440,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-10-02T00:00:00Z",
    "stale": false
   },
@@ -456,7 +456,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-02T18:08:15Z",
    "stale": false
   },
@@ -472,7 +472,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-20T01:14:40Z",
    "stale": false
   },
@@ -488,7 +488,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-22T14:02:46Z",
    "stale": false
   },
@@ -504,7 +504,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-23T00:00:00Z",
    "stale": false
   },
@@ -520,7 +520,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-21T00:00:00Z",
    "stale": false
   },
@@ -536,7 +536,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-23T00:00:00Z",
    "stale": false
   },
@@ -552,7 +552,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-11-25T00:00:00Z",
    "stale": false
   },
@@ -568,7 +568,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T09:20:21Z",
+   "last_fetch": "2026-12-26T15:20:17Z",
    "last_post": "2026-12-22T12:00:42Z",
    "stale": false
   },
@@ -584,7 +584,7 @@
    "kept": 0,
    "error": null,
    "warning": null,
-   "last_fetch": "2026-12-26T14:20:24Z",
+   "last_fetch": "2026-12-26T16:20:22Z",
    "last_post": "2026-12-22T20:49:42Z",
    "stale": false
   }
@@ -595,19 +595,19 @@
   "model": "claude-haiku-5-5",
   "route": "anthropic",
   "fallback": false,
-  "input_tokens": 2193,
-  "output_tokens": 87,
+  "input_tokens": 2322,
+  "output_tokens": 161,
   "requests": 1,
-  "items_sent": 1,
-  "judged": 1,
+  "items_sent": 2,
+  "judged": 2,
   "hidden": 0,
-  "dropped": 1,
+  "dropped": 2,
   "kept_trusted": 0,
   "released": 0,
   "refusals": [],
   "errors": [],
   "same_story_checked": 0,
   "same_story_found": 0,
-  "seconds": 1.0
+  "seconds": 1.4
  }
 }
