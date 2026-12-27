@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-27T15:20:13Z",
+ "updated": "2026-12-27T18:21:11Z",
  "items": [
+  {
+   "id": "u:057f667063a8e4dc",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "With AI assistance, I’ve written four papers developing a unified theory of conversion between finite-dimensional quantum statistical…",
+   "url": "https://mathstodon.xyz/@zcj/117859425457066246",
+   "authors": [
+    "@zcj@mathstodon.xyz"
+   ],
+   "published": "2026-12-27T17:21:52Z",
+   "fetched": "2026-12-27T18:21:11Z",
+   "source_text": "With AI assistance, I’ve written four papers developing a unified theory of conversion between finite-dimensional quantum statistical experiments. I’ve formalized key results in Lean 4. One finding is that ordinary conversion and two forms of catalysis have the same optimal asymptotic rate, even…",
+   "summary": "A mathematician reports four papers on conversion between quantum statistical experiments, with key results formalized in Lean 4 and AI assistance used in…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20828.723519
+  },
   {
    "id": "u:0f1ee0be9447fd03",
    "type": "news",
@@ -7331,25 +7350,6 @@
    "same_as": null,
    "group": "u:492dfff77440ce86",
    "rank": 20809.813418
-  },
-  {
-   "id": "u:e5192aa5919a2a42",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-pre1500",
-   "url": "https://github.com/google-deepmind/formal-papers-pre1500",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-pre1500, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20799.100752
   },
   {
    "id": "u:d0cde1ae3ace6558",

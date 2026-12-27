@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:057f667063a8e4dc",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "With AI assistance, I’ve written four papers developing a unified theory of conversion between finite-dimensional quantum statistical…",
+   "url": "https://mathstodon.xyz/@zcj/117859425457066246",
+   "authors": [
+    "@zcj@mathstodon.xyz"
+   ],
+   "published": "2026-12-27T17:21:52Z",
+   "fetched": "2026-12-27T18:21:11Z",
+   "source_text": "With AI assistance, I’ve written four papers developing a unified theory of conversion between finite-dimensional quantum statistical experiments. I’ve formalized key results in Lean 4. One finding is that ordinary conversion and two forms of catalysis have the same optimal asymptotic rate, even…",
+   "summary": "A mathematician reports four papers on conversion between quantum statistical experiments, with key results formalized in Lean 4 and AI assistance used in…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:0f1ee0be9447fd03",
    "type": "news",
    "source": "Google DeepMind blog",
