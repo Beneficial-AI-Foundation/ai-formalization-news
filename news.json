@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-27T10:20:39Z",
+ "updated": "2026-12-27T15:20:13Z",
  "items": [
+  {
+   "id": "u:0f1ee0be9447fd03",
+   "type": "news",
+   "source": "Google DeepMind blog",
+   "source_id": "deepmind-blog",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "authors": [],
+   "published": "2026-12-27T14:50:31Z",
+   "fetched": "2026-12-27T15:20:13Z",
+   "source_text": "",
+   "summary": "Google DeepMind post titled Dedicated cryptanalysis safeguards for Gemini; the text is empty, so details are unknown.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20821.618414
+  },
   {
    "id": "u:25912259cb15249f",
    "type": "social",
@@ -7893,25 +7910,6 @@
    "same_as": null,
    "group": "u:492dfff77440ce86",
    "rank": 20809.813418
-  },
-  {
-   "id": "u:5fce9c40e814463b",
-   "type": "paper",
-   "source": "OpenAI math (GitHub)",
-   "source_id": "openai-math",
-   "title": "Add six manuscripts on exotic four-spheres and the accompanying Lean …",
-   "url": "https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33",
-   "authors": [
-    "dr-openai"
-   ],
-   "published": "2026-12-05T00:56:16Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
-   "summary": "Six manuscripts on exotic four-spheres added together with the accompanying Lean formalization.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20806.039074
   },
   {
    "id": "u:492dfff77440ce86",

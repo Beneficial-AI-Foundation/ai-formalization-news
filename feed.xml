@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-27T10:20:39Z</updated>
+ <updated>2026-12-27T15:20:13Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</id>
+  <title>Dedicated cryptanalysis safeguards for Gemini</title>
+  <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini" rel="alternate" />
+  <published>2026-12-27T14:50:31Z</published>
+  <updated>2026-12-27T14:50:31Z</updated>
+  <author>
+   <name>Google DeepMind blog</name>
+  </author>
+  <category term="news" />
+  <summary type="text">Google DeepMind post titled Dedicated cryptanalysis safeguards for Gemini; the text is empty, so details are unknown. (Google DeepMind blog)</summary>
+ </entry>
  <entry>
   <id>https://welley.social/g/hndigest/@best/posts/pt_01mavdyhtaezsrg9n77zk38az4</id>
   <title>OpenAI proves the non-rank part of BSD as well github.com · 14 points · 4 comments · HN thread TL;DR The linked page is the CONTENTS.md…</title>
@@ -652,17 +664,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A Korean-language post announcing the second session of a Rocq study group working through Software Foundations Volume 1, Logical Foundations. (#rocq on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab</id>
-  <title>The Langlands Lab</title>
-  <link href="https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab" rel="alternate" />
-  <published>2026-12-22T10:24:59Z</published>
-  <updated>2026-12-22T10:24:59Z</updated>
-  <author>
-   <name>xenaproject</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">Kevin Buzzard's post on the PhD system in pure mathematics, with no formalization or proof-checking angle in the excerpt. (Xena (Kevin Buzzard))</summary>
  </entry>
 </feed>

@@ -3,6 +3,22 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:0f1ee0be9447fd03",
+   "type": "news",
+   "source": "Google DeepMind blog",
+   "source_id": "deepmind-blog",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "authors": [],
+   "published": "2026-12-27T14:50:31Z",
+   "fetched": "2026-12-27T15:20:13Z",
+   "source_text": "",
+   "summary": "Google DeepMind post titled Dedicated cryptanalysis safeguards for Gemini; the text is empty, so details are unknown.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:25912259cb15249f",
    "type": "social",
    "source": "#formalverification on Mathstodon",
