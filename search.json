@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:b4dce1ba16291cd9",
+   "lean",
+   "OpenAI math (GitHub)",
+   "Add December 25 mathematics manuscripts and Lean formalizations",
+   "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
+   "2026-12-27T06:53:23Z",
+   "A repository update adding December 25 mathematics manuscripts and accompanying Lean formalizations.",
+   "dr-openai",
+   "openai-math",
+   ""
+  ],
+  [
    "u:412c1ae152332af6",
    "social",
    "#agda on Mathstodon",

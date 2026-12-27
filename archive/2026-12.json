@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:b4dce1ba16291cd9",
+   "type": "lean",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add December 25 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-27T06:53:23Z",
+   "fetched": "2026-12-27T07:20:40Z",
+   "source_text": "Add December 25 mathematics manuscripts and Lean formalizations",
+   "summary": "A repository update adding December 25 mathematics manuscripts and accompanying Lean formalizations.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:7ee0856a2097f85b",
    "type": "social",
    "source": "#formalverification on Mathstodon",

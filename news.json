@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-26T22:20:24Z",
+ "updated": "2026-12-27T07:20:40Z",
  "items": [
+  {
+   "id": "u:b4dce1ba16291cd9",
+   "type": "lean",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add December 25 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-27T06:53:23Z",
+   "fetched": "2026-12-27T07:20:40Z",
+   "source_text": "Add December 25 mathematics manuscripts and Lean formalizations",
+   "summary": "A repository update adding December 25 mathematics manuscripts and accompanying Lean formalizations.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20825.381809
+  },
   {
    "id": "u:412c1ae152332af6",
    "type": "social",
@@ -7891,25 +7910,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20806.0
-  },
-  {
-   "id": "arxiv:2612.08419",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
-   "url": "https://arxiv.org/abs/2612.08419",
-   "authors": [
-    "Kostas Stathis"
-   ],
-   "published": "2026-12-04T23:23:46Z",
-   "fetched": "2026-12-08T03:23:41Z",
-   "source_text": "Formalizing knowledge expressed in natural language is a key challenge of knowledge representation, and its bottleneck helped define knowledge engineering. Large language models reopen it as autoformalization: translating informal language into formal representations that machines can reason with. Mathematics came first, thanks to its checkers and libraries, but most domains lack both. We argue that autoformalization should be viewed not merely as a task of semantic parsing but as one of knowledge engineering, in which formal theories are constructed by making explicit the assumptions left…",
-   "summary": "Argues that autoformalization of natural-language knowledge should be treated as knowledge engineering, building formal theories in domains beyond mathematics.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20803.069575
   },
   {
    "id": "u:492dfff77440ce86",

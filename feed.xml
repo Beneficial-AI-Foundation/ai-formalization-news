@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-26T22:20:24Z</updated>
+ <updated>2026-12-27T07:20:40Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960</id>
+  <title>Add December 25 mathematics manuscripts and Lean formalizations</title>
+  <link href="https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960" rel="alternate" />
+  <published>2026-12-27T06:53:23Z</published>
+  <updated>2026-12-27T06:53:23Z</updated>
+  <author>
+   <name>dr-openai</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A repository update adding December 25 mathematics manuscripts and accompanying Lean formalizations. (OpenAI math (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@mltt/117854828429315020</id>
   <title>Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in…</title>
@@ -652,17 +664,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Brian Mingus shares a paper on enormous finite numbers formalized in Lean, linked as a PDF. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117829182376694747</id>
-  <title>Foundations and automation for verifying monadic programs. ~ Vladimir Gladshtein. https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117829182376694747" rel="alternate" />
-  <published>2026-12-22T09:10:39Z</published>
-  <updated>2026-12-22T09:10:39Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">PhD thesis by Vladimir Gladshtein on foundations and automation for verifying monadic programs, shared with Lean tags. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>
