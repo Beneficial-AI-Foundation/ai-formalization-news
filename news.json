@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-27T07:20:40Z",
+ "updated": "2026-12-27T10:20:39Z",
  "items": [
+  {
+   "id": "u:25912259cb15249f",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "OpenAI proves the non-rank part of BSD as well github.com · 14 points · 4 comments · HN thread TL;DR The linked page is the CONTENTS.md…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01mavdyhtaezsrg9n77zk38az4",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-27T09:40:15Z",
+   "fetched": "2026-12-27T10:20:39Z",
+   "source_text": "OpenAI proves the non-rank part of BSD as well github.com · 14 points · 4 comments · HN thread TL;DR The linked page is the CONTENTS.md file of OpenAI's openai/math GitHub repository, a 9,621-line, 668 KB table of contents. The title says OpenAI proves the non-rank part of the Birch and…",
+   "summary": "A post links to a GitHub contents file in OpenAI's math repository, with a claim that OpenAI proves the non-rank part of the Birch and Swinnerton-Dyer…",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20821.402951
+  },
   {
    "id": "u:b4dce1ba16291cd9",
    "type": "lean",
@@ -7893,23 +7912,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20806.039074
-  },
-  {
-   "id": "u:e60e38ec0b08d98a",
-   "type": "news",
-   "source": "Anthropic News",
-   "source_id": "anthropic-news",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "authors": [],
-   "published": "2026-12-05T00:00:00Z",
-   "fetched": "2026-12-08T03:23:41Z",
-   "source_text": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-   "summary": "Anthropic and OpenAI joint statement on cryptography weaknesses their researchers found while testing unreleased models, and support for post-quantum standards.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20806.0
   },
   {
    "id": "u:492dfff77440ce86",

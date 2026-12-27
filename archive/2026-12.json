@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:25912259cb15249f",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "OpenAI proves the non-rank part of BSD as well github.com · 14 points · 4 comments · HN thread TL;DR The linked page is the CONTENTS.md…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01mavdyhtaezsrg9n77zk38az4",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-27T09:40:15Z",
+   "fetched": "2026-12-27T10:20:39Z",
+   "source_text": "OpenAI proves the non-rank part of BSD as well github.com · 14 points · 4 comments · HN thread TL;DR The linked page is the CONTENTS.md file of OpenAI's openai/math GitHub repository, a 9,621-line, 668 KB table of contents. The title says OpenAI proves the non-rank part of the Birch and…",
+   "summary": "A post links to a GitHub contents file in OpenAI's math repository, with a claim that OpenAI proves the non-rank part of the Birch and Swinnerton-Dyer…",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:b4dce1ba16291cd9",
    "type": "lean",
    "source": "OpenAI math (GitHub)",

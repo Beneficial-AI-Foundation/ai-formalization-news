@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-27T07:20:40Z</updated>
+ <updated>2026-12-27T10:20:39Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://welley.social/g/hndigest/@best/posts/pt_01mavdyhtaezsrg9n77zk38az4</id>
+  <title>OpenAI proves the non-rank part of BSD as well github.com · 14 points · 4 comments · HN thread TL;DR The linked page is the CONTENTS.md…</title>
+  <link href="https://welley.social/g/hndigest/@best/posts/pt_01mavdyhtaezsrg9n77zk38az4" rel="alternate" />
+  <published>2026-12-27T09:40:15Z</published>
+  <updated>2026-12-27T09:40:15Z</updated>
+  <author>
+   <name>@best@welley.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A post links to a GitHub contents file in OpenAI's math repository, with a claim that OpenAI proves the non-rank part of the Birch and Swinnerton-Dyer… (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960</id>
   <title>Add December 25 mathematics manuscripts and Lean formalizations</title>
@@ -652,17 +664,5 @@ Related items:
   </author>
   <category term="blog" />
   <summary type="text">Kevin Buzzard's post on the PhD system in pure mathematics, with no formalization or proof-checking angle in the excerpt. (Xena (Kevin Buzzard))</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552</id>
-  <title>Enormous finite numbers in Lean. ~ Brian Mingus. https://brianmingus.com/papers/enormous-finite-numbers.pdf #LeanProver #LeanLang</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117829194944797552" rel="alternate" />
-  <published>2026-12-22T09:13:51Z</published>
-  <updated>2026-12-22T09:13:51Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Brian Mingus shares a paper on enormous finite numbers formalized in Lean, linked as a PDF. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>
