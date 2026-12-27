@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:7ee0856a2097f85b",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Can AI Do Your Taxes? Not Quite Yet blog.colelabs.dev · 24 points · 42 comments · HN thread TL;DR The author, who is building an…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01matfmnnnefsvsxwagqh5b7db",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-27T00:50:34Z",
+   "fetched": "2026-12-27T02:24:03Z",
+   "source_text": "Can AI Do Your Taxes? Not Quite Yet blog.colelabs.dev · 24 points · 42 comments · HN thread TL;DR The author, who is building an open-source tax engine called OpenReturn, argues that AI can already prepare some US tax returns but cannot yet do all of them reliably. He lays out five requirements a…",
+   "summary": "A blog post arguing AI can prepare some US tax returns but not all reliably, and describing an open-source tax engine called OpenReturn.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:412c1ae152332af6",
    "type": "social",
    "source": "#agda on Mathstodon",
