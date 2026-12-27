@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import sys
 import traceback
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
@@ -286,10 +285,11 @@ def fetch_sources(
         except Exception:  # a parser bug in one source must not stop the others
             http.discard()
             # The exception's text is Python's or a library's, so meta.json gets fixed words; the
-            # traceback below keeps the details in the job's log.
+            # traceback keeps the details in the job's log, through `log`, so that it is searched
+            # for credentials as every line is (news/record.py, `shown_log`).
             rep.status, rep.error = "error", "unexpected error while reading the reply"
             log(f"[error] {src.id}: {rep.error}")
-            traceback.print_exc(file=sys.stderr)
+            log(traceback.format_exc().rstrip("\n").encode("utf-8", "backslashreplace").decode("utf-8"))
             note_last_post(src, st, rep, [], now)
     if not only:
         if resume_at is None and ran_out:
