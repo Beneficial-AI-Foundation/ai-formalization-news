@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:7c41dc93a32cf271",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities https://arxiv.org/abs/2612.32252 Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117861958835106837",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-28T04:06:08Z",
+   "fetched": "2026-12-28T04:24:57Z",
+   "source_text": "Researchers use RH lean formalization to leap frog Qwens's math abilities https://arxiv.org/abs/2612.32252 Comments: https://news.ycombinator.com/item?id=51080492 #HackerNews #RHLean #FormalMath #Qwen #AIResearch #LeanProver",
+   "summary": "A Mastodon post linking an arXiv paper that uses a Lean formalization of the Riemann Hypothesis to evaluate Qwen's math abilities.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:057f667063a8e4dc",
    "type": "social",
    "source": "#formalverification on Mathstodon",

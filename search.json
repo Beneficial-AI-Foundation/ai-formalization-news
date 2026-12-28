@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:7c41dc93a32cf271",
+   "social",
+   "#leanprover on Mathstodon",
+   "Researchers use RH lean formalization to leap frog Qwens's math abilities https://arxiv.org/abs/2612.32252 Comments…",
+   "https://mastodon.social/@h4ckernews/117861958835106837",
+   "2026-12-28T04:06:08Z",
+   "A Mastodon post linking an arXiv paper that uses a Lean formalization of the Riemann Hypothesis to evaluate Qwen's math abilities.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "u:057f667063a8e4dc",
    "social",
    "#formalverification on Mathstodon",

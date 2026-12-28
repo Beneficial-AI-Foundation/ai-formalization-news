@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-27T18:21:11Z</updated>
+ <updated>2026-12-28T04:24:57Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117861958835106837</id>
+  <title>Researchers use RH lean formalization to leap frog Qwens's math abilities https://arxiv.org/abs/2612.32252 Comments…</title>
+  <link href="https://mastodon.social/@h4ckernews/117861958835106837" rel="alternate" />
+  <published>2026-12-28T04:06:08Z</published>
+  <updated>2026-12-28T04:06:08Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post linking an arXiv paper that uses a Lean formalization of the Riemann Hypothesis to evaluate Qwen's math abilities. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@zcj/117859425457066246</id>
   <title>With AI assistance, I’ve written four papers developing a unified theory of conversion between finite-dimensional quantum statistical…</title>
@@ -652,17 +664,5 @@ Related items:
   </author>
   <category term="blog" />
   <summary type="text">A blog post measuring the energy use of Rattle's verified zlib implementation, with a Hacker News discussion linked. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@errXiv/117830123060123367</id>
-  <title>Introducing errXiv — stderr for science: https://errxiv.org Formalizing a 1,000-paper compressed sensing corpus in #Lean4 + #Mathlib…</title>
-  <link href="https://mathstodon.xyz/@errXiv/117830123060123367" rel="alternate" />
-  <published>2026-12-22T13:09:52Z</published>
-  <updated>2026-12-22T13:09:52Z</updated>
-  <author>
-   <name>@errXiv@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Announces errXiv, which formalized a 1,000-paper compressed sensing corpus in Lean 4 and Mathlib and reports 57 machine-checked findings across 46 papers. (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>

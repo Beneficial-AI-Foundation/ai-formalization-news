@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-27T18:21:11Z",
+ "updated": "2026-12-28T04:24:57Z",
  "items": [
+  {
+   "id": "u:7c41dc93a32cf271",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities https://arxiv.org/abs/2612.32252 Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117861958835106837",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-28T04:06:08Z",
+   "fetched": "2026-12-28T04:24:57Z",
+   "source_text": "Researchers use RH lean formalization to leap frog Qwens's math abilities https://arxiv.org/abs/2612.32252 Comments: https://news.ycombinator.com/item?id=51080492 #HackerNews #RHLean #FormalMath #Qwen #AIResearch #LeanProver",
+   "summary": "A Mastodon post linking an arXiv paper that uses a Lean formalization of the Riemann Hypothesis to evaluate Qwen's math abilities.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20822.170926
+  },
   {
    "id": "u:057f667063a8e4dc",
    "type": "social",
@@ -7231,25 +7250,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20803.555119
-  },
-  {
-   "id": "u:c4ac0c200dd219e8",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "A short working note: a single notation for the \"sample → verify (Lean/compiler) → accept\" pipeline for LLMs. If the verifier is sound…",
-   "url": "https://mathstodon.xyz/@Masaki_Jodoi/117733248346936545",
-   "authors": [
-    "@Masaki_Jodoi@mathstodon.xyz"
-   ],
-   "published": "2026-12-05T10:33:22Z",
-   "fetched": "2026-12-05T11:20:56Z",
-   "source_text": "A short working note: a single notation for the \"sample → verify (Lean/compiler) → accept\" pipeline for LLMs. If the verifier is sound, the spec faithful and p_acc > 0, accepted outputs satisfy the spec; expected samples = 1/p_acc. Notation only, no new theorem. Open question: do retries…",
-   "summary": "A short working note proposes a notation for an LLM pipeline where outputs are sampled, verified by Lean or a compiler, and accepted, with expected samples…",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20803.534575
   },
   {
    "id": "u:1137eeeb09e53da6",
