@@ -72,12 +72,13 @@ def answerWith (reg : Array Entry) (line : ByteArray) : Outcome :=
   | .ok (.obj fs) =>
     match ((fs.find? (·.1 == "args")).map (·.2) : Option Value) with
     | some (.arr args) =>
-      let result : Value := match entry.adapter args with
-        | .ok v => .obj #[("ok", v)]
-        | .error k => .obj #[("error", .str k.word)]
-      match Json.line result with
-      | .ok text => .answer text
-      | .error p => .fault s!"the answer could not be written ({repr p})"
+      match entry.adapter args with
+      | .error (.refused k) => .answer (errorLine k)
+      | .error (.fault message) => .fault message
+      | .ok v =>
+        match Json.line (.obj #[("ok", v)]) with
+        | .ok text => .answer text
+        | .error p => .fault s!"the answer could not be written ({repr p})"
     | _ => .fault "the call lost its arguments"
   | .ok _ => .fault "the call is not an object"
 
