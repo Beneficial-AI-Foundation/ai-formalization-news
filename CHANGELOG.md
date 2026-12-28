@@ -14,6 +14,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - The Lean backend's first piece (issue #18): a Lean 4 project in `lean/`, pinned to Lean v4.37.1 with no other package, whose program `news-lean eval` answers calls as `python -m news.eval` does, so far for `title_starts_with`. Every pull request builds and tests it and compares its answers with Python's, byte for byte, on the hand-written cases, on generated calls and on calls made from the stored items, with read-only access and no secrets; a weekly job runs longer comparisons. `python -m news.eval_inputs --only NAME,...` writes the calls of some functions only ([#46]).
 - `news-lean eval` also answers `normalize_title`, `title_key` and `truncate` (issue #18), with SHA-1 and Unicode tables of its own; the tables are written from Python 3.12, and every pull request checks that they still match it. The weekly comparison with Python now covers all four functions on every Unicode character ([#48]).
 - The README says how to find something to work on: the Lean backend (issue #18) is split into small tasks, many of them open to anyone ([#129]).
+- The Lean backend can make a reply's text safe to show in a warning or an error, as the Python job does: links, names and paths quoted, control characters escaped, long texts cut without splitting an escape, and user names and passwords taken out of addresses (issue #18). Nothing calls these functions yet ([#132]).
 
 ### Changed
 
@@ -99,3 +100,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#50]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/50
 [#52]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/52
 [#129]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/129
+[#132]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/132
