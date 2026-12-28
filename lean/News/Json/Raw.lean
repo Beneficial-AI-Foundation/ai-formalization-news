@@ -9,6 +9,7 @@ turning lexemes into values is left to a policy (`News.Json.Policy`), which repo
 `Value` is what a policy gives and the writers take: texts are `String`s, and a number is a
 whole number (`int`) or a double (`float`).
 -/
+import News.Json.Decoded
 
 namespace News.Json
 
@@ -36,15 +37,6 @@ inductive Value where
   | arr (items : Array Value)
   | obj (fields : Array (String × Value))
   deriving Inhabited
-
-/-- A text decoded from its lexeme: `text` when it holds only Unicode scalar values, `units` (the
-code points, with each surrogate that is not half of a pair kept as its own value) when it holds a
-lone surrogate. Two lexemes name the same key exactly when their forms are equal, as Python's
-`json` compares the texts it decoded (`"a"` and `"\u0061"` are one key). -/
-inductive Decoded where
-  | text (s : String)
-  | units (u : Array UInt32)
-  deriving BEq, Hashable, Inhabited
 
 private def hexValue (b : UInt8) : Option UInt32 :=
   if 48 ≤ b && b ≤ 57 then some (b - 48).toUInt32
@@ -110,11 +102,7 @@ partial def codePoints (lexeme : String) : Array UInt32 :=
 
 /-- A text lexeme decoded (see `Decoded`). A lexeme with no backslash is already its text. -/
 def decode (lexeme : String) : Decoded :=
-  if !lexeme.any (· == '\\') then .text lexeme
-  else
-    let cps := codePoints lexeme
-    if cps.any (fun u => 0xD800 ≤ u && u ≤ 0xDFFF) then .units cps
-    else .text (String.ofList (cps.toList.map fun u => Char.ofNat u.toNat))
+  if !lexeme.any (· == '\\') then .text lexeme else .ofUnits (codePoints lexeme)
 
 /-- The text of a lexeme, or `none` when it holds a lone surrogate. -/
 def decodeText? (lexeme : String) : Option String :=

@@ -24,6 +24,7 @@ What they share:
 -/
 import News.Json.Raw
 import News.Json.Float
+import News.Json.Escape
 
 namespace News.Json
 
@@ -32,41 +33,6 @@ inductive WriteProblem where
   /-- A double that is not finite, which Python refuses with `allow_nan=False`. -/
   | notFinite
   deriving Repr, BEq
-
-private def hexDigit (n : Nat) : Char :=
-  if n < 10 then Char.ofNat (48 + n) else Char.ofNat (87 + n)
-
-private def pushHex4 (out : String) (u : Nat) : String :=
-  out ++ "\\u" |>.push (hexDigit ((u >>> 12) % 16)) |>.push (hexDigit ((u >>> 8) % 16))
-    |>.push (hexDigit ((u >>> 4) % 16)) |>.push (hexDigit (u % 16))
-
-/-- `s` quoted as `json.dumps` quotes it, with `ensure_ascii` as `ascii` says, appended to `out`. -/
-def pushQuoted (ascii : Bool) (out : String) (s : String) : String :=
-  let body := s.foldl (init := out.push '"') fun acc c =>
-    match c with
-    | '"' => acc ++ "\\\""
-    | '\\' => acc ++ "\\\\"
-    | '\n' => acc ++ "\\n"
-    | '\r' => acc ++ "\\r"
-    | '\t' => acc ++ "\\t"
-    | '\x08' => acc ++ "\\b"
-    | '\x0c' => acc ++ "\\f"
-    | c =>
-      let v := c.toNat
-      if 0x20 ≤ v && (v ≤ 0x7E || !ascii) then acc.push c
-      else if v < 0x10000 then pushHex4 acc v
-      else
-        let w := v - 0x10000
-        pushHex4 (pushHex4 acc (0xD800 + (w >>> 10))) (0xDC00 + (w % 1024))
-  body.push '"'
-
-/-- A double as `json.dumps` writes it: `repr`, but for the three that are not finite. -/
-private def double (x : Float) : String :=
-  match x.pyRepr with
-  | "nan" => "NaN"
-  | "inf" => "Infinity"
-  | "-inf" => "-Infinity"
-  | s => s
 
 /-- The settings of `json.dumps` in which the three writers differ. -/
 structure Style where
@@ -90,7 +56,7 @@ partial def pushValue (style : Style) (depth : Nat) (out : String) (v : Value) :
   | .bool true => out ++ "true"
   | .bool false => out ++ "false"
   | .int n => out ++ toString n
-  | .float x => out ++ double x
+  | .float x => out ++ x.jsonRepr
   | .str s => pushQuoted style.ascii out s
   | .arr xs => if xs.isEmpty then out ++ "[]" else Id.run do
     let mut acc := out.push '['

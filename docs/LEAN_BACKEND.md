@@ -366,7 +366,9 @@ The words below appear in `meta.json` (a source's `error` and `warning`, the `er
   traceback in the job's log only, less any line that holds a credential or a cookie value.
 - Problem lines for skipped rows: `bad link {link}: not readable`; `bad link {value}: not text`,
   the value written as compact JSON with an object's keys sorted, or `?` for a value JSON cannot
-  write (NaN and infinities included), then quoted; `{link}: {path} cannot be written as UTF-8`;
+  write (NaN and infinities included, a number with a fraction or an exponent past a double's
+  range, such as `1e400`, and a whole number of more than 4,300 digits; a shorter one is written in
+  full, however large), then quoted; `{link}: {path} cannot be written as UTF-8`;
   `{link}: {problem}` for a row `row_problem` refuses, where the link is the normalised one; and
   for Zulip `topic {topic} in #{channel}: a name cannot be written as UTF-8`. A schema problem reads
   `{path}: {rule} ({keyword})` (`schema_problem`): the first error by path (`Validator.errors`;
@@ -387,8 +389,12 @@ The words below appear in `meta.json` (a source's `error` and `warning`, the `er
   written as Python's `json.dumps` writes a string with ASCII escapes (`quoted`): in double quotes,
   with `\"`, `\\`, `\n`, `\r`, `\t`, `\b` and `\f`, and every other character outside space to `~`
   as `\uXXXX` in lower-case hex (a character above U+FFFF as the two escapes of its surrogate pair,
-  a lone surrogate as itself, such as `\ud800`). Where a cap applies (80 characters for a link or
-  topic, `LINK_LIMIT`; 60 for a key or id, `NAME_LIMIT`), the text is first cut to its longest
+  a lone surrogate as itself, such as `\ud800`). Only the JSON reader joins the two escapes of a pair
+  to one character: a high and a low surrogate that come together later, as when the tags between them
+  are taken out, stay two and are escaped one by one. A value that is not a text is written as
+  `json.dumps` writes it by default, without a cap (`null`, `[1, {"a": 1e+16}]`), and its numbers as
+  Python reads and writes them (`-0` as `0`, `1.00` as `1.0`). Where a cap applies (80 characters for a
+  link or topic, `LINK_LIMIT`; 60 for a key or id, `NAME_LIMIT`), the text is first cut to its longest
   beginning whose quoted form, quotes included, fits. A name in a field's path is escaped the same
   way without quotes, except that an empty name or one holding `/` is quoted (`path_segment`); a key
   that cannot be written as UTF-8 ends the path quoted and followed by ` (a key)`; and the path is

@@ -42,28 +42,6 @@ inductive Problem where
 /-- Most digits of a whole number the archive keeps (D51; `COUNT_DIGITS` in `news/util.py`). -/
 def countDigits : Nat := 18
 
-/-- Most digits of a whole number Python converts from or to text, unless it is told otherwise
-(`sys.int_info.default_max_str_digits`); the sign does not count. -/
-def pythonDigits : Nat := 4300
-
-private def digitsValue (s : List Char) : Nat :=
-  s.foldl (fun n c => n * 10 + (c.toNat - 48)) 0
-
-/-- The whole number a lexeme spells, `-?(0|[1-9][0-9]*)` with at most `most` digits, `-0` as 0;
-`none` for anything else (a fraction, an exponent, more digits, a constant). A lexeme longer than
-`most` digits and a sign is refused by its length, before anything is built from it. -/
-def whole? (most : Nat) (lexeme : String) : Option Int :=
-  if lexeme.utf8ByteSize > most + 1 then none else
-  let cs := lexeme.toList
-  let (neg, ds) := match cs with
-    | '-' :: rest => (true, rest)
-    | _ => (false, cs)
-  if ds.isEmpty || ds.length > most || !ds.all Char.isDigit then none
-  else if ds.length > 1 && ds.head? == some '0' then none
-  else
-    let n : Int := digitsValue ds
-    some (if neg then -n else n)
-
 /-- The whole number a lexeme spells under the archive's rule (D51). -/
 def strictWhole? (lexeme : String) : Option Int := whole? countDigits lexeme
 

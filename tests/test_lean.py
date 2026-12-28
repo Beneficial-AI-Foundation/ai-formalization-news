@@ -303,6 +303,36 @@ def test_the_scan_refuses_each_banned_word(tmp_path):
 
 
 @pytest.mark.skipif(BASH is None, reason="needs bash")
+def test_the_scan_refuses_loops_without_a_bound_in_strict_modules(tmp_path):
+    """`while ... do` on a line of a strict module, and `while` or `repeat` as its first word or after
+    `do`, `=>` or `;`; not in a longer word or a name, nor elsewhere in prose, nor in another module."""
+    strict, free = _scan_tree(tmp_path)
+    loops = ["  while i < n do", "while a do b", "  while i < n", "  repeat", "repeat i := i + 1", "\trepeat", "  if a then while b do c",
+             "  for x in xs do while f x", "def f := Id.run do repeat", "  | 0 => repeat", "  i := 1; repeat", "  i := 1;while a",
+             "a loop: while a do b, in a comment"]
+    for loop in loops:
+        strict.write_text(f"def f := Id.run do\n{loop}\n  return 1\n")
+        result = _run(SCAN, tmp_path)
+        assert result.returncode == 1 and f"TitleStarts.lean:2:{loop} (a strict module: no loop" in result.stderr, loop
+    strict.write_text("\n".join([
+        "/- It stops while there is time, and tries again: no repeat.", "Meanwhile, do not repeat it. -/", "def u := xs.takeWhile p do",
+        "def v := n.repeat f", "def repeated := awhile do", "  repeated", "  whiles a do b", "  a.while b do c", "  undo repeat"]) + "\n")
+    result = _run(SCAN, tmp_path)
+    assert result.returncode == 0, result.stderr
+    strict.write_text("def f := 1\n")
+    free.write_text("def g := Id.run do\n" + "\n".join(loops) + "\n")
+    assert _run(SCAN, tmp_path).returncode == 0
+
+
+def test_a_strict_module_imports_only_strict_ones_of_ours():
+    """What a strict module calls is then scanned too. (`lake build` finds imports by these lines.)"""
+    strict = strict_modules()
+    for name in strict:
+        imports = re.findall(r"^import (News\S*)", (ROOT / name).read_text(encoding="utf-8"), re.M)
+        assert {f"lean/{module.replace('.', '/')}.lean" for module in imports} <= set(strict), name
+
+
+@pytest.mark.skipif(BASH is None, reason="needs bash")
 def test_the_scan_checks_every_set_option_on_a_line(tmp_path):
     strict, free = _scan_tree(tmp_path)
     free.write_text("set_option maxHeartbeats 0 in\ndef h := 1\n")

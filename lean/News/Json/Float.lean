@@ -1,18 +1,43 @@
 /-
-Doubles and decimals (D61; plan for phase 1, S2 and S3): Python's `repr` of a float
-(`Float.pyRepr`), and the double nearest to a decimal, as Python's `float` reads it
-(`Float.ofDecimal`, and `doubleOf?` on a JSON number's lexeme).
+Numbers as JSON spells them (D61, D65; plan for phase 1, S2 and S3): the whole number a lexeme spells
+(`whole?`); and doubles and decimals: Python's `repr` of a float (`Float.pyRepr`), and the double
+nearest to a decimal, as Python's `float` reads it (`Float.ofDecimal`, and `doubleOf?` on a JSON
+number's lexeme).
 
-Both are exact: they work on whole numbers of any size (`Nat`, `Int`) taken from and turned into
+These two are exact: they work on whole numbers of any size (`Nat`, `Int`) taken from and turned into
 the double's bits (`Float.toBits`, `Float.ofBits`), with no arithmetic on doubles and no
 `Float.toString`, whose format could not be checked. A finite double is `m × 2^e` with
 `m < 2^53` and `e ≥ -1074`.
 
-Both are bounded: no number is built whose size the lexeme does not need. An exponent past a
+They are bounded too: no number is built whose size the lexeme does not need. An exponent past a
 double's range decides the result at once, and of a long lexeme the first 800 significant digits
 and whether a later one is not zero are enough (`keptDigits`).
 -/
 namespace News.Json
+
+/-! ### Whole numbers -/
+
+/-- Most digits of a whole number Python converts from or to text, unless it is told otherwise
+(`sys.int_info.default_max_str_digits`); the sign does not count. -/
+def pythonDigits : Nat := 4300
+
+private def digitsValue (s : List Char) : Nat :=
+  s.foldl (fun n c => n * 10 + (c.toNat - 48)) 0
+
+/-- The whole number a lexeme spells, `-?(0|[1-9][0-9]*)` with at most `most` digits, `-0` as 0;
+`none` for anything else (a fraction, an exponent, more digits, a constant). A lexeme longer than
+`most` digits and a sign is refused by its length, before anything is built from it. -/
+def whole? (most : Nat) (lexeme : String) : Option Int :=
+  if lexeme.utf8ByteSize > most + 1 then none else
+  let cs := lexeme.toList
+  let (neg, ds) := match cs with
+    | '-' :: rest => (true, rest)
+    | _ => (false, cs)
+  if ds.isEmpty || ds.length > most || !ds.all Char.isDigit then none
+  else if ds.length > 1 && ds.head? == some '0' then none
+  else
+    let n : Int := digitsValue ds
+    some (if neg then -n else n)
 
 /-! ### A number's lexeme taken apart -/
 
@@ -43,7 +68,8 @@ structure Decimal where
 
 /-- A JSON number taken apart; `none` for a text that is not one from its first byte to its last,
 `-?(0|[1-9][0-9]*)([.][0-9]+)?([eE][+-]?[0-9]+)?`, and so for `NaN` and the infinities. One pass over
-the text's own bytes, which keeps counts and the first `keptDigits` significant digits. -/
+the text's own bytes, which keeps counts and the first `keptDigits` significant digits. (Each run of
+digits is a loop over the bytes left, which ends at the first that is no digit.) -/
 def Decimal.ofLexeme? (lexeme : String) : Option Decimal := Id.run do
   let negative := textByte lexeme 0 == 45
   let mut i := if negative then 1 else 0
@@ -58,8 +84,9 @@ def Decimal.ofLexeme? (lexeme : String) : Option Decimal := Id.run do
       if textByte lexeme i != 46 then break
       i := i + 1
     if !isDigitByte (textByte lexeme i) then return none
-    while isDigitByte (textByte lexeme i) do
+    for _ in [i:lexeme.utf8ByteSize] do
       let c := textByte lexeme i
+      if !isDigitByte c then break
       if significant > 0 || c != 48 then
         significant := significant + 1
         if digits.size < keptDigits then digits := digits.push c
@@ -73,8 +100,10 @@ def Decimal.ofLexeme? (lexeme : String) : Option Decimal := Id.run do
     if below || textByte lexeme i == 43 then i := i + 1
     if !isDigitByte (textByte lexeme i) then return none
     let mut magnitude := 0
-    while isDigitByte (textByte lexeme i) do
-      if magnitude < expCap then magnitude := min expCap (magnitude * 10 + (textByte lexeme i - 48).toNat)
+    for _ in [i:lexeme.utf8ByteSize] do
+      let c := textByte lexeme i
+      if !isDigitByte c then break
+      if magnitude < expCap then magnitude := min expCap (magnitude * 10 + (c - 48).toNat)
       i := i + 1
     exp := if below then -(magnitude : Int) else magnitude
   if i != lexeme.utf8ByteSize then return none
@@ -221,5 +250,13 @@ def _root_.Float.pyRepr (x : Float) : String :=
   else
     let (d, p) := if field == 0 then shortest fraction (-1074) else shortest (2 ^ 52 + fraction) ((field : Int) - 1075)
     sign ++ layOut (toString d) p
+
+/-- A double as Python's `json.dumps` writes it: its `repr`, but for the three that are not finite. -/
+def _root_.Float.jsonRepr (x : Float) : String :=
+  match x.pyRepr with
+  | "nan" => "NaN"
+  | "inf" => "Infinity"
+  | "-inf" => "-Infinity"
+  | s => s
 
 end News.Json
