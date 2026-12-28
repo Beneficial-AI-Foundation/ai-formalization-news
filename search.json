@@ -14,6 +14,78 @@
  ],
  "rows": [
   [
+   "u:2471b59fd4ad8ca8",
+   "social",
+   "#leanprover on Mathstodon",
+   "On a representation for the half-sum of products. ~ Kapitonets Kirill. https://arxiv.org/abs/2612.39012 #LeanProver #LeanLang #ITP #Math",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117863430042825161",
+   "2026-12-28T10:20:17Z",
+   "arXiv preprint on a representation for the half-sum of products, tagged with Lean Prover, though the text does not confirm formal content.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:e16a06b12cdb3374",
+   "social",
+   "#itp on Mathstodon",
+   "Teaching Isabelle to secondary-school students: a case study. ~ Paul Baumgartner, Daniel Luckhardt…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117863380540649474",
+   "2026-12-28T10:07:41Z",
+   "Proceedings paper presenting a case study of teaching the Isabelle proof assistant to secondary-school students.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "arxiv:2612.41380"
+  ],
+  [
+   "u:94dec6ca3e86aace",
+   "social",
+   "#leanprover on Mathstodon",
+   "Tutte’s theorem: a use case of learning how to formalize mathematics for large libraries. ~ Pim Otte…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117863359661384487",
+   "2026-12-28T10:02:23Z",
+   "Proceedings paper on formalizing Tutte's theorem as a use case for learning to formalize mathematics in large libraries.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:755eaeb7cac903a9",
+   "social",
+   "#leanprover on Mathstodon",
+   "A proof of the density Hales-Jewett theorem. ~ Jan Hubička, Matěj Konečný, Stevo Todorčević. https://arxiv.org/abs/2612.40705 #LeanProver…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117863344829369480",
+   "2026-12-28T09:58:36Z",
+   "arXiv preprint presenting a proof of the density Hales-Jewett theorem, tagged for Lean formalization and AI for math.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
+   "u:548bf3a23fb51b45",
+   "social",
+   "#leanprover on Mathstodon",
+   "Weekly reads: Dec 21 – Dec 27, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/28-weekly_reads/ #AI #CompSci…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117863319109633215",
+   "2026-12-28T09:52:04Z",
+   "English weekly reads roundup covering Lean, Isabelle, Rocq and related logic and functional programming links.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "u:0462e83b2eeb6329"
+  ],
+  [
+   "u:0462e83b2eeb6329",
+   "social",
+   "#leanprover on Mathstodon",
+   "Lecturas de la semana: 21 dic – 27 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/28-weekly_reads/ #AI #CompSci…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117863313972373830",
+   "2026-12-28T09:50:46Z",
+   "Weekly reads roundup in Spanish from a Lean and Haskell enthusiast, listing links on functional programming, Lean, Isabelle and Rocq.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "u:0462e83b2eeb6329"
+  ],
+  [
    "u:7c41dc93a32cf271",
    "social",
    "#leanprover on Mathstodon",
@@ -155,7 +227,7 @@
    "Case study of a German summer course teaching secondary-school students Isabelle/HOL, culminating in a formalized RSA correctness proof.",
    "Paul Baumgartner, Daniel Luckhardt",
    "arxiv-api",
-   ""
+   "arxiv:2612.41380"
   ],
   [
    "zulip:leanprover.zulipchat.com/654756976",

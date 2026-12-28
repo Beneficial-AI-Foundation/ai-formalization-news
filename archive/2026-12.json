@@ -3,6 +3,123 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:2471b59fd4ad8ca8",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "On a representation for the half-sum of products. ~ Kapitonets Kirill. https://arxiv.org/abs/2612.39012 #LeanProver #LeanLang #ITP #Math",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117863430042825161",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T10:20:17Z",
+   "fetched": "2026-12-28T10:20:42Z",
+   "source_text": "On a representation for the half-sum of products. ~ Kapitonets Kirill. https://arxiv.org/abs/2612.39012 #LeanProver #LeanLang #ITP #Math",
+   "summary": "arXiv preprint on a representation for the half-sum of products, tagged with Lean Prover, though the text does not confirm formal content.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "u:e16a06b12cdb3374",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Teaching Isabelle to secondary-school students: a case study. ~ Paul Baumgartner, Daniel Luckhardt…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117863380540649474",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T10:07:41Z",
+   "fetched": "2026-12-28T10:20:42Z",
+   "source_text": "Teaching Isabelle to secondary-school students: a case study. ~ Paul Baumgartner, Daniel Luckhardt. https://eptcs.org/Published/ThEdu25-26/Proceedings.pdf#page=63 #IsabelleHOL #ITP #Teaching",
+   "summary": "Proceedings paper presenting a case study of teaching the Isabelle proof assistant to secondary-school students.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "arxiv:2612.41380"
+  },
+  {
+   "id": "u:94dec6ca3e86aace",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Tutte’s theorem: a use case of learning how to formalize mathematics for large libraries. ~ Pim Otte…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117863359661384487",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T10:02:23Z",
+   "fetched": "2026-12-28T10:20:42Z",
+   "source_text": "Tutte’s theorem: a use case of learning how to formalize mathematics for large libraries. ~ Pim Otte. https://eptcs.org/Published/ThEdu25-26/Proceedings.pdf#page=41 #LeanProver #LeanLang #Math",
+   "summary": "Proceedings paper on formalizing Tutte's theorem as a use case for learning to formalize mathematics in large libraries.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:755eaeb7cac903a9",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "A proof of the density Hales-Jewett theorem. ~ Jan Hubička, Matěj Konečný, Stevo Todorčević. https://arxiv.org/abs/2612.40705 #LeanProver…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117863344829369480",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T09:58:36Z",
+   "fetched": "2026-12-28T10:20:42Z",
+   "source_text": "A proof of the density Hales-Jewett theorem. ~ Jan Hubička, Matěj Konečný, Stevo Todorčević. https://arxiv.org/abs/2612.40705 #LeanProver #LeanLang #AI4Math",
+   "summary": "arXiv preprint presenting a proof of the density Hales-Jewett theorem, tagged for Lean formalization and AI for math.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:548bf3a23fb51b45",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Weekly reads: Dec 21 – Dec 27, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/28-weekly_reads/ #AI #CompSci…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117863319109633215",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T09:52:04Z",
+   "fetched": "2026-12-28T10:20:42Z",
+   "source_text": "Weekly reads: Dec 21 – Dec 27, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/28-weekly_reads/ #AI #CompSci #FunctionalProgramming #Haskell #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #RetoLean4 #RocqProver",
+   "summary": "English weekly reads roundup covering Lean, Isabelle, Rocq and related logic and functional programming links.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": "u:0462e83b2eeb6329"
+  },
+  {
+   "id": "u:0462e83b2eeb6329",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Lecturas de la semana: 21 dic – 27 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/28-weekly_reads/ #AI #CompSci…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117863313972373830",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T09:50:46Z",
+   "fetched": "2026-12-28T10:20:42Z",
+   "source_text": "Lecturas de la semana: 21 dic – 27 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/28-weekly_reads/ #AI #CompSci #FunctionalProgramming #Haskell #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #RetoLean4 #RocqProver",
+   "summary": "Weekly reads roundup in Spanish from a Lean and Haskell enthusiast, listing links on functional programming, Lean, Isabelle and Rocq.",
+   "score": 2,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": "u:548bf3a23fb51b45"
+  },
+  {
    "id": "u:7c41dc93a32cf271",
    "type": "social",
    "source": "#leanprover on Mathstodon",

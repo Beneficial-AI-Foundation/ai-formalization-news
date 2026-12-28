@@ -3,12 +3,83 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-28T04:24:57Z</updated>
+ <updated>2026-12-28T10:20:42Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117863430042825161</id>
+  <title>On a representation for the half-sum of products. ~ Kapitonets Kirill. https://arxiv.org/abs/2612.39012 #LeanProver #LeanLang #ITP #Math</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117863430042825161" rel="alternate" />
+  <published>2026-12-28T10:20:17Z</published>
+  <updated>2026-12-28T10:20:17Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">arXiv preprint on a representation for the half-sum of products, tagged with Lean Prover, though the text does not confirm formal content. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.41380</id>
+  <title>Teaching Isabelle to Secondary-School Students: A Case Study</title>
+  <link href="https://arxiv.org/abs/2612.41380" rel="alternate" />
+  <published>2026-12-24T18:28:45Z</published>
+  <updated>2026-12-28T10:20:42Z</updated>
+  <author>
+   <name>Paul Baumgartner</name>
+  </author>
+  <author>
+   <name>Daniel Luckhardt</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Case study of a German summer course teaching secondary-school students Isabelle/HOL, culminating in a formalized RSA correctness proof. (arXiv cs.CY, and 1 related item)</summary>
+  <content type="text">Case study of a German summer course teaching secondary-school students Isabelle/HOL, culminating in a formalized RSA correctness proof. (arXiv cs.CY)
+
+Related items:
+- Teaching Isabelle to secondary-school students: a case study. ~ Paul Baumgartner, Daniel Luckhardt… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117863380540649474</content>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117863359661384487</id>
+  <title>Tutte’s theorem: a use case of learning how to formalize mathematics for large libraries. ~ Pim Otte…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117863359661384487" rel="alternate" />
+  <published>2026-12-28T10:02:23Z</published>
+  <updated>2026-12-28T10:02:23Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Proceedings paper on formalizing Tutte's theorem as a use case for learning to formalize mathematics in large libraries. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117863344829369480</id>
+  <title>A proof of the density Hales-Jewett theorem. ~ Jan Hubička, Matěj Konečný, Stevo Todorčević. https://arxiv.org/abs/2612.40705 #LeanProver…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117863344829369480" rel="alternate" />
+  <published>2026-12-28T09:58:36Z</published>
+  <updated>2026-12-28T09:58:36Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">arXiv preprint presenting a proof of the density Hales-Jewett theorem, tagged for Lean formalization and AI for math. (#leanprover on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117863313972373830</id>
+  <title>Lecturas de la semana: 21 dic – 27 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/28-weekly_reads/ #AI #CompSci…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117863313972373830" rel="alternate" />
+  <published>2026-12-28T09:50:46Z</published>
+  <updated>2026-12-28T10:20:42Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Weekly reads roundup in Spanish from a Lean and Haskell enthusiast, listing links on functional programming, Lean, Isabelle and Rocq. (#leanprover on Mathstodon, and 1 related item)</summary>
+  <content type="text">Weekly reads roundup in Spanish from a Lean and Haskell enthusiast, listing links on functional programming, Lean, Isabelle and Rocq. (#leanprover on Mathstodon)
+
+Related items:
+- Weekly reads: Dec 21 – Dec 27, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/28-weekly_reads/ #AI #CompSci… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117863319109633215</content>
+ </entry>
  <entry>
   <id>https://mastodon.social/@h4ckernews/117861958835106837</id>
   <title>Researchers use RH lean formalization to leap frog Qwens's math abilities https://arxiv.org/abs/2612.32252 Comments…</title>
@@ -143,21 +214,6 @@
   </author>
   <category term="paper" />
   <summary type="text">MiniHOL, a minimal object logic in Isabelle/HOL designed for teaching practical formalisation work without heavy automation. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.41380</id>
-  <title>Teaching Isabelle to Secondary-School Students: A Case Study</title>
-  <link href="https://arxiv.org/abs/2612.41380" rel="alternate" />
-  <published>2026-12-24T18:28:45Z</published>
-  <updated>2026-12-24T18:28:45Z</updated>
-  <author>
-   <name>Paul Baumgartner</name>
-  </author>
-  <author>
-   <name>Daniel Luckhardt</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Case study of a German summer course teaching secondary-school students Isabelle/HOL, culminating in a formalized RSA correctness proof. (arXiv cs.CY)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976</id>
@@ -608,61 +664,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Announcement of Lambek, a verified garbage-collection and reference-counting-free backend for Lean 4 that includes a Lean kernel and benchmark. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://isa-afp.org/entries/Gelfond_Schneider.html</id>
-  <title>The Gelfond–Schneider Theorem</title>
-  <link href="https://isa-afp.org/entries/Gelfond_Schneider.html" rel="alternate" />
-  <published>2026-12-18T00:00:00Z</published>
-  <updated>2026-12-22T21:20:26Z</updated>
-  <author>
-   <name>Archive of Formal Proofs</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Archive of Formal Proofs entry formalizing the Gelfond–Schneider theorem on transcendence of certain algebraic powers. (Archive of Formal Proofs, and 1 related item)</summary>
-  <content type="text">Archive of Formal Proofs entry formalizing the Gelfond–Schneider theorem on transcendence of certain algebraic powers. (Archive of Formal Proofs)
-
-Related items:
-- The Gelfond–Schneider theorem (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Gelfond_Schneider.html #IsabelleHOL… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117831013693243445</content>
- </entry>
- <entry>
-  <id>https://isa-afp.org/entries/Unsolvable_Prime_Degree.html</id>
-  <title>Unsolvable Polynomials of Every Prime Degree</title>
-  <link href="https://isa-afp.org/entries/Unsolvable_Prime_Degree.html" rel="alternate" />
-  <published>2026-12-22T00:00:00Z</published>
-  <updated>2026-12-22T17:20:27Z</updated>
-  <author>
-   <name>Archive of Formal Proofs</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree. (Archive of Formal Proofs, and 1 related item)</summary>
-  <content type="text">Archive of Formal Proofs entry formalizing unsolvable polynomials of every prime degree. (Archive of Formal Proofs)
-
-Related items:
-- Unsolvable polynomials of every prime degree (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Unsolvable_Prime_Degree.html… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117831002341864772</content>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/near/653939661</id>
-  <title>PNT+ Project Closing; Further Development Moving to Tau Ceti</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/PNT.2B.20Project.20Closing.3B.20Further.20Development.20Moving.20to.20Tau.20Ceti/near/653939661" rel="alternate" />
-  <published>2026-12-22T16:15:11Z</published>
-  <updated>2026-12-22T16:15:11Z</updated>
-  <author>
-   <name>Alex Kontorovich</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">The PNT+ Lean project for prime number theorem formalizations is archived, with its material moved into Mathlib and Tau Ceti, and users are told to update… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://chakibbelgaid.com/writing/rattle-zlib-energy</id>
-  <title>Where the joules go in verified code: Rattle's zlib, measured</title>
-  <link href="https://chakibbelgaid.com/writing/rattle-zlib-energy" rel="alternate" />
-  <published>2026-12-22T15:28:53Z</published>
-  <updated>2026-12-22T15:28:53Z</updated>
-  <author>
-   <name>chakibbelgaid</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">A blog post measuring the energy use of Rattle's verified zlib implementation, with a Hacker News discussion linked. (Hacker News)</summary>
  </entry>
 </feed>
