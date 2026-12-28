@@ -13,8 +13,16 @@ def padding (size : Nat) : ByteArray := Id.run do
   for i in [0:8] do out := out.push (bits >>> (56 - 8 * i).toUInt64).toUInt8
   return out
 
-/-- The message with its padding: whole blocks of 64 bytes. -/
-def pad (data : ByteArray) : ByteArray := data ++ padding data.size
+/-- `step` over each block of 64 bytes of the message with its padding, from `first` on: `step` gets
+the bytes that hold the block, and where in them it starts. Only what follows the message's last whole
+block is copied, never the message. -/
+@[inline] def foldBlocks {α : Type} (data : ByteArray) (first : α) (step : ByteArray → α → Nat → α) : α := Id.run do
+  let whole := data.size / 64
+  let mut s := first
+  for i in [0:whole] do s := step data s (64 * i)
+  let rest := data.extract (64 * whole) data.size ++ padding data.size
+  for i in [0:rest.size / 64] do s := step rest s (64 * i)
+  return s
 
 /-- The byte at `i`, or 0 past the end, which neither hash asks for: a padded message is whole
 blocks. -/

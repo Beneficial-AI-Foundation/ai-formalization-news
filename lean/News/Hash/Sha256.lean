@@ -58,11 +58,9 @@ private def block (bytes : ByteArray) (before : State) (start : Nat) : State := 
            e := before.e + s.e, f := before.f + s.f, g := before.g + s.g, h := before.h + s.h }
 
 /-- The SHA-256 of `data`, as 64 lower-case hex digits. -/
-def hex (data : ByteArray) : String := Id.run do
-  let bytes := pad data
-  let mut s : State := {}
-  for i in [0:bytes.size / 64] do s := block bytes s (64 * i)
-  return hexWord s.a ++ hexWord s.b ++ hexWord s.c ++ hexWord s.d ++
+def hex (data : ByteArray) : String :=
+  let s := foldBlocks data {} block
+  hexWord s.a ++ hexWord s.b ++ hexWord s.c ++ hexWord s.d ++
     hexWord s.e ++ hexWord s.f ++ hexWord s.g ++ hexWord s.h
 
 end News.Sha256

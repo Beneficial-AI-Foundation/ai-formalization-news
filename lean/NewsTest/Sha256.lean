@@ -44,12 +44,13 @@ def examples : Checks := Id.run do
     c := c.check (got == want) s!"SHA-256 of {name}: {got}, not {want}"
   return c
 
-/-- The padding of messages around 2^32 bits, where their length needs a fifth byte, and of the
-longest FIPS 180 allows in whole bytes. SHA-1 has the same. -/
+/-- The padding of messages around 2^32 bits, where their length needs a fifth byte, of the longest
+FIPS 180 allows in whole bytes, and of one whose length has eight different bytes, which shows that
+they are in order. SHA-1 has the same. -/
 def paddings : Checks := Id.run do
   let mut c : Checks := {}
   for (size, zeros, bits) in [(2 ^ 29 - 1, 56, "00000000fffffff8"), (2 ^ 29, 55, "0000000100000000"),
-      (2 ^ 61 - 1, 56, "fffffffffffffff8")] do
+      (2 ^ 61 - 1, 56, "fffffffffffffff8"), (0x0020406080A0C0E1, 22, "0102030405060708")] do
     let want := "80" ++ String.join (List.replicate zeros "00") ++ bits
     c := c.check (some (Hash.padding size) == unhex want) s!"the padding of {size} bytes: not {want}"
   return c

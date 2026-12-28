@@ -43,10 +43,8 @@ private def block (bytes : ByteArray) (h : State) (start : Nat) : State := Id.ru
   return { a := h.a + s.a, b := h.b + s.b, c := h.c + s.c, d := h.d + s.d, e := h.e + s.e }
 
 /-- The SHA-1 of `data`, as 40 lower-case hex digits. -/
-def hex (data : ByteArray) : String := Id.run do
-  let bytes := pad data
-  let mut h : State := {}
-  for i in [0:bytes.size / 64] do h := block bytes h (64 * i)
-  return hexWord h.a ++ hexWord h.b ++ hexWord h.c ++ hexWord h.d ++ hexWord h.e
+def hex (data : ByteArray) : String :=
+  let h := foldBlocks data {} block
+  hexWord h.a ++ hexWord h.b ++ hexWord h.c ++ hexWord h.d ++ hexWord h.e
 
 end News.Sha1
