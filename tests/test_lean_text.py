@@ -35,7 +35,8 @@ def _script(name: str):
 # ---------- the scripts that write files ----------
 
 # Each with the Python its messages name: the files of goldens.py and quoting_goldens.py are the same on any.
-PYTHONS = {"gen_tables": "python3.12", "goldens": "python", "text_goldens": "python3.12", "quoting_goldens": "python"}
+PYTHONS = {"gen_tables": "python3.12", "goldens": "python", "text_goldens": "python3.12",
+           "link_goldens": "python3.12", "quoting_goldens": "python"}
 SCRIPTS = pytest.mark.parametrize("name", list(PYTHONS))
 SMALL = {"A.txt": b"one\n", "B.txt": b"two\n"}
 
@@ -62,7 +63,7 @@ def test_the_scripts_refuse_other_arguments(name, capsys):
     assert f"usage: {PYTHONS[name]} lean/scripts/{name}.py [--check]\n" == capsys.readouterr().err
 
 
-@pytest.mark.parametrize("name", ["gen_tables", "text_goldens"])
+@pytest.mark.parametrize("name", ["gen_tables", "text_goldens", "link_goldens"])
 def test_the_scripts_on_unicode_refuse_another_python(name, monkeypatch, capsys):
     module = _script(name)
     monkeypatch.setattr(module.sys, "version_info", (3, 11, 0))

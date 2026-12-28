@@ -83,6 +83,11 @@ def _declared() -> list[str]:
     return _names_in((LEAN / "eval-functions.txt").read_text(encoding="utf-8"))
 
 
+def _not_in_the_build() -> str | None:
+    """The first of the driver's functions that this build of news-lean lacks, or None once it has all."""
+    return next((name for name in driver.ADAPTERS if name not in _declared()), None)
+
+
 @pytest.mark.skipif(BASH is None, reason="needs bash")
 def test_the_three_readers_of_eval_functions_agree(tmp_path):
     sample = tmp_path / "functions.txt"
@@ -131,7 +136,8 @@ def test_the_driver_lines_golden_covers_each_kind_and_raw_bytes():
 # ---------- the sweep ----------
 
 # The functions the weekly sweep calls and the number of contexts it puts each code point in, by hand.
-SWEPT = {"normalize_title": 2, "title_key": 3, "truncate": 3, "title_starts_with": 5}
+SWEPT = {"normalize_url": 5, "make_id": 2, "link_id": 1, "normalize_title": 2, "title_key": 3, "truncate": 3,
+         "title_starts_with": 5}
 
 
 def _sweep_module():
@@ -147,19 +153,21 @@ def test_the_sweep_leaves_out_no_function_without_a_reason(monkeypatch, capsys):
     assert sorted([*SWEPT, *sweep.LEFT_OUT]) == sorted(_declared()) and all(sweep.LEFT_OUT.values())
     monkeypatch.setattr(sweep.sys, "version_info", (3, 12, 0))
     assert sweep.main(["--only", ",".join(SWEPT), "--count"]) == 0
-    assert capsys.readouterr().out == "14456832\n"  # 13 contexts of 1,112,064 code points
-    # A function the build may have one day, with neither contexts nor a reason; then with a reason.
+    points = 1_112_064
+    assert capsys.readouterr().out == ",".join(f"{name}={per_point * points}" for name, per_point in SWEPT.items()) + "\n"
+    # A function with neither contexts nor a reason; then with a reason.
+    monkeypatch.delitem(sweep.COVERED, "title_key")
     with pytest.raises(SystemExit) as stop:
-        sweep.main(["--only", "title_starts_with,item_matches", "--count"])
-    assert stop.value.code == 2 and "no reason in LEFT_OUT: item_matches" in capsys.readouterr().err
-    monkeypatch.setitem(sweep.LEFT_OUT, "item_matches", "why not")
-    assert sweep.main(["--only", "title_starts_with,item_matches", "--count"]) == 0
+        sweep.main(["--only", "title_starts_with,title_key", "--count"])
+    assert stop.value.code == 2 and "no reason in LEFT_OUT: title_key" in capsys.readouterr().err
+    monkeypatch.setitem(sweep.LEFT_OUT, "title_key", "why not")
+    assert sweep.main(["--only", "title_starts_with,title_key", "--count"]) == 0
     said = capsys.readouterr()
-    assert said.out == "5560320\n" and "item_matches left out: why not" in said.err
+    assert said.out == f"title_starts_with={5 * points}\n" and "title_key left out: why not" in said.err
 
 
 def test_the_sweep_counts_what_it_writes(monkeypatch, capsys):
-    sweep = _sweep_module()
+    sweep, check = _sweep_module(), _check_module()
     for name, (_, make) in sweep.COVERED.items():
         assert name in driver.ADAPTERS
         for c in ("a", "\u0130", "\u0131", "\u017f", "\u212a", "\U0010ffff", "\x00"):
@@ -167,7 +175,7 @@ def test_the_sweep_counts_what_it_writes(monkeypatch, capsys):
             assert len(calls) == SWEPT[name]
             for args in calls:
                 answer = driver.dumps(driver.answer(json.dumps({"fn": name, "args": args}).encode()))
-                assert _check_module().OK_ONLY[name][1].fullmatch(answer.encode() + b"\n"), (name, args, answer)
+                assert check._right(name, answer.encode() + b"\n"), (name, args, answer)
     assert ["\u0131", ["I"]] in list(sweep.COVERED["title_starts_with"][1]("\u0131"))  # upper case is ASCII
     with pytest.raises(SystemExit) as stop:
         sweep.main(["--only", "title_starts_with,nope", "--count"])
@@ -176,6 +184,43 @@ def test_the_sweep_counts_what_it_writes(monkeypatch, capsys):
     with pytest.raises(SystemExit) as stop:
         sweep.main(["--only", "title_starts_with", "--count"])
     assert stop.value.code == 2 and "Python 3.12 only" in capsys.readouterr().err
+
+
+def test_the_sweep_writes_the_calls_of_each_function_under_its_name(monkeypatch):
+    sweep = _sweep_module()
+    monkeypatch.setattr(sweep.sys, "version_info", (3, 12, 0))
+    monkeypatch.setattr(sweep, "code_points", lambda: iter("a\u0663"))
+    out = io.BytesIO()
+    monkeypatch.setattr("sys.stdout", type("Out", (), {"buffer": out})())
+    assert sweep.main(["--only", ",".join(SWEPT)]) == 0
+    written = [json.loads(line)["fn"] for line in out.getvalue().splitlines()]
+    assert {name: written.count(name) for name in written} == {name: 2 * per_point for name, per_point in SWEPT.items()}
+
+
+def test_the_sweeps_links_tell_each_rule_from_its_neighbour():
+    """What each context of the link functions gives for a space that is not ASCII, a digit that is not,
+    a letter, a superscript, and a full-width colon: another answer wherever the rule there makes one."""
+    sweep = _sweep_module()
+
+    def results(name: str, c: str) -> list[str]:
+        answers = [driver.answer(json.dumps({"fn": name, "args": args}).encode()) for args in sweep.COVERED[name][1](c)]
+        return [a.get("ok", a.get("error")) for a in answers]
+
+    # In the host, at the path's end, in a query's key, as a paper's digit, at the link's start.
+    assert results("normalize_url", "\u1680") == [
+        "https://a\u1680\u03c3/x", "https://a.org/b?x=1", "https://a.org/?%E1%9A%80=1",
+        "https://arxiv.org/pdf/2401.1234\u1680v1", "https://a.org/b"]
+    assert results("normalize_url", "\u0663") == [
+        "https://a\u0663\u03c3/x", "https://a.org/b\u0663?x=1", "https://a.org/?%D9%A3=1",
+        "https://arxiv.org/abs/2401.1234\u0663", "bad_link"]
+    assert results("normalize_url", "X") == [
+        "https://ax\u03c2/x", "https://a.org/bX?x=1", "https://a.org/?X=1",
+        "https://arxiv.org/pdf/2401.1234Xv1", "bad_link"]
+    assert results("normalize_url", "\uff1a")[0] == "bad_link"
+    assert results("make_id", "\u0663") == ["arxiv:2401.1234\u0663", "zulip:a.zulipchat.com/\u06635"]
+    assert [i[:2] for c in ("X", "\u00b2") for i in results("make_id", c)] == ["u:"] * 4
+    assert results("link_id", "X") == results("link_id", "x") != results("link_id", "\u0663")
+    assert results("link_id", "\uff1a") == ["bad_link"]
 
 
 # ---------- scripts ----------
@@ -370,13 +415,25 @@ def _lines(path: Path, *lines: str, end: str = "\n") -> str:
 def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys):
     check = _check_module().main
     calls = _lines(tmp_path / "calls", *['{"fn": "a"}'] * 3, '{"fn": "b"}')
-    assert check(["calls", calls, "--names", "a,b", "--total", "4"]) == 0
+    assert check(["calls", calls, "--names", "a,b", "--counts", "a=3,b=1"]) == 0
+    assert check(["calls", calls, "--names", "b,a,c", "--counts", "b=1,a=3"]) == 0  # c is left out, and has none
+    capsys.readouterr()
+    # The same number in all, but of other functions; and a function the counts do not name.
+    assert check(["calls", calls, "--names", "a,b", "--counts", "a=2,b=2"]) == 1
+    assert "not the calls expected: a 3, not 2, b 1, not 2" in capsys.readouterr().err
+    assert check(["calls", calls, "--names", "a,b", "--counts", "a=3"]) == 1
+    assert "b 1, not 0" in capsys.readouterr().err
     assert check(["calls", calls, "--names", "a,b", "--each", "2"]) == 1  # 4 in all, but not 2 of each
     assert "not 2 calls of each function: a 3, b 1" in capsys.readouterr().err
     assert check(["calls", calls, "--names", "a", "--at-least", "1"]) == 1  # b is not selected
     assert "call 4 is not of a function this comparison selects ('b')" in capsys.readouterr().err
     assert check(["calls", calls, "--names", "a", "--at-least", "1", "--private"]) == 1
     assert "'b'" not in capsys.readouterr().err
+    # Of the stored calls, at least one of each link function named.
+    links = _lines(tmp_path / "links", '{"fn": "normalize_url"}', '{"fn": "make_id"}', '{"fn": "make_id"}')
+    assert check(["calls", links, "--names", "normalize_url,make_id,truncate", "--at-least", "1"]) == 0
+    assert check(["calls", links, "--names", "normalize_url,make_id,link_id", "--at-least", "1", "--private"]) == 1
+    assert "no call of link_id" in capsys.readouterr().err
     answers = _lines(tmp_path / "answers", "x", "y")
     assert check(["answers", answers, "2"]) == 0 and check(["answers", answers, "3"]) == 1
     assert check(["answers", _lines(tmp_path / "cut", "x", "y", end=""), "2"]) == 1
@@ -396,6 +453,42 @@ def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys)
         assert check(["probes", probe, _lines(tmp_path / "good", good)]) == 0, name
         assert check(["probes", probe, _lines(tmp_path / "bad", bad)]) == 1, name
         assert f"call 1 of {name} was not answered with a" in capsys.readouterr().err
+
+
+def test_the_comparison_takes_a_refused_link_but_not_too_many(tmp_path, capsys):
+    check = _check_module().main
+    bad_link = '{"error": "bad_link"}'
+    good = {"normalize_url": ['"https://a/"', '"svn+ssh://\\u00e9/?b=\\"#"', '"https://\\"@[::1]:8/a?b=//#c"'],
+            "make_id": ['"u:0123456789abcdef"', '"arxiv:math.AG/0601001"', '"arxiv:2401.1234\\u0663"',
+                        '"arxiv:h-/9901001"', '"zulip:a.zulipchat.com/5"', '"zulip:.zulipchat.com/\\ud835\\udfce7"'],
+            "link_id": ['"u:0123456789abcdef"']}
+    bad = {"normalize_url": ['"a.org"', '"//a/"', '""', "null", '"https://"', '"https:///a"', '"https://a"',
+                             '"https://a?b/"', '"HTTPS://a/"', '"https://\u00e9/"', '["https://a/"]'],
+           "make_id": ['"u:0123456789abcde"', '"x:1"', '"https://a/"', "null", '"arxiv:"', '"arxiv:garbage"',
+                       '"arxiv:2401.123"', '"arxiv:2401.12345v1"', '"arxiv:math.ag/0601001"', '"zulip:"',
+                       '"zulip:a.zulipchat.com/"', '"zulip:a.zulipchat.com/x"', '"zulip:a.org/5"'],
+           "link_id": ['"u:0123456789abcdef0"', '"arxiv:2401.12345"', '"0123456789abcdef"', "null"]}
+    for name in good:
+        call = json.dumps({"fn": name, "args": ["https://SECRET/"]})
+        one = _lines(tmp_path / "one", call)
+        for result in good[name]:
+            assert check(["probes", one, _lines(tmp_path / "answer", f'{{"ok": {result}}}')]) == 0, (name, result)
+        two = _lines(tmp_path / "two", call, call)
+        assert check(["probes", two, _lines(tmp_path / "answer", bad_link, f'{{"ok": {good[name][0]}}}')]) == 0
+        wrong = [f'{{"ok": {result}}}' for result in bad[name]]
+        for answer in (*wrong, '{"error": "bad_arguments"}', '{"error": "bad_line"}'):
+            assert check(["probes", one, _lines(tmp_path / "answer", answer)]) == 1, (name, answer)
+            assert f"call 1 of {name} was not answered with a" in capsys.readouterr().err
+        # One in four must have a result; each function counts for itself.
+        fewest = [(1, 1), (2, 1), (3, 1), (4, 1), (5, 2), (6, 2), (7, 2), (8, 2), (400, 100)]
+        for calls, results, status in [(c, r - less, less) for c, r in fewest for less in (0, 1)]:
+            asked = _lines(tmp_path / "asked", *['{"fn": "truncate", "args": ["x", 1]}'] * 400, *[call] * calls)
+            answers = _lines(tmp_path / "answers", *['{"ok": "x"}'] * 400, *[f'{{"ok": {good[name][0]}}}'] * results,
+                             *[bad_link] * (calls - results))
+            assert check(["probes", asked, answers, "--private"]) == status, (name, calls, results)
+            said = capsys.readouterr().err
+            assert "SECRET" not in said
+            assert not status or f"{calls - results} of {calls} calls of {name} were answered bad_link" in said
 
 
 def test_a_text_answer_is_one_text_as_json_dumps_writes_it():
@@ -490,7 +583,8 @@ def test_the_comparison_refuses_calls_that_reach_no_function(tmp_path, calls, re
 @pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
 def test_the_comparison_takes_only_functions_of_the_build(tmp_path):
     lean = _fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval')
-    for names in ("normalize_url", "title_starts_with,normalize_url", "nope"):
+    absent = _not_in_the_build()
+    for names in ("nope", *([absent, f"title_starts_with,{absent}"] if absent else [])):
         result = _parity(tmp_path, "generated", "3", "4", names, lean=lean)
         assert result.returncode == 1 and "is not a function of this build" in result.stderr, names
     result = _parity(tmp_path, "generated", "3", "0", lean=lean)
@@ -501,19 +595,24 @@ def test_the_comparison_takes_only_functions_of_the_build(tmp_path):
     assert result.returncode == 1 and "fewer than 1" in result.stderr, result.stderr
 
 
+def _sweeper(tmp_path: Path, count: str, calls: list[tuple[str, list]], said: list[str]) -> str:
+    """A stand-in for Python whose sweep.py says `said` and writes `count` or `calls`."""
+    return _fake(tmp_path, "python", "\n".join([
+        'if [ "$1" = tests/lean/sweep.py ]; then', *(f"  echo '{line}' >&2" for line in said),
+        f'  if [ "${{@: -1}}" = --count ]; then echo {count}; exit 0; fi',
+        *(f"  echo '{json.dumps({'fn': name, 'args': args})}'" for name, args in calls), "  exit 0", "fi",
+        f'exec "{sys.executable}" "$@"']))
+
+
 @pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
 @pytest.mark.parametrize("left_out", [[], ["title_key", "truncate"]])
 def test_the_sweep_says_what_it_leaves_out(tmp_path, left_out):
     """A comparison that passes names the functions sweep.py wrote no calls for, each with its
     reason, in the log and in the job's summary, so they do not pass as compared."""
     said = [f"[sweep] {name} left out: reason {n}" for n, name in enumerate(left_out)]
-    calls = [json.dumps({"fn": name, "args": args}) for name, args in
-             [("title_starts_with", ["Bump x", ["Bump"]]), ("normalize_title", ["A b"])]]
-    python = _fake(tmp_path, "python", "\n".join([
-        'if [ "$1" = tests/lean/sweep.py ]; then',
-        *(f"  echo '{line}' >&2" for line in said), "  echo 'x.py:1: DeprecationWarning: old' >&2",
-        '  if [ "${@: -1}" = --count ]; then echo 2; exit 0; fi',
-        *(f"  echo '{call}'" for call in calls), "  exit 0", "fi", f'exec "{sys.executable}" "$@"']))
+    calls = [("title_starts_with", ["Bump x", ["Bump"]]), ("normalize_title", ["A b"])]
+    python = _sweeper(tmp_path, "title_starts_with=1,normalize_title=1", calls,
+                      [*said, "x.py:1: DeprecationWarning: old"])
     summary = tmp_path / "summary.md"
     result = _parity(tmp_path, "sweep", lean=_fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval'), python=python,
                      summary=str(summary))
@@ -521,6 +620,18 @@ def test_the_sweep_says_what_it_leaves_out(tmp_path, left_out):
     after = result.stdout.splitlines()[2:]  # Python's version and the comparison come first, the two times last
     assert after[:-2] == said and "DeprecationWarning" in result.stderr
     assert summary.read_text().splitlines()[1:-2] == [f"  - {line}" for line in said]
+
+
+@pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
+def test_the_sweep_needs_the_calls_of_every_function(tmp_path):
+    """One function's calls in the place of another's are as many in all, and both drivers answer them."""
+    lean = _fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval')
+    calls = [(name, ["https://a.org/b"]) for name in ("make_id", "link_id")]
+    for swept, status in [(calls, 0), ([calls[0]] * 2, 1), (calls[1:], 1)]:
+        result = _parity(tmp_path, "sweep", lean=lean, python=_sweeper(tmp_path, "make_id=1,link_id=1", swept, []))
+        assert result.returncode == status, result.stderr
+        assert bool(status) == ("the calls are not as expected" in result.stderr)
+        assert ("link_id 0, not 1" in result.stderr) == (swept == [calls[0]] * 2)
 
 
 @pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
@@ -538,10 +649,11 @@ def test_the_comparison_keeps_stored_text_private(tmp_path):
     result = _parity(tmp_path, "stored", str(tmp_path / "data"), lean=lean)
     assert result.returncode == 1 and "news.eval_inputs exited with 2" in result.stderr, result.stderr
     assert secret not in result.stdout + result.stderr
-    call = json.dumps({"fn": "title_starts_with", "args": [f"{secret} title", ["Merge"]], "note": f"{secret} (probe)"})
-    python = _fake(tmp_path, "python", _maker(f"echo '{call}'"))
+    title = {"fn": "title_starts_with", "args": [f"{secret} title", ["Merge"]], "note": f"{secret} (probe)"}
+    links = [{"fn": fn, "args": [f"https://example.org/{secret}"]} for fn in ("normalize_url", "make_id", "link_id")]
+    python = _fake(tmp_path, "python", _maker("; ".join(f"echo '{json.dumps(call)}'" for call in [title, *links])))
     for fake, refusal in [('cat >&2; exit 1', "lean exited with 1"),
-                          ('"$PYTHON" -m news.eval > /dev/null; echo \'{"ok": null}\'', "the answers differ")]:
+                          ('"$PYTHON" -m news.eval | sed \'s/.*/{"ok": null}/\'', "the answers differ")]:
         result = _parity(tmp_path, "stored", str(tmp_path / "data"), lean=_fake(tmp_path, "news-lean", fake), python=python)
         assert result.returncode == 1 and refusal in result.stderr, result.stderr
         assert secret not in result.stdout + result.stderr
@@ -652,8 +764,9 @@ def test_the_weekly_workflow_runs_main_only_with_named_functions():
     assert restore["with"] == {"path": "~/.elan", "key": TOOLCHAIN_KEY}
     runs = [s.get("run", "") for s in steps]
     volume = next(r for r in runs if "parity.sh generated" in r)
-    assert re.search(r'parity\.sh generated "\$\(\( GITHUB_RUN_NUMBER \* 10 \+ n \)\)" 200000 title_starts_with$',
-                     volume.strip(), re.M)
+    assert re.search(r'parity\.sh generated "\$\(\( GITHUB_RUN_NUMBER \* 10 \+ n \)\)" 200000 '
+                     r'normalize_url,make_id,link_id,title_starts_with$', volume.strip(), re.M)
+    assert "for n in 1 2 3 4 5; do" in volume
     assert "lean/scripts/parity.sh sweep" in runs
 
 

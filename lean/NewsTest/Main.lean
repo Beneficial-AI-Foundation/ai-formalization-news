@@ -10,6 +10,7 @@ import NewsTest.RoundTrip
 import NewsTest.Harness
 import NewsTest.Protocol
 import NewsTest.Text
+import NewsTest.Links
 import NewsTest.Quoting
 
 open NewsTest News.Eval
@@ -59,6 +60,9 @@ def main (args : List String) : IO UInt32 := do
   ok := (← report "packed tables" Text.decoding) && ok
   ok := (← report "SHA-1 examples" Text.sha1Examples) && ok
   ok := (← report "texts of a million characters" Text.longTexts) && ok
+  ok := (← report "links and ids (golden from Python)" (Links.golden (← fixture "tests/fixtures/lean/links.txt"))) && ok
+  ok := (← report "rows no golden of links may have, and faults" Links.rules) && ok
+  ok := (← report "links of a million characters" (Links.longTexts ())) && ok
   let (counts, quoting) := Quoting.golden (← fixture "tests/fixtures/lean/quoting.txt")
   ok := (← report s!"quoting and fixed words (golden from Python: {counts})" quoting) && ok
   ok := (← report "rows of quoting no golden may have" Quoting.rowTests) && ok
