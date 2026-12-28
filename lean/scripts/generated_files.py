@@ -1,4 +1,5 @@
-"""How gen_tables.py, goldens.py and text_goldens.py write their files and look for differences (D60).
+"""How gen_tables.py, goldens.py, text_goldens.py and quoting_goldens.py write their files and look for
+differences (D60).
 
 A write never goes through a link and never leaves half a file: `save` refuses, before it writes
 anything, a folder or a file's place taken by anything else, and puts each file in place whole. A

@@ -10,6 +10,7 @@ import NewsTest.RoundTrip
 import NewsTest.Harness
 import NewsTest.Protocol
 import NewsTest.Text
+import NewsTest.Quoting
 
 open NewsTest News.Eval
 
@@ -58,6 +59,10 @@ def main (args : List String) : IO UInt32 := do
   ok := (← report "packed tables" Text.decoding) && ok
   ok := (← report "SHA-1 examples" Text.sha1Examples) && ok
   ok := (← report "texts of a million characters" Text.longTexts) && ok
+  let (counts, quoting) := Quoting.golden (← fixture "tests/fixtures/lean/quoting.txt")
+  ok := (← report s!"quoting and fixed words (golden from Python: {counts})" quoting) && ok
+  ok := (← report "rows of quoting no golden may have" Quoting.rowTests) && ok
+  ok := (← report "quoting long texts, long lists and deep values" (Quoting.largeValues ())) && ok
   ok := (← report "harness self-tests" Harness.selfTests) && ok
   -- The harness on the hand-written cases.
   let declaredText ← IO.FS.readFile (root / "lean" / "eval-functions.txt")

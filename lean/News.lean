@@ -13,5 +13,8 @@ import News.Hash.Sha1
 import News.Unicode
 import News.Text.Title
 import News.Text.Truncate
+import News.Text.Quote
+import News.Text.ShownUrl
+import News.Json.Loose
 import News.Eval.Registry
 import News.Eval.Driver
