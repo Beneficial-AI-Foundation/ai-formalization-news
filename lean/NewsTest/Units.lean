@@ -176,8 +176,8 @@ def reader : Checks := Id.run do
   | .ok raw =>
     c := c.check ((toValue .driverLine raw).toOption.isSome) "a whole rank becomes a value"
   | .error _ => c := c.check false "read rank 3"
-  -- A known name not in this build is a fault, before any number becomes a value.
-  c := c.check (match answer (doc "rank_document" "1.5").toUTF8 with
+  -- A known name not in the build (here none is) is a fault, before any number becomes a value.
+  c := c.check (match answerWith #[] (doc "rank_document" "1.5").toUTF8 with
     | .fault m => (m.splitOn "is not in this build").length > 1 | _ => false)
     "rank_document with a double rank: the not-in-this-build fault, not a conversion"
   c := c.check (answer (doc "rank_document" "1e400").toUTF8 == .answer (errorLine .badLine))

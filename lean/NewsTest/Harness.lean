@@ -195,8 +195,8 @@ def selfTests : Checks := Id.run do
   let mut c : Checks := {}
   let single : Array Entry := #[{ name := "title_starts_with", adapter := titleStartsWithAdapter }]
   let ask := answerWith single
-  -- A function of the 20 this registry does not have (never title_starts_with).
-  let absent := "normalize_url"
+  -- A function of the 20 this registry does not have.
+  let absent := (knownFunctions.find? fun name => (find? single name).isNone).getD ""
   let tsw := { file := "t", number := 1, case := "{\"fn\": \"title_starts_with\", \"args\": [\"Bump\", [\"Bump\"]]}".toUTF8,
                expected := "{\"ok\": true}".toUTF8 : Pair }
   let badLine := { file := "t", number := 2, case := "not json".toUTF8, expected := (errorLine .badLine).toUTF8 : Pair }

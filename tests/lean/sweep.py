@@ -9,7 +9,7 @@ covers, so it runs on Python 3.12 only, the Python the hourly job runs and the L
 It writes the calls of the functions named, function by function. A name that is not one of the
 driver's is refused, and so is a function with no contexts here, since the comparison would pass
 without it, unless LEFT_OUT gives the reason; such a function is named on standard error. `--count`
-writes only how many calls it would write.
+writes only how many calls it would write for each function, as `NAME=N,...`.
 
 Covered:
 - `title_starts_with`: the character after a word, as a `#` digit, as a phrase of its own, and
@@ -19,7 +19,13 @@ Covered:
 - `title_key`: in a long title, whose key takes what the character leaves; as the 16th character; and
   where it decides whether the title has 2 words or 3;
 - `truncate`: at both ends, to be stripped or not; as the space to cut at (only U+0020 is); and as the
-  last character before the cut.
+  last character before the cut;
+- `normalize_url`: in the host, where it is lower-cased or refused; at the path's end, with a query after
+  it, so that it is not stripped from the link's end; in a query's key; as the last digit of a paper
+  whose link is not in its last form yet; and at the link's start, before a C0 control that only
+  `urlsplit` drops;
+- `make_id`: as that digit, and as a Zulip message's, before a last one; `link_id`: in the host. Both
+  begin with `normalize_url`, so these are the contexts where they do something more.
 """
 
 from __future__ import annotations
@@ -68,7 +74,31 @@ def _truncations(c: str) -> Iterator[list[object]]:
     yield ["abcdefgh" + c + "ijkl", 10]
 
 
+def _links(c: str) -> Iterator[list[object]]:
+    yield ["https://a" + c + "\u03a3/x"]
+    yield ["https://a.org/b" + c + "?x=1"]
+    yield ["https://a.org/?" + c + "=1"]
+    yield _paper(c)
+    yield [c + "\x1bhttps://a.org/b"]
+
+
+def _paper(c: str) -> list[object]:
+    return ["https://arxiv.org/pdf/2401.1234" + c + "v1"]
+
+
+def _ids(c: str) -> Iterator[list[object]]:
+    yield _paper(c)
+    yield ["https://a.zulipchat.com/#narrow/x/near/" + c + "5"]
+
+
+def _link_ids(c: str) -> Iterator[list[object]]:
+    yield ["https://a" + c + "b/x"]
+
+
 COVERED: dict[str, tuple[int, Callable[[str], Iterator[list[object]]]]] = {
+    "normalize_url": (5, _links),
+    "make_id": (2, _ids),
+    "link_id": (1, _link_ids),
     "normalize_title": (2, _titles),
     "title_key": (3, _title_keys),
     "truncate": (3, _truncations),
@@ -83,7 +113,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python tests/lean/sweep.py", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only", required=True, metavar="NAME,...", help="the functions to write calls for")
-    ap.add_argument("--count", action="store_true", help="write only the number of calls")
+    ap.add_argument("--count", action="store_true", help="write only the number of calls of each")
     args = ap.parse_args(argv)
     names = args.only.split(",")
     unknown = [n for n in names if n not in ADAPTERS]
@@ -100,7 +130,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"[sweep] {n} left out: {LEFT_OUT[n]}", file=sys.stderr)
     points = LAST + 1 - 0x800
     if args.count:
-        print(sum(COVERED[n][0] for n in covered) * points)
+        print(",".join(f"{n}={COVERED[n][0] * points}" for n in covered))
         return 0
     out = sys.stdout.buffer
     for name in covered:

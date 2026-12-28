@@ -6,6 +6,7 @@ A name of the 20 that is not in the registry is a fault when called (`not in thi
 the skips each declares; a Lean test checks the two agree.
 -/
 import News.Json.Raw
+import News.Links
 import News.Text.Title
 import News.Text.TitleStarts
 import News.Text.Truncate
@@ -62,11 +63,24 @@ structure SkipRule where
   /-- Whether a line is skipped, given Python's answer line to it. -/
   applies : ByteArray → Bool
 
+/-- Why a call has no result. -/
+inductive Failure where
+  /-- The call is answered with an error kind. -/
+  | refused (k : Kind)
+  /-- The function failed in a way no kind names: no answer is written, and the driver stops. The
+  message names the function, never what it was called with. -/
+  | fault (message : String)
+  deriving Repr, BEq
+
+/-- An adapter that cannot fail in any other way than by a kind. -/
+instance : Coe (Array Value → Except Kind Value) (Array Value → Except Failure Value) :=
+  ⟨fun adapter args => (adapter args).mapError .refused⟩
+
 /-- A function this build answers. -/
 structure Entry where
   name : String
-  /-- The function on a call's arguments: its result, or the kind that refuses the call. -/
-  adapter : Array Value → Except Kind Value
+  /-- The function on a call's arguments: its result, or why there is none. -/
+  adapter : Array Value → Except Failure Value
   /-- The skips the harness may make on this function's lines. -/
   skips : Array SkipRule := #[]
 
@@ -99,8 +113,24 @@ def truncateAdapter (args : Array Value) : Except Kind Value :=
     if limit < 1 then throw .badArguments else pure (.str (News.Text.truncate text limit.toNat))
   | _ => throw .badArguments
 
+/-- `fn`, one of the three link functions, on a link (D56): `bad_link` where `normalize_url` refuses it.
+Only that decides the kind, as in Python's driver: a failure on a link that normalises is a fault. Each
+of the three normalises the link first, so where one has a result `normalize_url` has one. -/
+def linkAdapter (name : String) (fn : String → Option String) (args : Array Value) : Except Failure Value :=
+  match args.toList with
+  | [.str url] =>
+    match fn url with
+    | some result => pure (.str result)
+    | none =>
+      if (News.Links.normalizeUrl url).isNone then throw (.refused .badLink)
+      else throw (.fault s!"{name} failed on a link that normalises")
+  | _ => throw (.refused .badArguments)
+
 /-- What this build answers. -/
 def registry : Array Entry := #[
+  { name := "normalize_url", adapter := linkAdapter "normalize_url" News.Links.normalizeUrl },
+  { name := "make_id", adapter := linkAdapter "make_id" News.Links.makeId },
+  { name := "link_id", adapter := linkAdapter "link_id" News.Links.linkId },
   { name := "normalize_title", adapter := normalizeTitleAdapter },
   { name := "title_key", adapter := titleKeyAdapter },
   { name := "truncate", adapter := truncateAdapter },

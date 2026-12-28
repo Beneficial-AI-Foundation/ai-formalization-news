@@ -10,13 +10,15 @@
 #                                                           names the functions it leaves out, and why
 #   lean/scripts/parity.sh names [FILE]                     the build's functions (lean/eval-functions.txt)
 #
-# The build's functions are those lean/eval-functions.txt names; a name outside them is refused. The
-# calls are made first and used only when their maker exited 0 and every call is of a selected
-# function, in the number expected: exactly SIZE of each for generated calls, the count sweep.py
-# states, and at least one stored call. Then each driver answers them, and the answers are compared
-# only when both exited 0 and wrote one newline-ended answer per call, and every call of a function
-# whose calls stay in its domain (parity_check.py, OK_ONLY) got an `ok` answer, so a batch that never
-# reached the function cannot pass. On a difference, the first differing line alone is shown.
+# The build's functions are those lean/eval-functions.txt names; a name outside them is refused.
+# The calls are made first and used only when their maker exited 0 and every call is of a selected
+# function, in the number expected: exactly SIZE of each for generated calls, as many of each as
+# sweep.py states, and at least one stored call, and one of each link function. Then each driver
+# answers them, and the answers are compared only when both exited 0 and wrote one newline-ended
+# answer per call, and every call of a function whose calls stay in its domain (parity_check.py,
+# OK_ONLY) got an `ok` answer, or, for the link functions (LINKS), enough of them did, so a batch
+# that never reached the function cannot pass. On a difference, the first differing line alone is
+# shown.
 #
 # Stored calls hold the archive's text: they, the drivers' answers and every message of the calls'
 # maker and of the drivers stay in a private temporary folder (under RUNNER_TEMP in CI), deleted at
@@ -102,7 +104,7 @@ case "$mode" in
       || { head -c 2000 "$work/make.err" >&2; fail "sweep.py failed"; }
     grep '^\[sweep\] ' "$work/make.err" > "$work/left-out" || true
     grep -v '^\[sweep\] ' "$work/make.err" >&2 || true  # a warning of Python's, say
-    count_rule=(--total "$want")
+    count_rule=(--counts "$want")
     ;;
   *) usage ;;
 esac

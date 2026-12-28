@@ -55,13 +55,12 @@ jobs:
         run: pip install -r requirements.txt
 
       # 200,000 calls of each function named, for each of five seeds new every week. The volume run
-      # is for the functions whose calls are short and whose inputs are open-ended: title starts now,
-      # and normalize_url, make_id and link_id when the links join the build (phase 1e); document
-      # functions, whose calls are long, stay out of it.
+      # is for the functions whose calls are short and whose inputs are open-ended: links, ids and
+      # title starts; document functions, whose calls are long, stay out of it.
       - name: Compare with Python on generated calls in volume
         run: |
           for n in 1 2 3 4 5; do
-            lean/scripts/parity.sh generated "$(( GITHUB_RUN_NUMBER * 10 + n ))" 200000 title_starts_with
+            lean/scripts/parity.sh generated "$(( GITHUB_RUN_NUMBER * 10 + n ))" 200000 normalize_url,make_id,link_id,title_starts_with
           done
 
       - name: Compare with Python on every code point

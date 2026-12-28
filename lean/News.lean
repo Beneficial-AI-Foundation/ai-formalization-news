@@ -11,6 +11,8 @@ import News.Json.Float
 import News.Text.TitleStarts
 import News.Hash.Sha1
 import News.Unicode
+import News.Url.Join
+import News.Links
 import News.Text.Title
 import News.Text.Truncate
 import News.Eval.Registry
