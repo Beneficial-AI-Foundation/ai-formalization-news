@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T12:26:46Z",
+ "updated": "2026-12-28T21:20:47Z",
  "items": [
   {
    "id": "u:89b461ae8e07a676",
@@ -2135,6 +2135,23 @@
    "relevant": true,
    "same_as": null,
    "rank": 20820.019502
+  },
+  {
+   "id": "u:7fa6d939f508994a",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Correctness and Operation Counts of Simple Lengauer–Tarjan",
+   "url": "https://isa-afp.org/entries/Lengauer_Tarjan.html",
+   "authors": [],
+   "published": "2026-12-19T00:00:00Z",
+   "fetched": "2026-12-28T21:20:47Z",
+   "source_text": "Correctness and Operation Counts of Simple Lengauer–Tarjan in the AFP",
+   "summary": "An Archive of Formal Proofs entry giving a formal correctness proof and operation-count analysis of a simple Lengauer–Tarjan dominator algorithm.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20817.094738
   },
   {
    "id": "u:b1e9faf76eccb3ee",
@@ -7205,25 +7222,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20800.544803
-  },
-  {
-   "id": "u:0c29e86aadf525c5",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117738428398459919",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-06T08:30:43Z",
-   "fetched": "2026-12-06T09:20:40Z",
-   "source_text": "Theorema egregium for regular surface patches (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de Queiroz. https://isa-afp.org/entries/Theorema_Egregium.html #IsabelleHOL #ITP #Math",
-   "summary": "An Isabelle/HOL formalization of the Theorema Egregium for regular surface patches, published in the Archive of Formal Proofs.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20804.449402
   },
   {
    "id": "u:6fa38b3d8bdc0d10",

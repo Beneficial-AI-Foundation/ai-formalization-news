@@ -1262,6 +1262,18 @@
    ""
   ],
   [
+   "u:7fa6d939f508994a",
+   "paper",
+   "Archive of Formal Proofs",
+   "Correctness and Operation Counts of Simple Lengauer–Tarjan",
+   "https://isa-afp.org/entries/Lengauer_Tarjan.html",
+   "2026-12-19T00:00:00Z",
+   "An Archive of Formal Proofs entry giving a formal correctness proof and operation-count analysis of a simple Lengauer–Tarjan dominator algorithm.",
+   "",
+   "afp",
+   ""
+  ],
+  [
    "u:b1e9faf76eccb3ee",
    "social",
    "#formalverification on Mathstodon",

@@ -2382,6 +2382,22 @@
    "same_as": null
   },
   {
+   "id": "u:7fa6d939f508994a",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Correctness and Operation Counts of Simple Lengauer–Tarjan",
+   "url": "https://isa-afp.org/entries/Lengauer_Tarjan.html",
+   "authors": [],
+   "published": "2026-12-19T00:00:00Z",
+   "fetched": "2026-12-28T21:20:47Z",
+   "source_text": "Correctness and Operation Counts of Simple Lengauer–Tarjan in the AFP",
+   "summary": "An Archive of Formal Proofs entry giving a formal correctness proof and operation-count analysis of a simple Lengauer–Tarjan dominator algorithm.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:b1e9faf76eccb3ee",
    "type": "social",
    "source": "#formalverification on Mathstodon",
