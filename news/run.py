@@ -441,14 +441,11 @@ def main(argv: list[str] | None = None) -> int:
         # files (record.record_command, D57); the run's own error exits as without --record.
         return record.record_command(Path(args.record), data_dir=data_dir, config_path=args.config or None,
                                      no_claude=args.no_claude, ignore_schedule=args.ignore_schedule)
+    from news import record
+
     cfg = load_config(args.config) if args.config else load_config()
-    run(
-        cfg,
-        data_dir=data_dir,
-        use_claude=False if args.no_claude else None,
-        ignore_schedule=args.ignore_schedule,
-    )
-    return 0
+    return record.unrecorded_command(cfg, data_dir=data_dir, no_claude=args.no_claude,
+                                     ignore_schedule=args.ignore_schedule)
 
 
 if __name__ == "__main__":
