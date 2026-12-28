@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-28T11:20:41Z",
+ "updated": "2026-12-28T12:26:46Z",
  "items": [
+  {
+   "id": "u:89b461ae8e07a676",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Human Mathematical Attention Layer Project - Feedback Request Project to help mathematicians surface the most relevant lemmas and insights…",
+   "url": "https://mathstodon.xyz/@pvmcch/117863854468402033",
+   "authors": [
+    "@pvmcch@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T12:08:13Z",
+   "fetched": "2026-12-28T12:26:46Z",
+   "source_text": "Human Mathematical Attention Layer Project - Feedback Request Project to help mathematicians surface the most relevant lemmas and insights from their colleagues—without replacing human intuition? SequentMath Alpha 0.11, a non-commercial research collaboration prototype designed to direct human…",
+   "summary": "A Mastodon post requesting feedback on SequentMath Alpha 0.11, a prototype to help mathematicians surface relevant lemmas and insights from colleagues.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20822.505706
+  },
   {
    "id": "u:127c1ca0b824574e",
    "type": "social",
@@ -7265,26 +7284,6 @@
    "same_as": "u:02d6fe1619a13427",
    "group": "u:492dfff77440ce86",
    "rank": 20809.813418
-  },
-  {
-   "id": "arxiv:2612.09157",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Lean Adoption in Engineering Research: A Longitudinal Empirical Study of arXiv Preprints and Formal Proof Artifacts",
-   "url": "https://arxiv.org/abs/2612.09157",
-   "authors": [
-    "Scott Moeller",
-    "Bhaskar Krishnamachari"
-   ],
-   "published": "2026-12-05T20:26:47Z",
-   "fetched": "2026-12-08T03:23:41Z",
-   "source_text": "Mathematical models and proofs underpin much of theoretical engineering research. Recent advances in machine-checked proofs, particularly with Lean and AI-assisted proof construction, raise the question of how this practice is spreading from mathematics into engineering. We examine 12,613 arXiv preprints across 15 engineering and applied-theory categories in three matched 19-day windows. The share reporting a Lean proof at first submission rose from zero in November 2025 to 0.17% in May 2026 and 1.28% in November 2026. Among November papers estimated to contain original mathematical…",
-   "summary": "Measures how often arXiv engineering preprints report Lean proofs over time, finding the share rising from zero to 1.28% by November 2026.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20799.851933
   },
   {
    "id": "u:2c98554e52d418e1",

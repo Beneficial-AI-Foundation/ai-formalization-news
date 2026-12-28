@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:89b461ae8e07a676",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Human Mathematical Attention Layer Project - Feedback Request Project to help mathematicians surface the most relevant lemmas and insights…",
+   "url": "https://mathstodon.xyz/@pvmcch/117863854468402033",
+   "authors": [
+    "@pvmcch@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T12:08:13Z",
+   "fetched": "2026-12-28T12:26:46Z",
+   "source_text": "Human Mathematical Attention Layer Project - Feedback Request Project to help mathematicians surface the most relevant lemmas and insights from their colleagues—without replacing human intuition? SequentMath Alpha 0.11, a non-commercial research collaboration prototype designed to direct human…",
+   "summary": "A Mastodon post requesting feedback on SequentMath Alpha 0.11, a prototype to help mathematicians surface relevant lemmas and insights from colleagues.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:127c1ca0b824574e",
    "type": "social",
    "source": "#leanprover on Mathstodon",

@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-28T11:20:41Z</updated>
+ <updated>2026-12-28T12:26:46Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@pvmcch/117863854468402033</id>
+  <title>Human Mathematical Attention Layer Project - Feedback Request Project to help mathematicians surface the most relevant lemmas and insights…</title>
+  <link href="https://mathstodon.xyz/@pvmcch/117863854468402033" rel="alternate" />
+  <published>2026-12-28T12:08:13Z</published>
+  <updated>2026-12-28T12:08:13Z</updated>
+  <author>
+   <name>@pvmcch@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post requesting feedback on SequentMath Alpha 0.11, a prototype to help mathematicians surface relevant lemmas and insights from colleagues. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117863438181705246</id>
   <title>The strong Littlewood conjecture for every n and a simpler inverse theorem. ~ Abdulaziz E. Alsalem. https://arxiv.org/abs/2612.39753…</title>
@@ -648,21 +660,5 @@ Related items:
 
 Related items:
 - Bounded integer kernels (in Isabelle/HOL). ~ Lawrence C. Paulson. https://isa-afp.org/entries/Bounded_Integer_Kernels.html #IsabelleHOL… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117831036271617525</content>
- </entry>
- <entry>
-  <id>https://isa-afp.org/entries/Finite_Embedding_Bounds.html</id>
-  <title>Bounds for Finite Families of Complex Embeddings</title>
-  <link href="https://isa-afp.org/entries/Finite_Embedding_Bounds.html" rel="alternate" />
-  <published>2026-12-18T00:00:00Z</published>
-  <updated>2026-12-22T21:20:26Z</updated>
-  <author>
-   <name>Archive of Formal Proofs</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Archive of Formal Proofs entry titled Bounds for Finite Families of Complex Embeddings; the text is too short to say more than the title. (Archive of Formal Proofs, and 1 related item)</summary>
-  <content type="text">Archive of Formal Proofs entry titled Bounds for Finite Families of Complex Embeddings; the text is too short to say more than the title. (Archive of Formal Proofs)
-
-Related items:
-- Bounds for finite families of complex embeddings. ~ Lawrence C. Paulson. https://isa-afp.org/entries/Finite_Embedding_Bounds.html… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117831025217942704</content>
  </entry>
 </feed>
