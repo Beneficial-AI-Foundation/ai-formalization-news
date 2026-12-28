@@ -3,6 +3,27 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:127c1ca0b824574e",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "The strong Littlewood conjecture for every n and a simpler inverse theorem. ~ Abdulaziz E. Alsalem. https://arxiv.org/abs/2612.39753…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117863438181705246",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-28T10:22:21Z",
+   "fetched": "2026-12-28T11:20:41Z",
+   "source_text": "The strong Littlewood conjecture for every n and a simpler inverse theorem. ~ Abdulaziz E. Alsalem. https://arxiv.org/abs/2612.39753 #LeanProver #LeanLang #ITP #Math",
+   "summary": "Arxiv preprint by Abdulaziz Alsalem on the strong Littlewood conjecture and an inverse theorem, shared by the Lean community with Lean tags.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:2471b59fd4ad8ca8",
    "type": "social",
    "source": "#leanprover on Mathstodon",
