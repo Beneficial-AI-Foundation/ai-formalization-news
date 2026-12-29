@@ -20,7 +20,7 @@
    "relevant": true,
    "same_as": "u:607b9275a0aeaf72",
    "group": "u:607b9275a0aeaf72",
-   "rank": 20831.450713
+   "rank": 20831.456489
   },
   {
    "id": "u:bb19b9743007d299",
@@ -40,7 +40,7 @@
    "relevant": true,
    "same_as": "u:607b9275a0aeaf72",
    "group": "u:607b9275a0aeaf72",
-   "rank": 20831.450713
+   "rank": 20831.456489
   },
   {
    "id": "u:86b5dac4dadadefc",
@@ -60,7 +60,7 @@
    "relevant": true,
    "same_as": "u:607b9275a0aeaf72",
    "group": "u:607b9275a0aeaf72",
-   "rank": 20831.450713
+   "rank": 20831.456489
   },
   {
    "id": "u:607b9275a0aeaf72",
@@ -79,12 +79,12 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 148,
+    "hn_points": 149,
     "hn_comments": 16
    },
    "same_as": "u:86b5dac4dadadefc",
    "group": "u:607b9275a0aeaf72",
-   "rank": 20831.450713
+   "rank": 20831.456489
   },
   {
    "id": "zulip:leanprover.zulipchat.com/655924234",
