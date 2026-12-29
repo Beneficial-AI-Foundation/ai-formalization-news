@@ -3,12 +3,29 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-29T07:22:13Z</updated>
+ <updated>2026-12-29T14:20:46Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/constantterm/gln/tree/main</id>
+  <title>Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.</title>
+  <link href="https://github.com/constantterm/gln/tree/main" rel="alternate" />
+  <published>2026-12-29T13:22:29Z</published>
+  <updated>2026-12-29T14:20:46Z</updated>
+  <author>
+   <name>hedgehog0</name>
+  </author>
+  <category term="news" />
+  <summary type="text">A GitHub repository by an anonymous author claims Lean proofs of Langlands reciprocity for GLn and the Grand Riemann Hypothesis, discussed on Hacker News. (Hacker News, and 2 related items)</summary>
+  <content type="text">A GitHub repository by an anonymous author claims Lean proofs of Langlands reciprocity for GLn and the Grand Riemann Hypothesis, discussed on Hacker News. (Hacker News)
+
+Related items:
+- Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc. https://github.com/constantterm/gln/tree/main Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117869996130108662
+- Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis github.com · 23 points · 6 comments · HN thread TL;DR A… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01mb11nn1re218v0ye2sxh7jpf</content>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/AIRLean.3A.20Metal.20AIR.20evaluator.20and.20witness.20checker.20in.20Lean.204/near/655924234</id>
   <title>AIRLean: Metal AIR evaluator and witness checker in Lean 4</title>
@@ -662,17 +679,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">VioletOS, a smartphone operating system said to be built on the seL4 verified microkernel, was shared on Hacker News. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/cuenca.3A.20a.20distributed.20build.20backend.20for.20lean.20projects/near/654080594</id>
-  <title>cuenca: a distributed build backend for lean projects</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/cuenca.3A.20a.20distributed.20build.20backend.20for.20lean.20projects/near/654080594" rel="alternate" />
-  <published>2026-12-22T22:46:03Z</published>
-  <updated>2026-12-22T22:46:03Z</updated>
-  <author>
-   <name>Marcelo Lynch</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Cuenca, a self-hostable distributed build service for Lean projects with interactive incremental builds and lake cache publishing, is released as a preview. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

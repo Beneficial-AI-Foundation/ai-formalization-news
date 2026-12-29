@@ -3,6 +3,64 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:bb19b9743007d299",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc. https://github.com/constantterm/gln/tree/main Comments…",
+   "url": "https://mastodon.social/@h4ckernews/117869996130108662",
+   "authors": [
+    "@h4ckernews@mastodon.social"
+   ],
+   "published": "2026-12-29T14:10:07Z",
+   "fetched": "2026-12-29T14:20:46Z",
+   "source_text": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc. https://github.com/constantterm/gln/tree/main Comments: https://news.ycombinator.com/item?id=51103319 #HackerNews #Lean #Langlands #Riemann #Mathematics #FormalVerification",
+   "summary": "Mastodon post linking the claimed Lean proofs of Langlands reciprocity and Grand Riemann and the related Hacker News discussion.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:607b9275a0aeaf72"
+  },
+  {
+   "id": "u:86b5dac4dadadefc",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis github.com · 23 points · 6 comments · HN thread TL;DR A…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01mb11nn1re218v0ye2sxh7jpf",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-29T14:01:07Z",
+   "fetched": "2026-12-29T14:20:46Z",
+   "source_text": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis github.com · 23 points · 6 comments · HN thread TL;DR A GitHub repository by an anonymous author claims that a Lean file, Challenge.lean, contains proofs of Langlands reciprocity for GL_n over number fields and of a…",
+   "summary": "Mastodon post about a GitHub repository claiming a Lean file proves Langlands reciprocity for GLn over number fields and the Grand Riemann Hypothesis.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:607b9275a0aeaf72"
+  },
+  {
+   "id": "u:607b9275a0aeaf72",
+   "type": "news",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+   "url": "https://github.com/constantterm/gln/tree/main",
+   "authors": [
+    "hedgehog0"
+   ],
+   "published": "2026-12-29T13:22:29Z",
+   "fetched": "2026-12-29T14:20:46Z",
+   "source_text": "Link: https://github.com/constantterm/gln/tree/main. Discussed on Hacker News: 34 points, 5 comments. https://news.ycombinator.com/item?id=51103319",
+   "summary": "A GitHub repository by an anonymous author claims Lean proofs of Langlands reciprocity for GLn and the Grand Riemann Hypothesis, discussed on Hacker News.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 34,
+    "hn_comments": 5
+   },
+   "same_as": "u:86b5dac4dadadefc"
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/655924234",
    "type": "lean",
    "source": "Lean Zulip announcements",
