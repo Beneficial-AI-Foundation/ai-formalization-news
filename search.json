@@ -134,6 +134,18 @@
    ""
   ],
   [
+   "arxiv:2612.44039",
+   "paper",
+   "arXiv cs.AI",
+   "Design of a Sound Static Analyzer with an AI Agent",
+   "https://arxiv.org/abs/2612.44039",
+   "2026-12-27T23:55:13Z",
+   "An AI agent designed a static analyzer by abstract interpretation and proved its algorithms sound in Rocq, though not the OCaml code.",
+   "Patrick Cousot",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:057f667063a8e4dc",
    "social",
    "#formalverification on Mathstodon",
@@ -170,6 +182,18 @@
    ""
   ],
   [
+   "arxiv:2612.43303",
+   "paper",
+   "arXiv cs.SE",
+   "A Syntactically Oriented Method for Consistency Checking of EDTL Requirement Collections",
+   "https://arxiv.org/abs/2612.43303",
+   "2026-12-27T07:06:43Z",
+   "Proposes a syntactic method for checking consistency of EDTL requirement collections as part of formal verification of control systems.",
+   "Natalia Garanina",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:b4dce1ba16291cd9",
    "lean",
    "OpenAI math (GitHub)",
@@ -191,6 +215,54 @@
    "Two preprints on semisimplicial types in homotopy type theory, with Agda code, one assuming univalence as the only axiom.",
    "@mltt@mathstodon.xyz",
    "mathstodon-agda",
+   ""
+  ],
+  [
+   "arxiv:2612.42643",
+   "paper",
+   "arXiv cs.PL",
+   "A fast, formally verified, and trustworthy Wasm compiler",
+   "https://arxiv.org/abs/2612.42643",
+   "2026-12-26T08:39:07Z",
+   "Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports.",
+   "Shun Kashiwa, Sierra Rowley, Daniel Bonkowsky, Vivien Rindisbacher, Shravan Narayan",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.42469",
+   "paper",
+   "arXiv math.LO",
+   "Grounded Arithmetic Coexists with Classical Sets and Dependent Types: One System from Priced Extensions",
+   "https://arxiv.org/abs/2612.42469",
+   "2026-12-26T01:47:03Z",
+   "Introduces hybrid grounded arithmetic, a single calculus combining paracomplete grounded arithmetic with classical set theory and dependent types.",
+   "Bryan Ford",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.42414",
+   "paper",
+   "arXiv cs.LG",
+   "Understanding the NP-Completeness of ReLU Neural Network Verification: Unified Reductions and Lean 4 Formalization",
+   "https://arxiv.org/abs/2612.42414",
+   "2026-12-25T22:37:54Z",
+   "Refutes a flaw in a 2017 NP-completeness reduction for ReLU network verification and provides a Lean 4 mechanised formalization.",
+   "ThanhVu Nguyen",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.42169",
+   "paper",
+   "arXiv cs.AR",
+   "Hybrid Formal Verification of Floating Point Designs, Revisited",
+   "https://arxiv.org/abs/2612.42169",
+   "2026-12-25T14:17:17Z",
+   "Proposes a hybrid methodology combining model checking and interactive theorem provers such as Lean 4 for formally verifying floating-point hardware designs.",
+   "Ashraf Alam, Louis-Emile Ploix, Thomas Melham",
+   "arxiv-api",
    ""
   ],
   [
@@ -227,6 +299,18 @@
    "Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range.",
    "@BenjaminHan@sigmoid.social",
    "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "arxiv:2612.41536",
+   "paper",
+   "arXiv cs.AI",
+   "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+   "https://arxiv.org/abs/2612.41536",
+   "2026-12-24T21:03:36Z",
+   "Presents a Positivstellensatz-based proof of a cyclic inequality with a Lean 4 formal proof and describes upgrades to the DMVK verification kernel.",
+   "Yue Zhang",
+   "arxiv-api",
    ""
   ],
   [
@@ -1667,6 +1751,18 @@
    "A Mastodon post says LeanRDF v0.14.1 rehearses the full release on every PR and weekly after v0.13.0 shipped empty, without publishing anything.",
    "@vpavlyshyn@fosstodon.org",
    "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "arxiv:2612.42662",
+   "paper",
+   "arXiv cs.LO",
+   "Verified, but Maintainable? Measuring Repair Cost in Agentic Proof Engineering",
+   "https://arxiv.org/abs/2612.42662",
+   "2026-12-17T13:57:34Z",
+   "Introduces ProofGAUGE to measure the repair cost of verifier-accepted LLM-generated proofs as verified artifacts evolve.",
+   "Ning Zhang, Nongyu Di, Zenan Li, Yuan Yao, Taolue Chen",
+   "arxiv-api",
    ""
   ],
   [

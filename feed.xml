@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-29T00:43:49Z</updated>
+ <updated>2026-12-29T07:22:13Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -129,6 +129,18 @@ Related items:
   <summary type="text">A Mastodon post linking an arXiv paper that uses a Lean formalization of the Riemann Hypothesis to evaluate Qwen's math abilities. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.44039</id>
+  <title>Design of a Sound Static Analyzer with an AI Agent</title>
+  <link href="https://arxiv.org/abs/2612.44039" rel="alternate" />
+  <published>2026-12-27T23:55:13Z</published>
+  <updated>2026-12-27T23:55:13Z</updated>
+  <author>
+   <name>Patrick Cousot</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">An AI agent designed a static analyzer by abstract interpretation and proved its algorithms sound in Rocq, though not the OCaml code. (arXiv cs.AI)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@zcj/117859425457066246</id>
   <title>With AI assistance, I’ve written four papers developing a unified theory of conversion between finite-dimensional quantum statistical…</title>
   <link href="https://mathstodon.xyz/@zcj/117859425457066246" rel="alternate" />
@@ -165,6 +177,18 @@ Related items:
   <summary type="text">A post links to a GitHub contents file in OpenAI's math repository, with a claim that OpenAI proves the non-rank part of the Birch and Swinnerton-Dyer… (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.43303</id>
+  <title>A Syntactically Oriented Method for Consistency Checking of EDTL Requirement Collections</title>
+  <link href="https://arxiv.org/abs/2612.43303" rel="alternate" />
+  <published>2026-12-27T07:06:43Z</published>
+  <updated>2026-12-27T07:06:43Z</updated>
+  <author>
+   <name>Natalia Garanina</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes a syntactic method for checking consistency of EDTL requirement collections as part of formal verification of control systems. (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
   <id>https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960</id>
   <title>Add December 25 mathematics manuscripts and Lean formalizations</title>
   <link href="https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960" rel="alternate" />
@@ -187,6 +211,72 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Two preprints on semisimplicial types in homotopy type theory, with Agda code, one assuming univalence as the only axiom. (#agda on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.42643</id>
+  <title>A fast, formally verified, and trustworthy Wasm compiler</title>
+  <link href="https://arxiv.org/abs/2612.42643" rel="alternate" />
+  <published>2026-12-26T08:39:07Z</published>
+  <updated>2026-12-26T08:39:07Z</updated>
+  <author>
+   <name>Shun Kashiwa</name>
+  </author>
+  <author>
+   <name>Sierra Rowley</name>
+  </author>
+  <author>
+   <name>Daniel Bonkowsky</name>
+  </author>
+  <author>
+   <name>Vivien Rindisbacher</name>
+  </author>
+  <author>
+   <name>Shravan Narayan</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports. (arXiv cs.PL)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.42469</id>
+  <title>Grounded Arithmetic Coexists with Classical Sets and Dependent Types: One System from Priced Extensions</title>
+  <link href="https://arxiv.org/abs/2612.42469" rel="alternate" />
+  <published>2026-12-26T01:47:03Z</published>
+  <updated>2026-12-26T01:47:03Z</updated>
+  <author>
+   <name>Bryan Ford</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Introduces hybrid grounded arithmetic, a single calculus combining paracomplete grounded arithmetic with classical set theory and dependent types. (arXiv math.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.42414</id>
+  <title>Understanding the NP-Completeness of ReLU Neural Network Verification: Unified Reductions and Lean 4 Formalization</title>
+  <link href="https://arxiv.org/abs/2612.42414" rel="alternate" />
+  <published>2026-12-25T22:37:54Z</published>
+  <updated>2026-12-25T22:37:54Z</updated>
+  <author>
+   <name>ThanhVu Nguyen</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Refutes a flaw in a 2017 NP-completeness reduction for ReLU network verification and provides a Lean 4 mechanised formalization. (arXiv cs.LG)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.42169</id>
+  <title>Hybrid Formal Verification of Floating Point Designs, Revisited</title>
+  <link href="https://arxiv.org/abs/2612.42169" rel="alternate" />
+  <published>2026-12-25T14:17:17Z</published>
+  <updated>2026-12-25T14:17:17Z</updated>
+  <author>
+   <name>Ashraf Alam</name>
+  </author>
+  <author>
+   <name>Louis-Emile Ploix</name>
+  </author>
+  <author>
+   <name>Thomas Melham</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Proposes a hybrid methodology combining model checking and interactive theorem provers such as Lean 4 for formally verifying floating-point hardware designs. (arXiv cs.AR)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.39998</id>
@@ -223,6 +313,18 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.41536</id>
+  <title>An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel</title>
+  <link href="https://arxiv.org/abs/2612.41536" rel="alternate" />
+  <published>2026-12-24T21:03:36Z</published>
+  <updated>2026-12-24T21:03:36Z</updated>
+  <author>
+   <name>Yue Zhang</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents a Positivstellensatz-based proof of a cyclic inequality with a Lean 4 formal proof and describes upgrades to the DMVK verification kernel. (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.41391</id>
@@ -572,89 +674,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Cuenca, a self-hostable distributed build service for Lean projects with interactive incremental builds and lake cache publishing, is released as a preview. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/EtaPowers</id>
-  <title>AxiomMath/EtaPowers: A Lean 4 formalization of every numbered result of The Parity of the Partition Function and the Arithmetic of Eta Powers.</title>
-  <link href="https://github.com/AxiomMath/EtaPowers" rel="alternate" />
-  <published>2026-12-22T20:49:42Z</published>
-  <updated>2026-12-22T20:49:42Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean 4 repository formalizing every numbered result of a paper on the parity of the partition function and arithmetic of eta powers. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/anthropics/crypto-notes</id>
-  <title>anthropics/crypto-notes</title>
-  <link href="https://github.com/anthropics/crypto-notes" rel="alternate" />
-  <published>2026-12-22T20:20:46Z</published>
-  <updated>2026-12-22T20:20:46Z</updated>
-  <author>
-   <name>anthropics</name>
-  </author>
-  <category term="blog" />
-  <summary type="text">A GitHub repository of rough, unpolished working notes on cryptography research, shared without warranty and not accepting contributions. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.37850</id>
-  <title>The word problem for the S combinator is decidable</title>
-  <link href="https://arxiv.org/abs/2612.37850" rel="alternate" />
-  <published>2026-12-22T19:37:02Z</published>
-  <updated>2026-12-22T19:37:02Z</updated>
-  <author>
-   <name>Yixuan Sun</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proves that convertibility of finite closed terms built from the S combinator and application is decidable, answering Barendregt's RTA Problem 97. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20Draftboard.3A.20bidirectional.20visual.20editor/near/654008808</id>
-  <title>Lean Draftboard: bidirectional visual editor</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20Draftboard.3A.20bidirectional.20visual.20editor/near/654008808" rel="alternate" />
-  <published>2026-12-22T19:28:05Z</published>
-  <updated>2026-12-22T19:28:05Z</updated>
-  <author>
-   <name>Marta Davila Mateu</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Lean Draftboard, a bidirectional visual editor that links Lean source code to an editable graph of proof structure, announced on the Lean Zulip. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20in.20Jupyter.20Notebooks/near/653972844</id>
-  <title>Lean in Jupyter Notebooks</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20in.20Jupyter.20Notebooks/near/653972844" rel="alternate" />
-  <published>2026-12-22T17:47:28Z</published>
-  <updated>2026-12-22T17:47:28Z</updated>
-  <author>
-   <name>Richard Kelley</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Jupyter kernel and frontend extension for Lean 4 that shows live proof state in notebook cells, usable with Lake projects and Mathlib. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831052929930278</id>
-  <title>König's edge colouring theorem (in Isabelle/HOL). ~ Ari Gilchrist. https://isa-afp.org/entries/Koenig_Edge_Colouring.html #IsabelleHOL…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831052929930278" rel="alternate" />
-  <published>2026-12-22T17:06:21Z</published>
-  <updated>2026-12-22T17:06:21Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">An Isabelle/HOL formalization of König's edge colouring theorem, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117831046472337747</id>
-  <title>Integer frieze patterns and sign changes (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Integer_Frieze_Rows.html…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117831046472337747" rel="alternate" />
-  <published>2026-12-22T17:04:43Z</published>
-  <updated>2026-12-22T17:04:43Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">An Isabelle/HOL formalization on integer frieze patterns and sign changes, listed in the Archive of Formal Proofs. (#itp on Mathstodon)</summary>
  </entry>
 </feed>

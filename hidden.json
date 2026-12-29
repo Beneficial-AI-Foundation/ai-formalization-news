@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-27T02:24:03Z",
+ "updated": "2026-12-29T07:22:13Z",
  "items": [
+  {
+   "id": "arxiv:2612.44632",
+   "type": "paper",
+   "source": "arXiv math.CO",
+   "source_id": "arxiv-api",
+   "title": "The k-page crossing number of the complete graph",
+   "url": "https://arxiv.org/abs/2612.44632",
+   "authors": [
+    "Philipp Hungerländer"
+   ],
+   "published": "2026-12-28T10:49:21Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "In a $k$-page drawing of a graph, all vertices lie on a line and every edge lies in one of $k$ half-planes bounded by this line. We determine the minimum number $ν_k(K_n)$ of crossings in such a drawing of the complete graph: for all $k$ and $n$, $ν_k(K_n)=\\frac12\\sum_{j=1}^{\\lfloor n/k\\rfloor}(j-1)(n-1-j)(n-kj)$. This value was conjectured by de Klerk, Pasechnik and Salazar, and implicitly already by Blažek and Koman in 1964. Before, it was known only for $k\\le2$, $n\\le3k$ and some small $n$. The proof is short and elementary: we prove a sharp lower bound for the number of crossings on a…",
+   "summary": "Determines the k-page crossing number of the complete graph, a combinatorics result with no formalization angle.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20815.450938
+  },
   {
    "id": "u:7ee0856a2097f85b",
    "type": "social",
@@ -20,6 +39,64 @@
    "relevant": false,
    "hidden": true,
    "rank": 20814.035116
+  },
+  {
+   "id": "arxiv:2612.43065",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Structured Variational Message Passing for Online Identification and Uncertainty-Aware Control",
+   "url": "https://arxiv.org/abs/2612.43065",
+   "authors": [
+    "Albert Podusenko",
+    "Thijs van de Laar"
+   ],
+   "published": "2026-12-26T22:42:14Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Online adaptive control from noisy observations confronts two coupled variational errors: factorizing consecutive states induces errors-in-variables attenuation in learned dynamics, while separating states from parameters yields overconfident \"complete-data\" parameter posteriors. We formulate a self-contained message-passing calculus for the four-port continuous transition factor $f(y,x,θ,W)=\\mathcal{N}(y\\mid K(θ)x,W^{-1})$ under the structured family $q(y,x)q(θ)q(W)$, closing Gaussian and Wishart updates across all ports without inverting $K(θ)$ or padding companion $\\mathrm{VAR}(p)$ lags…",
+   "summary": "Variational message passing for online system identification and control, a machine-learning paper with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20813.945995
+  },
+  {
+   "id": "arxiv:2612.42419",
+   "type": "paper",
+   "source": "arXiv cs.CC",
+   "source_id": "arxiv-api",
+   "title": "Polynomial equivalence of Frege and noncommutative formula IPS over fixed finite fields",
+   "url": "https://arxiv.org/abs/2612.42419",
+   "authors": [
+    "Minhao Liu"
+   ],
+   "published": "2026-12-25T22:58:03Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Li, Tzameret, and Wang (SIAM J. Comput., 47 (2018), pp. 1424--1462) showed that Frege proofs can be converted with polynomial overhead into refutations in the noncommutative formula ideal proof system (IPS), and that over $\\mathbb F_2$ the converse holds with quasipolynomial overhead. They left open whether the converse can be made polynomial. We show that it can. Over every fixed finite field, Frege and noncommutative formula IPS polynomially simulate each other on unsatisfiable CNF formulas, with no bound on the degree of the certificate. The quasipolynomial loss in the earlier argument…",
+   "summary": "Proof complexity result showing polynomial equivalence of Frege and noncommutative formula IPS over fixed finite fields, with no mechanised proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20812.956979
+  },
+  {
+   "id": "arxiv:2612.41877",
+   "type": "paper",
+   "source": "arXiv math.CO",
+   "source_id": "arxiv-api",
+   "title": "Ample classes of VC dimension $3$ have unlabeled sample compression schemes of size $3$",
+   "url": "https://arxiv.org/abs/2612.41877",
+   "authors": [
+    "Kevin Guan"
+   ],
+   "published": "2026-12-25T07:28:54Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "We prove that every ample (lopsided, shattering-extremal) concept class $C\\subseteq\\{0,1\\}^X$ of VC dimension at most $3$ on a finite ground set $X$ admits a representation map, and hence a proper unlabeled sample compression scheme of size $3$. We grow a subset $V\\subseteq C$ one concept at a time, by adding a neighbor in a new direction or completing a square of $C$; each new concept completes the shattering of at most one set of size at most $2$ and becomes the root of that set. This construction of roots for sets of size at most $2$ works in every VC dimension. We also show, for every…",
+   "summary": "Combinatorial result on ample concept classes of VC dimension 3 and unlabeled sample compression schemes, with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20812.311736
   },
   {
    "id": "arxiv:2612.41268",
@@ -129,6 +206,26 @@
    "relevant": false,
    "hidden": true,
    "rank": 20809.037894
+  },
+  {
+   "id": "arxiv:2612.42286",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The Universal-Tree Hard Instances Need Only Polynomially Many Queries",
+   "url": "https://arxiv.org/abs/2612.42286",
+   "authors": [
+    "Somesh Jha",
+    "Prasad Chalasani"
+   ],
+   "published": "2026-12-21T19:35:55Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Model checking the modal $μ$-calculus, and solving parity games, comes down to computing a nested fixpoint of a monotone function $f$ on sets of states. Symbolic model checkers can only apply $f$ to sets, so their cost is the number of such applications, which we call queries. Arnold, Niwiński and Parys (ANP, CSL 2021) showed that quasi-polynomially many queries suffice, with algorithms that fix in advance, by a tree, how many steps each greatest-fixpoint iteration takes. With explicit hard formulas, one per tree shape, they proved that every algorithm of this kind needs a universal tree…",
+   "summary": "Complexity result on query counts for modal mu-calculus model checking and parity games, with no proof-assistant or verification-tool content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20808.816609
   },
   {
    "id": "arxiv:2612.35337",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T00:43:49Z",
+ "updated": "2026-12-29T07:22:13Z",
  "items": [
   {
    "id": "zulip:leanprover.zulipchat.com/655924234",
@@ -208,6 +208,25 @@
    "rank": 20822.170926
   },
   {
+   "id": "arxiv:2612.44039",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Design of a Sound Static Analyzer with an AI Agent",
+   "url": "https://arxiv.org/abs/2612.44039",
+   "authors": [
+    "Patrick Cousot"
+   ],
+   "published": "2026-12-27T23:55:13Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "AI agents can find bugs in programs, but finding none does not prove their absence. We explore another use of an AI agent, Claude, which is to develop a static analyzer by abstract interpretation. Guided by the author, and given the syntax and relational semantics of a small heap-manipulating language, the agent defined specifications and reachability, calculated three abstract semantics, for values, relations, and lists, implemented them in OCaml, and proved in Rocq the soundness of their algorithms, but not of the OCaml code. The analyzer infers invariants, reports possible runtime errors…",
+   "summary": "An AI agent designed a static analyzer by abstract interpretation and proved its algorithms sound in Rocq, though not the OCaml code.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20828.996678
+  },
+  {
    "id": "u:057f667063a8e4dc",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -263,6 +282,25 @@
    "rank": 20821.402951
   },
   {
+   "id": "arxiv:2612.43303",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "A Syntactically Oriented Method for Consistency Checking of EDTL Requirement Collections",
+   "url": "https://arxiv.org/abs/2612.43303",
+   "authors": [
+    "Natalia Garanina"
+   ],
+   "published": "2026-12-27T07:06:43Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Formal verification plays a critical role in developing reliable cyber-physical and industrial control systems, where specification errors can lead to severe operational failures. Event-Driven Temporal Logic (EDTL) provides a structured pattern for formalizing reactive system requirements, yet manual consistency checking becomes error-prone as specification sets grow and multiple modules are integrated. Existing static consistency-checking methods for EDTL rely on outdated formal semantics. In this paper, we propose a syntactically oriented consistency-checking method tailored to the updated…",
+   "summary": "Proposes a syntactic method for checking consistency of EDTL requirement collections as part of formal verification of control systems.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20821.296331
+  },
+  {
    "id": "u:b4dce1ba16291cd9",
    "type": "lean",
    "source": "OpenAI math (GitHub)",
@@ -299,6 +337,89 @@
    "relevant": true,
    "same_as": null,
    "rank": 20827.911655
+  },
+  {
+   "id": "arxiv:2612.42643",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "A fast, formally verified, and trustworthy Wasm compiler",
+   "url": "https://arxiv.org/abs/2612.42643",
+   "authors": [
+    "Shun Kashiwa",
+    "Sierra Rowley",
+    "Daniel Bonkowsky",
+    "Vivien Rindisbacher",
+    "Shravan Narayan",
+    "Deian Stefan"
+   ],
+   "published": "2026-12-26T08:39:07Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for free\". Alas, the recent flurry of AI-driven vulnerability reports has not spared the Wasm ecosystem: toolchains like Wasmtime release security patches almost weekly. Rather than chasing bugs, we address correctness at the source: we implement Unute in Rocq and, like recent verification efforts, use AI…",
+   "summary": "Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20827.360498
+  },
+  {
+   "id": "arxiv:2612.42469",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Grounded Arithmetic Coexists with Classical Sets and Dependent Types: One System from Priced Extensions",
+   "url": "https://arxiv.org/abs/2612.42469",
+   "authors": [
+    "Bryan Ford"
+   ],
+   "published": "2026-12-26T01:47:03Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Grounded arithmetic is a family of paracomplete proof systems: a sentence may be neither true nor false and is asserted only when a computation or certificate backs it. The base system RGA is proof-grounded: its formulas are programs, a universal statement is true when RGA derives its open instance and every instance is true, and RGA derives exactly the formulas true in this sense. This paper asks whether such reasoning can share one system with classical set theory and dependent types, and at what cost. The main result is hybrid grounded arithmetic (HGA), one calculus in which they coexist…",
+   "summary": "Introduces hybrid grounded arithmetic, a single calculus combining paracomplete grounded arithmetic with classical set theory and dependent types.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20824.169078
+  },
+  {
+   "id": "arxiv:2612.42414",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Understanding the NP-Completeness of ReLU Neural Network Verification: Unified Reductions and Lean 4 Formalization",
+   "url": "https://arxiv.org/abs/2612.42414",
+   "authors": [
+    "ThanhVu Nguyen"
+   ],
+   "published": "2026-12-25T22:37:54Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Neural network verification (NNV) proves whether a trained network satisfies a formal input-output specification over a continuous region, yet deciding counterexample existence for feedforward ReLU networks is NP-complete. Establishing this result cleanly has proved subtle: the classic 3-SAT reduction of Katz et al. (2017) contained a discretization flaw admitting fractional \"phantom\" inputs (e.g., setting all variables to 0.5). To provide a mechanically checked foundation, we first refute the 2017 Reluplex constraints in Lean 4 by showing that the all-0.5 input passes on every 3-CNF…",
+   "summary": "Refutes a flaw in a 2017 NP-completeness reduction for ReLU network verification and provides a Lean 4 mechanised formalization.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20826.942986
+  },
+  {
+   "id": "arxiv:2612.42169",
+   "type": "paper",
+   "source": "arXiv cs.AR",
+   "source_id": "arxiv-api",
+   "title": "Hybrid Formal Verification of Floating Point Designs, Revisited",
+   "url": "https://arxiv.org/abs/2612.42169",
+   "authors": [
+    "Ashraf Alam",
+    "Louis-Emile Ploix",
+    "Thomas Melham"
+   ],
+   "published": "2026-12-25T14:17:17Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Proving the absolute correctness of a floating- point hardware arithmetic design requires proving compliance with the IEEE-754 floating-point standard. Bit-level model checking cannot handle the real-number mathematics involved, but interactive theorem provers (ITPs), such as Lean 4, are highly effective at verifying mathematical proofs of the type required. But proving the correctness of a complex hardware design from the RTL up typically demands high levels of human effort. Tackling the problem with a hybrid verification methodology that combines model checking and ITP is a well- known…",
+   "summary": "Proposes a hybrid methodology combining model checking and interactive theorem provers such as Lean 4 for formally verifying floating-point hardware designs.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20826.595336
   },
   {
    "id": "arxiv:2612.39998",
@@ -356,6 +477,25 @@
    "relevant": true,
    "same_as": null,
    "rank": 20825.936181
+  },
+  {
+   "id": "arxiv:2612.41536",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+   "url": "https://arxiv.org/abs/2612.41536",
+   "authors": [
+    "Yue Zhang"
+   ],
+   "published": "2026-12-24T21:03:36Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram matrices and multiplier polynomials whose denominators divide 20000, and prove that equality holds if and only if x=y=z=2 through the exact positive definiteness of the reduced quadratic form of the free SOS block. We also describe targeted upgrades to the DMVK verification kernel, including a…",
+   "summary": "Presents a Positivstellensatz-based proof of a cyclic inequality with a Lean 4 formal proof and describes upgrades to the DMVK verification kernel.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20822.972238
   },
   {
    "id": "arxiv:2612.41391",
@@ -2865,6 +3005,30 @@
    "relevant": true,
    "same_as": null,
    "rank": 20811.58588
+  },
+  {
+   "id": "arxiv:2612.42662",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Verified, but Maintainable? Measuring Repair Cost in Agentic Proof Engineering",
+   "url": "https://arxiv.org/abs/2612.42662",
+   "authors": [
+    "Ning Zhang",
+    "Nongyu Di",
+    "Zenan Li",
+    "Yuan Yao",
+    "Taolue Chen",
+    "Xiaoxing Ma"
+   ],
+   "published": "2026-12-17T13:57:34Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "LLM proof agents increasingly produce verifier-accepted proofs, but acceptance is only a snapshot: it shows that the current program, specification and proof are consistent, not how much repair effort the proof will require as the verified artifact evolves. We introduce ProofGAUGE, a controlled proof-evolution framework that measures proof maintainability in agentic proof engineering. For each verification task, ProofGAUGE compares verifier-accepted proof variants under the same evolution event, repairs the resulting artifacts, and validates the repairs with the verifier. The framework…",
+   "summary": "Introduces ProofGAUGE to measure the repair cost of verifier-accepted LLM-generated proofs as verified artifacts evolve.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20815.676381
   },
   {
    "id": "u:75f4603bef48c878",
@@ -6844,1144 +7008,6 @@
    "same_as": "arxiv:2612.05735",
    "group": "arxiv:2612.05735",
    "rank": 20801.679738
-  },
-  {
-   "id": "u:0927ee0d02af5b4b",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with…",
-   "url": "https://mastodon.social/@h4ckernews/117744536959723814",
-   "authors": [
-    "@h4ckernews@mastodon.social"
-   ],
-   "published": "2026-12-07T10:24:12Z",
-   "fetched": "2026-12-07T11:21:25Z",
-   "source_text": "Formally verifying Erlang/Elixir programs with embedded Lean proofs https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean Comments: https://news.ycombinator.com/item?id=50761432 #HackerNews #lean #formalverification #elixir #erlang #theoremproving",
-   "summary": "Mastodon post linking a Dashbit blog article on formally verifying Erlang and Elixir programs with embedded Lean proofs.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20808.433472
-  },
-  {
-   "id": "arxiv:2612.10679",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "source_id": "arxiv-api",
-   "title": "Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure",
-   "url": "https://arxiv.org/abs/2612.10679",
-   "authors": [
-    "Zhening Li",
-    "Renfei Dang",
-    "Shujian Huang"
-   ],
-   "published": "2026-12-07T09:25:31Z",
-   "fetched": "2026-12-08T06:30:12Z",
-   "source_text": "Large language models have demonstrated strong reasoning capabilities through Reinforcement Learning with Verifiable Rewards (RLVR). However, RLVR typically uses outcome correctness as a binary reward and lacks a strict check on the logical validity of intermediate steps, which matters more in logical reasoning. In this paper, we propose VERST (VErifiable Reasoning Structure Training), a training framework that obtains a process supervision signal from a symbolic solver's formal verification. The framework introduces VERS, a verifiable reasoning structure of atomic facts and explicit…",
-   "summary": "Proposes VERST, which uses a symbolic solver's formal verification to give process supervision signals for LLM logical reasoning training.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20805.487457
-  },
-  {
-   "id": "u:aa7efde343f9cad0",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744105415383353",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-07T08:34:27Z",
-   "fetched": "2026-12-07T09:25:46Z",
-   "source_text": "Weekly reads: Nov 30 – Dic 6, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
-   "summary": "A weekly reading roundup from Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:f5e860f3afe79973",
-   "also_from": [
-    "mathstodon-itp"
-   ],
-   "group": "u:f5e860f3afe79973",
-   "rank": 20801.356597
-  },
-  {
-   "id": "u:f5e860f3afe79973",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744101621972039",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-07T08:33:30Z",
-   "fetched": "2026-12-07T09:25:46Z",
-   "source_text": "Lecturas de la semana: 30 nov – 6 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/ #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver",
-   "summary": "A Spanish-language weekly reading roundup for Nov 30 to Dec 6, 2026, with tags covering ACL2, Lean, Coq, Isabelle and AI for mathematics.",
-   "score": 2,
-   "relevant": true,
-   "same_as": "u:aa7efde343f9cad0",
-   "also_from": [
-    "mathstodon-itp"
-   ],
-   "group": "u:f5e860f3afe79973",
-   "rank": 20801.356597
-  },
-  {
-   "id": "u:c23e5b105743bf0c",
-   "type": "blog",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "authors": [
-    "fbrusch"
-   ],
-   "published": "2026-12-07T07:08:03Z",
-   "fetched": "2026-12-07T18:24:41Z",
-   "source_text": "Link: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html. Discussed on Hacker News: 209 points, 67 comments. https://news.ycombinator.com/item?id=50792109",
-   "summary": "Vitalik Buterin's blog post looks at AI-assisted mathematics through the sub-n-log-n multiplication algorithm, with a Hacker News discussion linked.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "engagement": {
-    "hn_points": 263,
-    "hn_comments": 106
-   },
-   "rank": 20806.948741
-  },
-  {
-   "id": "u:b8f3df7949fa0e86",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments…",
-   "url": "https://mastodon.social/@h4ckernews/117742649975801435",
-   "authors": [
-    "@h4ckernews@mastodon.social"
-   ],
-   "published": "2026-12-07T02:24:19Z",
-   "fetched": "2026-12-07T02:26:41Z",
-   "source_text": "Anonymous Lean proof of resolution of singularities https://www.math.ias.edu/~bhatt/resolutions/index.html Comments: https://news.ycombinator.com/item?id=50790089 #HackerNews #lean #resolutionofsingularities #algebraicgeometry #formalverification #theoremproving",
-   "summary": "Mastodon post linking to an anonymous Lean proof of resolution of singularities, with a Hacker News discussion link.",
-   "score": 3,
-   "relevant": true,
-   "same_as": "u:6eb8e07389651902",
-   "group": "u:6eb8e07389651902",
-   "rank": 20812.846307
-  },
-  {
-   "id": "u:6eb8e07389651902",
-   "type": "news",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "Anonymous Lean proof of resolution of singularities",
-   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-   "authors": [
-    "fireflysentinel"
-   ],
-   "published": "2026-12-07T01:58:58Z",
-   "fetched": "2026-12-07T02:26:41Z",
-   "source_text": "Link: https://www.math.ias.edu/~bhatt/resolutions/index.html. Discussed on Hacker News: 7 points, 0 comments. https://news.ycombinator.com/item?id=50790089",
-   "summary": "Link to an anonymous Lean proof of resolution of singularities, discussed on Hacker News.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:b8f3df7949fa0e86",
-   "engagement": {
-    "hn_points": 505,
-    "hn_comments": 377
-   },
-   "also_from": [
-    "hackernews-top"
-   ],
-   "group": "u:6eb8e07389651902",
-   "rank": 20812.846307
-  },
-  {
-   "id": "u:68358e82c3f2a0cd",
-   "type": "paper",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Order-18 tournament with disjoint tournament sets",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Order-18.20tournament.20with.20disjoint.20tournament.20sets/near/647576765",
-   "authors": [
-    "0xAttrition"
-   ],
-   "published": "2026-12-07T01:15:41Z",
-   "fetched": "2026-12-07T02:26:41Z",
-   "source_text": "I formalized an 18-vertex tournament whose Copeland, Slater, and Banks sets are pairwise disjoint in Lean 4 (without Mathlib). This improves the 1991 upper bound of 139 vertices down to 18, narrowing the open minimum order window to {13, ..., 18} alongside Hudry's 1999 lower bound. The construction uses block substitution on an 11-vertex base tournament, reducing Slater to a weighted tournament settled via a dynamic programming table checked by Lean's kernel. - Preprint (DOI: 10.5281/zenodo.24909669): https://doi.org/10.5281/zenodo.24909669 - GitHub repo…",
-   "summary": "Preprint reporting a Lean 4 formalization of an 18-vertex tournament with pairwise disjoint Copeland, Slater and Banks sets, using a kernel-checked dynamic…",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20808.052558
-  },
-  {
-   "id": "u:d2daa1e8bed6df3b",
-   "type": "news",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Resolution of Singularities",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Resolution.20of.20Singularities/near/647558040",
-   "authors": [
-    "Peter Scholze"
-   ],
-   "published": "2026-12-06T22:38:15Z",
-   "fetched": "2026-12-06T23:20:33Z",
-   "source_text": "There is a Lean Proof of Resolution of Singularities (in positive and mixed characteristic), see https://www.math.ias.edu/~bhatt/resolutions/index.html",
-   "summary": "Announcement that a Lean proof of resolution of singularities in positive and mixed characteristic exists, with a linked project page.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:6eb8e07389651902",
-   "group": "u:6eb8e07389651902",
-   "rank": 20812.846307
-  },
-  {
-   "id": "u:eec62e863ace3632",
-   "type": "paper",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2000",
-   "url": "https://github.com/google-deepmind/formal-papers-2000",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-06T19:20:45Z",
-   "fetched": "2026-12-06T19:20:45Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "New Lean repository google-deepmind/formal-papers-2000 on GitHub, created 02 Dec 2026, with no description beyond its name.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:d707e63610a4162d",
-   "type": "paper",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2003",
-   "url": "https://github.com/google-deepmind/formal-papers-2003",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-06T19:20:45Z",
-   "fetched": "2026-12-06T19:20:45Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "New Lean repository google-deepmind/formal-papers-2003 on GitHub, created 02 Dec 2026, with no description beyond its name.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:c530817b6e5adc06",
-   "type": "paper",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2001",
-   "url": "https://github.com/google-deepmind/formal-papers-2001",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-06T19:20:45Z",
-   "fetched": "2026-12-06T19:20:45Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "New Lean repository google-deepmind/formal-papers-2001 on GitHub, created 02 Dec 2026, with no description beyond its name.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:b6164fa98363c994",
-   "type": "paper",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1960s",
-   "url": "https://github.com/google-deepmind/formal-papers-1960s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-06T19:20:45Z",
-   "fetched": "2026-12-06T19:20:45Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "New Lean repository google-deepmind/formal-papers-1960s on GitHub, created 02 Dec 2026, with no description beyond its name.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:aed5d2c5cd790e61",
-   "type": "paper",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1990s",
-   "url": "https://github.com/google-deepmind/formal-papers-1990s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-06T19:20:45Z",
-   "fetched": "2026-12-06T19:20:45Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "New Lean repository google-deepmind/formal-papers-1990s on GitHub, created 02 Dec 2026, with no description beyond its name.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:882c031a92c30720",
-   "type": "paper",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1980s",
-   "url": "https://github.com/google-deepmind/formal-papers-1980s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-06T19:20:45Z",
-   "fetched": "2026-12-06T19:20:45Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "New Lean repository google-deepmind/formal-papers-1980s on GitHub, created 02 Dec 2026, with no description beyond its name.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:4ea6430c9551710a",
-   "type": "paper",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2002",
-   "url": "https://github.com/google-deepmind/formal-papers-2002",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-06T19:20:45Z",
-   "fetched": "2026-12-06T19:20:45Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "New Lean repository google-deepmind/formal-papers-2002 on GitHub, created 02 Dec 2026, with no description beyond its name.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:1eb182edd9e90a68",
-   "type": "paper",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1940s",
-   "url": "https://github.com/google-deepmind/formal-papers-1940s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-06T19:20:45Z",
-   "fetched": "2026-12-06T19:20:45Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "New Lean repository google-deepmind/formal-papers-1940s on GitHub, created 02 Dec 2026, with no description beyond its name.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:f2d94beae2b6d679",
-   "type": "news",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "authors": [
-    "iamjs"
-   ],
-   "published": "2026-12-06T16:04:41Z",
-   "fetched": "2026-12-06T17:20:34Z",
-   "source_text": "Link: https://hy.tencent.ai/research/hymath?langVersion=en. Discussed on Hacker News: 268 points, 45 comments. https://news.ycombinator.com/item?id=50784883",
-   "summary": "Tencent reports solving 65 unsolved math problems with open-weight models and published reasoning traces; the text gives no detail on formal proof checking.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "engagement": {
-    "hn_points": 977,
-    "hn_comments": 344
-   },
-   "rank": 20802.923416
-  },
-  {
-   "id": "u:6fa38b3d8bdc0d10",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117738331751419386",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-06T08:06:08Z",
-   "fetched": "2026-12-06T08:23:02Z",
-   "source_text": "Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib. https://github.com/google-deepmind/formal-papers #LeanProver #LeanLang #AI4Math #AI #Math",
-   "summary": "Google DeepMind's open collection of machine-checked formalizations of mathematics and computer science papers in Lean 4, built on PaperLib.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:02d6fe1619a13427",
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:02d6fe1619a13427",
-   "type": "lean",
-   "source": "Lean Zulip announcements",
-   "source_id": "lean-zulip",
-   "title": "Formal Papers",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Formal.20Papers/near/647413073",
-   "authors": [
-    "Edward Lockhart"
-   ],
-   "published": "2026-12-05T22:59:01Z",
-   "fetched": "2026-12-05T23:20:52Z",
-   "source_text": "We are pleased to announce the initial release of **Formal Papers** and **PaperLib** on GitHub: - **Formal Papers**: standalone Lean 4 formalizations of permissively licensed papers. The initial release is >20k papers, with more to come. - **PaperLib**: a shared Lean 4 library of reusable definitions and theorems that Formal Papers relies on, built on top of Mathlib, TauCeti, cslib and cslib-frontier. Everything is AI-generated. Expect there to be mistakes, and check carefully before relying on anything. Contributions are more than welcome: from formalizing your favourite paper, to improving…",
-   "summary": "Initial release of Formal Papers, Lean 4 formalizations of over 20k permissively licensed papers, and PaperLib, a shared Lean library built on Mathlib…",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:6c178d1d4272c9a2",
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:6c178d1d4272c9a2",
-   "type": "news",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
-   "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers",
-   "authors": [
-    "317070"
-   ],
-   "published": "2026-12-05T22:28:08Z",
-   "fetched": "2026-12-05T23:20:52Z",
-   "source_text": "Link: https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50778579",
-   "summary": "Google DeepMind released AI-generated Lean formalizations of nearly 28,000 math and computer science papers, discussed on Hacker News.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:02d6fe1619a13427",
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:2c98554e52d418e1",
-   "type": "news",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "PaperLib: 24000 math/CS papers formalized by Google",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/PaperLib.3A.2024000.20math.2FCS.20papers.20formalized.20by.20Google/near/647393949",
-   "authors": [
-    "Roelof van Dijk"
-   ],
-   "published": "2026-12-05T19:44:01Z",
-   "fetched": "2026-12-06T10:21:29Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 15 messages from 9 people. Google just uploaded this: https://github.com/google-deepmind/formal-papers > PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it. Kim Morrison this could be quite the harvest for TauCeti.",
-   "summary": "Google released PaperLib, a broad collection of about 24,000 math and CS papers formalized in Lean, building on Mathlib and related libraries.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:1137eeeb09e53da6",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2024",
-   "url": "https://github.com/google-deepmind/formal-papers-2024",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T09:20:59Z",
-   "fetched": "2026-12-05T09:20:59Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub repository named formal-papers-2024 from Google DeepMind, created in December 2026, is listed as a Lean project.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:fe08c2ad3c66aa70",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2026",
-   "url": "https://github.com/google-deepmind/formal-papers-2026",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2026, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:fc7fbc2ef1bedc91",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2014",
-   "url": "https://github.com/google-deepmind/formal-papers-2014",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2014, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:e980708edeb4b818",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2013",
-   "url": "https://github.com/google-deepmind/formal-papers-2013",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2013, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:e879ee46e15c8be1",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1500s",
-   "url": "https://github.com/google-deepmind/formal-papers-1500s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1500s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:d0cde1ae3ace6558",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2008",
-   "url": "https://github.com/google-deepmind/formal-papers-2008",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2008, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:c211eb2a485d3f22",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1970s",
-   "url": "https://github.com/google-deepmind/formal-papers-1970s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1970s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:bf2ae805ecdcfc91",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2017",
-   "url": "https://github.com/google-deepmind/formal-papers-2017",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2017, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:b45aace88d2c0ee1",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2009",
-   "url": "https://github.com/google-deepmind/formal-papers-2009",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2009, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
-   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2009, built on the shared PaperLib library.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:ad45721da93a9741",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2010",
-   "url": "https://github.com/google-deepmind/formal-papers-2010",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2010, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:93e1277c73870740",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2023",
-   "url": "https://github.com/google-deepmind/formal-papers-2023",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2023, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:916a9b8ba0a4fdfa",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2015",
-   "url": "https://github.com/google-deepmind/formal-papers-2015",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2015, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
-   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2015, built on the shared PaperLib library.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:86476d46fb5de9f2",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1920s",
-   "url": "https://github.com/google-deepmind/formal-papers-1920s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1920s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:808046984819a7dd",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2025",
-   "url": "https://github.com/google-deepmind/formal-papers-2025",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2025, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:7de4cc80382d4dc6",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2007",
-   "url": "https://github.com/google-deepmind/formal-papers-2007",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2007, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:6cbebfdcb0979f48",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1910s",
-   "url": "https://github.com/google-deepmind/formal-papers-1910s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1910s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:64dc7c6d09b39462",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1930s",
-   "url": "https://github.com/google-deepmind/formal-papers-1930s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1930s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:64d4bb8950af56b4",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2018",
-   "url": "https://github.com/google-deepmind/formal-papers-2018",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2018, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:5f1acbaa845cb4e5",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2004",
-   "url": "https://github.com/google-deepmind/formal-papers-2004",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2004, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:5bfc747a611eef32",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2011",
-   "url": "https://github.com/google-deepmind/formal-papers-2011",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2011, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:59a0103c3aa00e7f",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2016",
-   "url": "https://github.com/google-deepmind/formal-papers-2016",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2016, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
-   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2016, built on the shared PaperLib library.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:596a1aec07364b96",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1700s",
-   "url": "https://github.com/google-deepmind/formal-papers-1700s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1700s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:5754b1234fca9ff6",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1600s",
-   "url": "https://github.com/google-deepmind/formal-papers-1600s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1600s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:4b5e93cd158b3178",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2012",
-   "url": "https://github.com/google-deepmind/formal-papers-2012",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2012, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:4247f2bc0d4c7171",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2022",
-   "url": "https://github.com/google-deepmind/formal-papers-2022",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 2022, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
-   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from 2022, built on the shared PaperLib library.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:315a383a40292cc3",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1800s",
-   "url": "https://github.com/google-deepmind/formal-papers-1800s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1800s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:30d74531e4668fb2",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2005",
-   "url": "https://github.com/google-deepmind/formal-papers-2005",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2005, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:208d7bd214198965",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2021",
-   "url": "https://github.com/google-deepmind/formal-papers-2021",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2021, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:2050ccc2ca719354",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2019",
-   "url": "https://github.com/google-deepmind/formal-papers-2019",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2019, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:16ae451174176618",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1900s",
-   "url": "https://github.com/google-deepmind/formal-papers-1900s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "Standalone **Lean 4** formalizations of mathematical and computer science works from 1900s, built on the shared `PaperLib` library. (GitHub repository, created 02 Dec 2026).",
-   "summary": "Standalone Lean 4 formalizations of mathematical and computer science works from the 1900s, built on the shared PaperLib library.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:11b10535026c9983",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-1950s",
-   "url": "https://github.com/google-deepmind/formal-papers-1950s",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-1950s, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:0322532b44872830",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2020",
-   "url": "https://github.com/google-deepmind/formal-papers-2020",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2020, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:003bdfe2414f9bfd",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers-2006",
-   "url": "https://github.com/google-deepmind/formal-papers-2006",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-05T02:25:05Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "A new Lean repository on GitHub, created 02 Dec 2026.",
-   "summary": "A new GitHub Lean repository from google-deepmind named formal-papers-2006, with no description provided.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
-  },
-  {
-   "id": "u:492dfff77440ce86",
-   "type": "lean",
-   "source": "New Lean repositories of AI labs (GitHub)",
-   "source_id": "lab-lean-repos",
-   "title": "google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-   "url": "https://github.com/google-deepmind/formal-papers",
-   "authors": [
-    "google-deepmind"
-   ],
-   "published": "2026-12-04T17:14:54Z",
-   "fetched": "2026-12-05T02:25:05Z",
-   "source_text": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4 (GitHub repository, created 04 Dec 2026).",
-   "summary": "Google DeepMind's open collection of machine-checked mathematical and computer science formalizations in Lean 4, created 04 Dec 2026.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:02d6fe1619a13427",
-   "group": "u:492dfff77440ce86",
-   "rank": 20809.813418
   },
   {
    "id": "arxiv:2612.05743",

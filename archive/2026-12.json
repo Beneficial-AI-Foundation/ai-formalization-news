@@ -39,6 +39,24 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.44632",
+   "type": "paper",
+   "source": "arXiv math.CO",
+   "source_id": "arxiv-api",
+   "title": "The k-page crossing number of the complete graph",
+   "url": "https://arxiv.org/abs/2612.44632",
+   "authors": [
+    "Philipp Hungerländer"
+   ],
+   "published": "2026-12-28T10:49:21Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "In a $k$-page drawing of a graph, all vertices lie on a line and every edge lies in one of $k$ half-planes bounded by this line. We determine the minimum number $ν_k(K_n)$ of crossings in such a drawing of the complete graph: for all $k$ and $n$, $ν_k(K_n)=\\frac12\\sum_{j=1}^{\\lfloor n/k\\rfloor}(j-1)(n-1-j)(n-kj)$. This value was conjectured by de Klerk, Pasechnik and Salazar, and implicitly already by Blažek and Koman in 1964. Before, it was known only for $k\\le2$, $n\\le3k$ and some small $n$. The proof is short and elementary: we prove a sharp lower bound for the number of crossings on a…",
+   "summary": "Determines the k-page crossing number of the complete graph, a combinatorics result with no formalization angle.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:127c1ca0b824574e",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -195,6 +213,24 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.44039",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "Design of a Sound Static Analyzer with an AI Agent",
+   "url": "https://arxiv.org/abs/2612.44039",
+   "authors": [
+    "Patrick Cousot"
+   ],
+   "published": "2026-12-27T23:55:13Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "AI agents can find bugs in programs, but finding none does not prove their absence. We explore another use of an AI agent, Claude, which is to develop a static analyzer by abstract interpretation. Guided by the author, and given the syntax and relational semantics of a small heap-manipulating language, the agent defined specifications and reachability, calculated three abstract semantics, for values, relations, and lists, implemented them in OCaml, and proved in Rocq the soundness of their algorithms, but not of the OCaml code. The analyzer infers invariants, reports possible runtime errors…",
+   "summary": "An AI agent designed a static analyzer by abstract interpretation and proved its algorithms sound in Rocq, though not the OCaml code.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:057f667063a8e4dc",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -247,6 +283,24 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.43303",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "A Syntactically Oriented Method for Consistency Checking of EDTL Requirement Collections",
+   "url": "https://arxiv.org/abs/2612.43303",
+   "authors": [
+    "Natalia Garanina"
+   ],
+   "published": "2026-12-27T07:06:43Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Formal verification plays a critical role in developing reliable cyber-physical and industrial control systems, where specification errors can lead to severe operational failures. Event-Driven Temporal Logic (EDTL) provides a structured pattern for formalizing reactive system requirements, yet manual consistency checking becomes error-prone as specification sets grow and multiple modules are integrated. Existing static consistency-checking methods for EDTL rely on outdated formal semantics. In this paper, we propose a syntactically oriented consistency-checking method tailored to the updated…",
+   "summary": "Proposes a syntactic method for checking consistency of EDTL requirement collections as part of formal verification of control systems.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:b4dce1ba16291cd9",
    "type": "lean",
    "source": "OpenAI math (GitHub)",
@@ -283,6 +337,25 @@
    "hidden": true
   },
   {
+   "id": "arxiv:2612.43065",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Structured Variational Message Passing for Online Identification and Uncertainty-Aware Control",
+   "url": "https://arxiv.org/abs/2612.43065",
+   "authors": [
+    "Albert Podusenko",
+    "Thijs van de Laar"
+   ],
+   "published": "2026-12-26T22:42:14Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Online adaptive control from noisy observations confronts two coupled variational errors: factorizing consecutive states induces errors-in-variables attenuation in learned dynamics, while separating states from parameters yields overconfident \"complete-data\" parameter posteriors. We formulate a self-contained message-passing calculus for the four-port continuous transition factor $f(y,x,θ,W)=\\mathcal{N}(y\\mid K(θ)x,W^{-1})$ under the structured family $q(y,x)q(θ)q(W)$, closing Gaussian and Wishart updates across all ports without inverting $K(θ)$ or padding companion $\\mathrm{VAR}(p)$ lags…",
+   "summary": "Variational message passing for online system identification and control, a machine-learning paper with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:412c1ae152332af6",
    "type": "social",
    "source": "#agda on Mathstodon",
@@ -299,6 +372,121 @@
    "score": 4,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.42643",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "A fast, formally verified, and trustworthy Wasm compiler",
+   "url": "https://arxiv.org/abs/2612.42643",
+   "authors": [
+    "Shun Kashiwa",
+    "Sierra Rowley",
+    "Daniel Bonkowsky",
+    "Vivien Rindisbacher",
+    "Shravan Narayan",
+    "Deian Stefan"
+   ],
+   "published": "2026-12-26T08:39:07Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for free\". Alas, the recent flurry of AI-driven vulnerability reports has not spared the Wasm ecosystem: toolchains like Wasmtime release security patches almost weekly. Rather than chasing bugs, we address correctness at the source: we implement Unute in Rocq and, like recent verification efforts, use AI…",
+   "summary": "Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.42469",
+   "type": "paper",
+   "source": "arXiv math.LO",
+   "source_id": "arxiv-api",
+   "title": "Grounded Arithmetic Coexists with Classical Sets and Dependent Types: One System from Priced Extensions",
+   "url": "https://arxiv.org/abs/2612.42469",
+   "authors": [
+    "Bryan Ford"
+   ],
+   "published": "2026-12-26T01:47:03Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Grounded arithmetic is a family of paracomplete proof systems: a sentence may be neither true nor false and is asserted only when a computation or certificate backs it. The base system RGA is proof-grounded: its formulas are programs, a universal statement is true when RGA derives its open instance and every instance is true, and RGA derives exactly the formulas true in this sense. This paper asks whether such reasoning can share one system with classical set theory and dependent types, and at what cost. The main result is hybrid grounded arithmetic (HGA), one calculus in which they coexist…",
+   "summary": "Introduces hybrid grounded arithmetic, a single calculus combining paracomplete grounded arithmetic with classical set theory and dependent types.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.42419",
+   "type": "paper",
+   "source": "arXiv cs.CC",
+   "source_id": "arxiv-api",
+   "title": "Polynomial equivalence of Frege and noncommutative formula IPS over fixed finite fields",
+   "url": "https://arxiv.org/abs/2612.42419",
+   "authors": [
+    "Minhao Liu"
+   ],
+   "published": "2026-12-25T22:58:03Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Li, Tzameret, and Wang (SIAM J. Comput., 47 (2018), pp. 1424--1462) showed that Frege proofs can be converted with polynomial overhead into refutations in the noncommutative formula ideal proof system (IPS), and that over $\\mathbb F_2$ the converse holds with quasipolynomial overhead. They left open whether the converse can be made polynomial. We show that it can. Over every fixed finite field, Frege and noncommutative formula IPS polynomially simulate each other on unsatisfiable CNF formulas, with no bound on the degree of the certificate. The quasipolynomial loss in the earlier argument…",
+   "summary": "Proof complexity result showing polynomial equivalence of Frege and noncommutative formula IPS over fixed finite fields, with no mechanised proof content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.42414",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Understanding the NP-Completeness of ReLU Neural Network Verification: Unified Reductions and Lean 4 Formalization",
+   "url": "https://arxiv.org/abs/2612.42414",
+   "authors": [
+    "ThanhVu Nguyen"
+   ],
+   "published": "2026-12-25T22:37:54Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Neural network verification (NNV) proves whether a trained network satisfies a formal input-output specification over a continuous region, yet deciding counterexample existence for feedforward ReLU networks is NP-complete. Establishing this result cleanly has proved subtle: the classic 3-SAT reduction of Katz et al. (2017) contained a discretization flaw admitting fractional \"phantom\" inputs (e.g., setting all variables to 0.5). To provide a mechanically checked foundation, we first refute the 2017 Reluplex constraints in Lean 4 by showing that the all-0.5 input passes on every 3-CNF…",
+   "summary": "Refutes a flaw in a 2017 NP-completeness reduction for ReLU network verification and provides a Lean 4 mechanised formalization.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.42169",
+   "type": "paper",
+   "source": "arXiv cs.AR",
+   "source_id": "arxiv-api",
+   "title": "Hybrid Formal Verification of Floating Point Designs, Revisited",
+   "url": "https://arxiv.org/abs/2612.42169",
+   "authors": [
+    "Ashraf Alam",
+    "Louis-Emile Ploix",
+    "Thomas Melham"
+   ],
+   "published": "2026-12-25T14:17:17Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Proving the absolute correctness of a floating- point hardware arithmetic design requires proving compliance with the IEEE-754 floating-point standard. Bit-level model checking cannot handle the real-number mathematics involved, but interactive theorem provers (ITPs), such as Lean 4, are highly effective at verifying mathematical proofs of the type required. But proving the correctness of a complex hardware design from the RTL up typically demands high levels of human effort. Tackling the problem with a hybrid verification methodology that combines model checking and ITP is a well- known…",
+   "summary": "Proposes a hybrid methodology combining model checking and interactive theorem provers such as Lean 4 for formally verifying floating-point hardware designs.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.41877",
+   "type": "paper",
+   "source": "arXiv math.CO",
+   "source_id": "arxiv-api",
+   "title": "Ample classes of VC dimension $3$ have unlabeled sample compression schemes of size $3$",
+   "url": "https://arxiv.org/abs/2612.41877",
+   "authors": [
+    "Kevin Guan"
+   ],
+   "published": "2026-12-25T07:28:54Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "We prove that every ample (lopsided, shattering-extremal) concept class $C\\subseteq\\{0,1\\}^X$ of VC dimension at most $3$ on a finite ground set $X$ admits a representation map, and hence a proper unlabeled sample compression scheme of size $3$. We grow a subset $V\\subseteq C$ one concept at a time, by adding a neighbor in a new direction or completing a square of $C$; each new concept completes the shattering of at most one set of size at most $2$ and becomes the root of that set. This construction of roots for sets of size at most $2$ works in every VC dimension. We also show, for every…",
+   "summary": "Combinatorial result on ample concept classes of VC dimension 3 and unlabeled sample compression schemes, with no formal-methods content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "arxiv:2612.39998",
@@ -351,6 +539,24 @@
    "source_text": "How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516 of them logic errors, like a tax rule whose date range starts in 1982 and ends in 1963. Machine-checked law has been a dream of mine. Every bill should pass a…",
    "summary": "Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range.",
    "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.41536",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+   "url": "https://arxiv.org/abs/2612.41536",
+   "authors": [
+    "Yue Zhang"
+   ],
+   "published": "2026-12-24T21:03:36Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram matrices and multiplier polynomials whose denominators divide 20000, and prove that equality holds if and only if x=y=z=2 through the exact positive definiteness of the reduced quadratic form of the free SOS block. We also describe targeted upgrades to the DMVK verification kernel, including a…",
+   "summary": "Presents a Positivstellensatz-based proof of a cyclic inequality with a Lean 4 formal proof and describes upgrades to the DMVK verification kernel.",
+   "score": 3,
    "relevant": true,
    "same_as": null
   },
@@ -1458,6 +1664,25 @@
    "score": 3,
    "relevant": true,
    "same_as": null
+  },
+  {
+   "id": "arxiv:2612.42286",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The Universal-Tree Hard Instances Need Only Polynomially Many Queries",
+   "url": "https://arxiv.org/abs/2612.42286",
+   "authors": [
+    "Somesh Jha",
+    "Prasad Chalasani"
+   ],
+   "published": "2026-12-21T19:35:55Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "Model checking the modal $μ$-calculus, and solving parity games, comes down to computing a nested fixpoint of a monotone function $f$ on sets of states. Symbolic model checkers can only apply $f$ to sets, so their cost is the number of such applications, which we call queries. Arnold, Niwiński and Parys (ANP, CSL 2021) showed that quasi-polynomially many queries suffice, with algorithms that fix in advance, by a tree, how many steps each greatest-fixpoint iteration takes. With explicit hard formulas, one per tree shape, they proved that every algorithm of this kind needs a universal tree…",
+   "summary": "Complexity result on query counts for modal mu-calculus model checking and parity games, with no proof-assistant or verification-tool content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
   },
   {
    "id": "arxiv:2612.35337",
@@ -3225,6 +3450,29 @@
    "source_text": "Our CI was green, and LeanRDF v0.13.0 still shipped empty: the release-only steps first ran after the tag. v0.14.1 rehearses the whole release on every PR and weekly, and publishes nothing. Its own PR rehearsed it, and the tag run passed first try…",
    "summary": "A Mastodon post says LeanRDF v0.14.1 rehearses the full release on every PR and weekly after v0.13.0 shipped empty, without publishing anything.",
    "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.42662",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Verified, but Maintainable? Measuring Repair Cost in Agentic Proof Engineering",
+   "url": "https://arxiv.org/abs/2612.42662",
+   "authors": [
+    "Ning Zhang",
+    "Nongyu Di",
+    "Zenan Li",
+    "Yuan Yao",
+    "Taolue Chen",
+    "Xiaoxing Ma"
+   ],
+   "published": "2026-12-17T13:57:34Z",
+   "fetched": "2026-12-29T07:22:13Z",
+   "source_text": "LLM proof agents increasingly produce verifier-accepted proofs, but acceptance is only a snapshot: it shows that the current program, specification and proof are consistent, not how much repair effort the proof will require as the verified artifact evolves. We introduce ProofGAUGE, a controlled proof-evolution framework that measures proof maintainability in agentic proof engineering. For each verification task, ProofGAUGE compares verifier-accepted proof variants under the same evolution event, repairs the resulting artifacts, and validates the repairs with the verifier. The framework…",
+   "summary": "Introduces ProofGAUGE to measure the repair cost of verifier-accepted LLM-generated proofs as verified artifacts evolve.",
+   "score": 3,
    "relevant": true,
    "same_as": null
   },
