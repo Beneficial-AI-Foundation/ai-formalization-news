@@ -156,7 +156,7 @@ def decoding : Checks := Id.run do
 
 /-- The examples of FIPS 180 (SHA-1 of one block, of two, and of a million times `a`), the empty
 message, and the 896-bit message of the same collection. -/
-def sha1Examples : Checks := Id.run do
+def sha1Examples (_ : Unit) : Checks := Id.run do
   let mut c : Checks := {}
   for (name, message, want) in [
       ("the empty message", "", "da39a3ee5e6b4b0d3255bfef95601890afd80709"),
@@ -173,7 +173,7 @@ def sha1Examples : Checks := Id.run do
 
 /-- Texts of a million characters and more: every function goes through them without running out of
 stack. -/
-def longTexts : Checks := Id.run do
+def longTexts (_ : Unit) : Checks := Id.run do
   let mut c : Checks := {}
   let many (n : Nat) (s : String) : String := String.join (List.replicate n s)
   let title := many 250000 "É—ﬁ "
@@ -187,5 +187,14 @@ def longTexts : Checks := Id.run do
   c := c.check (Unicode.lower ("Α" ++ many 1000000 "\u0301" ++ "Σ" ++ many 1000000 "\u0301") ==
     "α" ++ many 1000000 "\u0301" ++ "ς" ++ many 1000000 "\u0301") "a sigma between 2,000,000 combining marks"
   return c
+
+def reports (root : System.FilePath) : Reports := [
+  do return ("Unicode lookups on every code point (golden from Python)", lookups (← readGolden root "unicode.txt")),
+  do return ("SHA-1, lower case, titles and truncate (golden from Python)", texts (← readGolden root "text.txt")),
+  do return ("lines and words no golden may have", goldenTests),
+  do return ("packed tables", decoding),
+  do return ("SHA-1 examples", sha1Examples ()),
+  do return ("texts of a million characters", longTexts ()),
+]
 
 end NewsTest.Text

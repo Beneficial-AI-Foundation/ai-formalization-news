@@ -210,4 +210,10 @@ def longTexts (_ : Unit) : Checks := Id.run do
     some (some s!"{many million "a-"}/1234567")) "a paper of an archive with a long name, and its version"
   return c
 
+def reports (root : System.FilePath) : Reports := [
+  do return ("links and ids (golden from Python)", golden (← readGolden root "links.txt")),
+  do return ("rows no golden of links may have, and faults", rules),
+  do return ("links of a million characters", longTexts ()),
+]
+
 end NewsTest.Links

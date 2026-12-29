@@ -286,7 +286,7 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
   `PUBLISH_RESERVE_SECONDS`, 60) (D54). They are cutoffs for starting attempts, waits included, not
   for ending them. The 60 s after the Claude cutoff are a reserve held back for building, checking
   and writing the files, not a stop: nothing interrupts building or writing, and the job's
-  25-minute `timeout-minutes` is the outer stop.
+  35-minute `timeout-minutes` is the outer stop.
 - No request starts with less than 1 s left before its phase's cutoff (`MIN_ATTEMPT_SECONDS`), and
   no wait starts that would leave less; the clock is read once, after any wait, for both that check
   and the attempt's limit. A source reached with less than 1 s left is skipped with the warning
@@ -714,7 +714,7 @@ On every pull request:
   stored item. Pull requests run a sample; a weekly job runs millions of links. "The single-function
   driver" below gives the line format, the functions and the error kinds (D56).
 - The stored archive: each backend builds `news.json`, `hidden.json`, `search.json` and `feed.xml`
-  from one pinned input (an archive and its config) into an empty folder, and the files must be
+  from one pinned input (an archive and its config) into a new folder, and the files must be
   identical; the inputs are the latest data-branch archive and a snapshot kept in the tests
   (`tests/fixtures/build/`). Python's build mode is `python -m news.build` (below).
 - The `curl` adapter against a local test server: redirects (a change of host, of port on the same

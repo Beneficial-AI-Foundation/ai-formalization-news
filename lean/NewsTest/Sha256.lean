@@ -28,7 +28,7 @@ def lengths (golden : ByteArray) : Checks := Id.run do
 
 /-- The examples of FIPS 180 (SHA-256 of one block, of two, and of a million times `a`), the empty
 message, and the 896-bit message of the same collection. -/
-def examples : Checks := Id.run do
+def examples (_ : Unit) : Checks := Id.run do
   let mut c : Checks := {}
   for (name, message, want) in [
       ("the empty message", "", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"),
@@ -54,5 +54,11 @@ def paddings : Checks := Id.run do
     let want := "80" ++ String.join (List.replicate zeros "00") ++ bits
     c := c.check (some (Hash.padding size) == unhex want) s!"the padding of {size} bytes: not {want}"
   return c
+
+def reports (root : System.FilePath) : Reports := [
+  do return ("SHA-256 (golden from Python)", lengths (← readGolden root "sha256.txt")),
+  do return ("SHA-256 examples", examples ()),
+  do return ("padding of long messages", paddings),
+]
 
 end NewsTest.Sha256

@@ -21,6 +21,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false  # the tests run a pull request's code, and none needs to push or fetch
 
       # The same Python as the hourly update (update.yml).
       - uses: actions/setup-python@v7

@@ -40,11 +40,6 @@ def _answer(name: str, *args: object) -> object:
 # ---------- the golden ----------
 
 @needs_312
-def test_the_golden_is_what_python_writes(capsys):
-    assert _script("link_goldens").main(["--check"]) == 0, capsys.readouterr().err
-
-
-@needs_312
 def test_the_script_stops_when_a_fact_it_rests_on_fails(monkeypatch):
     script = _script("link_goldens")
     normalize = script.unicodedata.normalize

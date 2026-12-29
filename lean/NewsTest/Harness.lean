@@ -249,4 +249,8 @@ def selfTests : Checks := Id.run do
   c := c.check ((parseDeclared "a b\n").toOption.isNone) "harness: a word that is not skip=REASON"
   return c
 
+def reports : Reports := [
+  do return ("harness self-tests", selfTests),
+]
+
 end NewsTest.Harness

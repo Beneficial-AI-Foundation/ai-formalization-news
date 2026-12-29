@@ -27,15 +27,24 @@ export LC_ALL=C
 # "path:option" pairs that may use set_option. Empty.
 ALLOWED_OPTIONS=()
 
-# The modules that must be total. The title modules, the hash and the Unicode tables with their
-# lookups are here (phase 1c), and the URL and id modules (phase 1e); the keyword module joins in phase 1f.
-# News/Text/TitleStarts.lean, News/Text/Truncate.lean and News/Url/Join.lean, which #22 does not name,
-# are total by choice, as are the modules of quoting and what they rest on, from Decoded.lean on (D65).
+# The modules that must be total, in a block for each topic: a new one goes at the end of its topic's
+# (D66). Some are here by choice, since #22 does not name them: docs/IMPLEMENTATION_NOTES.md says so
+# where each was added.
 STRICT=(
-  lean/News/Text/TitleStarts.lean
-  lean/News/Hash/Words.lean
-  lean/News/Hash/Sha1.lean
-  lean/News/Hash/Sha256.lean
+  # json
+  lean/News/Json/Decoded.lean
+  lean/News/Json/Escape.lean
+  lean/News/Json/Float.lean
+  lean/News/Json/Loose.lean
+
+  # links
+  lean/News/Url/Percent.lean
+  lean/News/Url/Host.lean
+  lean/News/Url/Split.lean
+  lean/News/Url/Join.lean
+  lean/News/Links.lean
+
+  # text
   lean/News/Unicode.lean
   lean/News/Unicode/Cased.lean
   lean/News/Unicode/CaseIgnorable.lean
@@ -43,21 +52,24 @@ STRICT=(
   lean/News/Unicode/Lower.lean
   lean/News/Unicode/NfkdAscii.lean
   lean/News/Unicode/Space.lean
+  lean/News/Text/TitleStarts.lean
   lean/News/Text/Title.lean
   lean/News/Text/Truncate.lean
   lean/News/Text/Partition.lean
   lean/News/Text/Utf8.lean
-  lean/News/Url/Percent.lean
-  lean/News/Url/Host.lean
-  lean/News/Url/Split.lean
-  lean/News/Url/Join.lean
-  lean/News/Links.lean
-  lean/News/Json/Decoded.lean
-  lean/News/Json/Escape.lean
-  lean/News/Json/Float.lean
-  lean/News/Json/Loose.lean
   lean/News/Text/Quote.lean
   lean/News/Text/ShownUrl.lean
+
+  # hash
+  lean/News/Hash/Words.lean
+  lean/News/Hash/Sha1.lean
+  lean/News/Hash/Sha256.lean
+
+  # dates
+
+  # items
+
+  # network
 )
 
 BANNED='sorry|sorryAx|admit|axiom|native_decide|ofReduceBool|ofReduceNat'

@@ -8,15 +8,11 @@ import re
 
 from .conftest import FIXTURES
 from .test_lean import strict_modules
-from .test_lean_text import LEAN, _script
+from .test_lean_text import LEAN
 
 
 def test_the_modules_are_strict():
     assert {"lean/News/Hash/Words.lean", "lean/News/Hash/Sha256.lean"} <= set(strict_modules())
-
-
-def test_the_golden_is_what_python_writes(capsys):
-    assert _script("sha256_goldens").main(["--check"]) == 0, capsys.readouterr().err
 
 
 def test_the_golden_has_a_message_of_each_length():

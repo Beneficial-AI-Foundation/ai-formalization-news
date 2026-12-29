@@ -207,7 +207,7 @@ Two more tools for testing the planned Lean backend against Python (issue #18; d
 
 ## Lean backend
 
-The Lean backend (issue #18) is being built in `lean/`, one piece at a time, to answer exactly as the Python job does; docs/LEAN_BACKEND.md says what it must match and docs/IMPLEMENTATION_NOTES.md (D59 onward) how it is built. It uses Lean 4 only, at the version `lean/lean-toolchain` pins (v4.37.1), with no other package. So far it has the single-function driver, `news-lean eval`, and answers `normalize_url`, `make_id`, `link_id`, `normalize_title`, `title_key`, `truncate` and `title_starts_with`; `lean/eval-functions.txt` lists what it answers. Its Unicode tables, `lean/News/Unicode/`, are written from Python 3.12 by `lean/scripts/gen_tables.py`: do not edit them. From the repository's top folder, install [elan](https://github.com/leanprover/elan) your own way, or with the pinned installer (x86-64 Linux; it checks the archive's hash and leaves your shell's PATH alone):
+The Lean backend (issue #18) is being built in `lean/`, one piece at a time, to answer exactly as the Python job does; docs/LEAN_BACKEND.md says what it must match and docs/IMPLEMENTATION_NOTES.md (D59 onward) how it is built. It uses Lean 4 only, at the version `lean/lean-toolchain` pins (v4.37.1), with no other package. So far it has the single-function driver, `news-lean eval`, and answers the functions `lean/eval-functions.txt` lists. Its Unicode tables, `lean/News/Unicode/`, are written from Python 3.12 by `lean/scripts/gen_tables.py`: do not edit them. From the repository's top folder, install [elan](https://github.com/leanprover/elan) your own way, or with the pinned installer (x86-64 Linux; it checks the archive's hash and leaves your shell's PATH alone):
 
 ```
 lean/scripts/install-elan.sh && export PATH="$HOME/.elan/bin:$PATH"
@@ -222,19 +222,44 @@ lean/scripts/scan.sh                                   # no sorry, admit, axiom 
 lean/.lake/build/bin/news-lean eval < ../calls.jsonl > ../answers-lean.jsonl   # one answer per call, as news.eval
 PYTHON=python3.12 lean/scripts/parity.sh generated 1 1000        # compare with Python byte for byte
 PYTHON=python3.12 lean/scripts/parity.sh stored ../news-data-copy   # the same on the calls on every stored item
-python3.12 lean/scripts/gen_tables.py --check          # the Unicode tables are what Python gives (without --check, write them)
-python3.12 lean/scripts/text_goldens.py --check        # so are the tests' goldens on Unicode, SHA-1 and titles
-python3.12 lean/scripts/link_goldens.py --check        # and the golden on links and ids
-python lean/scripts/quoting_goldens.py --check         # and the one on quoting
-python lean/scripts/sha256_goldens.py --check          # and the one on SHA-256
-python lean/scripts/goldens.py --check                 # and those on the driver's lines, JSON and floats
+```
+
+Some files are written from Python, the oracle, by these scripts: the Unicode tables, and the goldens in `tests/fixtures/lean/`, which hold what the Lean code must give. Without `--check` a script writes its files. With it, it writes nothing and fails if they are not what Python gives, as the test suite does:
+
+```
+# json
+python lean/scripts/goldens.py --check                 # the driver's lines, JSON and floats
+
+# links
+python3.12 lean/scripts/link_goldens.py --check        # links and ids
+
+# text
+python3.12 lean/scripts/gen_tables.py --check          # the Unicode tables, lean/News/Unicode/
+python3.12 lean/scripts/text_goldens.py --check        # Unicode, SHA-1 and titles
+python lean/scripts/quoting_goldens.py --check         # the functions that make a reply's text safe to show in a warning
+
+# hash
+python lean/scripts/sha256_goldens.py --check          # SHA-256
+
+# dates
+
+# items
+
+# network
 ```
 
 - `news-lean eval` reads the same lines as `python -m news.eval` and must write the same answers, byte for byte. A call of one of the driver's 20 functions that this build does not have yet stops it with status 1 and `not in this build` on standard error; it never answers `unknown_function` for one. Feed it calls of the functions it has (`--only`), as above.
 - The backend's JSON writers give the bytes Python gives: the driver's lines, the data files (`dump_json`) and `http_cache.json`, floats included. `lean/scripts/roundtrip.sh ../news-data-copy` checks the second on a copy of the `data` branch: it reads each JSON file there, writes it back, and fails on one that differs or that it does not know, and on any symbolic link or special file, naming the file and a byte offset only. The five files at the top and at least one archive month must be there; it does not check that every month is.
-- `lake test` compares `news-lean eval` with Python's answers in `tests/fixtures/eval/` on every line Python answered `bad_line` or `unknown_function`, and every line of a function the build has; it prints how many lines it compared for each and fails if one has none. It also checks the goldens in `tests/fixtures/lean/`, which five scripts write from Python: `python lean/scripts/goldens.py` (the driver's lines, JSON and floats), `python3.12 lean/scripts/text_goldens.py` (Unicode, SHA-1 and titles), `python3.12 lean/scripts/link_goldens.py` (links and ids), `python lean/scripts/quoting_goldens.py` (the functions that make a reply's text safe to show in a warning) and `python lean/scripts/sha256_goldens.py` (SHA-256). The test suite fails when they are stale.
-- `parity.sh` needs Python 3.12, the hourly job's, since Lean follows it. It takes the functions from `lean/eval-functions.txt` (or, for generated calls, those named after the size), makes the calls with `--only`, and compares the answers only when every call is of those functions in the number expected, both drivers exited with 0 with one answer per call, and the calls reached their function (`title_starts_with` answers true or false, `title_key` a key or null, `normalize_title` and `truncate` a text; the link functions a link or an id for at least one call in four, and `bad_link` for the rest). Stored calls and every message about them stay in a temporary folder that it deletes.
+- `lake test` compares `news-lean eval` with Python's answers in `tests/fixtures/eval/` on every line Python answered `bad_line` or `unknown_function`, and every line of a function the build has, but for the skips `lean/eval-functions.txt` declares; it prints how many lines it compared for each and fails if a function has none. It also checks the goldens.
+- `parity.sh` needs Python 3.12, the hourly job's, since Lean follows it. It takes the functions from `lean/eval-functions.txt` (or, for generated calls, those named after the size), makes the calls with `--only`, and compares the answers only when every call is of those functions in the number expected, both drivers exited with 0 with one answer per call, and the calls reached their function: each answer is a result of the function's own kind, which `lean/scripts/parity_check.py` lists, or, for the link functions, `bad_link` for at most three calls in four. Stored calls and every message about them stay in a temporary folder that it deletes.
 - CI runs all of this on every pull request (`lean.yml`; the goldens in `test.yml`), with read-only access and no secrets, since building Lean runs the code it builds; `lean-weekly.yml`, on main only, compares 200,000 generated calls of each link function and of title starts on each of five seeds, and calls of every function of the build on every code point (`tests/lean/sweep.py`).
+
+Tasks are built side by side, so the lists that every task adds to have a block for each topic: driver, json, links, text, hash, dates, items and network, as far as they apply. Add your line at the end of your topic's block, or in its empty block if you are the first, with a comma at its end where the list has commas. A new topic's block goes above all the others. Leave the other blocks alone. A task that adds:
+
+- a module of the library: its import in `lean/News.lean` and, if it must be total, its path in `STRICT` in `lean/scripts/scan.sh`;
+- a function of the driver: its adapter and entry in the topic's file in `lean/News/Eval/` (a new file is joined in `Registry.lean`), its name in `lean/eval-functions.txt`, its kind of result in `lean/scripts/parity_check.py`, its calls in `tests/lean/sweep.py` (`COVERED`, or `LEFT_OUT` with the reason), and its lines in `tests/test_lean.py` (`SWEPT`, and the table of right and wrong answers);
+- a test module: a list `reports` in it, and its import and its line in `lean/NewsTest/Main.lean`;
+- a script that writes files: its line in `PYTHONS` in `tests/test_lean_text.py`, which also has the test suite run its `--check`, and in the list of scripts above.
 
 ## Add or remove a source
 

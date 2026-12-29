@@ -226,4 +226,17 @@ def published (golden : ByteArray) : Checks := Id.run do
       s!"strict refuses {lexeme}"
   return c
 
+def reports (root : System.FilePath) : Reports := [
+  do return ("doubles to repr and back (golden from Python)", floatRepr (← readGolden root "float-repr.txt")),
+  do return ("decimals to doubles (golden from Python)",
+    floatRead (← readGolden root "float-read.txt") (← readGolden root "rank-finite.txt")),
+  do return ("large decimals", largeDecimals ()),
+  do return ("published numbers (golden from Python)", published (← readGolden root "published-numbers.txt")),
+  do return ("the three JSON writers (golden from Python)", writers (← readGolden root "json-writers.txt")),
+  do return ("http_cache.json (golden from Python)",
+    httpCache (← readGolden root "http-cache-state.json") (← readGolden root "http-cache.json")),
+  do return ("the driver's lines as values (golden from Python)",
+    driverValues (← readGolden root "driver-lines.txt") (← readGolden root "driver-values.txt")),
+]
+
 end NewsTest.Json

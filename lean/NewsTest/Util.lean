@@ -1,5 +1,6 @@
 /-
-Helpers for the tests: files split into lines at `\n` bytes only, hex, and a record of checks.
+Helpers for the tests: files split into lines at `\n` bytes only, hex, a record of checks, and a module's
+lines of the report.
 -/
 namespace NewsTest
 
@@ -49,5 +50,14 @@ def Checks.merge (a b : Checks) : Checks := { ran := a.ran + b.ran, failures := 
 /-- Read a file of the repository (`root` is its top folder). -/
 def readRepo (root : System.FilePath) (path : String) : IO ByteArray :=
   IO.FS.readBinFile (root / path)
+
+/-- Read a golden, by its name in `tests/fixtures/lean/`. -/
+def readGolden (root : System.FilePath) (name : String) : IO ByteArray :=
+  readRepo root s!"tests/fixtures/lean/{name}"
+
+/-- The lines a module adds to the report of `lake test`, in order, each a name and its checks.
+`NewsTest/Main.lean` joins the modules' lists (D66). Checks that take long must be a function of an
+argument (`(_ : Unit)`), or the program works them out each time it starts, as a driver too. -/
+abbrev Reports := List (IO (String × Checks))
 
 end NewsTest

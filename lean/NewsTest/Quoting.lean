@@ -253,4 +253,12 @@ def largeValues (_ : Unit) : Checks := Id.run do
   c := c.check (unwritableText (deep 500 bad) == some ((many 500 "/a/0").drop 1).toString) "unwritableText: 1,000 deep"
   return c
 
+def reports (root : System.FilePath) : Reports := [
+  do
+    let (counts, checks) := golden (← readGolden root "quoting.txt")
+    return (s!"quoting and fixed words (golden from Python: {counts})", checks),
+  do return ("rows of quoting no golden may have", rowTests),
+  do return ("quoting long texts, long lists and deep values", largeValues ()),
+]
+
 end NewsTest.Quoting

@@ -36,14 +36,20 @@ from typing import Any
 
 # Functions whose generated, stored and sweep calls must all answer {"ok": ...}, each with what its
 # results are and the answer lines that hold one. A function joins with its own rule, here or in LINKS,
-# when it joins the build. A text is as json.dumps writes one: printable ASCII, with these escapes only.
+# when it joins the build, at the end of its topic's block (D66). A text is as json.dumps writes one:
+# printable ASCII, with these escapes only.
 _TEXT = ("with a text", re.compile(
     rb'\{"ok": "[ !#-\[\]-~]*(?:\\(?:["\\bfnrt]|u[0-9a-f]{4})[ !#-\[\]-~]*)*"\}\n'))
 OK_ONLY = {
+    # text
     "normalize_title": _TEXT,
     "title_key": ("with a key or null", re.compile(rb'\{"ok": (?:"[0-9a-f]{16}"|null)\}\n')),
     "truncate": _TEXT,
     "title_starts_with": ("true or false", re.compile(rb'\{"ok": (?:true|false)\}\n')),
+
+    # dates
+
+    # items
 }
 # The same for the functions that may also answer bad_link, by the text they give: a link with a host
 # and a path, and the three forms of an id, a paper's or a message's digits of any script.
