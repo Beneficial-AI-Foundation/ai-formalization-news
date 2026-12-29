@@ -23,7 +23,7 @@
    "An anonymous GitHub repository claims machine-checked Lean proofs of Langlands reciprocity for GL_n and other number theory results, as discussed on Hacker…",
    "@best@welley.social",
    "mathstodon-formalverification",
-   "u:607b9275a0aeaf72"
+   "zulip:leanprover.zulipchat.com/656078996"
   ],
   [
    "u:bb19b9743007d299",
@@ -35,7 +35,7 @@
    "Mastodon post linking the claimed Lean proofs of Langlands reciprocity and Grand Riemann and the related Hacker News discussion.",
    "@h4ckernews@mastodon.social",
    "mathstodon-formalverification",
-   "u:607b9275a0aeaf72"
+   "zulip:leanprover.zulipchat.com/656078996"
   ],
   [
    "u:86b5dac4dadadefc",
@@ -47,7 +47,7 @@
    "Mastodon post about a GitHub repository claiming a Lean file proves Langlands reciprocity for GLn over number fields and the Grand Riemann Hypothesis.",
    "@best@welley.social",
    "mathstodon-formalverification",
-   "u:607b9275a0aeaf72"
+   "zulip:leanprover.zulipchat.com/656078996"
   ],
   [
    "u:607b9275a0aeaf72",
@@ -59,7 +59,31 @@
    "A GitHub repository by an anonymous author claims Lean proofs of Langlands reciprocity for GLn and the Grand Riemann Hypothesis, discussed on Hacker News.",
    "hedgehog0",
    "hackernews",
-   "u:607b9275a0aeaf72"
+   "zulip:leanprover.zulipchat.com/656078996"
+  ],
+  [
+   "u:3c3a2a6cb5dcff03",
+   "news",
+   "Hacker News (200+ points)",
+   "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "https://github.com/constantterm/gln",
+   "2026-12-29T11:58:22Z",
+   "Hacker News discussion of a GitHub repository claiming Langlands reciprocity for GL_n over number fields, linked to the Lean Zulip claim.",
+   "eab-",
+   "hackernews-top",
+   "zulip:leanprover.zulipchat.com/656078996"
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/656078996",
+   "lean",
+   "Lean Zulip discussions",
+   "Langlands for GLn over number fields + other results by anon",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Langlands.20for.20GLn.20over.20number.20fields.20.2B.20other.20results.20by.20anon/near/656078996",
+   "2026-12-29T08:55:38Z",
+   "Lean Zulip thread on an anonymous release claiming a Langlands result for GLn over number fields, with comparator checks and an independent verification…",
+   "Chris Birkbeck",
+   "lean-zulip-discussions",
+   "zulip:leanprover.zulipchat.com/656078996"
   ],
   [
    "zulip:leanprover.zulipchat.com/655924234",
