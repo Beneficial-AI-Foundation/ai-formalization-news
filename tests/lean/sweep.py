@@ -103,6 +103,20 @@ def _link_ids(c: str) -> Iterator[list[object]]:
 
 # ---------- dates ----------
 
+def _dates(c: str) -> Iterator[list[object]]:
+    """`parse_iso`: after `YYYYWww`, where it separates, a digit too; as the last digit of a day; as a digit
+    of a fraction; after the seconds, where a fraction or an offset can start; as the one character left
+    before an offset, and at the text's end; and after six digits of a fraction, before an offset and in
+    one."""
+    yield ["2026W48" + c + "03"]
+    yield ["2026-11-2" + c + "T03:17"]
+    yield ["2026-11-23T03:17:00." + c]
+    yield ["2026-11-23T03:17:00" + c + "05"]
+    yield ["2026-11-23T03:17:00" + c + "+05:30"]
+    yield ["2026-11-23T03:17:00" + c]
+    yield ["2026-11-23T03:17:00.123456" + c + "x+05:30"]
+    yield ["2026-11-23T03:17:00+05:30:00.123456" + c + "x"]
+
 
 # ---------- items ----------
 
@@ -123,6 +137,7 @@ COVERED: dict[str, tuple[int, Callable[[str], Iterator[list[object]]]]] = {
     "title_starts_with": (5, _title_starts),
 
     # dates
+    "parse_iso": (8, _dates),
 
     # items
 }

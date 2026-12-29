@@ -36,6 +36,9 @@ import News.Hash.Sha1
 import News.Hash.Sha256
 
 -- dates
+import News.Dates.Calendar
+import News.Dates.Instant
+import News.Dates.Iso
 
 -- items
 import News.Items.Fields
