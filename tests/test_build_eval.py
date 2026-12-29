@@ -540,8 +540,6 @@ def test_a_fault_stops_the_driver_with_status_1_and_no_line(monkeypatch):
     assert err == "[eval] line 2: the call failed in a way no error kind names (KeyError); stopped\n"
 
 
-
-
 @pytest.mark.parametrize(("call", "answer"), [
     # A date whose offset leaves years 1 to 9999 in UTC reads as no date.
     ('{"fn": "parse_iso", "args": ["0001-01-01T00:00:00+01:00"]}', b'{"ok": null}'),
