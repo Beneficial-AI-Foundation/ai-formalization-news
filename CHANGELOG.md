@@ -16,6 +16,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - `news-lean eval` also answers `normalize_url`, `make_id` and `link_id` (issue #18), so the Lean backend gives every link and item the id the Python job gives it, bad links refused alike. The parts of Python's `urllib.parse` that later pieces need are there too ([#131]).
 - The README says how to find something to work on: the Lean backend (issue #18) is split into small tasks, many of them open to anyone ([#129]).
 - The Lean backend can make a reply's text safe to show in a warning or an error, as the Python job does: links, names and paths quoted, control characters escaped, long texts cut without splitting an escape, and user names and passwords taken out of addresses (issue #18). Nothing calls these functions yet ([#132]).
+- The Lean backend can compute SHA-256, as Python does: it will know the schema's exact version by it, and name the replies in a recording (issue #18). Neither of its hashes, SHA-1 and SHA-256, copies the whole text first. Nothing calls SHA-256 yet ([#130]).
 
 ### Changed
 
@@ -101,5 +102,6 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#50]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/50
 [#52]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/52
 [#129]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/129
+[#130]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/130
 [#131]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/131
 [#132]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/132
