@@ -217,7 +217,7 @@ Then, still from the top folder, with a Python 3.12 that has `requirements.txt` 
 
 ```
 (cd lean && lake build --wfail && lake test)           # library, news-lean and tests, warnings as errors; then the tests
-lean/scripts/scan.sh                                   # no sorry, admit, axiom or native_decide; no set_option
+lean/scripts/scan.sh                                   # no sorry, admit, axiom, native_decide, dbg_trace or panic; no set_option
 .venv/bin/python -m news.eval_inputs --seed 1 --size 100 --only "$(lean/scripts/parity.sh names)" > ../calls.jsonl
 lean/.lake/build/bin/news-lean eval < ../calls.jsonl > ../answers-lean.jsonl   # one answer per call, as news.eval
 PYTHON=python3.12 lean/scripts/parity.sh generated 1 1000        # compare with Python byte for byte
@@ -248,6 +248,7 @@ python3.12 lean/scripts/date_goldens.py --check        # parse_iso, iso, and add
 python lean/scripts/items_goldens.py --check           # items: read, written, sorted, compared, and grouped in entries
 
 # network
+python3.12 lean/scripts/net_goldens.py --check         # time limits, sign-ins, headers and time checks
 ```
 
 - `news-lean eval` reads the same lines as `python -m news.eval` and must write the same answers, byte for byte. A call of one of the driver's 20 functions that this build does not have yet stops it with status 1 and `not in this build` on standard error; it never answers `unknown_function` for one. Feed it calls of the functions it has (`--only`), as above.

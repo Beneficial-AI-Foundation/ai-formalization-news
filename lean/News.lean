@@ -46,3 +46,7 @@ import News.Items.Item
 import News.Items.Order
 
 -- network
+import News.Net.Secret
+import News.Net.Time
+import News.Net.Transport
+import News.Net.Real

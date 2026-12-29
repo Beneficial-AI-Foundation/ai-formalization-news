@@ -116,7 +116,7 @@ def test_lake_test_runs_every_test_module():
                for p in folder.rglob("*.lean")}
     main = modules.pop("Main")
     with_reports = {name for name, text in modules.items() if re.search(r"^def reports\b", text, re.M)}
-    assert set(modules) - with_reports == {"Util"}
+    assert set(modules) - with_reports == {"Util", "Fake"}
     assert sorted(re.findall(r"^  ([\w.]+)\.reports\b", main, re.M)) == sorted(with_reports)
 
 
@@ -297,7 +297,9 @@ def test_the_scan_refuses_each_banned_word(tmp_path):
     strict, free = _scan_tree(tmp_path)
     free.write_text("partial def g : Nat → Nat := g\n")
     assert _run(SCAN, tmp_path).returncode == 0  # `partial` outside the strict modules is allowed
-    for word in ("sorry", "sorryAx", "admit", "axiom", "native_decide", "ofReduceBool", "ofReduceNat"):
+    for word in ("sorry", "sorryAx", "admit", "axiom", "native_decide", "ofReduceBool", "ofReduceNat",
+                 "dbg_trace", "dbgTrace", "dbgTraceVal", "dbgTraceIfShared", "dbgStackTrace", "dbgStackTraceIf", "dbgSleep",
+                 "panic", "panic!", "panicCore", "panicWithPos", "panicWithPosWithDecl"):
         free.write_text(f"theorem t : True := by exact Lean.{word}\n")
         result = _run(SCAN, tmp_path)
         assert result.returncode == 1 and f"Free.lean:1:theorem t : True := by exact Lean.{word}" in result.stderr, word

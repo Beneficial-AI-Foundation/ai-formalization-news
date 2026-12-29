@@ -58,6 +58,7 @@ PYTHONS = {
     "items_goldens": "python",
 
     # network
+    "net_goldens": "python3.12",
 }
 SCRIPTS = pytest.mark.parametrize("name", list(PYTHONS))
 SMALL = {"A.txt": b"one\n", "B.txt": b"two\n"}
