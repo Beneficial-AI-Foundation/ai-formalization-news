@@ -3,6 +3,9 @@ The protocol through real pipes (D56, D59): the `news-lean` program, run as a cl
 
 Every read from the program has a deadline, after which the program is killed, so a missing flush
 fails these tests instead of hanging them.
+
+A fault needs a function the driver lacks, and `news-lean` will lack none one day. So the test program is
+a driver too (`news_test eval`), of `title_starts_with` alone.
 -/
 import News
 import NewsTest.Util
@@ -118,10 +121,18 @@ def oneAtATime (exe : System.FilePath) : IO Checks := do
     return c.check (rest.isEmpty && err.isEmpty && status == 0)
       s!"protocol: after the last answer, output {display rest}, error {err} and status {status}"
 
-def run (exe : System.FilePath) : IO Checks := do
+/-- `news_test eval`: the driver with one function, whatever the build has. -/
+def evalOne : IO UInt32 := do
+  News.Eval.run (← IO.getStdin) (← IO.getStdout) (← IO.getStderr)
+    #[{ name := "title_starts_with", adapter := titleStartsWithAdapter }]
+
+def run : IO Checks := do
+  let test ← IO.appPath
+  let some bin := test.parent | throw (IO.userError "no folder for the test program")
+  let exe := bin / "news-lean"
   let mut c ← oneAtATime exe
   let expect (name : String) (input : ByteArray) (status : UInt32) (out : String) (err : String → Bool := (·.isEmpty))
-      (args : Array String := #["eval"]) (c : Checks) : IO Checks := do
+      (args : Array String := #["eval"]) (exe : System.FilePath := exe) (c : Checks) : IO Checks := do
     match ← runOn exe input args with
     | none => return c.check false s!"protocol, {name}: no end within {deadlineMs} ms"
     | some r =>
@@ -154,19 +165,24 @@ def run (exe : System.FilePath) : IO Checks := do
     "y\", [\"x\"]]}\n".toUTF8.toList]
   c ← expect "a raw 0xFF, then U+FFFD, then an ordinary call" (ffLine ++ fffdLine ++ bytes [tsw, [10]]) 0
     (bad ++ ok ++ ok) (c := c)
-  -- A fault: no answer for its line, its number on standard error, status 1, nothing after it. It
-  -- needs a function of the 20 that this build lacks; once the build has them all, it is skipped.
-  match knownFunctions.find? (fun n => (find? registry n).isNone) with
-  | none => IO.println "protocol: every driver function is in this build, so the not-in-this-build fault is not tested"
-  | some absent =>
-    let fault := s!"\{\"fn\": \"{absent}\", \"args\": [\"https://example.org\"]}".toUTF8.toList
-    c ← expect "a fault" (bytes [tsw, [10], fault, [10], tsw, [10]]) 1 ok
-      (fun e => (e.splitOn "line 2").length > 1 && (e.splitOn "not in this build").length > 1) (c := c)
-    c ← expect "a fault on the first line" (bytes [fault, [10], tsw, [10]]) 1 "" (!·.isEmpty) (c := c)
+  -- A fault: no answer for its line, its number on standard error, status 1, nothing after it.
+  let says (words : List String) (e : String) : Bool := words.all fun w => (e.splitOn w).length > 1
+  let fault := "{\"fn\": \"make_id\", \"args\": [\"https://example.org\"]}".toUTF8.toList
+  c ← expect "a fault" (bytes [tsw, [10], fault, [10], tsw, [10]]) 1 ok (says ["line 2", "not in this build"])
+    (exe := test) (c := c)
+  c ← expect "a fault on the first line" (bytes [fault, [10], tsw, [10]]) 1 "" (says ["line 1", "not in this build"])
+    (exe := test) (c := c)
+  -- `news-lean` itself, stopped by an input it cannot read, a folder: the same end.
+  c ← expect "an input that cannot be read" ByteArray.empty 1 "" (says ["line 1", "reading the input failed"])
+    #["-c", "exec \"$0\" eval < /", exe.toString] "sh" (c := c)
   -- Anything but `eval` alone is refused.
   c ← expect "no command" ByteArray.empty 2 "" (!·.isEmpty) #[] (c := c)
   c ← expect "an argument after eval" ByteArray.empty 2 "" (!·.isEmpty) #["eval", "x"] (c := c)
   c ← expect "another command" ByteArray.empty 2 "" (!·.isEmpty) #["build"] (c := c)
   return c
+
+def reports : Reports := [
+  do return ("protocol through pipes", ← run),
+]
 
 end NewsTest.Protocol

@@ -286,4 +286,8 @@ def tests (root : FilePath) : IO Checks := do
     c := c.check (firstDifference a.toUTF8 b.toUTF8 == want) s!"firstDifference {a} {b}"
   return c
 
+def reports (root : FilePath) : Reports := [
+  do return ("round trip of data files", ← tests root),
+]
+
 end NewsTest.RoundTrip

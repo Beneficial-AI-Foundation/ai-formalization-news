@@ -1,11 +1,20 @@
 # The driver's functions this build of news-lean answers (docs/LEAN_BACKEND.md, "The single-function
 # driver"; D59). One a line: the name, then `skip=REASON` for each skip the harness may make on its
 # lines, which the registry in News/Eval/Registry.lean must implement (`lake test` checks the two
-# agree). CI passes the names to `python -m news.eval_inputs --only`.
+# agree). CI passes the names to `python -m news.eval_inputs --only`. A new name goes at the end of its
+# topic's block (D66).
+
+# links
 normalize_url
 make_id
 link_id
+
+# text
 normalize_title
 title_key
 truncate
 title_starts_with
+
+# dates
+
+# items

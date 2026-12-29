@@ -83,11 +83,6 @@ def _declared() -> list[str]:
     return _names_in((LEAN / "eval-functions.txt").read_text(encoding="utf-8"))
 
 
-def _not_in_the_build() -> str | None:
-    """The first of the driver's functions that this build of news-lean lacks, or None once it has all."""
-    return next((name for name in driver.ADAPTERS if name not in _declared()), None)
-
-
 @pytest.mark.skipif(BASH is None, reason="needs bash")
 def test_the_three_readers_of_eval_functions_agree(tmp_path):
     sample = tmp_path / "functions.txt"
@@ -108,19 +103,21 @@ def test_the_lean_build_names_driver_functions():
     assert re.findall(r'"([a-z_]+)"', block) == list(driver.ADAPTERS)
     declared = _declared()
     assert declared and len(set(declared)) == len(declared) and set(declared) <= set(driver.ADAPTERS)
+    # The comparison knows what a result of each looks like: it lets calls of any other function pass.
+    kinds = _check_module()
+    assert sorted([*kinds.OK_ONLY, *kinds.LINKS]) == sorted(declared)
 
 
-def _goldens_module():
-    spec = importlib.util.spec_from_file_location("lean_goldens", LEAN / "scripts" / "goldens.py")
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
-
-
-def test_the_lean_goldens_are_what_python_writes(capsys):
-    """The writer's lines, which decimals are finite as doubles, and the driver's answers to lines
-    of raw bytes, as `lean/scripts/goldens.py` makes them from Python now."""
-    assert _goldens_module().main(["--check"]) == 0, capsys.readouterr().err
+def test_lake_test_runs_every_test_module():
+    """A module's checks run only if `NewsTest/Main.lean` joins its `reports`: one that is left out would
+    build and pass unseen (D66). A module with no checks of its own is named here."""
+    folder = LEAN / "NewsTest"
+    modules = {".".join(p.relative_to(folder).with_suffix("").parts): p.read_text(encoding="utf-8")
+               for p in folder.rglob("*.lean")}
+    main = modules.pop("Main")
+    with_reports = {name for name, text in modules.items() if re.search(r"^def reports\b", text, re.M)}
+    assert set(modules) - with_reports == {"Util"}
+    assert sorted(re.findall(r"^  ([\w.]+)\.reports\b", main, re.M)) == sorted(with_reports)
 
 
 def test_the_driver_lines_golden_covers_each_kind_and_raw_bytes():
@@ -135,9 +132,24 @@ def test_the_driver_lines_golden_covers_each_kind_and_raw_bytes():
 
 # ---------- the sweep ----------
 
-# The functions the weekly sweep calls and the number of contexts it puts each code point in, by hand.
-SWEPT = {"normalize_url": 5, "make_id": 2, "link_id": 1, "normalize_title": 2, "title_key": 3, "truncate": 3,
-         "title_starts_with": 5}
+# The functions the weekly sweep calls and the number of contexts it puts each code point in, by hand. A
+# new function goes at the end of its topic's block (D66), as in the list of answers further down.
+SWEPT = {
+    # links
+    "normalize_url": 5,
+    "make_id": 2,
+    "link_id": 1,
+
+    # text
+    "normalize_title": 2,
+    "title_key": 3,
+    "truncate": 3,
+    "title_starts_with": 5,
+
+    # dates
+
+    # items
+}
 
 
 def _sweep_module():
@@ -238,8 +250,10 @@ def _scan_text() -> str:
 
 def strict_modules(text: str | None = None) -> list[str]:
     """The modules scan.sh holds to total definitions. `_scan_tree` writes files at these paths, so
-    each word of the array must be the path of a Lean module under lean/, and nothing else."""
-    words = re.search(r"^STRICT=\(\n(.*?)^\)$", text or _scan_text(), re.M | re.S).group(1).split()
+    each word of the array must be the path of a Lean module under lean/, and nothing else. A line whose
+    first character after spaces is `#`, such as a topic's name, is a comment, as it is to bash."""
+    block = re.search(r"^STRICT=\(\n(.*?)^\)$", text or _scan_text(), re.M | re.S).group(1)
+    words = [word for line in block.split("\n") if not line.lstrip(" ").startswith("#") for word in line.split()]
     other = [w for w in words if not re.fullmatch(r"lean(/[A-Za-z][A-Za-z0-9_]*)+\.lean", w)]
     assert not other, f"STRICT in scan.sh holds more than module paths under lean/: {other}"
     return words
@@ -267,8 +281,8 @@ SCAN = [BASH or "bash", "lean/scripts/scan.sh"]
 
 @pytest.mark.parametrize("entry", ["{}/outside/Absolute.lean", "lean/../../outside/Up.lean", "lean/News/Free.lean  # why"])
 def test_the_scan_tree_is_built_from_module_paths_alone(tmp_path, entry):
-    """A STRICT entry that is absolute, climbs with `..` or has a comment stops the test that would
-    write files at those paths before it writes any."""
+    """A STRICT entry that is absolute, climbs with `..` or has a comment on its line stops the test that
+    would write files at those paths before it writes any."""
     (tmp_path / "outside").mkdir()
     (tmp_path / "tree").mkdir()
     text = _scan_text().replace("STRICT=(\n", f"STRICT=(\n  {entry.format(tmp_path)}\n")
@@ -446,13 +460,21 @@ def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys)
                   "--private"]) == 1
     assert "call 2 of title_starts_with was not answered true or false" in capsys.readouterr().err
     # Each other function by the kind of its own results.
-    for name, good, bad in [("normalize_title", '{"ok": ""}', '{"ok": null}'), ("truncate", '{"ok": "x"}', '{"ok": true}'),
-                            ("title_key", '{"ok": null}', '{"ok": "0123"}'),
-                            ("title_key", '{"ok": "0123456789abcdef"}', '{"error": "bad_arguments"}')]:
+    for name, good, bad in [
+            # text
+            ("normalize_title", '{"ok": ""}', '{"ok": null}'),
+            ("title_key", '{"ok": null}', '{"ok": "0123"}'),
+            ("title_key", '{"ok": "0123456789abcdef"}', '{"error": "bad_arguments"}'),
+            ("truncate", '{"ok": "x"}', '{"ok": true}'),
+
+            # dates
+
+            # items
+    ]:
         probe = _lines(tmp_path / "probe", json.dumps({"fn": name, "args": ["x"]}))
         assert check(["probes", probe, _lines(tmp_path / "good", good)]) == 0, name
         assert check(["probes", probe, _lines(tmp_path / "bad", bad)]) == 1, name
-        assert f"call 1 of {name} was not answered with a" in capsys.readouterr().err
+        assert f"call 1 of {name} was not answered {_check_module().OK_ONLY[name][0]}" in capsys.readouterr().err
 
 
 def test_the_comparison_takes_a_refused_link_but_not_too_many(tmp_path, capsys):
@@ -536,9 +558,19 @@ def _maker(body: str) -> str:
 
 
 def _parity(tmp_path: Path, *args: str, lean: str, python: str = sys.executable,
-            summary: str = "") -> subprocess.CompletedProcess:
-    return _run([BASH, "lean/scripts/parity.sh", *args], ROOT, PYTHON=python, NEWS_LEAN=lean,
+            summary: str = "", root: Path = ROOT) -> subprocess.CompletedProcess:
+    return _run([BASH, "lean/scripts/parity.sh", *args], root, PYTHON=python, NEWS_LEAN=lean,
                 TMPDIR=str(tmp_path), GITHUB_STEP_SUMMARY=summary)
+
+
+def _build_of(tmp_path: Path, *names: str) -> Path:
+    """A top folder like the repository's, of a build with these functions, whatever the real one has."""
+    root = tmp_path / "build"
+    (root / "lean").mkdir(parents=True)
+    (root / "lean" / "eval-functions.txt").write_text("".join(f"{name}\n" for name in names))
+    (root / "lean" / "scripts").symlink_to(LEAN / "scripts")
+    (root / "news").symlink_to(ROOT / "news")
+    return root
 
 
 def _work_folders(tmp_path: Path) -> list[str]:
@@ -583,15 +615,19 @@ def test_the_comparison_refuses_calls_that_reach_no_function(tmp_path, calls, re
 @pytest.mark.skipif(BASH is None or not PY312, reason="needs bash and Python 3.12, as parity.sh does")
 def test_the_comparison_takes_only_functions_of_the_build(tmp_path):
     lean = _fake(tmp_path, "news-lean", 'exec "$PYTHON" -m news.eval')
-    absent = _not_in_the_build()
-    for names in ("nope", *([absent, f"title_starts_with,{absent}"] if absent else [])):
-        result = _parity(tmp_path, "generated", "3", "4", names, lean=lean)
+    root = _build_of(tmp_path, "title_starts_with")
+    for names in ("nope", "make_id", "title_starts_with,make_id"):
+        result = _parity(tmp_path, "generated", "3", "4", names, lean=lean, root=root)
         assert result.returncode == 1 and "is not a function of this build" in result.stderr, names
-    result = _parity(tmp_path, "generated", "3", "0", lean=lean)
+    for names in ([], ["title_starts_with"]):
+        result = _parity(tmp_path, "generated", "3", "4", *names, lean=lean, root=root)
+        assert result.returncode == 0 and "4 calls (title_starts_with 4)" in result.stdout, result.stderr
+    result = _parity(tmp_path, "generated", "3", "0", lean=lean, root=root)
     assert result.returncode == 1 and "SIZE must be" in result.stderr
+    # An empty archive has no title to call this function on (those on documents are called on it even so).
     empty = tmp_path / "empty"
     (empty / "archive").mkdir(parents=True)
-    result = _parity(tmp_path, "stored", str(empty), lean=lean)
+    result = _parity(tmp_path, "stored", str(empty), lean=lean, root=root)
     assert result.returncode == 1 and "fewer than 1" in result.stderr, result.stderr
 
 
@@ -724,6 +760,19 @@ def test_the_lean_workflows_keep_to_read_only_access(name, triggers):
     install = [s for s in steps if "install-elan" in s.get("run", "")]
     assert [s["run"] for s in install] == ["lean/scripts/install-elan.sh"]
     assert "curl" not in text and "elan-init" not in text and "upload-artifact" not in text
+
+
+def test_the_python_tests_run_with_read_only_access():
+    """test.yml runs a pull request's code too, a fork's included: no more than read access to the
+    contents, and checkouts that keep no credentials."""
+    doc, text = _workflow("test.yml")
+    assert doc[True] == {"pull_request": {}, "push": {"branches": ["main"]}, "workflow_dispatch": {}}
+    assert doc["permissions"] == {"contents": "read"} and "permissions" not in _keys(doc["jobs"], set())
+    assert "secrets" not in text and "github.token" not in text and "GITHUB_TOKEN" not in text
+    assert "env" not in _keys(doc, set())
+    steps = [s for job in doc["jobs"].values() for s in job["steps"]]
+    checkouts = [s for s in steps if s.get("uses", "").lower().startswith("actions/checkout@")]
+    assert checkouts and all(s["with"]["persist-credentials"] is False for s in checkouts)
 
 
 def test_the_lean_workflow_builds_tests_scans_and_compares():

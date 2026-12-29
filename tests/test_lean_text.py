@@ -34,11 +34,44 @@ def _script(name: str):
 
 # ---------- the scripts that write files ----------
 
-# Each with the Python its messages name: the files of goldens.py, quoting_goldens.py and sha256_goldens.py are the same on any.
-PYTHONS = {"gen_tables": "python3.12", "goldens": "python", "text_goldens": "python3.12",
-           "link_goldens": "python3.12", "quoting_goldens": "python", "sha256_goldens": "python"}
+# Each with the Python its messages name: python3.12 where that version alone may write its files, python
+# where they are the same on any. A new script goes at the end of its topic's block (D66).
+PYTHONS = {
+    # json
+    "goldens": "python",
+
+    # links
+    "link_goldens": "python3.12",
+
+    # text
+    "gen_tables": "python3.12",
+    "text_goldens": "python3.12",
+    "quoting_goldens": "python",
+
+    # hash
+    "sha256_goldens": "python",
+
+    # dates
+
+    # items
+
+    # network
+}
 SCRIPTS = pytest.mark.parametrize("name", list(PYTHONS))
 SMALL = {"A.txt": b"one\n", "B.txt": b"two\n"}
+
+
+def test_every_script_is_in_the_list():
+    """One left out would miss the tests below, unseen. The two that write no such files are named here."""
+    assert {p.stem for p in (LEAN / "scripts").glob("*.py")} == {*PYTHONS, "generated_files", "parity_check"}
+
+
+@SCRIPTS
+def test_the_files_are_what_python_writes(name, capsys):
+    """The files in the repository, as the script makes them from Python now."""
+    if PYTHONS[name] == "python3.12" and not PY312:
+        pytest.skip("the files are Python 3.12's")
+    assert _script(name).main(["--check"]) == 0, capsys.readouterr().err
 
 
 def _with_small_files(name: str, out: Path, monkeypatch):
@@ -63,7 +96,7 @@ def test_the_scripts_refuse_other_arguments(name, capsys):
     assert f"usage: {PYTHONS[name]} lean/scripts/{name}.py [--check]\n" == capsys.readouterr().err
 
 
-@pytest.mark.parametrize("name", ["gen_tables", "text_goldens", "link_goldens"])
+@pytest.mark.parametrize("name", [name for name, python in PYTHONS.items() if python == "python3.12"])
 def test_the_scripts_on_unicode_refuse_another_python(name, monkeypatch, capsys):
     module = _script(name)
     monkeypatch.setattr(module.sys, "version_info", (3, 11, 0))
@@ -211,11 +244,6 @@ def test_the_modules_are_strict():
 
 
 # ---------- the goldens ----------
-
-@needs_312
-def test_the_goldens_are_what_python_writes(capsys):
-    assert _script("text_goldens").main(["--check"]) == 0, capsys.readouterr().err
-
 
 def test_the_text_golden_does_not_depend_on_the_python():
     assert (FIXTURES / "lean" / "text.txt").read_bytes() == _script("text_goldens").content("text.txt")

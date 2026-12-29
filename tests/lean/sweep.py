@@ -11,21 +11,8 @@ driver's is refused, and so is a function with no contexts here, since the compa
 without it, unless LEFT_OUT gives the reason; such a function is named on standard error. `--count`
 writes only how many calls it would write for each function, as `NAME=N,...`.
 
-Covered:
-- `title_starts_with`: the character after a word, as a `#` digit, as a phrase of its own, and
-  against its own lower and upper case, which must not fold outside ASCII (`ı` and `ſ` upper-case to
-  `I` and `S`, the Kelvin sign lower-cases to `k`);
-- `normalize_title`: inside a word, and at both ends;
-- `title_key`: in a long title, whose key takes what the character leaves; as the 16th character; and
-  where it decides whether the title has 2 words or 3;
-- `truncate`: at both ends, to be stripped or not; as the space to cut at (only U+0020 is); and as the
-  last character before the cut;
-- `normalize_url`: in the host, where it is lower-cased or refused; at the path's end, with a query after
-  it, so that it is not stripped from the link's end; in a query's key; as the last digit of a paper
-  whose link is not in its last form yet; and at the link's start, before a C0 control that only
-  `urlsplit` drops;
-- `make_id`: as that digit, and as a Zulip message's, before a last one; `link_id`: in the host. Both
-  begin with `normalize_url`, so these are the contexts where they do something more.
+The code has a section for each topic, and COVERED a block for each: a new function's go at the end of
+its topic's (D66). What a function's contexts are for is said where they are made.
 """
 
 from __future__ import annotations
@@ -49,7 +36,12 @@ def code_points() -> Iterator[str]:
             yield chr(n)
 
 
+# ---------- text ----------
+
 def _title_starts(c: str) -> Iterator[list[object]]:
+    """`title_starts_with`: the character after a word, as a `#` digit, as a phrase of its own, and
+    against its own lower and upper case, which must not fold outside ASCII (`ı` and `ſ` upper-case to
+    `I` and `S`, the Kelvin sign lower-cases to `k`)."""
     yield ["Bump" + c, ["Bump"]]
     yield ["v" + c, ["v#"]]
     yield [c + "x", [c]]
@@ -58,23 +50,34 @@ def _title_starts(c: str) -> Iterator[list[object]]:
 
 
 def _titles(c: str) -> Iterator[list[object]]:
+    """`normalize_title`: inside a word, and at both ends."""
     yield ["A" + c + "9"]
     yield [c + " x " + c]
 
 
 def _title_keys(c: str) -> Iterator[list[object]]:
+    """`title_key`: in a long title, whose key takes what the character leaves; as the 16th character; and
+    where it decides whether the title has 2 words or 3."""
     yield ["A formal proof of " + c + "s lemma"]
     yield ["abc def ghijklm" + c]
     yield ["abcdefgh" + c + "ijklmnop qrst"]
 
 
 def _truncations(c: str) -> Iterator[list[object]]:
+    """`truncate`: at both ends, to be stripped or not; as the space to cut at (only U+0020 is); and as the
+    last character before the cut."""
     yield [c + "ab" + c, 9]
     yield ["abcdefg" + c + "h ijkl", 10]
     yield ["abcdefgh" + c + "ijkl", 10]
 
 
+# ---------- links ----------
+
 def _links(c: str) -> Iterator[list[object]]:
+    """`normalize_url`: in the host, where it is lower-cased or refused; at the path's end, with a query
+    after it, so that it is not stripped from the link's end; in a query's key; as the last digit of a
+    paper whose link is not in its last form yet; and at the link's start, before a C0 control that only
+    `urlsplit` drops."""
     yield ["https://a" + c + "\u03a3/x"]
     yield ["https://a.org/b" + c + "?x=1"]
     yield ["https://a.org/?" + c + "=1"]
@@ -87,26 +90,53 @@ def _paper(c: str) -> list[object]:
 
 
 def _ids(c: str) -> Iterator[list[object]]:
+    """`make_id`: as a paper's last digit too, and as a Zulip message's, before a last one. It begins with
+    `normalize_url`, as `link_id` does, so these are the contexts where the two do something more."""
     yield _paper(c)
     yield ["https://a.zulipchat.com/#narrow/x/near/" + c + "5"]
 
 
 def _link_ids(c: str) -> Iterator[list[object]]:
+    """`link_id`: in the host."""
     yield ["https://a" + c + "b/x"]
 
 
+# ---------- dates ----------
+
+
+# ---------- items ----------
+
+
+# ---------- what is covered ----------
+
+# How many contexts each function has, and what makes them.
 COVERED: dict[str, tuple[int, Callable[[str], Iterator[list[object]]]]] = {
+    # links
     "normalize_url": (5, _links),
     "make_id": (2, _ids),
     "link_id": (1, _link_ids),
+
+    # text
     "normalize_title": (2, _titles),
     "title_key": (3, _title_keys),
     "truncate": (3, _truncations),
     "title_starts_with": (5, _title_starts),
+
+    # dates
+
+    # items
 }
 
-# The functions of the build with no contexts here, each with its reason. Empty.
-LEFT_OUT: dict[str, str] = {}
+# The functions of the build with no contexts here, each with its reason. None yet.
+LEFT_OUT: dict[str, str] = {
+    # links
+
+    # text
+
+    # dates
+
+    # items
+}
 
 
 def main(argv: list[str] | None = None) -> int:

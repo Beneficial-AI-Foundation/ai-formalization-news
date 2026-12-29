@@ -23,10 +23,6 @@ GOLDENS = _script("quoting_goldens")
 ROWS = [line.split("\t") for line in (FIXTURES / "lean" / "quoting.txt").read_text(encoding="ascii").splitlines()]
 
 
-def test_the_golden_is_what_python_writes(capsys):
-    assert GOLDENS.main(["--check"]) == 0, capsys.readouterr().err
-
-
 @pytest.mark.parametrize("limit", [0, 640, 4301])
 def test_the_script_needs_pythons_own_limit_on_digits(limit, tmp_path, monkeypatch, capsys):
     """Under another one it would write other answers, or stop halfway."""

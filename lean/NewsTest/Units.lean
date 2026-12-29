@@ -82,10 +82,15 @@ def rankFinite (golden : ByteArray) : Checks := Id.run do
 /-- The driver on lines of raw bytes against Python's answers: a `bad_line` or `unknown_function`
 answer, and any answer to a function this build has, must be the same line; a function of the 20
 this build lacks must be a fault, decided after every rule of `bad_line` and before any number
-becomes a value (S7). -/
+becomes a value (S7). The last check gives every line to a driver that lacks all 20, so the fault is
+tested whatever the build has. -/
 def driverLines (golden : ByteArray) : Checks := Id.run do
   let mut c : Checks := {}
-  let mut faults := 0
+  let isFault : Outcome → Bool
+    | .fault m => (m.splitOn "is not in this build").length > 1
+    | .answer _ => false
+  let mut faults := 0  -- of the driver that lacks all 20
+  let mut wrong : Array String := #[]
   let rows := (splitLines golden).map fields
   c := c.check (rows.size ≥ 200) s!"driver-lines.txt has {rows.size} lines"
   for h : n in [0:rows.size] do
@@ -102,14 +107,15 @@ def driverLines (golden : ByteArray) : Checks := Id.run do
         c := c.check (got == .answer expected)
           s!"driver-lines.txt line {n + 1} ({display bytes}): Lean {repr got}, Python {expected}"
       else
-        faults := faults + 1
-        let isFault := match got with
-          | .fault m => (m.splitOn "is not in this build").length > 1
-          | .answer _ => false
-        c := c.check isFault
+        c := c.check (isFault got)
           s!"driver-lines.txt line {n + 1} ({display bytes}): Lean {repr got}, expected the not-in-this-build fault"
+      let bare := answerWith #[] bytes
+      if isFault bare then faults := faults + 1
+      unless if python then bare == .answer expected else isFault bare do
+        wrong := wrong.push s!"line {n + 1} ({display bytes}): {repr bare}"
     | _, _ => c := c.check false s!"driver-lines.txt line {n + 1}: not hex and an answer"
-  c := c.check (faults > 0) "driver-lines.txt: no line reached the not-in-this-build fault"
+  c := c.check (faults > 0 && wrong.isEmpty)
+    s!"driver-lines.txt, a driver that lacks all 20: {faults} faults, {wrong.size} wrong lines, first {(wrong[0]?).getD "none"}"
   return c
 
 def rawOf (s : String) : Except ReadError Raw := read s.toUTF8 maxDepth
@@ -243,5 +249,15 @@ def titleStarts : Checks := Id.run do
       ("a#", #["a"], true), ("0#", #["#"], true)] do
     c := c.check (News.Text.titleStartsWith text phrases == want) s!"titleStartsWith {text} {phrases}"
   return c
+
+def reports (root : System.FilePath) : Reports := [
+  do return ("line writer (golden from Python)", writer (← readGolden root "line-writer.txt")),
+  do return ("finite as a double (golden from Python)", rankFinite (← readGolden root "rank-finite.txt")),
+  do return ("driver lines of raw bytes (golden from Python)", driverLines (← readGolden root "driver-lines.txt")),
+  do return ("reader and policies", reader),
+  do return ("large numbers", largeNumbers ()),
+  do return ("failing streams", ← failingStreams),
+  do return ("title starts", titleStarts),
+]
 
 end NewsTest.Units
