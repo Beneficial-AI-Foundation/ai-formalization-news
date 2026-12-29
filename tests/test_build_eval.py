@@ -540,21 +540,27 @@ def test_a_fault_stops_the_driver_with_status_1_and_no_line(monkeypatch):
     assert err == "[eval] line 2: the call failed in a way no error kind names (KeyError); stopped\n"
 
 
-@pytest.mark.parametrize("call", [
-    '{"fn": "parse_iso", "args": ["0001-01-01T00:00:00+01:00"]}',
-    '{"fn": "strip_html", "args": ["&#' + "1" * 4301 + ';"]}',
-    '{"fn": "clean_line", "args": ["&#' + "0" * 5000 + '65;"]}',
+
+
+@pytest.mark.parametrize(("call", "answer"), [
+    # A date whose offset leaves years 1 to 9999 in UTC reads as no date.
+    ('{"fn": "parse_iso", "args": ["0001-01-01T00:00:00+01:00"]}', b'{"ok": null}'),
+    ('{"fn": "parse_iso", "args": ["9999-12-31T23:59:59-01:00"]}', b'{"ok": null}'),
+    # A decimal reference past the last character gives U+FFFD, however many digits.
+    ('{"fn": "strip_html", "args": ["&#' + "1" * 4301 + ';}"]}', b'{"ok": "\ufffd"}'),
+    # Leading zeros do not count, however many there are.
+    ('{"fn": "clean_line", "args": ["&#' + "0" * 5000 + '65;"]}', b'{"ok": "A"}'),
 ])
-def test_a_call_outside_its_domain_is_refused_and_the_next_answered(call):
+def test_a_formerly_refused_call_is_answered_and_the_next_too(call, answer):
     status, out, err = _drive(call.encode("ascii") + b'\n{"fn": "clean_line", "args": ["next"]}\n')
     assert (status, err) == (0, "")
-    assert out == b'{"error": "bad_arguments"}\n{"ok": "next"}\n'
+    assert out == answer + b'\n{"ok": "next"}\n'
 
 
 @pytest.mark.skipif(not hasattr(sys, "set_int_max_str_digits"), reason="a Python with no limit on converting digits")
 @pytest.mark.parametrize("setting", [640, 0])
 def test_the_html_reference_rule_does_not_depend_on_the_interpreter(setting):
-    """4,301 digits are refused and 1,000 read, whatever the interpreter's own limit (0: none)."""
+    """4,301 and 1,000 digits are both read, whatever the interpreter's own limit (0: none)."""
     before = sys.get_int_max_str_digits()
     sys.set_int_max_str_digits(setting)
     try:
@@ -564,7 +570,7 @@ def test_the_html_reference_rule_does_not_depend_on_the_interpreter(setting):
     finally:
         sys.set_int_max_str_digits(before)
     assert (status, err) == (0, "")
-    assert out == b'{"error": "bad_arguments"}\n{"ok": "A"}\n' * 2
+    assert out == b'{"ok": "A"}\n' * 4
 
 
 def test_a_failure_on_plain_text_stays_a_fault(monkeypatch):

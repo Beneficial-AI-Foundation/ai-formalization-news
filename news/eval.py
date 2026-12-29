@@ -277,41 +277,14 @@ def _title_key(args: list[Any]) -> Any:
     return dedup.title_key(_text(title))
 
 
-REFERENCE_DIGITS = 4300  # CPython's default limit on converting digits to a number
-_LONG_REFERENCE = re.compile("&#[0-9]{%d}" % (REFERENCE_DIGITS + 1))
-# The steps strip_html takes before html.unescape, as news/util.py has them.
-_BREAKS = re.compile(r"(?i)<br\s*/?>|</p>|</li>|</div>")
-
-
-def _unescaped(fn: Callable[[str | None], str], text: str | None, tags: bool) -> str:
-    """`fn` (strip_html, with `tags`, or clean_line) on `text`, or Refusal(bad_arguments) when the
-    text `html.unescape` gets (for strip_html, once its tags are taken out) holds `&#` and more than
-    4,300 decimal digits, which CPython's default limit refuses to convert (a follow-up in D56).
-    Decided by that rule on the text, before the call; the call then runs with no limit on
-    converting digits, so the answer does not depend on the interpreter's own setting."""
-    if text is not None:
-        unescaped = util._TAG_RE.sub("", _BREAKS.sub(" ", text)) if tags else text
-        if _LONG_REFERENCE.search(unescaped):
-            raise Refusal(BAD_ARGUMENTS)
-    get_limit = getattr(sys, "get_int_max_str_digits", None)
-    if get_limit is None:  # a Python with no such limit
-        return fn(text)
-    limit = get_limit()
-    sys.set_int_max_str_digits(0)
-    try:
-        return fn(text)
-    finally:
-        sys.set_int_max_str_digits(limit)
-
-
 def _strip_html(args: list[Any]) -> Any:
     (text,) = _args(args, 1)
-    return _unescaped(util.strip_html, _text_or_null(text), True)
+    return util.strip_html(_text_or_null(text))
 
 
 def _clean_line(args: list[Any]) -> Any:
     (text,) = _args(args, 1)
-    return _unescaped(util.clean_line, _text_or_null(text), False)
+    return util.clean_line(_text_or_null(text))
 
 
 def _truncate(args: list[Any]) -> Any:
@@ -330,13 +303,8 @@ def _title_starts_with(args: list[Any]) -> Any:
 
 
 def _parse_iso(args: list[Any]) -> Any:
-    """Refusal(bad_arguments) for a date `fromisoformat` reads whose offset takes it outside years
-    1 to 9999 in UTC, where `parse_iso` raises OverflowError (a follow-up in D56)."""
     (text,) = _args(args, 1)
-    try:
-        return _instant(util.parse_iso(_text_or_null(text)))
-    except OverflowError:
-        raise Refusal(BAD_ARGUMENTS) from None
+    return _instant(util.parse_iso(_text_or_null(text)))
 
 
 def _sort_newest_first(args: list[Any]) -> Any:
