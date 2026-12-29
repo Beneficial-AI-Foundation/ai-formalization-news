@@ -29,6 +29,7 @@ import NewsTest.Sha256
 -- items
 
 -- network
+import NewsTest.Net
 
 open NewsTest News.Eval
 
@@ -68,6 +69,7 @@ def reports (root : System.FilePath) : Reports := List.flatten [
   -- items
 
   -- network
+  Net.reports root,
 ]
 
 def report (name : String) (c : Checks) : IO Bool := do

@@ -39,3 +39,7 @@ import News.Hash.Sha256
 -- items
 
 -- network
+import News.Net.Secret
+import News.Net.Time
+import News.Net.Transport
+import News.Net.Real

@@ -7,6 +7,9 @@
 # It fails (exit 1, each finding on standard error) on:
 # - `sorry`, `sorryAx`, `admit`, `axiom`, `native_decide`, `ofReduceBool` or `ofReduceNat` anywhere
 #   in a file, comments included;
+# - `dbg_trace`, `dbgTrace` and its like, and `panic` and its own, in the same way: they write a text to the
+#   log, or wait, in code that is a plain function and can do neither (D69). (`unreachable!`, `get!` and
+#   `a[i]!` pass: what they write holds no value of the program.)
 # - each `set_option` on a line, except an option ALLOWED_OPTIONS lists for that file (each entry
 #   needs its reason in the pull request that adds it);
 # - in the modules the proofs of #22 will be about (STRICT; Jin's ruling Q4-A of 21 Dec 2026),
@@ -70,9 +73,15 @@ STRICT=(
   # items
 
   # network
+  lean/News/Net/Secret.lean
+  lean/News/Net/Time.lean
+  lean/News/Net/Transport.lean
+  lean/News/Net/Real.lean
 )
 
 BANNED='sorry|sorryAx|admit|axiom|native_decide|ofReduceBool|ofReduceNat'
+BANNED+='|dbg_trace|dbgTrace|dbgTraceVal|dbgTraceIfShared|dbgStackTrace|dbgStackTraceIf|dbgSleep'
+BANNED+='|panic|panicCore|panicWithPos|panicWithPosWithDecl'
 PARTIAL='partial|unsafe|implemented_by|extern|opaque'
 # With its own edges for a word, where the others use grep -w.
 LOOP='(^|[^[:alnum:]_.])while[[:space:]].*[[:space:]]do([[:space:]]|$)'
