@@ -223,10 +223,11 @@ lean/.lake/build/bin/news-lean eval < ../calls.jsonl > ../answers-lean.jsonl   #
 PYTHON=python3.12 lean/scripts/parity.sh generated 1 1000        # compare with Python byte for byte
 PYTHON=python3.12 lean/scripts/parity.sh stored ../news-data-copy   # the same on the calls on every stored item
 python3.12 lean/scripts/gen_tables.py --check          # the Unicode tables are what Python gives (without --check, write them)
-python3.12 lean/scripts/text_goldens.py --check        # so are the tests' goldens on Unicode, SHA-1 and titles (goldens.py writes the others)
+python3.12 lean/scripts/text_goldens.py --check        # so are the tests' goldens on Unicode, SHA-1 and titles
 python3.12 lean/scripts/link_goldens.py --check        # and the golden on links and ids
 python lean/scripts/quoting_goldens.py --check         # and the one on quoting
 python lean/scripts/sha256_goldens.py --check          # and the one on SHA-256
+python lean/scripts/goldens.py --check                 # and those on the driver's lines, JSON and floats
 ```
 
 - `news-lean eval` reads the same lines as `python -m news.eval` and must write the same answers, byte for byte. A call of one of the driver's 20 functions that this build does not have yet stops it with status 1 and `not in this build` on standard error; it never answers `unknown_function` for one. Feed it calls of the functions it has (`--only`), as above.
