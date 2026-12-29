@@ -100,6 +100,9 @@ def failure_kind(error: BaseException) -> str:
         # for a read that timed out while `requests` read a redirect's body (ReadTimeoutError).
         reason = error.args[0] if error.args else None
         reason = getattr(reason, "reason", reason)
+        # A refused connection or an unknown host: in urllib3 2 a TimeoutError too, so asked first.
+        if isinstance(reason, urllib3.exceptions.NewConnectionError):
+            return "connect"
         if isinstance(reason, urllib3.exceptions.TimeoutError):
             return "timeout"
         return "broken" if isinstance(reason, urllib3.exceptions.ProtocolError) else "connect"
