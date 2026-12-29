@@ -12,6 +12,7 @@ import NewsTest.Protocol
 import NewsTest.Text
 import NewsTest.Links
 import NewsTest.Quoting
+import NewsTest.Sha256
 
 open NewsTest News.Eval
 
@@ -59,6 +60,9 @@ def main (args : List String) : IO UInt32 := do
   ok := (← report "lines and words no golden may have" Text.goldenTests) && ok
   ok := (← report "packed tables" Text.decoding) && ok
   ok := (← report "SHA-1 examples" Text.sha1Examples) && ok
+  ok := (← report "SHA-256 (golden from Python)" (Sha256.lengths (← fixture "tests/fixtures/lean/sha256.txt"))) && ok
+  ok := (← report "SHA-256 examples" Sha256.examples) && ok
+  ok := (← report "padding of long messages" Sha256.paddings) && ok
   ok := (← report "texts of a million characters" Text.longTexts) && ok
   ok := (← report "links and ids (golden from Python)" (Links.golden (← fixture "tests/fixtures/lean/links.txt"))) && ok
   ok := (← report "rows no golden of links may have, and faults" Links.rules) && ok

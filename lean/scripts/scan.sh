@@ -33,7 +33,9 @@ ALLOWED_OPTIONS=()
 # are total by choice, as are the modules of quoting and what they rest on, from Decoded.lean on (D65).
 STRICT=(
   lean/News/Text/TitleStarts.lean
+  lean/News/Hash/Words.lean
   lean/News/Hash/Sha1.lean
+  lean/News/Hash/Sha256.lean
   lean/News/Unicode.lean
   lean/News/Unicode/Cased.lean
   lean/News/Unicode/CaseIgnorable.lean
