@@ -62,6 +62,18 @@
    ""
   ],
   [
+   "u:cf474f6ca0f43599",
+   "lean",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/FlagsAndFaces: Lean formalization of Bondarenko and Poliakova, Flags, faces and Kalai's 3^d conjecture",
+   "https://github.com/AxiomMath/FlagsAndFaces",
+   "2026-12-28T17:20:25Z",
+   "A GitHub repository from AxiomMath containing a Lean formalization of Bondarenko and Poliakova's work on flags, faces and Kalai's 3^d conjecture.",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
    "u:89b461ae8e07a676",
    "social",
    "#formalverification on Mathstodon",

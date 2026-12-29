@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-29T14:20:46Z</updated>
+ <updated>2026-12-29T15:21:08Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -37,6 +37,18 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A personal Lean 4 tool that checks Apple Metal AIR code by replaying dispatches and verifying SAT proofs with Lean's LRAT checker. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/AxiomMath/FlagsAndFaces</id>
+  <title>AxiomMath/FlagsAndFaces: Lean formalization of Bondarenko and Poliakova, Flags, faces and Kalai's 3^d conjecture</title>
+  <link href="https://github.com/AxiomMath/FlagsAndFaces" rel="alternate" />
+  <published>2026-12-28T17:20:25Z</published>
+  <updated>2026-12-28T17:20:25Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A GitHub repository from AxiomMath containing a Lean formalization of Bondarenko and Poliakova's work on flags, faces and Kalai's 3^d conjecture. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@pvmcch/117863854468402033</id>
@@ -667,17 +679,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Machine-checked Lean 4 proof that a single-layer linear-attention transformer can simulate any partial recursive function via chain-of-thought decoding. (arXiv cs.LG)</summary>
- </entry>
- <entry>
-  <id>https://tellviolet.com/</id>
-  <title>VioletOS: Smartphone operating system built on the seL4 microkernel</title>
-  <link href="https://tellviolet.com/" rel="alternate" />
-  <published>2026-12-22T22:48:24Z</published>
-  <updated>2026-12-22T22:48:24Z</updated>
-  <author>
-   <name>ENadyr</name>
-  </author>
-  <category term="news" />
-  <summary type="text">VioletOS, a smartphone operating system said to be built on the seL4 verified microkernel, was shared on Hacker News. (Hacker News)</summary>
  </entry>
 </feed>

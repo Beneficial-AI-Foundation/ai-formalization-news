@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T14:20:46Z",
+ "updated": "2026-12-29T15:21:08Z",
  "items": [
   {
    "id": "u:bb19b9743007d299",
@@ -20,7 +20,7 @@
    "relevant": true,
    "same_as": "u:607b9275a0aeaf72",
    "group": "u:607b9275a0aeaf72",
-   "rank": 20830.769633
+   "rank": 20831.056015
   },
   {
    "id": "u:86b5dac4dadadefc",
@@ -40,7 +40,7 @@
    "relevant": true,
    "same_as": "u:607b9275a0aeaf72",
    "group": "u:607b9275a0aeaf72",
-   "rank": 20830.769633
+   "rank": 20831.056015
   },
   {
    "id": "u:607b9275a0aeaf72",
@@ -59,12 +59,12 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 34,
-    "hn_comments": 5
+    "hn_points": 81,
+    "hn_comments": 10
    },
    "same_as": "u:86b5dac4dadadefc",
    "group": "u:607b9275a0aeaf72",
-   "rank": 20830.769633
+   "rank": 20831.056015
   },
   {
    "id": "zulip:leanprover.zulipchat.com/655924234",
@@ -84,6 +84,25 @@
    "relevant": true,
    "same_as": null,
    "rank": 20827.081751
+  },
+  {
+   "id": "u:cf474f6ca0f43599",
+   "type": "lean",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/FlagsAndFaces: Lean formalization of Bondarenko and Poliakova, Flags, faces and Kalai's 3^d conjecture",
+   "url": "https://github.com/AxiomMath/FlagsAndFaces",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-28T17:20:25Z",
+   "fetched": "2026-12-29T15:21:08Z",
+   "source_text": "Lean formalization of Bondarenko and Poliakova, Flags, faces and Kalai's 3^d conjecture (GitHub repository, created 28 Dec 2026).",
+   "summary": "A GitHub repository from AxiomMath containing a Lean formalization of Bondarenko and Poliakova's work on flags, faces and Kalai's 3^d conjecture.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20829.722512
   },
   {
    "id": "u:89b461ae8e07a676",
@@ -7030,28 +7049,6 @@
     "mathstodon-itp"
    ],
    "rank": 20808.489977
-  },
-  {
-   "id": "u:c6fbfaed8c303fba",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117744832104916504",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-07T11:39:16Z",
-   "fetched": "2026-12-07T12:28:03Z",
-   "source_text": "Small Ramsey numbers in Lean. ~ Mayank Kejriwal. https://arxiv.org/abs/2612.04412 #LeanProver #LeanLang #ITP #Math",
-   "summary": "Arxiv paper by Mayank Kejriwal on formalizing small Ramsey numbers in Lean.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "also_from": [
-    "mathstodon-itp"
-   ],
-   "rank": 20805.580339
   },
   {
    "id": "arxiv:2612.05743",
