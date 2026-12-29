@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:107c56aada5bdde0",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc. github.com · 93 points · 10 comments · HN thread TL;DR An anonymous…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01mb16s7mnetfar6958fxp8c27",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-29T15:30:28Z",
+   "fetched": "2026-12-29T16:21:21Z",
+   "source_text": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc. github.com · 93 points · 10 comments · HN thread TL;DR An anonymous GitHub repository claims machine-checked Lean proofs of a large set of results in number theory and the Langlands program, including Langlands reciprocity for GL_n…",
+   "summary": "An anonymous GitHub repository claims machine-checked Lean proofs of Langlands reciprocity for GL_n and other number theory results, as discussed on Hacker…",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:607b9275a0aeaf72"
+  },
+  {
    "id": "u:bb19b9743007d299",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -55,8 +73,8 @@
    "score": 3,
    "relevant": true,
    "engagement": {
-    "hn_points": 81,
-    "hn_comments": 10
+    "hn_points": 138,
+    "hn_comments": 16
    },
    "same_as": "u:86b5dac4dadadefc"
   },

@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-29T15:21:08Z</updated>
+ <updated>2026-12-29T16:21:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -14,15 +14,16 @@
   <title>Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.</title>
   <link href="https://github.com/constantterm/gln/tree/main" rel="alternate" />
   <published>2026-12-29T13:22:29Z</published>
-  <updated>2026-12-29T14:20:46Z</updated>
+  <updated>2026-12-29T16:21:21Z</updated>
   <author>
    <name>hedgehog0</name>
   </author>
   <category term="news" />
-  <summary type="text">A GitHub repository by an anonymous author claims Lean proofs of Langlands reciprocity for GLn and the Grand Riemann Hypothesis, discussed on Hacker News. (Hacker News, and 2 related items)</summary>
+  <summary type="text">A GitHub repository by an anonymous author claims Lean proofs of Langlands reciprocity for GLn and the Grand Riemann Hypothesis, discussed on Hacker News. (Hacker News, and 3 related items)</summary>
   <content type="text">A GitHub repository by an anonymous author claims Lean proofs of Langlands reciprocity for GLn and the Grand Riemann Hypothesis, discussed on Hacker News. (Hacker News)
 
 Related items:
+- Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc. github.com · 93 points · 10 comments · HN thread TL;DR An anonymous… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01mb16s7mnetfar6958fxp8c27
 - Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc. https://github.com/constantterm/gln/tree/main Comments… (#formalverification on Mathstodon): https://mastodon.social/@h4ckernews/117869996130108662
 - Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis github.com · 23 points · 6 comments · HN thread TL;DR A… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01mb11nn1re218v0ye2sxh7jpf</content>
  </entry>
