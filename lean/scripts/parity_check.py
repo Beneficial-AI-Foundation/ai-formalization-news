@@ -48,6 +48,8 @@ OK_ONLY = {
     "title_starts_with": ("true or false", re.compile(rb'\{"ok": (?:true|false)\}\n')),
 
     # dates
+    "parse_iso": ("with a moment or null", re.compile(
+        rb'\{"ok": (?:"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{6}Z"|null)\}\n')),
 
     # items
 }

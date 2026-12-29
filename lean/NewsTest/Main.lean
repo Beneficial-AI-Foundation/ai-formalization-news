@@ -25,6 +25,7 @@ import NewsTest.Quoting
 import NewsTest.Sha256
 
 -- dates
+import NewsTest.Dates
 
 -- items
 
@@ -64,6 +65,7 @@ def reports (root : System.FilePath) : Reports := List.flatten [
   Sha256.reports root,
 
   -- dates
+  Dates.reports root,
 
   -- items
 

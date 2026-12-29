@@ -13,6 +13,7 @@ import News.Eval.Links
 import News.Eval.Text
 
 -- dates
+import News.Eval.Dates
 
 -- items
 
@@ -54,6 +55,7 @@ def registry : Array Entry := Array.flatten #[
   textEntries,
 
   -- dates
+  dateEntries,
 
   -- items
 ]
