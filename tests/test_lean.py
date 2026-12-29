@@ -427,6 +427,9 @@ def _lines(path: Path, *lines: str, end: str = "\n") -> str:
     return str(path)
 
 
+ITEM = '{"id": "u:\\u00e9", "published": "2026-12-01T00:00:00Z", "title": "SECRET"}'
+
+
 def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys):
     check = _check_module().main
     calls = _lines(tmp_path / "calls", *['{"fn": "a"}'] * 3, '{"fn": "b"}')
@@ -449,6 +452,15 @@ def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys)
     assert check(["calls", links, "--names", "normalize_url,make_id,truncate", "--at-least", "1"]) == 0
     assert check(["calls", links, "--names", "normalize_url,make_id,link_id", "--at-least", "1", "--private"]) == 1
     assert "no call of link_id" in capsys.readouterr().err
+    # Of a function on the whole archive, one; generated calls may hold any number.
+    sort = '{"fn": "sort_newest_first"}'
+    for number, status in [(0, 1), (1, 0), (2, 1)]:
+        stored = _lines(tmp_path / "stored", '{"fn": "truncate"}', *[sort] * number)
+        assert check(["calls", stored, "--names", "truncate,sort_newest_first", "--at-least", "1", "--private"]) == status
+        said = capsys.readouterr().err
+        assert not status or f"not the calls on the whole archive: sort_newest_first {number}, not 1" in said
+    assert check(["calls", stored, "--names", "truncate,sort_newest_first", "--counts", "truncate=1,sort_newest_first=2"]) == 0
+    assert set(_check_module().ON_THE_ARCHIVE) <= set(_declared())
     answers = _lines(tmp_path / "answers", "x", "y")
     assert check(["answers", answers, "2"]) == 0 and check(["answers", answers, "3"]) == 1
     assert check(["answers", _lines(tmp_path / "cut", "x", "y", end=""), "2"]) == 1
@@ -478,11 +490,22 @@ def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys)
             ("parse_iso", '{"ok": null}', '{"ok": "2026-11-23T03:17:00x123456Z"}'),
 
             # items
+            *(("sort_newest_first", good, bad) for good in ('{"ok": []}', f'{{"ok": [{ITEM}, {ITEM}]}}') for bad in (
+                '{"error": "bad_arguments"}', '{"ok": null}', f'{{"ok": {ITEM}}}', '{"ok": ["u:a"]}', '{"ok": [{}]}', '[]', "null",
+                # Beside an item: what is no object, no JSON, or no item; and another key.
+                *(f'{{"ok": [{ITEM}, {other}, {ITEM}]}}' for other in ("42", "null", '"x"', "[]", "{bad json}", '{"id": "u:a"}',
+                  '{"id": "u:a", "published": 1}', '{"id": null, "published": "x"}', '{"id": "u:a", "published": "x", "rank": NaN}')),
+                f'{{"ok": [{ITEM}], "error": [0, {ITEM}]}}', f'{{"error": 0, "ok": [{ITEM}]}}', f'{{"ok": [0], "ok": [{ITEM}]}}',
+                # Not as json.dumps writes it: a space less, one more, a character outside ASCII, another escape.
+                f'{{"ok":[{ITEM}]}}', f'{{"ok": [{ITEM}]}} ', '{"ok": [{"id": "\u00e9", "published": "x"}]}',
+                '{"ok": [{"id": "\\u00E9", "published": "x"}]}', f'{{"ok": [{ITEM}]', "[" * 100000)),
     ]:
         probe = _lines(tmp_path / "probe", json.dumps({"fn": name, "args": ["x"]}))
         assert check(["probes", probe, _lines(tmp_path / "good", good)]) == 0, name
         assert check(["probes", probe, _lines(tmp_path / "bad", bad)]) == 1, name
         assert f"call 1 of {name} was not answered {_check_module().OK_ONLY[name][0]}" in capsys.readouterr().err
+        assert check(["probes", probe, str(tmp_path / "bad"), "--private"]) == 1, name
+        assert "SECRET" not in capsys.readouterr().err
 
 
 def test_the_comparison_takes_a_refused_link_but_not_too_many(tmp_path, capsys):
@@ -695,7 +718,8 @@ def test_the_comparison_keeps_stored_text_private(tmp_path):
     assert secret not in result.stdout + result.stderr
     title = {"fn": "title_starts_with", "args": [f"{secret} title", ["Merge"]], "note": f"{secret} (probe)"}
     links = [{"fn": fn, "args": [f"https://example.org/{secret}"]} for fn in ("normalize_url", "make_id", "link_id")]
-    python = _fake(tmp_path, "python", _maker("; ".join(f"echo '{json.dumps(call)}'" for call in [title, *links])))
+    order = {"fn": "sort_newest_first", "args": [[]], "note": f"{secret} archive"}
+    python = _fake(tmp_path, "python", _maker("; ".join(f"echo '{json.dumps(call)}'" for call in [title, *links, order])))
     for fake, refusal in [('cat >&2; exit 1', "lean exited with 1"),
                           ('"$PYTHON" -m news.eval | sed \'s/.*/{"ok": null}/\'', "the answers differ")]:
         result = _parity(tmp_path, "stored", str(tmp_path / "data"), lean=_fake(tmp_path, "news-lean", fake), python=python)

@@ -142,7 +142,7 @@ COVERED: dict[str, tuple[int, Callable[[str], Iterator[list[object]]]]] = {
     # items
 }
 
-# The functions of the build with no contexts here, each with its reason. None yet.
+# The functions of the build with no contexts here, each with its reason.
 LEFT_OUT: dict[str, str] = {
     # links
 
@@ -151,6 +151,7 @@ LEFT_OUT: dict[str, str] = {
     # dates
 
     # items
+    "sort_newest_first": "the order reads only ids and dates, which are ASCII by the schema",
 }
 
 

@@ -3,6 +3,9 @@ The round trip (D61): every JSON file of a data folder, read under its policy an
 `dumpJson`, gives the same bytes. `news_test roundtrip DATA_DIR` runs it for
 `lean/scripts/roundtrip.sh`, and `lake test` runs it on `tests/fixtures/build/`.
 
+Beside that, each row of an archive file, of `news.json` and of `hidden.json` goes through its item type
+and back (D68), once every file has come back the same.
+
 The files can hold the archive's text, so a failure names the file and a byte offset (from 0), and
 never what stands there. The names are the folder's own, so they are quoted (`quoted`).
 
@@ -154,13 +157,58 @@ def run (dir : FilePath) (required : Array String) (archive : Bool) : IO Report 
       | some what => r.fail place what
   return r
 
-/-- `news_test roundtrip DATA_DIR`: the failures on standard error with status 1, or one line on
-standard output, `round trip: N files, B bytes, each written back as it was read`, with status 0. -/
+/-! ### Rows through their types -/
+
+/-- Whether the rows of a file are those of a page (`some true`) or stored ones; none for another file. -/
+def pageRows? : Place → Option Bool
+  | ["archive", _] => some false
+  | ["news.json"] | ["hidden.json"] => some true
+  | _ => none
+
+/-- What is wrong with a row as an item, if anything. `write` is `Item.toValue`, but in the tests. -/
+def rowProblem? (page : Bool) (row : Value) (write : News.Items.Item page → Value) : Option String :=
+  match News.Items.Item.ofValue? row with
+  | none => some s!"is no {if page then "item of a page file" else "stored item"}"
+  | some i => if dumpJson (write i) == dumpJson row then none else some "is written back otherwise by its type"
+
+/-- How many rows `bytes` holds, a file whose rows are of a page or stored, and what is wrong with each, by
+its number (from 0). -/
+def rowsOf (page : Bool) (bytes : ByteArray) (write : News.Items.Item page → Value := News.Items.Item.toValue) :
+    Nat × Array String :=
+  match (read bytes maxDepth).toOption.bind fun raw => (toValue (if page then .published else .strict) raw).toOption with
+  | some (.obj fields) =>
+    match fields.find? (·.1 == "items") with
+    | some (_, .arr rows) =>
+      (rows.size, rows.zipIdx.filterMap fun (row, n) => (rowProblem? page row write).map (s!"item number {n} {·}"))
+    | _ => (0, #["holds no array of items"])
+  | _ => (0, #["holds no array of items"])
+
+/-- The rows of every file under `dir` whose rows have a type: how many there are, and a line for each
+failure. The files are those a round trip has just passed. -/
+def runRows (dir : FilePath) (places : Array Place) : IO (Nat × Array String) := do
+  let mut count := 0
+  let mut failures := #[]
+  for place in places do
+    let some page := pageRows? place | continue
+    let (rows, wrong) ← match ← (IO.FS.readBinFile (pathOf dir place)).toBaseIO with
+      | .ok bytes => pure (rowsOf page bytes)
+      | .error e => pure (0, #[unreadable e])
+    count := count + rows
+    failures := failures ++ wrong.map (s!"{quoted place}: {·}")
+  return (count, failures)
+
+/-- `news_test roundtrip DATA_DIR`: the failures on standard error with status 1, or one line on standard
+output, `round trip: N files, B bytes, each written back as it was read; R rows, each the same through its
+item type`, with status 0. -/
 def main (dir : FilePath) : IO UInt32 := do
   let r ← run dir named true
   for f in r.failures do IO.eprintln s!"round trip: {f}"
   unless r.failures.isEmpty do return 1
-  IO.println s!"round trip: {r.same.size} files, {r.bytes} bytes, each written back as it was read"
+  let (rows, failures) ← runRows dir r.same
+  for f in failures do IO.eprintln s!"round trip: {f}"
+  unless failures.isEmpty do return 1
+  IO.println (s!"round trip: {r.same.size} files, {r.bytes} bytes, each written back as it was read; " ++
+    s!"{rows} rows, each the same through its item type")
   return 0
 
 /-! ### Tests -/
@@ -286,8 +334,57 @@ def tests (root : FilePath) : IO Checks := do
     c := c.check (firstDifference a.toUTF8 b.toUTF8 == want) s!"firstDifference {a} {b}"
   return c
 
+/-- The rows of `tests/fixtures/build/`, and each way the check of rows must fail. -/
+def rowTests (root : FilePath) : IO Checks := do
+  let mut c : Checks := {}
+  let build := root / "tests" / "fixtures" / "build"
+  for (dir, required, archive, rows) in [(build / "snapshot", #[], true, 23), (build / "expected", #["news.json"], false, 23)] do
+    let got ← runRows dir (← run dir required archive).same
+    c := c.check (got == (rows, #[])) s!"rows of {dir}: {got}"
+  let secret := "SENTINEL"
+  let row (more : String) : String :=
+    "{\"id\": \"u:a\", \"type\": \"news\", \"source\": \"S\", \"source_id\": \"s\", \"title\": \"" ++ secret ++
+    "\", \"url\": \"U\", \"authors\": [], \"published\": \"P\", \"fetched\": \"F\", \"source_text\": \"\", " ++
+    "\"summary\": null, \"score\": null, \"relevant\": null" ++ more ++ "}"
+  let file (rows : List String) : ByteArray := ("{\"version\": 1, \"items\": [" ++ ", ".intercalate rows ++ "]}").toUTF8
+  let ranked := row ", \"group\": \"u:a\", \"rank\": 1.5"
+  for (what, page, bytes, want) in [
+      ("stored rows", false, file [row "", row ", \"hidden\": true"], (2, #[])),
+      ("page rows", true, file [row "", ranked], (2, #[])),
+      ("a page row in the archive", false, file [row "", row ", \"group\": \"u:a\"", row ""], (3, #["item number 1 is no stored item"])),
+      ("rows that are no items", true, file [row ", \"x\": 1", ranked, "{}"],
+        (3, #["item number 0 is no item of a page file", "item number 2 is no item of a page file"])),
+      ("no array of items", true, "{\"items\": {}}".toUTF8, (0, #["holds no array of items"])),
+      ("no items", false, "{\"version\": 1}".toUTF8, (0, #["holds no array of items"])),
+      ("no object", false, "[]".toUTF8, (0, #["holds no array of items"]))] do
+    let got := rowsOf page bytes
+    c := c.check (got == want) s!"{what}: {got}, not {want}"
+    c := c.check (!got.2.any fun f => (f.splitOn secret).length > 1) s!"{what}: a row's text in a failure"
+  -- An item that comes back otherwise: here, one with its keys turned round.
+  let turned (i : News.Items.Item true) : Value := match i.toValue with
+    | .obj fields => if i.group.isSome then .obj fields.reverse else .obj fields
+    | v => v
+  let got := rowsOf true (file [row "", ranked]) turned
+  c := c.check (got == (2, #["item number 1 is written back otherwise by its type"])) s!"an item that comes back otherwise: {got}"
+  -- Which files have rows, and of which kind; and a failure by the file's quoted name.
+  c := c.check ([["archive", "2026-12.json"], ["news.json"], ["hidden.json"], ["search.json"], ["seen.json"], ["meta.json"]].map pageRows? ==
+    [some false, some true, some true, none, none, none]) "the files with rows"
+  c := c.merge (← IO.FS.withTempDir fun dir => do
+    IO.FS.createDirAll (dir / "archive")
+    IO.FS.writeBinFile (dir / "archive" / "x\n.json") (file [row ", \"group\": \"u:a\""])
+    IO.FS.writeBinFile (dir / "news.json") (file [ranked])
+    let got ← runRows dir #[["archive", "x\n.json"], ["news.json"], ["seen.json"]]
+    let want := (2, #["\"archive/x\\n.json\": item number 0 is no stored item"])
+    let gone ← (runRows dir #[["archive", "gone\n.json"], ["news.json"]]).toBaseIO
+    let c := ({} : Checks).check (got == want) s!"rows of two files: {got}, not {want}"
+    return match gone with
+      | .ok gone => c.check (gone == (1, #["\"archive/gone\\n.json\": could not be read: no such file or folder"])) s!"rows of a file that is gone: {gone}"
+      | .error _ => c.check false "rows of a file that is gone: the system's own error")
+  return c
+
 def reports (root : FilePath) : Reports := [
   do return ("round trip of data files", ← tests root),
+  do return ("rows through their item types", ← rowTests root),
 ]
 
 end NewsTest.RoundTrip

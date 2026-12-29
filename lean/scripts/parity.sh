@@ -13,7 +13,8 @@
 # The build's functions are those lean/eval-functions.txt names; a name outside them is refused.
 # The calls are made first and used only when their maker exited 0 and every call is of a selected
 # function, in the number expected: exactly SIZE of each for generated calls, as many of each as
-# sweep.py states, and at least one stored call, and one of each link function. Then each driver
+# sweep.py states, and at least one stored call, one of each link function, and the one call on the
+# whole archive of a function that has one (parity_check.py, ON_THE_ARCHIVE). Then each driver
 # answers them, and the answers are compared only when both exited 0 and wrote one newline-ended
 # answer per call, and every call of a function whose calls stay in its domain (parity_check.py,
 # OK_ONLY) got an `ok` answer, or, for the link functions (LINKS), enough of them did, so a batch
