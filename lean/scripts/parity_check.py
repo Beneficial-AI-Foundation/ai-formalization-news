@@ -7,7 +7,8 @@
 
 - `calls`: every line is a call of one of the names, and the counts are as asked: each name exactly
   K times; each exactly as often as `--counts` says, and never if it is not there; or at least N in
-  all, and one of each link function named. Prints the count of each function.
+  all, one of each link function named, and as many of each function in ON_THE_ARCHIVE as it says.
+  Prints the count of each function.
 - `answers`: exactly COUNT lines, each ended by `\\n`: a driver that wrote an unterminated fragment
   after its answers fails here.
 - `probes`: the answers to the calls of the functions in OK_ONLY are all `{"ok": ...}`, with a result
@@ -35,11 +36,26 @@ import sys
 from typing import Any
 
 # Functions whose generated, stored and sweep calls must all answer {"ok": ...}, each with what its
-# results are and the answer lines that hold one. A function joins with its own rule, here or in LINKS,
-# when it joins the build, at the end of its topic's block (D66). A text is as json.dumps writes one:
-# printable ASCII, with these escapes only.
+# results are and the answer lines that hold one, by a pattern or by a function that reads the line. A
+# function joins with its own rule, here or in LINKS, when it joins the build, at the end of its topic's
+# block (D66). A text is as json.dumps writes one: printable ASCII, with these escapes only.
 _TEXT = ("with a text", re.compile(
     rb'\{"ok": "[ !#-\[\]-~]*(?:\\(?:["\\bfnrt]|u[0-9a-f]{4})[ !#-\[\]-~]*)*"\}\n'))
+
+
+def _items(answer: bytes) -> bool:
+    """Whether an answer is an array of items, as json.dumps writes it: objects, each with an id and a date as
+    texts, which the order of items reads. So nothing beside `ok`, no key twice, and no `NaN`."""
+    try:
+        value = json.loads(answer)
+        if json.dumps(value, allow_nan=False).encode() + b"\n" != answer:
+            return False
+    except (ValueError, RecursionError):
+        return False
+    return (isinstance(value, dict) and list(value) == ["ok"] and isinstance(value["ok"], list)
+            and all(isinstance(i, dict) and isinstance(i.get("id"), str) and isinstance(i.get("published"), str) for i in value["ok"]))
+
+
 OK_ONLY = {
     # text
     "normalize_title": _TEXT,
@@ -50,6 +66,7 @@ OK_ONLY = {
     # dates
 
     # items
+    "sort_newest_first": ("with an array of items", _items),
 }
 # The same for the functions that may also answer bad_link, by the text they give: a link with a host
 # and a path, and the three forms of an id, a paper's or a message's digits of any script.
@@ -64,6 +81,12 @@ LINKS = {
 # Of the generated links about 68 in 100 normalise, and nearly all of the stored and the sweep's do. One
 # in 4 is far below that, whatever the seed, and far above what a broken generator would leave.
 LEAST_OK = 4
+# How many stored calls there are of each function that is called on the whole archive and not on each
+# item: as many whatever the archive holds, an empty one too.
+ON_THE_ARCHIVE = {
+    # items
+    "sort_newest_first": 1,
+}
 CUT = 1000
 
 
@@ -105,6 +128,10 @@ def check_calls(path: str, names: list[str], each: int | None, expected: dict[st
             return _fail(f"{all_calls} calls, fewer than {at_least}")
         if missing := [name for name in names if name in LINKS and not counts[name]]:
             return _fail(f"no call of {', '.join(missing)}")
+        wrong = [f"{name} {counts[name]}, not {number}" for name, number in ON_THE_ARCHIVE.items()
+                 if name in names and counts[name] != number]
+        if wrong:
+            return _fail(f"not the calls on the whole archive: {', '.join(wrong)}")
     print(", ".join(f"{name} {counts[name]}" for name in names))
     return 0
 
@@ -126,7 +153,8 @@ def check_answers(path: str, count: int) -> int:
 def _right(fn: str, answer: bytes) -> bool:
     """Whether `answer` is a line that `fn` may give to a call in its domain."""
     if fn in OK_ONLY:
-        return bool(OK_ONLY[fn][1].fullmatch(answer))
+        rule = OK_ONLY[fn][1]
+        return rule(answer) if callable(rule) else bool(rule.fullmatch(answer))
     if answer == BAD_LINK:
         return True
     return bool(_TEXT[1].fullmatch(answer) and LINKS[fn][1].fullmatch(json.loads(answer)["ok"]))

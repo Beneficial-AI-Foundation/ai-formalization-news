@@ -15,6 +15,7 @@ import News.Eval.Text
 -- dates
 
 -- items
+import News.Eval.Items
 
 namespace News.Eval
 
@@ -56,6 +57,7 @@ def registry : Array Entry := Array.flatten #[
   -- dates
 
   -- items
+  itemEntries
 ]
 
 /-- The registry's entry for `name`. -/

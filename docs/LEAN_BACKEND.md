@@ -145,8 +145,8 @@ Each property has a number; the proofs library lists the Lean name of each, next
 
 ### Held by types, not by theorems
 
-- Stored and published items are separate types, so `rank` and `group` never reach the archive; the
-  JSON encoder writes exactly what each type holds.
+- Stored and published items are separate types (`Stored` and `Page` in `lean/News/Items/Item.lean`), so
+  `rank` and `group` never reach the archive; the JSON encoder writes exactly what each type holds.
 - Scores (1 to 5) and counts (below 10^18) are subtypes.
 - The rank takes no clock, so it cannot depend on the time of the run.
 
@@ -976,13 +976,14 @@ follows from that:
   `lean/eval-functions.txt`, or for generated calls those named; any other name is refused), by
   Python 3.12, and compared as above (`lean/scripts/parity.sh`): exactly K generated calls of each
   function named, and at least one stored call, since `--only` can leave out the 8 on the whole
-  archive, and one of each link function of the build; every call must be of a function named. Generated, stored and sweep calls stay in their
-  functions' domains, so each must be answered `{"ok": ...}` with a result of its function's kind
-  (true or false for `title_starts_with`, a key or null for `title_key`, a text for
-  `normalize_title` and `truncate`): two drivers that agree on an error kind for every call compared
-  nothing. The three link functions may also answer `bad_link`, as about a third of the generated
-  links do; at least one in four of each one's calls must have a result, a link with a host and a
-  path or an id. The other error kinds are compared on the hand-written cases.
+  archive, one of each link function of the build, and exactly one of `sort_newest_first`, which is
+  called on the whole archive; every call must be of a function named. Generated, stored and sweep
+  calls stay in their functions' domains, so each must be answered `{"ok": ...}` with a result of its
+  function's kind (true or false for `title_starts_with`, a key or null for `title_key`, a text for
+  `normalize_title` and `truncate`, an array of items for `sort_newest_first`): two drivers that
+  agree on an error kind for every call compared nothing. The three link functions may also answer
+  `bad_link`, as about a third of the generated links do; at least one in four of each one's calls
+  must have a result, a link with a host and a path or an id. The other error kinds are compared on the hand-written cases.
 
 Python 3.10 and 3.12 read some dates differently: `parse_iso` uses `datetime.fromisoformat`, which
 from Python 3.11 also reads forms such as `20261123T031700Z`, a fraction of one digit or a comma

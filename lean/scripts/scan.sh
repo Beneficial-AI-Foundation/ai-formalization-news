@@ -36,6 +36,7 @@ STRICT=(
   lean/News/Json/Escape.lean
   lean/News/Json/Float.lean
   lean/News/Json/Loose.lean
+  lean/News/Json/Value.lean
 
   # links
   lean/News/Url/Percent.lean
@@ -68,6 +69,9 @@ STRICT=(
   # dates
 
   # items
+  lean/News/Items/Fields.lean
+  lean/News/Items/Item.lean
+  lean/News/Items/Order.lean
 
   # network
 )

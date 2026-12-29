@@ -54,6 +54,7 @@ PYTHONS = {
     # dates
 
     # items
+    "items_goldens": "python",
 
     # network
 }

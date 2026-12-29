@@ -16,6 +16,7 @@ import News.Json.Policy
 import News.Json.Write
 import News.Json.Float
 import News.Json.Loose
+import News.Json.Value
 
 -- links
 import News.Url.Join
@@ -37,5 +38,8 @@ import News.Hash.Sha256
 -- dates
 
 -- items
+import News.Items.Fields
+import News.Items.Item
+import News.Items.Order
 
 -- network

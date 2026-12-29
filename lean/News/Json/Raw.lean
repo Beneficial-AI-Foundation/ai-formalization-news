@@ -6,10 +6,10 @@ text is kept as its lexeme, as written between its first and last character, esc
 A text can hold a lone surrogate escape (`"\ud800"`), which a Lean `String` cannot hold, so
 turning lexemes into values is left to a policy (`News.Json.Policy`), which reports it.
 
-`Value` is what a policy gives and the writers take: texts are `String`s, and a number is a
-whole number (`int`) or a double (`float`).
+`Value`, which a policy gives and the writers take, is in a module of its own (`News.Json.Value`).
 -/
 import News.Json.Decoded
+import News.Json.Value
 
 namespace News.Json
 
@@ -24,18 +24,6 @@ inductive Raw where
   | str (lexeme : String)
   | arr (items : Array Raw)
   | obj (fields : Array (String × Raw))
-  deriving Inhabited
-
-/-- A JSON value after a policy: texts are `String`s and numbers are whole numbers or doubles.
-`obj` keeps its pairs in the order given. -/
-inductive Value where
-  | null
-  | bool (b : Bool)
-  | int (n : Int)
-  | float (x : Float)
-  | str (s : String)
-  | arr (items : Array Value)
-  | obj (fields : Array (String × Value))
   deriving Inhabited
 
 private def hexValue (b : UInt8) : Option UInt32 :=

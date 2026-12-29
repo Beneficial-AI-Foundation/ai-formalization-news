@@ -17,6 +17,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - The README says how to find something to work on: the Lean backend (issue #18) is split into small tasks, many of them open to anyone ([#129]).
 - The Lean backend can make a reply's text safe to show in a warning or an error, as the Python job does: links, names and paths quoted, control characters escaped, long texts cut without splitting an escape, and user names and passwords taken out of addresses (issue #18). Nothing calls these functions yet ([#132]).
 - The Lean backend can compute SHA-256, as Python does: it will know the schema's exact version by it, and name the replies in a recording (issue #18). Neither of its hashes, SHA-1 and SHA-256, copies the whole text first. Nothing calls SHA-256 yet ([#130]).
+- The Lean backend has types for the items the job stores and for those of the page's files (issue #18). An item keeps the order of its fields, so files that the job wrote come back byte for byte, and what the page's files add to an item, its place in Top and its group, cannot get into the archive. `news-lean eval` also answers `sort_newest_first`, and every pull request takes every item of the archive, `news.json` and `hidden.json` through these types ([#138]).
 
 ### Changed
 
@@ -107,3 +108,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#131]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/131
 [#132]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/132
 [#135]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/135
+[#138]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/138

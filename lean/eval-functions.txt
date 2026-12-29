@@ -18,3 +18,4 @@ title_starts_with
 # dates
 
 # items
+sort_newest_first skip=unless-ok
