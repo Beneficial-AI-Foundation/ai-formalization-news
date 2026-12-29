@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/655924234",
+   "lean",
+   "Lean Zulip announcements",
+   "AIRLean: Metal AIR evaluator and witness checker in Lean 4",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/AIRLean.3A.20Metal.20AIR.20evaluator.20and.20witness.20checker.20in.20Lean.204/near/655924234",
+   "2026-12-28T23:41:18Z",
+   "A personal Lean 4 tool that checks Apple Metal AIR code by replaying dispatches and verifying SAT proofs with Lean's LRAT checker.",
+   "Lee Junjae",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:89b461ae8e07a676",
    "social",
    "#formalverification on Mathstodon",

@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-28T21:20:47Z",
+ "updated": "2026-12-29T00:43:49Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/655924234",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "AIRLean: Metal AIR evaluator and witness checker in Lean 4",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/AIRLean.3A.20Metal.20AIR.20evaluator.20and.20witness.20checker.20in.20Lean.204/near/655924234",
+   "authors": [
+    "Lee Junjae"
+   ],
+   "published": "2026-12-28T23:41:18Z",
+   "fetched": "2026-12-29T00:43:49Z",
+   "source_text": "Hi everyone. As a personal experiment, I built a small tool to check Apple Metal's compiled AIR (LLVM 14 IR) in Lean 4, and I'm sharing it to hear opinions on the structure. Instead of statically parsing .metal source, it records and evaluates the actual Metal dispatches and compiled AIR, and when candidates emerge, a separate replay checker confirms only reproduced witnesses (in --symbolic, CaDiCaL UNSAT proofs are verified with Lean's Std LRAT checker). The TCB is still big, including the Obj-C recorder, AIR parser, and driver. Honestly, I used a lot of AI coding agents for the Lean proofs…",
+   "summary": "A personal Lean 4 tool that checks Apple Metal AIR code by replaying dispatches and verifying SAT proofs with Lean's LRAT checker.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20827.081751
+  },
   {
    "id": "u:89b461ae8e07a676",
    "type": "social",
@@ -7203,25 +7222,6 @@
     "hn_comments": 344
    },
    "rank": 20802.923416
-  },
-  {
-   "id": "zulip:leanprover.zulipchat.com/647498587",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "Harvey Freedman and ZFC",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Harvey.20Freedman.20and.20ZFC/near/647498587",
-   "authors": [
-    "Joachim Breitner"
-   ],
-   "published": "2026-12-06T13:04:31Z",
-   "fetched": "2026-12-07T08:27:50Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 6 people. Is it sufficient to prove that such a conversion exits for each accepted lean proof (then the theory behind con-leche may suffice, or at least be a good starting point) or does he want that proof to be written out concretely?",
-   "summary": "Lean Zulip discussion on whether a conversion from Harvey Friedman's ZFC-related claims to Lean proofs can be made, touching on the con-leche theory.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20800.544803
   },
   {
    "id": "u:6fa38b3d8bdc0d10",
