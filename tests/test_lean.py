@@ -147,6 +147,7 @@ SWEPT = {
     "title_starts_with": 5,
 
     # dates
+    "parse_iso": 8,
 
     # items
 }
@@ -470,6 +471,13 @@ def test_the_comparison_checks_counts_names_answers_and_probes(tmp_path, capsys)
             ("truncate", '{"ok": "x"}', '{"ok": true}'),
 
             # dates
+            ("parse_iso", '{"ok": null}', '{"error": "bad_arguments"}'),
+            ("parse_iso", '{"ok": "2026-11-23T03:17:00.123456Z"}', '{"ok": "2026-11-23T03:17:00Z"}'),
+            ("parse_iso", '{"ok": "0001-01-01T00:00:00.000000Z"}', '{"ok": "2026-11-23T03:17:00.123456+00:00"}'),
+            ("parse_iso", '{"ok": null}', '{"ok": true}'),
+            ("parse_iso", '{"ok": null}', '{"ok": "2026-11-23T03:17:00.12345Z"}'),
+            ("parse_iso", '{"ok": null}', '{"ok": "2026-11-23T03:17:00.1234567Z"}'),
+            ("parse_iso", '{"ok": null}', '{"ok": "2026-11-23T03:17:00x123456Z"}'),
 
             # items
     ]:

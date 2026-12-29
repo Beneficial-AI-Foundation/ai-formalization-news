@@ -242,6 +242,7 @@ python lean/scripts/quoting_goldens.py --check         # the functions that make
 python lean/scripts/sha256_goldens.py --check          # SHA-256
 
 # dates
+python3.12 lean/scripts/date_goldens.py --check        # parse_iso, iso, and adding and comparing moments
 
 # items
 

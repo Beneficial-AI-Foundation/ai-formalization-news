@@ -69,6 +69,9 @@ STRICT=(
   lean/News/Hash/Sha256.lean
 
   # dates
+  lean/News/Dates/Calendar.lean
+  lean/News/Dates/Instant.lean
+  lean/News/Dates/Iso.lean
 
   # items
 

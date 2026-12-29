@@ -17,6 +17,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - The README says how to find something to work on: the Lean backend (issue #18) is split into small tasks, many of them open to anyone ([#129]).
 - The Lean backend can make a reply's text safe to show in a warning or an error, as the Python job does: links, names and paths quoted, control characters escaped, long texts cut without splitting an escape, and user names and passwords taken out of addresses (issue #18). Nothing calls these functions yet ([#132]).
 - The Lean backend can compute SHA-256, as Python does: it will know the schema's exact version by it, and name the replies in a recording (issue #18). Neither of its hashes, SHA-1 and SHA-256, copies the whole text first. Nothing calls SHA-256 yet ([#130]).
+- `news-lean eval` also answers `parse_iso` (issue #18): the Lean backend reads a date, in every form that Python 3.12 takes, as the same moment to the microsecond, writes it as Python does, and can add, subtract and compare moments ([#137]).
 - The Lean backend has its view of the outside world: what a request, a reply, a failure and the clock are, and when a request may still start, by the same rules on time as the Python job, to the last bit (issue #18). A key is held in a form that has no way to be printed, and the values of cookies are taken out of a reply's `Set-Cookie` header; a page can still repeat one elsewhere, which a later piece will search for. Later pieces can be tested on a made-up world, without a network. Nothing sends a request yet ([#139]).
 
 ### Changed
@@ -108,4 +109,5 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#131]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/131
 [#132]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/132
 [#135]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/135
+[#137]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/137
 [#139]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/139

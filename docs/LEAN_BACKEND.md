@@ -979,10 +979,11 @@ follows from that:
   archive, and one of each link function of the build; every call must be of a function named. Generated, stored and sweep calls stay in their
   functions' domains, so each must be answered `{"ok": ...}` with a result of its function's kind
   (true or false for `title_starts_with`, a key or null for `title_key`, a text for
-  `normalize_title` and `truncate`): two drivers that agree on an error kind for every call compared
-  nothing. The three link functions may also answer `bad_link`, as about a third of the generated
-  links do; at least one in four of each one's calls must have a result, a link with a host and a
-  path or an id. The other error kinds are compared on the hand-written cases.
+  `normalize_title` and `truncate`, a time or null for `parse_iso`): two drivers that agree on an
+  error kind for every call compared nothing. The three link functions may also answer `bad_link`, as
+  about a third of the generated links do; at least one in four of each one's calls must have a
+  result, a link with a host and a path or an id. The other error kinds are compared on the
+  hand-written cases.
 
 Python 3.10 and 3.12 read some dates differently: `parse_iso` uses `datetime.fromisoformat`, which
 from Python 3.11 also reads forms such as `20261123T031700Z`, a fraction of one digit or a comma
