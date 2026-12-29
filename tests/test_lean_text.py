@@ -52,6 +52,7 @@ PYTHONS = {
     "sha256_goldens": "python",
 
     # dates
+    "date_goldens": "python3.12",
 
     # items
 
