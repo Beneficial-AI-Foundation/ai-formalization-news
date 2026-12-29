@@ -10,6 +10,7 @@ import gc
 import json
 import os
 import re
+import socket
 import threading
 import weakref
 from email.utils import formatdate
@@ -302,10 +303,19 @@ def test_an_error_shows_the_address_without_its_user_part(clock):
 # ---------- wording of a failed request (choice 5a) ----------
 
 PROTOCOL = urllib3.exceptions.ProtocolError("Connection aborted.", ConnectionResetError(104, "Connection reset by peer"))
+REFUSED = urllib3.exceptions.NewConnectionError(None, "Failed to establish a new connection: [Errno 111] Connection refused")
+UNKNOWN_HOST = urllib3.exceptions.NameResolutionError("e.org", None, socket.gaierror(-2, "Name or service not known"))
+
+
+def _never_connected(reason) -> requests.ConnectionError:
+    """What `requests` raises when no connection was made: urllib3's reason inside a MaxRetryError."""
+    return requests.ConnectionError(urllib3.exceptions.MaxRetryError(None, "/feed", reason))
 
 
 @pytest.mark.parametrize("error,phrase,attempts", [
     (requests.ConnectionError("Failed to resolve 'e.org'"), "could not connect", 3),
+    (_never_connected(REFUSED), "could not connect", 3),
+    (_never_connected(UNKNOWN_HOST), "could not connect", 3),
     (requests.exceptions.SSLError("certificate verify failed"), "could not connect", 3),
     (requests.ConnectTimeout("Connection to e.org timed out"), "timed out", 3),
     (requests.ReadTimeout("Read timed out. (read timeout=20)"), "timed out", 3),
@@ -320,6 +330,15 @@ def test_each_requests_failure_maps_to_its_phrase(clock, error, phrase, attempts
     e = _fails(http)
     assert str(e) == f"request to {URL} failed: {phrase}" and len(adapter.sent) == attempts
     assert not CLASS_NAME.search(str(e))
+
+
+def test_a_refused_connection_near_the_end_is_not_the_time_budget(clock):
+    """With 10 s left the time left sets each attempt's limit, but a refusal is no timeout: the
+    source failed by itself, and does not count as cut off by the end of the fetch stage."""
+    http, adapter = _client([_never_connected(REFUSED)] * 3, Deadline.after(10))
+    e = _fails(http)
+    assert str(e) == f"request to {URL} failed: could not connect" and e.kind == "connect"
+    assert [s["timeout"] for s in adapter.sent] == [10, 10, 8]
 
 
 @pytest.mark.parametrize("error,phrase", [
@@ -416,6 +435,40 @@ def slow_server(loopback, monkeypatch):
     _Slow.stop.set()
     server.shutdown()
     server.server_close()
+
+
+def _real_failure(url: str) -> FetchError:
+    with pytest.raises(FetchError) as e:
+        HttpClient().get(url)
+    return e.value
+
+
+def test_a_real_refused_connection_reads_could_not_connect(slow_server):
+    """The libraries' own exception, not one a test made: the port is taken by a
+    socket that does not listen."""
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        url = f"http://127.0.0.1:{s.getsockname()[1]}/feed"
+        e = _real_failure(url)
+    assert str(e) == f"request to {url} failed: could not connect" and e.kind == "connect"
+
+
+def test_a_real_unknown_host_reads_could_not_connect(slow_server, monkeypatch):
+    def unknown(*args, **kw):
+        raise socket.gaierror(socket.EAI_NONAME, "Name or service not known")
+
+    monkeypatch.setattr(socket, "getaddrinfo", unknown)
+    e = _real_failure("http://no-such-host.invalid/feed")
+    assert str(e) == "request to http://no-such-host.invalid/feed failed: could not connect" and e.kind == "connect"
+
+
+def test_a_real_connection_that_times_out_still_reads_timed_out(slow_server, monkeypatch):
+    def too_slow(sock, address):
+        raise TimeoutError("timed out")
+
+    monkeypatch.setattr(socket.socket, "connect", too_slow)
+    e = _real_failure("http://127.0.0.1:9/feed")
+    assert str(e) == "request to http://127.0.0.1:9/feed failed: timed out" and e.kind == "timeout"
 
 
 @pytest.mark.parametrize("path", ["/drip", "/stall"])

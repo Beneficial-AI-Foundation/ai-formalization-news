@@ -31,6 +31,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - A slow source at the top of the config can no longer use up the fetch stage on every run and starve the sources after it (issue #39): when the fetch stage runs out of time, the next run starts at the first source that was skipped, or that was cut short after starting with little time left, and wraps around. A source that is slow by itself is not moved to the front, and the first copy of an item in `config/sources.yaml` order is still kept. This needs the previous run's HTTP cache; without it, the run starts from the top of the config ([#45]).
 - When Zulip answers a request with an error message, `meta.json` and the job's public log now say only `Zulip error`: the message could have repeated the bot's key. An HTTP error reads as before. The check that keeps credentials and cookie values out of the published files now also covers cookies set after a recording has stopped, and the hourly job prints the run's log when the run ends, leaving it out when that check finds one. A link left in the data folder is no longer written through ([#50]).
 - The job's public log no longer shows a credential or a cookie value that a server's reply repeats, however the run ends: a line that holds one is replaced by a line that says so, also in the traceback of a source that could not be read or of an error that stopped the run, and in a run without a recording (issue #51). The files of a run without a recording are now searched before they are published, as those of a recorded run already were ([#52]).
+- When a source's server refuses the connection or its address cannot be found, `meta.json` now says "could not connect"; it said "timed out", or "time budget used up" near the end of the fetch stage, where the source then wrongly counted as cut off by it ([#135]).
 
 ## [0.2.0] - 2026-12-08
 
@@ -105,3 +106,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#130]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/130
 [#131]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/131
 [#132]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/132
+[#135]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/135
