@@ -19,3 +19,4 @@ title_starts_with
 parse_iso skip=until-R4
 
 # items
+sort_newest_first skip=unless-ok

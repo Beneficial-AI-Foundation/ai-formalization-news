@@ -18,6 +18,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 - The Lean backend can make a reply's text safe to show in a warning or an error, as the Python job does: links, names and paths quoted, control characters escaped, long texts cut without splitting an escape, and user names and passwords taken out of addresses (issue #18). Nothing calls these functions yet ([#132]).
 - The Lean backend can compute SHA-256, as Python does: it will know the schema's exact version by it, and name the replies in a recording (issue #18). Neither of its hashes, SHA-1 and SHA-256, copies the whole text first. Nothing calls SHA-256 yet ([#130]).
 - `news-lean eval` also answers `parse_iso` (issue #18): the Lean backend reads a date, in every form that Python 3.12 takes, as the same moment to the microsecond, writes it as Python does, and can add, subtract and compare moments ([#137]).
+- The Lean backend has types for the items the job stores and for those of the page's files (issue #18). An item keeps the order of its fields, so files that the job wrote come back byte for byte, and what the page's files add to an item, its place in Top and its group, cannot get into the archive. `news-lean eval` also answers `sort_newest_first`, and every pull request takes every item of the archive, `news.json` and `hidden.json` through these types ([#138]).
 - The Lean backend has its view of the outside world: what a request, a reply, a failure and the clock are, and when a request may still start, by the same rules on time as the Python job, to the last bit (issue #18). A key is held in a form that has no way to be printed, and the values of cookies are taken out of a reply's `Set-Cookie` header; a page can still repeat one elsewhere, which a later piece will search for. Later pieces can be tested on a made-up world, without a network. Nothing sends a request yet ([#139]).
 
 ### Changed
@@ -110,4 +111,5 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#132]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/132
 [#135]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/135
 [#137]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/137
+[#138]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/138
 [#139]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/139

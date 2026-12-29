@@ -174,7 +174,7 @@ def test_python_gives_the_round_trip_fixtures_back():
 
 # ---------- the round-trip script ----------
 
-PASSED = "round trip: 8 files, 1908811 bytes, each written back as it was read"
+PASSED = "round trip: 8 files, 1908811 bytes, each written back as it was read; 1459 rows, each the same through its item type"
 
 
 def _script(*args: str, news_test: str, summary: str = "") -> subprocess.CompletedProcess:
@@ -197,10 +197,13 @@ def test_the_round_trip_script_passes_only_what_the_program_passed(tmp_path):
     assert summary.read_text() == f"- {PASSED}\n"
     result = _roundtrip(tmp_path, str(tmp_path), body="echo 'round trip: news.json: missing' >&2; exit 1")
     assert result.returncode == 1 and "news.json: missing" in result.stderr and "status 1" in result.stderr
-    # A program that exits 0 without the round trip, as an older build does (it ran the tests), or
-    # that had no file to compare.
+    # A data folder without any item: more likely another folder than the data branch.
+    result = _roundtrip(tmp_path, str(tmp_path), body=f"echo '{PASSED.replace('1459', '0')}'")
+    assert result.returncode == 1 and "no item was found" in result.stderr and "old build" not in result.stderr
+    # A program that exits 0 without the round trip, as an older build does (it ran the tests, or left
+    # the rows out), or that had no file to compare.
     for body in ("echo 'all tests passed'", "true", f"echo '{PASSED}'; echo more",
-                 "echo 'round trip: 0 files, 0 bytes, each written back as it was read'"):
+                 f"echo '{PASSED.partition(';')[0]}'", f"echo '{PASSED.replace('1459', '')}'", f"echo '{PASSED.replace('8 files', '0 files')}'"):
         result = _roundtrip(tmp_path, str(tmp_path), body=body)
         assert result.returncode == 1 and "did not do the round trip" in result.stderr, body
 
