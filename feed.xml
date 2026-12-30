@@ -3,23 +3,55 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-30T11:20:26Z</updated>
+ <updated>2026-12-30T12:25:37Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
  <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557</id>
-  <title>La trampa de las líneas de código en pruebas: por qué menos es más. https://jaalonso.github.io/vestigium/…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557" rel="alternate" />
-  <published>2026-12-30T11:15:28Z</published>
-  <updated>2026-12-30T11:15:28Z</updated>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117875203564058232</id>
+  <title>Constructing the number systems in Agda, part 2: the rationals. ~ Rodrigo Geraldo Ribeiro…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117875203564058232" rel="alternate" />
+  <published>2026-12-30T12:14:26Z</published>
+  <updated>2026-12-30T12:14:26Z</updated>
   <author>
    <name>@Jose_A_Alonso@mathstodon.xyz</name>
   </author>
   <category term="social" />
-  <summary type="text">Spanish blog post on the pitfalls of counting lines of code in tests, arguing fewer is better, tagged with interactive theorem proving and formal methods. (#itp on Mathstodon)</summary>
+  <summary type="text">Second part of a blog series constructing number systems in Agda, this one covering the rationals. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117875082800044452</id>
+  <title>PhaseRetrieval: a Lean 4 library. ~ Steffen Carstensen, Jesús Illescas-Fiorito. https://arxiv.org/abs/2612.47156 #LeanProver #LeanLang…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117875082800044452" rel="alternate" />
+  <published>2026-12-30T11:43:44Z</published>
+  <updated>2026-12-30T12:25:37Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">arXiv preprint describing PhaseRetrieval, a Lean 4 library for phase retrieval results. (#leanprover on Mathstodon, and 1 related item)</summary>
+  <content type="text">arXiv preprint describing PhaseRetrieval, a Lean 4 library for phase retrieval results. (#leanprover on Mathstodon)
+
+Related items:
+- PhaseRetrieval: A Phase Retrieval library for results in Lean. ~ Steffen Carstensen, Jesús Illescas-Fiorito… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117875089128338636</content>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557</id>
+  <title>La trampa de las líneas de código en pruebas: por qué menos es más. https://jaalonso.github.io/vestigium/…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557" rel="alternate" />
+  <published>2026-12-30T11:15:28Z</published>
+  <updated>2026-12-30T12:25:37Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Spanish blog post on the pitfalls of counting lines of code in tests, arguing fewer is better, tagged with interactive theorem proving and formal methods. (#itp on Mathstodon, and 1 related item)</summary>
+  <content type="text">Spanish blog post on the pitfalls of counting lines of code in tests, arguing fewer is better, tagged with interactive theorem proving and formal methods. (#itp on Mathstodon)
+
+Related items:
+- The lines-of-code trap in proofs: why less is more. https://jaalonso.github.io/vestigium/en/posts/2026/12/30-la-trampa-de-las-lineas-de-cod… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117875013053693247</content>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117874961266799691</id>
@@ -656,38 +688,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Post pointing to Ryan Kavanagh's SIGBOVIK 2016 paper on UNPRL, Nuprl Proof Re-evaluation Logic, as an example for formal verification discussion. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.39160</id>
-  <title>Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization</title>
-  <link href="https://arxiv.org/abs/2612.39160" rel="alternate" />
-  <published>2026-12-23T14:07:29Z</published>
-  <updated>2026-12-23T14:07:29Z</updated>
-  <author>
-   <name>Danilo Gusicuma</name>
-  </author>
-  <author>
-   <name>Lan Zhang</name>
-  </author>
-  <author>
-   <name>Xin Quan</name>
-  </author>
-  <author>
-   <name>André Freitas</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents Mathformer, a controlled agentic reasoning framework for autoformalizing real-world mathematical proofs that depend on earlier definitions. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897</id>
-  <title>Lean proving platform: software development with Talmenta</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20proving.20platform.3A.20software.20development.20with.20Talmenta/near/654331897" rel="alternate" />
-  <published>2026-12-23T13:56:49Z</published>
-  <updated>2026-12-23T13:56:49Z</updated>
-  <author>
-   <name>Jasper van de Kreeke</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

@@ -1,7 +1,89 @@
 {
  "version": 1,
- "updated": "2026-12-30T11:20:26Z",
+ "updated": "2026-12-30T12:25:37Z",
  "items": [
+  {
+   "id": "u:39c0d7d07feef183",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Constructing the number systems in Agda, part 2: the rationals. ~ Rodrigo Geraldo Ribeiro…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117875203564058232",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-30T12:14:26Z",
+   "fetched": "2026-12-30T12:25:37Z",
+   "source_text": "Constructing the number systems in Agda, part 2: the rationals. ~ Rodrigo Geraldo Ribeiro. https://rodrigogribeiro.github.io/blog/2026/constructing-the-rationals/ #Agda #ITP #Math",
+   "summary": "Second part of a blog series constructing number systems in Agda, this one covering the rationals.",
+   "score": 3,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-agda"
+   ],
+   "same_as": null,
+   "rank": 20828.604761
+  },
+  {
+   "id": "u:2513acc6906b24b4",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "PhaseRetrieval: A Phase Retrieval library for results in Lean. ~ Steffen Carstensen, Jesús Illescas-Fiorito…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117875089128338636",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-30T11:45:20Z",
+   "fetched": "2026-12-30T12:25:37Z",
+   "source_text": "PhaseRetrieval: A Phase Retrieval library for results in Lean. ~ Steffen Carstensen, Jesús Illescas-Fiorito. https://github.com/RWTHAnalysisApplications/PhaseRetrieval #LeanProver #LeanLang #AI4Math",
+   "summary": "Announces PhaseRetrieval, a Lean library formalizing phase retrieval results, with a GitHub repository link.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:b409f108c5c59c99",
+   "group": "u:b409f108c5c59c99",
+   "rank": 20828.583441
+  },
+  {
+   "id": "u:b409f108c5c59c99",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "PhaseRetrieval: a Lean 4 library. ~ Steffen Carstensen, Jesús Illescas-Fiorito. https://arxiv.org/abs/2612.47156 #LeanProver #LeanLang…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117875082800044452",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-30T11:43:44Z",
+   "fetched": "2026-12-30T12:25:37Z",
+   "source_text": "PhaseRetrieval: a Lean 4 library. ~ Steffen Carstensen, Jesús Illescas-Fiorito. https://arxiv.org/abs/2612.47156 #LeanProver #LeanLang #AI4Math",
+   "summary": "arXiv preprint describing PhaseRetrieval, a Lean 4 library for phase retrieval results.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:2513acc6906b24b4",
+   "group": "u:b409f108c5c59c99",
+   "rank": 20828.583441
+  },
+  {
+   "id": "u:a696097079d7fc76",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "The lines-of-code trap in proofs: why less is more. https://jaalonso.github.io/vestigium/en/posts/2026/12/30-la-trampa-de-las-lineas-de-cod…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117875013053693247",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-30T11:25:59Z",
+   "fetched": "2026-12-30T12:25:37Z",
+   "source_text": "The lines-of-code trap in proofs: why less is more. https://jaalonso.github.io/vestigium/en/posts/2026/12/30-la-trampa-de-las-lineas-de-codigo-en-pruebas-por-que-menos-es-mas/ #ITP #AI #FormalMethods",
+   "summary": "Blog post arguing that shorter proofs are not always better, discussing lines of code in formal proofs.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:4abd6c64a64c42c0",
+   "group": "u:4abd6c64a64c42c0",
+   "rank": 20824.469074
+  },
   {
    "id": "u:4abd6c64a64c42c0",
    "type": "social",
@@ -19,6 +101,7 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
+   "group": "u:4abd6c64a64c42c0",
    "rank": 20824.469074
   },
   {
@@ -7093,48 +7176,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20808.954016
-  },
-  {
-   "id": "u:d230deaf9d75d7c6",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked…",
-   "url": "https://mathstodon.xyz/@wewaymethod/117747415115440353",
-   "authors": [
-    "@wewaymethod@mathstodon.xyz"
-   ],
-   "published": "2026-12-07T22:36:09Z",
-   "fetched": "2026-12-07T23:20:15Z",
-   "source_text": "Today I turned 45 and my gift is publicizing my methods for the world to prove with me! The WEWay Method v4.0: 274 results machine-checked in Lean 4 (187 in the core model). Not peer reviewed. https://doi.org/10.5281/zenodo.24953344 #Lean4 #GameTheory #FormalVerification",
-   "summary": "Author publicizes a self-described method whose 274 results are machine-checked in Lean 4; the work is not peer reviewed.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20806.036508
-  },
-  {
-   "id": "arxiv:2612.11972",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "source_id": "arxiv-api",
-   "title": "Beyond Reduction: Formalizing Undecidability Via Effective Inseparability",
-   "url": "https://arxiv.org/abs/2612.11972",
-   "authors": [
-    "Arthur Azevedo de Amorim",
-    "Jeremy Stratton-Smith"
-   ],
-   "published": "2026-12-07T19:26:26Z",
-   "fetched": "2026-12-10T06:37:13Z",
-   "source_text": "Proving the undecidability of a problem is often most easily accomplished by the method of reduction: provide a computable translation from a known undecidable problem into the one of interest. Some problems resist proof by this traditional technique and allow much cleaner proof by the technique of effective inseparability. We contribute a formalization of this theory to two sibling Rocq computability libraries, including two results due to Myhill and Smullyan from the 1950's and 60's showing that each of any pair of effectively inseparable sets are $Σ_0^1$-complete. As a case study, we…",
-   "summary": "Formalizes effective inseparability in two Rocq computability libraries, including Myhill and Smullyan results on Sigma-0-1-complete sets.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20808.810023
   }
  ]
 }

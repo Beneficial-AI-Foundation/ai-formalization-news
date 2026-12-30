@@ -14,6 +14,54 @@
  ],
  "rows": [
   [
+   "u:39c0d7d07feef183",
+   "social",
+   "#itp on Mathstodon",
+   "Constructing the number systems in Agda, part 2: the rationals. ~ Rodrigo Geraldo Ribeiro…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117875203564058232",
+   "2026-12-30T12:14:26Z",
+   "Second part of a blog series constructing number systems in Agda, this one covering the rationals.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:2513acc6906b24b4",
+   "social",
+   "#leanprover on Mathstodon",
+   "PhaseRetrieval: A Phase Retrieval library for results in Lean. ~ Steffen Carstensen, Jesús Illescas-Fiorito…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117875089128338636",
+   "2026-12-30T11:45:20Z",
+   "Announces PhaseRetrieval, a Lean library formalizing phase retrieval results, with a GitHub repository link.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "u:b409f108c5c59c99"
+  ],
+  [
+   "u:b409f108c5c59c99",
+   "social",
+   "#leanprover on Mathstodon",
+   "PhaseRetrieval: a Lean 4 library. ~ Steffen Carstensen, Jesús Illescas-Fiorito. https://arxiv.org/abs/2612.47156 #LeanProver #LeanLang…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117875082800044452",
+   "2026-12-30T11:43:44Z",
+   "arXiv preprint describing PhaseRetrieval, a Lean 4 library for phase retrieval results.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "u:b409f108c5c59c99"
+  ],
+  [
+   "u:a696097079d7fc76",
+   "social",
+   "#itp on Mathstodon",
+   "The lines-of-code trap in proofs: why less is more. https://jaalonso.github.io/vestigium/en/posts/2026/12/30-la-trampa-de-las-lineas-de-cod…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117875013053693247",
+   "2026-12-30T11:25:59Z",
+   "Blog post arguing that shorter proofs are not always better, discussing lines of code in formal proofs.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "u:4abd6c64a64c42c0"
+  ],
+  [
    "u:4abd6c64a64c42c0",
    "social",
    "#itp on Mathstodon",
@@ -23,7 +71,7 @@
    "Spanish blog post on the pitfalls of counting lines of code in tests, arguing fewer is better, tagged with interactive theorem proving and formal methods.",
    "@Jose_A_Alonso@mathstodon.xyz",
    "mathstodon-itp",
-   ""
+   "u:4abd6c64a64c42c0"
   ],
   [
    "u:b33b58cba36af949",
