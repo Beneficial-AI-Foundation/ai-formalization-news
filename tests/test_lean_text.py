@@ -39,6 +39,7 @@ def _script(name: str):
 PYTHONS = {
     # json
     "goldens": "python",
+    "loads_goldens": "python3.12",
 
     # links
     "link_goldens": "python3.12",

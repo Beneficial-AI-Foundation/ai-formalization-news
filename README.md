@@ -229,6 +229,7 @@ Some files are written from Python, the oracle, by these scripts: the Unicode ta
 ```
 # json
 python lean/scripts/goldens.py --check                 # the driver's lines, JSON and floats
+python3.12 lean/scripts/loads_goldens.py --check       # JSON as `json.loads` reads it, for replies and state files
 
 # links
 python3.12 lean/scripts/link_goldens.py --check        # links and ids
