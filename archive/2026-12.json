@@ -153,6 +153,28 @@
    "same_as": "arxiv:2612.42643"
   },
   {
+   "id": "u:575dae7545d75325",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Beating Neural Nets with Code",
+   "url": "https://trinkle23897.github.io/beating-neural-nets",
+   "authors": [
+    "piyh"
+   ],
+   "published": "2026-12-30T06:35:19Z",
+   "fetched": "2026-12-30T15:21:12Z",
+   "source_text": "Link: https://trinkle23897.github.io/beating-neural-nets/. Discussed on Hacker News: 212 points, 70 comments. https://news.ycombinator.com/item?id=51115249",
+   "summary": "Blog post titled \"Beating Neural Nets with Code\", which was discussed on Hacker News with 212 points and 70 comments; the text gives no further detail.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 212,
+    "hn_comments": 70
+   },
+   "same_as": null
+  },
+  {
    "id": "arxiv:2612.47111",
    "type": "paper",
    "source": "arXiv math.HO",
@@ -286,7 +308,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 326,
-    "hn_comments": 214
+    "hn_comments": 215
    },
    "same_as": "u:607b9275a0aeaf72"
   },

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T13:21:23Z",
+ "updated": "2026-12-30T15:21:12Z",
  "items": [
   {
    "id": "u:7b3f8e8b3a0bf1a7",
@@ -166,6 +166,29 @@
    "rank": 20829.613994
   },
   {
+   "id": "u:575dae7545d75325",
+   "type": "blog",
+   "source": "Hacker News (200+ points)",
+   "source_id": "hackernews-top",
+   "title": "Beating Neural Nets with Code",
+   "url": "https://trinkle23897.github.io/beating-neural-nets",
+   "authors": [
+    "piyh"
+   ],
+   "published": "2026-12-30T06:35:19Z",
+   "fetched": "2026-12-30T15:21:12Z",
+   "source_text": "Link: https://trinkle23897.github.io/beating-neural-nets/. Discussed on Hacker News: 212 points, 70 comments. https://news.ycombinator.com/item?id=51115249",
+   "summary": "Blog post titled \"Beating Neural Nets with Code\", which was discussed on Hacker News with 212 points and 70 comments; the text gives no further detail.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 212,
+    "hn_comments": 70
+   },
+   "same_as": null,
+   "rank": 20826.528022
+  },
+  {
    "id": "arxiv:2612.47111",
    "type": "paper",
    "source": "arXiv math.HO",
@@ -309,7 +332,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 326,
-    "hn_comments": 214
+    "hn_comments": 215
    },
    "same_as": "u:607b9275a0aeaf72",
    "group": "zulip:leanprover.zulipchat.com/656078996",
@@ -7157,25 +7180,6 @@
     "hn_comments": 34
    },
    "rank": 20803.0522
-  },
-  {
-   "id": "zulip:leanprover.zulipchat.com/647947555",
-   "type": "lean",
-   "source": "Lean Zulip discussions",
-   "source_id": "lean-zulip-discussions",
-   "title": "New results by Alpöge and anonymous author",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/New.20results.20by.20Alp.C3.B6ge.20and.20anonymous.20author/near/647947555",
-   "authors": [
-    "Chris Birkbeck"
-   ],
-   "published": "2026-12-08T00:05:25Z",
-   "fetched": "2026-12-08T02:25:38Z",
-   "source_text": "Discussed on the Lean Zulip in #general: 22 messages from 9 people. It seems we have more coming from Levent + Claude + ??. There are only statements of results at the moment via this [tweet](https://x.com/__alpoge__/status/2130080183470411888) with the files [here](https://alpo.ge/statements_only.tar.gz). There are no proofs yet, but it seems quite big (list made by codex) :robot: **Diophantine equations and approximation** * **abc and Szpiro.** Explicit abc inequalities over ℚ and number fields, including relative versions. Szpiro-type bounds relate the discriminant and conductor of an…",
-   "summary": "Lean Zulip discussion of a statements-only release of new Diophantine and approximation results by Alpöge and an anonymous author, with no proofs yet.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20806.098499
   }
  ]
 }

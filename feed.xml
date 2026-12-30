@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-30T13:21:23Z</updated>
+ <updated>2026-12-30T15:21:12Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -104,6 +104,18 @@ Related items:
 
 Related items:
 - A fast, formally verified, and trustworthy Wasm compiler arxiv.org · 40 points · 9 comments · HN thread TL;DR The paper presents Unute… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01mb36ae37eay8nwwf4eakgnmh</content>
+ </entry>
+ <entry>
+  <id>https://trinkle23897.github.io/beating-neural-nets</id>
+  <title>Beating Neural Nets with Code</title>
+  <link href="https://trinkle23897.github.io/beating-neural-nets" rel="alternate" />
+  <published>2026-12-30T06:35:19Z</published>
+  <updated>2026-12-30T06:35:19Z</updated>
+  <author>
+   <name>piyh</name>
+  </author>
+  <category term="blog" />
+  <summary type="text">Blog post titled "Beating Neural Nets with Code", which was discussed on Hacker News with 212 points and 70 comments; the text gives no further detail. (Hacker News (200+ points))</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.47111</id>
@@ -673,20 +685,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Preprint by Lazar Milikic et al. on formal theorem proving with Lean world models. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.39405</id>
-  <title>DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing</title>
-  <link href="https://arxiv.org/abs/2612.39405" rel="alternate" />
-  <published>2026-12-23T16:00:19Z</published>
-  <updated>2026-12-23T16:00:19Z</updated>
-  <author>
-   <name>Luan V. Nguyen</name>
-  </author>
-  <author>
-   <name>Hui Zhong</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes DQC-SMT, an SMT framework for joint optimization and formal verification of qubit placement and gate scheduling in distributed quantum computing. (arXiv cs.LO)</summary>
  </entry>
 </feed>
