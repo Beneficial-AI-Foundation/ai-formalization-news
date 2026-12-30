@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-30T12:25:37Z</updated>
+ <updated>2026-12-30T13:21:23Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117875411990483392</id>
+  <title>An AI agent skill that verifies beyond a reasonable doubt that a Lean theorem both says what is claimed and is proven. ~ Jordan Last…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117875411990483392" rel="alternate" />
+  <published>2026-12-30T13:07:27Z</published>
+  <updated>2026-12-30T13:07:27Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Post announcing an AI agent skill that checks a Lean theorem's statement matches its claim and that the theorem is proven, with a GitHub link. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117875203564058232</id>
   <title>Constructing the number systems in Agda, part 2: the rationals. ~ Rodrigo Geraldo Ribeiro…</title>
@@ -676,17 +688,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proposes DQC-SMT, an SMT framework for joint optimization and formal verification of qubit placement and gate scheduling in distributed quantum computing. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://bayes.club/@zerology/117836400726778816</id>
-  <title>As the topic of formal verification pops up regularly recently, this example may sometimes help. Source: Ryan Kavanagh: "UNPRL: Nuprl…</title>
-  <link href="https://bayes.club/@zerology/117836400726778816" rel="alternate" />
-  <published>2026-12-23T15:46:22Z</published>
-  <updated>2026-12-23T15:46:22Z</updated>
-  <author>
-   <name>@zerology@bayes.club</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Post pointing to Ryan Kavanagh's SIGBOVIK 2016 paper on UNPRL, Nuprl Proof Re-evaluation Logic, as an example for formal verification discussion. (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>

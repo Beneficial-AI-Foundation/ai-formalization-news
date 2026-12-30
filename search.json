@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:7b3f8e8b3a0bf1a7",
+   "social",
+   "#leanprover on Mathstodon",
+   "An AI agent skill that verifies beyond a reasonable doubt that a Lean theorem both says what is claimed and is proven. ~ Jordan Last…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117875411990483392",
+   "2026-12-30T13:07:27Z",
+   "Post announcing an AI agent skill that checks a Lean theorem's statement matches its claim and that the theorem is proven, with a GitHub link.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   ""
+  ],
+  [
    "u:39c0d7d07feef183",
    "social",
    "#itp on Mathstodon",
