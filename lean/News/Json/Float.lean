@@ -21,6 +21,9 @@ namespace News.Json
 (`sys.int_info.default_max_str_digits`); the sign does not count. -/
 def pythonDigits : Nat := 4300
 
+/-- Most digits of a whole number the archive keeps (D51; `COUNT_DIGITS` in `news/util.py`). -/
+def countDigits : Nat := 18
+
 private def digitsValue (s : List Char) : Nat :=
   s.foldl (fun n c => n * 10 + (c.toNat - 48)) 0
 

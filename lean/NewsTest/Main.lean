@@ -13,6 +13,7 @@ import NewsTest.Protocol
 -- json
 import NewsTest.Json
 import NewsTest.RoundTrip
+import NewsTest.Loads
 
 -- links
 import NewsTest.Links
@@ -55,6 +56,7 @@ def reports (root : System.FilePath) : Reports := List.flatten [
   -- json
   Json.reports root,
   RoundTrip.reports root,
+  Loads.reports root,
 
   -- links
   Links.reports root,

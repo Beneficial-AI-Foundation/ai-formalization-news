@@ -17,6 +17,9 @@ import News.Json.Write
 import News.Json.Float
 import News.Json.Loose
 import News.Json.Value
+import News.Json.Lex
+import News.Json.Encoding
+import News.Json.Loads
 
 -- links
 import News.Url.Join

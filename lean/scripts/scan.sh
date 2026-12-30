@@ -40,6 +40,10 @@ STRICT=(
   lean/News/Json/Float.lean
   lean/News/Json/Loose.lean
   lean/News/Json/Value.lean
+  lean/News/Json/Lex.lean
+  lean/News/Json/Raw.lean
+  lean/News/Json/Encoding.lean
+  lean/News/Json/Loads.lean
 
   # links
   lean/News/Url/Percent.lean

@@ -187,6 +187,20 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
   their own (D61). Hacker News and
   Hugging Face replies keep a whole number of more than 18 digits as text (`bounded_int`), so long
   ids stay distinct; the other sources read numbers as Python's `json` does.
+  Replies, `seen.json` and `http_cache.json` are read as `json.loads` reads them (D71): the bytes of a
+  reply in UTF-8, UTF-16 or UTF-32, a file in UTF-8 without a byte order mark; the last value of a
+  repeated key in the first one's place; half a surrogate pair kept; and a text refused when it holds a
+  whole number of more than 4,300 digits anywhere, but for the two sources above. The files that
+  describe a recording (`bundle.json`, `events.jsonl`, `produced.json`, `complete.json` and its
+  `meta.json`), the bodies a replay compares, and the `meta.json` in which build mode looks up
+  `counts.archive_total` are read in the same way, except that a key given twice and `NaN`, `Infinity`
+  and `-Infinity` are refused (`_strict_json`). The text Claude writes is read as Pydantic's own JSON
+  reader does, which refuses half a surrogate pair, a number with more than 4,300 digits before its
+  point or exponent, and more than 200 levels (an empty array or object may still stand at the 201st);
+  whatever is wrong with it, the text is refused and the run goes on.
+  How deep `json.loads` goes is a number of Python's build and of the place that calls it: inside a run
+  9,994 levels, and 9,989 in a reply of Claude. The Lean backend has the same two numbers, and within
+  ten levels of them the two backends may differ.
 - `rank` is `round(days + 7 × log2(point_units / 400), 6)`, computed with Python's operations, and
   printed as Python's `json.dumps` prints a float (its shortest round-trip form, such as `0.0` or
   `1.2e-05`). The Lean backend takes `log2(point_units / 400)` from a table of Python's results

@@ -39,9 +39,6 @@ inductive Problem where
   | loneSurrogate
   deriving Repr, BEq
 
-/-- Most digits of a whole number the archive keeps (D51; `COUNT_DIGITS` in `news/util.py`). -/
-def countDigits : Nat := 18
-
 /-- The whole number a lexeme spells under the archive's rule (D51). -/
 def strictWhole? (lexeme : String) : Option Int := whole? countDigits lexeme
 

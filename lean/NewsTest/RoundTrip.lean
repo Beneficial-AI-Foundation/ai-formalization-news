@@ -113,6 +113,7 @@ def problem? (policy : Policy) (bytes : ByteArray) : Option String :=
   | .error (.syntax i) => some s!"not JSON at byte {i}"
   | .error (.tooDeep i) => some s!"nested more than {maxDepth} deep at byte {i}"
   | .error (.repeatedKey i) => some s!"a key given twice at byte {i}"
+  | .error e => some s!"refused for a reason this reader does not have: {repr e}"
   | .ok raw =>
     match check policy raw, toValue policy raw with
     | .ok (), .ok v =>

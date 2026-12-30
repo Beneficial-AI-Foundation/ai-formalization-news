@@ -1,7 +1,7 @@
 /-
 A JSON value whose texts are `String`s and whose numbers are whole numbers or doubles (D59): what a
 policy (`News.Json.Policy`) makes of what the reader gives, and what the writers take. It stands apart
-from `Raw`, whose module holds more than total definitions, so that a strict module can use it (D68).
+from `Raw`, so that a module can use it without the tokens and lexemes of the readers (D68).
 -/
 namespace News.Json
 
