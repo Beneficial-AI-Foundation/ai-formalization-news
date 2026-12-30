@@ -838,15 +838,15 @@ Error kinds, each decided by a rule on the input, in this order:
   text.
 - `unknown_function`: `fn` is not one of the 20 names below, compared exactly.
 - `bad_arguments`: `args` does not fit the function: the wrong number, a value of the wrong JSON
-  type, or a value outside the function's domain (the terms below, and two limits of Python's own:
-  a date `parse_iso` reads whose offset takes it outside years 1 to 9999 in UTC, such as
-  `0001-01-01T00:00:00+01:00`, where `parse_iso` raises `OverflowError`; and a text given to
-  `strip_html` or `clean_line` that holds, as `html.unescape` gets it (for `strip_html`, once its line
-  breaks and tags are taken out), `&#` followed by more than 4,300 decimal digits, which CPython by
-  default refuses to convert; a hex reference has no such limit). The second is decided by that rule
-  on the text, before the call, which then runs with no limit on converting digits, so the answer
-  does not depend on the interpreter's own setting. The driver goes on with the next call. Both
-  limits are follow-ups in `docs/IMPLEMENTATION_NOTES.md` (D56).
+  type, or a value outside the function's domain (the terms below). A date whose
+  offset takes it outside years 1 to 9999 in UTC, such as
+  `0001-01-01T00:00:00+01:00`, is not outside the domain: `parse_iso`
+  answers null for it, as for any date that cannot be read. Neither is a
+  decimal character reference of more than 4,300 digits in a text given to
+  `strip_html` or `clean_line`: leading zeros do not count, so 5,000 of
+  them and then `65` give `A`, and a number past the last character
+  (U+10FFFF) gives U+FFFD, as a hexadecimal reference does. The driver
+  goes on with the next call.
 - `bad_link`: `normalize_url` refuses the link (the rule below), for `normalize_url`, `make_id` and
   `link_id` alike. Only that call decides it: `make_id` and `link_id` then run on the link outside
   it, so a failure after the link normalised is a fault, not a `bad_link`.

@@ -149,7 +149,11 @@ def parse_iso(s: str | None) -> datetime | None:
         return None
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
-    return dt.astimezone(timezone.utc)
+    try:
+        return dt.astimezone(timezone.utc)
+    except OverflowError:
+        # The offset takes it outside years 1 to 9999 in UTC: unreadable, like any bad date.
+        return None
 
 
 def from_struct_time(st: time.struct_time | None) -> datetime | None:
@@ -162,18 +166,41 @@ def from_struct_time(st: time.struct_time | None) -> datetime | None:
         return None
 
 
+_DECIMAL_REFERENCE_RE = re.compile(r"&#([0-9]+)(;?)")
+
+def _unescape(text: str) -> str:
+    """`html.unescape`, without CPython's limit on converting digits.
+
+    A decimal character reference of more than 4,300 digits makes
+    `html.unescape` raise ValueError, where a hexadecimal one is read fine.
+    Decimal references are first written in their shortest form, leading
+    zeros dropped, and a value past the last character (U+10FFFF) as
+    `&#1114112;`, which unescape reads as U+FFFD, as it does a hexadecimal
+    reference past the end. Every other reference is left for
+    `html.unescape` to read as before.
+    """
+
+    def shortest(match: re.Match[str]) -> str:
+        digits = match.group(1).lstrip("0") or "0"
+        if len(digits) > 7 or int(digits) > 0x10FFFF:
+            digits = "1114112"
+        return f"&#{digits}{match.group(2)}"
+
+    return html.unescape(_DECIMAL_REFERENCE_RE.sub(shortest, text))
+
+
 def strip_html(text: str | None) -> str:
     """Remove tags, decode entities and collapse whitespace."""
     if not text:
         return ""
     text = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</div>", " ", text)
     text = _TAG_RE.sub("", text)
-    text = html.unescape(text)
+    text = _unescape(text)
     return _WS_RE.sub(" ", text).strip()
 
 
 def clean_line(text: str | None) -> str:
-    return _WS_RE.sub(" ", html.unescape(text or "")).strip()
+    return _WS_RE.sub(" ", _unescape(text or "")).strip()
 
 
 def truncate(text: str, limit: int) -> str:
