@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:4123aa60eba34a25",
+   "social",
+   "#formalverification on Mathstodon",
+   "A fast, formally verified, and trustworthy Wasm compiler arxiv.org · 40 points · 9 comments · HN thread TL;DR The paper presents Unute…",
+   "https://welley.social/g/hndigest/@best/posts/pt_01mb36ae37eay8nwwf4eakgnmh",
+   "2026-12-30T10:00:52Z",
+   "Describes Unute, a WebAssembly compiler formally verified in the Rocq proof assistant, with its proof developed largely by AI agents.",
+   "@best@welley.social",
+   "mathstodon-formalverification",
+   "arxiv:2612.42643"
+  ],
+  [
    "arxiv:2612.47111",
    "paper",
    "arXiv math.HO",
@@ -395,7 +407,7 @@
    "Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports.",
    "Shun Kashiwa, Sierra Rowley, Daniel Bonkowsky, Vivien Rindisbacher, Shravan Narayan",
    "arxiv-api",
-   ""
+   "arxiv:2612.42643"
   ],
   [
    "arxiv:2612.42469",

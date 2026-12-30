@@ -3,6 +3,27 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:4123aa60eba34a25",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "A fast, formally verified, and trustworthy Wasm compiler arxiv.org · 40 points · 9 comments · HN thread TL;DR The paper presents Unute…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01mb36ae37eay8nwwf4eakgnmh",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-30T10:00:52Z",
+   "fetched": "2026-12-30T10:20:22Z",
+   "source_text": "A fast, formally verified, and trustworthy Wasm compiler arxiv.org · 40 points · 9 comments · HN thread TL;DR The paper presents Unute, described as the first formally verified WebAssembly compiler, written in the Rocq proof assistant with its proof developed largely by AI agents. The authors…",
+   "summary": "Describes Unute, a WebAssembly compiler formally verified in the Rocq proof assistant, with its proof developed largely by AI agents.",
+   "score": 5,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-rocq"
+   ],
+   "same_as": "arxiv:2612.42643"
+  },
+  {
    "id": "arxiv:2612.47111",
    "type": "paper",
    "source": "arXiv math.HO",
@@ -135,7 +156,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 322,
+    "hn_points": 323,
     "hn_comments": 211
    },
    "same_as": "u:607b9275a0aeaf72"

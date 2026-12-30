@@ -3,12 +3,40 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-30T06:29:04Z</updated>
+ <updated>2026-12-30T10:20:22Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.42643</id>
+  <title>A fast, formally verified, and trustworthy Wasm compiler</title>
+  <link href="https://arxiv.org/abs/2612.42643" rel="alternate" />
+  <published>2026-12-26T08:39:07Z</published>
+  <updated>2026-12-30T10:20:22Z</updated>
+  <author>
+   <name>Shun Kashiwa</name>
+  </author>
+  <author>
+   <name>Sierra Rowley</name>
+  </author>
+  <author>
+   <name>Daniel Bonkowsky</name>
+  </author>
+  <author>
+   <name>Vivien Rindisbacher</name>
+  </author>
+  <author>
+   <name>Shravan Narayan</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports. (arXiv cs.PL, and 1 related item)</summary>
+  <content type="text">Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports. (arXiv cs.PL)
+
+Related items:
+- A fast, formally verified, and trustworthy Wasm compiler arxiv.org · 40 points · 9 comments · HN thread TL;DR The paper presents Unute… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01mb36ae37eay8nwwf4eakgnmh</content>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.47111</id>
   <title>Widening Mathematics: On the Two Foci of Mathematics in the Age of AI</title>
@@ -348,30 +376,6 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Two preprints on semisimplicial types in homotopy type theory, with Agda code, one assuming univalence as the only axiom. (#agda on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.42643</id>
-  <title>A fast, formally verified, and trustworthy Wasm compiler</title>
-  <link href="https://arxiv.org/abs/2612.42643" rel="alternate" />
-  <published>2026-12-26T08:39:07Z</published>
-  <updated>2026-12-26T08:39:07Z</updated>
-  <author>
-   <name>Shun Kashiwa</name>
-  </author>
-  <author>
-   <name>Sierra Rowley</name>
-  </author>
-  <author>
-   <name>Daniel Bonkowsky</name>
-  </author>
-  <author>
-   <name>Vivien Rindisbacher</name>
-  </author>
-  <author>
-   <name>Shravan Narayan</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports. (arXiv cs.PL)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.42469</id>
