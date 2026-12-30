@@ -20,7 +20,9 @@ from typing import Any
 
 from news import claude
 from news.config import ROOT, load_config
+from news.keys import usable_keys
 from news.store import Archive
+from news.util import exclusive_run
 
 # US dollars per million tokens, prompts up to 100K tokens (Anthropic model table, November 2026).
 PRICES = {
@@ -120,6 +122,8 @@ def report(result: dict[str, Any], models: list[str]) -> str:
     return "\n".join(out) + "\n"
 
 
+@exclusive_run("compare_models")
+@usable_keys()
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--models", nargs=2, default=["claude-haiku-5-5", "claude-sonnet-5-5"])

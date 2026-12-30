@@ -249,14 +249,18 @@ def test_a_reply_closed_after_the_limit_is_not_accepted(clock):
     assert str(_fails(http)) == f"request to {URL} failed: time budget used up" and http.pending == {}
 
 
-@pytest.mark.parametrize("left,phrase,attempts", [(None, "timed out", 3), (5, "time budget used up", 1)])
-def test_a_read_timeout_on_a_redirect_body_reads_as_a_timeout(clock, left, phrase, attempts):
-    """requests reads a redirect's body itself and wraps its read timeout in a ConnectionError."""
-    def redirect():
-        return 302, {"Location": "/next"}, FakeRaw([], error=urllib3.exceptions.ReadTimeoutError(None, URL, "Read timed out."))
+def test_a_redirect_is_followed_without_reading_its_body(clock):
+    """Neither a body that never comes nor one of any size stands in the way (D74)."""
+    stuck = FakeRaw([], error=urllib3.exceptions.ReadTimeoutError(None, URL, "Read timed out."))
+    endless = FakeRaw([b"x" * 1000] * 1000)
+    http, adapter = _client([(302, {"Location": "/next"}, stuck), (301, {"Location": "/last"}, endless), (200, {}, b"ok")])
+    assert http.get(URL).content == b"ok" and len(endless.chunks) == 1000 and stuck.closed and endless.closed
+    assert [s["url"] for s in adapter.sent] == [URL, "https://e.org/next", "https://e.org/last"]
 
-    http, adapter = _client([redirect() for _ in range(3)], Deadline.after(left) if left else None)
-    assert str(_fails(http)) == f"request to {URL} failed: {phrase}" and len(adapter.sent) == attempts
+
+def test_a_reply_of_3xx_that_leads_nowhere_keeps_its_body(clock):
+    http, _ = _client([(302, {"Location": ""}, b"here"), (300, {}, b"or here")])
+    assert [http.get(URL).content for _ in range(2)] == [b"here", b"or here"]
 
 
 def test_a_long_address_leaves_room_for_the_reason(clock):
@@ -504,10 +508,10 @@ def test_a_retry_repeats_the_whole_redirect_chain(slow_server):
     assert resp.content == b"y" * 25 and _Slow.paths == ["/redir", "/current", "/redir", "/current"]
 
 
-def test_a_cookie_from_a_retried_reply_is_sent_with_the_retry(slow_server):
-    """As any cookie a reply sets: the session keeps it for the rest of the run (D54)."""
+def test_a_cookie_from_a_retried_reply_is_not_sent_with_the_retry(slow_server):
+    """No cookie is kept (D74)."""
     assert HttpClient().get(slow_server + "/cookie").content == b"y" * 25
-    assert _Slow.paths == ["/cookie", "/cookie"] and _Slow.cookies == [None, "k=v"]
+    assert _Slow.paths == ["/cookie", "/cookie"] and _Slow.cookies == [None, None]
 
 
 def test_injected_session_makes_no_retries_of_its_own(slow_server):
@@ -864,25 +868,22 @@ def test_claude_requests_end_480_s_after_the_run_starts(clock, tmp_path, at, sen
 
 
 def test_a_claude_attempt_in_flight_can_end_well_after_the_end(clock, tmp_path, anthropic_key):
-    """The end is a cutoff for starting attempts (D54). A request starts with 10 s left; the SDK
-    follows two redirects, each hop with the same 10 s timeout, and each answer comes 9 s after
-    its request, so the reply arrives 17 s after the end. It is used, and no later request (the
-    same-story check) starts."""
+    """The end is a cutoff for starting attempts (D54). A request starts with 10 s left, which is the
+    limit of each of its steps, not of all together: connecting, sending and reading take 27 s, so
+    the reply arrives 17 s after the end. It is used, and no later request (the same-story check)
+    starts."""
     sent = []
 
     def handler(request):
         sent.append((str(request.url), request.extensions["timeout"]["read"]))
-        clock.advance(9)
-        if len(sent) < 3:
-            return httpx2.Response(307, headers={"location": f"https://api.anthropic.com/v1/messages?hop={len(sent)}"})
+        clock.advance(27)
         return _message(json.loads(request.content))
 
-    client = claude.make_client("anthropic", http_client=httpx2.Client(transport=httpx2.MockTransport(handler),
-                                                                       follow_redirects=True))
+    client = claude.make_client("anthropic", http_client=claude.HttpClient(transport=httpx2.MockTransport(handler)))
     start = clock.now
     meta = _run(tmp_path, _SlowFetch(clock, 470), cfg=_only("xena"), use_claude=True, claude_client=client)
-    assert [t for _, t in sent] == [pytest.approx(10)] * 3 and clock.now - (start + 480) == pytest.approx(17)
-    assert meta["claude"]["judged"] > 0 and len(sent) == 3  # the same-story check sent nothing
+    assert [t for _, t in sent] == [pytest.approx(10)] and clock.now - (start + 480) == pytest.approx(17)
+    assert meta["claude"]["judged"] > 0 and len(sent) == 1  # the same-story check sent nothing
     assert any(e.startswith("time budget used up;") and "same-story check" in e for e in meta["claude"]["errors"])
 
 
@@ -1031,7 +1032,7 @@ class _Api:
         return step if step is not None else _message(json.loads(request.content))
 
     def client(self, route="anthropic"):
-        return claude.make_client(route, http_client=httpx2.Client(transport=httpx2.MockTransport(self)))
+        return claude.make_client(route, http_client=claude.HttpClient(transport=httpx2.MockTransport(self)))
 
 
 @pytest.fixture
@@ -1071,7 +1072,7 @@ def _times_out_at_the_end(clock):
     def handler(request):
         clock.advance(request.extensions["timeout"]["read"])  # the attempt uses all its time
         raise httpx2.ReadTimeout("slow")
-    return claude.make_client("anthropic", http_client=httpx2.Client(transport=httpx2.MockTransport(handler)))
+    return claude.make_client("anthropic", http_client=claude.HttpClient(transport=httpx2.MockTransport(handler)))
 
 
 def test_no_fallback_is_recorded_when_no_openrouter_request_can_start(clock, anthropic_key, monkeypatch):
@@ -1111,7 +1112,7 @@ def test_fallback_is_recorded_only_when_its_first_request_starts(clock, anthropi
 def test_fallback_to_a_closed_client_is_recorded_as_attempted(clock, anthropic_key, monkeypatch):
     """`fallback` means an OpenRouter request was attempted: here its client cannot send at all."""
     monkeypatch.setenv("OPENROUTER_API_KEY", "or-test")
-    closed = httpx2.Client(transport=httpx2.MockTransport(lambda request: _message(json.loads(request.content))))
+    closed = claude.HttpClient(transport=httpx2.MockTransport(lambda request: _message(json.loads(request.content))))
     closed.close()
     backup = claude.make_client("openrouter", http_client=closed)
     r = claude.judge(ITEMS, load_config().claude, client=FakeClaude(error=_status_error(529, None)),
@@ -1148,7 +1149,7 @@ def test_a_reply_with_malformed_fields_reads_unexpected_reply(clock, anthropic_k
         return httpx2.Response(200, json=reply)
 
     r = claude.judge(ITEMS, load_config().claude, client=claude.make_client(
-        "anthropic", http_client=httpx2.Client(transport=httpx2.MockTransport(handler))))
+        "anthropic", http_client=claude.HttpClient(transport=httpx2.MockTransport(handler))))
     assert r.errors == [f"unexpected reply (items: {', '.join(i['id'] for i in ITEMS)})"]
     assert (r.requests, r.input_tokens, r.output_tokens) == (0, 0, 0) and not r.judgements
 
@@ -1162,7 +1163,7 @@ def test_a_run_with_a_malformed_reply_still_publishes_through_openrouter(tmp_pat
         reply["content"] = [{"type": "text", "text": None}]
         return httpx2.Response(200, json=reply)
 
-    primary = anthropic.Anthropic(http_client=httpx2.Client(transport=httpx2.MockTransport(handler)), max_retries=0)
+    primary = anthropic.Anthropic(http_client=claude.HttpClient(transport=httpx2.MockTransport(handler)), max_retries=0)
     meta = _run(tmp_path, FixtureFetcher(), cfg=_only("xena"), use_claude=True, claude_client=primary)
     written = json.loads((tmp_path / "data" / "meta.json").read_text())
     assert written["claude"]["fallback"] is True and written["claude"]["judged"] > 0
@@ -1244,7 +1245,7 @@ def test_standalone_judge_has_time_for_one_retry_after_a_timeout(clock, anthropi
             raise httpx2.ReadTimeout("slow")
         return _message(json.loads(request.content))
 
-    client = claude.make_client("anthropic", http_client=httpx2.Client(transport=httpx2.MockTransport(handler)))
+    client = claude.make_client("anthropic", http_client=claude.HttpClient(transport=httpx2.MockTransport(handler)))
     r = claude.judge(ITEMS, load_config().claude, client=client)
     assert claude.BUDGET_SECONDS == 300 and sent == [120, 120] and len(clock.waits) == 1
     assert set(r.judgements) == {i["id"] for i in ITEMS} and r.errors == []
@@ -1267,7 +1268,7 @@ def test_injected_sdk_client_makes_no_retries_of_its_own(clock, anthropic_key):
     """A client built elsewhere keeps the SDK's two retries; the step turns them off, so the wire
     sees our two attempts, not six (and no SDK sleep, which would fail this test)."""
     api = _Api([_api_error(500, message="Internal error", kind="api_error")] * 9)
-    client = anthropic.Anthropic(http_client=httpx2.Client(transport=httpx2.MockTransport(api)))
+    client = anthropic.Anthropic(http_client=claude.HttpClient(transport=httpx2.MockTransport(api)))
     assert client.max_retries == 2
     r = claude.judge(ITEMS, load_config().claude, client=client, deadline=Deadline.after(400))
     assert len(api.sent) == 2 and r.errors[0].startswith("HTTP 500 api_error: Internal error (items:")

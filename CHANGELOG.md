@@ -25,6 +25,7 @@ All notable changes to the AI and formalization news site are recorded here: wha
 ### Changed
 
 - `docs/LEAN_BACKEND.md` now states the rules the Python changes of phase 0 settled, which the Lean backend must follow: how a row with a bad link or text is skipped and where it is reported, the config rules and the list of title starts (so the Lean backend needs no regular-expression engine), the time limits and retries, and the fixed wording of errors and warnings ([#41]).
+- The hourly update asks more plainly (D74): it keeps no cookies, sends no prompt on when Claude's address redirects, and takes no reply of more than 32 MiB (it fails as "reply too large"). A key that no request can carry, or an address for Claude without encryption, counts as missing: the job's log says so, and the site is still updated. ([#141])
 
 ### Fixed
 
@@ -115,3 +116,4 @@ The first tagged release: the site as it has run since 23 November 2026.
 [#138]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/138
 [#139]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/139
 [#140]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/140
+[#141]: https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/141

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+from contextlib import nullcontext
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Callable
@@ -21,6 +22,7 @@ from news.config import ROOT, Config, load_config, load_synonyms
 from news.dedup import SeenStore, make_id, title_key
 from news.fetch import DEFAULT_MAX_AGE_DAYS, FETCH_SECONDS, fetch_sources
 from news.groups import CHECK_LIMIT, plan_check, unchecked
+from news.keys import usable_keys
 from news.keywords import compile_keywords, item_matches
 from news.net import HttpClient
 from news.rank import with_coverage
@@ -77,8 +79,10 @@ def run(
 ) -> dict[str, Any]:
     """One run. One run per process: a second, started in another thread while one (or a
     recording or replay) is in progress, is refused before it starts (D55). `synonyms_path` reads
-    the synonyms from that file instead of config/search_synonyms.yaml, still after the start."""
-    with util.exclusive_run("run"):
+    the synonyms from that file instead of config/search_synonyms.yaml, still after the start.
+    A key that no request can carry counts as missing (`usable_keys`, D74), but not in a replay:
+    the environment is then the recording's."""
+    with util.exclusive_run("run"), nullcontext() if util.replaying() else usable_keys(log):
         return _run(cfg, data_dir=data_dir, http=http, now=now, use_claude=use_claude, claude_client=claude_client,
                     ignore_schedule=ignore_schedule, synonyms=synonyms, fetcher=fetcher, log=log,
                     synonyms_path=synonyms_path)

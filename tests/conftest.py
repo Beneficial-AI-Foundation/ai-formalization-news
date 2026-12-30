@@ -3,6 +3,7 @@ time: `time.sleep` fails, and the run's own waits (`news.util.sleep`) return at 
 
 from __future__ import annotations
 
+import http.cookiejar
 import socket
 import time
 from datetime import datetime, timezone
@@ -14,9 +15,10 @@ import pytest
 import requests
 import urllib3
 
-from news import util
+from news import net, util
 from news.claude import MATCH_PROMPT
 from news.config import load_config
+from news.keys import CREDENTIALS
 from news.net import FetchError
 from news.sources import (SourceResult, arxiv, arxiv_rss, feed, github_releases, github_repos, hackernews, hf_papers,
                           zulip)
@@ -36,6 +38,7 @@ PARSERS = {
 
 
 REAL_CONNECT = socket.socket.connect
+REAL_CREATE_CONNECTION = socket.create_connection
 
 
 @pytest.fixture(autouse=True)
@@ -65,7 +68,20 @@ def loopback(monkeypatch):
             raise RuntimeError("tests must not use the network")
         return REAL_CONNECT(sock, address)
 
+    def create_connection(address, *args, **kwargs):  # Claude's client connects this way
+        if address[0] != "127.0.0.1":
+            raise RuntimeError("tests must not use the network")
+        return REAL_CREATE_CONNECTION(address, *args, **kwargs)
+
     monkeypatch.setattr(socket.socket, "connect", connect)
+    monkeypatch.setattr(socket, "create_connection", create_connection)
+
+
+@pytest.fixture
+def cookies_kept(monkeypatch):
+    """The run keeps cookies, as it did before D74, for a recording as one made then. `replay_clean` replays it by
+    today's rule."""
+    monkeypatch.setattr(net, "no_cookies", http.cookiejar.DefaultCookiePolicy)
 
 
 @pytest.fixture(autouse=True)
@@ -130,17 +146,20 @@ class FakeRaw:
     read returns the next chunk and moves `clock` on by `per_read` seconds (one number, or one per
     read, the last repeated); `error` is raised once the chunks are used up. `connection.sock`
     records the socket timeouts set before each read. Closing takes `close_delay` seconds.
-    `stream` is how `requests` itself reads a body (a redirect's, before following it)."""
+    `stream` is how `requests` itself reads a body (a redirect's, before following it); a closed
+    one gives nothing more, as urllib3's does."""
 
     def __init__(self, chunks: list[bytes], clock: FakeClock | None = None, per_read: float | list[float] = 0.0,
                  error: Exception | None = None, close_delay: float = 0.0):
         self.chunks, self.clock, self.error, self.close_delay = list(chunks), clock, error, close_delay
         self.per_read = list(per_read) if isinstance(per_read, list) else [per_read]
-        self.reads = 0
+        self.reads, self.closed = 0, False
         self.status, self.reason, self.headers = 200, "OK", {}
         self.connection = SimpleNamespace(sock=FakeSock())
 
     def read1(self, amt=None, decode_content=None) -> bytes:
+        if self.closed:
+            return b""
         self.reads += 1
         if self.clock is not None:
             self.clock.advance(self.per_read[min(self.reads, len(self.per_read)) - 1])
@@ -151,12 +170,13 @@ class FakeRaw:
         return b""
 
     def stream(self, amt=None, decode_content=None):
-        while self.chunks:
+        while self.chunks and not self.closed:
             yield self.chunks.pop(0)
-        if self.error is not None:
+        if self.error is not None and not self.closed:
             raise self.error
 
     def close(self) -> None:
+        self.closed = True
         if self.clock is not None and self.close_delay:
             self.clock.advance(self.close_delay)
             self.close_delay = 0.0
@@ -198,10 +218,9 @@ def scripted_session(script) -> tuple[requests.Session, ScriptedAdapter]:
 
 @pytest.fixture(autouse=True)
 def no_api_keys(monkeypatch):
-    """Keys and switches from the developer's shell must not change which route or
-    model a test sees; tests that need them set them."""
-    for name in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL", "OPENROUTER_API_KEY",
-                 "CLAUDE_MODEL", "USE_CLAUDE"):
+    """Keys and switches from the developer's shell must not change what a test sees or records, nor
+    be shown by one that fails; tests that need them set them."""
+    for name in (*CREDENTIALS, "ANTHROPIC_BASE_URL", "CLAUDE_MODEL", "USE_CLAUDE"):
         monkeypatch.delenv(name, raising=False)
 
 

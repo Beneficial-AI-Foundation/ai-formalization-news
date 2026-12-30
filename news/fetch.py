@@ -16,11 +16,12 @@ from zoneinfo import ZoneInfo
 
 from news.config import Config, Source, load_config
 from news.dedup import make_id, normalize_url
+from news.keys import usable_keys
 from news.keywords import compile_keywords
 from news.net import FetchError, HttpClient
 from news.sources import FetchContext, SourceResult, fetcher_for
 from news.store import Validator, row_problem
-from news.util import LINK_LIMIT, MIN_ATTEMPT_SECONDS, Deadline, clip, iso, parse_iso, quoted, \
+from news.util import LINK_LIMIT, MIN_ATTEMPT_SECONDS, Deadline, clip, exclusive_run, iso, parse_iso, quoted, \
     unwritable_text, utcnow, writable
 
 US_EASTERN = ZoneInfo("America/New_York")
@@ -301,6 +302,8 @@ def fetch_sources(
     return [reports[src.id] for src in enabled]
 
 
+@exclusive_run("fetch")
+@usable_keys()
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true", help="fetch and print only; never write (the only mode)")

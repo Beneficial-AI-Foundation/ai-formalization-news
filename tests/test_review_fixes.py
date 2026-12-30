@@ -40,7 +40,7 @@ def _sdk_client(replies: list[dict]):
             body["stop_details"] = {"type": "refusal", "category": "cyber", "explanation": "test"}
         return httpx2.Response(200, json=body)
 
-    client = anthropic.Anthropic(api_key="test", max_retries=0, http_client=httpx2.Client(transport=httpx2.MockTransport(handler)))
+    client = anthropic.Anthropic(api_key="test", max_retries=0, http_client=claude.HttpClient(transport=httpx2.MockTransport(handler)))
     return client, sent
 
 
