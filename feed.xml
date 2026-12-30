@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-30T15:21:12Z</updated>
+ <updated>2026-12-30T21:20:59Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -446,6 +446,18 @@ Related items:
   <summary type="text">A repository update adding December 25 mathematics manuscripts and accompanying Lean formalizations. (OpenAI math (GitHub))</summary>
  </entry>
  <entry>
+  <id>https://isa-afp.org/entries/Bruck_Ryser_Chowla.html</id>
+  <title>The Bruck-Ryser-Chowla Theorem</title>
+  <link href="https://isa-afp.org/entries/Bruck_Ryser_Chowla.html" rel="alternate" />
+  <published>2026-12-27T00:00:00Z</published>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <author>
+   <name>Archive of Formal Proofs</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Archive of Formal Proofs entry formalizing the Bruck-Ryser-Chowla theorem in a proof assistant. (Archive of Formal Proofs)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@mltt/117854828429315020</id>
   <title>Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in…</title>
   <link href="https://mathstodon.xyz/@mltt/117854828429315020" rel="alternate" />
@@ -673,17 +685,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Isabelle/HOL formalization of Kirchhoff's matrix-tree theorem, published in the Archive of Formal Proofs by Carles Marín. (#itp on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117836530764364056</id>
-  <title>Formal theorem proving with Lean world models. ~ Lazar Milikic et al. https://arxiv.org/abs/2612.34760 #LeanProver #LeanLang #AI #Math</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117836530764364056" rel="alternate" />
-  <published>2026-12-23T16:19:26Z</published>
-  <updated>2026-12-23T16:19:26Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Preprint by Lazar Milikic et al. on formal theorem proving with Lean world models. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

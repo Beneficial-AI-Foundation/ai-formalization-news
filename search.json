@@ -482,6 +482,18 @@
    ""
   ],
   [
+   "u:e298247e75041d23",
+   "paper",
+   "Archive of Formal Proofs",
+   "The Bruck-Ryser-Chowla Theorem",
+   "https://isa-afp.org/entries/Bruck_Ryser_Chowla.html",
+   "2026-12-27T00:00:00Z",
+   "Archive of Formal Proofs entry formalizing the Bruck-Ryser-Chowla theorem in a proof assistant.",
+   "",
+   "afp",
+   ""
+  ],
+  [
    "u:412c1ae152332af6",
    "social",
    "#agda on Mathstodon",

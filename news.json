@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T15:21:12Z",
+ "updated": "2026-12-30T21:20:59Z",
  "items": [
   {
    "id": "u:7b3f8e8b3a0bf1a7",
@@ -182,8 +182,8 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 287,
-    "hn_comments": 90
+    "hn_points": 296,
+    "hn_comments": 93
    },
    "same_as": null,
    "rank": 20826.528022
@@ -800,6 +800,23 @@
    "relevant": true,
    "same_as": null,
    "rank": 20825.381809
+  },
+  {
+   "id": "u:e298247e75041d23",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "The Bruck-Ryser-Chowla Theorem",
+   "url": "https://isa-afp.org/entries/Bruck_Ryser_Chowla.html",
+   "authors": [],
+   "published": "2026-12-27T00:00:00Z",
+   "fetched": "2026-12-30T21:20:59Z",
+   "source_text": "The Bruck-Ryser-Chowla Theorem in the AFP",
+   "summary": "Archive of Formal Proofs entry formalizing the Bruck-Ryser-Chowla theorem in a proof assistant.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20825.094738
   },
   {
    "id": "u:412c1ae152332af6",
@@ -7157,29 +7174,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20806.329483
-  },
-  {
-   "id": "u:92d990962796c55e",
-   "type": "news",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-   "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-   "authors": [
-    "FrickHazard"
-   ],
-   "published": "2026-12-08T00:30:19Z",
-   "fetched": "2026-12-08T02:25:38Z",
-   "source_text": "Link: https://github.com/FrickHazard/typescript-riemann-hypothesis. All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
-   "summary": "A GitHub project claims to encode a Riemann Hypothesis proof as TypeScript types, checked by a single tsc build; the text gives no verification details.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "engagement": {
-    "hn_points": 86,
-    "hn_comments": 34
-   },
-   "rank": 20803.0522
   }
  ]
 }
