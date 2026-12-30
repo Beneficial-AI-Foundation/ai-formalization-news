@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-30T21:20:59Z</updated>
+ <updated>2026-12-30T22:20:19Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117877534435934966</id>
+  <title>Grace: a systems language that proves its own code https://grace.egoist.dev/ Comments: https://news.ycombinator.com/item?id=51124433…</title>
+  <link href="https://mastodon.social/@h4ckernews/117877534435934966" rel="alternate" />
+  <published>2026-12-30T22:07:13Z</published>
+  <updated>2026-12-30T22:07:13Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Short Mastodon post linking to Grace, a systems language described as proving its own code, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117875411990483392</id>
   <title>An AI agent skill that verifies beyond a reasonable doubt that a Lean theorem both says what is claimed and is proven. ~ Jordan Last…</title>
@@ -673,17 +685,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A user reports that an OpenAI model with a special access tier refused to break an XOR cipher in a CTF challenge, and refused to analyse a binary once crypto… (Hacker News (200+ points))</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117836677941028659</id>
-  <title>Kirchhoff's matrix-tree theorem (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html #IsabelleHOL…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117836677941028659" rel="alternate" />
-  <published>2026-12-23T16:56:52Z</published>
-  <updated>2026-12-23T16:56:52Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Isabelle/HOL formalization of Kirchhoff's matrix-tree theorem, published in the Archive of Formal Proofs by Carles Marín. (#itp on Mathstodon)</summary>
  </entry>
 </feed>

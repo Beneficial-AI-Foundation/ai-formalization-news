@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:e21365a02a6c0281",
+   "social",
+   "#formalverification on Mathstodon",
+   "Grace: a systems language that proves its own code https://grace.egoist.dev/ Comments: https://news.ycombinator.com/item?id=51124433…",
+   "https://mastodon.social/@h4ckernews/117877534435934966",
+   "2026-12-30T22:07:13Z",
+   "Short Mastodon post linking to Grace, a systems language described as proving its own code, with a Hacker News discussion link.",
+   "@h4ckernews@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:7b3f8e8b3a0bf1a7",
    "social",
    "#leanprover on Mathstodon",
