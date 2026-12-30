@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-30T10:20:22Z</updated>
+ <updated>2026-12-30T11:20:26Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557</id>
+  <title>La trampa de las líneas de código en pruebas: por qué menos es más. https://jaalonso.github.io/vestigium/…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557" rel="alternate" />
+  <published>2026-12-30T11:15:28Z</published>
+  <updated>2026-12-30T11:15:28Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Spanish blog post on the pitfalls of counting lines of code in tests, arguing fewer is better, tagged with interactive theorem proving and formal methods. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117874961266799691</id>
+  <title>Prove responsibly in 2027 (Please measure what matters for formal assurance). ~ Adam Chlipala…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117874961266799691" rel="alternate" />
+  <published>2026-12-30T11:12:49Z</published>
+  <updated>2026-12-30T11:12:49Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Adam Chlipala's Substack essay urging provers to measure what matters for formal assurance. (#itp on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.42643</id>
   <title>A fast, formally verified, and trustworthy Wasm compiler</title>
@@ -665,32 +689,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A Lean Zulip post announcing a plan to develop another Lean-based proving platform for the mathematical community, with vague motivation about collaboration. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.39040</id>
-  <title>Proceedings 14th and 15th International Workshop on Theorem proving components for Educational software</title>
-  <link href="https://arxiv.org/abs/2612.39040" rel="alternate" />
-  <published>2026-12-23T12:57:38Z</published>
-  <updated>2026-12-23T12:57:38Z</updated>
-  <author>
-   <name>Walther Neuper</name>
-  </author>
-  <author>
-   <name>Jørgen Villadsen</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Joint proceedings of the ThEdu'25 and ThEdu'26 workshops on theorem proving components for educational software. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Mathlib.20roadmap.20experiment/near/654271679</id>
-  <title>Mathlib roadmap experiment</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/113486-General.20announcements/topic/Mathlib.20roadmap.20experiment/near/654271679" rel="alternate" />
-  <published>2026-12-23T10:19:19Z</published>
-  <updated>2026-12-23T10:19:19Z</updated>
-  <author>
-   <name>Michael Rothgang</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Mathlib maintainers announce an experiment using roadmaps to plan and review semi-large contributions, typically spanning 10-100 pull requests. (Lean Zulip announcements)</summary>
  </entry>
 </feed>

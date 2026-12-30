@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updated": "2026-12-30T10:20:22Z",
+ "updated": "2026-12-30T11:20:26Z",
  "items": [
+  {
+   "id": "u:4abd6c64a64c42c0",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "La trampa de las líneas de código en pruebas: por qué menos es más. https://jaalonso.github.io/vestigium/…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-30T11:15:28Z",
+   "fetched": "2026-12-30T11:20:26Z",
+   "source_text": "La trampa de las líneas de código en pruebas: por qué menos es más. https://jaalonso.github.io/vestigium/ https://jaalonso.github.io/vestigium/posts/2026/12/30-la-trampa-de-las-lineas-de-codigo-en-pruebas-por-que-menos-es-mas/ #ITP #AI #FormalMethods",
+   "summary": "Spanish blog post on the pitfalls of counting lines of code in tests, arguing fewer is better, tagged with interactive theorem proving and formal methods.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20824.469074
+  },
+  {
+   "id": "u:b33b58cba36af949",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Prove responsibly in 2027 (Please measure what matters for formal assurance). ~ Adam Chlipala…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117874961266799691",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-30T11:12:49Z",
+   "fetched": "2026-12-30T11:20:26Z",
+   "source_text": "Prove responsibly in 2027 (Please measure what matters for formal assurance). ~ Adam Chlipala. https://stng.substack.com/p/prove-responsibly-in-2027 #ITP #AI #FormalMethods",
+   "summary": "Adam Chlipala's Substack essay urging provers to measure what matters for formal assurance.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20828.561971
+  },
   {
    "id": "u:4123aa60eba34a25",
    "type": "social",
@@ -169,7 +207,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 323,
-    "hn_comments": 211
+    "hn_comments": 213
    },
    "same_as": "u:607b9275a0aeaf72",
    "group": "zulip:leanprover.zulipchat.com/656078996",
@@ -7097,51 +7135,6 @@
    ],
    "same_as": null,
    "rank": 20808.810023
-  },
-  {
-   "id": "arxiv:2612.13303",
-   "type": "paper",
-   "source": "Hugging Face Daily Papers",
-   "source_id": "hf-daily-papers",
-   "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
-   "url": "https://arxiv.org/abs/2612.13303",
-   "authors": [
-    "Zhou Ziheng",
-    "Demetri Terzopoulos",
-    "Ying Nian Wu"
-   ],
-   "published": "2026-12-07T19:00:00Z",
-   "fetched": "2026-12-09T09:27:16Z",
-   "source_text": "1 upvotes on Hugging Face. Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit together, while still being able to follow any step correctly when they need to. Our starting point is that understanding is compression for a particular reader. Writing this as a rate distortion problem, we identify four choices that must be made before any compression…",
-   "summary": "Proposes a rate-distortion framework for compressing a 71k-line Lean proof of the Riemann Hypothesis into concise human-readable mathematical language.",
-   "score": 4,
-   "relevant": true,
-   "engagement": {
-    "hf_upvotes": 1
-   },
-   "same_as": null,
-   "rank": 20808.854588
-  },
-  {
-   "id": "arxiv:2612.11211",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "source_id": "arxiv-api",
-   "title": "Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance",
-   "url": "https://arxiv.org/abs/2612.11211",
-   "authors": [
-    "Vishnu Narayanan Anilkumar",
-    "Abhijith Babu",
-    "Nandana Thilak"
-   ],
-   "published": "2026-12-07T14:43:28Z",
-   "fetched": "2026-12-09T06:36:57Z",
-   "source_text": "Moving an application to post-quantum cryptography requires changes to its code, key formats, protocols, and deployment. Large language models can help with this work, but a successful patch leaves important questions unanswered: were all relevant assets found, were their replacements used correctly, and will the changed system still satisfy its security requirements? We survey AI-assisted cryptographic asset discovery, migration, and verification through these questions. The scoping review covers 107 sources, bringing together direct AI/PQC studies, cryptographic analysis and repair tools…",
-   "summary": "Survey of AI-assisted cryptographic asset discovery, migration and verification for moving applications to post-quantum cryptography.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20805.708256
   }
  ]
 }

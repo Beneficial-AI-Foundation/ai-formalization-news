@@ -3,6 +3,42 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:4abd6c64a64c42c0",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "La trampa de las líneas de código en pruebas: por qué menos es más. https://jaalonso.github.io/vestigium/…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-30T11:15:28Z",
+   "fetched": "2026-12-30T11:20:26Z",
+   "source_text": "La trampa de las líneas de código en pruebas: por qué menos es más. https://jaalonso.github.io/vestigium/ https://jaalonso.github.io/vestigium/posts/2026/12/30-la-trampa-de-las-lineas-de-codigo-en-pruebas-por-que-menos-es-mas/ #ITP #AI #FormalMethods",
+   "summary": "Spanish blog post on the pitfalls of counting lines of code in tests, arguing fewer is better, tagged with interactive theorem proving and formal methods.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:b33b58cba36af949",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Prove responsibly in 2027 (Please measure what matters for formal assurance). ~ Adam Chlipala…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117874961266799691",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-30T11:12:49Z",
+   "fetched": "2026-12-30T11:20:26Z",
+   "source_text": "Prove responsibly in 2027 (Please measure what matters for formal assurance). ~ Adam Chlipala. https://stng.substack.com/p/prove-responsibly-in-2027 #ITP #AI #FormalMethods",
+   "summary": "Adam Chlipala's Substack essay urging provers to measure what matters for formal assurance.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:4123aa60eba34a25",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -157,7 +193,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 323,
-    "hn_comments": 211
+    "hn_comments": 213
    },
    "same_as": "u:607b9275a0aeaf72"
   },

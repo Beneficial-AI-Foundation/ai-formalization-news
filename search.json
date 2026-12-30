@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:4abd6c64a64c42c0",
+   "social",
+   "#itp on Mathstodon",
+   "La trampa de las líneas de código en pruebas: por qué menos es más. https://jaalonso.github.io/vestigium/…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117874971645490557",
+   "2026-12-30T11:15:28Z",
+   "Spanish blog post on the pitfalls of counting lines of code in tests, arguing fewer is better, tagged with interactive theorem proving and formal methods.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
+   "u:b33b58cba36af949",
+   "social",
+   "#itp on Mathstodon",
+   "Prove responsibly in 2027 (Please measure what matters for formal assurance). ~ Adam Chlipala…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117874961266799691",
+   "2026-12-30T11:12:49Z",
+   "Adam Chlipala's Substack essay urging provers to measure what matters for formal assurance.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   ""
+  ],
+  [
    "u:4123aa60eba34a25",
    "social",
    "#formalverification on Mathstodon",
