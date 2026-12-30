@@ -2,11 +2,11 @@
 Requests, replies and failures (D69), and the one function type behind which `curl`, a replay, a recorder and
 a test each stand.
 
-One call is one attempt: redirects are followed inside it, and trying again is the caller's. An attempt that
-fails is a value. An exception of the monad is a stop: the run is over, as when a replay meets a difference,
-and nothing on the way may take it for a failed request. (Python needs a `BaseException` for that.) What asks
-the outside is therefore written for any monad, `{m} [Monad m]`, where it can neither catch one nor read a
-file, a key or the machine's clock.
+One call is one attempt: a source's redirects are followed inside it, Claude's are not (D74), and trying again
+is the caller's. An attempt that fails is a value. An exception of the monad is a stop: the run is over, as
+when a replay meets a difference, and nothing on the way may take it for a failed request. (Python needs a
+`BaseException` for that.) What asks the outside is therefore written for any monad, `{m} [Monad m]`, where it
+can neither catch one nor read a file, a key or the machine's clock.
 
 No type here that can hold a reply or a secret has a `Repr` or a `ToString`.
 -/
@@ -39,6 +39,8 @@ inductive Failure where
   | redirects
   /-- Nothing can be sent to that address. -/
   | address
+  /-- The reply holds more than either program reads (`REPLY_LIMIT` in `news/net.py`, D74). -/
+  | tooLarge
   /-- A fault in the attempt itself. -/
   | unexpected
   deriving DecidableEq, Repr
@@ -49,6 +51,7 @@ def Failure.kind : Client → Failure → String
   | .sources, .timeout | .claude, .timeout | .claude, .outOfTime => "timeout"
   | .sources, .redirects | .claude, .redirects => "redirects"
   | .sources, .outOfTime => "out_of_time"
+  | .sources, .tooLarge | .claude, .tooLarge => "too_large"
   | .sources, .broken => "broken"
   | .sources, .address => "address"
   | .sources, .unexpected => "unexpected"
@@ -57,7 +60,7 @@ def Failure.kind : Client → Failure → String
 /-- The failure a recorded `kind` stands for, whatever the limit was; `protocol` is `broken`. `none` for a kind
 this client does not have. -/
 def Failure.ofKind? (client : Client) (kind : String) : Option Failure :=
-  [.connect, .timeout, .outOfTime, .broken, .redirects, .address, .unexpected].find? (·.kind client == kind)
+  [.connect, .timeout, .outOfTime, .broken, .redirects, .address, .tooLarge, .unexpected].find? (·.kind client == kind)
 
 /-- What a real attempt fails with when its time is up. For a source, a limit that was cut means that the
 run's time is used up; an attempt for Claude says `timeout`, and its caller looks at `cut`. -/

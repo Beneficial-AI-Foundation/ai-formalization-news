@@ -1908,6 +1908,6 @@ check	"claude.wait" {"step":"match","wait":0.4375}	{"step":"match","wait":0.4375
 check	"claude.fallback" {"step":"match"}	{"step":"match"} 0.0
 names	"credentials"	["ANTHROPIC_API_KEY","ANTHROPIC_AUTH_TOKEN","OPENROUTER_API_KEY","ZULIP_EMAIL","ZULIP_API_KEY","GITHUB_TOKEN"]
 names	"states"	["absent","empty","blank","set"]
-names	"failures of sources"	["connect","timeout","broken","redirects","address","out_of_time","unexpected"]
-names	"failures of claude"	["timeout","connect","protocol","redirects"]
+names	"failures of sources"	["connect","timeout","broken","redirects","address","out_of_time","too_large","unexpected"]
+names	"failures of claude"	["timeout","connect","protocol","redirects","too_large"]
 names	"a cookie"	["<3c>removed>"]

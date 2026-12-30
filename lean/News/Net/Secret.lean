@@ -19,7 +19,7 @@ def Secret.ofText (text : String) : Secret := ⟨text⟩
 search of the run's files and log (5j). `tests/test_lean_net.py` lists the modules that may name it. -/
 def Secret.reveal (s : Secret) : String := s.value
 
-/-- The environment variables that hold a credential (`CREDENTIALS` in `news/record.py`). -/
+/-- The environment variables that hold a credential (`CREDENTIALS` in `news/keys.py`). -/
 inductive Credential where
   | anthropicKey | anthropicToken | openrouterKey | zulipEmail | zulipKey | githubToken
   deriving DecidableEq, Repr

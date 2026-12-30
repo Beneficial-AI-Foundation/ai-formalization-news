@@ -117,7 +117,7 @@ def words : String → Option (List String)
   | "failures of claude" => some (failures.map (·.kind .claude))
   | "a cookie" => some [cookiePlaceholder]
   | _ => none
-where failures : List Failure := [.connect, .timeout, .outOfTime, .broken, .redirects, .address, .unexpected]
+where failures : List Failure := [.connect, .timeout, .outOfTime, .broken, .redirects, .address, .tooLarge, .unexpected]
 
 /-- Lean's answer to a question on time, in the form of the golden. Each is asked of the pure rule and of a clock
 that would read something else a second time. -/
@@ -243,7 +243,7 @@ def rowTests : Checks := Id.run do
 def kindTable : List (Failure × String × String) := [
   (.connect, "connect", "connect"), (.timeout, "timeout", "timeout"), (.outOfTime, "out_of_time", "timeout"),
   (.broken, "broken", "protocol"), (.redirects, "redirects", "redirects"), (.address, "address", "protocol"),
-  (.unexpected, "unexpected", "protocol")]
+  (.tooLarge, "too_large", "too_large"), (.unexpected, "unexpected", "protocol")]
 
 example : ∀ failure : Failure, failure ∈ kindTable.map (·.1) := by intro failure; cases failure <;> decide
 
@@ -252,7 +252,7 @@ unknown ones are none. -/
 def readTable : List (String × Option Failure × Option Failure) := [
   ("connect", some .connect, some .connect), ("timeout", some .timeout, some .timeout), ("out_of_time", some .outOfTime, none),
   ("broken", some .broken, none), ("redirects", some .redirects, some .redirects), ("address", some .address, none),
-  ("unexpected", some .unexpected, none), ("protocol", none, some .broken), ("http", none, none), ("reply", none, none),
+  ("too_large", some .tooLarge, some .tooLarge), ("unexpected", some .unexpected, none), ("protocol", none, some .broken), ("http", none, none), ("reply", none, none),
   ("Timeout", none, none), ("timeout ", none, none), ("", none, none)]
 
 def failureTables : Checks := Id.run do
@@ -323,7 +323,7 @@ def fetch (clock : Clock m) (send : Transport m) (ends : Deadline) (url : Decode
     fetch clock send ends url request timeout last waits
 
 inductive CallFailed where
-  | outOfTime | timedOut | couldNotConnect
+  | outOfTime | timedOut | couldNotConnect | tooLarge
   | http (status : Nat)
 
 instance : ToString CallFailed where
@@ -331,17 +331,22 @@ instance : ToString CallFailed where
     | .outOfTime => "no time left"
     | .timedOut => "timed out"
     | .couldNotConnect => "could not connect"
+    | .tooLarge => "reply too large"
     | .http status => s!"HTTP {status}"
 
 /-- `_Call._send`: an attempt and `retries` more. `retryAfter` is the wait a reply asks for. (Every failure of a
-connection and every status is retried here.) -/
+connection and every status is retried here, but no redirect and no reply too large.) -/
 def call (clock : Clock m) (send : Transport m) (ends : Deadline) (step : ClaudeStep) (request : Limit → Request)
     (retryAfter : Reply → m (Option Float)) (retries : Nat) : m (Except CallFailed Reply) := do
   let some limit ← clock.limit ends (.claudeAttempt step) 120 | return .error .outOfTime
   let outcome := (← send (request limit)).outcome
   let wrong ← match outcome with
-    | .ok reply => if 200 ≤ reply.status && reply.status < 300 then return .ok reply else pure (CallFailed.http reply.status)
+    | .ok reply =>
+      if 200 ≤ reply.status && reply.status < 300 then return .ok reply
+      if 300 ≤ reply.status && reply.status < 400 then return .error (.http reply.status)
+      pure (CallFailed.http reply.status)
     | .error .timeout => if limit.cut then return .error .outOfTime else pure .timedOut
+    | .error .tooLarge => return .error .tooLarge
     | .error _ => pure .couldNotConnect
   match retries with
   | 0 => return .error wrong
@@ -418,6 +423,7 @@ def sourceScripts : List Script :=
     script "three failures" { answers := [.failed .broken, .failed .timeout, .ok "" 500] } 1150.5
       "HTTP 500" (try_ "from 1000.5 for 20.0" ++ waits "0.0" ++ try_ "from 1000.5 for 20.0" ++ waits "2.0" ++ try_ "from 1002.5 for 20.0"),
     script "a failure that is final" { answers := [.failed .redirects] } 1150.5 "redirects" (try_ "from 1000.5 for 20.0"),
+    script "a reply too large" { answers := [.failed .tooLarge] } 1150.5 "too_large" (try_ "from 1000.5 for 20.0"),
     script "a wait that ends late: the reading after it decides"
       { answers := [.ok "" 503, .ok "body"], readings := some [100, 101, 140] } 150
       "200 body" (try_ "from 100.0 for 20.0" ++ waits "0.0" ++ try_ "from 140.0 for 10.0 (cut)"),
@@ -451,6 +457,10 @@ def claudeScripts : List Script :=
       "200 body in 0.4375" (try_ "from 1000.5 for 120.0" ++ ["jitter"] ++ waits "0.4375" ++ try_ "from 1000.9375 for 120.0"),
     script "two failures: the time is read all the same" { answers := [.failed .timeout 120, .failed .address 3], jitters := [0] } 1480
       "could not connect in 123.5" (try_ "from 1000.5 for 120.0" ++ ["jitter"] ++ waits "0.5" ++ try_ "from 1121.0 for 120.0"),
+    script "a redirect is not asked for again" { answers := [.ok "" 307 [("X-Should-Retry", "true"), ("Retry-After", date)] 2] } 1480
+      "HTTP 307 in 2.0" (try_ "from 1000.5 for 120.0"),
+    script "a reply too large is not asked for again" { answers := [.failed .tooLarge 2] } 1480
+      "reply too large in 2.0" (try_ "from 1000.5 for 120.0"),
     script "a time-out while the time left set the limit" { answers := [.failed .timeout 30] } 1030.5
       "no time left in 30.0" (try_ "from 1000.5 for 30.0 (cut)"),
     script "a late reply is used" { answers := [.ok "body" (took := 50)] } 1030.5 "200 body in 50.0" (try_ "from 1000.5 for 30.0 (cut)"),

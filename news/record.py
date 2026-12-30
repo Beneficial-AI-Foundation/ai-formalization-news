@@ -55,7 +55,7 @@ from decimal import Decimal
 from importlib import metadata
 from pathlib import Path
 from typing import Any, Callable, Iterator, Mapping, NoReturn
-from urllib.parse import parse_qsl, quote, quote_plus, unquote_plus, unquote_to_bytes, urlencode, urlsplit
+from urllib.parse import parse_qsl, quote, quote_plus, unquote_plus, unquote_to_bytes, urlencode
 
 import anthropic
 import httpx2
@@ -64,6 +64,7 @@ import requests
 from news import claude, net, serve, store, util
 from news import run as run_module
 from news.config import CONFIG_PATH, ROOT, SYNONYMS_PATH, Config, ConfigError, Source, load_config
+from news.keys import CREDENTIALS, given, usable_keys
 from news.sources.github_repos import SEARCH_URL as GITHUB_SEARCH_URL
 from news.store import _no_repeated_keys, dump_json
 from news.util import iso, parse_iso, path_segment, utcnow, writable
@@ -92,25 +93,23 @@ REPLAYED_COOKIE = "replayed"  # the value a replay gives the cookies a recorded 
 COOKIE_SECRET_MIN = 8
 # Headers left out of a replayed Claude reply: its body is kept decoded.
 UNSERVED = ("content-encoding", "content-length", "transfer-encoding", "set-cookie")
-# The environment variables a run reads that hold a credential, recorded as one of these states and
-# replayed as unset, "", " " or a dummy value.
-CREDENTIALS = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "OPENROUTER_API_KEY", "ZULIP_EMAIL", "ZULIP_API_KEY",
-               "GITHUB_TOKEN")
+# Each of CREDENTIALS (news/keys.py) is recorded as one of these states, and replayed as unset, "", " " or a
+# dummy value.
 CREDENTIAL_STATES = ("absent", "empty", "blank", "set")
-# The others, recorded as they are (ANTHROPIC_BASE_URL trimmed; one with a user part, a query or a
-# fragment is refused).
+# The others, recorded as the run uses them: an address that `usable_keys` sets aside is none.
 SETTINGS = ("ANTHROPIC_BASE_URL", "CLAUDE_MODEL")
 # What a replay sets or clears, and puts back afterwards. NETRC points requests at no file, so a
 # replay never takes credentials from ~/.netrc.
 REPLAYED_ENV = CREDENTIALS + SETTINGS + ("USE_CLAUDE", "NETRC")
 LIBRARIES = ("anthropic", "feedparser", "httpx2", "jsonschema", "PyYAML", "requests", "urllib3")
-SOURCE_FAILURES = ("connect", "timeout", "broken", "redirects", "address", "out_of_time", "unexpected")
+SOURCE_FAILURES = ("connect", "timeout", "broken", "redirects", "address", "out_of_time", "too_large", "unexpected")
 # The kinds of a Claude attempt's failure, and what a replay raises for each.
-CLAUDE_FAILURES: dict[str, type[httpx2.RequestError]] = {
+CLAUDE_FAILURES: dict[str, type[httpx2.RequestError] | type[claude.ReplyTooLarge]] = {
     "timeout": httpx2.ReadTimeout,
     "connect": httpx2.ConnectError,
     "protocol": httpx2.RemoteProtocolError,
-    "redirects": httpx2.TooManyRedirects,
+    "redirects": httpx2.TooManyRedirects,  # none since D74: no redirect is followed
+    "too_large": claude.ReplyTooLarge,
 }
 STATUSES = range(100, 1000)  # the three-digit statuses Python's HTTP reader accepts
 _HEX64 = re.compile(r"[0-9a-f]{64}")
@@ -489,6 +488,8 @@ def _claude_failure(error: BaseException) -> str:
         return "connect"
     if isinstance(error, httpx2.TooManyRedirects):
         return "redirects"
+    if isinstance(error, claude.ReplyTooLarge):
+        return "too_large"
     return "protocol"  # the SDK reads every failure but a timeout as "could not connect"
 
 
@@ -820,13 +821,11 @@ def compare_produced(bundle: Bundle, out: Path) -> list[str]:
 
 # ---------- recording ----------
 
-class _RecordingClient(anthropic.DefaultHttpxClient):  # type: ignore[misc, valid-type]
-    """The SDK's own HTTP client (its redirects, limits and proxies). Each `send`, which follows
-    redirects inside it, is one Claude attempt and one event: the request as the SDK built it, and
-    the final reply (status, final address, headers, decoded body) or the failure. Every reply on
-    the way, each redirect hop included, gives its cookie values to the final search, also once the
-    recording has stopped; it then sends as the SDK's own client would and records nothing else
-    (D57, D62)."""
+class _RecordingClient(claude.HttpClient):
+    """The HTTP client of a run's Claude calls. Each `send` is one Claude attempt and one event: the
+    request as the SDK built it, and the reply (status, address, headers, decoded body) or the
+    failure. Every reply gives its cookie values to the final search, also once the recording has
+    stopped; it then sends as it would without a recording and records nothing else (D57, D62)."""
 
     def __init__(self, recorder: Recorder, **kwargs: Any):
         super().__init__(event_hooks={"response": [self._each_hop]}, **kwargs)
@@ -1084,27 +1083,6 @@ def _credential_state(name: str) -> str:
     return "blank" if not value.strip() else "set"
 
 
-def environment_settings() -> dict[str, str | None]:
-    """SETTINGS as a recording keeps them: CLAUDE_MODEL as it is; ANTHROPIC_BASE_URL trimmed and
-    parsed once. A base URL that cannot be read, or that holds a user name, a password, a query or
-    a fragment (where a key could hide), is refused before anything is recorded."""
-    base = os.environ.get("ANTHROPIC_BASE_URL")
-    if base is not None and base.strip():  # a blank one (as GitHub passes an unset variable) is kept as ""
-        base = base.strip()
-        try:
-            parts = urlsplit(base)
-            bad = "@" in parts.netloc or parts.username is not None or bool(parts.query) or bool(parts.fragment) \
-                or "?" in base or "#" in base
-        except ValueError:
-            bad = True
-        if bad or not parts.scheme or not parts.netloc:
-            raise BundleError("ANTHROPIC_BASE_URL must be an address without a user name, password, query or "
-                              "fragment; a recording would keep it")
-    elif base is not None:
-        base = ""
-    return {"ANTHROPIC_BASE_URL": base, "CLAUDE_MODEL": os.environ.get("CLAUDE_MODEL")}
-
-
 def _git(folder: Path, *args: str) -> str | None:
     try:
         out = subprocess.run(["git", "-C", str(folder), *args], capture_output=True, text=True, timeout=10, check=True)
@@ -1154,19 +1132,22 @@ def describe(cfg: Config, *, use_claude: bool, no_claude: bool, ignore_schedule:
 def _forms(value: str) -> set[bytes]:
     """The ways a value can stand in a bundle or a log: as it is, URL-encoded, JSON-escaped, and as
     Python quotes it in an error (a file or a line is also searched once percent-decoded, which
-    covers other percent encodings)."""
-    found = {value, quote(value, safe=""), quote_plus(value), json.dumps(value)[1:-1],
+    covers other percent encodings). A byte that is no UTF-8 stands in a variable of the environment as
+    half a surrogate pair, and is searched for as that byte."""
+    found = {value, quote(value, safe="", errors="surrogateescape"), quote_plus(value, errors="surrogateescape"),
+             json.dumps(value)[1:-1],
              json.dumps(value, ensure_ascii=False)[1:-1], repr(value)[1:-1], repr('"' + value)[2:-1]}
     found |= {writable(f) for f in found}  # a warning is logged through `writable`
-    return {f.encode("utf-8", "surrogatepass") for f in found if f}
+    return {f.encode("utf-8", how) for f in found if f for how in ("surrogatepass", "surrogateescape")}
 
 
 def find_secrets(folder: Path, cookie_values: set[str] | frozenset[str] = frozenset()) -> list[str]:
     """Which credentials appear in a file under `folder`, searched as the file is and once
-    percent-decoded: every credential value in the environment, of any length, in each of its
-    forms (`_forms`); the Zulip pair as Basic authentication writes it; and every cookie value the
-    run saw, on any hop, of at least COOKIE_SECRET_MIN characters. Returns the variable's name (or
-    "a cookie value") and the file, never the value."""
+    percent-decoded: every credential value the run was given, one it could not use included
+    (`keys.given`), of any length, in each of its forms (`_forms`); the Zulip pair as Basic
+    authentication writes it; and every cookie value the run saw, on any hop, of at least
+    COOKIE_SECRET_MIN characters. Returns the variable's name (or "a cookie value") and the file,
+    never the value."""
     return _search(_files_under(folder), _needles(cookie_values))
 
 
@@ -1183,18 +1164,16 @@ def published_secrets(data_dir: Path, cookie_values: set[str] | frozenset[str] =
 def _needles(cookie_values: set[str] | frozenset[str]) -> list[tuple[str, bytes]]:
     needles: list[tuple[str, bytes]] = []
     for name in CREDENTIALS:
-        raw = os.environ.get(name)
+        raw = given(name)  # also one that was set aside
         if raw and raw.strip():
             for value in {raw, raw.strip()}:
                 needles += [(name, f) for f in _forms(value)]
-    email, key = os.environ.get("ZULIP_EMAIL"), os.environ.get("ZULIP_API_KEY")
-    if email and key:
-        for encoding in ("utf-8", "latin-1"):
-            try:
-                basic = base64.b64encode(f"{email}:{key}".encode(encoding))
-                needles.append(("ZULIP_EMAIL and ZULIP_API_KEY (Basic)", basic))
-            except UnicodeEncodeError:
-                pass
+    email, key = given("ZULIP_EMAIL"), given("ZULIP_API_KEY")
+    if email and key and email.strip() and key.strip():  # `:` alone, in Basic form, is a scrap of ordinary text
+        for pair in {f"{email}:{key}", f"{email.strip()}:{key.strip()}"}:  # as given, and as it is sent
+            for encoding in ("utf-8", "latin-1"):
+                with contextlib.suppress(UnicodeEncodeError):
+                    needles.append(("ZULIP_EMAIL and ZULIP_API_KEY (Basic)", base64.b64encode(pair.encode(encoding))))
     for value in cookie_values:
         if len(value) >= COOKIE_SECRET_MIN:
             needles += [("a cookie value", f) for f in _forms(value)]
@@ -1220,6 +1199,10 @@ def shown_log(text: str, recorder: Recorder | None) -> str:
     if recorder is not None and recorder.cookies_missed:
         return "[log] not shown: it could not be searched for every cookie value the run saw"
     needles = _needles(recorder.cookie_values if recorder is not None else frozenset())
+    # A key with a line break in it, which no request can carry, would stand on two lines.
+    held = _held(text.encode("utf-8", "surrogatepass"), [n for n in needles if b"\n" in n[1]])
+    if held:
+        return f"[log] not shown, as it holds {' and '.join(sorted(held))}"
     lines = []
     for line in text.split("\n"):
         held = _held(line.encode("utf-8", "surrogatepass"), needles)
@@ -1352,11 +1335,11 @@ def record_run(folder: Path, *, data_dir: Path, config_path: str | Path | None =
     the run's meta. `claude_transport` stands in for the network for Claude (tests). `progress`,
     when given, tells how far the run got (`Progress`)."""
     progress = progress if progress is not None else Progress()
-    with util.exclusive_run("record", BundleError):
+    with util.exclusive_run("record", BundleError), usable_keys(log):
         folder, data_dir = Path(folder), Path(data_dir)
         captured = _capture_files(data_dir)  # first: a link in the data refuses the run's inputs, not the recording
         target = _check_paths(folder, data_dir)
-        settings = environment_settings()
+        settings = {name: os.environ.get(name) for name in SETTINGS}
         target.parent.mkdir(parents=True, exist_ok=True)
         try:
             os.mkdir(target, 0o700)
@@ -1440,13 +1423,17 @@ def _failure_text(error: BaseException) -> str:
     return f"the recording failed ({type(error).__name__})"
 
 
+class _Busy(BundleError):
+    """Another run holds the lock."""
+
+
 def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_claude: bool,
                    ignore_schedule: bool) -> int:
     """`python -m news.run --record DIR`: 0 when the run finished and its bundle was published. A
     failure of the recording, whatever raised it, never ends as the run's own error would: 3
     (RERUN_WITHOUT_RECORDING) only when the recording was refused before the run started (the
-    folder refused or taken, a credential in ANTHROPIC_BASE_URL, no staging folder, too little free
-    space for the snapshot), so it wrote nothing; 4 (WRITTEN_WITHOUT_RECORDING) when the run
+    folder refused or taken, no staging folder, too little free space for the snapshot, another run
+    in this process), so it wrote nothing; 4 (WRITTEN_WITHOUT_RECORDING) when the run
     finished and wrote its files as without a recording (the recorder stopped during it, a
     credential found in the bundle only, a bundle file not written). 2 when the run's inputs are
     refused (`InputRefused`); 1 when the run's files hold a credential or a cookie value, or could
@@ -1456,7 +1443,21 @@ def record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_
     recording's own words, or an error's type (and an OSError's reason), never text from a reply.
     The run's log is printed when it ends, however it ends, without the lines that hold a credential
     or a cookie value (`shown_log`), and not at all on `CredentialInOutput`: a warning in it can
-    quote the same reply (D62). The traceback of an error that ends the command is searched too."""
+    quote the same reply (D62). The traceback of an error that ends the command is searched too.
+    The lock is held until all of that is searched: a replay in another thread would put its own keys
+    in the place of the real ones."""
+    try:
+        with util.exclusive_run("record", _Busy):
+            return _record_command(folder, data_dir=data_dir, config_path=config_path, no_claude=no_claude,
+                                   ignore_schedule=ignore_schedule)
+    except _Busy as e:
+        print(f"[record] {_failure_text(e)}", file=sys.stderr)
+        print("[record] the run did not start, so it wrote no file", file=sys.stderr)
+        return RERUN_WITHOUT_RECORDING
+
+
+def _record_command(folder: Path, *, data_dir: Path, config_path: str | None, no_claude: bool,
+                    ignore_schedule: bool) -> int:
     progress = Progress()
     lines: list[str] = []
     try:
@@ -1502,26 +1503,26 @@ def unrecorded_command(cfg: Config, *, data_dir: Path, no_claude: bool, ignore_s
     log is printed as it comes, unless it holds a credential or a cookie value (`shown_log`), and
     an error that stops the run is raised under the same condition (`_end_with`). The files of a
     run that finished are searched as after a recorded one: 1 when they must not be published."""
-    recorder = Recorder(None)
-    try:
-        with util.exclusive_run("run"):
+    with util.exclusive_run("run"):  # until all is searched, as in `record_command`
+        recorder = Recorder(None)
+        try:
             util.start_session(recorder)
             try:
                 run_module.run(cfg, data_dir=data_dir, use_claude=False if no_claude else None,
                                ignore_schedule=ignore_schedule, log=lambda line: print(shown_log(line, recorder)))
             finally:
                 util.end_session()
-    except BaseException as e:
-        return _end_with(e, recorder)
-    try:  # the run wrote its files: search them, as after a recorded run
-        if recorder.cookies_missed:
-            raise CredentialInOutput("the run's files could not be searched for every cookie value the run "
-                                     "saw, so they must not be published")
-        _check_outputs(data_dir, recorder.cookie_values)
-    except CredentialInOutput as e:
-        print(f"[run] {writable(str(e))}", file=sys.stderr)
-        return 1
-    return 0
+        except BaseException as e:
+            return _end_with(e, recorder)
+        try:  # the run wrote its files: search them, as after a recorded run
+            if recorder.cookies_missed:
+                raise CredentialInOutput("the run's files could not be searched for every cookie value the run "
+                                         "saw, so they must not be published")
+            _check_outputs(data_dir, recorder.cookie_values)
+        except CredentialInOutput as e:
+            print(f"[run] {writable(str(e))}", file=sys.stderr)
+            return 1
+        return 0
 
 
 # ---------- reading and checking a bundle ----------
@@ -1804,13 +1805,14 @@ class _Unreachable(httpx2.BaseTransport):
                            "  actual:   a request to the transport")
 
 
-class _ReplayClient(anthropic.DefaultHttpxClient):  # type: ignore[misc, valid-type]
+class _ReplayClient(claude.HttpClient):
     """Serves the recorded Claude attempts, in order, after matching each request. Its cookie jar
     holds the recorded cookies (dummy values), less those expired at the second the recorded
     request's jar judged expiry by."""
 
     def __init__(self, replayer: Replayer):
         super().__init__(transport=_Unreachable(replayer))
+        self.cookies.jar.set_policy(http.cookiejar.DefaultCookiePolicy())  # older recordings have cookies
         self._replayer = replayer
         self._cookie_list: list[dict[str, Any]] = []
 
@@ -1844,6 +1846,8 @@ class Replayer:
     reads the time of the last event (only `duration_seconds` and Claude's `seconds` read it
     outside a time decision); cookie expiry is judged at the second each recorded request's jar
     used."""
+
+    replaying = True  # the environment is the recording's (`util.replaying`)
 
     def __init__(self, bundle: Bundle):
         self.bundle = bundle

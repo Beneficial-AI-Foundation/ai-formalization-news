@@ -77,6 +77,11 @@ def session() -> Any:
     return _session
 
 
+def replaying() -> bool:
+    """Whether the current run repeats a recording, in the environment of the recorded run."""
+    return getattr(_session, "replaying", False)
+
+
 def start_session(new: Any) -> None:
     """Route `clock`, `sleep`, `wall_clock` and `jitter` through `new` (a `news.record` Recorder or
     Replayer) until `end_session`. `new.bind` receives the four functions as they are now, which

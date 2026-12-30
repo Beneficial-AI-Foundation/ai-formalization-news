@@ -4,12 +4,14 @@ from __future__ import annotations
 
 import os
 import re
+from http.cookiejar import DefaultCookiePolicy
 from dataclasses import dataclass, field
 from typing import Any, Callable
 
 import requests
 import urllib3.exceptions
 from requests.adapters import HTTPAdapter
+from requests.hooks import default_hooks
 from urllib3.util.retry import Retry
 
 from news import util
@@ -25,6 +27,9 @@ RETRY_STATUSES = frozenset({429, 500, 502, 503, 504})
 # Body reads return as soon as some bytes arrive (`read1`), so the attempt's limit is checked
 # between them even when a server sends one byte at a time.
 CHUNK_BYTES = 65536
+# The most a reply may hold, unpacked (D74). All 93 replies of one run were 17 MB together, while 300 kB sent can
+# unpack to 300 MB.
+REPLY_LIMIT = 32 * 1024 * 1024
 
 # How a request failed, in the words `meta.json` shows (`request to {url} failed: {phrase}`);
 # a status of 400 or more reads `HTTP {status} from {url}` instead (kind "http"), and a reply
@@ -36,6 +41,7 @@ PHRASES = {
     "redirects": "too many redirects",
     "address": "invalid address",
     "out_of_time": "time budget used up",
+    "too_large": "reply too large",  # more than REPLY_LIMIT
 }
 RETRIED_KINDS = frozenset({"connect", "timeout", "broken"})  # and kind "http" with a status in RETRY_STATUSES
 
@@ -97,7 +103,7 @@ def failure_kind(error: BaseException) -> str:
         return "timeout"
     if isinstance(error, requests.ConnectionError) and not isinstance(error, requests.exceptions.SSLError):
         # Raised for a connection that broke after it was made too (urllib3's ProtocolError), and
-        # for a read that timed out while `requests` read a redirect's body (ReadTimeoutError).
+        # for a read that timed out inside `requests` (ReadTimeoutError).
         reason = error.args[0] if error.args else None
         reason = getattr(reason, "reason", reason)
         # A refused connection or an unknown host: in urllib3 2 a TimeoutError too, so asked first.
@@ -109,6 +115,19 @@ def failure_kind(error: BaseException) -> str:
     if isinstance(error, requests.exceptions.SSLError):
         return "connect"
     return "broken"  # a reply cut short or not decodable, or any other failure on the way
+
+
+def no_cookies() -> DefaultCookiePolicy:
+    """The policy of a cookie jar that takes no cookie and sends none (D74): no source needs one, and a run starts
+    without any. What a reply's Set-Cookie holds is still searched for before anything is published (news/record.py)."""
+    return DefaultCookiePolicy(allowed_domains=[])
+
+
+def leave_redirect_body(response: requests.Response, *args: Any, **kwargs: Any) -> None:
+    """A response hook: a redirect that is followed is closed with its body unread. `requests` would read all of it,
+    whatever its size, and use none."""
+    if response.is_redirect and response.headers.get("location"):
+        response.close()
 
 
 def attempt_limit(timeout: float, left: float | None) -> float:
@@ -163,6 +182,12 @@ class HttpClient:
         self.validators = validators if validators is not None else {}
         self.pending: dict[str, dict[str, str]] = {}
         self.session = self._without_retries(session) if session is not None else self._make_session()
+        # A supplied session may hold cookies, or hooks that read a body before it is measured. (A replay fills the
+        # jar later.)
+        self.session.cookies.clear()
+        self.session.cookies.set_policy(no_cookies())
+        self.session.headers.pop("Cookie", None)
+        self.session.hooks = default_hooks()
         self.deadline: Deadline | None = None
 
     @staticmethod
@@ -194,7 +219,7 @@ class HttpClient:
     ) -> Response:
         """Up to ATTEMPTS attempts, waiting RETRY_WAITS between them. A failure to connect, a
         timeout, a reply cut short and a status in RETRY_STATUSES are retried; any other status
-        of 400 or more, too many redirects and an invalid address are not. Each attempt, connect
+        of 400 or more, too many redirects, an invalid address and a reply too large are not. Each attempt, connect
         and body together, is limited to `timeout` (TIMEOUT_SECONDS by default) or to the time
         left before the deadline, whichever is shorter; no attempt starts with less than
         MIN_ATTEMPT_SECONDS left, and no wait is started that would leave less."""
@@ -243,11 +268,14 @@ class HttpClient:
 
     def prepare(self, url: str, params: dict[str, Any] | None, headers: dict[str, str],
                 auth: tuple[str, str] | None) -> requests.PreparedRequest:
-        """An attempt's first hop as `requests.Session.get` would prepare it: the session's headers,
-        cookies and authentication merged in. `_attempt` sends this very object, and a recording
-        or replay describes it (news/record.py, D55)."""
-        return self.session.prepare_request(requests.Request("GET", url, headers=headers, data={}, params=params or {},
-                                                             auth=auth))
+        """An attempt's first hop as `requests.Session.get` would prepare it: the session's headers and
+        authentication merged in. `_attempt` sends this very object, and a recording or replay
+        describes it (news/record.py, D55)."""
+        prepared = self.session.prepare_request(requests.Request("GET", url, headers=headers, data={},
+                                                                 params=params or {}, auth=auth))
+        # Each request has a jar of its own, by which `requests` takes a redirect's cookies and sends them on.
+        prepared._cookies.set_policy(no_cookies())
+        return prepared
 
     def _attempt(self, url: str, params: dict[str, Any] | None, headers: dict[str, str],
                  auth: tuple[str, str] | None, timeout: float, started: float, left: float | None,
@@ -262,7 +290,9 @@ class HttpClient:
         set to what is left of the limit (a read that must take several packets before it can
         decode anything gives each of them that time). The clock is checked when the headers
         are in, before a status is read, and again after the response is closed, before it is
-        accepted: a reply past the limit fails like a late body, whatever its status.
+        accepted: a reply past the limit fails like a late body, whatever its status. A body of more
+        than REPLY_LIMIT, unpacked, fails as soon as that much has come, and the body of a redirect is
+        not read at all.
 
         The request is prepared (`prepare`) and sent with the session's own settings, as
         `session.get` does; `observe`, when given, sees the prepared request just before it is sent."""
@@ -272,6 +302,7 @@ class HttpClient:
         end = started + limit
         try:
             prepared = self.prepare(url, params, headers, auth)
+            prepared.hooks.setdefault("response", []).append(leave_redirect_body)
             if observe is not None:
                 observe(prepared)
             settings = self.session.merge_environment_settings(prepared.url, {}, True, None, None)
@@ -286,7 +317,7 @@ class HttpClient:
                 error = status_failed(url, r.status_code)
                 error.reply = (r.url, {k.lower(): v for k, v in r.headers.items()})
                 raise error
-            chunks = []
+            body = bytearray()  # not a list of pieces: a server may send one byte at a time
             while True:
                 remaining = end - util.clock()
                 if remaining <= 0:
@@ -301,8 +332,10 @@ class HttpClient:
                     raise request_failed(url, timed_out if kind == "timeout" else kind) from e
                 if not chunk:
                     break
-                chunks.append(chunk)
-            resp = Response(url=r.url, status=r.status_code, content=b"".join(chunks),
+                body += chunk
+                if len(body) > REPLY_LIMIT:
+                    raise request_failed(url, "too_large")
+            resp = Response(url=r.url, status=r.status_code, content=bytes(body),
                             headers={k.lower(): v for k, v in r.headers.items()})
         finally:
             r.close()

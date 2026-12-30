@@ -75,7 +75,7 @@ def test_real_sdk_request_on_the_openrouter_route(monkeypatch, configured):
             "usage": {"input_tokens": 10, "output_tokens": 5},
         })
 
-    client = claude.make_client("openrouter", max_retries=0, http_client=httpx2.Client(transport=httpx2.MockTransport(handler)))
+    client = claude.make_client("openrouter", max_retries=0, http_client=claude.HttpClient(transport=httpx2.MockTransport(handler)))
     r = claude.judge(ITEMS, load_config().claude, client=client)
 
     assert len(sent) == 1
@@ -164,7 +164,7 @@ def test_fallback_through_the_real_sdk(monkeypatch):
             "usage": {"input_tokens": 10, "output_tokens": 5},
         })
 
-    mock = dict(max_retries=0, http_client=httpx2.Client(transport=httpx2.MockTransport(handler)))
+    mock = dict(max_retries=0, http_client=claude.HttpClient(transport=httpx2.MockTransport(handler)))
     r = claude.judge(ITEMS, load_config().claude, client=claude.make_client("anthropic", **mock),
                      fallback_client=claude.make_client("openrouter", **mock))
     assert [str(q.url) for q in sent] == [ANTHROPIC_URL, "https://openrouter.ai/api/v1/messages"]

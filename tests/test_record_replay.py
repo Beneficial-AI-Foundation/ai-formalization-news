@@ -10,6 +10,7 @@ use only what the bundle holds."""
 from __future__ import annotations
 
 import base64
+import contextlib
 import gzip
 import http.cookiejar
 import itertools
@@ -59,7 +60,6 @@ PLANTED = {
 }
 COOKIE = "planted-cookie-value-0123456789"
 _counter = itertools.count()
-REAL_CREATE_CONNECTION = socket.create_connection  # read before conftest's guard replaces it in each test
 REAL_SLEEP = time.sleep
 REAL_GIT = record._git
 
@@ -83,13 +83,6 @@ def test_revisions_come_from_git(tmp_path, monkeypatch):
     assert REAL_GIT(repo, "rev-parse", "HEAD") == git(repo, "rev-parse", "HEAD")
     assert re.fullmatch(r"[0-9a-f]{40}", REAL_GIT(repo, "rev-parse", "HEAD"))
     assert REAL_GIT(tmp_path / "no-such-folder", "rev-parse", "HEAD") is None
-
-
-@pytest.fixture(autouse=True)
-def no_source_credentials(monkeypatch):
-    """The developer's Zulip and GitHub credentials must not change what a test records."""
-    for name in ("ZULIP_EMAIL", "ZULIP_API_KEY", "GITHUB_TOKEN", "ANTHROPIC_AUTH_TOKEN"):
-        monkeypatch.delenv(name, raising=False)
 
 
 # ---------- the network of sources ----------
@@ -274,6 +267,9 @@ def record_run(tmp_path, config: Path, api: ClaudeApi | None = None, *, now=NOW,
     return folder, data, meta
 
 
+NO_COOKIES = net.no_cookies
+
+
 def untouchable(*args, **kwargs):
     raise AssertionError("a replay must not read the clock, wait, draw a random number or send a request")
 
@@ -295,6 +291,7 @@ def replay_clean(tmp_path, folder: Path, monkeypatch, network=None) -> tuple[Pat
             m.setattr(network, "answer", untouchable)
         for name in record.CREDENTIALS:
             m.setenv(name, "another-value-than-recorded")
+        m.setattr(net, "no_cookies", NO_COOKIES)  # also for a recording made with `cookies_kept`
         out, problems = record.replay(copy, log=lambda s: None)
     assert out == copy / "replay"
     return out, problems
@@ -466,15 +463,35 @@ def test_round_trip_without_zulip_credentials(tmp_path, monkeypatch, network, cl
 
 
 def test_a_blank_credential_replays_as_blank(tmp_path, monkeypatch, network, clock):
-    """A credential of white space is recorded as blank and replayed as " ": Zulip tests the
-    address for truth, so a blank one still sends its requests, in the replay too (F-8)."""
+    """A credential of white space in an older recording, made before such a one counted as missing
+    (D74): recorded as blank and replayed as " ". Zulip tests the address for truth, so a blank one
+    still sends its requests, in the replay too (F-8)."""
     monkeypatch.setenv("ZULIP_EMAIL", " ")
     monkeypatch.setenv("ZULIP_API_KEY", PLANTED["ZULIP_API_KEY"])
     network.answer = Sources()
     config = write_config(tmp_path, "lean-zulip")
-    folder, data, _ = record_run(tmp_path, config, no_claude=True)
+    with monkeypatch.context() as m:
+        for module in (record, run_module):
+            m.setattr(module, "usable_keys", lambda log: contextlib.nullcontext())
+        folder, data, _ = record_run(tmp_path, config, no_claude=True)
     assert [e["request"]["auth"] for e in events(folder) if e["event"] == "http"][0] == ["basic"]
     assert json.loads((folder / "bundle.json").read_text())["credentials"]["ZULIP_EMAIL"] == "blank"
+    out, problems = replay_clean(tmp_path, folder, monkeypatch, network)
+    assert problems == [] and without_meta(files(out)) == without_meta(files(data))
+
+
+def test_an_older_recording_with_an_address_no_run_uses_now_is_replayed(tmp_path, monkeypatch, network, clock):
+    """An http address of another machine, from before D74: a replay sends nothing to it."""
+    monkeypatch.setenv("ANTHROPIC_API_KEY", PLANTED["ANTHROPIC_API_KEY"])
+    monkeypatch.setenv("ANTHROPIC_BASE_URL", "http://gateway.example.org")
+    network.answer = Sources(xena_failures=0)
+    with monkeypatch.context() as m:
+        for module in (record, run_module):
+            m.setattr(module, "usable_keys", lambda log: contextlib.nullcontext())
+        m.setattr(claude, "address_fault", lambda address: None)
+        folder, data, meta = record_run(tmp_path, write_config(tmp_path, "xena"), ClaudeApi())
+    assert meta["claude"]["judged"] > 0
+    assert {e["request"]["url"] for e in events(folder) if e["event"] == "claude"} == {"http://gateway.example.org/v1/messages"}
     out, problems = replay_clean(tmp_path, folder, monkeypatch, network)
     assert problems == [] and without_meta(files(out)) == without_meta(files(data))
 
@@ -650,21 +667,23 @@ def test_round_trip_with_a_sonnet_model_and_another_base_url(tmp_path, monkeypat
 
 
 @pytest.mark.parametrize("base", [" https://reader:planted-pass@gateway.invalid", "https://gateway.invalid/?key=planted",
-                                  "https://gateway.invalid/#planted", "not an address planted"])
-def test_a_credential_bearing_base_url_is_refused_before_recording(tmp_path, monkeypatch, network, base):
-    """ANTHROPIC_BASE_URL is trimmed and parsed once; one with a user part, a query or a fragment
-    (or none at all) is refused before anything is recorded, with Claude off too (C2-F-1)."""
+                                  "https://gateway.invalid/#planted", "not an address planted", "http://planted.invalid"])
+def test_no_recording_holds_an_address_that_no_run_uses(tmp_path, monkeypatch, network, base):
+    """One with a user part, a query or a fragment, none at all, or one without encryption: the run
+    goes on without it, with Claude off too (C2-F-1, D74)."""
     monkeypatch.setenv("ANTHROPIC_BASE_URL", base)
-    with pytest.raises(record.BundleError, match="ANTHROPIC_BASE_URL must be an address") as e:
-        record_run(tmp_path, write_config(tmp_path, "xena"), no_claude=True, name="b")
-    assert "planted" not in str(e.value) and not (tmp_path / "b").exists() and network.sent == []
-    monkeypatch.setenv("ANTHROPIC_BASE_URL", "  https://gateway.example.org  ")
+    network.answer = Sources(xena_failures=0)
     folder, _, _ = record_run(tmp_path, write_config(tmp_path, "xena"), no_claude=True)
-    assert json.loads((folder / "bundle.json").read_text())["settings"]["ANTHROPIC_BASE_URL"] == \
-        "https://gateway.example.org"
-    monkeypatch.setenv("ANTHROPIC_BASE_URL", " ")  # blank, as GitHub passes an unset variable: kept as ""
+    assert json.loads((folder / "bundle.json").read_text())["settings"]["ANTHROPIC_BASE_URL"] is None
+    assert b"planted" not in b"".join(files(folder).values()) and os.environ["ANTHROPIC_BASE_URL"] == base
+
+
+@pytest.mark.parametrize("base,used", [("  https://gateway.example.org  ", "https://gateway.example.org"), (" ", None)])
+def test_an_address_is_recorded_as_it_is_used(tmp_path, monkeypatch, network, base, used):
+    monkeypatch.setenv("ANTHROPIC_BASE_URL", base)
+    network.answer = Sources(xena_failures=0)
     folder, _, _ = record_run(tmp_path, write_config(tmp_path, "xena"), no_claude=True)
-    assert json.loads((folder / "bundle.json").read_text())["settings"]["ANTHROPIC_BASE_URL"] == ""
+    assert json.loads((folder / "bundle.json").read_text())["settings"]["ANTHROPIC_BASE_URL"] == used
 
 
 def test_a_site_url_with_a_user_part_is_refused_through_the_record_entry_point(tmp_path, network):
@@ -679,18 +698,18 @@ def test_a_site_url_with_a_user_part_is_refused_through_the_record_entry_point(t
 
 
 def test_a_recording_sends_through_the_sdks_own_client(tmp_path):
-    """Without a stand-in, a recording sends through the SDK's own client (its transport and
-    proxies), recording at its send boundary (no request is sent here)."""
+    """Without a stand-in, a recording sends through the job's client for Claude, which is the SDK's own (its
+    transport and proxies) without redirects, recording at its send boundary (no request is sent here)."""
     client = record.Recorder(tmp_path / "b").claude_http_client()
     assert isinstance(client, record._RecordingClient) and isinstance(client, anthropic.DefaultHttpxClient)
-    assert client.follow_redirects and isinstance(client._transport, httpx2.HTTPTransport)
+    assert not client.follow_redirects and isinstance(client._transport, httpx2.HTTPTransport)
 
 
 # ---------- Claude through the SDK's own client, against a server on this machine ----------
 
 class _ClaudeServer(BaseHTTPRequestHandler):
-    """The first request is dropped without a reply; /v1/messages then redirects (307) to
-    /v1/final, which answers compressed (gzip) and sets a cookie. `hits` keeps the paths."""
+    """The first request is dropped without a reply; the second is answered compressed (gzip), with a
+    cookie; the third is sent on (307) to /v1/final, where no request should come. `hits` keeps the paths."""
 
     hits: list[str] = []
 
@@ -703,7 +722,7 @@ class _ClaudeServer(BaseHTTPRequestHandler):
         if len(_ClaudeServer.hits) == 1:
             self.close_connection = True
             return
-        if self.path == "/v1/messages":
+        if len(_ClaudeServer.hits) == 3:
             self.send_response(307)
             self.send_header("Location", "/v1/final")
             self.send_header("Content-Length", "0")
@@ -723,12 +742,6 @@ def claude_server(loopback, monkeypatch):
     for name in ("http_proxy", "https_proxy", "all_proxy", "HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "no_proxy",
                  "NO_PROXY"):
         monkeypatch.delenv(name, raising=False)
-    def create_connection(address, *args, **kwargs):  # httpcore connects this way; only to this machine
-        if address[0] != "127.0.0.1":
-            raise RuntimeError("tests must not use the network")
-        return REAL_CREATE_CONNECTION(address, *args, **kwargs)
-
-    monkeypatch.setattr(socket, "create_connection", create_connection)
     _ClaudeServer.hits = []
     server = ThreadingHTTPServer(("127.0.0.1", 0), _ClaudeServer)
     server.daemon_threads = True
@@ -740,9 +753,8 @@ def claude_server(loopback, monkeypatch):
 
 def test_claude_through_the_sdks_own_client(tmp_path, monkeypatch, network, clock, claude_server):
     """The real SDK client, unwrapped transport and all, against a server on this machine: a
-    dropped connection (a `protocol` failure, retried), a 307 followed to its target, and a gzip
-    reply. One event per attempt, with the final address, however many hops (F-9, F-19); the
-    replay serves them with the network blocked."""
+    dropped connection (a `protocol` failure, retried), a gzip reply, and a 307, which is not
+    followed (D74). One event per attempt (F-9, F-19); the replay serves them with the network blocked."""
     monkeypatch.setenv("ANTHROPIC_API_KEY", PLANTED["ANTHROPIC_API_KEY"])
     monkeypatch.setenv("ANTHROPIC_BASE_URL", claude_server)
     network.answer = Sources(xena_failures=0)
@@ -750,18 +762,21 @@ def test_claude_through_the_sdks_own_client(tmp_path, monkeypatch, network, cloc
     folder = tmp_path / "bundle"
     meta = record.record_run(folder, data_dir=tmp_path / "data", config_path=str(config), now=NOW,
                              log=lambda s: None)
-    assert meta["claude"]["judged"] > 0 and meta["claude"]["same_story_checked"] > 0
-    assert _ClaudeServer.hits == ["/v1/messages", "/v1/messages", "/v1/final", "/v1/messages", "/v1/final"]
+    assert meta["claude"]["judged"] > 0 and meta["claude"]["same_story_checked"] == 0
+    assert "same-story check: HTTP 307" in json.dumps(meta["claude"]["errors"])
+    assert _ClaudeServer.hits == ["/v1/messages"] * 3
     calls = [e for e in events(folder) if e["event"] == "claude"]
-    assert [e["outcome"].get("failure", {}).get("kind") or e["outcome"]["reply"]["url"] for e in calls] == [
-        "protocol", f"{claude_server}/v1/final", f"{claude_server}/v1/final"]
+    assert [e["outcome"].get("failure", {}).get("kind") or e["outcome"]["reply"]["status"] for e in calls] == [
+        "protocol", 200, 307]
     assert all(e["request"]["url"] == f"{claude_server}/v1/messages" for e in calls)
+    assert {e["outcome"]["reply"]["url"] for e in calls[1:]} == {f"{claude_server}/v1/messages"}
     assert calls[1]["outcome"]["reply"]["headers"]["content-encoding"] == "gzip"
     assert COOKIE.encode() not in b"".join(files(folder).values())
     out, problems = replay_clean(tmp_path, folder, monkeypatch, network)
-    assert problems == [] and len(_ClaudeServer.hits) == 5  # the replay sent nothing
+    assert problems == [] and len(_ClaudeServer.hits) == 3  # the replay sent nothing
 
 
+@pytest.mark.usefixtures("cookies_kept")
 def test_a_claude_cookie_goes_with_the_next_attempt_in_the_replay_too(tmp_path, monkeypatch, network, clock):
     """A Claude reply that sets a cookie: the SDK client sends it with its retry. The cookie flag
     is part of the Claude request, and the replay's client holds the recorded cookie (F-10)."""
@@ -824,6 +839,7 @@ def feed_server(loopback, monkeypatch):
     server.server_close()
 
 
+@pytest.mark.usefixtures("cookies_kept")
 def test_a_cookie_from_one_reply_goes_with_the_next_in_the_replay_too(tmp_path, monkeypatch, feed_server, clock):
     """The first feed sets a cookie that `requests` sends to the second (same host). The bundle
     keeps the cookie's name, domain, path and expiry, not its value; the replay puts a dummy cookie
@@ -840,6 +856,7 @@ def test_a_cookie_from_one_reply_goes_with_the_next_in_the_replay_too(tmp_path, 
     assert problems == [] and _Feeds.cookies == [None, f"k={COOKIE}"]  # the replay sent nothing
 
 
+@pytest.mark.usefixtures("cookies_kept")
 def test_a_cookie_that_expires_during_a_wait_is_not_sent_in_the_replay_either(tmp_path, monkeypatch, feed_server,
                                                                               clock):
     """A cookie for one second, set by a 503: the retry right after sends it, the one after the
@@ -922,7 +939,7 @@ def test_recording_does_not_change_the_files_written(tmp_path, monkeypatch, netw
         real = claude.make_client
 
         def with_mock(route, **kwargs):
-            kwargs.setdefault("http_client", anthropic.DefaultHttpxClient(transport=httpx2.MockTransport(api)))
+            kwargs.setdefault("http_client", claude.HttpClient(transport=httpx2.MockTransport(api)))
             return real(route, **kwargs)
 
         m.setattr(claude, "make_client", with_mock)
@@ -1610,7 +1627,6 @@ def test_an_attempt_sends_what_session_get_sent(monkeypatch, clock):
     def session():
         s, adapter = requests.Session(), _Capture()
         s.headers["User-Agent"] = net.USER_AGENT
-        s.cookies.set("c", "1", domain="e.org")
         s.mount("https://", adapter)
         return s, adapter
 
@@ -1933,7 +1949,7 @@ def test_recorder_time_does_not_move_a_retry_after_date(tmp_path, monkeypatch, n
                 real_client = claude.make_client
 
                 def with_mock(route, **kwargs):
-                    kwargs.setdefault("http_client", anthropic.DefaultHttpxClient(transport=httpx2.MockTransport(api)))
+                    kwargs.setdefault("http_client", claude.HttpClient(transport=httpx2.MockTransport(api)))
                     return real_client(route, **kwargs)
 
                 m.setattr(claude, "make_client", with_mock)
@@ -1957,6 +1973,7 @@ def test_recorder_time_does_not_move_a_retry_after_date(tmp_path, monkeypatch, n
     assert files(plain_dir) == files(recorded_dir)
 
 
+@pytest.mark.usefixtures("cookies_kept")
 def test_cookie_expiry_follows_the_recorded_jar_second(tmp_path, monkeypatch, feed_server, clock):
     """A cookie for one second, then 5 s spent storing a body (the recorder's time, no wait of the
     run): the jar, reading the physical clock, no longer sends it. The replay judges expiry at the
@@ -2014,8 +2031,9 @@ def test_the_comparison_checks_sizes_too(tmp_path, monkeypatch, network, small):
 
 
 def test_one_run_per_process(tmp_path, monkeypatch, network, clock, small):
-    """While a recording runs, an ordinary run, a replay and an export in another thread are refused
-    before they change anything: no environment, no network guard, no events added (C2-F-14)."""
+    """While a recording runs, an ordinary run, one from the command line, a replay and an export in
+    another thread are refused before they change anything: no environment, though it holds a key to
+    set aside, no network guard, no events added (C2-F-14)."""
     sources = Sources(xena_failures=0)
     inside, release, outcome = threading.Event(), threading.Event(), {}
 
@@ -2030,11 +2048,16 @@ def test_one_run_per_process(tmp_path, monkeypatch, network, clock, small):
                                                                               name="first")))
     worker.start()
     assert inside.wait(10)
+    monkeypatch.setenv("GITHUB_TOKEN", "planted\nkey")
     env, connect = dict(os.environ), socket.socket.connect
     try:
         with pytest.raises(RuntimeError, match="another run, recording or replay is already in progress"):
             run_module.run(load_config(config), data_dir=tmp_path / "other", now=NOW, use_claude=False,
                            log=lambda s: None)
+        with pytest.raises(RuntimeError, match="another run, recording or replay is already in progress"):
+            run_module.main(["--data-dir", str(tmp_path / "other"), "--config", str(config)])
+        assert run_module.main(["--record", str(tmp_path / "third"), "--data-dir", str(tmp_path / "other"), "--config",
+                                str(config)]) == record.RERUN_WITHOUT_RECORDING
         with pytest.raises(record.BundleError, match="another run, recording or replay is already in progress"):
             record.replay(clean_copy(tmp_path, small), log=lambda s: None)
         with pytest.raises(record.BundleError, match="another run, recording or replay is already in progress"):

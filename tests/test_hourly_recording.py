@@ -44,7 +44,6 @@ from .test_record_replay import (  # noqa: F401 (fixtures used by name)
     feed_server,
     fresh_clock,
     network,
-    no_source_credentials,
     no_staging,
     quick_git,
     write_config,
@@ -130,16 +129,13 @@ def echoing(marker: str):
 
 # ---------- the exit statuses of a recorded run ----------
 
-@pytest.mark.parametrize("case", ["folder exists", "base url", "no staging folder"])
+@pytest.mark.parametrize("case", ["folder exists", "no staging folder"])
 def test_a_recording_refused_before_the_run_starts_exits_3(tmp_path, monkeypatch, network, capsys, case):
-    """The folder is taken, ANTHROPIC_BASE_URL holds a credential (a plain run would use it), or
-    no staging folder can be made: the run never starts, so it wrote nothing, and the step runs
-    again without recording."""
+    """The folder is taken, or no staging folder can be made: the run never starts, so it wrote
+    nothing, and the step runs again without recording."""
     config, data = write_config(tmp_path, "xena"), tmp_path / "data"
     if case == "folder exists":
         (tmp_path / "bundle").mkdir()
-    elif case == "base url":
-        monkeypatch.setenv("ANTHROPIC_BASE_URL", "https://gateway.invalid/?key=planted-key")
     else:
         def full(*args, **kwargs):
             raise OSError(28, "No space left on device")
@@ -147,8 +143,19 @@ def test_a_recording_refused_before_the_run_starts_exits_3(tmp_path, monkeypatch
         monkeypatch.setattr(record.tempfile, "mkdtemp", full)
     assert recorded_main(tmp_path, network, config, data) == record.RERUN_WITHOUT_RECORDING == 3
     err = capsys.readouterr().err
-    assert "[record] the run did not start, so it wrote no file" in err and "planted" not in err
+    assert "[record] the run did not start, so it wrote no file" in err
     assert not data.exists() and network.sent == []
+
+
+def test_an_address_for_claude_that_holds_a_key_stops_neither_the_run_nor_its_recording(tmp_path, monkeypatch, network,
+                                                                                        capsys):
+    """The run goes on without it, and what is recorded, shown and searched never had it (D74)."""
+    monkeypatch.setenv("ANTHROPIC_BASE_URL", "https://gateway.invalid/?key=planted-key")
+    config, data = write_config(tmp_path, "xena"), tmp_path / "data"
+    assert recorded_main(tmp_path, network, config, data) == 0
+    shown = capsys.readouterr()
+    assert "ANTHROPIC_BASE_URL is not used" in shown.out and "planted" not in shown.out + shown.err
+    assert json.loads((tmp_path / "bundle" / "bundle.json").read_text())["settings"]["ANTHROPIC_BASE_URL"] is None
 
 
 HOOKS = ["check", "sleep", "body", "refuse", "body limit", "free space crossed"]
@@ -222,7 +229,7 @@ def test_a_recorder_failure_at_a_claude_exchange_sends_it_once_and_publishes(tmp
         fresh_clock(m)
         network.answer = Sources(xena_failures=0)
         m.setattr(claude, "make_client", lambda route, **kwargs: real_client(
-            route, http_client=anthropic.DefaultHttpxClient(transport=httpx2.MockTransport(plain_api)), **kwargs))
+            route, http_client=claude.HttpClient(transport=httpx2.MockTransport(plain_api)), **kwargs))
         run_module.run(load_config(config), data_dir=tmp_path / "plain", now=LATER, log=quiet)
     real_put, real_record, failed = record._Bodies.put, record.record_run, []
 
@@ -314,7 +321,7 @@ def test_a_cookie_value_that_cannot_be_kept_fails_the_step(tmp_path, monkeypatch
 
 
 def test_claudes_cookies_are_kept_once_the_recording_has_stopped(tmp_path):
-    """Each hop's, through the SDK's client (D62)."""
+    """Each reply's, also of a redirect, which is not followed (D62, D74)."""
     def answer(request):
         if request.url.path == "/first":
             return httpx2.Response(307, headers={"location": "https://api.example.org/last", "set-cookie": f"a={COOKIE}"})
@@ -323,7 +330,7 @@ def test_claudes_cookies_are_kept_once_the_recording_has_stopped(tmp_path):
     recorder = record.Recorder(tmp_path / "b", claude_transport=httpx2.MockTransport(answer))
     recorder.stop(OSError("full"))
     with recorder.claude_http_client() as client:
-        assert client.post("https://api.example.org/first", json={}).status_code == 200
+        assert [client.post(f"https://api.example.org/{p}", json={}).status_code for p in ("first", "other")] == [307, 200]
     assert recorder.cookie_values == {COOKIE, "another-cookie-value"} and recorder.events == []
 
 
@@ -935,6 +942,7 @@ def test_a_source_whose_address_is_not_committed_is_not_exported(tmp_path, monke
            "for a search)" in logs
 
 
+@pytest.mark.usefixtures("cookies_kept")
 def test_a_source_asked_with_a_run_set_cookie_is_exported(tmp_path, monkeypatch, feed_server, clock):
     """A cookie one feed set goes with the next request to the same host (a server on this
     machine). The run's jar started empty, so the server set that cookie in this run; the source

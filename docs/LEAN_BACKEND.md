@@ -317,19 +317,18 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
 - Source requests retry in our own loop (`HttpClient.get`): at most 3 attempts (`ATTEMPTS`), with
   waits of 0 s before the second and 2 s before the third (`RETRY_WAITS`). A failure to connect, a
   timeout, a lost connection (a reply cut short included) and a status of 429, 500, 502, 503 or 504
-  are retried; any other status of 400 or more, too many redirects, an invalid address and running
-  out of time are not. A server's `Retry-After` is ignored. A retry starts again from the source's
-  address, so a redirect chain is followed again, and a cookie that a failed attempt's reply set is
-  sent with the retry.
+  are retried; any other status of 400 or more, too many redirects, an invalid address, a reply too
+  large and running out of time are not. A server's `Retry-After` is ignored. A retry starts again
+  from the source's address, so a redirect chain is followed again.
 - Each source attempt is limited as a whole, connect and body together, to the source's timeout
   (20 s, `TIMEOUT_SECONDS`, or the arXiv source's `timeout`) or the time left, whichever is shorter.
   The clock is checked when the headers are in, before the status is read, before each read of the
   body, and after the response is closed, before it is accepted: an attempt past its limit fails,
   whatever its status, with `timed out`, or `time budget used up` when the time left set the limit.
 - What can still run past a cutoff, with no fixed bound claimed: in a source attempt, connecting,
-  the reply's headers, and each redirect hop with its body (each socket operation there gets the
-  whole limit as the attempt starts), the several socket reads that one read of the body can need
-  (a compressed body's first bytes, a chunk's size line), and looking up the host's address, which
+  the reply's headers, and each redirect hop, whose body is not read (each socket operation there
+  gets the whole limit as the attempt starts), the several socket reads that one read of the body
+  can need (a compressed body's first bytes, a chunk's size line), and looking up the host's address, which
   the socket timeout does not limit at all; and a Claude attempt in flight (below).
 - At the fetch cutoff, a request still running, or one that can no longer start, fails its source
   with `time budget used up`, except in two cases. Hacker News skips the keyword searches left, with
@@ -344,8 +343,9 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
   off: one attempt and at most one retry (`CALL_RETRIES`), each with a timeout of 120 s
   (`CALL_TIMEOUT_SECONDS`) or the time left, whichever is shorter; a timeout while the time left
   set the limit ends the call with `time budget used up`. The retry follows the Anthropic SDK's
-  rule (`retry_wait`): a connection error and a timeout are retried, and so is a status error when
-  its `x-should-retry` header says `true`; when it says `false` it is not, even for 429 or 5xx, and
+  rule (`retry_wait`): a redirect is never retried (below), whatever its headers say. A connection
+  error and a timeout are retried, and so is any other status error when its `x-should-retry`
+  header says `true`; when it says `false` it is not, even for 429 or 5xx, and
   with no such header or any other value, 408, 409, 429 and 5xx are retried. The wait is the reply's
   `Retry-After` when it is positive (`retry-after-ms`, else `retry-after` in seconds or as an HTTP
   date against `util.wall_clock`; a date Python cannot convert counts as none), and otherwise 0.5 s
@@ -354,12 +354,38 @@ D53 (one config language) or D54 (deadlines and error wording), in `docs/IMPLEME
   `time budget used up`; a failure of the last attempt ends the call without working out a wait.
   The OpenRouter fallback then applies as for any failed call.
 - A Claude attempt in flight can end well after the Claude cutoff: the SDK gives each operation of
-  the attempt (looking up the host, connecting, sending, each read) the attempt's timeout, and each
-  redirect it follows starts them again. A reply that arrives late is used; no later request
-  starts. With less than 1 s left, no chunk of the judge step and no same-story check is sent (its
+  the attempt (looking up the host, connecting, sending, each read) the attempt's timeout. A reply
+  that arrives late is used; no later request starts. With less than 1 s left, no chunk of the judge
+  step and no same-story check is sent (its
   items wait for the next run, with an error that says so), and no switch to OpenRouter is made.
-- Redirects drop credentials on a change of scheme, host or port and on a downgrade, and cookies
-  set by a reply are sent with later requests of the same run only, as a `requests` session does.
+- A source's redirects are followed, and drop credentials on a change of scheme, host or port and on
+  a downgrade. A redirect of Claude's services is not followed, so that a prompt goes to the service
+  it was written for and nowhere else: the call fails with the redirect's status, without its body
+  being read, and is never retried (D74).
+- No cookie is kept: none that a reply sets is sent with any later request, not with the next one of
+  a redirect either (D74). The values are still searched for in what the run writes.
+- A reply may hold 32 MiB unpacked (`REPLY_LIMIT` in `news/net.py`), a source's and Claude's alike.
+  An attempt fails as soon as more than that has come, with `reply too large`, and is not retried
+  (D74). The body of a source's reply of 400 or more is not read at all; that of Claude's is, since
+  it says what went wrong, and the limit holds for it too.
+- Each key is looked at once, when a run begins and before anything reads it (`usable_keys` in
+  `news/keys.py`, D74); a replay does not, as its environment is the recording's. An empty variable
+  counts as missing without a word: GitHub Actions passes a missing secret so. White space at the
+  ends of a key is left out. What remains has to be of one or more characters from `!` to `~`;
+  otherwise the key counts as missing, and the log says `[keys] {name} is not used: {reason}`, with
+  the reason `it is blank`, `it holds white space or a line break` or `it holds a character that no
+  key has`, never the value.
+- `ANTHROPIC_BASE_URL` is trimmed too, and a blank one counts as none. It has to be an `https`
+  address, or an `http` one of this machine (`localhost`, `127.0.0.1` or `::1`, asked past any
+  proxy), of characters from `!` to `~`, with a host and port as a source's `url` must have them
+  (`check_link`), and without a user name, password, query or fragment. (Python also refuses one its
+  HTTP client cannot take, such as `https://999.1.1.1`, which would stop the run.) Otherwise it
+  counts as missing together with `ANTHROPIC_API_KEY` and `ANTHROPIC_AUTH_TOKEN`, so that a key meant
+  for that address goes to no other, and the log says `[keys] ANTHROPIC_BASE_URL is not used, nor
+  Anthropic's key: {reason}`.
+- What counts as missing is still a secret: the log and the files of the run are searched for every
+  credential the run was given, as it was given. One with a line break in it is looked for in the
+  whole of what is to be shown at once, and all of that is left out when it is found.
 
 ### Errors and warnings
 
@@ -368,7 +394,8 @@ The words below appear in `meta.json` (a source's `error` and `warning`, the `er
 
 - A failed source request reads `HTTP {status} from {url}`, or `request to {url} failed: {phrase}`
   with the phrase one of `could not connect` (DNS, refused, TLS), `timed out`, `connection lost`,
-  `too many redirects`, `invalid address` and `time budget used up` (`PHRASES` in `news/net.py`).
+  `too many redirects`, `invalid address`, `reply too large` and `time budget used up` (`PHRASES` in
+  `news/net.py`).
   The address is shown by `shown_url`: trimmed of white space at either end, without a user name or
   password (everything after `//` up to the last `@` before the next `/`, `?` or `#`), its query
   kept, and cut so that the whole error fits a source's 300 characters.
@@ -392,8 +419,9 @@ The words below appear in `meta.json` (a source's `error` and `warning`, the `er
   in the path, and `item` for an empty path.
 - A failed Claude call reads `HTTP {status} {type}: {message}`, with the error type and message
   the reply's body gives (the server's words; either is left out when missing), or
-  `could not connect`, `timed out`, `time budget used up` or `unexpected reply` (a reply the SDK
-  could not read, or one whose fields are malformed). It is framed as `{wording} (items: {ids})`,
+  `could not connect`, `timed out`, `time budget used up`, `reply too large` or `unexpected reply` (a
+  reply the SDK could not read, or one whose fields are malformed). It is framed as
+  `{wording} (items: {ids})`,
   `same-story check: {wording}`, or, at the switch to OpenRouter, `Anthropic failed ({wording})`,
   which gains `; this run used OpenRouter instead` when the first OpenRouter attempt starts; only
   then are `fallback`, the route and the model set. A stop reason the SDK does not know reads
@@ -567,24 +595,24 @@ The bundle (D55) is a folder, which `python -m news.run --record DIR` writes bes
 Writing a bundle: the folder must not exist, and must not be, contain or lie inside the code
 checkout (which holds `data/`, `data-branch/`, `site/` and `_site/`) or the data folder. A second
 run, recording or replay in the same process is refused before anything changes (one run per
-process). `ANTHROPIC_BASE_URL` is trimmed and parsed once, and one with a user name, password,
-query or fragment is refused, as is a config whose `site.url` has a user part. The folder is
-reserved at once (an exclusive `mkdir`, mode 0700). Everything is written into a private staging
-folder beside it, which is searched for credentials, gets `complete.json` last, and is renamed into
-place in one step; a failure or a find removes only what that recording made. The search reads
-each file as it is and once percent-decoded, for every credential value in the environment, of any
-length, as it is, URL-encoded and JSON-escaped; the Zulip pair as Basic authentication writes it;
-and every cookie value of at least 8 characters that any reply set, each redirect hop included
-(shorter cookie values, such as `no`, would match ordinary text). A request carrying
-authentication the code did not supply (from `~/.netrc`), or a failure of the recorder itself (a
-body that cannot be written, too little disk space), stops the recording and keeps no bundle; the
-run goes on as an unrecorded one would, with its clocks as they were (D57). The run reads its config, synonyms (after `run.start`, as an unrecorded run does) and schema
-(for every validator) from the copies in the staging folder. The data folder is the run's own:
-nothing else may write it until the run ends (the single-writer rule, which the hourly job's
-concurrency group keeps); if something does, the bundle no longer matches what the run read, and
-its replay reports the difference. The recorder's own time (describing requests, hashing, writing)
-is left out of the run's monotonic and wall clocks, so a recorded run decides as an unrecorded one
-would.
+process). A config whose `site.url` has a user part is refused; an `ANTHROPIC_BASE_URL` that no run
+uses (above) is not recorded. The folder is reserved at once (an exclusive `mkdir`, mode 0700).
+Everything is written into a private staging folder beside it, which is searched for credentials,
+gets `complete.json` last, and is renamed into place in one step; a failure or a find removes only
+what that recording made. The search reads each file as it is and once percent-decoded, for every
+credential the run was given, one it could not use included, of any length, as it is, URL-encoded
+and JSON-escaped; the Zulip pair as Basic authentication writes it; and every cookie value of at
+least 8 characters that any reply set, each redirect hop included (shorter cookie values, such as
+`no`, would match ordinary text). A request carrying authentication the code did not supply (from
+`~/.netrc`), or a failure of the recorder itself (a body that cannot be written, too little disk
+space), stops the recording and keeps no bundle; the run goes on as an unrecorded one would, with
+its clocks as they were (D57). The run reads its config, synonyms (after `run.start`, as an
+unrecorded run does) and schema (for every validator) from the copies in the staging folder. The
+data folder is the run's own: nothing else may write it until the run ends (the single-writer rule,
+which the hourly job's concurrency group keeps); if something does, the bundle no longer matches
+what the run read, and its replay reports the difference. The recorder's own time (describing
+requests, hashing, writing) is left out of the run's monotonic and wall clocks, so a recorded run
+decides as an unrecorded one would.
 
 Checkpoints. Each time decision reads the clock once, under a name and with attributes that tell it
 apart from the others of its name. A replay gives back the recorded elapsed time, and stops if the
@@ -624,32 +652,33 @@ Events. Each has `event`, its kind. The times `t`, `t0` and `t1` are elapsed sec
 attribute that is not finite is written as the string `NaN`, `Infinity` or `-Infinity`.
 
 - `check`: `name`, `attrs`, `t`.
-- `http`, a source attempt (redirect hops are not events): `request`, described from the very
-  object `requests` sends (its first hop), with `prepared` (false when the request could not be
-  prepared and the attempt failed before sending; it is then described from what the client was
-  given, and never has a reply); `method`; `url`, the address as sent, its query included, without
-  a user name or password; `headers`, those sent of `accept`, `content-type`, `if-modified-since`,
+- `http`, a source attempt (redirect hops are not events): `request`, described from the very object
+  `requests` sends (its first hop), with `prepared` (false when the request could not be prepared
+  and the attempt failed before sending; it is then described from what the client was given, and
+  never has a reply); `method`; `url`, the address as sent, its query included, without a user name
+  or password; `headers`, those sent of `accept`, `content-type`, `if-modified-since`,
   `if-none-match`, `user-agent` and `x-github-api-version`, names in lower case; `auth`, the kinds
   of authentication, sorted (`basic`, `bearer`, `api_key` for an X-Api-Key header, `other`);
   `cookie`, whether a cookie went with it; and `timeout`, the attempt's limit in seconds. Then
   `outcome`: either `reply`, with `status` (100 to 999), `url` (the final address), `headers` (all
   of them, names in lower case, repeated headers joined with `, `, a Set-Cookie value replaced by
   `<removed>`) and `body` (always given: the sha256 of the body as the code read it, decoded; null
-  exactly for a status of 400 or more, whose body the code does not read and which fails the
-  attempt as `HTTP {status} from {url}`); or `failure`, with `kind` (`connect`, `timeout`, `broken`,
-  `redirects`, `address`, `out_of_time`, or `unexpected` for a fault in the attempt itself) and
-  `status` (null). Then `cookies`, only when the attempt changed the session's cookies: all of them
-  after it, each with `name`, `domain`, `path`, `secure` and `expires` (seconds since the epoch, or
-  null), never a value; `cookie_clock`, for a prepared request, the second the cookie jar judged
-  expiry by when the request was prepared; then `t0`, the `http.attempt` time, and `t1`.
-- `claude`, one Claude attempt: the SDK's HTTP client's `send`, which follows redirects inside it
-  (redirect hops are not events). `request`, as the SDK built it, with `method`, `url`, `headers`
-  (those sent of `accept`, `anthropic-beta`, `anthropic-version` and `content-type`), `auth`,
-  `cookie`, `timeout` (the read timeout) and `body` (the sha256 of the JSON sent). Then `outcome`:
-  `reply`, with `status`, `url` (the final address), `headers` (as for a source) and `body`
-  (decoded); or `failure`, with `kind`: `timeout`, `connect`, `redirects` (too many), or `protocol`
-  for any other failure. Then `cookies` (as for a source, for that client's jar), `cookie_clock`,
-  `t0` and `t1`.
+  exactly for a status of 400 or more, whose body the code does not read and which fails the attempt
+  as `HTTP {status} from {url}`); or `failure`, with `kind` (`connect`, `timeout`, `broken`,
+  `redirects`, `address`, `out_of_time`, `too_large`, or `unexpected` for a fault in the attempt
+  itself) and `status` (null). Then `cookies`, only when the attempt changed the session's cookies
+  (none does since D74; older recordings have them): all of them after it, each with `name`,
+  `domain`, `path`, `secure` and `expires` (seconds since the epoch, or null), never a value;
+  `cookie_clock`, for a prepared request, the second the cookie jar judged expiry by when the
+  request was prepared; then `t0`, the `http.attempt` time, and `t1`.
+- `claude`, one Claude attempt: the HTTP client's `send`, which follows no redirect (D74).
+  `request`, as the SDK built it, with `method`, `url`, `headers` (those sent of `accept`,
+  `anthropic-beta`, `anthropic-version` and `content-type`), `auth`, `cookie`, `timeout` (the read
+  timeout) and `body` (the sha256 of the JSON sent). Then `outcome`: `reply`, with `status`, `url`
+  (the final address), `headers` (as for a source) and `body` (decoded); or `failure`, with `kind`:
+  `timeout`, `connect`, `too_large`, `redirects` (too many, in older recordings), or `protocol` for
+  any other failure. Then `cookies` (as for a source, for that client's jar), `cookie_clock`, `t0`
+  and `t1`.
 - `wait`: `seconds`, and `t`, when it began. A replay does not wait; its time then reads `t` plus
   `seconds`.
 - `value`: `which` (`wall_clock`, less the recorder's own time, or `jitter`) and `value`.
@@ -732,8 +761,9 @@ On every pull request:
   identical; the inputs are the latest data-branch archive and a snapshot kept in the tests
   (`tests/fixtures/build/`). Python's build mode is `python -m news.build` (below).
 - The `curl` adapter against a local test server: redirects (a change of host, of port on the same
-  host, and a downgrade to HTTP, each dropping credentials), a cookie set by one reply and sent with
-  the next, compressed replies, conditional requests, final headers, timeouts, exhausted retries and
+  host, and a downgrade to HTTP, each dropping credentials), a cookie set by a reply and sent with
+  no later request, a redirect of Claude's that is not followed, replies past the size limit,
+  compressed replies, conditional requests, final headers, timeouts, exhausted retries and
   a long `Retry-After` (which a source request ignores and which ends a Claude call), with dummy
   credentials; and both Claude routes, headers included.
 - Fixtures include a full reply from every enabled source (namespace fields, encodings, a damaged

@@ -289,7 +289,7 @@ def claude_auth(route: str) -> list[str]:
 
     # The SDK says on standard error which of two made-up keys it takes.
     with contextlib.redirect_stderr(io.StringIO()):
-        client = claude.make_client(route, http_client=httpx2.Client(transport=httpx2.MockTransport(handle)))
+        client = claude.make_client(route, http_client=claude.HttpClient(transport=httpx2.MockTransport(handle)))
     with contextlib.suppress(Sent, anthropic.APIError):
         client.messages.create(model="m", max_tokens=1, messages=[{"role": "user", "content": "x"}])
     return record.claude_request(seen[0])[0]["auth"]

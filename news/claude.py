@@ -25,13 +25,16 @@ import os
 import re
 import copy
 from dataclasses import dataclass, field, replace
-from typing import Any, Callable, Literal
+from http.cookiejar import CookieJar
+from typing import Any, Callable, Iterator, Literal
 
 import anthropic
+import httpx2
 from pydantic import BaseModel, ValidationError
 
-from news import util
+from news import net, util
 from news.config import ClaudeSettings
+from news.keys import address_fault
 from news.groups import WINDOW
 from news.util import MIN_ATTEMPT_SECONDS, NAME_LIMIT, Deadline, parse_iso, plain, quoted, truncate
 
@@ -253,9 +256,64 @@ def refusal_category(details: Any) -> str | None:
 
 def without_sdk_retries(client: Any) -> Any:
     """An SDK client that makes no retries of its own (a supplied one may): `_Call` retries, and
-    the SDK's would sleep outside the deadline and multiply the attempts. Test doubles pass as
-    they are."""
-    return client.with_options(max_retries=0) if isinstance(client, anthropic.Anthropic) else client
+    the SDK's would sleep outside the deadline and multiply the attempts. It has to send through
+    HttpClient, to an address a run may use (`_through_ours`). Test doubles pass as they are."""
+    return _through_ours(client).with_options(max_retries=0) if isinstance(client, anthropic.Anthropic) else client
+
+
+class ReplyTooLarge(anthropic.APIError):
+    """A reply of more than net.REPLY_LIMIT, unpacked. As an error of the SDK's own kind it comes through the SDK as
+    it is, where any other would read as a lost connection and be tried again."""
+
+    def __init__(self, message: str, request: httpx2.Request):
+        super().__init__(message, request, body=None)
+
+
+class HttpClient(anthropic.DefaultHttpxClient):  # type: ignore[misc, valid-type]
+    """The SDK's own HTTP client, but for four things (D74): it keeps no cookies; it follows no redirect, so that a
+    prompt goes to the service it was written for and nowhere else (the call fails with the redirect's status); it
+    takes no reply of more than net.REPLY_LIMIT; and an http address, which can only be one of this machine
+    (news/keys.py), is asked past any proxy. Every client the job sends through is one; tests give it a `transport`."""
+
+    def __init__(self, **kwargs: Any):
+        super().__init__(follow_redirects=False, cookies=CookieJar(net.no_cookies()), mounts={"http://": None}, **kwargs)
+
+    def send(self, request: httpx2.Request, **kwargs: Any) -> httpx2.Response:
+        """The reply, read to its end, whether or not the caller wants to stream it. A redirect's body is not read:
+        its status says all, and a failure on the way would read as one to try again."""
+        kwargs |= {"stream": True, "follow_redirects": False}
+        response = super().send(request, **kwargs)
+        unpacked = response.iter_bytes
+
+        def limited(chunk_size: int | None = None) -> Iterator[bytes]:
+            body = bytearray()
+            for chunk in unpacked(chunk_size):
+                body += chunk
+                if len(body) > net.REPLY_LIMIT:
+                    raise ReplyTooLarge("reply too large", request)
+            yield bytes(body)
+
+        response.iter_bytes = limited  # what `read` joins
+        try:
+            if 300 <= response.status_code < 400:
+                response._content = b""
+            elif len(response.read()) > net.REPLY_LIMIT:  # one that a transport gave whole
+                raise ReplyTooLarge("reply too large", request)
+        finally:
+            response.close()
+        del response.iter_bytes  # the content is there now
+        return response
+
+
+def _through_ours(client: anthropic.Anthropic) -> anthropic.Anthropic:
+    """`client`, if it sends through HttpClient to an address a run may use; a TypeError or a ValueError
+    otherwise, before anything is sent. A replay sends nothing, and its address is the recording's."""
+    if not isinstance(client._client, HttpClient):
+        raise TypeError("a client for Claude has to send through news.claude.HttpClient (its `transport` can be any)")
+    fault = address_fault(str(client.base_url)) if not util.replaying() else None
+    if fault is not None:
+        raise ValueError(f"the address of the client for Claude cannot be used: {fault}")
+    return client
 
 
 def make_client(route: str | None, **kwargs: Any) -> anthropic.Anthropic:
@@ -263,15 +321,16 @@ def make_client(route: str | None, **kwargs: Any) -> anthropic.Anthropic:
     stops the SDK from reading ANTHROPIC_API_KEY from the environment. The SDK makes no retries
     of its own: `_Call` retries, and keeps every wait within the step's end. While a run is
     recorded or replayed, its HTTP client comes from the session (news.record, D55): a recording
-    writes down each exchange, a replay serves the recorded ones and sends nothing."""
+    writes down each exchange, a replay serves the recorded ones and sends nothing. An
+    `http_client` that is given has to be a HttpClient."""
     kwargs.setdefault("timeout", CALL_TIMEOUT_SECONDS)
     kwargs.setdefault("max_retries", 0)
     session = util.session()
-    if session is not None and "http_client" not in kwargs:
-        kwargs["http_client"] = session.claude_http_client()
+    if "http_client" not in kwargs:
+        kwargs["http_client"] = session.claude_http_client() if session is not None else HttpClient()
     if route == "openrouter":
-        return anthropic.Anthropic(base_url=OPENROUTER_BASE_URL, auth_token=os.environ["OPENROUTER_API_KEY"].strip(), **kwargs)
-    return anthropic.Anthropic(**kwargs)
+        kwargs |= {"base_url": OPENROUTER_BASE_URL, "auth_token": os.environ["OPENROUTER_API_KEY"].strip()}
+    return _through_ours(anthropic.Anthropic(**kwargs))
 
 
 def render_items(items: list[dict[str, Any]]) -> str:
@@ -312,7 +371,9 @@ def call_wording(error: anthropic.APIError) -> str:
     {type}: {message}` with the error type and message the reply's body gives (the server's own
     words through `plain`, so a line break or a lone surrogate reads as an escape, each in at
     most SERVER_TEXT_LIMIT characters; whichever is missing is left out), `timed out`, `could
-    not connect`, or `unexpected reply` for a reply the SDK could not read."""
+    not connect`, `reply too large`, or `unexpected reply` for a reply the SDK could not read."""
+    if isinstance(error, ReplyTooLarge):
+        return net.PHRASES["too_large"]
     if isinstance(error, anthropic.APITimeoutError):
         return "timed out"
     if isinstance(error, anthropic.APIConnectionError):
@@ -354,12 +415,15 @@ def retry_after(headers: Any) -> float | None:
 def retry_wait(error: anthropic.APIError, retries_taken: int) -> float | None:
     """How long to wait before retrying a failed call, or None if it is not retried. The SDK's
     rule (`_should_retry` and `_calculate_retry_timeout`): a connection error or a timeout is
-    retried, and a status error when `x-should-retry` says so, or else for 408, 409, 429 and 5xx;
-    the wait is the reply's Retry-After when it gives a positive one, otherwise 0.5 s doubled for
-    each retry taken, at most 8 s, less up to a quarter at random (`util.jitter`)."""
+    retried, and a status error when `x-should-retry` says so, or else for 408, 409, 429 and 5xx,
+    but a redirect never (D74); the wait is the reply's Retry-After when it gives a positive one,
+    otherwise 0.5 s doubled for each retry taken, at most 8 s, less up to a quarter at random
+    (`util.jitter`)."""
     if isinstance(error, anthropic.APIConnectionError):
         headers = None
     elif isinstance(error, anthropic.APIStatusError):
+        if error.status_code < 400:
+            return None
         headers = error.response.headers
         should = headers.get("x-should-retry")
         if should == "false":
@@ -403,8 +467,8 @@ class _Call:
 
         The deadline is a cutoff for starting attempts, waits included, not for ending them. The
         SDK gives each operation of an attempt (looking up the host, connecting, sending, each
-        read) the attempt's timeout, and each redirect it follows starts those again with the same
-        timeout, so an attempt in flight can end well after the deadline; there is no fixed bound.
+        read) the attempt's timeout, so an attempt in flight can end well after the deadline; there is
+        no fixed bound.
         A reply that arrives late is used; no later attempt starts."""
         for attempt in range(1 + CALL_RETRIES):
             timeout = CALL_TIMEOUT_SECONDS
