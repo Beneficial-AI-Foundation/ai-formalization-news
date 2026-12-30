@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "arxiv:2612.47111",
+   "paper",
+   "arXiv math.HO",
+   "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+   "https://arxiv.org/abs/2612.47111",
+   "2026-12-29T18:23:06Z",
+   "Essay on AI-obtained results announced with formal proof-assistant versions and the debate over what mathematics is in that setting.",
+   "Raffaele Marco Carbone, Marco D'Ambra",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.47100",
+   "paper",
+   "arXiv cs.PL",
+   "A Mechanized Theory of Modularity",
+   "https://arxiv.org/abs/2612.47100",
+   "2026-12-29T18:16:30Z",
+   "Presents McTTMod, an end-to-end verified proof assistant in Rocq with parameterized modules, universe polymorphism and records in its core.",
+   "Jason Z. S. Hu",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:107c56aada5bdde0",
    "social",
    "#formalverification on Mathstodon",
@@ -74,6 +98,18 @@
    "zulip:leanprover.zulipchat.com/656078996"
   ],
   [
+   "arxiv:2612.46395",
+   "paper",
+   "arXiv cs.LO",
+   "Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning",
+   "https://arxiv.org/abs/2612.46395",
+   "2026-12-29T11:12:24Z",
+   "Presents Lean4FL, a Lean 4 formalization of error bounds and convergence for Byzantine-robust federated learning aggregation rules.",
+   "Anuj Sharma, Kunal Parewa, Suresh Kumar",
+   "arxiv-api",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/656078996",
    "lean",
    "Lean Zulip discussions",
@@ -86,6 +122,18 @@
    "zulip:leanprover.zulipchat.com/656078996"
   ],
   [
+   "arxiv:2612.45690",
+   "paper",
+   "arXiv cs.CR",
+   "Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation",
+   "https://arxiv.org/abs/2612.45690",
+   "2026-12-28T23:58:57Z",
+   "Gives machine-checked Lean 4 lower bounds on Byzantine-robust and differentially private aggregation, built on Mathlib with no unproved steps.",
+   "Anuj Sharma, Kunal Parewa, Suresh Kumar",
+   "arxiv-api",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/655924234",
    "lean",
    "Lean Zulip announcements",
@@ -95,6 +143,18 @@
    "A personal Lean 4 tool that checks Apple Metal AIR code by replaying dispatches and verifying SAT proofs with Lean's LRAT checker.",
    "Lee Junjae",
    "lean-zulip",
+   ""
+  ],
+  [
+   "arxiv:2612.45268",
+   "paper",
+   "arXiv cs.LO",
+   "An $H$-space structure on $S^7$ in homotopy type theory",
+   "https://arxiv.org/abs/2612.45268",
+   "2026-12-28T18:00:15Z",
+   "Describes an autoformalization of an untruncated H-space structure on S^7 in the agda-unimath library of homotopy type theory.",
+   "Perry Hart",
+   "arxiv-api",
    ""
   ],
   [
@@ -110,6 +170,18 @@
    ""
   ],
   [
+   "arxiv:2612.44904",
+   "paper",
+   "arXiv cs.LO",
+   "Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL",
+   "https://arxiv.org/abs/2612.44904",
+   "2026-12-28T14:21:29Z",
+   "An AI coding agent wrote the proofs and specification verifying GNU Gzip's compressor and decompressor in Isabelle/HOL with AutoCorres2.",
+   "Tjark Weber",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:89b461ae8e07a676",
    "social",
    "#formalverification on Mathstodon",
@@ -119,6 +191,18 @@
    "A Mastodon post requesting feedback on SequentMath Alpha 0.11, a prototype to help mathematicians surface relevant lemmas and insights from colleagues.",
    "@pvmcch@mathstodon.xyz",
    "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "arxiv:2612.44719",
+   "paper",
+   "arXiv cs.AI",
+   "When is a verification gate safe? An exact characterisation, an extraction floor and a gate with a proved checker for pre-output verification of language-model agents",
+   "https://arxiv.org/abs/2612.44719",
+   "2026-12-28T11:58:07Z",
+   "Presents Rocq-proved results on when pre-output verification gates for language-model agents guarantee session consistency, plus an F1 bound for contradiction…",
+   "Fabio Rovai, Stylianos Kampakis, Tejasva Gupta",
+   "arxiv-api",
    ""
   ],
   [

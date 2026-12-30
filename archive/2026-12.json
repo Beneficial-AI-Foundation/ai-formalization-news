@@ -3,6 +3,46 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "arxiv:2612.47111",
+   "type": "paper",
+   "source": "arXiv math.HO",
+   "source_id": "arxiv-api",
+   "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+   "url": "https://arxiv.org/abs/2612.47111",
+   "authors": [
+    "Raffaele Marco Carbone",
+    "Marco D'Ambra"
+   ],
+   "published": "2026-12-29T18:23:06Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus…",
+   "summary": "Essay on AI-obtained results announced with formal proof-assistant versions and the debate over what mathematics is in that setting.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.47100",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "A Mechanized Theory of Modularity",
+   "url": "https://arxiv.org/abs/2612.47100",
+   "authors": [
+    "Jason Z. S. Hu"
+   ],
+   "published": "2026-12-29T18:16:30Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "Modularity is key to organizing code, providing abstraction, and enabling reuse. All proof assistants provide modularity features in some form, but often only in the front end, and foundational studies of type theories typically exclude these features from their cores. We present McTTMod, an end-to-end verified proof assistant implemented in Rocq, with three modularity features in its core: Agda-style parameterized modules with aliases, universe polymorphism with first-class cumulative levels, and records with companion modules. Using normalization by evaluation over an untyped domain model…",
+   "summary": "Presents McTTMod, an end-to-end verified proof assistant in Rocq with parameterized modules, universe polymorphism and records in its core.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "u:107c56aada5bdde0",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -95,10 +135,33 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 311,
+    "hn_points": 315,
     "hn_comments": 211
    },
    "same_as": "u:607b9275a0aeaf72"
+  },
+  {
+   "id": "arxiv:2612.46395",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning",
+   "url": "https://arxiv.org/abs/2612.46395",
+   "authors": [
+    "Anuj Sharma",
+    "Kunal Parewa",
+    "Suresh Kumar"
+   ],
+   "published": "2026-12-29T11:12:24Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "Byzantine-robust aggregation rules such as Krum, the geometric median, the coordinatewise trimmed mean, Bulyan and centered clipping are the standard defense against faulty or malicious clients in federated learning. Only some of their guarantees have been machine-checked. We present Lean4FL, a formalization of these guarantees in Lean 4, built on Mathlib and optlib. For each rule we prove a per-round error bound that holds for arbitrary Byzantine submissions, and one master theorem turns every such bound that is uniform in the round (all but centered clipping's) into geometric convergence…",
+   "summary": "Presents Lean4FL, a Lean 4 formalization of error bounds and convergence for Byzantine-robust federated learning aggregation rules.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
   },
   {
    "id": "zulip:leanprover.zulipchat.com/656078996",
@@ -119,6 +182,29 @@
    "same_as": "u:3c3a2a6cb5dcff03"
   },
   {
+   "id": "arxiv:2612.45690",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "source_id": "arxiv-api",
+   "title": "Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation",
+   "url": "https://arxiv.org/abs/2612.45690",
+   "authors": [
+    "Anuj Sharma",
+    "Kunal Parewa",
+    "Suresh Kumar"
+   ],
+   "published": "2026-12-28T23:58:57Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "Robust aggregation rules for federated learning come with upper bounds on their error. Lower bounds, which hold for every rule, show when no better rule exists and what privacy and Byzantine robustness cost together. We give machine-checked lower bounds for Byzantine-robust and differentially private aggregation, in Lean 4 on top of Mathlib, with no unproved steps and only the three standard axioms. First, with $n$ clients the breakdown point is $n/2$ in two senses: no rule is accurate once half the clients are corrupted, every translation-equivariant rule breaks down there, and below it the…",
+   "summary": "Gives machine-checked Lean 4 lower bounds on Byzantine-robust and differentially private aggregation, built on Mathlib with no unproved steps.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/655924234",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -133,6 +219,24 @@
    "source_text": "Hi everyone. As a personal experiment, I built a small tool to check Apple Metal's compiled AIR (LLVM 14 IR) in Lean 4, and I'm sharing it to hear opinions on the structure. Instead of statically parsing .metal source, it records and evaluates the actual Metal dispatches and compiled AIR, and when candidates emerge, a separate replay checker confirms only reproduced witnesses (in --symbolic, CaDiCaL UNSAT proofs are verified with Lean's Std LRAT checker). The TCB is still big, including the Obj-C recorder, AIR parser, and driver. Honestly, I used a lot of AI coding agents for the Lean proofs…",
    "summary": "A personal Lean 4 tool that checks Apple Metal AIR code by replaying dispatches and verifying SAT proofs with Lean's LRAT checker.",
    "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.45268",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "An $H$-space structure on $S^7$ in homotopy type theory",
+   "url": "https://arxiv.org/abs/2612.45268",
+   "authors": [
+    "Perry Hart"
+   ],
+   "published": "2026-12-28T18:00:15Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "We describe a successful autoformalization of an untruncated $H$-space structure on $S^7$ in the setting of agda-unimath, a major library of formal proofs in homotopy type theory.",
+   "summary": "Describes an autoformalization of an untruncated H-space structure on S^7 in the agda-unimath library of homotopy type theory.",
+   "score": 4,
    "relevant": true,
    "same_as": null
   },
@@ -155,6 +259,65 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.44904",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL",
+   "url": "https://arxiv.org/abs/2612.44904",
+   "authors": [
+    "Tjark Weber"
+   ],
+   "published": "2026-12-28T14:21:29Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "We report on a verification project in which an AI coding agent wrote all proofs, the formal specification and the theorem statements; the latter two were then refined in dialogue with a human. The verified code is the compressor and the decompressor of GNU Gzip 1.15, without its handling of files: C code from the early 1990s that follows Gzip's sources except where the verification tools required a change. In Isabelle/HOL with AutoCorres2, the agent proved that compression at every level decompresses to the input and that the decompressor, on valid and invalid input alike, terminates…",
+   "summary": "An AI coding agent wrote the proofs and specification verifying GNU Gzip's compressor and decompressor in Isabelle/HOL with AutoCorres2.",
+   "score": 5,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.44886",
+   "type": "paper",
+   "source": "arXiv math.CO",
+   "source_id": "arxiv-api",
+   "title": "A crossing lemma with constant 2/27",
+   "url": "https://arxiv.org/abs/2612.44886",
+   "authors": [
+    "Philipp Hungerländer"
+   ],
+   "published": "2026-12-28T14:07:56Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "We prove that every graph with $n$ vertices and $e\\ge3n$ edges has crossing number at least $e(e-3n)(2e-3n)/(27n^2)$. So the crossing lemma $\\mathrm{cr}(G)\\ge c e^3/n^2$ holds with every constant $c<2/27=1/13.5$ if $e/n$ is sufficiently large, for example with $c=1/24$ for $e\\ge9.2 n$. The best earlier constants were $1/27.3$ and, in a recent preprint, $1/26.42$. It is known that the constant cannot be larger than $8/(9π^2)\\approx1/11.1$. The bound follows from the inequality $\\mathrm{cr}(G)\\ge\\binom{r}{2}(e-(r+1)n+\\binom{r+2}{2})$ for all integers $r$ with $1\\le r<n$. This inequality…",
+   "summary": "Proves a crossing number lower bound for graphs with a improved constant; general combinatorics with no formalization angle.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.44847",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Synthesizing Pure Operation-Based CRDTs",
+   "url": "https://arxiv.org/abs/2612.44847",
+   "authors": [
+    "Dina Borrego",
+    "Jim Bauwens",
+    "Carlos Baquero",
+    "Nuno Preguiça",
+    "Carla Ferreira",
+    "Elisa Gonzalez Boix"
+   ],
+   "published": "2026-12-28T13:39:22Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "Despite the widespread adoption of conflict-free replicated data types (CRDTs), designing new CRDTs remains challenging, requiring specialized expertise to ensure strong convergence while developing mechanisms, such as compaction functions, that prevent unbounded memory growth. Prior work on synthesizing replicated data types from sequential specifications either produces mixed-consistency designs that reintroduce synchronization to ensure convergence or preserve invariants, or targets state-based CRDTs without fully automating the search for designs. This paper presents a formal framework…",
+   "summary": "Synthesizes operation-based CRDTs from sequential specifications; no formal verification or proof assistant angle stated in the text.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:89b461ae8e07a676",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -169,6 +332,26 @@
    "source_text": "Human Mathematical Attention Layer Project - Feedback Request Project to help mathematicians surface the most relevant lemmas and insights from their colleagues—without replacing human intuition? SequentMath Alpha 0.11, a non-commercial research collaboration prototype designed to direct human…",
    "summary": "A Mastodon post requesting feedback on SequentMath Alpha 0.11, a prototype to help mathematicians surface relevant lemmas and insights from colleagues.",
    "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.44719",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "When is a verification gate safe? An exact characterisation, an extraction floor and a gate with a proved checker for pre-output verification of language-model agents",
+   "url": "https://arxiv.org/abs/2612.44719",
+   "authors": [
+    "Fabio Rovai",
+    "Stylianos Kampakis",
+    "Tejasva Gupta"
+   ],
+   "published": "2026-12-28T11:58:07Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "A pre output verification gate releases a language model output only if it passes verification. This report concludes Phase 1 of Innovate UK project 10207012 and presents three results. First, we prove in Rocq that a gate guarantees session consistency against every generator if and only if its verifier is sound on every reachable history. A single false acceptance is an exploit, and average precision cannot establish this guarantee. Second, we establish an upper bound for detectors that must ground flags in actual contradictions. Their maximum F1 score is 2R divided by 1 plus R, where R is…",
+   "summary": "Presents Rocq-proved results on when pre-output verification gates for language-model agents guarantee session consistency, plus an F1 bound for contradiction…",
+   "score": 4,
    "relevant": true,
    "same_as": null
   },

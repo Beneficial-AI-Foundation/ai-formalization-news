@@ -3,12 +3,39 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-29T19:20:21Z</updated>
+ <updated>2026-12-30T06:29:04Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://arxiv.org/abs/2612.47111</id>
+  <title>Widening Mathematics: On the Two Foci of Mathematics in the Age of AI</title>
+  <link href="https://arxiv.org/abs/2612.47111" rel="alternate" />
+  <published>2026-12-29T18:23:06Z</published>
+  <updated>2026-12-29T18:23:06Z</updated>
+  <author>
+   <name>Raffaele Marco Carbone</name>
+  </author>
+  <author>
+   <name>Marco D'Ambra</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Essay on AI-obtained results announced with formal proof-assistant versions and the debate over what mathematics is in that setting. (arXiv math.HO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.47100</id>
+  <title>A Mechanized Theory of Modularity</title>
+  <link href="https://arxiv.org/abs/2612.47100" rel="alternate" />
+  <published>2026-12-29T18:16:30Z</published>
+  <updated>2026-12-29T18:16:30Z</updated>
+  <author>
+   <name>Jason Z. S. Hu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents McTTMod, an end-to-end verified proof assistant in Rocq with parameterized modules, universe polymorphism and records in its core. (arXiv cs.PL)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Langlands.20for.20GLn.20over.20number.20fields.20.2B.20other.20results.20by.20anon/near/656078996</id>
   <title>Langlands for GLn over number fields + other results by anon</title>
@@ -30,6 +57,42 @@ Related items:
 - Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis (Hacker News (200+ points)): https://github.com/constantterm/gln</content>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.46395</id>
+  <title>Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning</title>
+  <link href="https://arxiv.org/abs/2612.46395" rel="alternate" />
+  <published>2026-12-29T11:12:24Z</published>
+  <updated>2026-12-29T11:12:24Z</updated>
+  <author>
+   <name>Anuj Sharma</name>
+  </author>
+  <author>
+   <name>Kunal Parewa</name>
+  </author>
+  <author>
+   <name>Suresh Kumar</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents Lean4FL, a Lean 4 formalization of error bounds and convergence for Byzantine-robust federated learning aggregation rules. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.45690</id>
+  <title>Machine-Checked Lower Bounds for Private and Byzantine-Robust Aggregation</title>
+  <link href="https://arxiv.org/abs/2612.45690" rel="alternate" />
+  <published>2026-12-28T23:58:57Z</published>
+  <updated>2026-12-28T23:58:57Z</updated>
+  <author>
+   <name>Anuj Sharma</name>
+  </author>
+  <author>
+   <name>Kunal Parewa</name>
+  </author>
+  <author>
+   <name>Suresh Kumar</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Gives machine-checked Lean 4 lower bounds on Byzantine-robust and differentially private aggregation, built on Mathlib with no unproved steps. (arXiv cs.CR)</summary>
+ </entry>
+ <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/AIRLean.3A.20Metal.20AIR.20evaluator.20and.20witness.20checker.20in.20Lean.204/near/655924234</id>
   <title>AIRLean: Metal AIR evaluator and witness checker in Lean 4</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/AIRLean.3A.20Metal.20AIR.20evaluator.20and.20witness.20checker.20in.20Lean.204/near/655924234" rel="alternate" />
@@ -40,6 +103,18 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A personal Lean 4 tool that checks Apple Metal AIR code by replaying dispatches and verifying SAT proofs with Lean's LRAT checker. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.45268</id>
+  <title>An $H$-space structure on $S^7$ in homotopy type theory</title>
+  <link href="https://arxiv.org/abs/2612.45268" rel="alternate" />
+  <published>2026-12-28T18:00:15Z</published>
+  <updated>2026-12-28T18:00:15Z</updated>
+  <author>
+   <name>Perry Hart</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes an autoformalization of an untruncated H-space structure on S^7 in the agda-unimath library of homotopy type theory. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://github.com/AxiomMath/FlagsAndFaces</id>
@@ -54,6 +129,18 @@ Related items:
   <summary type="text">A GitHub repository from AxiomMath containing a Lean formalization of Bondarenko and Poliakova's work on flags, faces and Kalai's 3^d conjecture. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.44904</id>
+  <title>Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL</title>
+  <link href="https://arxiv.org/abs/2612.44904" rel="alternate" />
+  <published>2026-12-28T14:21:29Z</published>
+  <updated>2026-12-28T14:21:29Z</updated>
+  <author>
+   <name>Tjark Weber</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">An AI coding agent wrote the proofs and specification verifying GNU Gzip's compressor and decompressor in Isabelle/HOL with AutoCorres2. (arXiv cs.LO)</summary>
+ </entry>
+ <entry>
   <id>https://mathstodon.xyz/@pvmcch/117863854468402033</id>
   <title>Human Mathematical Attention Layer Project - Feedback Request Project to help mathematicians surface the most relevant lemmas and insights…</title>
   <link href="https://mathstodon.xyz/@pvmcch/117863854468402033" rel="alternate" />
@@ -64,6 +151,24 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A Mastodon post requesting feedback on SequentMath Alpha 0.11, a prototype to help mathematicians surface relevant lemmas and insights from colleagues. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.44719</id>
+  <title>When is a verification gate safe? An exact characterisation, an extraction floor and a gate with a proved checker for pre-output verification of language-model agents</title>
+  <link href="https://arxiv.org/abs/2612.44719" rel="alternate" />
+  <published>2026-12-28T11:58:07Z</published>
+  <updated>2026-12-28T11:58:07Z</updated>
+  <author>
+   <name>Fabio Rovai</name>
+  </author>
+  <author>
+   <name>Stylianos Kampakis</name>
+  </author>
+  <author>
+   <name>Tejasva Gupta</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents Rocq-proved results on when pre-output verification gates for language-model agents guarantee session consistency, plus an F1 bound for contradiction… (arXiv cs.AI)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117863438181705246</id>
@@ -583,104 +688,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Mathlib maintainers announce an experiment using roadmaps to plan and review semi-large contributions, typically spanning 10-100 pull requests. (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.36078</id>
-  <title>Machine-Checked Type I Error Control: Bounding Decision Uncertainty in Adaptive Clinical Trial Designs</title>
-  <link href="https://arxiv.org/abs/2612.36078" rel="alternate" />
-  <published>2026-12-23T05:00:00Z</published>
-  <updated>2026-12-23T05:00:00Z</updated>
-  <author>
-   <name>Lei Yang</name>
-  </author>
-  <author>
-   <name>Fei Jiang</name>
-  </author>
-  <author>
-   <name>Yi Wang</name>
-  </author>
-  <author>
-   <name>Tianyu Ding</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents AdaptCert, a Lean 4 formalization of adaptive clinical trial theory proving type I error control results using standard axioms. (arXiv stat.ME)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.35870</id>
-  <title>Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus</title>
-  <link href="https://arxiv.org/abs/2612.35870" rel="alternate" />
-  <published>2026-12-23T05:00:00Z</published>
-  <updated>2026-12-23T05:00:00Z</updated>
-  <author>
-   <name>Bernardo Aceituno</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Formalizes the complete Babylonian Talmud in Lean 4 using a two-layer kernel-checked architecture for whole-corpus legal reasoning. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.35739</id>
-  <title>Machine-Checked Security and Correctness Verification of the pKVM Hypervisor</title>
-  <link href="https://arxiv.org/abs/2612.35739" rel="alternate" />
-  <published>2026-12-23T05:00:00Z</published>
-  <updated>2026-12-23T05:00:00Z</updated>
-  <author>
-   <name>Xuheng Li</name>
-  </author>
-  <author>
-   <name>Elaine Li</name>
-  </author>
-  <author>
-   <name>Jason Nieh</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a machine-checked verification of the pKVM hypervisor in Android, proving security and correctness properties against a malicious host. (arXiv cs.CR)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.38271</id>
-  <title>Coherence from Cayley: A Solution to the Coherence Problem in Homotopy Type Theory (plus one axiom)</title>
-  <link href="https://arxiv.org/abs/2612.38271" rel="alternate" />
-  <published>2026-12-23T04:00:16Z</published>
-  <updated>2026-12-23T04:00:16Z</updated>
-  <author>
-   <name>Corinthia Beatrix Aberlé</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Constructs infinitely coherent structures in homotopy type theory extended with a parametricity axiom, solving the coherence problem. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://www.anthropic.com/research/tools-for-a-golden-library</id>
-  <title>Tools for building a golden library for all of mathematics</title>
-  <link href="https://www.anthropic.com/research/tools-for-a-golden-library" rel="alternate" />
-  <published>2026-12-23T00:00:00Z</published>
-  <updated>2026-12-23T00:00:00Z</updated>
-  <author>
-   <name>Anthropic Research</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Anthropic engineers and mathematicians formalize the current state of quantum topology in Lean, with a guest post by David Jordan. (Anthropic Research)</summary>
- </entry>
- <entry>
-  <id>https://isa-afp.org/entries/Schur_Number_Four.html</id>
-  <title>The Schur Number S(4) = 44, via Kernel Replay of LRAT Proofs</title>
-  <link href="https://isa-afp.org/entries/Schur_Number_Four.html" rel="alternate" />
-  <published>2026-12-23T00:00:00Z</published>
-  <updated>2026-12-23T00:00:00Z</updated>
-  <author>
-   <name>Archive of Formal Proofs</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">An Archive of Formal Proofs entry computing the Schur number S(4) = 44 by replaying LRAT proofs in a kernel for machine-checked verification. (Archive of Formal Proofs)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.39772</id>
-  <title>Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4</title>
-  <link href="https://arxiv.org/abs/2612.39772" rel="alternate" />
-  <published>2026-12-22T23:22:44Z</published>
-  <updated>2026-12-22T23:22:44Z</updated>
-  <author>
-   <name>Shaotong Sun</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Machine-checked Lean 4 proof that a single-layer linear-attention transformer can simulate any partial recursive function via chain-of-thought decoding. (arXiv cs.LG)</summary>
  </entry>
 </feed>

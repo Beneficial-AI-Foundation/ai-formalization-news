@@ -1,7 +1,50 @@
 {
  "version": 1,
- "updated": "2026-12-29T07:22:13Z",
+ "updated": "2026-12-30T06:29:04Z",
  "items": [
+  {
+   "id": "arxiv:2612.44886",
+   "type": "paper",
+   "source": "arXiv math.CO",
+   "source_id": "arxiv-api",
+   "title": "A crossing lemma with constant 2/27",
+   "url": "https://arxiv.org/abs/2612.44886",
+   "authors": [
+    "Philipp Hungerländer"
+   ],
+   "published": "2026-12-28T14:07:56Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "We prove that every graph with $n$ vertices and $e\\ge3n$ edges has crossing number at least $e(e-3n)(2e-3n)/(27n^2)$. So the crossing lemma $\\mathrm{cr}(G)\\ge c e^3/n^2$ holds with every constant $c<2/27=1/13.5$ if $e/n$ is sufficiently large, for example with $c=1/24$ for $e\\ge9.2 n$. The best earlier constants were $1/27.3$ and, in a recent preprint, $1/26.42$. It is known that the constant cannot be larger than $8/(9π^2)\\approx1/11.1$. The bound follows from the inequality $\\mathrm{cr}(G)\\ge\\binom{r}{2}(e-(r+1)n+\\binom{r+2}{2})$ for all integers $r$ with $1\\le r<n$. This inequality…",
+   "summary": "Proves a crossing number lower bound for graphs with a improved constant; general combinatorics with no formalization angle.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20815.588843
+  },
+  {
+   "id": "arxiv:2612.44847",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Synthesizing Pure Operation-Based CRDTs",
+   "url": "https://arxiv.org/abs/2612.44847",
+   "authors": [
+    "Dina Borrego",
+    "Jim Bauwens",
+    "Carlos Baquero",
+    "Nuno Preguiça",
+    "Carla Ferreira",
+    "Elisa Gonzalez Boix"
+   ],
+   "published": "2026-12-28T13:39:22Z",
+   "fetched": "2026-12-30T06:29:04Z",
+   "source_text": "Despite the widespread adoption of conflict-free replicated data types (CRDTs), designing new CRDTs remains challenging, requiring specialized expertise to ensure strong convergence while developing mechanisms, such as compaction functions, that prevent unbounded memory growth. Prior work on synthesizing replicated data types from sequential specifications either produces mixed-consistency designs that reintroduce synchronization to ensure convergence or preserve invariants, or targets state-based CRDTs without fully automating the search for designs. This paper presents a formal framework…",
+   "summary": "Synthesizes operation-based CRDTs from sequential specifications; no formal verification or proof assistant angle stated in the text.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20815.569005
+  },
   {
    "id": "arxiv:2612.44632",
    "type": "paper",
