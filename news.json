@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-30T22:20:19Z",
+ "updated": "2026-12-31T00:36:03Z",
  "items": [
+  {
+   "id": "u:d83162737388ec46",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Julia lang is doing deep rework in lean https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243…",
+   "url": "https://mastodon.social/@jnpn/117877832098033414",
+   "authors": [
+    "@jnpn@mastodon.social"
+   ],
+   "published": "2026-12-30T23:22:55Z",
+   "fetched": "2026-12-31T00:36:03Z",
+   "source_text": "Julia lang is doing deep rework in lean https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243 #cs #plt #lean #FormalVerification #julialang",
+   "summary": "Post pointing to a Julia discourse thread on formalizing Julia in Lean and finding 400 bugs in Base.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20829.068985
+  },
   {
    "id": "u:e21365a02a6c0281",
    "type": "social",
@@ -201,7 +220,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 313,
+    "hn_points": 315,
     "hn_comments": 97
    },
    "same_as": null,
@@ -7155,25 +7174,6 @@
     "mathstodon-itp"
    ],
    "rank": 20809.342662
-  },
-  {
-   "id": "u:f8def85e571c5533",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust…",
-   "url": "https://fosstodon.org/@vpavlyshyn/117749578439001229",
-   "authors": [
-    "@vpavlyshyn@fosstodon.org"
-   ],
-   "published": "2026-12-08T07:46:19Z",
-   "fetched": "2026-12-08T08:24:59Z",
-   "source_text": "Agents write Rust faster than anyone can review it. My book moves trust from the diff to a small Lean 4 spec you own. Agent-written Rust is checked against it by differential tests, certificates and proofs, and every chapter ends with a trust ledger: checked, trusting, only hope. Lean is on it…",
-   "summary": "A book on checking agent-written Rust against a small Lean 4 specification using differential tests, certificates and proofs.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20806.418569
   }
  ]
 }

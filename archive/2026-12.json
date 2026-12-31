@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:d83162737388ec46",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Julia lang is doing deep rework in lean https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243…",
+   "url": "https://mastodon.social/@jnpn/117877832098033414",
+   "authors": [
+    "@jnpn@mastodon.social"
+   ],
+   "published": "2026-12-30T23:22:55Z",
+   "fetched": "2026-12-31T00:36:03Z",
+   "source_text": "Julia lang is doing deep rework in lean https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243 #cs #plt #lean #FormalVerification #julialang",
+   "summary": "Post pointing to a Julia discourse thread on formalizing Julia in Lean and finding 400 bugs in Base.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:e21365a02a6c0281",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -187,7 +205,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 313,
+    "hn_points": 315,
     "hn_comments": 97
    },
    "same_as": null

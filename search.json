@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:d83162737388ec46",
+   "social",
+   "#formalverification on Mathstodon",
+   "Julia lang is doing deep rework in lean https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243…",
+   "https://mastodon.social/@jnpn/117877832098033414",
+   "2026-12-30T23:22:55Z",
+   "Post pointing to a Julia discourse thread on formalizing Julia in Lean and finding 400 bugs in Base.",
+   "@jnpn@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:e21365a02a6c0281",
    "social",
    "#formalverification on Mathstodon",
