@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T10:20:46Z",
+ "updated": "2026-12-31T11:20:40Z",
  "items": [
   {
    "id": "u:59dca17b0068f779",
@@ -163,6 +163,29 @@
    "relevant": true,
    "same_as": null,
    "rank": 20829.068985
+  },
+  {
+   "id": "u:5a07ef8c67bf7e9e",
+   "type": "lean",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: Refactory, automated TypeScript refactoring with Lean 4 proofs",
+   "url": "https://refactory.uriv.me/",
+   "authors": [
+    "uriv"
+   ],
+   "published": "2026-12-30T22:26:59Z",
+   "fetched": "2026-12-31T11:20:40Z",
+   "source_text": "Link: https://refactory.uriv.me/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=51125453",
+   "summary": "Show HN post presenting Refactory, an automated TypeScript refactoring tool that comes with Lean 4 proofs, linked to a project site and a Hacker News thread.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null,
+   "rank": 20829.072134
   },
   {
    "id": "u:e21365a02a6c0281",
@@ -411,7 +434,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 323,
-    "hn_comments": 99
+    "hn_comments": 100
    },
    "same_as": null,
    "rank": 20826.528022
@@ -7202,28 +7225,6 @@
    },
    "same_as": null,
    "rank": 20809.979267
-  },
-  {
-   "id": "arxiv:2612.13640",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Polynomial Equivalence of DRAT and Deletion Substitution Redundancy Without New Variables",
-   "url": "https://arxiv.org/abs/2612.13640",
-   "authors": [
-    "Shu Chi"
-   ],
-   "published": "2026-12-08T18:25:52Z",
-   "fetched": "2026-12-09T06:36:57Z",
-   "source_text": "Clausal proof systems without new variables capture what SAT solvers can certify on the input alphabet. Buss and Thapen (2021) showed that, with clause deletion, DRAT$^-$, DSPR$^-$ and DPR$^-$ are polynomially equivalent, and singled out the relative strength of DPR$^-$ and deletion substitution redundancy (DSR$^-$) as an open question. We prove that DSR$^-$ is not stronger: deletion blocked-clause proofs without new variables (DBC$^-$) polynomially simulate DSR$^-$, also in the more general form of substitution redundancy checked by current SR proof checkers, so all these systems are…",
-   "summary": "Proves polynomial simulation results between DBC, DSR and DRAT clausal proof systems without new variables, relevant to SAT proof certification.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20809.767963
   },
   {
    "id": "u:9e5d683e023b351b",

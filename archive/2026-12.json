@@ -153,6 +153,28 @@
    "same_as": null
   },
   {
+   "id": "u:5a07ef8c67bf7e9e",
+   "type": "lean",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: Refactory, automated TypeScript refactoring with Lean 4 proofs",
+   "url": "https://refactory.uriv.me/",
+   "authors": [
+    "uriv"
+   ],
+   "published": "2026-12-30T22:26:59Z",
+   "fetched": "2026-12-31T11:20:40Z",
+   "source_text": "Link: https://refactory.uriv.me/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=51125453",
+   "summary": "Show HN post presenting Refactory, an automated TypeScript refactoring tool that comes with Lean 4 proofs, linked to a project site and a Hacker News thread.",
+   "score": 3,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null
+  },
+  {
    "id": "u:e21365a02a6c0281",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -426,7 +448,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 323,
-    "hn_comments": 99
+    "hn_comments": 100
    },
    "same_as": null
   },

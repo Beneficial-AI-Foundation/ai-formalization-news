@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T10:20:46Z</updated>
+ <updated>2026-12-31T11:20:40Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -89,6 +89,18 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Post pointing to a Julia discourse thread on formalizing Julia in Lean and finding 400 bugs in Base. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://refactory.uriv.me/</id>
+  <title>Show HN: Refactory, automated TypeScript refactoring with Lean 4 proofs</title>
+  <link href="https://refactory.uriv.me/" rel="alternate" />
+  <published>2026-12-30T22:26:59Z</published>
+  <updated>2026-12-30T22:26:59Z</updated>
+  <author>
+   <name>uriv</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Show HN post presenting Refactory, an automated TypeScript refactoring tool that comes with Lean 4 proofs, linked to a project site and a Hacker News thread. (Hacker News)</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@h4ckernews/117877534435934966</id>
@@ -690,17 +702,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.41536</id>
-  <title>An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel</title>
-  <link href="https://arxiv.org/abs/2612.41536" rel="alternate" />
-  <published>2026-12-24T21:03:36Z</published>
-  <updated>2026-12-24T21:03:36Z</updated>
-  <author>
-   <name>Yue Zhang</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Presents a Positivstellensatz-based proof of a cyclic inequality with a Lean 4 formal proof and describes upgrades to the DMVK verification kernel. (arXiv cs.AI)</summary>
  </entry>
 </feed>
