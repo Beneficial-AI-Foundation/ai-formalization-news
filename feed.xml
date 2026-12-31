@@ -3,12 +3,28 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T11:20:40Z</updated>
+ <updated>2026-12-31T22:20:20Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@h4ckernews/117877534435934966</id>
+  <title>Grace: a systems language that proves its own code https://grace.egoist.dev/ Comments: https://news.ycombinator.com/item?id=51124433…</title>
+  <link href="https://mastodon.social/@h4ckernews/117877534435934966" rel="alternate" />
+  <published>2026-12-30T22:07:13Z</published>
+  <updated>2026-12-31T22:20:20Z</updated>
+  <author>
+   <name>@h4ckernews@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Short Mastodon post linking to Grace, a systems language described as proving its own code, with a Hacker News discussion link. (#formalverification on Mathstodon, and 1 related item)</summary>
+  <content type="text">Short Mastodon post linking to Grace, a systems language described as proving its own code, with a Hacker News discussion link. (#formalverification on Mathstodon)
+
+Related items:
+- Grace: a systems language that proves its own code grace.egoist.dev · 13 points · 10 comments · HN thread TL;DR Grace is a self-hosted… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01mb71ag3he9prp3tqv6p6dp9j</content>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434</id>
   <title>Announcing ReasLib and ReasAtlas</title>
@@ -101,18 +117,6 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">Show HN post presenting Refactory, an automated TypeScript refactoring tool that comes with Lean 4 proofs, linked to a project site and a Hacker News thread. (Hacker News)</summary>
- </entry>
- <entry>
-  <id>https://mastodon.social/@h4ckernews/117877534435934966</id>
-  <title>Grace: a systems language that proves its own code https://grace.egoist.dev/ Comments: https://news.ycombinator.com/item?id=51124433…</title>
-  <link href="https://mastodon.social/@h4ckernews/117877534435934966" rel="alternate" />
-  <published>2026-12-30T22:07:13Z</published>
-  <updated>2026-12-30T22:07:13Z</updated>
-  <author>
-   <name>@h4ckernews@mastodon.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Short Mastodon post linking to Grace, a systems language described as proving its own code, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.49132</id>

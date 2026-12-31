@@ -3,6 +3,24 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:a34e1c9a503bfaa1",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Grace: a systems language that proves its own code grace.egoist.dev · 13 points · 10 comments · HN thread TL;DR Grace is a self-hosted…",
+   "url": "https://welley.social/g/hndigest/@best/posts/pt_01mb71ag3he9prp3tqv6p6dp9j",
+   "authors": [
+    "@best@welley.social"
+   ],
+   "published": "2026-12-31T21:50:28Z",
+   "fetched": "2026-12-31T22:20:20Z",
+   "source_text": "Grace: a systems language that proves its own code grace.egoist.dev · 13 points · 10 comments · HN thread TL;DR Grace is a self-hosted systems language with native x86-64, ARM64 and WebAssembly backends, presented on a landing page with benchmark claims against Rust, Clang and Blood. It claims…",
+   "summary": "Landing page for Grace, a self-hosted systems language with x86-64, ARM64 and WebAssembly backends, with benchmark claims against Rust and Clang; text is cut…",
+   "score": 2,
+   "relevant": true,
+   "same_as": "u:e21365a02a6c0281"
+  },
+  {
    "id": "u:59dca17b0068f779",
    "type": "social",
    "source": "#leanprover on Mathstodon",

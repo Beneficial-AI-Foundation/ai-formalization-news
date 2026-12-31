@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:a34e1c9a503bfaa1",
+   "social",
+   "#formalverification on Mathstodon",
+   "Grace: a systems language that proves its own code grace.egoist.dev · 13 points · 10 comments · HN thread TL;DR Grace is a self-hosted…",
+   "https://welley.social/g/hndigest/@best/posts/pt_01mb71ag3he9prp3tqv6p6dp9j",
+   "2026-12-31T21:50:28Z",
+   "Landing page for Grace, a self-hosted systems language with x86-64, ARM64 and WebAssembly backends, with benchmark claims against Rust and Clang; text is cut…",
+   "@best@welley.social",
+   "mathstodon-formalverification",
+   "u:e21365a02a6c0281"
+  ],
+  [
    "u:59dca17b0068f779",
    "social",
    "#leanprover on Mathstodon",
@@ -131,7 +143,7 @@
    "Short Mastodon post linking to Grace, a systems language described as proving its own code, with a Hacker News discussion link.",
    "@h4ckernews@mastodon.social",
    "mathstodon-formalverification",
-   ""
+   "u:e21365a02a6c0281"
   ],
   [
    "arxiv:2612.49132",
