@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T22:20:20Z</updated>
+ <updated>2026-12-31T23:20:29Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/BlockCounts</id>
+  <title>AxiomMath/BlockCounts: Lean 4 formalization of a triple-logarithmic lower bound on block counts in unit equations over division rings.</title>
+  <link href="https://github.com/AxiomMath/BlockCounts" rel="alternate" />
+  <published>2026-12-31T22:44:06Z</published>
+  <updated>2026-12-31T22:44:06Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Lean 4 formalization repository for a triple-logarithmic lower bound on block counts in unit equations over division rings. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a</id>
+  <title>Add December 31 mathematics manuscripts and Lean formalizations</title>
+  <link href="https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a" rel="alternate" />
+  <published>2026-12-31T22:12:31Z</published>
+  <updated>2026-12-31T22:12:31Z</updated>
+  <author>
+   <name>dr-openai</name>
+  </author>
+  <category term="news" />
+  <summary type="text">OpenAI GitHub commit adding December 31 mathematics manuscripts and Lean formalizations; text is too thin to say more. (OpenAI math (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://mastodon.social/@h4ckernews/117877534435934966</id>
   <title>Grace: a systems language that proves its own code https://grace.egoist.dev/ Comments: https://news.ycombinator.com/item?id=51124433…</title>
@@ -682,29 +706,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Isabelle/HOL formalisation of Mojo's ownership system and a subset of the language, with a big-step semantics. (arXiv cs.PL)</summary>
- </entry>
- <entry>
-  <id>https://welley.social/g/hndigest/@best/posts/pt_01mand52b3e64bjv79n6yve7zd</id>
-  <title>Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL github.com · 16 points · 5 comments · HN thread TL;DR str is…</title>
-  <link href="https://welley.social/g/hndigest/@best/posts/pt_01mand52b3e64bjv79n6yve7zd" rel="alternate" />
-  <published>2026-12-25T01:30:54Z</published>
-  <updated>2026-12-25T01:30:54Z</updated>
-  <author>
-   <name>@best@welley.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Show HN post for str, an MIT-licensed x86-64 string library of 26 libc routines written in a custom SIMD DSL and verified with Z3. (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://sigmoid.social/@BenjaminHan/117843642719977467</id>
-  <title>How many logic errors are written into US federal law? Lexifina put every federal law in force into Lean and flagged 65,233 faults, 1,516…</title>
-  <link href="https://sigmoid.social/@BenjaminHan/117843642719977467" rel="alternate" />
-  <published>2026-12-24T22:28:06Z</published>
-  <updated>2026-12-24T22:28:06Z</updated>
-  <author>
-   <name>@BenjaminHan@sigmoid.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Lexifina formalized every US federal law in force in Lean and flagged 65,233 faults, including 1,516 logic errors such as an inverted date range. (#formalverification on Mathstodon)</summary>
  </entry>
 </feed>

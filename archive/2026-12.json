@@ -3,6 +3,42 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:3639ffac6cf0ca56",
+   "type": "paper",
+   "source": "New Lean repositories of AI labs (GitHub)",
+   "source_id": "lab-lean-repos",
+   "title": "AxiomMath/BlockCounts: Lean 4 formalization of a triple-logarithmic lower bound on block counts in unit equations over division rings.",
+   "url": "https://github.com/AxiomMath/BlockCounts",
+   "authors": [
+    "AxiomMath"
+   ],
+   "published": "2026-12-31T22:44:06Z",
+   "fetched": "2026-12-31T23:20:29Z",
+   "source_text": "Lean 4 formalization of a triple-logarithmic lower bound on block counts in unit equations over division rings. (GitHub repository, created 31 Dec 2026).",
+   "summary": "Lean 4 formalization repository for a triple-logarithmic lower bound on block counts in unit equations over division rings.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:f22cc2f0ca13fc16",
+   "type": "news",
+   "source": "OpenAI math (GitHub)",
+   "source_id": "openai-math",
+   "title": "Add December 31 mathematics manuscripts and Lean formalizations",
+   "url": "https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a",
+   "authors": [
+    "dr-openai"
+   ],
+   "published": "2026-12-31T22:12:31Z",
+   "fetched": "2026-12-31T23:20:29Z",
+   "source_text": "Add December 31 mathematics manuscripts and Lean formalizations",
+   "summary": "OpenAI GitHub commit adding December 31 mathematics manuscripts and Lean formalizations; text is too thin to say more.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:a34e1c9a503bfaa1",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -465,7 +501,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 326,
+    "hn_points": 327,
     "hn_comments": 100
    },
    "same_as": null

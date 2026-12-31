@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:3639ffac6cf0ca56",
+   "paper",
+   "New Lean repositories of AI labs (GitHub)",
+   "AxiomMath/BlockCounts: Lean 4 formalization of a triple-logarithmic lower bound on block counts in unit equations over division rings.",
+   "https://github.com/AxiomMath/BlockCounts",
+   "2026-12-31T22:44:06Z",
+   "Lean 4 formalization repository for a triple-logarithmic lower bound on block counts in unit equations over division rings.",
+   "AxiomMath",
+   "lab-lean-repos",
+   ""
+  ],
+  [
+   "u:f22cc2f0ca13fc16",
+   "news",
+   "OpenAI math (GitHub)",
+   "Add December 31 mathematics manuscripts and Lean formalizations",
+   "https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a",
+   "2026-12-31T22:12:31Z",
+   "OpenAI GitHub commit adding December 31 mathematics manuscripts and Lean formalizations; text is too thin to say more.",
+   "dr-openai",
+   "openai-math",
+   ""
+  ],
+  [
    "u:a34e1c9a503bfaa1",
    "social",
    "#formalverification on Mathstodon",
