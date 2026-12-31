@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-31T09:21:36Z",
+ "updated": "2026-12-31T10:20:46Z",
  "items": [
+  {
+   "id": "u:59dca17b0068f779",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "ReasAtlas: a mathematical knowledge graph that connects mathematical literature with Lean formalizations…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117880415690724792",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-31T10:19:57Z",
+   "fetched": "2026-12-31T10:20:46Z",
+   "source_text": "ReasAtlas: a mathematical knowledge graph that connects mathematical literature with Lean formalizations. https://atlas.reaslab.io/home.html #LeanProver #LeanLang #ITP #AI4Math",
+   "summary": "ReasAtlas is a mathematical knowledge graph linking mathematical literature with Lean formalizations, announced on the Lean prover Mastodon account.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": "zulip:leanprover.zulipchat.com/657109434",
+   "group": "zulip:leanprover.zulipchat.com/657109434",
+   "rank": 20834.396182
+  },
   {
    "id": "u:60f0d7294d5450c8",
    "type": "social",
@@ -388,7 +411,7 @@
    "relevant": true,
    "engagement": {
     "hn_points": 323,
-    "hn_comments": 98
+    "hn_comments": 99
    },
    "same_as": null,
    "rank": 20826.528022
@@ -578,7 +601,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 336,
+    "hn_points": 337,
     "hn_comments": 219
    },
    "same_as": "u:607b9275a0aeaf72",
@@ -1111,7 +1134,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 206,
+    "hn_points": 207,
     "hn_comments": 69
    },
    "group": "arxiv:2612.42643",

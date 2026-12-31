@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:59dca17b0068f779",
+   "social",
+   "#leanprover on Mathstodon",
+   "ReasAtlas: a mathematical knowledge graph that connects mathematical literature with Lean formalizations…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117880415690724792",
+   "2026-12-31T10:19:57Z",
+   "ReasAtlas is a mathematical knowledge graph linking mathematical literature with Lean formalizations, announced on the Lean prover Mastodon account.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-leanprover",
+   "zulip:leanprover.zulipchat.com/657109434"
+  ],
+  [
    "u:60f0d7294d5450c8",
    "social",
    "#leanprover on Mathstodon",

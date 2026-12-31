@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T09:21:36Z</updated>
+ <updated>2026-12-31T10:20:46Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -14,15 +14,16 @@
   <title>Announcing ReasLib and ReasAtlas</title>
   <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434" rel="alternate" />
   <published>2026-12-31T03:25:28Z</published>
-  <updated>2026-12-31T09:21:36Z</updated>
+  <updated>2026-12-31T10:20:46Z</updated>
   <author>
    <name>Chenyi Li</name>
   </author>
   <category term="lean" />
-  <summary type="text">Announces ReasLib, a shared Lean mathematical library unifying independent formalizations, and ReasAtlas, from Peking University's AI for Math team. (Lean Zulip announcements, and 1 related item)</summary>
+  <summary type="text">Announces ReasLib, a shared Lean mathematical library unifying independent formalizations, and ReasAtlas, from Peking University's AI for Math team. (Lean Zulip announcements, and 2 related items)</summary>
   <content type="text">Announces ReasLib, a shared Lean mathematical library unifying independent formalizations, and ReasAtlas, from Peking University's AI for Math team. (Lean Zulip announcements)
 
 Related items:
+- ReasAtlas: a mathematical knowledge graph that connects mathematical literature with Lean formalizations… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117880415690724792
 - ReasLib: a shared mathematical library that integrates independently developed Lean formalizations by unifying definitions and reusing… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117879970887760717</content>
  </entry>
  <entry>
