@@ -1,7 +1,72 @@
 {
  "version": 1,
- "updated": "2026-12-30T06:29:04Z",
+ "updated": "2026-12-31T06:29:58Z",
  "items": [
+  {
+   "id": "arxiv:2612.49105",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+   "url": "https://arxiv.org/abs/2612.49105",
+   "authors": [
+    "Kehan Liu",
+    "Zhaoyun Chen",
+    "Jingxi Wu",
+    "Xinqi Chen",
+    "Xianquan Yan"
+   ],
+   "published": "2026-12-30T18:47:31Z",
+   "fetched": "2026-12-31T06:29:58Z",
+   "source_text": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing. We show that this claim is false. We prove the sharp infimum $\\inf L_{\\rm sw}=\\frac{N}{\\lfloor(N+1)^2/4\\rfloor}=\\frac{4+o(1)}{N}\\quad(N\\geq3)$. The bound is approached by routing all tokens evenly among roughly half the experts, leaving the rest unused. For each token, the routing probabilities approach a…",
+   "summary": "Proves a sharp infimum for the Switch auxiliary load-balancing loss in mixture-of-experts routing; no formal verification content is evident.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20817.782998
+  },
+  {
+   "id": "arxiv:2612.48086",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "source_id": "arxiv-api",
+   "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+   "url": "https://arxiv.org/abs/2612.48086",
+   "authors": [
+    "Jiachen Shen",
+    "Borong Zhang",
+    "Jiahao Li",
+    "Yaodong Yang"
+   ],
+   "published": "2026-12-30T09:27:49Z",
+   "fetched": "2026-12-31T06:29:58Z",
+   "source_text": "Large language models have surpassed human experts in coding and mathematical theorem proving. However, they still struggle to tackle natural science problems in the real world, thereby limiting their potential for autonomous scientific discovery. We find that organic chemistry is a rich and challenging testbed grounded in real-world chemistry for evaluating AI chemists. To this end, we introduce OrganicBench, a multimodal benchmark comprising over 1,200 challenging organic chemistry problems grounded in published research literature. Given problem descriptions in images, SMILES strings, or…",
+   "summary": "Introduces OrganicBench, a multimodal benchmark of organic chemistry problems for evaluating LLMs; no formal proof content is evident.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20817.394317
+  },
+  {
+   "id": "arxiv:2612.47272",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+   "url": "https://arxiv.org/abs/2612.47272",
+   "authors": [
+    "Jinran Yi",
+    "Lei You"
+   ],
+   "published": "2026-12-29T19:28:06Z",
+   "fetched": "2026-12-31T06:29:58Z",
+   "source_text": "Gradient flow on a deep linear network preserves the Gram differences between adjacent layers, called balances. We prove that the balances determine every continuous local conservation law common to all smooth losses on the product wherever the balance map has maximal differential rank. This holds at arbitrary depth when all hidden widths are at least two and the input and output are not both scalar. For the same widths, only layers wider than their two neighbors combined can contribute laws shared by all sufficiently small gradient steps. At equal widths every such law is locally constant…",
+   "summary": "Analyses conservation laws of gradient flow on deep linear networks in terms of balance quantities; no formal verification or proof-assistant content is…",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20816.811181
+  },
   {
    "id": "arxiv:2612.44886",
    "type": "paper",

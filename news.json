@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T04:23:07Z",
+ "updated": "2026-12-31T06:29:58Z",
  "items": [
   {
    "id": "zulip:leanprover.zulipchat.com/657109434",
@@ -77,6 +77,53 @@
    "relevant": true,
    "same_as": null,
    "rank": 20824.921678
+  },
+  {
+   "id": "arxiv:2612.49132",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code",
+   "url": "https://arxiv.org/abs/2612.49132",
+   "authors": [
+    "Aditi Patodiya"
+   ],
+   "published": "2026-12-30T18:54:52Z",
+   "fetched": "2026-12-31T06:29:58Z",
+   "source_text": "Formal verification gives LLM-generated code something rare: machine-checked evidence that the code satisfies a fixed specification. A family of benchmarks now reports how often models earn that evidence. When they report cost, it is usually a total bill, not the price of an accepted function. We measure that price on a 30-task, difficulty-stratified pilot of the vericoding benchmark's three verifier ecosystems (Dafny, Verus, Lean 4), across seven hosted models and three prompting regimes, under list-price token metering with every interval task-clustered. Three findings order the spending…",
+   "summary": "Pilot study measuring API cost and verifier acceptance of LLM-generated formally verified code across Dafny, Verus and Lean 4 on a 30-task benchmark.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20831.788102
+  },
+  {
+   "id": "arxiv:2612.48525",
+   "type": "paper",
+   "source": "arXiv cs.PL",
+   "source_id": "arxiv-api",
+   "title": "Compositional Semantics and Verified Compilation for Finite-Buffer Dynamic Dataflow Hardware",
+   "url": "https://arxiv.org/abs/2612.48525",
+   "authors": [
+    "Yi Huang",
+    "Xiangyu Kong",
+    "Min Zhou",
+    "Yangdong Deng",
+    "Jianfeng Zhu",
+    "Aoyang Zhang",
+    "Leibo Liu"
+   ],
+   "published": "2026-12-30T14:24:30Z",
+   "fetched": "2026-12-31T06:29:58Z",
+   "source_text": "Accelerators from dynamically scheduled high-level synthesis (HLS) and dataflow arrays execute control- and memory-intensive code efficiently by firing processing elements (PEs) asynchronously. Compiling C to such hardware uses multi-pass graph rewrites, where any pass bug risks wrong results, memory races, or deadlocks. Modular verification needs isolated subcircuit semantics, yet finite-FIFO back-pressure, stateful control gates, and banked memory tie subcircuits to external buffers and firing orders. Operational proofs thus lack local substitution, Kahn streams assume unbounded queues…",
+   "summary": "Gives compositional semantics and verified compilation for finite-buffer dynamic dataflow hardware, targeting correctness proofs for C-to-hardware compilation…",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20831.600347
   },
   {
    "id": "u:7b3f8e8b3a0bf1a7",
@@ -258,11 +305,53 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 318,
-    "hn_comments": 97
+    "hn_points": 320,
+    "hn_comments": 98
    },
    "same_as": null,
    "rank": 20826.528022
+  },
+  {
+   "id": "arxiv:2612.47360",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+   "url": "https://arxiv.org/abs/2612.47360",
+   "authors": [
+    "Dico Angelo"
+   ],
+   "published": "2026-12-29T20:58:00Z",
+   "fetched": "2026-12-31T06:29:58Z",
+   "source_text": "Formal verification frameworks for mechanics, physical design, and quantum computation certify analytical laws inside theorem provers while evaluating artifacts in numerical simulators. Across late-2026 systems such as MIT FormalGen, fracture_lean, and Google DeepMind's formal-quantum-computation, reduced formal models pass kernel checks (Lean PASS) yet fail in unmodified simulators (Simulator FAIL), leaving counterexamples uncompiled. We introduce SeamForge (v0.5.0), a counterexample-guided scientific compiler implementing Dual-Oracle Epistemic Inversion: it qualifies physical failures…",
+   "summary": "Presents SeamForge, a compiler linking Lean-verified formal models of physics to numerical simulators and addressing kernel-checked versus simulator-failing…",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20827.968349
+  },
+  {
+   "id": "arxiv:2612.47309",
+   "type": "paper",
+   "source": "arXiv cs.MS",
+   "source_id": "arxiv-api",
+   "title": "Fast and Trustworthy Minimum Cost Flows",
+   "url": "https://arxiv.org/abs/2612.47309",
+   "authors": [
+    "Mohammad Abdulaziz",
+    "Thomas Ammer"
+   ],
+   "published": "2026-12-29T20:12:56Z",
+   "fetched": "2026-12-31T06:29:58Z",
+   "source_text": "We present a \\textit{fast and trustworthy} solver for minimum cost flows utilising certificate checking, formal verification of programs and heuristics in common minimum cost flow algorithms. We first use a theorem prover to formally verify the mathematics and algorithms behind minimum cost flows to produce a scaffolding for calling certifying oracles followed by certificate checking and a verified fallback, if applicable. To obtain oracles, we extend some algorithms from LEMON with the generation of certificates that assert the optimality of a returned flow or infeasibility of the problem…",
+   "summary": "Describes a minimum cost flow solver that uses a theorem prover to formally verify algorithms, with certificate checking and a verified fallback.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20830.842315
   },
   {
    "id": "arxiv:2612.47111",
@@ -407,7 +496,7 @@
    "score": 4,
    "relevant": true,
    "engagement": {
-    "hn_points": 335,
+    "hn_points": 336,
     "hn_comments": 219
    },
    "same_as": "u:607b9275a0aeaf72",
@@ -939,7 +1028,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 201,
+    "hn_points": 203,
     "hn_comments": 68
    },
    "group": "arxiv:2612.42643",
@@ -7092,89 +7181,6 @@
    ],
    "same_as": null,
    "rank": 20809.714259
-  },
-  {
-   "id": "arxiv:2612.13307",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Global Convergence of Weakly Reversible Deficiency Zero Mass Action Systems",
-   "url": "https://arxiv.org/abs/2612.13307",
-   "authors": [
-    "Jiangtao Liu",
-    "Pengtao Huang"
-   ],
-   "published": "2026-12-08T14:50:35Z",
-   "fetched": "2026-12-09T06:36:57Z",
-   "source_text": "We give a proof that, for every weakly reversible mass-action system of deficiency zero and every choice of positive rate constants, the stoichiometric compatibility class of each positive initial state contains exactly one positive equilibrium, a solution from that state exists for all forward time, every such solution converges to the equilibrium, and the equilibrium is asymptotically stable relative to its class, together with a Lean 4 formalization of these statements. The deficiency zero theorem of Horn, Jackson and Feinberg gives a complex-balanced equilibrium, and the global attractor…",
-   "summary": "Proof of global convergence for weakly reversible deficiency zero mass-action systems, together with a Lean 4 formalization of the statements.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20809.618461
-  },
-  {
-   "id": "u:d506052e5653a68d",
-   "type": "event",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "TYPES 2027 Call for Contributions",
-   "url": "https://discourse.rocq-prover.org/t/types-2027-call-for-contributions/3304",
-   "authors": [
-    "hoheinzollern"
-   ],
-   "published": "2026-12-08T13:04:12Z",
-   "fetched": "2026-12-08T15:21:38Z",
-   "source_text": "TL;DR: Submit your TYPES 2027 abstract by 19 February 2027 to Types 2027 TYPES 2027 Call for Contributions 33rd International Conference on Types for Proofs and Programs, 7–11 June 2027, Udine, Italy, https://types2027.uniud.it Overview The TYPES meetings are a forum to present new and ongoing work in all aspects of type theory and its applications, especially in formalised and computer assisted reasoning and computer programming. The TYPES areas of interest include, but are not limited to: foundations of type theory and constructive mathematics; applications of type theory; dependently…",
-   "summary": "Call for contributions to TYPES 2027, a conference on type theory and its applications in formalised reasoning, held 7–11 June 2027 in Udine, Italy, with…",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20809.544583
-  },
-  {
-   "id": "u:a9a292d0bf4405ca",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Physlib: A community-run library of formalized physics. ~ Joseph Tooby-Smith. https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.p…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117750371255156094",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-08T11:07:57Z",
-   "fetched": "2026-12-08T11:21:07Z",
-   "source_text": "Physlib: A community-run library of formalized physics. ~ Joseph Tooby-Smith. https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.pdf #LeanProver #LeanLang #ITP #Physics",
-   "summary": "Mastodon post by Joseph Tooby-Smith presenting Physlib, a community-run library of formalized physics in Lean.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "also_from": [
-    "mathstodon-itp"
-   ],
-   "rank": 20806.558592
-  },
-  {
-   "id": "u:5b494d42e35d478f",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117749701958627860",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-08T08:17:44Z",
-   "fetched": "2026-12-08T08:24:59Z",
-   "source_text": "Coexistential proofs (showing existence, one step at a time). ~ Arthur Correnson. https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf #RocqProver #ITP",
-   "summary": "A paper by Arthur Correnson on coexistential proofs, which show existence one step at a time, tagged for Rocq and interactive theorem proving.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20806.440386
   }
  ]
 }

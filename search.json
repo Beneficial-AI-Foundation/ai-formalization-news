@@ -62,6 +62,30 @@
    ""
   ],
   [
+   "arxiv:2612.49132",
+   "paper",
+   "arXiv cs.SE",
+   "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code",
+   "https://arxiv.org/abs/2612.49132",
+   "2026-12-30T18:54:52Z",
+   "Pilot study measuring API cost and verifier acceptance of LLM-generated formally verified code across Dafny, Verus and Lean 4 on a 30-task benchmark.",
+   "Aditi Patodiya",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.48525",
+   "paper",
+   "arXiv cs.PL",
+   "Compositional Semantics and Verified Compilation for Finite-Buffer Dynamic Dataflow Hardware",
+   "https://arxiv.org/abs/2612.48525",
+   "2026-12-30T14:24:30Z",
+   "Gives compositional semantics and verified compilation for finite-buffer dynamic dataflow hardware, targeting correctness proofs for C-to-hardware compilation…",
+   "Yi Huang, Xiangyu Kong, Min Zhou, Yangdong Deng, Jianfeng Zhu",
+   "arxiv-api",
+   ""
+  ],
+  [
    "u:7b3f8e8b3a0bf1a7",
    "social",
    "#leanprover on Mathstodon",
@@ -167,6 +191,30 @@
    "Blog post titled \"Beating Neural Nets with Code\", which was discussed on Hacker News with 212 points and 70 comments; the text gives no further detail.",
    "piyh",
    "hackernews-top",
+   ""
+  ],
+  [
+   "arxiv:2612.47360",
+   "paper",
+   "arXiv cs.LG",
+   "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
+   "https://arxiv.org/abs/2612.47360",
+   "2026-12-29T20:58:00Z",
+   "Presents SeamForge, a compiler linking Lean-verified formal models of physics to numerical simulators and addressing kernel-checked versus simulator-failing…",
+   "Dico Angelo",
+   "arxiv-api",
+   ""
+  ],
+  [
+   "arxiv:2612.47309",
+   "paper",
+   "arXiv cs.MS",
+   "Fast and Trustworthy Minimum Cost Flows",
+   "https://arxiv.org/abs/2612.47309",
+   "2026-12-29T20:12:56Z",
+   "Describes a minimum cost flow solver that uses a theorem prover to formally verify algorithms, with certificate checking and a verified fallback.",
+   "Mohammad Abdulaziz, Thomas Ammer",
+   "arxiv-api",
    ""
   ],
   [

@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T04:23:07Z</updated>
+ <updated>2026-12-31T06:29:58Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -56,6 +56,42 @@
   </author>
   <category term="social" />
   <summary type="text">Short Mastodon post linking to Grace, a systems language described as proving its own code, with a Hacker News discussion link. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.49132</id>
+  <title>The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code</title>
+  <link href="https://arxiv.org/abs/2612.49132" rel="alternate" />
+  <published>2026-12-30T18:54:52Z</published>
+  <updated>2026-12-30T18:54:52Z</updated>
+  <author>
+   <name>Aditi Patodiya</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Pilot study measuring API cost and verifier acceptance of LLM-generated formally verified code across Dafny, Verus and Lean 4 on a 30-task benchmark. (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.48525</id>
+  <title>Compositional Semantics and Verified Compilation for Finite-Buffer Dynamic Dataflow Hardware</title>
+  <link href="https://arxiv.org/abs/2612.48525" rel="alternate" />
+  <published>2026-12-30T14:24:30Z</published>
+  <updated>2026-12-30T14:24:30Z</updated>
+  <author>
+   <name>Yi Huang</name>
+  </author>
+  <author>
+   <name>Xiangyu Kong</name>
+  </author>
+  <author>
+   <name>Min Zhou</name>
+  </author>
+  <author>
+   <name>Yangdong Deng</name>
+  </author>
+  <author>
+   <name>Jianfeng Zhu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Gives compositional semantics and verified compilation for finite-buffer dynamic dataflow hardware, targeting correctness proofs for C-to-hardware compilation… (arXiv cs.PL)</summary>
  </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117875411990483392</id>
@@ -164,6 +200,33 @@ Related items:
   </author>
   <category term="blog" />
   <summary type="text">Blog post titled "Beating Neural Nets with Code", which was discussed on Hacker News with 212 points and 70 comments; the text gives no further detail. (Hacker News (200+ points))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.47360</id>
+  <title>SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification</title>
+  <link href="https://arxiv.org/abs/2612.47360" rel="alternate" />
+  <published>2026-12-29T20:58:00Z</published>
+  <updated>2026-12-29T20:58:00Z</updated>
+  <author>
+   <name>Dico Angelo</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Presents SeamForge, a compiler linking Lean-verified formal models of physics to numerical simulators and addressing kernel-checked versus simulator-failing… (arXiv cs.LG)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.47309</id>
+  <title>Fast and Trustworthy Minimum Cost Flows</title>
+  <link href="https://arxiv.org/abs/2612.47309" rel="alternate" />
+  <published>2026-12-29T20:12:56Z</published>
+  <updated>2026-12-29T20:12:56Z</updated>
+  <author>
+   <name>Mohammad Abdulaziz</name>
+  </author>
+  <author>
+   <name>Thomas Ammer</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Describes a minimum cost flow solver that uses a theorem prover to formally verify algorithms, with certificate checking and a verified fallback. (arXiv cs.MS)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.47111</id>
@@ -633,57 +696,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">MiniHOL, a minimal object logic in Isabelle/HOL designed for teaching practical formalisation work without heavy automation. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976</id>
-  <title>Ix: certified x86 compilation and zkSTARKs for Lean</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Ix.3A.20certified.20x86.20compilation.20and.20zkSTARKs.20for.20Lean/near/654756976" rel="alternate" />
-  <published>2026-12-24T17:37:29Z</published>
-  <updated>2026-12-24T17:37:29Z</updated>
-  <author>
-   <name>J.C. Burnham</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Alpha release of Ix, an argument-carrying code system for Lean using transparent cryptographic certificates for certified x86 compilation and typechecking… (Lean Zulip announcements)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117841308661292782</id>
-  <title>Learning Lean through architecture - Volume 2: The limits of automated proof. ~ Madhav Dhiman. https://doi.org/10.5281/zenodo.23073217…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117841308661292782" rel="alternate" />
-  <published>2026-12-24T12:34:31Z</published>
-  <updated>2026-12-24T12:34:31Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Volume 2 of a Lean-based learning text by Madhav Dhiman on the limits of automated proof, published on Zenodo. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117841300090538965</id>
-  <title>Learning Lean through architecture - Volume 1: Introduction to mathematical proofs and Lean 4. ~ Madhav Dhiman…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117841300090538965" rel="alternate" />
-  <published>2026-12-24T12:32:20Z</published>
-  <updated>2026-12-24T12:32:20Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Volume 1 of a Lean 4 learning text by Madhav Dhiman introducing mathematical proofs, published on Zenodo. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117840865476560664</id>
-  <title>Math 3.0 is a handbook of all of mathematics, from counting to current research. Each volume has the text with complete proofs, the…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117840865476560664" rel="alternate" />
-  <published>2026-12-24T10:41:49Z</published>
-  <updated>2026-12-24T12:25:21Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Math 3.0 is a mathematics handbook whose volumes include a Lean proof for each formal statement, shared on the Lean Mastodon channel. (#leanprover on Mathstodon, and 1 related item)</summary>
-  <content type="text">Math 3.0 is a mathematics handbook whose volumes include a Lean proof for each formal statement, shared on the Lean Mastodon channel. (#leanprover on Mathstodon)
-
-Related items:
-- Lean 4 and Mathlib source of Math 3.0: a formal statement and a checked proof for each definition and theorem of the handbook. ~ Duc-Tam… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117841258613554415</content>
  </entry>
 </feed>
