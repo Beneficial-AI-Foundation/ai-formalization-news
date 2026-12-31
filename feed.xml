@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T00:36:03Z</updated>
+ <updated>2026-12-31T02:24:15Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/AxiomMath/QuantumGravity</id>
+  <title>AxiomMath/QuantumGravity</title>
+  <link href="https://github.com/AxiomMath/QuantumGravity" rel="alternate" />
+  <published>2026-12-31T02:24:15Z</published>
+  <updated>2026-12-31T02:24:15Z</updated>
+  <author>
+   <name>AxiomMath</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">A GitHub repository with an exposition manuscript, proof volumes and a Lean formalization of Theorems 1–10 on quantum gravity by Ghosal and Remy. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
  <entry>
   <id>https://mastodon.social/@jnpn/117877832098033414</id>
   <title>Julia lang is doing deep rework in lean https://discourse.julialang.org/t/formalizing-julia-in-lean-and-finding-400-bugs-in-base/140243…</title>
@@ -673,17 +685,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Describes an open community where AI systems and a proof checker jointly produce proofs, reporting that it proved the Corrádi-Katai conjecture. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://github.com/AxiomMath/AbcDConjecture</id>
-  <title>AxiomMath/AbcDConjecture: Lean 4 formalization of A. Granville, The abc…d-conjecture</title>
-  <link href="https://github.com/AxiomMath/AbcDConjecture" rel="alternate" />
-  <published>2026-12-24T00:36:50Z</published>
-  <updated>2026-12-24T00:36:50Z</updated>
-  <author>
-   <name>AxiomMath</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A Lean 4 formalization repository from AxiomMath of Granville's abc…d-conjecture paper. (New Lean repositories of AI labs (GitHub))</summary>
  </entry>
 </feed>
