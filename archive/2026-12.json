@@ -3,6 +3,27 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:60f0d7294d5450c8",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "ReasLib: a shared mathematical library that integrates independently developed Lean formalizations by unifying definitions and reusing…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117879970887760717",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-31T08:26:50Z",
+   "fetched": "2026-12-31T09:21:36Z",
+   "source_text": "ReasLib: a shared mathematical library that integrates independently developed Lean formalizations by unifying definitions and reusing theorems across projects. https://atlas.reaslab.io/reaslib/index.html #LeanProver #LeanLang #ITP #AI4Math",
+   "summary": "ReasLib is a shared Lean mathematical library that unifies definitions and reuses theorems across independently developed Lean formalization projects.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-itp"
+   ],
+   "same_as": "zulip:leanprover.zulipchat.com/657109434"
+  },
+  {
    "id": "u:f1659ffedc007f96",
    "type": "social",
    "source": "#itp on Mathstodon",
@@ -383,7 +404,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 322,
+    "hn_points": 323,
     "hn_comments": 98
    },
    "same_as": null
@@ -1177,7 +1198,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 204,
+    "hn_points": 206,
     "hn_comments": 69
    }
   },

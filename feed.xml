@@ -3,12 +3,28 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T08:24:05Z</updated>
+ <updated>2026-12-31T09:21:36Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434</id>
+  <title>Announcing ReasLib and ReasAtlas</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434" rel="alternate" />
+  <published>2026-12-31T03:25:28Z</published>
+  <updated>2026-12-31T09:21:36Z</updated>
+  <author>
+   <name>Chenyi Li</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces ReasLib, a shared Lean mathematical library unifying independent formalizations, and ReasAtlas, from Peking University's AI for Math team. (Lean Zulip announcements, and 1 related item)</summary>
+  <content type="text">Announces ReasLib, a shared Lean mathematical library unifying independent formalizations, and ReasAtlas, from Peking University's AI for Math team. (Lean Zulip announcements)
+
+Related items:
+- ReasLib: a shared mathematical library that integrates independently developed Lean formalizations by unifying definitions and reusing… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117879970887760717</content>
+ </entry>
  <entry>
   <id>https://mathstodon.xyz/@Jose_A_Alonso/117879927580057732</id>
   <title>Tails of sums, products and random sums of regularly varying random variables (in Isabelle/HOL). ~ Carles Marín…</title>
@@ -48,18 +64,6 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Evaluates autonomous AI agents on proving Gauss's sum across five formal proof and model-checking kernels. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434</id>
-  <title>Announcing ReasLib and ReasAtlas</title>
-  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434" rel="alternate" />
-  <published>2026-12-31T03:25:28Z</published>
-  <updated>2026-12-31T03:25:28Z</updated>
-  <author>
-   <name>Chenyi Li</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">Announces ReasLib, a shared Lean mathematical library unifying independent formalizations, and ReasAtlas, from Peking University's AI for Math team. (Lean Zulip announcements)</summary>
  </entry>
  <entry>
   <id>https://github.com/AxiomMath/QuantumGravity</id>
