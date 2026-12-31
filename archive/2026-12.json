@@ -223,7 +223,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 315,
+    "hn_points": 317,
     "hn_comments": 97
    },
    "same_as": null
@@ -953,7 +953,14 @@
    "summary": "Describes Unute, a formally verified WebAssembly compiler implemented in Rocq with AI assistance, motivated by AI-driven vulnerability reports.",
    "score": 4,
    "relevant": true,
-   "same_as": null
+   "same_as": null,
+   "also_from": [
+    "hackernews-top"
+   ],
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 68
+   }
   },
   {
    "id": "arxiv:2612.42469",

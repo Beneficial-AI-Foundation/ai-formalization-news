@@ -220,7 +220,7 @@
    ],
    "same_as": "arxiv:2612.42643",
    "group": "arxiv:2612.42643",
-   "rank": 20829.613994
+   "rank": 20832.263576
   },
   {
    "id": "u:575dae7545d75325",
@@ -239,7 +239,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 315,
+    "hn_points": 317,
     "hn_comments": 97
    },
    "same_as": null,
@@ -916,8 +916,15 @@
    "score": 4,
    "relevant": true,
    "same_as": null,
+   "also_from": [
+    "hackernews-top"
+   ],
+   "engagement": {
+    "hn_points": 200,
+    "hn_comments": 68
+   },
    "group": "arxiv:2612.42643",
-   "rank": 20829.613994
+   "rank": 20832.263576
   },
   {
    "id": "arxiv:2612.42469",
