@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T02:24:15Z</updated>
+ <updated>2026-12-31T04:23:07Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434</id>
+  <title>Announcing ReasLib and ReasAtlas</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434" rel="alternate" />
+  <published>2026-12-31T03:25:28Z</published>
+  <updated>2026-12-31T03:25:28Z</updated>
+  <author>
+   <name>Chenyi Li</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces ReasLib, a shared Lean mathematical library unifying independent formalizations, and ReasAtlas, from Peking University's AI for Math team. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://github.com/AxiomMath/QuantumGravity</id>
   <title>AxiomMath/QuantumGravity</title>
@@ -673,17 +685,5 @@ Related items:
 
 Related items:
 - Lean 4 and Mathlib source of Math 3.0: a formal statement and a checked proof for each definition and theorem of the handbook. ~ Duc-Tam… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117841258613554415</content>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.38135</id>
-  <title>Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier</title>
-  <link href="https://arxiv.org/abs/2612.38135" rel="alternate" />
-  <published>2026-12-24T05:00:00Z</published>
-  <updated>2026-12-24T05:00:00Z</updated>
-  <author>
-   <name>Our Goldbach</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Describes an open community where AI systems and a proof checker jointly produce proofs, reporting that it proved the Corrádi-Katai conjecture. (arXiv cs.AI)</summary>
  </entry>
 </feed>

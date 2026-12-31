@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2026-12-31T02:24:15Z",
+ "updated": "2026-12-31T04:23:07Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/657109434",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Announcing ReasLib and ReasAtlas",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434",
+   "authors": [
+    "Chenyi Li"
+   ],
+   "published": "2026-12-31T03:25:28Z",
+   "fetched": "2026-12-31T04:23:07Z",
+   "source_text": "Hi everyone! We're excited to announce the release of ReasLib and ReasAtlas, two projects from the AI for Math team at Peking University. As more mathematical literature is formalized in Lean, an increasing number of valuable results are scattered across independent repositories. Our goal is to make these results easier to discover, reuse, and build upon. ReasLib is a shared mathematical library that integrates independently developed Lean formalizations by unifying definitions and reusing theorems across projects. It currently contains over 8.2 million lines of Lean code, covering areas…",
+   "summary": "Announces ReasLib, a shared Lean mathematical library unifying independent formalizations, and ReasAtlas, from Peking University's AI for Math team.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20832.142685
+  },
   {
    "id": "u:5f0910cfbae182eb",
    "type": "paper",
@@ -920,7 +939,7 @@
     "hackernews-top"
    ],
    "engagement": {
-    "hn_points": 200,
+    "hn_points": 201,
     "hn_comments": 68
    },
    "group": "arxiv:2612.42643",
@@ -7156,28 +7175,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20806.440386
-  },
-  {
-   "id": "arxiv:2612.12706",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Leveraging Graph Decompositions for Faster Program Analysis and Compiler Optimization",
-   "url": "https://arxiv.org/abs/2612.12706",
-   "authors": [
-    "Kerim Kochekov"
-   ],
-   "published": "2026-12-08T08:14:19Z",
-   "fetched": "2026-12-09T06:36:57Z",
-   "source_text": "Parameterized complexity offers a principled way to tackle computationally hard problems by exploiting structural properties of inputs. This thesis applies this framework to program analysis, formal verification, and compiler optimization, focusing on graph-based representations of programs such as control-flow and call graphs. For program analysis, we leverage structural parameters such as treewidth and treedepth to design fixed-parameter tractable algorithms within the Algebraic Program Analysis (APA) framework. We present an efficient on-demand APA approach that answers multiple…",
-   "summary": "Thesis applying parameterized complexity to program analysis, formal verification and compiler optimization over control-flow and call graphs.",
-   "score": 3,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20806.438013
   }
  ]
 }
