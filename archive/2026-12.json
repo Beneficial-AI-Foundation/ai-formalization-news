@@ -3,6 +3,60 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "u:f1659ffedc007f96",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Tails of sums, products and random sums of regularly varying random variables (in Isabelle/HOL). ~ Carles Marín…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117879927580057732",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-31T08:15:49Z",
+   "fetched": "2026-12-31T08:24:05Z",
+   "source_text": "Tails of sums, products and random sums of regularly varying random variables (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Heavy_Tail_Sums.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL formalization on tail behaviour of sums, products and random sums of regularly varying random variables, by Carles Marín.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:b66899e2404f6447",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "The Bruck-Ryser-Chowla theorem (in Isabelle/HOL). ~ Craig Feinstein. https://isa-afp.org/entries/Bruck_Ryser_Chowla.html #IsabelleHOL #ITP…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117879919874616607",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-31T08:13:52Z",
+   "fetched": "2026-12-31T08:24:05Z",
+   "source_text": "The Bruck-Ryser-Chowla theorem (in Isabelle/HOL). ~ Craig Feinstein. https://isa-afp.org/entries/Bruck_Ryser_Chowla.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL formalization of the Bruck-Ryser-Chowla theorem, an Archive of Formal Proofs entry by Craig Feinstein.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:e298247e75041d23"
+  },
+  {
+   "id": "u:d65f4aed82f34f3a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Agents can’t bluff a kernel: Teaching AI to prove Gauss in five proof systems (Evaluating autonomous AI agents against five formal proof…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117879765817213003",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-31T07:34:41Z",
+   "fetched": "2026-12-31T08:24:05Z",
+   "source_text": "Agents can’t bluff a kernel: Teaching AI to prove Gauss in five proof systems (Evaluating autonomous AI agents against five formal proof and model-checking kernels on Gauss's sum). ~ Justice Owusu Agyemang…",
+   "summary": "Evaluates autonomous AI agents on proving Gauss's sum across five formal proof and model-checking kernels.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/657109434",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -329,7 +383,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 321,
+    "hn_points": 322,
     "hn_comments": 98
    },
    "same_as": null

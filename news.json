@@ -1,7 +1,65 @@
 {
  "version": 1,
- "updated": "2026-12-31T06:29:58Z",
+ "updated": "2026-12-31T08:24:05Z",
  "items": [
+  {
+   "id": "u:f1659ffedc007f96",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Tails of sums, products and random sums of regularly varying random variables (in Isabelle/HOL). ~ Carles Marín…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117879927580057732",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-31T08:15:49Z",
+   "fetched": "2026-12-31T08:24:05Z",
+   "source_text": "Tails of sums, products and random sums of regularly varying random variables (in Isabelle/HOL). ~ Carles Marín. https://isa-afp.org/entries/Heavy_Tail_Sums.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL formalization on tail behaviour of sums, products and random sums of regularly varying random variables, by Carles Marín.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20829.439055
+  },
+  {
+   "id": "u:b66899e2404f6447",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "The Bruck-Ryser-Chowla theorem (in Isabelle/HOL). ~ Craig Feinstein. https://isa-afp.org/entries/Bruck_Ryser_Chowla.html #IsabelleHOL #ITP…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117879919874616607",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-31T08:13:52Z",
+   "fetched": "2026-12-31T08:24:05Z",
+   "source_text": "The Bruck-Ryser-Chowla theorem (in Isabelle/HOL). ~ Craig Feinstein. https://isa-afp.org/entries/Bruck_Ryser_Chowla.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL formalization of the Bruck-Ryser-Chowla theorem, an Archive of Formal Proofs entry by Craig Feinstein.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:e298247e75041d23",
+   "group": "u:e298247e75041d23",
+   "rank": 20828.0
+  },
+  {
+   "id": "u:d65f4aed82f34f3a",
+   "type": "social",
+   "source": "#leanprover on Mathstodon",
+   "source_id": "mathstodon-leanprover",
+   "title": "Agents can’t bluff a kernel: Teaching AI to prove Gauss in five proof systems (Evaluating autonomous AI agents against five formal proof…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117879765817213003",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2026-12-31T07:34:41Z",
+   "fetched": "2026-12-31T08:24:05Z",
+   "source_text": "Agents can’t bluff a kernel: Teaching AI to prove Gauss in five proof systems (Evaluating autonomous AI agents against five formal proof and model-checking kernels on Gauss's sum). ~ Justice Owusu Agyemang…",
+   "summary": "Evaluates autonomous AI agents on proving Gauss's sum across five formal proof and model-checking kernels.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20832.315752
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/657109434",
    "type": "lean",
@@ -305,7 +363,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 321,
+    "hn_points": 322,
     "hn_comments": 98
    },
    "same_as": null,
@@ -981,7 +1039,8 @@
    "score": 3,
    "relevant": true,
    "same_as": null,
-   "rank": 20825.094738
+   "group": "u:e298247e75041d23",
+   "rank": 20828.0
   },
   {
    "id": "u:412c1ae152332af6",
@@ -7120,23 +7179,6 @@
    "rank": 20809.767963
   },
   {
-   "id": "u:32a73805d6620782",
-   "type": "news",
-   "source": "OpenAI news",
-   "source_id": "openai-news",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "authors": [],
-   "published": "2026-12-08T18:00:00Z",
-   "fetched": "2026-12-08T21:20:39Z",
-   "source_text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "summary": "OpenAI describes using Codex to coordinate response to critical software vulnerabilities, assess risks across products, and test defenses before patches exist.",
-   "score": 3,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20806.844738
-  },
-  {
    "id": "u:9e5d683e023b351b",
    "type": "news",
    "source": "Hacker News (200+ points)",
@@ -7159,28 +7201,6 @@
    "same_as": null,
    "group": "u:9e5d683e023b351b",
    "rank": 20810.911454
-  },
-  {
-   "id": "arxiv:2612.13519",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Proteus: A WebAssembly Analyzer Proved Sound Against Its Own Control-Flow Graph",
-   "url": "https://arxiv.org/abs/2612.13519",
-   "authors": [
-    "Ryan Williams"
-   ],
-   "published": "2026-12-08T17:08:32Z",
-   "fetched": "2026-12-09T06:36:57Z",
-   "source_text": "A WebAssembly branch can discard operands as it unwinds the runtime stack. A control-flow graph (CFG) that records only the branch target can therefore propagate an interval for the wrong operand, even when the solver returns a valid post-fixpoint for that graph. We present Proteus, an executable WebAssembly interval analyzer in Lean 4. We relate the CFG produced by its builder to the steps of SolidWasm's executable interpreter. For a function that passes three checks on stack heights, convergence, and call arities, the theorem describes successful executions under explicit instance, store…",
-   "summary": "Proteus, a WebAssembly interval analyzer in Lean 4, proved sound relative to a control-flow graph linked to an executable interpreter.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20809.714259
   }
  ]
 }

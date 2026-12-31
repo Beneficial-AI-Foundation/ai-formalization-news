@@ -3,12 +3,52 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T06:29:58Z</updated>
+ <updated>2026-12-31T08:24:05Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117879927580057732</id>
+  <title>Tails of sums, products and random sums of regularly varying random variables (in Isabelle/HOL). ~ Carles Marín…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117879927580057732" rel="alternate" />
+  <published>2026-12-31T08:15:49Z</published>
+  <updated>2026-12-31T08:15:49Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Isabelle/HOL formalization on tail behaviour of sums, products and random sums of regularly varying random variables, by Carles Marín. (#itp on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://isa-afp.org/entries/Bruck_Ryser_Chowla.html</id>
+  <title>The Bruck-Ryser-Chowla Theorem</title>
+  <link href="https://isa-afp.org/entries/Bruck_Ryser_Chowla.html" rel="alternate" />
+  <published>2026-12-27T00:00:00Z</published>
+  <updated>2026-12-31T08:24:05Z</updated>
+  <author>
+   <name>Archive of Formal Proofs</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Archive of Formal Proofs entry formalizing the Bruck-Ryser-Chowla theorem in a proof assistant. (Archive of Formal Proofs, and 1 related item)</summary>
+  <content type="text">Archive of Formal Proofs entry formalizing the Bruck-Ryser-Chowla theorem in a proof assistant. (Archive of Formal Proofs)
+
+Related items:
+- The Bruck-Ryser-Chowla theorem (in Isabelle/HOL). ~ Craig Feinstein. https://isa-afp.org/entries/Bruck_Ryser_Chowla.html #IsabelleHOL #ITP… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117879919874616607</content>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@Jose_A_Alonso/117879765817213003</id>
+  <title>Agents can’t bluff a kernel: Teaching AI to prove Gauss in five proof systems (Evaluating autonomous AI agents against five formal proof…</title>
+  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117879765817213003" rel="alternate" />
+  <published>2026-12-31T07:34:41Z</published>
+  <updated>2026-12-31T07:34:41Z</updated>
+  <author>
+   <name>@Jose_A_Alonso@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">Evaluates autonomous AI agents on proving Gauss's sum across five formal proof and model-checking kernels. (#leanprover on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434</id>
   <title>Announcing ReasLib and ReasAtlas</title>
@@ -557,18 +597,6 @@ Related items:
   <summary type="text">A repository update adding December 25 mathematics manuscripts and accompanying Lean formalizations. (OpenAI math (GitHub))</summary>
  </entry>
  <entry>
-  <id>https://isa-afp.org/entries/Bruck_Ryser_Chowla.html</id>
-  <title>The Bruck-Ryser-Chowla Theorem</title>
-  <link href="https://isa-afp.org/entries/Bruck_Ryser_Chowla.html" rel="alternate" />
-  <published>2026-12-27T00:00:00Z</published>
-  <updated>2026-12-27T00:00:00Z</updated>
-  <author>
-   <name>Archive of Formal Proofs</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Archive of Formal Proofs entry formalizing the Bruck-Ryser-Chowla theorem in a proof assistant. (Archive of Formal Proofs)</summary>
- </entry>
- <entry>
   <id>https://mathstodon.xyz/@mltt/117854828429315020</id>
   <title>Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in…</title>
   <link href="https://mathstodon.xyz/@mltt/117854828429315020" rel="alternate" />
@@ -669,32 +697,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Presents a Positivstellensatz-based proof of a cyclic inequality with a Lean 4 formal proof and describes upgrades to the DMVK verification kernel. (arXiv cs.AI)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.41391</id>
-  <title>CoreCalc: A Core Sequent Calculus Tool</title>
-  <link href="https://arxiv.org/abs/2612.41391" rel="alternate" />
-  <published>2026-12-24T18:33:08Z</published>
-  <updated>2026-12-24T18:33:08Z</updated>
-  <author>
-   <name>Jørgen Villadsen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">CoreCalc, an Isabelle formalization of a sequent calculus for propositional logic, proved sound and complete, used in teaching. (arXiv cs.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.41388</id>
-  <title>MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL</title>
-  <link href="https://arxiv.org/abs/2612.41388" rel="alternate" />
-  <published>2026-12-24T18:32:49Z</published>
-  <updated>2026-12-24T18:32:49Z</updated>
-  <author>
-   <name>Terru Stübinger</name>
-  </author>
-  <author>
-   <name>Henriette Färber</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">MiniHOL, a minimal object logic in Isabelle/HOL designed for teaching practical formalisation work without heavy automation. (arXiv cs.LO)</summary>
  </entry>
 </feed>
