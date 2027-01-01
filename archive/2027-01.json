@@ -3,6 +3,27 @@
  "month": "2027-01",
  "items": [
   {
+   "id": "u:26a0225cd6eb9081",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Directing an AI agent to verify deployed C: A case study on GNU gzip in Isabelle/HOL. ~ Tjark Weber. https://arxiv.org/abs/2612.44904…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117886163099408591",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2027-01-01T10:41:36Z",
+   "fetched": "2027-01-01T11:20:21Z",
+   "source_text": "Directing an AI agent to verify deployed C: A case study on GNU gzip in Isabelle/HOL. ~ Tjark Weber. https://arxiv.org/abs/2612.44904 #Isabelle #ITP #AI",
+   "summary": "Mastodon post announcing an arXiv paper by Tjark Weber on using an AI agent to verify the deployed C code of GNU gzip in Isabelle/HOL.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "mathstodon-isabelle"
+   ],
+   "same_as": "arxiv:2612.44904"
+  },
+  {
    "id": "u:fbc51fd4ef713048",
    "type": "social",
    "source": "#formalverification on Mathstodon",

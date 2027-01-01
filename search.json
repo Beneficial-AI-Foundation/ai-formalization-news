@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:26a0225cd6eb9081",
+   "social",
+   "#itp on Mathstodon",
+   "Directing an AI agent to verify deployed C: A case study on GNU gzip in Isabelle/HOL. ~ Tjark Weber. https://arxiv.org/abs/2612.44904…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117886163099408591",
+   "2027-01-01T10:41:36Z",
+   "Mastodon post announcing an arXiv paper by Tjark Weber on using an AI agent to verify the deployed C code of GNU gzip in Isabelle/HOL.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "arxiv:2612.44904"
+  ],
+  [
    "u:fbc51fd4ef713048",
    "social",
    "#formalverification on Mathstodon",
@@ -563,7 +575,7 @@
    "An AI coding agent wrote the proofs and specification verifying GNU Gzip's compressor and decompressor in Isabelle/HOL with AutoCorres2.",
    "Tjark Weber",
    "arxiv-api",
-   ""
+   "arxiv:2612.44904"
   ],
   [
    "u:89b461ae8e07a676",
