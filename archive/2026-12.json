@@ -57,6 +57,93 @@
    "same_as": "u:e21365a02a6c0281"
   },
   {
+   "id": "arxiv:2612.50723",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The Exact Complexity of Generalized Quantifiers in Word-, Tree-, and $ω$-Automatic Structures",
+   "url": "https://arxiv.org/abs/2612.50723",
+   "authors": [
+    "Honglin Wang",
+    "Weiqiang Wang"
+   ],
+   "published": "2026-12-31T15:40:44Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "We determine the exact computational complexity of first-order logic with infinity ($\\exists^\\infty$), Ramsey ($\\exists^{\\mathrm{ram}}$), uncountability ($\\exists^{>\\aleph_0}$), and modulo-counting (MOD) quantifiers over word-, tree-, and injective $ω$-automatic structures (plus pure FO, $\\exists^{\\mathrm{ram}}$, and MOD on $ω$-trees), establishing a three-way Ramsey trichotomy. On finite words (even non-injective), $Σ_n[\\exists,\\exists^\\infty,\\exists^{\\mathrm{ram}}]$ is $(n-1)$-EXPSPACE-complete, improving the previous $n$-EXPSPACE bound for Ramsey prefixes. On finite trees…",
+   "summary": "Computational complexity of generalized quantifiers over automatic structures; pure complexity theory without proof-assistant or verification content.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.50718",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Goéland: A Concurrent, Certifying, and Complete Tableau-Based First-Order Theorem Prover",
+   "url": "https://arxiv.org/abs/2612.50718",
+   "authors": [
+    "Julie Cailler",
+    "David Delahaye",
+    "Olivier Hermant",
+    "Simon Robillard",
+    "Johann Rosain"
+   ],
+   "published": "2026-12-31T15:38:48Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Free-variable tableaux provide a natural framework for automated reasoning on first-order formulas, but eager branch closure raises a fundamental completeness issue: instantiating variables shared by several branches may prevent the remaining branches from closing. We present Goéland, a concurrent, certifying first-order theorem prover based on a destructive tableau proof-search procedure. Branches are explored independently and exchange candidate closing substitutions through an agreement mechanism. Nested agreement layers reconcile these substitutions, while backtracking and the recording…",
+   "summary": "Goéland, a concurrent certifying complete tableau-based first-order theorem prover with agreement mechanism for closing substitutions.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.50633",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "source_id": "arxiv-api",
+   "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+   "url": "https://arxiv.org/abs/2612.50633",
+   "authors": [
+    "Beichen Huang",
+    "Zongxi Li",
+    "Haoran Xie"
+   ],
+   "published": "2026-12-31T14:58:05Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and…",
+   "summary": "Memory architecture for smaller language models in long-term conversation; no formal verification or theorem proving content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
+   "id": "arxiv:2612.50600",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks",
+   "url": "https://arxiv.org/abs/2612.50600",
+   "authors": [
+    "Alexandru Crăciun",
+    "Debarghya Ghoshdastidar",
+    "Harish Guruprasad Ramaswamy"
+   ],
+   "published": "2026-12-31T14:37:07Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "A conservation law is a function of the parameters that remains constant along gradient flow, irrespective of the training data and the loss function. For homogeneous activations, one such law is known for each hidden neuron. We determine when nonconstant conservation laws exist, and whether the neuron laws account for all of them. For fully connected networks of any depth and width with biases and a non-affine real-analytic activation, a nonconstant law exists if and only if the activation is a shifted power or an exponential. In both cases every conservation law is, near a generic…",
+   "summary": "Classifies conservation laws of gradient flow in neural networks by activation type; contains no formal-methods or proof-assistant content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true
+  },
+  {
    "id": "u:59dca17b0068f779",
    "type": "social",
    "source": "#leanprover on Mathstodon",
@@ -171,6 +258,33 @@
    "same_as": null
   },
   {
+   "id": "arxiv:2612.49650",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems",
+   "url": "https://arxiv.org/abs/2612.49650",
+   "authors": [
+    "Ruize Tang",
+    "Tianyu Chen",
+    "Chris Hawblitzel",
+    "Jacob R. Lorch",
+    "Shan Lu",
+    "Pedro Henrique Penna",
+    "Jinlang Wang",
+    "Fan Yang",
+    "Xian Zhang",
+    "Lidong Zhou"
+   ],
+   "published": "2026-12-31T03:02:10Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "System verification requires not only constructing proofs that pass the verifier, but also defining the right problem to prove. Because verifier feedback is largely binary whereas problem quality lies on a spectrum, agents cannot simply stop once the verifier passes: without careful design, they may satisfy the verifier with weak specifications, flawed assumptions about the trusted computing base (TCB), harmful code workarounds, or partial and brittle proofs. We present Spire, an agentic verification framework that iteratively drives both parts toward stronger correctness guarantees without…",
+   "summary": "Spire, an agentic framework that drives AI agents to produce stronger specifications and proofs for real-world Rust systems verification beyond passing the…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:5f0910cfbae182eb",
    "type": "paper",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -185,6 +299,24 @@
    "source_text": "This repository presents a research project by Promit Ghosal and Guillaume Remy, comprising an exposition manuscript, seven volumes of proofs and a Lean formalization of Theorems 1–10. (GitHub repository, created 23 Dec 2026).",
    "summary": "A GitHub repository with an exposition manuscript, proof volumes and a Lean formalization of Theorems 1–10 on quantum gravity by Ghosal and Remy.",
    "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "arxiv:2612.49502",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Executable Payroll Rules: Empirical Evaluation of a Multi-Layer Verification Pipeline for Canadian Statutory Updates",
+   "url": "https://arxiv.org/abs/2612.49502",
+   "authors": [
+    "Allan MacGregor"
+   ],
+   "published": "2026-12-31T00:07:38Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Every year, payroll providers in Canada need to bring their systems in line with new deduction formulas from the Canada Revenue Agency and Revenu Québec. The agencies publish the formulas as documents rather than code, we found no official machine-readable test suite, and the agencies' own calculators do not always follow the published documents. We present a multi-layer verification pipeline in which each new edition is entered as data and checked automatically, built around lean-payroll-ca, an executable specification of the published formulas in Lean 4. A script compares every amount with…",
+   "summary": "Multi-layer verification pipeline for Canadian payroll deduction formulas, built around an executable Lean 4 specification of the published formulas.",
+   "score": 3,
    "relevant": true,
    "same_as": null
   },
@@ -564,6 +696,27 @@
    "score": 1,
    "relevant": false,
    "hidden": true
+  },
+  {
+   "id": "arxiv:2612.50513",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Symbolic Informalization of Lean's Mathlib with Applications to Navier-Stokes and Riemann",
+   "url": "https://arxiv.org/abs/2612.50513",
+   "authors": [
+    "Aarne Ranta"
+   ],
+   "published": "2026-12-29T18:42:16Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Symbolic informalization is rule-based translation from formal code to natural language and ordinary mathematical symbolism. It enables human users of proof systems such as Lean and Rocq to understand formal proofs without having to read the code. It can, in particular, help assess whether anything has got \"lost in translation\" in AI-generated formal proofs. This paper builds on the system Informath, which provides symbolic informalization for Agda, Lean, Rocq, and an increasing number of other systems, via the intermediate formalism Dedukti. Informath has a grammar, written in GF…",
+   "summary": "Extends the Informath system for symbolic informalization of Lean Mathlib proofs, with applications to Navier-Stokes and Riemann formalizations.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null
   },
   {
    "id": "arxiv:2612.47111",
@@ -3175,6 +3328,29 @@
    "score": 1,
    "relevant": false,
    "hidden": true
+  },
+  {
+   "id": "arxiv:2612.50579",
+   "type": "paper",
+   "source": "arXiv cs.AR",
+   "source_id": "arxiv-api",
+   "title": "Closing the Loop on Formal GPGPU Repair: From Failing Workloads to Bit-Exact Execution",
+   "url": "https://arxiv.org/abs/2612.50579",
+   "authors": [
+    "Yang Liu",
+    "Jiaojiao Xu",
+    "Chenghua Xu",
+    "Chuqiao Zhao",
+    "Kexin Chen",
+    "Gang Chen"
+   ],
+   "published": "2026-12-20T04:55:32Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Can a theorem-proving-led repair campaign turn a broken open-source GPGPU into a working system? On Ventus, an open-source RISC-V SIMT GPGPU, the original upstream RTL completes none of three full neural-network inference chains under our system-level workload suite. A concurrent theorem-proving campaign produced a classiffed catalog of 52 machine-checked RTL ffndings and a formally checked repair series; workload-driven validation of the repaired series exposed four further conffrmed defects, closing the repair loop. The formal-only 37-patch midpoint removes early blockers -- LeNet-5…",
+   "summary": "Theorem-proving campaign finds machine-checked RTL defects in the Ventus open-source GPGPU and produces a formally checked repair series.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
   },
   {
    "id": "u:96026a8ca1956257",

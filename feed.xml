@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-01T05:22:07Z</updated>
+ <updated>2027-01-01T06:29:31Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -60,6 +60,30 @@
 
 Related items:
 - Grace: a systems language that proves its own code grace.egoist.dev · 13 points · 10 comments · HN thread TL;DR Grace is a self-hosted… (#formalverification on Mathstodon): https://welley.social/g/hndigest/@best/posts/pt_01mb71ag3he9prp3tqv6p6dp9j</content>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.50718</id>
+  <title>Goéland: A Concurrent, Certifying, and Complete Tableau-Based First-Order Theorem Prover</title>
+  <link href="https://arxiv.org/abs/2612.50718" rel="alternate" />
+  <published>2026-12-31T15:38:48Z</published>
+  <updated>2026-12-31T15:38:48Z</updated>
+  <author>
+   <name>Julie Cailler</name>
+  </author>
+  <author>
+   <name>David Delahaye</name>
+  </author>
+  <author>
+   <name>Olivier Hermant</name>
+  </author>
+  <author>
+   <name>Simon Robillard</name>
+  </author>
+  <author>
+   <name>Johann Rosain</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Goéland, a concurrent certifying complete tableau-based first-order theorem prover with agreement mechanism for closing substitutions. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Announcing.20ReasLib.20and.20ReasAtlas/near/657109434</id>
@@ -119,6 +143,30 @@ Related items:
   <summary type="text">Evaluates autonomous AI agents on proving Gauss's sum across five formal proof and model-checking kernels. (#leanprover on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://arxiv.org/abs/2612.49650</id>
+  <title>Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems</title>
+  <link href="https://arxiv.org/abs/2612.49650" rel="alternate" />
+  <published>2026-12-31T03:02:10Z</published>
+  <updated>2026-12-31T03:02:10Z</updated>
+  <author>
+   <name>Ruize Tang</name>
+  </author>
+  <author>
+   <name>Tianyu Chen</name>
+  </author>
+  <author>
+   <name>Chris Hawblitzel</name>
+  </author>
+  <author>
+   <name>Jacob R. Lorch</name>
+  </author>
+  <author>
+   <name>Shan Lu</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Spire, an agentic framework that drives AI agents to produce stronger specifications and proofs for real-world Rust systems verification beyond passing the… (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
   <id>https://github.com/AxiomMath/QuantumGravity</id>
   <title>AxiomMath/QuantumGravity</title>
   <link href="https://github.com/AxiomMath/QuantumGravity" rel="alternate" />
@@ -129,6 +177,18 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">A GitHub repository with an exposition manuscript, proof volumes and a Lean formalization of Theorems 1–10 on quantum gravity by Ghosal and Remy. (New Lean repositories of AI labs (GitHub))</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.49502</id>
+  <title>Executable Payroll Rules: Empirical Evaluation of a Multi-Layer Verification Pipeline for Canadian Statutory Updates</title>
+  <link href="https://arxiv.org/abs/2612.49502" rel="alternate" />
+  <published>2026-12-31T00:07:38Z</published>
+  <updated>2026-12-31T00:07:38Z</updated>
+  <author>
+   <name>Allan MacGregor</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Multi-layer verification pipeline for Canadian payroll deduction formulas, built around an executable Lean 4 specification of the published formulas. (arXiv cs.SE)</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@jnpn/117877832098033414</id>
@@ -324,6 +384,18 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Describes a minimum cost flow solver that uses a theorem prover to formally verify algorithms, with certificate checking and a verified fallback. (arXiv cs.MS)</summary>
+ </entry>
+ <entry>
+  <id>https://arxiv.org/abs/2612.50513</id>
+  <title>Symbolic Informalization of Lean's Mathlib with Applications to Navier-Stokes and Riemann</title>
+  <link href="https://arxiv.org/abs/2612.50513" rel="alternate" />
+  <published>2026-12-29T18:42:16Z</published>
+  <updated>2026-12-29T18:42:16Z</updated>
+  <author>
+   <name>Aarne Ranta</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">Extends the Informath system for symbolic informalization of Lean Mathlib proofs, with applications to Navier-Stokes and Riemann formalizations. (arXiv cs.LO)</summary>
  </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.47111</id>
@@ -652,59 +724,5 @@ Related items:
   </author>
   <category term="lean" />
   <summary type="text">A repository update adding December 25 mathematics manuscripts and accompanying Lean formalizations. (OpenAI math (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@mltt/117854828429315020</id>
-  <title>Two preprints on semisimplicial types in HoTT, both with Agda code. 1. With univalence as the only axiom: an internally indexed tower in…</title>
-  <link href="https://mathstodon.xyz/@mltt/117854828429315020" rel="alternate" />
-  <published>2026-12-26T21:52:47Z</published>
-  <updated>2026-12-26T21:52:47Z</updated>
-  <author>
-   <name>@mltt@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Two preprints on semisimplicial types in homotopy type theory, with Agda code, one assuming univalence as the only axiom. (#agda on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.42469</id>
-  <title>Grounded Arithmetic Coexists with Classical Sets and Dependent Types: One System from Priced Extensions</title>
-  <link href="https://arxiv.org/abs/2612.42469" rel="alternate" />
-  <published>2026-12-26T01:47:03Z</published>
-  <updated>2026-12-26T01:47:03Z</updated>
-  <author>
-   <name>Bryan Ford</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Introduces hybrid grounded arithmetic, a single calculus combining paracomplete grounded arithmetic with classical set theory and dependent types. (arXiv math.LO)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.42414</id>
-  <title>Understanding the NP-Completeness of ReLU Neural Network Verification: Unified Reductions and Lean 4 Formalization</title>
-  <link href="https://arxiv.org/abs/2612.42414" rel="alternate" />
-  <published>2026-12-25T22:37:54Z</published>
-  <updated>2026-12-25T22:37:54Z</updated>
-  <author>
-   <name>ThanhVu Nguyen</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Refutes a flaw in a 2017 NP-completeness reduction for ReLU network verification and provides a Lean 4 mechanised formalization. (arXiv cs.LG)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.42169</id>
-  <title>Hybrid Formal Verification of Floating Point Designs, Revisited</title>
-  <link href="https://arxiv.org/abs/2612.42169" rel="alternate" />
-  <published>2026-12-25T14:17:17Z</published>
-  <updated>2026-12-25T14:17:17Z</updated>
-  <author>
-   <name>Ashraf Alam</name>
-  </author>
-  <author>
-   <name>Louis-Emile Ploix</name>
-  </author>
-  <author>
-   <name>Thomas Melham</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes a hybrid methodology combining model checking and interactive theorem provers such as Lean 4 for formally verifying floating-point hardware designs. (arXiv cs.AR)</summary>
  </entry>
 </feed>

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T05:22:07Z",
+ "updated": "2027-01-01T06:29:31Z",
  "items": [
   {
    "id": "u:7c89a9b28ab5c6a4",
@@ -82,6 +82,32 @@
    "same_as": "u:e21365a02a6c0281",
    "group": "u:e21365a02a6c0281",
    "rank": 20824.921678
+  },
+  {
+   "id": "arxiv:2612.50718",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Goéland: A Concurrent, Certifying, and Complete Tableau-Based First-Order Theorem Prover",
+   "url": "https://arxiv.org/abs/2612.50718",
+   "authors": [
+    "Julie Cailler",
+    "David Delahaye",
+    "Olivier Hermant",
+    "Simon Robillard",
+    "Johann Rosain"
+   ],
+   "published": "2026-12-31T15:38:48Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Free-variable tableaux provide a natural framework for automated reasoning on first-order formulas, but eager branch closure raises a fundamental completeness issue: instantiating variables shared by several branches may prevent the remaining branches from closing. We present Goéland, a concurrent, certifying first-order theorem prover based on a destructive tableau proof-search procedure. Branches are explored independently and exchange candidate closing substitutions through an agreement mechanism. Nested agreement layers reconcile these substitutions, while backtracking and the recording…",
+   "summary": "Goéland, a concurrent certifying complete tableau-based first-order theorem prover with agreement mechanism for closing substitutions.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20832.651944
   },
   {
    "id": "u:59dca17b0068f779",
@@ -208,6 +234,34 @@
    "rank": 20834.396182
   },
   {
+   "id": "arxiv:2612.49650",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems",
+   "url": "https://arxiv.org/abs/2612.49650",
+   "authors": [
+    "Ruize Tang",
+    "Tianyu Chen",
+    "Chris Hawblitzel",
+    "Jacob R. Lorch",
+    "Shan Lu",
+    "Pedro Henrique Penna",
+    "Jinlang Wang",
+    "Fan Yang",
+    "Xian Zhang",
+    "Lidong Zhou"
+   ],
+   "published": "2026-12-31T03:02:10Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "System verification requires not only constructing proofs that pass the verifier, but also defining the right problem to prove. Because verifier feedback is largely binary whereas problem quality lies on a spectrum, agents cannot simply stop once the verifier passes: without careful design, they may satisfy the verifier with weak specifications, flawed assumptions about the trusted computing base (TCB), harmful code workarounds, or partial and brittle proofs. We present Spire, an agentic verification framework that iteratively drives both parts toward stronger correctness guarantees without…",
+   "summary": "Spire, an agentic framework that drives AI agents to produce stronger specifications and proofs for real-world Rust systems verification beyond passing the…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20832.126505
+  },
+  {
    "id": "u:5f0910cfbae182eb",
    "type": "paper",
    "source": "New Lean repositories of AI labs (GitHub)",
@@ -225,6 +279,25 @@
    "relevant": true,
    "same_as": null,
    "rank": 20832.100174
+  },
+  {
+   "id": "arxiv:2612.49502",
+   "type": "paper",
+   "source": "arXiv cs.SE",
+   "source_id": "arxiv-api",
+   "title": "Executable Payroll Rules: Empirical Evaluation of a Multi-Layer Verification Pipeline for Canadian Statutory Updates",
+   "url": "https://arxiv.org/abs/2612.49502",
+   "authors": [
+    "Allan MacGregor"
+   ],
+   "published": "2026-12-31T00:07:38Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Every year, payroll providers in Canada need to bring their systems in line with new deduction formulas from the Canada Revenue Agency and Revenu Québec. The agencies publish the formulas as documents rather than code, we found no official machine-readable test suite, and the agencies' own calculators do not always follow the published documents. We present a multi-layer verification pipeline in which each new edition is entered as data and checked automatically, built around lean-payroll-ca, an executable specification of the published formulas in Lean 4. A script compares every amount with…",
+   "summary": "Multi-layer verification pipeline for Canadian payroll deduction formulas, built around an executable Lean 4 specification of the published formulas.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20829.100038
   },
   {
    "id": "u:d83162737388ec46",
@@ -562,6 +635,28 @@
    ],
    "same_as": null,
    "rank": 20830.842315
+  },
+  {
+   "id": "arxiv:2612.50513",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "Symbolic Informalization of Lean's Mathlib with Applications to Navier-Stokes and Riemann",
+   "url": "https://arxiv.org/abs/2612.50513",
+   "authors": [
+    "Aarne Ranta"
+   ],
+   "published": "2026-12-29T18:42:16Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Symbolic informalization is rule-based translation from formal code to natural language and ordinary mathematical symbolism. It enables human users of proof systems such as Lean and Rocq to understand formal proofs without having to read the code. It can, in particular, help assess whether anything has got \"lost in translation\" in AI-generated formal proofs. This paper builds on the system Informath, which provides symbolic informalization for Agda, Lean, Rocq, and an increasing number of other systems, via the intermediate formalism Dedukti. Informath has a grammar, written in GF…",
+   "summary": "Extends the Informath system for symbolic informalization of Lean Mathlib proofs, with applications to Navier-Stokes and Riemann formalizations.",
+   "score": 4,
+   "relevant": true,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "same_as": null,
+   "rank": 20830.779352
   },
   {
    "id": "arxiv:2612.47111",
@@ -2838,6 +2933,30 @@
    "relevant": true,
    "same_as": null,
    "rank": 20821.316586
+  },
+  {
+   "id": "arxiv:2612.50579",
+   "type": "paper",
+   "source": "arXiv cs.AR",
+   "source_id": "arxiv-api",
+   "title": "Closing the Loop on Formal GPGPU Repair: From Failing Workloads to Bit-Exact Execution",
+   "url": "https://arxiv.org/abs/2612.50579",
+   "authors": [
+    "Yang Liu",
+    "Jiaojiao Xu",
+    "Chenghua Xu",
+    "Chuqiao Zhao",
+    "Kexin Chen",
+    "Gang Chen"
+   ],
+   "published": "2026-12-20T04:55:32Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Can a theorem-proving-led repair campaign turn a broken open-source GPGPU into a working system? On Ventus, an open-source RISC-V SIMT GPGPU, the original upstream RTL completes none of three full neural-network inference chains under our system-level workload suite. A concurrent theorem-proving campaign produced a classiffed catalog of 52 machine-checked RTL ffndings and a formally checked repair series; workload-driven validation of the repaired series exposed four further conffrmed defects, closing the repair loop. The formal-only 37-patch midpoint removes early blockers -- LeNet-5…",
+   "summary": "Theorem-proving campaign finds machine-checked RTL defects in the Ventus open-source GPGPU and produces a formally checked repair series.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20818.299969
   },
   {
    "id": "u:96026a8ca1956257",
@@ -7098,25 +7217,6 @@
    "rank": 20807.37359
   },
   {
-   "id": "arxiv:2612.13498",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-rss",
-   "title": "Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries",
-   "url": "https://arxiv.org/abs/2612.13498",
-   "authors": [
-    "Ryan Williams"
-   ],
-   "published": "2026-12-09T05:00:00Z",
-   "fetched": "2026-12-09T06:36:57Z",
-   "source_text": "The Wasm Interface Type (WIT) language lets separately compiled components agree on the shape of exchanged values. How can an interface owner enforce rules about which values are acceptable while preserving the provider's signature? We built LiquidWasm, which compiles refinement contracts into WebAssembly components that import and export the provider's interface. Each monitor checks arguments, calls the provider at most once, preserves provider errors, checks successful results, and reports violations through declared payload-free error cases. Lean proofs cover predicate lowering and an…",
-   "summary": "LiquidWasm compiles refinement contracts into WebAssembly component monitors at interface boundaries, with Lean proofs covering predicate lowering.",
-   "score": 4,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20810.208333
-  },
-  {
    "id": "u:c6fc9559d3306599",
    "type": "lean",
    "source": "Hacker News",
@@ -7142,101 +7242,6 @@
    ],
    "group": "u:c6fc9559d3306599",
    "rank": 20813.362132
-  },
-  {
-   "id": "arxiv:2612.14168",
-   "type": "paper",
-   "source": "arXiv cs.LG",
-   "source_id": "arxiv-api",
-   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-   "url": "https://arxiv.org/abs/2612.14168",
-   "authors": [
-    "Tianle Liu",
-    "Zeyu Wang",
-    "Sihan Liu",
-    "Yiheng Duan",
-    "Chuan He",
-    "Liang Liu"
-   ],
-   "published": "2026-12-09T01:52:53Z",
-   "fetched": "2026-12-10T06:37:13Z",
-   "source_text": "While custom TPU Pallas kernels are widely deployed to drive the performance of large-scale machine learning workloads, they are vulnerable to subtle defects in block tiling, output-block revisits, asynchronous Direct Memory Access (DMA) synchronization, or discrepancies with JAX references. We present LePallas, a Lean 4 formal verification framework that verifies TPU Pallas kernels against these defects directly on their Mosaic MLIR through two complementary workflows. First, for standalone execution safety, LePallas parses the lowered IR into an AST and proves, against a Lean 4 execution…",
-   "summary": "LePallas is a Lean 4 framework that formally verifies TPU Pallas kernels against tiling, DMA synchronization and JAX reference defects.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss",
-    "hackernews"
-   ],
-   "same_as": null,
-   "engagement": {
-    "hn_points": 29,
-    "hn_comments": 3
-   },
-   "rank": 20812.47727
-  },
-  {
-   "id": "arxiv:2612.30913",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "The Parametricity Axiom",
-   "url": "https://arxiv.org/abs/2612.30913",
-   "authors": [
-    "Jem Lord"
-   ],
-   "published": "2026-12-09T01:40:15Z",
-   "fetched": "2026-12-21T06:36:01Z",
-   "source_text": "A new approach to parametric polymorphism is proposed: postulating a single general-purpose parametricity axiom, which may be directly assumed in many dependent type theories and proof assistants. The parametricity axiom implies special properties of the category of sets; this enables the derivation of parametricity results inside the theory using elementary reasoning. These properties hold for a wide range of categories and imply results such as automatic naturality of transformations, correctness of impredicative encodings, and higher coherence properties for wild categories. The…",
-   "summary": "Proposes a single parametricity axiom for dependent type theories and proof assistants, deriving parametricity results such as naturality inside the theory.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20810.069618
-  },
-  {
-   "id": "arxiv:2612.14040",
-   "type": "paper",
-   "source": "arXiv cs.LO",
-   "source_id": "arxiv-api",
-   "title": "Verified Automation of Input/Output Logics with Constraints and Norm Preferences",
-   "url": "https://arxiv.org/abs/2612.14040",
-   "authors": [
-    "Alexander Steen"
-   ],
-   "published": "2026-12-08T22:14:24Z",
-   "fetched": "2026-12-10T06:37:13Z",
-   "source_text": "An Isabelle/HOL formalization of the four propositional Input/Output logic operators is presented. The formalization additionally verifies and exports an executable reasoning procedure for unconstrained, constrained and preferred output, denoted IsaIOL. The development of the formalization exposed various flaws in previously published formal correctness arguments, and guided fixes to the implementation of the rio prover. A reusable and prover-independent benchmark collection consisting of five benchmark suites with 1,836 reasoning scenarios and 18,948 conjectures is presented. These…",
-   "summary": "An Isabelle/HOL formalization of four propositional Input/Output logic operators with a verified executable procedure and exposed flaws in prior proofs.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20809.926667
-  },
-  {
-   "id": "u:d31b9da25effdb1a",
-   "type": "social",
-   "source": "#leanprover on Mathstodon",
-   "source_id": "mathstodon-leanprover",
-   "title": "Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm…",
-   "url": "https://mathstodon.xyz/@gotrevor/117752460232230761",
-   "authors": [
-    "@gotrevor@mathstodon.xyz"
-   ],
-   "published": "2026-12-08T19:59:12Z",
-   "fetched": "2026-12-08T20:21:36Z",
-   "source_text": "Harrington, Klein, Lowrance and Trifonov (arXiv:2605.18644) conjecture that no distinct covering system has minimum modulus 6 and lcm 2ᵃ·3²·5, for any a. Claude proved it in Lean, kernel-checked: https://github.com/gotrevor/lean-formalizations/blob/main/docs/notes/hklt-problems-2-and-4.md #math…",
-   "summary": "Claude reportedly proved a conjecture by Harrington, Klein, Lowrance and Trifonov on covering systems in Lean, with the proof kernel-checked.",
-   "score": 5,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20812.086274
   },
   {
    "id": "u:9e5d683e023b351b",

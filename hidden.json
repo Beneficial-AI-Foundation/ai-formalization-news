@@ -1,7 +1,72 @@
 {
  "version": 1,
- "updated": "2026-12-31T06:29:58Z",
+ "updated": "2027-01-01T06:29:31Z",
  "items": [
+  {
+   "id": "arxiv:2612.50723",
+   "type": "paper",
+   "source": "arXiv cs.LO",
+   "source_id": "arxiv-api",
+   "title": "The Exact Complexity of Generalized Quantifiers in Word-, Tree-, and $ω$-Automatic Structures",
+   "url": "https://arxiv.org/abs/2612.50723",
+   "authors": [
+    "Honglin Wang",
+    "Weiqiang Wang"
+   ],
+   "published": "2026-12-31T15:40:44Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "We determine the exact computational complexity of first-order logic with infinity ($\\exists^\\infty$), Ramsey ($\\exists^{\\mathrm{ram}}$), uncountability ($\\exists^{>\\aleph_0}$), and modulo-counting (MOD) quantifiers over word-, tree-, and injective $ω$-automatic structures (plus pure FO, $\\exists^{\\mathrm{ram}}$, and MOD on $ω$-trees), establishing a three-way Ramsey trichotomy. On finite words (even non-injective), $Σ_n[\\exists,\\exists^\\infty,\\exists^{\\mathrm{ram}}]$ is $(n-1)$-EXPSPACE-complete, improving the previous $n$-EXPSPACE bound for Ramsey prefixes. On finite trees…",
+   "summary": "Computational complexity of generalized quantifiers over automatic structures; pure complexity theory without proof-assistant or verification content.",
+   "score": 1,
+   "relevant": false,
+   "also_from": [
+    "arxiv-rss"
+   ],
+   "hidden": true,
+   "rank": 20818.653287
+  },
+  {
+   "id": "arxiv:2612.50633",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "source_id": "arxiv-api",
+   "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+   "url": "https://arxiv.org/abs/2612.50633",
+   "authors": [
+    "Beichen Huang",
+    "Zongxi Li",
+    "Haoran Xie"
+   ],
+   "published": "2026-12-31T14:58:05Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and…",
+   "summary": "Memory architecture for smaller language models in long-term conversation; no formal verification or theorem proving content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20818.623669
+  },
+  {
+   "id": "arxiv:2612.50600",
+   "type": "paper",
+   "source": "arXiv cs.LG",
+   "source_id": "arxiv-api",
+   "title": "Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks",
+   "url": "https://arxiv.org/abs/2612.50600",
+   "authors": [
+    "Alexandru Crăciun",
+    "Debarghya Ghoshdastidar",
+    "Harish Guruprasad Ramaswamy"
+   ],
+   "published": "2026-12-31T14:37:07Z",
+   "fetched": "2027-01-01T06:29:31Z",
+   "source_text": "A conservation law is a function of the parameters that remains constant along gradient flow, irrespective of the training data and the loss function. For homogeneous activations, one such law is known for each hidden neuron. We determine when nonconstant conservation laws exist, and whether the neuron laws account for all of them. For fully connected networks of any depth and width with biases and a non-affine real-analytic activation, a nonconstant law exists if and only if the activation is a shifted power or an exponential. In both cases every conservation law is, near a generic…",
+   "summary": "Classifies conservation laws of gradient flow in neural networks by activation type; contains no formal-methods or proof-assistant content.",
+   "score": 1,
+   "relevant": false,
+   "hidden": true,
+   "rank": 20818.609109
+  },
   {
    "id": "arxiv:2612.49105",
    "type": "paper",
