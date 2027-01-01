@@ -38,6 +38,18 @@
    ""
   ],
   [
+   "zulip:leanprover.zulipchat.com/657696391",
+   "lean",
+   "Lean Zulip discussions",
+   "OpenAI Dec 31: Unforced Navier-Stokes, Langlands, and more",
+   "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenAI.20Dec.2031.3A.20Unforced.20Navier-Stokes.2C.20Langlands.2C.20and.20more/near/657696391",
+   "2027-01-01T07:46:10Z",
+   "Lean Zulip thread on a new OpenAI math drop, covering verification of Lean theorems for Unforced Navier-Stokes and Langlands using comparator checkers.",
+   "Jordan Last",
+   "lean-zulip-discussions",
+   "u:f22cc2f0ca13fc16"
+  ],
+  [
    "u:7c89a9b28ab5c6a4",
    "social",
    "Hacker News",
@@ -71,7 +83,7 @@
    "OpenAI GitHub commit adding December 31 mathematics manuscripts and Lean formalizations; text is too thin to say more.",
    "dr-openai",
    "openai-math",
-   ""
+   "u:f22cc2f0ca13fc16"
   ],
   [
    "u:a34e1c9a503bfaa1",

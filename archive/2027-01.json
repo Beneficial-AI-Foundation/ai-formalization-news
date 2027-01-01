@@ -42,6 +42,24 @@
    "same_as": null
   },
   {
+   "id": "zulip:leanprover.zulipchat.com/657696391",
+   "type": "lean",
+   "source": "Lean Zulip discussions",
+   "source_id": "lean-zulip-discussions",
+   "title": "OpenAI Dec 31: Unforced Navier-Stokes, Langlands, and more",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenAI.20Dec.2031.3A.20Unforced.20Navier-Stokes.2C.20Langlands.2C.20and.20more/near/657696391",
+   "authors": [
+    "Jordan Last"
+   ],
+   "published": "2027-01-01T07:46:10Z",
+   "fetched": "2027-01-01T16:20:43Z",
+   "source_text": "Discussed on the Lean Zulip in #general: 10 messages from 8 people. OpenAI just made a drop a few hours ago: https://github.com/openai/math/blob/main/history.md#december-31-2026 I'm running [verify-lean-theorem](https://github.com/Millillion/verify-lean-theorem) on some of the main Lean theorems now. For Unforced Navier-Stokes, I believe there is clear and convincing evidence that the negations of Clay's A and B statements are correct. The theorem statements have been thoroughly analyzed by AI and all 6 checkers from comparator's paranoid mode accept both theorems on my local machine. Moving…",
+   "summary": "Lean Zulip thread on a new OpenAI math drop, covering verification of Lean theorems for Unforced Navier-Stokes and Langlands using comparator checkers.",
+   "score": 4,
+   "relevant": true,
+   "same_as": "u:f22cc2f0ca13fc16"
+  },
+  {
    "id": "u:7c89a9b28ab5c6a4",
    "type": "social",
    "source": "Hacker News",

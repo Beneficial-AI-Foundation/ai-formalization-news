@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-01T11:20:21Z</updated>
+ <updated>2027-01-01T16:20:43Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -38,6 +38,22 @@ Related items:
   <summary type="text">A Mastodon post reports running Lean against Czech law to find mistakes, finding 2368 issues, 29 of them major, and about half being broken references. (#formalverification on Mathstodon)</summary>
  </entry>
  <entry>
+  <id>https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a</id>
+  <title>Add December 31 mathematics manuscripts and Lean formalizations</title>
+  <link href="https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a" rel="alternate" />
+  <published>2026-12-31T22:12:31Z</published>
+  <updated>2027-01-01T16:20:43Z</updated>
+  <author>
+   <name>dr-openai</name>
+  </author>
+  <category term="news" />
+  <summary type="text">OpenAI GitHub commit adding December 31 mathematics manuscripts and Lean formalizations; text is too thin to say more. (OpenAI math (GitHub), and 1 related item)</summary>
+  <content type="text">OpenAI GitHub commit adding December 31 mathematics manuscripts and Lean formalizations; text is too thin to say more. (OpenAI math (GitHub))
+
+Related items:
+- OpenAI Dec 31: Unforced Navier-Stokes, Langlands, and more (Lean Zulip discussions): https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/OpenAI.20Dec.2031.3A.20Unforced.20Navier-Stokes.2C.20Langlands.2C.20and.20more/near/657696391</content>
+ </entry>
+ <entry>
   <id>https://github.com/rubberduckmaths/octonary-cubic</id>
   <title>Show HN: Creating lean proofs for more minor theories with public agents</title>
   <link href="https://github.com/rubberduckmaths/octonary-cubic" rel="alternate" />
@@ -60,18 +76,6 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Lean 4 formalization repository for a triple-logarithmic lower bound on block counts in unit equations over division rings. (New Lean repositories of AI labs (GitHub))</summary>
- </entry>
- <entry>
-  <id>https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a</id>
-  <title>Add December 31 mathematics manuscripts and Lean formalizations</title>
-  <link href="https://github.com/openai/math/commit/c2ab1aacf3956511db957253dc2a81f987ce529a" rel="alternate" />
-  <published>2026-12-31T22:12:31Z</published>
-  <updated>2026-12-31T22:12:31Z</updated>
-  <author>
-   <name>dr-openai</name>
-  </author>
-  <category term="news" />
-  <summary type="text">OpenAI GitHub commit adding December 31 mathematics manuscripts and Lean formalizations; text is too thin to say more. (OpenAI math (GitHub))</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@h4ckernews/117877534435934966</id>
