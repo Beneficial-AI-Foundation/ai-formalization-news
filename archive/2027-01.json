@@ -3,6 +3,24 @@
  "month": "2027-01",
  "items": [
   {
+   "id": "u:fbc51fd4ef713048",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "I run Lean against Czech law to look for mistakes. Overall, I was surprised that there were no crazy mistakes. Out of 2368 issues, only 29…",
+   "url": "https://hachyderm.io/@ondrejsevcik/117885826382082439",
+   "authors": [
+    "@ondrejsevcik@hachyderm.io"
+   ],
+   "published": "2027-01-01T09:15:58Z",
+   "fetched": "2027-01-01T09:21:55Z",
+   "source_text": "I run Lean against Czech law to look for mistakes. Overall, I was surprised that there were no crazy mistakes. Out of 2368 issues, only 29 were major and those were mostly about penalties. About half of the issues are wrong or broken references. Czech law is not falling apart, but the upkeep could…",
+   "summary": "A Mastodon post reports running Lean against Czech law to find mistakes, finding 2368 issues, 29 of them major, and about half being broken references.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:7c89a9b28ab5c6a4",
    "type": "social",
    "source": "Hacker News",

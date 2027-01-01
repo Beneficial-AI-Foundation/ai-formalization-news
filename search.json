@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:fbc51fd4ef713048",
+   "social",
+   "#formalverification on Mathstodon",
+   "I run Lean against Czech law to look for mistakes. Overall, I was surprised that there were no crazy mistakes. Out of 2368 issues, only 29…",
+   "https://hachyderm.io/@ondrejsevcik/117885826382082439",
+   "2027-01-01T09:15:58Z",
+   "A Mastodon post reports running Lean against Czech law to find mistakes, finding 2368 issues, 29 of them major, and about half being broken references.",
+   "@ondrejsevcik@hachyderm.io",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
    "u:7c89a9b28ab5c6a4",
    "social",
    "Hacker News",

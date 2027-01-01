@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-01T06:29:31Z</updated>
+ <updated>2027-01-01T09:21:55Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://hachyderm.io/@ondrejsevcik/117885826382082439</id>
+  <title>I run Lean against Czech law to look for mistakes. Overall, I was surprised that there were no crazy mistakes. Out of 2368 issues, only 29…</title>
+  <link href="https://hachyderm.io/@ondrejsevcik/117885826382082439" rel="alternate" />
+  <published>2027-01-01T09:15:58Z</published>
+  <updated>2027-01-01T09:15:58Z</updated>
+  <author>
+   <name>@ondrejsevcik@hachyderm.io</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Mastodon post reports running Lean against Czech law to find mistakes, finding 2368 issues, 29 of them major, and about half being broken references. (#formalverification on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://github.com/rubberduckmaths/octonary-cubic</id>
   <title>Show HN: Creating lean proofs for more minor theories with public agents</title>
@@ -712,17 +724,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proposes a syntactic method for checking consistency of EDTL requirement collections as part of formal verification of control systems. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960</id>
-  <title>Add December 25 mathematics manuscripts and Lean formalizations</title>
-  <link href="https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960" rel="alternate" />
-  <published>2026-12-27T06:53:23Z</published>
-  <updated>2026-12-27T06:53:23Z</updated>
-  <author>
-   <name>dr-openai</name>
-  </author>
-  <category term="lean" />
-  <summary type="text">A repository update adding December 25 mathematics manuscripts and accompanying Lean formalizations. (OpenAI math (GitHub))</summary>
  </entry>
 </feed>

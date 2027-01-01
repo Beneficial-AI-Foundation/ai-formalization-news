@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2027-01-01T06:29:31Z",
+ "updated": "2027-01-01T09:21:55Z",
  "items": [
+  {
+   "id": "u:fbc51fd4ef713048",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "I run Lean against Czech law to look for mistakes. Overall, I was surprised that there were no crazy mistakes. Out of 2368 issues, only 29…",
+   "url": "https://hachyderm.io/@ondrejsevcik/117885826382082439",
+   "authors": [
+    "@ondrejsevcik@hachyderm.io"
+   ],
+   "published": "2027-01-01T09:15:58Z",
+   "fetched": "2027-01-01T09:21:55Z",
+   "source_text": "I run Lean against Czech law to look for mistakes. Overall, I was surprised that there were no crazy mistakes. Out of 2368 issues, only 29 were major and those were mostly about penalties. About half of the issues are wrong or broken references. Czech law is not falling apart, but the upkeep could…",
+   "summary": "A Mastodon post reports running Lean against Czech law to find mistakes, finding 2368 issues, 29 of them major, and about half being broken references.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20830.480825
+  },
   {
    "id": "u:7c89a9b28ab5c6a4",
    "type": "social",
@@ -7192,29 +7211,6 @@
    ],
    "same_as": null,
    "rank": 20810.255613
-  },
-  {
-   "id": "u:3975bc84902d87d4",
-   "type": "blog",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "New Internet Protocols Should Come with a Formal Model",
-   "url": "https://www.peterkrantz.com/2026/internet-protocols-formal-verification",
-   "authors": [
-    "pkz"
-   ],
-   "published": "2026-12-09T05:29:01Z",
-   "fetched": "2026-12-10T02:31:28Z",
-   "source_text": "Link: https://www.peterkrantz.com/2026/internet-protocols-formal-verification/. Discussed on Hacker News: 5 points, 0 comments. https://news.ycombinator.com/item?id=50818794",
-   "summary": "Peter Krantz argues that new internet protocols should be published with a formal model, linking to a post on formal verification of protocols.",
-   "score": 3,
-   "relevant": true,
-   "engagement": {
-    "hn_points": 6,
-    "hn_comments": 0
-   },
-   "same_as": null,
-   "rank": 20807.37359
   },
   {
    "id": "u:c6fc9559d3306599",
