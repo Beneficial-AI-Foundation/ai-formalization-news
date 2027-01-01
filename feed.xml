@@ -3,7 +3,7 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-01T17:20:09Z</updated>
+ <updated>2027-01-01T21:20:11Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
@@ -245,6 +245,18 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Multi-layer verification pipeline for Canadian payroll deduction formulas, built around an executable Lean 4 specification of the published formulas. (arXiv cs.SE)</summary>
+ </entry>
+ <entry>
+  <id>https://isa-afp.org/entries/Profinite_Groups.html</id>
+  <title>Profinite Groups and Finite-Quotient Limits</title>
+  <link href="https://isa-afp.org/entries/Profinite_Groups.html" rel="alternate" />
+  <published>2026-12-31T00:00:00Z</published>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <author>
+   <name>Archive of Formal Proofs</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">An Archive of Formal Proofs entry on profinite groups and limits of finite quotients, with no further detail in the text. (Archive of Formal Proofs)</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@jnpn/117877832098033414</id>
@@ -720,17 +732,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A mathematician reports four papers on conversion between quantum statistical experiments, with key results formalized in Lean 4 and AI assistance used in… (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</id>
-  <title>Dedicated cryptanalysis safeguards for Gemini</title>
-  <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini" rel="alternate" />
-  <published>2026-12-27T14:50:31Z</published>
-  <updated>2026-12-27T14:50:31Z</updated>
-  <author>
-   <name>Google DeepMind blog</name>
-  </author>
-  <category term="news" />
-  <summary type="text">Google DeepMind post titled Dedicated cryptanalysis safeguards for Gemini; the text is empty, so details are unknown. (Google DeepMind blog)</summary>
  </entry>
 </feed>

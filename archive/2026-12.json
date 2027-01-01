@@ -321,6 +321,22 @@
    "same_as": null
   },
   {
+   "id": "u:f5d84e5c1822e57f",
+   "type": "paper",
+   "source": "Archive of Formal Proofs",
+   "source_id": "afp",
+   "title": "Profinite Groups and Finite-Quotient Limits",
+   "url": "https://isa-afp.org/entries/Profinite_Groups.html",
+   "authors": [],
+   "published": "2026-12-31T00:00:00Z",
+   "fetched": "2027-01-01T21:20:11Z",
+   "source_text": "Profinite Groups and Finite-Quotient Limits in the AFP",
+   "summary": "An Archive of Formal Proofs entry on profinite groups and limits of finite quotients, with no further detail in the text.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:d83162737388ec46",
    "type": "social",
    "source": "#formalverification on Mathstodon",
