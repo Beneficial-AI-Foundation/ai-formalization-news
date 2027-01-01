@@ -3,12 +3,36 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-01T16:20:43Z</updated>
+ <updated>2027-01-01T17:20:09Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://mastodon.social/@chdevrij/117887639178129591</id>
+  <title>Put together compact-lean4: packs Mathlib's 55,625 separate .olean/.ir mmaps into 2 read-only files without patching Lean 4. On Linux…</title>
+  <link href="https://mastodon.social/@chdevrij/117887639178129591" rel="alternate" />
+  <published>2027-01-01T16:56:59Z</published>
+  <updated>2027-01-01T16:56:59Z</updated>
+  <author>
+   <name>@chdevrij@mastodon.social</name>
+  </author>
+  <category term="social" />
+  <summary type="text">compact-lean4 packs Mathlib's .olean and .ir files into two read-only files, cutting import time and memory use on Linux without patching Lean 4. (#formalverification on Mathstodon)</summary>
+ </entry>
+ <entry>
+  <id>https://mathstodon.xyz/@karlesmarin/117887579070043955</id>
+  <title>1902: Russell shows Frege that a rule giving every property its own object is contradictory. Type theory answers with universes…</title>
+  <link href="https://mathstodon.xyz/@karlesmarin/117887579070043955" rel="alternate" />
+  <published>2027-01-01T16:41:42Z</published>
+  <updated>2027-01-01T16:41:42Z</updated>
+  <author>
+   <name>@karlesmarin@mathstodon.xyz</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A short post on Russell's paradox and how type theory handles it with universes, posed as a riddle about a library and its catalogue. (#agda on Mathstodon)</summary>
+ </entry>
  <entry>
   <id>https://arxiv.org/abs/2612.44904</id>
   <title>Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL</title>
@@ -708,29 +732,5 @@ Related items:
   </author>
   <category term="news" />
   <summary type="text">Google DeepMind post titled Dedicated cryptanalysis safeguards for Gemini; the text is empty, so details are unknown. (Google DeepMind blog)</summary>
- </entry>
- <entry>
-  <id>https://welley.social/g/hndigest/@best/posts/pt_01mavdyhtaezsrg9n77zk38az4</id>
-  <title>OpenAI proves the non-rank part of BSD as well github.com · 14 points · 4 comments · HN thread TL;DR The linked page is the CONTENTS.md…</title>
-  <link href="https://welley.social/g/hndigest/@best/posts/pt_01mavdyhtaezsrg9n77zk38az4" rel="alternate" />
-  <published>2026-12-27T09:40:15Z</published>
-  <updated>2026-12-27T09:40:15Z</updated>
-  <author>
-   <name>@best@welley.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A post links to a GitHub contents file in OpenAI's math repository, with a claim that OpenAI proves the non-rank part of the Birch and Swinnerton-Dyer… (#formalverification on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.43303</id>
-  <title>A Syntactically Oriented Method for Consistency Checking of EDTL Requirement Collections</title>
-  <link href="https://arxiv.org/abs/2612.43303" rel="alternate" />
-  <published>2026-12-27T07:06:43Z</published>
-  <updated>2026-12-27T07:06:43Z</updated>
-  <author>
-   <name>Natalia Garanina</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Proposes a syntactic method for checking consistency of EDTL requirement collections as part of formal verification of control systems. (arXiv cs.SE)</summary>
  </entry>
 </feed>

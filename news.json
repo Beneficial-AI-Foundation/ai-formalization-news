@@ -1,7 +1,45 @@
 {
  "version": 1,
- "updated": "2027-01-01T16:20:43Z",
+ "updated": "2027-01-01T17:20:09Z",
  "items": [
+  {
+   "id": "u:0a4d13006090cf0d",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Put together compact-lean4: packs Mathlib's 55,625 separate .olean/.ir mmaps into 2 read-only files without patching Lean 4. On Linux…",
+   "url": "https://mastodon.social/@chdevrij/117887639178129591",
+   "authors": [
+    "@chdevrij@mastodon.social"
+   ],
+   "published": "2027-01-01T16:56:59Z",
+   "fetched": "2027-01-01T17:20:09Z",
+   "source_text": "Put together compact-lean4: packs Mathlib's 55,625 separate .olean/.ir mmaps into 2 read-only files without patching Lean 4. On Linux, import Mathlib drops from 3.59s to 197ms, PSS from 6.75 GiB to 817 MiB, and 64-worker kernel page tables from 11.6 GiB to 635 MiB. Bit-identical .oleans, Lean +…",
+   "summary": "compact-lean4 packs Mathlib's .olean and .ir files into two read-only files, cutting import time and memory use on Linux without patching Lean 4.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20830.800976
+  },
+  {
+   "id": "u:89c194f5df54be30",
+   "type": "social",
+   "source": "#agda on Mathstodon",
+   "source_id": "mathstodon-agda",
+   "title": "1902: Russell shows Frege that a rule giving every property its own object is contradictory. Type theory answers with universes…",
+   "url": "https://mathstodon.xyz/@karlesmarin/117887579070043955",
+   "authors": [
+    "@karlesmarin@mathstodon.xyz"
+   ],
+   "published": "2027-01-01T16:41:42Z",
+   "fetched": "2027-01-01T17:20:09Z",
+   "source_text": "1902: Russell shows Frege that a rule giving every property its own object is contradictory. Type theory answers with universes: predicates on a universe live one level up. Can they still have a small copy down inside it? Here is the riddle, with a library and its catalogue. No answer yet…",
+   "summary": "A short post on Russell's paradox and how type theory handles it with universes, posed as a riddle about a library and its catalogue.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20826.695625
+  },
   {
    "id": "u:26a0225cd6eb9081",
    "type": "social",
@@ -7185,77 +7223,6 @@
    ],
    "same_as": null,
    "rank": 20807.434599
-  },
-  {
-   "id": "u:47439e2a8453be29",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755317781152149",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-09T08:05:55Z",
-   "fetched": "2026-12-09T08:29:34Z",
-   "source_text": "Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda. ~ Rodrigo Geraldo Ribeiro. https://rodrigogribeiro.github.io/blog/2026/fixed-point-theorems/ #Agda #ITP #Math",
-   "summary": "A blog post formalizing the Knaster–Tarski and Banach fixed-point theorems and their applications in Agda.",
-   "score": 3,
-   "relevant": true,
-   "also_from": [
-    "mathstodon-agda"
-   ],
-   "same_as": "u:7067545f9f7cf5df",
-   "group": "u:7067545f9f7cf5df",
-   "rank": 20807.43086
-  },
-  {
-   "id": "u:7067545f9f7cf5df",
-   "type": "social",
-   "source": "#itp on Mathstodon",
-   "source_id": "mathstodon-itp",
-   "title": "Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda. ~ Rodrigo Geraldo Ribeiro…",
-   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117755310352757047",
-   "authors": [
-    "@Jose_A_Alonso@mathstodon.xyz"
-   ],
-   "published": "2026-12-09T08:04:01Z",
-   "fetched": "2026-12-09T08:29:34Z",
-   "source_text": "Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda. ~ Rodrigo Geraldo Ribeiro. https://rodrigogribeiro.github.io/pt/blog/2026/teoremas-de-ponto-fixo/ #Agda #ITP #Math",
-   "summary": "Portuguese version of a blog post on the Knaster–Tarski and Banach fixed-point theorems formalized in Agda.",
-   "score": 3,
-   "relevant": true,
-   "also_from": [
-    "mathstodon-agda"
-   ],
-   "same_as": "u:47439e2a8453be29",
-   "group": "u:7067545f9f7cf5df",
-   "rank": 20807.43086
-  },
-  {
-   "id": "arxiv:2612.14408",
-   "type": "paper",
-   "source": "arXiv cs.LG",
-   "source_id": "arxiv-api",
-   "title": "Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild",
-   "url": "https://arxiv.org/abs/2612.14408",
-   "authors": [
-    "Hantao Lou",
-    "Zhe Ye",
-    "Hao Wang",
-    "Dawn Song"
-   ],
-   "published": "2026-12-09T06:08:05Z",
-   "fetched": "2026-12-10T06:37:13Z",
-   "source_text": "Large verified developments are scattered across proof systems with different logics, such as Coq, Isabelle, and Lean. Formal repository translation enables their reuse across systems, but checking translation faithfulness, i.e., whether a translation preserves the meaning of its source, is difficult. Most existing faithfulness metrics check a statement against a reference or an informal description within a single logic, so they do not directly apply to translation. To bridge this gap, we propose counterexample-based faithfulness (CEF), a reference-free metric that reduces faithfulness…",
-   "summary": "Proposes counterexample-based faithfulness, a reference-free metric for checking formal repository translations between Coq, Isabelle and Lean.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20810.255613
   },
   {
    "id": "u:c6fc9559d3306599",

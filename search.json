@@ -14,6 +14,30 @@
  ],
  "rows": [
   [
+   "u:0a4d13006090cf0d",
+   "social",
+   "#formalverification on Mathstodon",
+   "Put together compact-lean4: packs Mathlib's 55,625 separate .olean/.ir mmaps into 2 read-only files without patching Lean 4. On Linux…",
+   "https://mastodon.social/@chdevrij/117887639178129591",
+   "2027-01-01T16:56:59Z",
+   "compact-lean4 packs Mathlib's .olean and .ir files into two read-only files, cutting import time and memory use on Linux without patching Lean 4.",
+   "@chdevrij@mastodon.social",
+   "mathstodon-formalverification",
+   ""
+  ],
+  [
+   "u:89c194f5df54be30",
+   "social",
+   "#agda on Mathstodon",
+   "1902: Russell shows Frege that a rule giving every property its own object is contradictory. Type theory answers with universes…",
+   "https://mathstodon.xyz/@karlesmarin/117887579070043955",
+   "2027-01-01T16:41:42Z",
+   "A short post on Russell's paradox and how type theory handles it with universes, posed as a riddle about a library and its catalogue.",
+   "@karlesmarin@mathstodon.xyz",
+   "mathstodon-agda",
+   ""
+  ],
+  [
    "u:26a0225cd6eb9081",
    "social",
    "#itp on Mathstodon",

@@ -3,6 +3,42 @@
  "month": "2027-01",
  "items": [
   {
+   "id": "u:0a4d13006090cf0d",
+   "type": "social",
+   "source": "#formalverification on Mathstodon",
+   "source_id": "mathstodon-formalverification",
+   "title": "Put together compact-lean4: packs Mathlib's 55,625 separate .olean/.ir mmaps into 2 read-only files without patching Lean 4. On Linux…",
+   "url": "https://mastodon.social/@chdevrij/117887639178129591",
+   "authors": [
+    "@chdevrij@mastodon.social"
+   ],
+   "published": "2027-01-01T16:56:59Z",
+   "fetched": "2027-01-01T17:20:09Z",
+   "source_text": "Put together compact-lean4: packs Mathlib's 55,625 separate .olean/.ir mmaps into 2 read-only files without patching Lean 4. On Linux, import Mathlib drops from 3.59s to 197ms, PSS from 6.75 GiB to 817 MiB, and 64-worker kernel page tables from 11.6 GiB to 635 MiB. Bit-identical .oleans, Lean +…",
+   "summary": "compact-lean4 packs Mathlib's .olean and .ir files into two read-only files, cutting import time and memory use on Linux without patching Lean 4.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:89c194f5df54be30",
+   "type": "social",
+   "source": "#agda on Mathstodon",
+   "source_id": "mathstodon-agda",
+   "title": "1902: Russell shows Frege that a rule giving every property its own object is contradictory. Type theory answers with universes…",
+   "url": "https://mathstodon.xyz/@karlesmarin/117887579070043955",
+   "authors": [
+    "@karlesmarin@mathstodon.xyz"
+   ],
+   "published": "2027-01-01T16:41:42Z",
+   "fetched": "2027-01-01T17:20:09Z",
+   "source_text": "1902: Russell shows Frege that a rule giving every property its own object is contradictory. Type theory answers with universes: predicates on a universe live one level up. Can they still have a small copy down inside it? Here is the riddle, with a library and its catalogue. No answer yet…",
+   "summary": "A short post on Russell's paradox and how type theory handles it with universes, posed as a riddle about a library and its catalogue.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:26a0225cd6eb9081",
    "type": "social",
    "source": "#itp on Mathstodon",
