@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "u:7c89a9b28ab5c6a4",
+   "social",
+   "Hacker News",
+   "Show HN: Creating lean proofs for more minor theories with public agents",
+   "https://github.com/rubberduckmaths/octonary-cubic",
+   "2027-01-01T01:32:26Z",
+   "A Show HN post linking a GitHub repo about creating Lean proofs of smaller theorems using public AI agents, citing a recent Langlands-related AI result.",
+   "AnotherGoodName",
+   "hackernews",
+   ""
+  ],
+  [
    "u:3639ffac6cf0ca56",
    "paper",
    "New Lean repositories of AI labs (GitHub)",

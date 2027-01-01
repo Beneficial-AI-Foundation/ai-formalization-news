@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2026-12-31T23:20:29Z</updated>
+ <updated>2027-01-01T05:22:07Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://github.com/rubberduckmaths/octonary-cubic</id>
+  <title>Show HN: Creating lean proofs for more minor theories with public agents</title>
+  <link href="https://github.com/rubberduckmaths/octonary-cubic" rel="alternate" />
+  <published>2027-01-01T01:32:26Z</published>
+  <updated>2027-01-01T01:32:26Z</updated>
+  <author>
+   <name>AnotherGoodName</name>
+  </author>
+  <category term="social" />
+  <summary type="text">A Show HN post linking a GitHub repo about creating Lean proofs of smaller theorems using public AI agents, citing a recent Langlands-related AI result. (Hacker News)</summary>
+ </entry>
  <entry>
   <id>https://github.com/AxiomMath/BlockCounts</id>
   <title>AxiomMath/BlockCounts: Lean 4 formalization of a triple-logarithmic lower bound on block counts in unit equations over division rings.</title>
@@ -694,17 +706,5 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Proposes a hybrid methodology combining model checking and interactive theorem provers such as Lean 4 for formally verifying floating-point hardware designs. (arXiv cs.AR)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.39998</id>
-  <title>A Formal Semantics of Mojo 1.2 and Its Ownership Checker</title>
-  <link href="https://arxiv.org/abs/2612.39998" rel="alternate" />
-  <published>2026-12-25T05:00:00Z</published>
-  <updated>2026-12-25T05:00:00Z</updated>
-  <author>
-   <name>Mark Utting</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">Isabelle/HOL formalisation of Mojo's ownership system and a subset of the language, with a big-step semantics. (arXiv cs.PL)</summary>
  </entry>
 </feed>

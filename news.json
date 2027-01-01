@@ -1,7 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-31T23:20:29Z",
+ "updated": "2027-01-01T05:22:07Z",
  "items": [
+  {
+   "id": "u:7c89a9b28ab5c6a4",
+   "type": "social",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+   "url": "https://github.com/rubberduckmaths/octonary-cubic",
+   "authors": [
+    "AnotherGoodName"
+   ],
+   "published": "2027-01-01T01:32:26Z",
+   "fetched": "2027-01-01T05:22:07Z",
+   "source_text": "Link: https://github.com/rubberduckmaths/octonary-cubic. The recent big proofs coming in contain fundamental new tools that can solve many 1000's of problems out there. Anthropics langlands drop yesterday unblocks many 1000's of theories after a quick audit of what it contains and what's still out there. They are currently being used to solve the biggest problems by these big companies but as an individual you can create Lean proofs of a lot of smaller theorems even without access to the state of the art model.You do not need to know how the mathematical tools behind the Langlands drop or…",
+   "summary": "A Show HN post linking a GitHub repo about creating Lean proofs of smaller theorems using public AI agents, citing a recent Langlands-related AI result.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null,
+   "rank": 20826.127111
+  },
   {
    "id": "u:3639ffac6cf0ca56",
    "type": "paper",
@@ -7214,29 +7237,6 @@
    "relevant": true,
    "same_as": null,
    "rank": 20812.086274
-  },
-  {
-   "id": "u:c4d12c020c937e9f",
-   "type": "blog",
-   "source": "Hacker News (200+ points)",
-   "source_id": "hackernews-top",
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "authors": [
-    "tptacek"
-   ],
-   "published": "2026-12-08T19:57:30Z",
-   "fetched": "2026-12-09T02:25:35Z",
-   "source_text": "Link: https://web.eecs.umich.edu/~paulgrub/essay.html. Discussed on Hacker News: 211 points, 74 comments. https://news.ycombinator.com/item?id=50813672",
-   "summary": "Essay by Paul Grubbs arguing that restricting LLM use for cryptography research is harmful, discussed on Hacker News with 211 points.",
-   "score": 2,
-   "relevant": true,
-   "engagement": {
-    "hn_points": 504,
-    "hn_comments": 207
-   },
-   "same_as": null,
-   "rank": 20805.085094
   },
   {
    "id": "u:9e5d683e023b351b",

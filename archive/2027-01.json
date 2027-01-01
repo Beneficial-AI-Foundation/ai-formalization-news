@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "month": "2027-01",
+ "items": [
+  {
+   "id": "u:7c89a9b28ab5c6a4",
+   "type": "social",
+   "source": "Hacker News",
+   "source_id": "hackernews",
+   "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+   "url": "https://github.com/rubberduckmaths/octonary-cubic",
+   "authors": [
+    "AnotherGoodName"
+   ],
+   "published": "2027-01-01T01:32:26Z",
+   "fetched": "2027-01-01T05:22:07Z",
+   "source_text": "Link: https://github.com/rubberduckmaths/octonary-cubic. The recent big proofs coming in contain fundamental new tools that can solve many 1000's of problems out there. Anthropics langlands drop yesterday unblocks many 1000's of theories after a quick audit of what it contains and what's still out there. They are currently being used to solve the biggest problems by these big companies but as an individual you can create Lean proofs of a lot of smaller theorems even without access to the state of the art model.You do not need to know how the mathematical tools behind the Langlands drop or…",
+   "summary": "A Show HN post linking a GitHub repo about creating Lean proofs of smaller theorems using public AI agents, citing a recent Langlands-related AI result.",
+   "score": 2,
+   "relevant": true,
+   "engagement": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "same_as": null
+  }
+ ]
+}
