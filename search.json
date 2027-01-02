@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/658091444",
+   "lean",
+   "Lean Zulip announcements",
+   "Liar's Poker",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Liar.27s.20Poker/near/658091444",
+   "2027-01-02T02:15:58Z",
+   "A Lean 4 formalization proving a bound for two-player Liar's Poker, with code in a GitHub repository and discussion on Lean Zulip.",
+   "Rodney Lafuente-Mercado",
+   "lean-zulip",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/658045326",
    "lean",
    "Lean Zulip announcements",

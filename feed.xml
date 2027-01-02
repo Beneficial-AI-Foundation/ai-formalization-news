@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-02T00:35:58Z</updated>
+ <updated>2027-01-02T02:23:41Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Liar.27s.20Poker/near/658091444</id>
+  <title>Liar's Poker</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Liar.27s.20Poker/near/658091444" rel="alternate" />
+  <published>2027-01-02T02:15:58Z</published>
+  <updated>2027-01-02T02:15:58Z</updated>
+  <author>
+   <name>Rodney Lafuente-Mercado</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean 4 formalization proving a bound for two-player Liar's Poker, with code in a GitHub repository and discussion on Lean Zulip. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Multi.20Agent.20Lean.20Backend/near/658045326</id>
   <title>Multi Agent Lean Backend</title>
@@ -720,17 +732,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">A Mastodon post linking an arXiv paper that uses a Lean formalization of the Riemann Hypothesis to evaluate Qwen's math abilities. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://arxiv.org/abs/2612.44039</id>
-  <title>Design of a Sound Static Analyzer with an AI Agent</title>
-  <link href="https://arxiv.org/abs/2612.44039" rel="alternate" />
-  <published>2026-12-27T23:55:13Z</published>
-  <updated>2026-12-27T23:55:13Z</updated>
-  <author>
-   <name>Patrick Cousot</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">An AI agent designed a static analyzer by abstract interpretation and proved its algorithms sound in Rocq, though not the OCaml code. (arXiv cs.AI)</summary>
  </entry>
 </feed>

@@ -3,6 +3,24 @@
  "month": "2027-01",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/658091444",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Liar's Poker",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Liar.27s.20Poker/near/658091444",
+   "authors": [
+    "Rodney Lafuente-Mercado"
+   ],
+   "published": "2027-01-02T02:15:58Z",
+   "fetched": "2027-01-02T02:23:41Z",
+   "source_text": "I solved two-player Liar's Poker and proved the bound in Lean 4. The code is at https://github.com/rodlaf/liars-poker and the discussion is at https://leanprover.zulipchat.com/#narrow/channel/113488-general/topic/Liar.27s.20Poker/with/658091116",
+   "summary": "A Lean 4 formalization proving a bound for two-player Liar's Poker, with code in a GitHub repository and discussion on Lean Zulip.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/658045326",
    "type": "lean",
    "source": "Lean Zulip announcements",
@@ -130,7 +148,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 13,
+    "hn_points": 15,
     "hn_comments": 1
    },
    "same_as": null
