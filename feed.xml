@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-02T09:20:21Z</updated>
+ <updated>2027-01-02T13:20:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Core-only.20Lean.204.2E37.2E1.3A.20Finite.20Predictive.20Geometry.20.28v2.2E1.2E0.29/near/658323501</id>
+  <title>Core-only Lean 4.37.1: Finite Predictive Geometry (v2.1.0)</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Core-only.20Lean.204.2E37.2E1.3A.20Finite.20Predictive.20Geometry.20.28v2.2E1.2E0.29/near/658323501" rel="alternate" />
+  <published>2027-01-02T13:19:52Z</published>
+  <updated>2027-01-02T13:19:52Z</updated>
+  <author>
+   <name>Won Chul Yang</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Announces a core-only Lean 4.37.1 formalization with no Mathlib dependency, accompanying a series of papers on the geometry of finite neural predictors. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/HodgeConjecture.20and.20.20solved.20some.20problems/near/658239643</id>
   <title>HodgeConjecture and solved some problems</title>
@@ -720,17 +732,5 @@ Related items:
 
 Related items:
 - Teaching Isabelle to secondary-school students: a case study. ~ Paul Baumgartner, Daniel Luckhardt… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117863380540649474</content>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117863359661384487</id>
-  <title>Tutte’s theorem: a use case of learning how to formalize mathematics for large libraries. ~ Pim Otte…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117863359661384487" rel="alternate" />
-  <published>2026-12-28T10:02:23Z</published>
-  <updated>2026-12-28T10:02:23Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Proceedings paper on formalizing Tutte's theorem as a use case for learning to formalize mathematics in large libraries. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>

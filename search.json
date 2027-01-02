@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/658323501",
+   "lean",
+   "Lean Zulip announcements",
+   "Core-only Lean 4.37.1: Finite Predictive Geometry (v2.1.0)",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Core-only.20Lean.204.2E37.2E1.3A.20Finite.20Predictive.20Geometry.20.28v2.2E1.2E0.29/near/658323501",
+   "2027-01-02T13:19:52Z",
+   "Announces a core-only Lean 4.37.1 formalization with no Mathlib dependency, accompanying a series of papers on the geometry of finite neural predictors.",
+   "Won Chul Yang",
+   "lean-zulip",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/658239643",
    "lean",
    "Lean Zulip announcements",

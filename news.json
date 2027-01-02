@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2027-01-02T09:20:21Z",
+ "updated": "2027-01-02T13:20:21Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/658323501",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Core-only Lean 4.37.1: Finite Predictive Geometry (v2.1.0)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Core-only.20Lean.204.2E37.2E1.3A.20Finite.20Predictive.20Geometry.20.28v2.2E1.2E0.29/near/658323501",
+   "authors": [
+    "Won Chul Yang"
+   ],
+   "published": "2027-01-02T13:19:52Z",
+   "fetched": "2027-01-02T13:20:21Z",
+   "source_text": "Hi everyone, I am sharing an open-source, strictly offline, core-only Lean 4.37.1 formalization (`Init` only, zero Mathlib / external dependencies) accompanying a seven-paper mathematical series on the differential geometry of finite neural predictors (Fisher–Rao readout immersions, Brouwer degree & causal prefix observability, closed predictive shells, resolved oriented graph response laws, noisy two-curve minimax tomography, and non-conservative curl–fold geometry). **Repository:** https://github.com/ycmath/finite-predictive-geometry (Release `v2.1.0`, MIT license for Lean & verification…",
+   "summary": "Announces a core-only Lean 4.37.1 formalization with no Mathlib dependency, accompanying a series of papers on the geometry of finite neural predictors.",
+   "score": 2,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20827.555463
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/658239643",
    "type": "lean",
@@ -7183,30 +7202,6 @@
    "same_as": "u:9e5d683e023b351b",
    "group": "u:9e5d683e023b351b",
    "rank": 20810.911454
-  },
-  {
-   "id": "arxiv:2612.15219",
-   "type": "paper",
-   "source": "arXiv cs.SE",
-   "source_id": "arxiv-api",
-   "title": "Diffo: Differential Auditing of Formalizations of Code",
-   "url": "https://arxiv.org/abs/2612.15219",
-   "authors": [
-    "Yifeng He",
-    "Yinzhe Zhao",
-    "Hao Chen"
-   ],
-   "published": "2026-12-09T16:06:50Z",
-   "fetched": "2026-12-10T06:37:13Z",
-   "source_text": "Developers and coding agents increasingly label existing software \"verified in Lean\" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet \"verified in Lean\" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original program. We formulate this transfer problem: a theorem about a model transfers to the original at an input if its statement holds of the original's outcome there. We give three conditions under which…",
-   "summary": "Diffo audits whether Lean theorems about a model transfer to the original program, addressing the gap between verified models and correct code.",
-   "score": 4,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20810.671412
   },
   {
    "id": "u:bb48e4735ae95e88",
