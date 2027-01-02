@@ -3,6 +3,24 @@
  "month": "2027-01",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/658045326",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Multi Agent Lean Backend",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Multi.20Agent.20Lean.20Backend/near/658045326",
+   "authors": [
+    "Evan Wang"
+   ],
+   "published": "2027-01-02T00:09:38Z",
+   "fetched": "2027-01-02T00:35:58Z",
+   "source_text": "We built [math-ai-lean-server](https://github.com/uw-math-ai/math-ai-lean-server) from the UW Math AI group, so multi-agent Lean swarms can punch above a single machine's weight and compile faster. It's a backend-only layer using Nix-inspired compiled snapshots so agents stop recompiling code that other worktrees have already built (no orchestration layer, so you can throw your favorite orchestration method as you like on this). Working over Anthropic's fermats-last-theorem repo with several proofs stripped (16 concurrent agents × 25 min, single 8-core / 51 GB machine), lean-server vs…",
+   "summary": "Announces a backend for multi-agent Lean proving that shares compiled snapshots across worktrees, tested on a stripped Fermat's Last Theorem repo with 16…",
+   "score": 4,
+   "relevant": true,
+   "same_as": null
+  },
+  {
    "id": "u:0a4d13006090cf0d",
    "type": "social",
    "source": "#formalverification on Mathstodon",
@@ -112,7 +130,7 @@
    "score": 2,
    "relevant": true,
    "engagement": {
-    "hn_points": 12,
+    "hn_points": 13,
     "hn_comments": 1
    },
    "same_as": null

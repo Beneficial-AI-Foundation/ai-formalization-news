@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/658045326",
+   "lean",
+   "Lean Zulip announcements",
+   "Multi Agent Lean Backend",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Multi.20Agent.20Lean.20Backend/near/658045326",
+   "2027-01-02T00:09:38Z",
+   "Announces a backend for multi-agent Lean proving that shares compiled snapshots across worktrees, tested on a stripped Fermat's Last Theorem repo with 16…",
+   "Evan Wang",
+   "lean-zulip",
+   ""
+  ],
+  [
    "u:0a4d13006090cf0d",
    "social",
    "#formalverification on Mathstodon",
