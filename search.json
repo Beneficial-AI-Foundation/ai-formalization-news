@@ -14,6 +14,42 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/658239643",
+   "lean",
+   "Lean Zulip announcements",
+   "HodgeConjecture and solved some problems",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/HodgeConjecture.20and.20.20solved.20some.20problems/near/658239643",
+   "2027-01-02T09:19:43Z",
+   "A Lean 4 repository formalizing the Clay Hodge Conjecture statement on Mathlib4 with 0 sorry, plus verified concrete K3 and abelian variety results.",
+   "Ahmet Özer",
+   "lean-zulip",
+   ""
+  ],
+  [
+   "zulip:leanprover.zulipchat.com/658236399",
+   "lean",
+   "Lean Zulip announcements",
+   "SignalProcessingLib: formalizing Signals and Systems in Lean",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SignalProcessingLib.3A.20formalizing.20Signals.20and.20Systems.20in.20Lean/near/658236399",
+   "2027-01-02T09:09:53Z",
+   "Release v0.1.0 of SignalProcessingLib, a Lean 4 and Mathlib library formalizing signals, systems and Fourier analysis, with zero sorry.",
+   "Junchi Wang",
+   "lean-zulip",
+   ""
+  ],
+  [
+   "u:cbbc557e51ff3237",
+   "social",
+   "#itp on Mathstodon",
+   "Profinite groups and finite-quotient limits (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…",
+   "https://mathstodon.xyz/@Jose_A_Alonso/117891284287096827",
+   "2027-01-02T08:23:59Z",
+   "Isabelle/HOL Archive of Formal Proofs entry formalizing profinite groups and finite-quotient limits.",
+   "@Jose_A_Alonso@mathstodon.xyz",
+   "mathstodon-itp",
+   "u:f5d84e5c1822e57f"
+  ],
+  [
    "zulip:leanprover.zulipchat.com/658164295",
    "lean",
    "Lean Zulip announcements",
@@ -287,7 +323,7 @@
    "An Archive of Formal Proofs entry on profinite groups and limits of finite quotients, with no further detail in the text.",
    "",
    "afp",
-   ""
+   "u:f5d84e5c1822e57f"
   ],
   [
    "u:d83162737388ec46",

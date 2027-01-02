@@ -3,6 +3,60 @@
  "month": "2027-01",
  "items": [
   {
+   "id": "zulip:leanprover.zulipchat.com/658239643",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "HodgeConjecture and solved some problems",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/HodgeConjecture.20and.20.20solved.20some.20problems/near/658239643",
+   "authors": [
+    "Ahmet Özer"
+   ],
+   "published": "2027-01-02T09:19:43Z",
+   "fetched": "2027-01-02T09:20:21Z",
+   "source_text": "Hi everyone, just to be clear first, I am a human writing this myself, not a bot or AI posting here. I did use AI agents a lot as helpers while building the project though, so I want to be upfront about that. I just made my Lean 4 repo public. I am not claiming a proof or disproof of the Hodge Conjecture. The repo formalizes the Clay Hodge Conjecture statement on stock Mathlib4 (233 files, 0 sorry, 0 custom axioms) and along the way we also verified a bunch of concrete results like the van Geemen and Schutt 2025 section 5.9 8D RM K3 open problem, non-split Weil abelian eightfolds, Fermat…",
+   "summary": "A Lean 4 repository formalizing the Clay Hodge Conjecture statement on Mathlib4 with 0 sorry, plus verified concrete K3 and abelian variety results.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/658236399",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "SignalProcessingLib: formalizing Signals and Systems in Lean",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SignalProcessingLib.3A.20formalizing.20Signals.20and.20Systems.20in.20Lean/near/658236399",
+   "authors": [
+    "Junchi Wang"
+   ],
+   "published": "2027-01-02T09:09:53Z",
+   "fetched": "2027-01-02T09:20:21Z",
+   "source_text": "Hi everyone, I've just tagged **v0.1.0** of **SignalProcessingLib**, a Lean 4 + Mathlib library formalizing signals, systems, and Fourier analysis following Oppenheim, Willsky, and Nawab's *Signals and Systems* (2nd ed.): - **Repository**: https://github.com/wjc1207/signalprocessinglib (Apache-2.0) - **Release**: https://github.com/wjc1207/signalprocessinglib/releases/tag/v0.1.0 - **Zenodo DOI**: https://doi.org/10.5281/zenodo.25893461 What's currently formalized (zero `sorry`, standard axioms only, checked in CI): - **Ch. 1**: CT/DT signal algebra, time transformations, energy/power…",
+   "summary": "Release v0.1.0 of SignalProcessingLib, a Lean 4 and Mathlib library formalizing signals, systems and Fourier analysis, with zero sorry.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null
+  },
+  {
+   "id": "u:cbbc557e51ff3237",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Profinite groups and finite-quotient limits (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117891284287096827",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2027-01-02T08:23:59Z",
+   "fetched": "2027-01-02T09:20:21Z",
+   "source_text": "Profinite groups and finite-quotient limits (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de Queiroz. https://isa-afp.org/entries/Profinite_Groups.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL Archive of Formal Proofs entry formalizing profinite groups and finite-quotient limits.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:f5d84e5c1822e57f"
+  },
+  {
    "id": "zulip:leanprover.zulipchat.com/658164295",
    "type": "lean",
    "source": "Lean Zulip announcements",

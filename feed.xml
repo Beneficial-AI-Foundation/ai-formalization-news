@@ -3,12 +3,52 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-02T06:26:20Z</updated>
+ <updated>2027-01-02T09:20:21Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/HodgeConjecture.20and.20.20solved.20some.20problems/near/658239643</id>
+  <title>HodgeConjecture and solved some problems</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/HodgeConjecture.20and.20.20solved.20some.20problems/near/658239643" rel="alternate" />
+  <published>2027-01-02T09:19:43Z</published>
+  <updated>2027-01-02T09:19:43Z</updated>
+  <author>
+   <name>Ahmet Özer</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">A Lean 4 repository formalizing the Clay Hodge Conjecture statement on Mathlib4 with 0 sorry, plus verified concrete K3 and abelian variety results. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SignalProcessingLib.3A.20formalizing.20Signals.20and.20Systems.20in.20Lean/near/658236399</id>
+  <title>SignalProcessingLib: formalizing Signals and Systems in Lean</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SignalProcessingLib.3A.20formalizing.20Signals.20and.20Systems.20in.20Lean/near/658236399" rel="alternate" />
+  <published>2027-01-02T09:09:53Z</published>
+  <updated>2027-01-02T09:09:53Z</updated>
+  <author>
+   <name>Junchi Wang</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Release v0.1.0 of SignalProcessingLib, a Lean 4 and Mathlib library formalizing signals, systems and Fourier analysis, with zero sorry. (Lean Zulip announcements)</summary>
+ </entry>
+ <entry>
+  <id>https://isa-afp.org/entries/Profinite_Groups.html</id>
+  <title>Profinite Groups and Finite-Quotient Limits</title>
+  <link href="https://isa-afp.org/entries/Profinite_Groups.html" rel="alternate" />
+  <published>2026-12-31T00:00:00Z</published>
+  <updated>2027-01-02T09:20:21Z</updated>
+  <author>
+   <name>Archive of Formal Proofs</name>
+  </author>
+  <category term="paper" />
+  <summary type="text">An Archive of Formal Proofs entry on profinite groups and limits of finite quotients, with no further detail in the text. (Archive of Formal Proofs, and 1 related item)</summary>
+  <content type="text">An Archive of Formal Proofs entry on profinite groups and limits of finite quotients, with no further detail in the text. (Archive of Formal Proofs)
+
+Related items:
+- Profinite groups and finite-quotient limits (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de… (#itp on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117891284287096827</content>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20library.20for.20randomized.20algorithms/near/658164295</id>
   <title>Lean library for randomized algorithms</title>
@@ -281,18 +321,6 @@ Related items:
   </author>
   <category term="paper" />
   <summary type="text">Multi-layer verification pipeline for Canadian payroll deduction formulas, built around an executable Lean 4 specification of the published formulas. (arXiv cs.SE)</summary>
- </entry>
- <entry>
-  <id>https://isa-afp.org/entries/Profinite_Groups.html</id>
-  <title>Profinite Groups and Finite-Quotient Limits</title>
-  <link href="https://isa-afp.org/entries/Profinite_Groups.html" rel="alternate" />
-  <published>2026-12-31T00:00:00Z</published>
-  <updated>2026-12-31T00:00:00Z</updated>
-  <author>
-   <name>Archive of Formal Proofs</name>
-  </author>
-  <category term="paper" />
-  <summary type="text">An Archive of Formal Proofs entry on profinite groups and limits of finite quotients, with no further detail in the text. (Archive of Formal Proofs)</summary>
  </entry>
  <entry>
   <id>https://mastodon.social/@jnpn/117877832098033414</id>
@@ -704,33 +732,5 @@ Related items:
   </author>
   <category term="social" />
   <summary type="text">Proceedings paper on formalizing Tutte's theorem as a use case for learning to formalize mathematics in large libraries. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117863344829369480</id>
-  <title>A proof of the density Hales-Jewett theorem. ~ Jan Hubička, Matěj Konečný, Stevo Todorčević. https://arxiv.org/abs/2612.40705 #LeanProver…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117863344829369480" rel="alternate" />
-  <published>2026-12-28T09:58:36Z</published>
-  <updated>2026-12-28T09:58:36Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">arXiv preprint presenting a proof of the density Hales-Jewett theorem, tagged for Lean formalization and AI for math. (#leanprover on Mathstodon)</summary>
- </entry>
- <entry>
-  <id>https://mathstodon.xyz/@Jose_A_Alonso/117863313972373830</id>
-  <title>Lecturas de la semana: 21 dic – 27 dic 2026. https://jaalonso.github.io/vestigium/posts/2026/12/28-weekly_reads/ #AI #CompSci…</title>
-  <link href="https://mathstodon.xyz/@Jose_A_Alonso/117863313972373830" rel="alternate" />
-  <published>2026-12-28T09:50:46Z</published>
-  <updated>2026-12-28T10:20:42Z</updated>
-  <author>
-   <name>@Jose_A_Alonso@mathstodon.xyz</name>
-  </author>
-  <category term="social" />
-  <summary type="text">Weekly reads roundup in Spanish from a Lean and Haskell enthusiast, listing links on functional programming, Lean, Isabelle and Rocq. (#leanprover on Mathstodon, and 1 related item)</summary>
-  <content type="text">Weekly reads roundup in Spanish from a Lean and Haskell enthusiast, listing links on functional programming, Lean, Isabelle and Rocq. (#leanprover on Mathstodon)
-
-Related items:
-- Weekly reads: Dec 21 – Dec 27, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/28-weekly_reads/ #AI #CompSci… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117863319109633215</content>
  </entry>
 </feed>

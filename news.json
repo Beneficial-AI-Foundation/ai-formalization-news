@@ -1,7 +1,65 @@
 {
  "version": 1,
- "updated": "2027-01-02T06:26:20Z",
+ "updated": "2027-01-02T09:20:21Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/658239643",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "HodgeConjecture and solved some problems",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/HodgeConjecture.20and.20.20solved.20some.20problems/near/658239643",
+   "authors": [
+    "Ahmet Özer"
+   ],
+   "published": "2027-01-02T09:19:43Z",
+   "fetched": "2027-01-02T09:20:21Z",
+   "source_text": "Hi everyone, just to be clear first, I am a human writing this myself, not a bot or AI posting here. I did use AI agents a lot as helpers while building the project though, so I want to be upfront about that. I just made my Lean 4 repo public. I am not claiming a proof or disproof of the Hodge Conjecture. The repo formalizes the Clay Hodge Conjecture statement on stock Mathlib4 (233 files, 0 sorry, 0 custom axioms) and along the way we also verified a bunch of concrete results like the van Geemen and Schutt 2025 section 5.9 8D RM K3 open problem, non-split Weil abelian eightfolds, Fermat…",
+   "summary": "A Lean 4 repository formalizing the Clay Hodge Conjecture statement on Mathlib4 with 0 sorry, plus verified concrete K3 and abelian variety results.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20831.48343
+  },
+  {
+   "id": "zulip:leanprover.zulipchat.com/658236399",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "SignalProcessingLib: formalizing Signals and Systems in Lean",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/SignalProcessingLib.3A.20formalizing.20Signals.20and.20Systems.20in.20Lean/near/658236399",
+   "authors": [
+    "Junchi Wang"
+   ],
+   "published": "2027-01-02T09:09:53Z",
+   "fetched": "2027-01-02T09:20:21Z",
+   "source_text": "Hi everyone, I've just tagged **v0.1.0** of **SignalProcessingLib**, a Lean 4 + Mathlib library formalizing signals, systems, and Fourier analysis following Oppenheim, Willsky, and Nawab's *Signals and Systems* (2nd ed.): - **Repository**: https://github.com/wjc1207/signalprocessinglib (Apache-2.0) - **Release**: https://github.com/wjc1207/signalprocessinglib/releases/tag/v0.1.0 - **Zenodo DOI**: https://doi.org/10.5281/zenodo.25893461 What's currently formalized (zero `sorry`, standard axioms only, checked in CI): - **Ch. 1**: CT/DT signal algebra, time transformations, energy/power…",
+   "summary": "Release v0.1.0 of SignalProcessingLib, a Lean 4 and Mathlib library formalizing signals, systems and Fourier analysis, with zero sorry.",
+   "score": 3,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20831.476601
+  },
+  {
+   "id": "u:cbbc557e51ff3237",
+   "type": "social",
+   "source": "#itp on Mathstodon",
+   "source_id": "mathstodon-itp",
+   "title": "Profinite groups and finite-quotient limits (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de…",
+   "url": "https://mathstodon.xyz/@Jose_A_Alonso/117891284287096827",
+   "authors": [
+    "@Jose_A_Alonso@mathstodon.xyz"
+   ],
+   "published": "2027-01-02T08:23:59Z",
+   "fetched": "2027-01-02T09:20:21Z",
+   "source_text": "Profinite groups and finite-quotient limits (in Isabelle/HOL). ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de Queiroz. https://isa-afp.org/entries/Profinite_Groups.html #IsabelleHOL #ITP #Math",
+   "summary": "Isabelle/HOL Archive of Formal Proofs entry formalizing profinite groups and finite-quotient limits.",
+   "score": 3,
+   "relevant": true,
+   "same_as": "u:f5d84e5c1822e57f",
+   "group": "u:f5d84e5c1822e57f",
+   "rank": 20829.094738
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/658164295",
    "type": "lean",
@@ -472,7 +530,8 @@
    "score": 2,
    "relevant": true,
    "same_as": null,
-   "rank": 20825.0
+   "group": "u:f5d84e5c1822e57f",
+   "rank": 20829.094738
   },
   {
    "id": "u:d83162737388ec46",
@@ -7150,45 +7209,6 @@
    "rank": 20810.671412
   },
   {
-   "id": "u:121d89a00e87c0ff",
-   "type": "lean",
-   "source": "Rocq Discourse",
-   "source_id": "rocq-discourse",
-   "title": "Escaping the Error monad of CompCert using an anonymous function or something else",
-   "url": "https://discourse.rocq-prover.org/t/escaping-the-error-monad-of-compcert-using-an-anonymous-function-or-something-else/3306",
-   "authors": [
-    "cl1nical"
-   ],
-   "published": "2026-12-09T15:06:49Z",
-   "fetched": "2026-12-09T15:25:07Z",
-   "source_text": "Dear Rocq forum, I am working with the error monad from the Module Errors of CompCert. And is defined as: Inductive res (A: Type) : Type := | OK: A -> res A | Error: errmsg -> res A. I would like to know if it is possible to extract a value that is wrapped in the error monad? My ideas was to use an anonymous function: Definition escape_monad {A : Type} (v : res A) : A := (fun OK v => v). Which gives the following error: The type of this term is a product while it is expected to be A. I was thinking that someone in this forum knows how to extract a value v that is wrapped with OK v? Best…",
-   "summary": "Rocq forum question on extracting a value from CompCert's error monad, where the attempted anonymous-function definition fails to type check.",
-   "score": 2,
-   "relevant": true,
-   "same_as": null,
-   "rank": 20803.629734
-  },
-  {
-   "id": "u:8acbe05cc4acd2c6",
-   "type": "social",
-   "source": "#formalverification on Mathstodon",
-   "source_id": "mathstodon-formalverification",
-   "title": "Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal & https://anneal.rs/). On…",
-   "url": "https://mastodon.social/@rmathew/117756521733491739",
-   "authors": [
-    "@rmathew@mastodon.social"
-   ],
-   "published": "2026-12-09T13:12:05Z",
-   "fetched": "2026-12-09T13:25:33Z",
-   "source_text": "Intriguing – (WIP) formal verification of #Rust programs in #Lean 🧐: “Anneal” (https://github.com/google/anneal & https://anneal.rs/). On HN: https://news.ycombinator.com/item?id=50818064 On Lobsters: https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust #Anneal #FormalVerification…",
-   "summary": "Mastodon post about Anneal, a work-in-progress tool for formally verifying Rust programs in Lean, with links to its repository and site.",
-   "score": 4,
-   "relevant": true,
-   "same_as": "u:c6fc9559d3306599",
-   "group": "u:c6fc9559d3306599",
-   "rank": 20813.362132
-  },
-  {
    "id": "u:bb48e4735ae95e88",
    "type": "lean",
    "source": "Lean community blog",
@@ -7207,33 +7227,6 @@
    "same_as": null,
    "group": "u:bb48e4735ae95e88",
    "rank": 20810.5
-  },
-  {
-   "id": "u:c6fc9559d3306599",
-   "type": "lean",
-   "source": "Hacker News",
-   "source_id": "hackernews",
-   "title": "Anneal – Formal verification for Rust programs in Lean 4",
-   "url": "https://github.com/google/anneal",
-   "authors": [
-    "droidjj"
-   ],
-   "published": "2026-12-09T03:30:24Z",
-   "fetched": "2026-12-09T04:27:51Z",
-   "source_text": "Link: https://github.com/google/anneal. Discussed on Hacker News: 61 points, 15 comments. https://news.ycombinator.com/item?id=50818064",
-   "summary": "Anneal is a Google project for formally verifying Rust programs using the Lean 4 proof assistant, discussed on Hacker News.",
-   "score": 4,
-   "relevant": true,
-   "engagement": {
-    "hn_points": 770,
-    "hn_comments": 219
-   },
-   "same_as": null,
-   "also_from": [
-    "hackernews-top"
-   ],
-   "group": "u:c6fc9559d3306599",
-   "rank": 20813.362132
   },
   {
    "id": "u:9e5d683e023b351b",
