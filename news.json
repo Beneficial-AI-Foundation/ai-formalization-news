@@ -1,7 +1,26 @@
 {
  "version": 1,
- "updated": "2027-01-02T02:23:41Z",
+ "updated": "2027-01-02T06:26:20Z",
  "items": [
+  {
+   "id": "zulip:leanprover.zulipchat.com/658164295",
+   "type": "lean",
+   "source": "Lean Zulip announcements",
+   "source_id": "lean-zulip",
+   "title": "Lean library for randomized algorithms",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20library.20for.20randomized.20algorithms/near/658164295",
+   "authors": [
+    "Subrata Ashe"
+   ],
+   "published": "2027-01-02T05:49:47Z",
+   "fetched": "2027-01-02T06:26:20Z",
+   "source_text": "Hi all, I am Subrata from Meta. Earlier this week we open sourced our framework and library for randomized algorithms in Lean 4. Now we are also open for contributions as well. Github: https://github.com/facebookresearch/ProvenChance You write an algorithm as an ordinary Lean program and use the library to prove which probability distribution it produces, how large its numerical error can be, and which statistical guarantees hold. Feel free to explore and submit your PRs if you are working on stochastic algos.",
+   "summary": "Meta open-sourced a Lean 4 framework and library for proving properties of randomized algorithms, and is accepting contributions.",
+   "score": 4,
+   "relevant": true,
+   "same_as": null,
+   "rank": 20834.242905
+  },
   {
    "id": "zulip:leanprover.zulipchat.com/658091444",
    "type": "lean",
@@ -7188,33 +7207,6 @@
    "same_as": null,
    "group": "u:bb48e4735ae95e88",
    "rank": 20810.5
-  },
-  {
-   "id": "arxiv:2612.14757",
-   "type": "paper",
-   "source": "arXiv cs.PL",
-   "source_id": "arxiv-api",
-   "title": "Ghost: A Formal DSL for Secondary School Geometric Proof",
-   "url": "https://arxiv.org/abs/2612.14757",
-   "authors": [
-    "Hwei-Shin Harriman",
-    "Quyen Tran",
-    "Sam Estep",
-    "Sally Lee",
-    "Dominik Moritz",
-    "Joshua Sunshine"
-   ],
-   "published": "2026-12-09T10:45:34Z",
-   "fetched": "2026-12-10T06:37:13Z",
-   "source_text": "Deductive proof is foundational to formal reasoning across mathematics and computer science, yet most students see it only once--in secondary-school geometry--and fail to understand it. While software could offer step-by-step guidance, existing tools either demand expert-authored solution trees for every problem, force low-level axiomatic reasoning misaligned with classroom conventions, or tightly couple logical verification to fixed visual coordinates. We introduce Ghost, a system that represents, verifies, and renders secondary school geometric proofs in an interactive, web-based format…",
-   "summary": "Ghost is a formal DSL and web system that represents, verifies and renders secondary school geometric proofs.",
-   "score": 3,
-   "relevant": true,
-   "also_from": [
-    "arxiv-rss"
-   ],
-   "same_as": null,
-   "rank": 20807.543048
   },
   {
    "id": "u:c6fc9559d3306599",

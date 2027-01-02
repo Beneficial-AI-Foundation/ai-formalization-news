@@ -14,6 +14,18 @@
  ],
  "rows": [
   [
+   "zulip:leanprover.zulipchat.com/658164295",
+   "lean",
+   "Lean Zulip announcements",
+   "Lean library for randomized algorithms",
+   "https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20library.20for.20randomized.20algorithms/near/658164295",
+   "2027-01-02T05:49:47Z",
+   "Meta open-sourced a Lean 4 framework and library for proving properties of randomized algorithms, and is accepting contributions.",
+   "Subrata Ashe",
+   "lean-zulip",
+   ""
+  ],
+  [
    "zulip:leanprover.zulipchat.com/658091444",
    "lean",
    "Lean Zulip announcements",

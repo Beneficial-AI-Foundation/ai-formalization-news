@@ -3,12 +3,24 @@
  <id>https://beneficial-ai-foundation.github.io/ai-formalization-news/</id>
  <title>AI and formalization news (Beneficial AI Foundation)</title>
  <subtitle>New papers, proof assistant updates (Lean, Isabelle, Rocq and more), and writing on AI for formal verification.</subtitle>
- <updated>2027-01-02T02:23:41Z</updated>
+ <updated>2027-01-02T06:26:20Z</updated>
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/" rel="alternate" type="text/html" />
  <link href="https://beneficial-ai-foundation.github.io/ai-formalization-news/feed.xml" rel="self" type="application/atom+xml" />
  <author>
   <name>Beneficial AI Foundation</name>
  </author>
+ <entry>
+  <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20library.20for.20randomized.20algorithms/near/658164295</id>
+  <title>Lean library for randomized algorithms</title>
+  <link href="https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Lean.20library.20for.20randomized.20algorithms/near/658164295" rel="alternate" />
+  <published>2027-01-02T05:49:47Z</published>
+  <updated>2027-01-02T05:49:47Z</updated>
+  <author>
+   <name>Subrata Ashe</name>
+  </author>
+  <category term="lean" />
+  <summary type="text">Meta open-sourced a Lean 4 framework and library for proving properties of randomized algorithms, and is accepting contributions. (Lean Zulip announcements)</summary>
+ </entry>
  <entry>
   <id>https://leanprover.zulipchat.com/#narrow/channel/579630-Project.20announcements/topic/Liar.27s.20Poker/near/658091444</id>
   <title>Liar's Poker</title>
@@ -720,17 +732,5 @@ Related items:
 
 Related items:
 - Weekly reads: Dec 21 – Dec 27, 2026. https://jaalonso.github.io/vestigium/en/posts/2026/12/28-weekly_reads/ #AI #CompSci… (#leanprover on Mathstodon): https://mathstodon.xyz/@Jose_A_Alonso/117863319109633215</content>
- </entry>
- <entry>
-  <id>https://mastodon.social/@h4ckernews/117861958835106837</id>
-  <title>Researchers use RH lean formalization to leap frog Qwens's math abilities https://arxiv.org/abs/2612.32252 Comments…</title>
-  <link href="https://mastodon.social/@h4ckernews/117861958835106837" rel="alternate" />
-  <published>2026-12-28T04:06:08Z</published>
-  <updated>2026-12-28T04:06:08Z</updated>
-  <author>
-   <name>@h4ckernews@mastodon.social</name>
-  </author>
-  <category term="social" />
-  <summary type="text">A Mastodon post linking an arXiv paper that uses a Lean formalization of the Riemann Hypothesis to evaluate Qwen's math abilities. (#leanprover on Mathstodon)</summary>
  </entry>
 </feed>
